@@ -6765,5 +6765,3355 @@
    }
   ],
   "tong_view_top5": 629242
+ },
+ "102": {
+  "de": "MCP: cắm AI vào mọi phần mềm",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "MCP: cắm AI vào mọi phần mềm",
+   "mcp cắm ai vào mọi"
+  ],
+  "top": [
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Hướng dẫn sử dụng Claude Code từ A đến Z dành cho người mới",
+    "link": "https://www.youtube.com/watch?v=09OGSRptb0M",
+    "view": 162169,
+    "giay": 8908,
+    "kenh": "Việt Nguyễn AI"
+   },
+   {
+    "tieu_de": "MCP Có Thay Thế API? Giải Thích Dễ Hiểu - Dev Nên Biết",
+    "link": "https://www.youtube.com/watch?v=vrC9DZFCKr4",
+    "view": 71496,
+    "giay": 398,
+    "kenh": "LetDiv - Học Lập Trình Đảm Bảo"
+   },
+   {
+    "tieu_de": "Giải thích MCP siêu đơn giản và hướng dẫn kết nối MCP Server",
+    "link": "https://www.youtube.com/watch?v=ToOEOEcmtPM",
+    "view": 62865,
+    "giay": 1555,
+    "kenh": "Việt Nguyễn AI"
+   },
+   {
+    "tieu_de": "What is MCP? Creating a workflow from Figma to Github with AI Agent.",
+    "link": "https://www.youtube.com/watch?v=YHoPu0ua0nY",
+    "view": 36185,
+    "giay": 965,
+    "kenh": "Holetex"
+   },
+   {
+    "tieu_de": "Cách MCP khiến AI Agent thông minh & tiện lợi hơn | MCP là gì? Ứng dụng MCP trong n8n",
+    "link": "https://www.youtube.com/watch?v=XKae3FgKZnM",
+    "view": 26940,
+    "giay": 1082,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "Sử dụng claude điều khiển mcp cho autocad",
+    "link": "https://www.youtube.com/watch?v=O2NvCN7y5T4",
+    "view": 15986,
+    "giay": 384,
+    "kenh": "BIM Revit - Huỳnh Hiếu Liêm"
+   },
+   {
+    "tieu_de": "Figma MCP + Claude: Hướng dẫn kết nối - Nhận định sau khi xài thử",
+    "link": "https://www.youtube.com/watch?v=vFMhLTMS-sQ",
+    "view": 10914,
+    "giay": 1064,
+    "kenh": "Học Thiết Kế Siêu Dễ - Lộc Nguyễn"
+   }
+  ],
+  "tong_view_top5": 1052930
+ },
+ "103": {
+  "de": "Trợ lý AI chạy 24/7 trên máy nhà",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Trợ lý AI chạy 24/7 trên máy nhà",
+   "trợ lý ai chạy 24/7"
+  ],
+  "top": [
+   {
+    "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho...",
+    "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
+    "view": 77275,
+    "giay": 1123,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+    "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+    "view": 69771,
+    "giay": 2037,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "Tìm hiểu và cài đặt OpenClaw - trợ lý ảo 24/7 thông minh đa chức năng  - Mì Ai",
+    "link": "https://www.youtube.com/watch?v=MMaYlOu35_w",
+    "view": 60851,
+    "giay": 3387,
+    "kenh": "Mì AI"
+   },
+   {
+    "tieu_de": "Are \"Local AI\" and NPUs Just Hype? What Can They Actually Do Now?",
+    "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+    "view": 60531,
+    "giay": 828,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "How to Install Hermes Agent: A 24/7 Personal AI Assistant on VPS",
+    "link": "https://www.youtube.com/watch?v=LfajepQtTrc",
+    "view": 54670,
+    "giay": 856,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Hermes Agent: dựng nhân viên AI chạy 24/7, tự nhắn tin cho bạn qua Telegram (từ A đến Z)",
+    "link": "https://www.youtube.com/watch?v=O8_HOpikO6M",
+    "view": 40213,
+    "giay": 1535,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "Local AI (chạy trên máy tính) vs AI on Cloud, cái nào TỐT HƠN?",
+    "link": "https://www.youtube.com/watch?v=0MUvcLZOQ8g",
+    "view": 28592,
+    "giay": 1202,
+    "kenh": "Tài Xài Tech"
+   },
+   {
+    "tieu_de": "Thử Thách Ép Mini PC \"YẾU\" thành Trợ Lý AI 24/7: Kết quả bất ngờ!",
+    "link": "https://www.youtube.com/watch?v=u0qBaWfRcEM",
+    "view": 28443,
+    "giay": 807,
+    "kenh": "Đồ Chơi Điện"
+   }
+  ],
+  "tong_view_top5": 323098
+ },
+ "104": {
+  "de": "Quy trình tự động báo cáo doanh thu mỗi sáng",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Quy trình tự động báo cáo doanh thu mỗi sáng",
+   "quy trình tự động báo"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tự động cập nhật (Update) dữ liệu từ sheet này sang sheet khác",
+    "link": "https://www.youtube.com/watch?v=kOHee1ukhNA",
+    "view": 599172,
+    "giay": 1206,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539254,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Excel cho người đi làm | #11 Cách lập báo cáo tổng hợp theo tháng",
+    "link": "https://www.youtube.com/watch?v=EvqD4XMfMOo",
+    "view": 490402,
+    "giay": 845,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Cách Mình Nghiên Cứu, Phân Tích & Trình Bày Một Vấn Đề",
+    "link": "https://www.youtube.com/watch?v=00csE9y9jLE",
+    "view": 443109,
+    "giay": 1687,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   }
+  ],
+  "tong_view_top5": 2755844
+ },
+ "105": {
+  "de": "n8n cho người mới",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "n8n cho người mới",
+   "n8n người mới"
+  ],
+  "top": [
+   {
+    "tieu_de": "n8n Tutorial – Zero to Hero Course",
+    "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
+    "view": 1365562,
+    "giay": 12908,
+    "kenh": "freeCodeCamp.org"
+   },
+   {
+    "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content & đăng bài trong lúc ngủ. Hướng dẫn n8n người mới",
+    "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
+    "view": 234438,
+    "giay": 6099,
+    "kenh": "AI Native Lab"
+   },
+   {
+    "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu",
+    "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
+    "view": 224234,
+    "giay": 1432,
+    "kenh": "Học Viện Marketing Online"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+    "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+    "view": 171790,
+    "giay": 2106,
+    "kenh": "Under30"
+   },
+   {
+    "tieu_de": "N8n A-Z tutorial for beginners, No-code 2025 full guide",
+    "link": "https://www.youtube.com/watch?v=DT0rZ3kFDfc",
+    "view": 152169,
+    "giay": 8045,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+    "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+    "view": 69771,
+    "giay": 2037,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "Cách Cài Đặt n8n Bằng Docker Desktop Trong 5 Phút (Miễn Phí)",
+    "link": "https://www.youtube.com/watch?v=fGLn59az8Us",
+    "view": 32010,
+    "giay": 306,
+    "kenh": "Bitsness AI Automation"
+   }
+  ],
+  "tong_view_top5": 2210251
+ },
+ "106": {
+  "de": "Giao việc cho AI qua Telegram",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Giao việc cho AI qua Telegram",
+   "giao việc ai qua telegram"
+  ],
+  "top": [
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "CLAUDE SKILLS: Hướng Dẫn Tạo AI Agent Tự Viết 200 Bài & Đăng Lên Facebook, Instagram mỗi tháng",
+    "link": "https://www.youtube.com/watch?v=-_uG2s_pJMQ",
+    "view": 81921,
+    "giay": 2010,
+    "kenh": "Weekend Build"
+   },
+   {
+    "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+    "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+    "view": 69771,
+    "giay": 2037,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "How to Install Hermes Agent: A 24/7 Personal AI Assistant on VPS",
+    "link": "https://www.youtube.com/watch?v=LfajepQtTrc",
+    "view": 54670,
+    "giay": 856,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Tạo trợ lý AI trên TELEGRAM với n8n & AI agent: sai AI làm tất cả mọi việc thay bạn (cho non-tech)",
+    "link": "https://www.youtube.com/watch?v=_GRPKRF5OP8",
+    "view": 52534,
+    "giay": 3705,
+    "kenh": "AI Native Lab"
+   },
+   {
+    "tieu_de": "Hermes Agent: dựng nhân viên AI chạy 24/7, tự nhắn tin cho bạn qua Telegram (từ A đến Z)",
+    "link": "https://www.youtube.com/watch?v=O8_HOpikO6M",
+    "view": 40213,
+    "giay": 1535,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   }
+  ],
+  "tong_view_top5": 1547687
+ },
+ "107": {
+  "de": "AI tự đọc email và tạo việc",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "AI tự đọc email và tạo việc",
+   "ai tự đọc email tạo"
+  ],
+  "top": [
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút",
+    "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+    "view": 466028,
+    "giay": 1262,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Làm Chủ Claude AI Từ A-Z Toàn Tập Cho Người Mới 2026 (Thực Hành Cùng Mình)",
+    "link": "https://www.youtube.com/watch?v=kn_6-0cwLiI",
+    "view": 267021,
+    "giay": 5081,
+    "kenh": "Thành Công - AI thực chiến"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "Làm Chủ Claude AI Dành Cho Người Mới (Mini-Course)",
+    "link": "https://www.youtube.com/watch?v=Muyb8QK-kjI",
+    "view": 148976,
+    "giay": 6591,
+    "kenh": "Thái Vân Linh Skills Bridge and Skills Bridge Vietnam"
+   }
+  ],
+  "tong_view_top5": 2421562
+ },
+ "108": {
+  "de": "AI điều khiển trình duyệt để làm việc lặp lại",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "AI điều khiển trình duyệt để làm việc lặp lại",
+   "ai điều khiển trình duyệt"
+  ],
+  "top": [
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút",
+    "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+    "view": 466028,
+    "giay": 1262,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "How I Use AI (2026): When to use Gemini vs. Claude, how to use MCP, making slides, and motion gra...",
+    "link": "https://www.youtube.com/watch?v=_QR-aFLa_mI",
+    "view": 131543,
+    "giay": 1811,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+    "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+    "view": 131065,
+    "giay": 1018,
+    "kenh": "Maz The Analyst"
+   },
+   {
+    "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho...",
+    "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
+    "view": 77275,
+    "giay": 1123,
+    "kenh": "Duy Luân Dễ Thương"
+   }
+  ],
+  "tong_view_top5": 2352564
+ },
+ "109": {
+  "de": "Lịch chạy tự động: nhắc, báo cáo, kiểm tra",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Lịch chạy tự động: nhắc, báo cáo, kiểm tra",
+   "lịch chạy tự động nhắc"
+  ],
+  "top": [
+   {
+    "tieu_de": "Đang Ngủ Thì Bị Con Khỉ Phá Đám, Cô Gái Dùng Khinh Công Đuổi Theo Nó Thì Phát Hiện 1 Bí Mật Bên Dưới",
+    "link": "https://www.youtube.com/watch?v=7bKKzYsIOys",
+    "view": 4243487,
+    "giay": 11086,
+    "kenh": "MỌT PHIM HAY"
+   },
+   {
+    "tieu_de": "Nhặt được cô gái lạ về nuôi, người đàn ông bỗng \"trúng vé số\" trở thành triệu phú chỉ sau một đêm?",
+    "link": "https://www.youtube.com/watch?v=GBCqgpqgy4I",
+    "view": 2858822,
+    "giay": 5439,
+    "kenh": "CCAP Say Hi"
+   },
+   {
+    "tieu_de": "Tổng Hợp Những Bản Nhạc Việt Tạo Động Lực Học Tập, làm việc cho Bạn  ♪♪ | dưới ánh hào quang....",
+    "link": "https://www.youtube.com/watch?v=eJ4okwo7IhY",
+    "view": 851675,
+    "giay": 1139,
+    "kenh": "TTstudio.entertainment"
+   },
+   {
+    "tieu_de": "Nữ đặc công xuyên thành cô gái bị hôn phu hại, dùng không gian đấu trí chồng đểu chị gái ác.",
+    "link": "https://www.youtube.com/watch?v=L1hZQi0oTeM",
+    "view": 782455,
+    "giay": 11761,
+    "kenh": "Nhà hát Hoa rơi"
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Ăn Bám Bạn Gái Làm 3 Việc Nuôi Mình, Chàng Trai Trọng Sinh Đổi Đời Nhờ AI Bù Đắp Thiên Kim Hào Môn",
+    "link": "https://www.youtube.com/watch?v=YLKbvpb7SEs",
+    "view": 469044,
+    "giay": 28684,
+    "kenh": "Tiểu Tâm Review"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   }
+  ],
+  "tong_view_top5": 9456654
+ },
+ "110": {
+  "de": "Một agent cho mỗi việc hay một agent làm hết",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Một agent cho mỗi việc hay một agent làm hết",
+   "agent mỗi việc agent làm"
+  ],
+  "top": [
+   {
+    "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "view": 587928,
+    "giay": 7861,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539254,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+    "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+    "view": 247726,
+    "giay": 7178,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "Học được gì từ 55 phút chia sẻ cách Lauren Tan (kỹ sư tại SpaceX) xây dựng đội AI Agents? | Under30",
+    "link": "https://www.youtube.com/watch?v=awXIOPfptsA",
+    "view": 148336,
+    "giay": 1860,
+    "kenh": "Under30"
+   }
+  ],
+  "tong_view_top5": 2630883
+ },
+ "111": {
+  "de": "AI làm việc ban đêm, sáng ra báo kết quả",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "AI làm việc ban đêm, sáng ra báo kết quả",
+   "ai làm việc ban đêm"
+  ],
+  "top": [
+   {
+    "tieu_de": "Luyện nghe tiếng Anh thụ động-IELTS|I'm Mary",
+    "link": "https://www.youtube.com/watch?v=NBS7OlWbgS4",
+    "view": 5688387,
+    "giay": 2418,
+    "kenh": "I'm Mary"
+   },
+   {
+    "tieu_de": "Sống Khôn Nghe 50 Câu Chuyện Mỗi Tối Trước Khi Đi Ngủ, Thay Đổi Cả Đời Bạn | Tu Thân",
+    "link": "https://www.youtube.com/watch?v=rLMXAA88pDA",
+    "view": 4285455,
+    "giay": 3850,
+    "kenh": "Tu Thân"
+   },
+   {
+    "tieu_de": "[Review Phim] Ở Tù 10 Năm Với IQ 300 | Review Phim Hàn Hay",
+    "link": "https://www.youtube.com/watch?v=2lqmsSm9qWo",
+    "view": 2934614,
+    "giay": 4487,
+    "kenh": "Nóc Nhà Review"
+   },
+   {
+    "tieu_de": "Nhặt được cô gái lạ về nuôi, người đàn ông bỗng \"trúng vé số\" trở thành triệu phú chỉ sau một đêm?",
+    "link": "https://www.youtube.com/watch?v=GBCqgpqgy4I",
+    "view": 2858822,
+    "giay": 5439,
+    "kenh": "CCAP Say Hi"
+   },
+   {
+    "tieu_de": "Baroque Music Helps You Concentrate on Studying and Working - Gentle Relaxing Instrumental Music",
+    "link": "https://www.youtube.com/watch?v=HaIjR05n1Vc",
+    "view": 2693171,
+    "giay": 3650,
+    "kenh": "Phuongg"
+   },
+   {
+    "tieu_de": "Mình Làm Thử Việc Ca Đêm Tại CỬA HÀNG kInH dỊ Shawarma Kiosk (CHỈ PHỤC VỤ CON NGƯỜI?)",
+    "link": "https://www.youtube.com/watch?v=zvR6qkWXKgs",
+    "view": 2317038,
+    "giay": 1758,
+    "kenh": "Mèo Simmy"
+   },
+   {
+    "tieu_de": "Bắt Quả Tang Chồng Cặp Kè Thư Ký, Vợ Cả Bắt Đầu Màn Trả Thù Cực Gắt",
+    "link": "https://www.youtube.com/watch?v=0GjsFYYwHeM",
+    "view": 2294904,
+    "giay": 7456,
+    "kenh": "Pure Little Flower"
+   },
+   {
+    "tieu_de": "Returning From a Business Trip to Find My Pregnant Wife Has Been Shaved Bald, the CEO Activates H...",
+    "link": "https://www.youtube.com/watch?v=N4SEWnMFSK4",
+    "view": 2084540,
+    "giay": 4615,
+    "kenh": "Tiểu Tâm Review and 2 more"
+   }
+  ],
+  "tong_view_top5": 18460449
+ },
+ "112": {
+  "de": "Cổng kiểm: chặn AI làm sai trước khi ra ngoài",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Cổng kiểm: chặn AI làm sai trước khi ra ngoài",
+   "cổng kiểm chặn ai làm"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tưởng Cô Gái Yếu Đuối Đi Ăn Mì Đám Giang Hồ Tới Kiếm Chuyện Không Ngờ Lại Là Gái Nhà Võ | BigTV",
+    "link": "https://www.youtube.com/watch?v=4WZW3tJyiX0",
+    "view": 8029040,
+    "giay": 2749,
+    "kenh": "BigTV"
+   },
+   {
+    "tieu_de": "Đang Ngủ Thì Bị Con Khỉ Phá Đám, Cô Gái Dùng Khinh Công Đuổi Theo Nó Thì Phát Hiện 1 Bí Mật Bên Dưới",
+    "link": "https://www.youtube.com/watch?v=7bKKzYsIOys",
+    "view": 4243487,
+    "giay": 11086,
+    "kenh": "MỌT PHIM HAY"
+   },
+   {
+    "tieu_de": "Cô Gái Đi Tù Thay Ông Ngoại Độc Ác Vì Con, 6 Năm Sau Ra Tù Điên Cuồng Tìm Kiếm Chồng Và 2 Con Nhỏ",
+    "link": "https://www.youtube.com/watch?v=q1dut7DaqZM",
+    "view": 4231817,
+    "giay": 6027,
+    "kenh": "OneTV"
+   },
+   {
+    "tieu_de": "Ngày đầu đi làm, cô gái nhà quê bị bắt nạt, nào ngờ cô chính là vợ của tổng tài! tiêu đời rồi!",
+    "link": "https://www.youtube.com/watch?v=aV3EpHN3mfg",
+    "view": 3075974,
+    "giay": 9953,
+    "kenh": "Wow Phim"
+   },
+   {
+    "tieu_de": "Nhặt được cô gái lạ về nuôi, người đàn ông bỗng \"trúng vé số\" trở thành triệu phú chỉ sau một đêm?",
+    "link": "https://www.youtube.com/watch?v=GBCqgpqgy4I",
+    "view": 2858822,
+    "giay": 5439,
+    "kenh": "CCAP Say Hi"
+   },
+   {
+    "tieu_de": "Vợ bỏ anh bán thịt nướng theo đại gia, hôm sau sững sờ khi biết anh là người thừa kế tập đoàn tỷ đô",
+    "link": "https://www.youtube.com/watch?v=3h9g6so2IE0",
+    "view": 2557551,
+    "giay": 5810,
+    "kenh": "CCAP TV and Only PHIM"
+   },
+   {
+    "tieu_de": "Đến đăng ký kết hôn, cô bị vị hôn phu cho leo cây; một người khác chặn lại hỏi: “Cưới tôi không?”💕💕",
+    "link": "https://www.youtube.com/watch?v=muKdMxdmNh4",
+    "view": 2521485,
+    "giay": 7102,
+    "kenh": "Studio Ngọt Ngào"
+   },
+   {
+    "tieu_de": "Mẹ đơn thân dẫn con cứu bà lão, ai ngờ là bà nội hào môn, CEO sốc: “Đó là con trai tôi?!”#phimhay",
+    "link": "https://www.youtube.com/watch?v=lUr4FXcrnAU",
+    "view": 2092234,
+    "giay": 6593,
+    "kenh": "Cổng Trời Phim Ngắn"
+   }
+  ],
+  "tong_view_top5": 22439140
+ },
+ "113": {
+  "de": "Bộ nhớ cho AI: để AI nhớ luật của bạn",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Bộ nhớ cho AI: để AI nhớ luật của bạn",
+   "bộ nhớ ai ai nhớ"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tràn Bộ Nhớ - Dương Domic | Lyrics Video",
+    "link": "https://www.youtube.com/watch?v=qRuSS93OEfw",
+    "view": 48782623,
+    "giay": 209,
+    "kenh": "Dương Domic"
+   },
+   {
+    "tieu_de": "KHI CÔ ĐƠN EM NHỚ AI (LOFI MUSIC) - VICKY NHUNG x LONG REX | CHILL WITH VICKY NHUNG (SEASON 2)",
+    "link": "https://www.youtube.com/watch?v=hGi0-P81vEc",
+    "view": 14004032,
+    "giay": 258,
+    "kenh": "Vicky Nhung"
+   },
+   {
+    "tieu_de": "Khi Cô Đơn Em Nhớ Ai / Lưu Tuấn Phong (Acoustic Cover)",
+    "link": "https://www.youtube.com/watch?v=MdmvtbAD4n0",
+    "view": 9637245,
+    "giay": 295,
+    "kenh": "NGƯỜI KỂ TÌNH CA"
+   },
+   {
+    "tieu_de": "NHỚ MÃI CHUYẾN ĐI NÀY - Bùi Công Nam, Wren Evans, Tiến Luật, Diệu Nhi, Cầm | Ca khúc chủ đề MVNCD",
+    "link": "https://www.youtube.com/watch?v=xcn2UYtofpo",
+    "view": 8161267,
+    "giay": 245,
+    "kenh": "FOREST STUDIO"
+   },
+   {
+    "tieu_de": "Dương Domic - Tràn Bộ Nhớ | EP 'Dữ Liệu Quý'",
+    "link": "https://www.youtube.com/watch?v=x14bn23DMVE",
+    "view": 4296297,
+    "giay": 173,
+    "kenh": "Dương Domic"
+   },
+   {
+    "tieu_de": "Phương Phương Thảo - NỖI NHỚ CHƠI VƠI | ST: Lê Cương | Official Music Video",
+    "link": "https://www.youtube.com/watch?v=VILyb2SfQ54",
+    "view": 1778238,
+    "giay": 257,
+    "kenh": "Phương Phương Thảo Official"
+   },
+   {
+    "tieu_de": "Cách người Nhật ghi nhớ MỌI THỨ mà không cần “Cày” Hàng Giờ! (Học ít, Nhớ lâu)",
+    "link": "https://www.youtube.com/watch?v=w-yAUq2pdtY",
+    "view": 1594427,
+    "giay": 603,
+    "kenh": "Đồn Như Lời"
+   },
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   }
+  ],
+  "tong_view_top5": 84881464
+ },
+ "114": {
+  "de": "Skill cho AI: dạy một lần, dùng mãi",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Skill cho AI: dạy một lần, dùng mãi",
+   "skill ai dạy lần dùng"
+  ],
+  "top": [
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút",
+    "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+    "view": 466028,
+    "giay": 1262,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Làm Chủ Claude AI Từ A-Z Toàn Tập Cho Người Mới 2026 (Thực Hành Cùng Mình)",
+    "link": "https://www.youtube.com/watch?v=kn_6-0cwLiI",
+    "view": 267021,
+    "giay": 5081,
+    "kenh": "Thành Công - AI thực chiến"
+   },
+   {
+    "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+    "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+    "view": 247726,
+    "giay": 7178,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Hướng dẫn sử dụng Claude Code từ A đến Z dành cho người mới",
+    "link": "https://www.youtube.com/watch?v=09OGSRptb0M",
+    "view": 162169,
+    "giay": 8908,
+    "kenh": "Việt Nguyễn AI"
+   },
+   {
+    "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+    "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+    "view": 142341,
+    "giay": 1197,
+    "kenh": "Phan Đông Giang - Học AI"
+   }
+  ],
+  "tong_view_top5": 1890778
+ },
+ "115": {
+  "de": "Khi agent bị kẹt, đọc nhật ký thế nào",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Khi agent bị kẹt, đọc nhật ký thế nào",
+   "agent kẹt đọc nhật ký"
+  ],
+  "top": [
+   {
+    "tieu_de": "[Review Phim] Đặc Vụ Kim Tái Khởi Động - Full - Đặc Vụ Tử Thần Tái Xuất Để Giải Cứu Con Gái 2026",
+    "link": "https://www.youtube.com/watch?v=CkHd5veb6W0",
+    "view": 2832402,
+    "giay": 5605,
+    "kenh": "Cafiha Review"
+   },
+   {
+    "tieu_de": "[Review Phim] Đặc Vụ Chuyên Phá Án Những Tội Phạm IQ 300 | Mèo Review Phim",
+    "link": "https://www.youtube.com/watch?v=CbRvd8KC_dc",
+    "view": 2354801,
+    "giay": 3574,
+    "kenh": "Mèo Review Phim"
+   },
+   {
+    "tieu_de": "Hitman 47 Full Movie - Full Version | Barcode Killer Movie Review - Full",
+    "link": "https://www.youtube.com/watch?v=4IXCZwTupek",
+    "view": 721896,
+    "giay": 2690,
+    "kenh": "Queen Review Phim"
+   },
+   {
+    "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "view": 587939,
+    "giay": 7861,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539259,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "BEDY TRỞ THÀNH MẬT VỤ BÍ MẬT CÙNG Y TÁ MEO TRUY TÌM SỰ THẬT PHẦN 6 | ANIMEL ANIMAL HOSPITAL ROBLOX",
+    "link": "https://www.youtube.com/watch?v=DA-1WyO69eA",
+    "view": 409921,
+    "giay": 2013,
+    "kenh": "BEDY BÁO "
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   }
+  ],
+  "tong_view_top5": 7048645
+ },
+ "116": {
+  "de": "Tự động hóa Zalo bằng AI",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Tự động hóa Zalo bằng AI",
+   "tự động hóa zalo bằng"
+  ],
+  "top": [
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+    "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+    "view": 171790,
+    "giay": 2106,
+    "kenh": "Under30"
+   },
+   {
+    "tieu_de": "Bí Mật Tự Động Hóa Mọi Thứ với AI & Make.com - Hướng Dẫn Sử Dụng MAKE chi tiết, dễ hiểu cho Beginner",
+    "link": "https://www.youtube.com/watch?v=enxD6-tZ2lg",
+    "view": 83635,
+    "giay": 2358,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "✅ N8N - Personal Zalo Chatbot virtual assistant automatically responds according to the script",
+    "link": "https://www.youtube.com/watch?v=d9_iwF4hg2o",
+    "view": 26985,
+    "giay": 1662,
+    "kenh": "Hong Vu"
+   },
+   {
+    "tieu_de": "✅ N8N - How to create a free Zalo Bot and connect with n8n",
+    "link": "https://www.youtube.com/watch?v=uA9BIGT8hvw",
+    "view": 25852,
+    "giay": 875,
+    "kenh": "Hong Vu"
+   },
+   {
+    "tieu_de": "Dùng Claude Tự Động Hóa 80% Việc Không Cần Code",
+    "link": "https://www.youtube.com/watch?v=swBCFERsiiM",
+    "view": 22358,
+    "giay": 3483,
+    "kenh": "Benpiaz and Benpiaz AI"
+   },
+   {
+    "tieu_de": "Cách kết nối Zalo cá nhân với n8n để chăm sóc khách hàng tự động | Nguyễn Anh Tuấn",
+    "link": "https://www.youtube.com/watch?v=PwtqmKAy2XE",
+    "view": 10329,
+    "giay": 478,
+    "kenh": "Nguyễn Anh Tuấn"
+   }
+  ],
+  "tong_view_top5": 958190
+ },
+ "117": {
+  "de": "AI tự soát web mỗi tuần",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "AI tự soát web mỗi tuần",
+   "ai tự soát web mỗi"
+  ],
+  "top": [
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "The Psychology of Money by Morgan Housel | Want Freedom? Start Managing Your Personal Finances",
+    "link": "https://www.youtube.com/watch?v=Te8jKVLoD9M",
+    "view": 826836,
+    "giay": 5183,
+    "kenh": "Mỗi Ngày Một Quyển"
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "The Ultimate Way to Stop Overthinking | Who Moved My Cheese Book",
+    "link": "https://www.youtube.com/watch?v=Tw8B7YwoJ08",
+    "view": 702499,
+    "giay": 1072,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "How You Spend Your Time Determines Your Life | Happier Hour Book | Better Version",
+    "link": "https://www.youtube.com/watch?v=p8H_zeHwXjw",
+    "view": 636438,
+    "giay": 1648,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539259,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   }
+  ],
+  "tong_view_top5": 3865194
+ },
+ "118": {
+  "de": "Đội 5 agent làm marketing",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Đội 5 agent làm marketing",
+   "đội 5 agent làm marketing"
+  ],
+  "top": [
+   {
+    "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "view": 587939,
+    "giay": 7861,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "Claude Code: Build Your Full AI Marketing Team (Agents + Claude Skills)",
+    "link": "https://www.youtube.com/watch?v=yLXLHnD4fco",
+    "view": 392733,
+    "giay": 1055,
+    "kenh": "Grace Leung"
+   },
+   {
+    "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+    "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+    "view": 247726,
+    "giay": 7178,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+    "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+    "view": 131077,
+    "giay": 1018,
+    "kenh": "Maz The Analyst"
+   },
+   {
+    "tieu_de": "10 Năm Kinh Nghiệm Marketing trong 25 Phút",
+    "link": "https://www.youtube.com/watch?v=Fu90vFBe2l4",
+    "view": 117745,
+    "giay": 1505,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Giải Thích AI Agent Là Gì Như Thể Bạn Mới 5 Tuổi (Cơ Hội Mới 2025)",
+    "link": "https://www.youtube.com/watch?v=fOHD4dmUqWQ",
+    "view": 81948,
+    "giay": 782,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+    "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+    "view": 69771,
+    "giay": 2037,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+    "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+    "view": 54539,
+    "giay": 3609,
+    "kenh": "Trần Quốc Huy - Wecommit"
+   }
+  ],
+  "tong_view_top5": 1477220
+ },
+ "119": {
+  "de": "Chi phí chạy agent mỗi tháng",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Chi phí chạy agent mỗi tháng",
+   "chi phí chạy agent mỗi"
+  ],
+  "top": [
+   {
+    "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "view": 587939,
+    "giay": 7861,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539259,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu",
+    "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
+    "view": 224234,
+    "giay": 1432,
+    "kenh": "Học Viện Marketing Online"
+   },
+   {
+    "tieu_de": "What is an AI Agent? How to use it? When to use Cloud vs. Local AI? ft. ProArt P16 RTX Spark",
+    "link": "https://www.youtube.com/watch?v=_0UhEy79EvI",
+    "view": 221953,
+    "giay": 1216,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "N8n A-Z tutorial for beginners, No-code 2025 full guide",
+    "link": "https://www.youtube.com/watch?v=DT0rZ3kFDfc",
+    "view": 152181,
+    "giay": 8045,
+    "kenh": "Vincent Do | AI & SEO"
+   }
+  ],
+  "tong_view_top5": 2027212
+ },
+ "120": {
+  "de": "Hệ thống Javis: trợ lý AI đổi được bộ não",
+  "nhom": "Agent và quy trình tự động",
+  "truy_van": [
+   "Hệ thống Javis: trợ lý AI đổi được bộ não",
+   "hệ thống javis trợ lý"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tất tần tần về 85+ bộ giáp của Iron Man | Phim Cực Hay",
+    "link": "https://www.youtube.com/watch?v=OVNbQK-IqLU",
+    "view": 774420,
+    "giay": 684,
+    "kenh": "Phim Chan"
+   },
+   {
+    "tieu_de": "Build JARVIS 3.0 AI Assistant | Voice, Memory & PC Control (Full Tutorial 2026)",
+    "link": "https://www.youtube.com/watch?v=qw16ascMH4Y",
+    "view": 367286,
+    "giay": 326,
+    "kenh": "J.A.R.V.I.S"
+   },
+   {
+    "tieu_de": "Cách dùng Claude để tạo video minh họa, AI giờ xịn ghê",
+    "link": "https://www.youtube.com/watch?v=UDE5eIT2CQk",
+    "view": 290589,
+    "giay": 961,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Instructions on how to make your own ChatGPT, taking knowledge from the file you upload",
+    "link": "https://www.youtube.com/watch?v=g_M8rsrmUeM",
+    "view": 272863,
+    "giay": 778,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+    "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+    "view": 247726,
+    "giay": 7178,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Con 8 meses, me deja para llevar a su asistente a alimentar al gato. ¡Pruebas y divorcio!",
+    "link": "https://www.youtube.com/watch?v=84pIPBNqeqI",
+    "view": 174727,
+    "giay": 8593,
+    "kenh": "DulzuraSHORT"
+   },
+   {
+    "tieu_de": "Lập Trình Trợ Lý Ảo AI thông minh (siêu dễ) bằng Python với 40 dòng code",
+    "link": "https://www.youtube.com/watch?v=URllgQrzvbM",
+    "view": 166290,
+    "giay": 770,
+    "kenh": "Phạm Huy Hoàng"
+   },
+   {
+    "tieu_de": "Tạo Video Tự Động Bằng AI | Dùng CapCut AI Tạo Video Siêu Đỉnh Từ A đến Z",
+    "link": "https://www.youtube.com/watch?v=sShckzQyrl8",
+    "view": 88837,
+    "giay": 602,
+    "kenh": "Anh Tú Blog"
+   }
+  ],
+  "tong_view_top5": 1952884
+ },
+ "121": {
+  "de": "Prompt tốt bắt đầu từ việc bạn biết mình muốn gì",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Prompt tốt bắt đầu từ việc bạn biết mình muốn gì",
+   "prompt tốt bắt đầu việc"
+  ],
+  "top": [
+   {
+    "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc",
+    "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+    "view": 630148,
+    "giay": 125,
+    "kenh": "Hoàng Mạnh Cường - Marketing Thực Chiến"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Explaining CLAUDE SKILLS - A Step-by-Step Guide for Beginners | Making Friends with AI EP 68",
+    "link": "https://www.youtube.com/watch?v=reUL6JUe3N4",
+    "view": 138525,
+    "giay": 1397,
+    "kenh": "Thái Vân Linh Skills Bridge and Skills Bridge Vietnam"
+   },
+   {
+    "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+    "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+    "view": 131132,
+    "giay": 929,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+    "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+    "view": 131077,
+    "giay": 1018,
+    "kenh": "Maz The Analyst"
+   }
+  ],
+  "tong_view_top5": 2339484
+ },
+ "122": {
+  "de": "Đưa ví dụ cho AI thay vì giải thích dài",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Đưa ví dụ cho AI thay vì giải thích dài",
+   "đưa ví dụ ai thay"
+  ],
+  "top": [
+   {
+    "tieu_de": "Ví Dầu Đưa Dâu (Cover) - Duy Khiêm x Diệu Kiên | Changmie x Tiến Tới",
+    "link": "https://www.youtube.com/watch?v=6RYSHnj2CDc",
+    "view": 22596580,
+    "giay": 162,
+    "kenh": "Fin'D"
+   },
+   {
+    "tieu_de": "VÍ DẦU ĐƯA DÂU || DUY KHIÊM X DIỆU KIÊN || OFFICIAL LYRICS VIDEO",
+    "link": "https://www.youtube.com/watch?v=zdfyQ2C2Y-8",
+    "view": 8922436,
+    "giay": 213,
+    "kenh": "Duy Khiêm"
+   },
+   {
+    "tieu_de": "What is a life worth living? | The Book of Human Values",
+    "link": "https://www.youtube.com/watch?v=9c-yi4vCqZg",
+    "view": 1760169,
+    "giay": 1624,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "Ancient Sages Taught 9 Top-Tier Communication Skills That Everyone Loved - Philosophy of Life",
+    "link": "https://www.youtube.com/watch?v=kEf9qPmGvxw",
+    "view": 1144899,
+    "giay": 3208,
+    "kenh": "Trí Tuệ Cổ Nhân"
+   },
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Cho những ai đang cảm thấy tụt lại phía sau",
+    "link": "https://www.youtube.com/watch?v=Ff5eUkpHQOg",
+    "view": 865761,
+    "giay": 902,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "A.I đang làm đảo lộn Việt Nam thế nào?",
+    "link": "https://www.youtube.com/watch?v=EhV30uWvwCc",
+    "view": 595338,
+    "giay": 556,
+    "kenh": "KIẾN THỨC THÚ VỊ Official"
+   }
+  ],
+  "tong_view_top5": 35403290
+ },
+ "123": {
+  "de": "Bắt AI tự kiểm tra lại câu trả lời",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Bắt AI tự kiểm tra lại câu trả lời",
+   "bắt ai tự kiểm tra"
+  ],
+  "top": [
+   {
+    "tieu_de": "Thử Thách Trả Lời 15 Câu Hỏi Tư Duy Giúp Trẻ Tăng IQ| Nguyễn Thị Lan Anh",
+    "link": "https://www.youtube.com/watch?v=gaxUAIG9Iy8",
+    "view": 1094202,
+    "giay": 665,
+    "kenh": "Nguyễn Thị Lan Anh Official"
+   },
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Đi nhận xe mới: 7 bước ko nên bỏ qua để ko cãi nhau trước khi ra khỏi showroom | TIPCAR TV",
+    "link": "https://www.youtube.com/watch?v=Rm3oqK4ENN8",
+    "view": 856314,
+    "giay": 472,
+    "kenh": "Tipcar TV"
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "view": 587939,
+    "giay": 7861,
+    "kenh": "Thanh Trần - 5 Phút AI"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút",
+    "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+    "view": 466028,
+    "giay": 1262,
+    "kenh": "Huy Dao"
+   }
+  ],
+  "tong_view_top5": 4237876
+ },
+ "124": {
+  "de": "Chia việc lớn thành bước nhỏ cho AI",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Chia việc lớn thành bước nhỏ cho AI",
+   "chia việc lớn thành bước"
+  ],
+  "top": [
+   {
+    "tieu_de": "NGUYENN | ĐI QUA CƠN GIÔNG CỦA CHÍNH MÌNH | OFFICIAL MV",
+    "link": "https://www.youtube.com/watch?v=kjNyRO1XBUU",
+    "view": 7103149,
+    "giay": 208,
+    "kenh": "Nguyên Trần Official"
+   },
+   {
+    "tieu_de": "AN VŨ | (Full) Khi Ta Lớn | Đặt bàn tay lên trán nghĩ bao điều...",
+    "link": "https://www.youtube.com/watch?v=CtJGLqzviq8",
+    "view": 4388543,
+    "giay": 191,
+    "kenh": "AN VŨ"
+   },
+   {
+    "tieu_de": "TẤT TẦN TẬT về ĐẦU TƯ CƠ BẢN trong hơn 200 phút | Gerard Do | Tiền tài",
+    "link": "https://www.youtube.com/watch?v=SL3t_Fxerds",
+    "view": 4126357,
+    "giay": 11945,
+    "kenh": "Sâu Kén"
+   },
+   {
+    "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113",
+    "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+    "view": 3277256,
+    "giay": 6016,
+    "kenh": "Vietcetera"
+   },
+   {
+    "tieu_de": "Cách để đối diện với tiêu cực và vượt qua nó cùng Khánh Vy | ĐCNNTK #10",
+    "link": "https://www.youtube.com/watch?v=bdK95yNhIP0",
+    "view": 1300576,
+    "giay": 2131,
+    "kenh": "Tun Cảm Ơn"
+   },
+   {
+    "tieu_de": "If you are ambitious but lazy, watch this video [ENGSUB]",
+    "link": "https://www.youtube.com/watch?v=7PbCGCHqV2Q",
+    "view": 1082703,
+    "giay": 614,
+    "kenh": "The Quinnverse"
+   },
+   {
+    "tieu_de": "FULL Sách Nói: Tư Duy Ngược – Bí Quyết Phát Triển Tư Duy Đột Phá [Phiên Bản Mới]",
+    "link": "https://www.youtube.com/watch?v=lUv9io4Eu60",
+    "view": 1061112,
+    "giay": 11077,
+    "kenh": "Trạm Dừng Audio"
+   },
+   {
+    "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)",
+    "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+    "view": 923492,
+    "giay": 4436,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   }
+  ],
+  "tong_view_top5": 20195881
+ },
+ "125": {
+  "de": "Viết luật một lần cho AI tuân theo mãi",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Viết luật một lần cho AI tuân theo mãi",
+   "viết luật lần ai tuân"
+  ],
+  "top": [
+   {
+    "tieu_de": "THVL | Cười xuyên Việt 2016 - Tập 9: Cuộc trộm định mệnh - Lạc Hoàng Long, Tuấn Dũng",
+    "link": "https://www.youtube.com/watch?v=JS-b-CArRMU",
+    "view": 33325113,
+    "giay": 1562,
+    "kenh": "THVL Giải Trí"
+   },
+   {
+    "tieu_de": "KHÔNG THỂ YÊU AI ĐƯỢC NỮA| GIN TUẤN KIỆT ft. MR SIRO [OFFICIAL MV]",
+    "link": "https://www.youtube.com/watch?v=s6FcYqRqosM",
+    "view": 26439521,
+    "giay": 383,
+    "kenh": "Gin Tuấn Kiệt"
+   },
+   {
+    "tieu_de": "2 Ngày 1 Đêm Việt Nam - Tập 27: Kiều Minh Tuấn \"come out\", Trường Giang \"trốn chạy nhiệm vụ X”",
+    "link": "https://www.youtube.com/watch?v=b1xvZ7aQGxk",
+    "view": 20373045,
+    "giay": 6210,
+    "kenh": "2 NGÀY 1 ĐÊM VIETNAM"
+   },
+   {
+    "tieu_de": "KIẾP NGƯỜI - LÃ PHONG LÂM ft TUẤN HƯNG | OFFICIAL MUSIC VIDEO",
+    "link": "https://www.youtube.com/watch?v=ZdGBBsPCadM",
+    "view": 16477781,
+    "giay": 309,
+    "kenh": "Lã Phong Lâm"
+   },
+   {
+    "tieu_de": "NHÀ TÔI CÓ TREO MỘT LÁ CỜ - DTAP x HÀ ANH TUẤN | OFFICIAL MV",
+    "link": "https://www.youtube.com/watch?v=NJuNJ8Xs_00",
+    "view": 16190174,
+    "giay": 230,
+    "kenh": "DTAP"
+   },
+   {
+    "tieu_de": "2 Ngày 1 Đêm Mùa 3 |Tập 53: Tiến Luật thách thức HIEUTHUHAI, Dương Lâm - Tăng Duy Tân tỷ thí âm nhạc",
+    "link": "https://www.youtube.com/watch?v=rPB67WBvZPQ",
+    "view": 15320996,
+    "giay": 6683,
+    "kenh": "ĐÔNG TÂY PROMOTION OFFICIAL"
+   },
+   {
+    "tieu_de": "2 Ngày 1 Đêm Mùa 3 -Tập 54: Tiến Luật sang chấn với phòng chiếu 4D, Cris tính toán \"chèn ép\" đối thủ",
+    "link": "https://www.youtube.com/watch?v=t75i71uhtO4",
+    "view": 13708313,
+    "giay": 6746,
+    "kenh": "2 NGÀY 1 ĐÊM VIETNAM"
+   },
+   {
+    "tieu_de": "Công ty sắp phá sản, ai cũng bó tay, cô lao công nhấc tay giúp tổng tài kiếm 10 tỷ, được cầu hôn!",
+    "link": "https://www.youtube.com/watch?v=lS4LRpGUuq0",
+    "view": 9509809,
+    "giay": 10211,
+    "kenh": "Nhà hát Nhịp Tim"
+   }
+  ],
+  "tong_view_top5": 112805634
+ },
+ "126": {
+  "de": "AI nói sai mà tự tin: cách nhận ra",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "AI nói sai mà tự tin: cách nhận ra",
+   "ai nói sai mà tự"
+  ],
+  "top": [
+   {
+    "tieu_de": "Hà Anh Tuấn - Tháng Tư Là Lời Nói Dối Của Em (Official MV)",
+    "link": "https://www.youtube.com/watch?v=UCXao7aTDQM",
+    "view": 234120829,
+    "giay": 371,
+    "kenh": "Hà Anh Tuấn"
+   },
+   {
+    "tieu_de": "MỸ TÂM - ĐÚNG CŨNG THÀNH SAI | OFFICIAL MUSIC VIDEO",
+    "link": "https://www.youtube.com/watch?v=5_ozB0ImkYA",
+    "view": 113484675,
+    "giay": 298,
+    "kenh": "My Tam"
+   },
+   {
+    "tieu_de": "Độc Lạ Sài Gòn đi xác minh vụ chú khỉ biết nói ở Bình Dương xem thực hư ra sao",
+    "link": "https://www.youtube.com/watch?v=yz9GvVNCCYg",
+    "view": 6223668,
+    "giay": 2146,
+    "kenh": "Độc Lạ Sài Gòn"
+   },
+   {
+    "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 8: Phiên Bản Khi Yêu Của Tôi ",
+    "link": "https://www.youtube.com/watch?v=BB5GTc3ljWE",
+    "view": 3937453,
+    "giay": 13234,
+    "kenh": "Vie Channel  and 5 more"
+   },
+   {
+    "tieu_de": "♪ LỜI NÓI DỐI CỦA CHA - Tùng Dương | ST: Đông Thiên Đức | Liveshow Người Đàn Ông Hát",
+    "link": "https://www.youtube.com/watch?v=fiN3UEYf65U",
+    "view": 3408537,
+    "giay": 344,
+    "kenh": "TUNG DUONG OFFICIAL"
+   },
+   {
+    "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113",
+    "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+    "view": 3277256,
+    "giay": 6016,
+    "kenh": "Vietcetera"
+   },
+   {
+    "tieu_de": "Nhận thức của bạn quyết định tất cả | Sách Mặt trăng và đồng sáu xu | Better Version",
+    "link": "https://www.youtube.com/watch?v=aO-iS4GSN8o",
+    "view": 2054131,
+    "giay": 1044,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "Không Dám Nói Chia Tay - HÀ NHI x KHẮC VIỆT | Live Performance - 'WOMEN' EP",
+    "link": "https://www.youtube.com/watch?v=yRxnnYIcX-0",
+    "view": 2012833,
+    "giay": 281,
+    "kenh": "Hà Nhi Official and 3 more"
+   }
+  ],
+  "tong_view_top5": 361175162
+ },
+ "127": {
+  "de": "Hỏi AI nghiên cứu thị trường cho đúng",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Hỏi AI nghiên cứu thị trường cho đúng",
+   "hỏi ai nghiên cứu thị"
+  ],
+  "top": [
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Mình Nghiên Cứu, Phân Tích & Trình Bày Một Vấn Đề",
+    "link": "https://www.youtube.com/watch?v=00csE9y9jLE",
+    "view": 443109,
+    "giay": 1687,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "3 BƯỚC LÀM BÀI NGHIÊN CỨU KHOA HỌC // Writing Research Papers",
+    "link": "https://www.youtube.com/watch?v=B4I1jscxfSg",
+    "view": 422281,
+    "giay": 1670,
+    "kenh": "The Present Writer"
+   },
+   {
+    "tieu_de": "MARXIST-LENINIST POLITICAL ECONOMY | Chapter 2. Part 9. The Law of Value | Dr. Tran Hoang Hai",
+    "link": "https://www.youtube.com/watch?v=MAC2pTq4PGQ",
+    "view": 211262,
+    "giay": 723,
+    "kenh": "Glory Education - TS.Trần Hoàng Hải"
+   },
+   {
+    "tieu_de": "Học thời AI | #07: CHUYÊN NGÀNH MARKETING",
+    "link": "https://www.youtube.com/watch?v=C6DQqWk00qs",
+    "view": 210722,
+    "giay": 372,
+    "kenh": "FPT University HCMC"
+   },
+   {
+    "tieu_de": "Here's how I use AI for research: my experience with NotebookLM",
+    "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
+    "view": 207881,
+    "giay": 543,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Làm tổng quan nghiên cứu (literature review) với AI | Academic 102",
+    "link": "https://www.youtube.com/watch?v=abXVfIVrcxE",
+    "view": 80203,
+    "giay": 1000,
+    "kenh": "The Present Writer"
+   },
+   {
+    "tieu_de": "Dùng AI trong nghiên cứu khoa học: Như thế nào cho đúng? | Academic 102",
+    "link": "https://www.youtube.com/watch?v=tI_KyiqZWzo",
+    "view": 75346,
+    "giay": 882,
+    "kenh": "The Present Writer"
+   }
+  ],
+  "tong_view_top5": 1838981
+ },
+ "128": {
+  "de": "Dùng AI phản biện kế hoạch của mình",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Dùng AI phản biện kế hoạch của mình",
+   "dùng ai phản biện kế"
+  ],
+  "top": [
+   {
+    "tieu_de": "Phần tranh biện cực \"gắt\" thu hút hàng triệu lượt xem | Trường Teen 2019 | Trích đoạn tập 10",
+    "link": "https://www.youtube.com/watch?v=hgL_U6KiOgM",
+    "view": 3730793,
+    "giay": 529,
+    "kenh": "VTV7"
+   },
+   {
+    "tieu_de": "TƯ DUY PHẢN BIỆN (CRITICAL THINKING) 🧠 | Định nghĩa & 3 cách đặt câu hỏi phản biện",
+    "link": "https://www.youtube.com/watch?v=UjbKZvPw1MU",
+    "view": 2506235,
+    "giay": 1273,
+    "kenh": "The Present Writer"
+   },
+   {
+    "tieu_de": "Tư Duy Biện Luận (Critical Thinking): Cách Luyện Tập Phản Biện",
+    "link": "https://www.youtube.com/watch?v=6HP5mg91ETU",
+    "view": 2305636,
+    "giay": 1114,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "LUYỆN TƯ DUY SẮC BÉN (xem xong làm được liền vì DỄ QUÁ MÀ)",
+    "link": "https://www.youtube.com/watch?v=PKTZcoeiGw8",
+    "view": 1251589,
+    "giay": 1350,
+    "kenh": "Tri Kỷ Cảm Xúc "
+   },
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "TRƯỜNG TEEN 2025 Bán kết 1 (Tập 13): Học sinh dưới 15 tuổi không nên sử dụng ChatGPT?",
+    "link": "https://www.youtube.com/watch?v=NbvKJ0b7ppc",
+    "view": 451891,
+    "giay": 4264,
+    "kenh": "VTV7"
+   }
+  ],
+  "tong_view_top5": 10773459
+ },
+ "129": {
+  "de": "Prompt tiếng Việt hay tiếng Anh",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Prompt tiếng Việt hay tiếng Anh",
+   "prompt tiếng việt tiếng anh"
+  ],
+  "top": [
+   {
+    "tieu_de": "I speak English fluently thanks to this learning method | Self-study roadmap + learning resources...",
+    "link": "https://www.youtube.com/watch?v=RMoF5uRgu8Q",
+    "view": 617360,
+    "giay": 778,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Practice speaking English with AI - sound 100% like a native speaker.",
+    "link": "https://www.youtube.com/watch?v=KytjftF0M1s",
+    "view": 214801,
+    "giay": 882,
+    "kenh": "Cung hoc tieng Anh"
+   },
+   {
+    "tieu_de": "Practice Effective English Reflexes with ChatGPT (Step-by-Step Instructions + Sample Prompts) | M...",
+    "link": "https://www.youtube.com/watch?v=xRTlQhXDKtQ",
+    "view": 133596,
+    "giay": 1189,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+    "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+    "view": 131132,
+    "giay": 929,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Cách học từ vựng Tiếng Anh thông minh tận dụng ChatGPT (Thử ngay)",
+    "link": "https://www.youtube.com/watch?v=qfXO-FCzyDU",
+    "view": 103683,
+    "giay": 778,
+    "kenh": "don nhu loi"
+   },
+   {
+    "tieu_de": "How to write prompts for AI effectively, so easy that anyone can do it",
+    "link": "https://www.youtube.com/watch?v=JGPwSFftqgU",
+    "view": 98445,
+    "giay": 1066,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "x10 Prompt Quality | Prompt Writing Course For Beginners (From Basic To Advanced)",
+    "link": "https://www.youtube.com/watch?v=IP_sg5rcALY",
+    "view": 87902,
+    "giay": 1865,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   }
+  ],
+  "tong_view_top5": 1380114
+ },
+ "130": {
+  "de": "Cho AI đóng vai chuyên gia có hiệu quả không",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Cho AI đóng vai chuyên gia có hiệu quả không",
+   "ai đóng vai chuyên gia"
+  ],
+  "top": [
+   {
+    "tieu_de": "ĐỪNG ĐÓNG VAI NẠN NHÂN - WENDY THẢO X V2T MEDIA | OFFICIAL MUSIC VIDEO",
+    "link": "https://www.youtube.com/watch?v=yqioOx2mukE",
+    "view": 4607955,
+    "giay": 380,
+    "kenh": "Wendy Thảo"
+   },
+   {
+    "tieu_de": "[Review Phim] Ở Tù 10 Năm Với IQ 300 | Review Phim Hàn Hay",
+    "link": "https://www.youtube.com/watch?v=2lqmsSm9qWo",
+    "view": 2934630,
+    "giay": 4487,
+    "kenh": "Nóc Nhà Review"
+   },
+   {
+    "tieu_de": "What to say when you don't know what to say? | Communication skills everyone needs | iammaitrang",
+    "link": "https://www.youtube.com/watch?v=VLtIDRcYfTU",
+    "view": 1686251,
+    "giay": 803,
+    "kenh": "iammaitrang"
+   },
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Tôi Là Siêu Cấp Cường Giả Ngủ Say Tỉnh Lại Tung Hoành Đô Thị | HH VietSub",
+    "link": "https://www.youtube.com/watch?v=BHpYpifFu28",
+    "view": 658949,
+    "giay": 11979,
+    "kenh": "HH VietSub"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Mình Nghiên Cứu, Phân Tích & Trình Bày Một Vấn Đề",
+    "link": "https://www.youtube.com/watch?v=00csE9y9jLE",
+    "view": 443109,
+    "giay": 1687,
+    "kenh": "Duy Thanh Nguyen"
+   }
+  ],
+  "tong_view_top5": 10866991
+ },
+ "131": {
+  "de": "Mẫu prompt viết kịch bản video",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Mẫu prompt viết kịch bản video",
+   "mẫu prompt viết kịch bản"
+  ],
+  "top": [
+   {
+    "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc",
+    "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+    "view": 630148,
+    "giay": 125,
+    "kenh": "Hoàng Mạnh Cường - Marketing Thực Chiến"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "AI không chỉ xuất clip sẵn nữa, nó dựng thẳng timeline CapCut | Toàn bộ quy trình",
+    "link": "https://www.youtube.com/watch?v=ezhxedVFbrs",
+    "view": 169320,
+    "giay": 559,
+    "kenh": "Hai Giang"
+   },
+   {
+    "tieu_de": "Cách lên kịch bản mà KHÔNG CẦN VIẾT",
+    "link": "https://www.youtube.com/watch?v=y5DEXq5rbfA",
+    "view": 68632,
+    "giay": 842,
+    "kenh": "Solo Creator"
+   },
+   {
+    "tieu_de": "Anthropic’s Guide to AI Prompt Engineering: 6 Steps Anyone Can Master",
+    "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+    "view": 65323,
+    "giay": 552,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách Viết Kịch Bản video Viral - Đức Anh MMO",
+    "link": "https://www.youtube.com/watch?v=hOPEz8tjW4Q",
+    "view": 57707,
+    "giay": 717,
+    "kenh": "Đức Anh MMO"
+   },
+   {
+    "tieu_de": "Create Your Own ChatGPT Assistant – Write Prompts Better Than You!",
+    "link": "https://www.youtube.com/watch?v=qvgrk8917OE",
+    "view": 44458,
+    "giay": 1025,
+    "kenh": "Nguyễn Đình Quang"
+   },
+   {
+    "tieu_de": "Biến 1 Kịch Bản Viral Của Đối Thủ Thành 5 Video Mới (Mà Không Sao Chép) | Viết kịch bản bằng AI",
+    "link": "https://www.youtube.com/watch?v=hEm9Xy1jEwk",
+    "view": 29395,
+    "giay": 614,
+    "kenh": "Ở nhà học Ai"
+   }
+  ],
+  "tong_view_top5": 1216648
+ },
+ "132": {
+  "de": "Mẫu prompt viết bài bán hàng",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Mẫu prompt viết bài bán hàng",
+   "mẫu prompt viết bài bán"
+  ],
+  "top": [
+   {
+    "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc",
+    "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+    "view": 630148,
+    "giay": 125,
+    "kenh": "Hoàng Mạnh Cường - Marketing Thực Chiến"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "How to write prompts for AI effectively, so easy that anyone can do it",
+    "link": "https://www.youtube.com/watch?v=JGPwSFftqgU",
+    "view": 98445,
+    "giay": 1066,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "x10 Prompt Quality | Prompt Writing Course For Beginners (From Basic To Advanced)",
+    "link": "https://www.youtube.com/watch?v=IP_sg5rcALY",
+    "view": 87902,
+    "giay": 1865,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "CLAUDE SKILLS: Hướng Dẫn Tạo AI Agent Tự Viết 200 Bài & Đăng Lên Facebook, Instagram mỗi tháng",
+    "link": "https://www.youtube.com/watch?v=-_uG2s_pJMQ",
+    "view": 81921,
+    "giay": 2010,
+    "kenh": "Weekend Build"
+   },
+   {
+    "tieu_de": "Anthropic’s Guide to AI Prompt Engineering: 6 Steps Anyone Can Master",
+    "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+    "view": 65323,
+    "giay": 552,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Create Your Own ChatGPT Assistant – Write Prompts Better Than You!",
+    "link": "https://www.youtube.com/watch?v=qvgrk8917OE",
+    "view": 44458,
+    "giay": 1025,
+    "kenh": "Nguyễn Đình Quang"
+   },
+   {
+    "tieu_de": "Stop Just Writing Prompts — This Is How You Actually Use AI Effectively",
+    "link": "https://www.youtube.com/watch?v=vk93aEGb9Bo",
+    "view": 43014,
+    "giay": 660,
+    "kenh": "Dũng Lại Lập Trình"
+   }
+  ],
+  "tong_view_top5": 1181641
+ },
+ "133": {
+  "de": "Mẫu prompt phân tích số liệu",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Mẫu prompt phân tích số liệu",
+   "mẫu prompt phân tích số"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Here's how I use AI for research: my experience with NotebookLM",
+    "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
+    "view": 207881,
+    "giay": 543,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+    "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+    "view": 131077,
+    "giay": 1018,
+    "kenh": "Maz The Analyst"
+   },
+   {
+    "tieu_de": "“Đa dạng hóa cấu trúc report số liệu” | IELTS writing TASK 1",
+    "link": "https://www.youtube.com/watch?v=IBfi9h56o3A",
+    "view": 100211,
+    "giay": 533,
+    "kenh": "IELTS ASMR"
+   },
+   {
+    "tieu_de": "How to write prompts for AI effectively, so easy that anyone can do it",
+    "link": "https://www.youtube.com/watch?v=JGPwSFftqgU",
+    "view": 98445,
+    "giay": 1066,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Anthropic’s Guide to AI Prompt Engineering: 6 Steps Anyone Can Master",
+    "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+    "view": 65323,
+    "giay": 552,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Create Your Own ChatGPT Assistant – Write Prompts Better Than You!",
+    "link": "https://www.youtube.com/watch?v=qvgrk8917OE",
+    "view": 44458,
+    "giay": 1025,
+    "kenh": "Nguyễn Đình Quang"
+   },
+   {
+    "tieu_de": "Stop Just Writing Prompts — This Is How You Actually Use AI Effectively",
+    "link": "https://www.youtube.com/watch?v=vk93aEGb9Bo",
+    "view": 43014,
+    "giay": 660,
+    "kenh": "Dũng Lại Lập Trình"
+   }
+  ],
+  "tong_view_top5": 820839
+ },
+ "134": {
+  "de": "Đọc tài liệu 100 trang trong 5 phút",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Đọc tài liệu 100 trang trong 5 phút",
+   "đọc tài liệu 100 trang"
+  ],
+  "top": [
+   {
+    "tieu_de": "Coming home from school, the little girl 'CRIES OUT OF HAND' because of the test, when her mother...",
+    "link": "https://www.youtube.com/watch?v=RBQ8BNubJtI",
+    "view": 6322116,
+    "giay": 117,
+    "kenh": "TIN 3 PHÚT"
+   },
+   {
+    "tieu_de": "[Review Phim] Cô Bé Mới 5 Tuổi Đã Cơ Trí Toàn Tài | Matilda",
+    "link": "https://www.youtube.com/watch?v=qgIppW7dVyw",
+    "view": 5402876,
+    "giay": 823,
+    "kenh": "Gấu Béo Vụng Về"
+   },
+   {
+    "tieu_de": "Khi Bác Hồ Thực Sự Nổi Giận",
+    "link": "https://www.youtube.com/watch?v=i4VXKh7SI8o",
+    "view": 4511115,
+    "giay": 520,
+    "kenh": "Dòng Máu Việt"
+   },
+   {
+    "tieu_de": "Cách người Nhật ghi nhớ MỌI THỨ mà không cần “Cày” Hàng Giờ! (Học ít, Nhớ lâu)",
+    "link": "https://www.youtube.com/watch?v=w-yAUq2pdtY",
+    "view": 1594427,
+    "giay": 603,
+    "kenh": "Đồn Như Lời"
+   },
+   {
+    "tieu_de": "CÁCH ĐỌC BẢNG CHỮ CÁI TIẾNG ANH CHUẨN - 5 PHÚT LÀ THUỘC",
+    "link": "https://www.youtube.com/watch?v=1yqdxeLXPWQ",
+    "view": 1390833,
+    "giay": 427,
+    "kenh": "Tiếng Anh 60 Phút"
+   },
+   {
+    "tieu_de": "Cách học NHANH đến mức cảm giác như đang \"Ăn Gian\"!",
+    "link": "https://www.youtube.com/watch?v=U3uRSCBySSo",
+    "view": 1377561,
+    "giay": 422,
+    "kenh": "Đồn Như Lời"
+   },
+   {
+    "tieu_de": "5000 Câu-Học Xong Là Giỏi Không Cần Học Nữa(Tiếng Anh)",
+    "link": "https://www.youtube.com/watch?v=WSsuZXLW6xs",
+    "view": 1306794,
+    "giay": 932,
+    "kenh": "Phải Giỏi Tiếng Anh"
+   },
+   {
+    "tieu_de": "Những Loài Rắn Độc Nhất Thế Giới | 5 Phút Hiểu",
+    "link": "https://www.youtube.com/watch?v=Vf0fbpvvyGg",
+    "view": 1096808,
+    "giay": 1152,
+    "kenh": "Dưới Tán Lá"
+   }
+  ],
+  "tong_view_top5": 19221367
+ },
+ "135": {
+  "de": "AI giúp học một kỹ năng mới trong một tuần",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "AI giúp học một kỹ năng mới trong một tuần",
+   "ai giúp học kỹ năng"
+  ],
+  "top": [
+   {
+    "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+    "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+    "view": 979206,
+    "giay": 199,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)",
+    "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+    "view": 923492,
+    "giay": 4436,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575409,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+    "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+    "view": 551607,
+    "giay": 974,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "22 kỹ năng ai cũng nên học để trưởng thành",
+    "link": "https://www.youtube.com/watch?v=OFCtIbzkiGY",
+    "view": 512494,
+    "giay": 1723,
+    "kenh": "Vui Vẻ"
+   },
+   {
+    "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút",
+    "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+    "view": 466042,
+    "giay": 1262,
+    "kenh": "Huy Dao"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+    "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+    "view": 244711,
+    "giay": 946,
+    "kenh": "Namanhsuit"
+   }
+  ],
+  "tong_view_top5": 3542208
+ },
+ "136": {
+  "de": "Ra quyết định cùng AI, đừng giao hết",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Ra quyết định cùng AI, đừng giao hết",
+   "quyết định cùng ai đừng"
+  ],
+  "top": [
+   {
+    "tieu_de": "Đừng Nói Lời Chia Tay Khi Em Vẫn Còn Yêu - Châu Gia Kiệt (MV 4K OFFICIAL) #DNLCTKEVCY",
+    "link": "https://www.youtube.com/watch?v=hoT1ajeDIJA",
+    "view": 11976835,
+    "giay": 297,
+    "kenh": "NhacPro Tube"
+   },
+   {
+    "tieu_de": "Đừng Nói Yêu Tôi - Phương Anh (Official 4K MV)",
+    "link": "https://www.youtube.com/watch?v=cUMCskRT99k",
+    "view": 5671617,
+    "giay": 334,
+    "kenh": "Phương Anh Bolero"
+   },
+   {
+    "tieu_de": "Nhận thức của bạn quyết định tất cả | Sách Mặt trăng và đồng sáu xu | Better Version",
+    "link": "https://www.youtube.com/watch?v=aO-iS4GSN8o",
+    "view": 2054157,
+    "giay": 1044,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "What is a life worth living? | The Book of Human Values",
+    "link": "https://www.youtube.com/watch?v=9c-yi4vCqZg",
+    "view": 1760169,
+    "giay": 1624,
+    "kenh": "Better Version"
+   },
+   {
+    "tieu_de": "Hết yêu - Thầy Minh Niệm, Thùy Minh | Yêu Lành EP1",
+    "link": "https://www.youtube.com/watch?v=EsvqzUvnMeA",
+    "view": 1697104,
+    "giay": 2967,
+    "kenh": "Vietcetera"
+   },
+   {
+    "tieu_de": "CỔ NHÂN DẠY - HỌC CÁCH KHÔNG CẦN AI, BẠN SẼ CÓ TẤT CẢ | triết lý sống",
+    "link": "https://www.youtube.com/watch?v=iA81ZH7IidE",
+    "view": 1369520,
+    "giay": 7507,
+    "kenh": "Cổ Nhân Tâm Đắc"
+   },
+   {
+    "tieu_de": "FULL Sách Nói: Tư Duy Ngược – Bí Quyết Phát Triển Tư Duy Đột Phá [Phiên Bản Mới]",
+    "link": "https://www.youtube.com/watch?v=lUv9io4Eu60",
+    "view": 1061129,
+    "giay": 11077,
+    "kenh": "Trạm Dừng Audio"
+   },
+   {
+    "tieu_de": "Cho những ai đang cảm thấy tụt lại phía sau",
+    "link": "https://www.youtube.com/watch?v=Ff5eUkpHQOg",
+    "view": 865760,
+    "giay": 902,
+    "kenh": "Duy Thanh Nguyen"
+   }
+  ],
+  "tong_view_top5": 23159882
+ },
+ "137": {
+  "de": "Mười câu lệnh mình dùng mỗi ngày",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Mười câu lệnh mình dùng mỗi ngày",
+   "mười câu lệnh dùng mỗi"
+  ],
+  "top": [
+   {
+    "tieu_de": "TOP 10 Hàm Excel Quan Trọng Nhất Trong Công Việc",
+    "link": "https://www.youtube.com/watch?v=oxWmtbZylME",
+    "view": 1519200,
+    "giay": 2318,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "10 Thứ ĐIÊN RỒ Bạn Có Thể Làm Với Lệnh Trong Minecraft",
+    "link": "https://www.youtube.com/watch?v=-rlv4ODzLm0",
+    "view": 1240107,
+    "giay": 529,
+    "kenh": "Hungg VN"
+   },
+   {
+    "tieu_de": "Tự học Lập Trình Python trong 10 phút - Siêu Dễ Hiểu",
+    "link": "https://www.youtube.com/watch?v=bl2m9eXfm_A",
+    "view": 720084,
+    "giay": 676,
+    "kenh": "Phạm Huy Hoàng"
+   },
+   {
+    "tieu_de": "Bồ sếp cười tôi nghèo, đòi đuổi tôi. Tôi đốt hợp đồng trăm triệu, cô ta hối hận xanh mặt!",
+    "link": "https://www.youtube.com/watch?v=bYsQrAD5rbE",
+    "view": 404244,
+    "giay": 4565,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Thiếu 2 điểm đại học, cô làm phục vụ.Đại gia phát hiện tài vật lý, bảo lãnh cô vào đại học, đổi đời!",
+    "link": "https://www.youtube.com/watch?v=bkA1nApxNOA",
+    "view": 255398,
+    "giay": 4813,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Họp Lớp Chê Tôi Nuôi Heo - Bị Bạn Học Chê Nuôi Lợn Ở Quê Ai Ngờ Là Ông Chủ Tập Đoàn Nghìn Tỷ",
+    "link": "https://www.youtube.com/watch?v=a9-tn8xwJ1U",
+    "view": 234789,
+    "giay": 10988,
+    "kenh": "639 Review"
+   },
+   {
+    "tieu_de": "10 Bí Kíp Mới Sử Dụng ChatGPT Quá Khủng Chưa Ai Chia Sẻ Chi Tiết Mới Nhất 2025",
+    "link": "https://www.youtube.com/watch?v=D5RrPj1dA48",
+    "view": 165217,
+    "giay": 2268,
+    "kenh": "Văn Thế Web"
+   }
+  ],
+  "tong_view_top5": 4166860
+ },
+ "138": {
+  "de": "Đưa file, ảnh, video cho AI đọc",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Đưa file, ảnh, video cho AI đọc",
+   "đưa file ảnh video ai"
+  ],
+  "top": [
+   {
+    "tieu_de": "REVIEW PHẦN MỀM THUYẾT MINH PHIM TỰ ĐỘNG",
+    "link": "https://www.youtube.com/watch?v=iOP9RGth1hE",
+    "view": 5161530,
+    "giay": 110,
+    "kenh": "Vbee AI"
+   },
+   {
+    "tieu_de": "3D to Video: A New Way to Create Your Vision in Meshy",
+    "link": "https://www.youtube.com/watch?v=n4sT-Rb7LjU",
+    "view": 3834342,
+    "giay": 53,
+    "kenh": "MeshyAI"
+   },
+   {
+    "tieu_de": "Tạo nhân vật hoạt hình nói chuyện bằng AI (miễn phí) | Biến ảnh tĩnh thành video sinh động cực dễ",
+    "link": "https://www.youtube.com/watch?v=My_Dxz5YGwk",
+    "view": 627669,
+    "giay": 561,
+    "kenh": "DebyQuynh"
+   },
+   {
+    "tieu_de": "Cách biến ảnh tĩnh thành video trên điện thoại – Ai cũng làm được",
+    "link": "https://www.youtube.com/watch?v=wZ0rQTN4KPc",
+    "view": 565596,
+    "giay": 284,
+    "kenh": "Mít Chia Sẻ"
+   },
+   {
+    "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD",
+    "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+    "view": 561275,
+    "giay": 3819,
+    "kenh": "Quạ HD"
+   },
+   {
+    "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+    "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+    "view": 539259,
+    "giay": 1388,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "Cách lồng tiếng vào video trên điện thoại bằng phần mềm Capcut |Nguyễn Anh Tùng",
+    "link": "https://www.youtube.com/watch?v=57Sai3h2uaw",
+    "view": 499330,
+    "giay": 599,
+    "kenh": "Nguyễn Anh Tùng"
+   },
+   {
+    "tieu_de": "Cách sử dụng VEO3 - Tạo video AI có giọng nói \"ngon\" nhất thế giới",
+    "link": "https://www.youtube.com/watch?v=1UXf_frViLU",
+    "view": 483441,
+    "giay": 714,
+    "kenh": "Sơn Zim"
+   }
+  ],
+  "tong_view_top5": 10750412
+ },
+ "139": {
+  "de": "Khi nào nên mở cuộc trò chuyện mới",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Khi nào nên mở cuộc trò chuyện mới",
+   "mở cuộc trò chuyện mới"
+  ],
+  "top": [
+   {
+    "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 8: Phiên Bản Khi Yêu Của Tôi ",
+    "link": "https://www.youtube.com/watch?v=BB5GTc3ljWE",
+    "view": 3937592,
+    "giay": 13234,
+    "kenh": "Vie Channel  and 5 more"
+   },
+   {
+    "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113",
+    "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+    "view": 3277256,
+    "giay": 6016,
+    "kenh": "Vietcetera"
+   },
+   {
+    "tieu_de": "Cách Vượt Qua Nỗi Sợ Giao Tiếp Dở _ Nghệ Thuật Nói Chuyện Xuất Sắc",
+    "link": "https://www.youtube.com/watch?v=_iinxrEMWlk",
+    "view": 2650841,
+    "giay": 1963,
+    "kenh": "Tri Kỷ Cảm Xúc "
+   },
+   {
+    "tieu_de": "LIVESTREAM HỌP BÁO CÔNG BỐ DỰ ÁN NGHỆ SĨ JACK - J97",
+    "link": "https://www.youtube.com/watch?v=vC1kxao-vKU",
+    "view": 1756967,
+    "giay": 7208,
+    "kenh": "J97 Promotion"
+   },
+   {
+    "tieu_de": "What to say when you don't know what to say? | Communication skills everyone needs | iammaitrang",
+    "link": "https://www.youtube.com/watch?v=VLtIDRcYfTU",
+    "view": 1686251,
+    "giay": 803,
+    "kenh": "iammaitrang"
+   },
+   {
+    "tieu_de": "Ancient Sages Taught 9 Top-Tier Communication Skills That Everyone Loved - Philosophy of Life",
+    "link": "https://www.youtube.com/watch?v=kEf9qPmGvxw",
+    "view": 1144899,
+    "giay": 3208,
+    "kenh": "Trí Tuệ Cổ Nhân"
+   },
+   {
+    "tieu_de": "Podcast 24: sẽ có người đến và đi trong cuộc đời mỗi người | Thuần Podcast",
+    "link": "https://www.youtube.com/watch?v=Ogl8YxMkSTE",
+    "view": 783749,
+    "giay": 1150,
+    "kenh": "Thuần Podcast"
+   },
+   {
+    "tieu_de": "Trở thành phiên bản hấp dẫn và cuốn hút (ai cũng làm được)",
+    "link": "https://www.youtube.com/watch?v=3OccWImZi8w",
+    "view": 771397,
+    "giay": 1493,
+    "kenh": "Tri Kỷ Cảm Xúc "
+   }
+  ],
+  "tong_view_top5": 13308907
+ },
+ "140": {
+  "de": "Tư duy quản lý AI như quản lý nhân viên",
+  "nhom": "Prompt và tư duy dùng AI",
+  "truy_van": [
+   "Tư duy quản lý AI như quản lý nhân viên",
+   "tư duy quản lý ai"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tư Duy Dùng AI: Quản Lý AI Agent Như Quản Lý Nhân Viên",
+    "link": "https://www.youtube.com/watch?v=Gzt65EI3ulo",
+    "view": null,
+    "giay": 606,
+    "kenh": null
+   },
+   {
+    "tieu_de": "Management Positions: How to Earn Employee Respect? | Ngo Minh Tuan | Hanoi CEO Academy",
+    "link": "https://www.youtube.com/watch?v=P4KFkqXKOZU",
+    "view": null,
+    "giay": 472,
+    "kenh": null
+   },
+   {
+    "tieu_de": "Từ người CHUYÊN MÔN GIỎI thành người QUẢN LÝ GIỎI, để thăng tiến bạn cần gì?",
+    "link": "https://www.youtube.com/watch?v=9ztjsaC93lE",
+    "view": null,
+    "giay": 2044,
+    "kenh": null
+   },
+   {
+    "tieu_de": "[Mới 2026] Cách Quản Lý Đội Nhóm Đơn Giản, Dễ Hiểu (Dành Cho Người Không Có Kinh Nghiệm)",
+    "link": "https://www.youtube.com/watch?v=kyuBGYtUqyc",
+    "view": null,
+    "giay": 780,
+    "kenh": "Huỳnh Duy Khương"
+   },
+   {
+    "tieu_de": "Học CEO toàn diện | Quản trị nhân sự - Bài 01: ĐỂ CÓ ĐỘI NGŨ NHÂN SỰ TỐT",
+    "link": "https://www.youtube.com/watch?v=_66QG3CCocg",
+    "view": null,
+    "giay": 1195,
+    "kenh": null
+   },
+   {
+    "tieu_de": "NÚT THẮT LÀ QUẢN LÝ CẤP TRUNG - A.I TRONG DOANH NGHIỆP - THẲNG & THẬT",
+    "link": "https://www.youtube.com/watch?v=FgBCMOg33dg",
+    "view": null,
+    "giay": 275,
+    "kenh": null
+   },
+   {
+    "tieu_de": "Ứng Dụng AI Trong Quản Lý Dự Án | Tối Ưu Công Việc Với ChatGPT, Claude, Grok",
+    "link": "https://www.youtube.com/watch?v=-zPRuV1JZME",
+    "view": null,
+    "giay": 838,
+    "kenh": null
+   },
+   {
+    "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+    "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+    "view": null,
+    "giay": 982,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   }
+  ],
+  "tong_view_top5": 0
+ },
+ "141": {
+  "de": "Soạn email trả lời khách trong 30 giây",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Soạn email trả lời khách trong 30 giây",
+   "soạn email trả lời khách"
+  ],
+  "top": [
+   {
+    "tieu_de": "Q&A | Tiết Lộ Bí Mật Khi Nào Quang Con Và Khánh Linh Cưới ?",
+    "link": "https://www.youtube.com/watch?v=_btowCCf-R0",
+    "view": 1377775,
+    "giay": 921,
+    "kenh": "Quang Con Gaming and 2 more"
+   },
+   {
+    "tieu_de": "Đuổi Hình Bắt Chữ 🌸 Đây Là Loài Hoa Nào? | 30 Câu – 10 Giây | Nhanh Như Chớp",
+    "link": "https://www.youtube.com/watch?v=ES9qZcWcJNo",
+    "view": 573410,
+    "giay": 614,
+    "kenh": "Nhanh Như Chớp"
+   },
+   {
+    "tieu_de": "Hướng dẫn cách sử dụng Mail Merge (trộn thư) trong Word",
+    "link": "https://www.youtube.com/watch?v=p4sOPy8tLbE",
+    "view": 477202,
+    "giay": 1016,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Thiếu 2 điểm đại học, cô làm phục vụ.Đại gia phát hiện tài vật lý, bảo lãnh cô vào đại học, đổi đời!",
+    "link": "https://www.youtube.com/watch?v=bkA1nApxNOA",
+    "view": 255398,
+    "giay": 4813,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Hấp dẫn từng giây phút với câu truyện đời thực: Đánh Mất Vợ Hiền - Nghe kể truyện đêm khuya Việt Nam",
+    "link": "https://www.youtube.com/watch?v=XJhIw6WxEmc",
+    "view": 162712,
+    "giay": 6333,
+    "kenh": "AUDIO Truyện Hay Official"
+   },
+   {
+    "tieu_de": "Bản tin 30s Nóng: Bắt nghi phạm sát hại cô gái ở TP.HCM; Mỹ đánh chìm tàu SS United States",
+    "link": "https://www.youtube.com/watch?v=UtE4gZSAy-o",
+    "view": 127549,
+    "giay": 973,
+    "kenh": "Báo Tuổi Trẻ"
+   },
+   {
+    "tieu_de": "Cách gửi mail trên máy tính cực dễ",
+    "link": "https://www.youtube.com/watch?v=HG1sMNcaJZ8",
+    "view": 122912,
+    "giay": 568,
+    "kenh": "Kiến thức Tin học"
+   },
+   {
+    "tieu_de": "CÁCH VIẾT THƯ/ EMAIL TIẾNG ANH HIỆU QUẢ [B1 PET, B1 VSTEP]",
+    "link": "https://www.youtube.com/watch?v=7NkuG-khcuQ",
+    "view": 98290,
+    "giay": 1051,
+    "kenh": "Mi Ơi"
+   }
+  ],
+  "tong_view_top5": 2846497
+ },
+ "142": {
+  "de": "Tóm tắt cuộc họp tự động",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Tóm tắt cuộc họp tự động",
+   "tóm tắt cuộc họp tự"
+  ],
+  "top": [
+   {
+    "tieu_de": "Cold War Quick Summary (1947 - 1991) | History Summary Channel - EZ History",
+    "link": "https://www.youtube.com/watch?v=kdVyYoW-rcg",
+    "view": 3874761,
+    "giay": 705,
+    "kenh": "EZ Sử"
+   },
+   {
+    "tieu_de": "Tóm tắt: Cuộc kháng chiến chống Mỹ (1954 - 1975) | Chiến tranh Việt Nam | Tóm tắt lịch sử",
+    "link": "https://www.youtube.com/watch?v=mZ99SMWT61w",
+    "view": 1269400,
+    "giay": 1137,
+    "kenh": "Sử Lược - Tóm Tắt Lịch Sử"
+   },
+   {
+    "tieu_de": "TÓM TẮT TOÀN BỘ KINH THÁNH TRONG 58 PHÚT |  Dat Hoang | Thế Giới",
+    "link": "https://www.youtube.com/watch?v=3jvVnqSlaNc",
+    "view": 671444,
+    "giay": 3501,
+    "kenh": "Sâu Kén"
+   },
+   {
+    "tieu_de": "[FULL] Tóm tắt: Cuộc kháng chiến chống Mỹ (chi tiết & đầy đủ) | Tóm tắt lịch sử Việt Nam",
+    "link": "https://www.youtube.com/watch?v=poQn7xdq1vI",
+    "view": 503041,
+    "giay": 6217,
+    "kenh": "Sử Lược - Tóm Tắt Lịch Sử"
+   },
+   {
+    "tieu_de": "Automating Meeting Notes (Step-by-Step Guide) | Getting to Know AI EP3",
+    "link": "https://www.youtube.com/watch?v=wTYtmyMtv9Y",
+    "view": 276139,
+    "giay": 1169,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "HOW DID THE YANTA CONFERENCE DETERMINE THE FATE OF THE MODERN WORLD? | HISTORICAL EVENT #5",
+    "link": "https://www.youtube.com/watch?v=ogcAVPbObFM",
+    "view": 176644,
+    "giay": 1168,
+    "kenh": "BATTLECRY - LỊCH SỬ THẾ GIỚI"
+   },
+   {
+    "tieu_de": "Ôn tập môn Tư tưởng Hồ Chí Minh",
+    "link": "https://www.youtube.com/watch?v=w7RCWMp5Rc0",
+    "view": 121475,
+    "giay": 2689,
+    "kenh": "Tekko say hi"
+   },
+   {
+    "tieu_de": "Tóm tắt Liên Hợp Quốc trong 7 phút",
+    "link": "https://www.youtube.com/watch?v=1z3bXu6KRl0",
+    "view": 37253,
+    "giay": 477,
+    "kenh": "Development for Dummies"
+   }
+  ],
+  "tong_view_top5": 6594785
+ },
+ "143": {
+  "de": "Biến file Excel lộn xộn thành bảng sạch",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Biến file Excel lộn xộn thành bảng sạch",
+   "biến file excel lộn xộn"
+  ],
+  "top": [
+   {
+    "tieu_de": "6 cách sử dụng hàm VLOOKUP thông minh trong Excel (cơ bản đến nâng cao)",
+    "link": "https://www.youtube.com/watch?v=WbHvcAmaa5k",
+    "view": 1011816,
+    "giay": 1323,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Tự học Power Query cho người mới bắt đầu (FULL 18 phút)",
+    "link": "https://www.youtube.com/watch?v=LzkQlCPEUPY",
+    "view": 313364,
+    "giay": 1091,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Hướng dẫn cách lọc dữ liệu trùng nhau 2 bảng bằng vlookup trong excel nhanh chóng",
+    "link": "https://www.youtube.com/watch?v=K9pmkBDG_kk",
+    "view": 154856,
+    "giay": 40,
+    "kenh": "Đào Tạo Tin Học Online"
+   },
+   {
+    "tieu_de": "Hướng dẫn: Cách tìm DỮ LIỆU TRÙNG trong Excel bằng nhiều cách cực nhanh | Tin Học Đông Phương",
+    "link": "https://www.youtube.com/watch?v=cXGaMyWPesk",
+    "view": 144624,
+    "giay": 772,
+    "kenh": "Tin Học Đông Phương"
+   },
+   {
+    "tieu_de": "10 cách xử lý và làm sạch dữ liệu thô trong Excel cần phải biết",
+    "link": "https://www.youtube.com/watch?v=dpSX-RgOBLo",
+    "view": 142676,
+    "giay": 1065,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Hướng dẫn sửa lỗi file Excel bị block không chỉnh sửa được",
+    "link": "https://www.youtube.com/watch?v=B7PGvAD_IFU",
+    "view": 103634,
+    "giay": 152,
+    "kenh": "Tuyệt Đỉnh Excel"
+   },
+   {
+    "tieu_de": "Cách căn chỉnh cột và dòng tự động vừa với nội dung Excel",
+    "link": "https://www.youtube.com/watch?v=rO9gzqd0rzM",
+    "view": 91168,
+    "giay": 158,
+    "kenh": "Kiến thức Tin học"
+   },
+   {
+    "tieu_de": "Cách Cắt File Excel Thành Ảnh Gửi Qua Zalo",
+    "link": "https://www.youtube.com/watch?v=6yk6yJRHt_w",
+    "view": 76270,
+    "giay": 157,
+    "kenh": "Kiến thức Tin học"
+   }
+  ],
+  "tong_view_top5": 1767336
+ },
+ "144": {
+  "de": "Làm slide thuyết trình bằng AI",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Làm slide thuyết trình bằng AI",
+   "làm slide thuyết trình bằng"
+  ],
+  "top": [
+   {
+    "tieu_de": "Tự học PowerPoint cho người mới từ cơ bản đến nâng cao (FULL 30 Phút)",
+    "link": "https://www.youtube.com/watch?v=21LuaAjz9r0",
+    "view": 1852154,
+    "giay": 1850,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Cách làm slide và thuyết trình bằng Canva - Các phím tắt hay ho khi thuyết trình | DebyQuynh",
+    "link": "https://www.youtube.com/watch?v=rP9fJdW9dyI",
+    "view": 1132348,
+    "giay": 514,
+    "kenh": "DebyQuynh"
+   },
+   {
+    "tieu_de": "Cách tạo Slide thuyết trình PowerPoint chuyên nghiệp ngay từ lần đầu tiên",
+    "link": "https://www.youtube.com/watch?v=bIIj4WHEt0w",
+    "view": 1113448,
+    "giay": 548,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Thiết kế slide thuyết trình đẹp",
+    "link": "https://www.youtube.com/watch?v=2Nq1n_CHqCU",
+    "view": 510918,
+    "giay": 857,
+    "kenh": "Nguyễn Ngọc Dương Official"
+   },
+   {
+    "tieu_de": "Hướng dẫn thiết kế slide thuyết trình chuyên nghiệp với hiệu ứng Morph",
+    "link": "https://www.youtube.com/watch?v=QI6kCpRqRmI",
+    "view": 405963,
+    "giay": 1302,
+    "kenh": "Nguyễn Ngọc Dương Official"
+   },
+   {
+    "tieu_de": "Tự Động Hóa TẠO MỚI Slide Thuyết Trình (step by step) | Generate Slides With AI | Làm Bạn Với AI EP4",
+    "link": "https://www.youtube.com/watch?v=ys5lMpoEqww",
+    "view": 387196,
+    "giay": 1073,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   },
+   {
+    "tieu_de": "Hướng dẫn thiết kế SLIDE hiện đại mới nhất // Nguyễn Ngọc Dương",
+    "link": "https://www.youtube.com/watch?v=7diENL29Qlk",
+    "view": 247264,
+    "giay": 722,
+    "kenh": "Nguyễn Ngọc Dương Official"
+   },
+   {
+    "tieu_de": "Làm thế nào để thiết kế slide đẹp và hiện đại // Bạn hãy thử cách làm này",
+    "link": "https://www.youtube.com/watch?v=Di_ofv77uds",
+    "view": 230704,
+    "giay": 768,
+    "kenh": "Nguyễn Ngọc Dương Official"
+   }
+  ],
+  "tong_view_top5": 5014831
+ },
+ "145": {
+  "de": "Viết hợp đồng mẫu và soát rủi ro",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Viết hợp đồng mẫu và soát rủi ro",
+   "viết hợp đồng mẫu soát"
+  ],
+  "top": [
+   {
+    "tieu_de": "Đến đăng ký kết hôn, cô bị vị hôn phu cho leo cây; một người khác chặn lại hỏi: “Cưới tôi không?”💕💕",
+    "link": "https://www.youtube.com/watch?v=muKdMxdmNh4",
+    "view": 2521485,
+    "giay": 7102,
+    "kenh": "Studio Ngọt Ngào"
+   },
+   {
+    "tieu_de": "Cô gái bị ép gả cho hoàng tử xấu xí, tàn tật, đêm tân hôn chàng biến thành mỹ nam, sủng ái nàng😮🥰",
+    "link": "https://www.youtube.com/watch?v=Xf28fGc_YUg",
+    "view": 1735624,
+    "giay": 11695,
+    "kenh": "Nhà hát Hoa rơi"
+   },
+   {
+    "tieu_de": "💋 Thuê cô giúp việc làm bạn gái giả, CEO nào ngờ lại yêu cô đến mất kiểm soát!",
+    "link": "https://www.youtube.com/watch?v=dZnV9fHXBuk",
+    "view": 1592422,
+    "giay": 7392,
+    "kenh": "Nhà hát Bánh mì"
+   },
+   {
+    "tieu_de": "✨【Trọn bộ】THIẾU SOÁI \"CUỒNG GHEN\" VÀ CÔ VỢ Y SĨ VẢ MẶT CẢ PHỦ SOÁI!",
+    "link": "https://www.youtube.com/watch?v=AHHhuV9uhtU",
+    "view": 1589776,
+    "giay": 8443,
+    "kenh": "Aurora Beam Drama​ and Vua Mèo Phim Ngắn"
+   },
+   {
+    "tieu_de": "🤍【Trọn bộ】4 năm thế thân đòi ly hôn lại mang thai? Chồng tổng tài bá đạo nhất quyết không buông!",
+    "link": "https://www.youtube.com/watch?v=IgiOfkB8F2Q",
+    "view": 1517664,
+    "giay": 13359,
+    "kenh": "Aurora Beam Drama​ and 2 more"
+   },
+   {
+    "tieu_de": "Cô gái bất đắc dĩ phải kết hôn với anh trai bạn thân, không ngờ người anh ấy luôn thích lại là cô",
+    "link": "https://www.youtube.com/watch?v=MSqV66yZOk8",
+    "view": 1514973,
+    "giay": 7480,
+    "kenh": "Mùa Hạ Review"
+   },
+   {
+    "tieu_de": "Abandoning His Wife 7 Times for a Mistress, She Made Her Husband, Obsessed with His Past Love, Re...",
+    "link": "https://www.youtube.com/watch?v=N0NPw-qe-_8",
+    "view": 556048,
+    "giay": 4855,
+    "kenh": "Em Xinh Review"
+   },
+   {
+    "tieu_de": "AH1 | Xuyên Thành Hướng Đạo Duy Nhất : Tôi Bị Các Lính Gác Điên Cuồng Tranh Sủng",
+    "link": "https://www.youtube.com/watch?v=beX1z2JdQAA",
+    "view": 469495,
+    "giay": 16485,
+    "kenh": "Tiểu Bạch Review"
+   }
+  ],
+  "tong_view_top5": 8956971
+ },
+ "146": {
+  "de": "Dịch tài liệu giữ đúng định dạng",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Dịch tài liệu giữ đúng định dạng",
+   "dịch tài liệu giữ đúng"
+  ],
+  "top": [
+   {
+    "tieu_de": "[Review Phim] Ở Tù 10 Năm Với IQ 300 | Review Phim Hàn Hay",
+    "link": "https://www.youtube.com/watch?v=2lqmsSm9qWo",
+    "view": 2934630,
+    "giay": 4487,
+    "kenh": "Nóc Nhà Review"
+   },
+   {
+    "tieu_de": "Bị sếp ném thực đơn Pháp làm bẽ mặt, cô gọi món 8 thứ tiếng khiến mọi khách quốc tế vỗ tay!",
+    "link": "https://www.youtube.com/watch?v=vEQto7qYIq4",
+    "view": 2607210,
+    "giay": 4963,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Vừa xuyên không đã bị lưu đày, nữ đặc công dùng không gian vô tận nghịch tập, bảo vệ chồng và con",
+    "link": "https://www.youtube.com/watch?v=Gv48_eZ-jRI",
+    "view": 1651295,
+    "giay": 9725,
+    "kenh": "Nghiện Hoa Ngữ"
+   },
+   {
+    "tieu_de": "TOÀN CẢNH CHIẾN DỊCH HỒ CHÍ MINH ( Bản Full ) GIẢI PHÓNG MIỀN NAM THỐNG NHẤT ĐẤT NƯỚC",
+    "link": "https://www.youtube.com/watch?v=bwWGp6Q5boU",
+    "view": 1457741,
+    "giay": 10628,
+    "kenh": "Vệ Quốc Quân"
+   },
+   {
+    "tieu_de": "Anh ta đưa menu Pháp bắt tôi gọi món để bẽ mặt, nào ngờ tôi biết 8 thứ tiếng khiến anh ta kinh ngạc!",
+    "link": "https://www.youtube.com/watch?v=vIWb8IEuf38",
+    "view": 1179633,
+    "giay": 5092,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Cô Lao Công Nghèo Bỗng Phiên Dịch Cứu Tổng Tài, Được Anh Theo Đuổi—Ai Ngờ Là Cô Gái Đêm Định Mệnh Đó",
+    "link": "https://www.youtube.com/watch?v=eukYd07KMJY",
+    "view": 597091,
+    "giay": 7008,
+    "kenh": "Tiệm Phim Tina"
+   },
+   {
+    "tieu_de": "Anh ấy bảo tôi gọi món tiếng Pháp để xấu hổ, nhưng tôi giỏi 8 thứ tiếng. Mọi người sững sờ!",
+    "link": "https://www.youtube.com/watch?v=9i7JMmE9yC4",
+    "view": 529465,
+    "giay": 4963,
+    "kenh": "Hoa Nắng Drama"
+   },
+   {
+    "tieu_de": "Cách Chuyển File Ảnh Sang Word Chỉ Mất Vài Giây",
+    "link": "https://www.youtube.com/watch?v=XbFoZeUSMLI",
+    "view": 404723,
+    "giay": 183,
+    "kenh": "Kiến thức Tin học"
+   }
+  ],
+  "tong_view_top5": 9830509
+ },
+ "147": {
+  "de": "Lập kế hoạch tuần với AI",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Lập kế hoạch tuần với AI",
+   "lập kế hoạch tuần ai"
+  ],
+  "top": [
+   {
+    "tieu_de": "Kế Hoạch Nâng Cấp Bản Thân trong 6 tháng | Từ Nhan Sắc tới Trí Tuệ Glow Up VyLog",
+    "link": "https://www.youtube.com/watch?v=Yt7Yt_tZQyU",
+    "view": 889364,
+    "giay": 1010,
+    "kenh": "Khánh Vy OFFICIAL"
+   },
+   {
+    "tieu_de": "Quản lý thời gian kiểu này, ai làm lại bạn nổi?",
+    "link": "https://www.youtube.com/watch?v=5EnYhB6lolE",
+    "view": 801367,
+    "giay": 1375,
+    "kenh": "Tri Kỷ Cảm Xúc "
+   },
+   {
+    "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+    "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+    "view": 720215,
+    "giay": 897,
+    "kenh": "Dũng Lại Lập Trình"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "view": 575421,
+    "giay": 1855,
+    "kenh": "Duy Luân Dễ Thương"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "MÌNH LÊN KẾ HOẠCH HỌC TẬP TUẦN NHƯ THẾ NÀO? // đơn giản và hiệu quả // jawonee",
+    "link": "https://www.youtube.com/watch?v=RGU6iHhSKrE",
+    "view": 321401,
+    "giay": 377,
+    "kenh": "jawonee"
+   },
+   {
+    "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+    "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+    "view": 299095,
+    "giay": 7255,
+    "kenh": "Nhật Anh AI"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "view": 283225,
+    "giay": 1074,
+    "kenh": "Thái Vân Linh Skills Bridge"
+   }
+  ],
+  "tong_view_top5": 3363052
+ },
+ "148": {
+  "de": "Viết báo cáo tháng từ số liệu thô",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Viết báo cáo tháng từ số liệu thô",
+   "viết báo cáo tháng số"
+  ],
+  "top": [
+   {
+    "tieu_de": "TOP 10 Hàm Excel Quan Trọng Nhất Trong Công Việc",
+    "link": "https://www.youtube.com/watch?v=oxWmtbZylME",
+    "view": 1519200,
+    "giay": 2318,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Thành thạo Pivot table excel trong 17 phút",
+    "link": "https://www.youtube.com/watch?v=sqFzDYlm9H0",
+    "view": 1410866,
+    "giay": 1059,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Excel cho người đi làm | #12 Cách quản lý xuất nhập tồn kho bằng excel",
+    "link": "https://www.youtube.com/watch?v=hSD5qbG5jzU",
+    "view": 960329,
+    "giay": 1022,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Đọc - Hiểu Báo Cáo Tài Chính | Tài Chính 101",
+    "link": "https://www.youtube.com/watch?v=NF0macnGe2Y",
+    "view": 608317,
+    "giay": 1064,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "Excel cho người đi làm | #11 Cách lập báo cáo tổng hợp theo tháng",
+    "link": "https://www.youtube.com/watch?v=EvqD4XMfMOo",
+    "view": 490402,
+    "giay": 845,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "3 BƯỚC LÀM BÀI NGHIÊN CỨU KHOA HỌC // Writing Research Papers",
+    "link": "https://www.youtube.com/watch?v=B4I1jscxfSg",
+    "view": 422281,
+    "giay": 1670,
+    "kenh": "The Present Writer"
+   },
+   {
+    "tieu_de": "Hướng dẫn tạo báo cáo động Dashboard với Pivot Table và Slicer trong Excel",
+    "link": "https://www.youtube.com/watch?v=yjT3-osvH4w",
+    "view": 420444,
+    "giay": 1565,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "Everything You Need to Know About Financial Statement Analysis in 18 Minutes",
+    "link": "https://www.youtube.com/watch?v=7Y2UKyoDOnI",
+    "view": 335256,
+    "giay": 1107,
+    "kenh": "Mèo Giải Thích"
+   }
+  ],
+  "tong_view_top5": 4989114
+ },
+ "149": {
+  "de": "Tạo biểu mẫu khảo sát và phân tích kết quả",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Tạo biểu mẫu khảo sát và phân tích kết quả",
+   "tạo biểu mẫu khảo sát"
+  ],
+  "top": [
+   {
+    "tieu_de": "[Google Drive] Cách tạo form biểu mẫu khảo sát trên Google Drive",
+    "link": "https://www.youtube.com/watch?v=W6dTupnpRao",
+    "view": 552145,
+    "giay": 597,
+    "kenh": "Trung tâm đào tạo an ninh mạng - Cybersecurity"
+   },
+   {
+    "tieu_de": "Cách tạo Google Form, tạo form đăng ký trên Google Drive chuyên nghiệp",
+    "link": "https://www.youtube.com/watch?v=1lVhg1psURI",
+    "view": 504980,
+    "giay": 833,
+    "kenh": "Đỗ Bảo Nam Blog"
+   },
+   {
+    "tieu_de": "Hướng dẫn tạo biểu mẫu điền thông tin trong Word",
+    "link": "https://www.youtube.com/watch?v=uYUusaN6XQo",
+    "view": 123598,
+    "giay": 836,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "[Google Form] Cách Tạo Google Biểu Mẫu - Tạo Câu Hỏi Khảo Sát Online Mới Nhất",
+    "link": "https://www.youtube.com/watch?v=vUgqoFNYgnM",
+    "view": 120471,
+    "giay": 1149,
+    "kenh": "Sỹ Huy Official"
+   },
+   {
+    "tieu_de": "[Google Drive] Cách tổng hợp ý kiến khảo sát và vẽ đồ thị trên Google biểu mẫu",
+    "link": "https://www.youtube.com/watch?v=N9y5PyCwhR0",
+    "view": 92587,
+    "giay": 371,
+    "kenh": "Trung tâm đào tạo an ninh mạng - Cybersecurity"
+   },
+   {
+    "tieu_de": "Cách tạo bài kiểm tra trên Google Form, tạo bài kiểm tra trắc nghiệm online",
+    "link": "https://www.youtube.com/watch?v=AynfotRak_Y",
+    "view": 74900,
+    "giay": 919,
+    "kenh": "Đỗ Bảo Nam Blog"
+   },
+   {
+    "tieu_de": "Cách chuyển dữ liệu từ công cụ Google Form sang Excel và chuyển sang SPSS",
+    "link": "https://www.youtube.com/watch?v=9C4UCBpsBTM",
+    "view": 56032,
+    "giay": 655,
+    "kenh": "Tu Kieu (KVT Guitar)"
+   },
+   {
+    "tieu_de": "PHÂN TÍCH DATA KHẢO SÁT ONLINE",
+    "link": "https://www.youtube.com/watch?v=Rczbgebilcg",
+    "view": 35695,
+    "giay": 3075,
+    "kenh": "NGHĨA NGUYỄN"
+   }
+  ],
+  "tong_view_top5": 1393781
+ },
+ "150": {
+  "de": "Quản lý lịch hẹn bằng AI",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Quản lý lịch hẹn bằng AI",
+   "quản lý lịch hẹn bằng"
+  ],
+  "top": [
+   {
+    "tieu_de": "Excel cho người đi làm | #12 Cách quản lý xuất nhập tồn kho bằng excel",
+    "link": "https://www.youtube.com/watch?v=hSD5qbG5jzU",
+    "view": 960329,
+    "giay": 1022,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "EFFECTIVE TIME MANAGEMENT WITH GOOGLE CALENDAR",
+    "link": "https://www.youtube.com/watch?v=Pq8nSMZStHw",
+    "view": 802891,
+    "giay": 686,
+    "kenh": "The Hanoi Chamomile"
+   },
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "view": 376685,
+    "giay": 1622,
+    "kenh": "Trương Phương"
+   },
+   {
+    "tieu_de": "Quản lý công việc bằng Excel đơn giản và hiệu quả",
+    "link": "https://www.youtube.com/watch?v=489tnGDiTsg",
+    "view": 303052,
+    "giay": 884,
+    "kenh": "Gà Excel"
+   },
+   {
+    "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+    "view": 214227,
+    "giay": 2117,
+    "kenh": "Vincent Do | AI & SEO"
+   },
+   {
+    "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+    "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+    "view": 171790,
+    "giay": 2106,
+    "kenh": "Under30"
+   },
+   {
+    "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+    "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+    "view": 131077,
+    "giay": 1018,
+    "kenh": "Maz The Analyst"
+   },
+   {
+    "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+    "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+    "view": 66870,
+    "giay": 1050,
+    "kenh": "Thái Vân Linh Skills Bridge and Skills Bridge Vietnam"
+   }
+  ],
+  "tong_view_top5": 2657184
+ },
+ "151": {
+  "de": "Đọc hóa đơn, chứng từ thành số",
+  "nhom": "AI cho công việc văn phòng",
+  "truy_van": [
+   "Đọc hóa đơn, chứng từ thành số",
+   "đọc hóa đơn chứng thành"
+  ],
+  "top": [
+   {
+    "tieu_de": "Đọc - Hiểu Báo Cáo Tài Chính | Tài Chính 101",
+    "link": "https://www.youtube.com/watch?v=NF0macnGe2Y",
+    "view": 608317,
+    "giay": 1064,
+    "kenh": "Duy Thanh Nguyen"
+   },
+   {
+    "tieu_de": "Thiếu 2 điểm đại học, cô làm phục vụ.Đại gia phát hiện tài vật lý, bảo lãnh cô vào đại học, đổi đời!",
+    "link": "https://www.youtube.com/watch?v=bkA1nApxNOA",
+    "view": 255398,
+    "giay": 4813,
+    "kenh": "Tiny Theo Đuổi Phim"
+   },
+   {
+    "tieu_de": "Phim Đáng Xem 2027🩸Chồng Mới Cưới Là Chủ Mưu Án Mạng? Gắn Camera Theo Dõi Vợ! | Kẻ Sát Nhân Bên Gối",
+    "link": "https://www.youtube.com/watch?v=n0-MPhgJHC4",
+    "view": 212724,
+    "giay": 9922,
+    "kenh": "Phim Lồng Tiếng Hay"
+   },
+   {
+    "tieu_de": "Xuyên Không Bị Ép Làm Phò Mã, Chàng Dùng Y Thuật Hiện Đại Cứu Công Chúa Và Chấn Hưng Cả Đế Quốc",
+    "link": "https://www.youtube.com/watch?v=V3aZT5iNN0U",
+    "view": 121518,
+    "giay": 9014,
+    "kenh": "Xuyên không Trung Hoa"
+   },
+   {
+    "tieu_de": "Những điều CẦN TRÁNH khi Công ty lấy Hoá đơn Đầu vào",
+    "link": "https://www.youtube.com/watch?v=cOmcUfEm7U0",
+    "view": 108579,
+    "giay": 1383,
+    "kenh": "Pháp lý Riway"
+   },
+   {
+    "tieu_de": "TẢI HÓA ĐƠN PDF GỐC CỦA NHÀ CUNG CẤP DỄ DÀNG TỪ TRANG Hoadondientu.gdt.gov.vn",
+    "link": "https://www.youtube.com/watch?v=BXcSXjFsjZA",
+    "view": 101552,
+    "giay": 882,
+    "kenh": "KE TOAN THUE A TO Z"
+   },
+   {
+    "tieu_de": "Xuất hóa đơn điện tử Misa",
+    "link": "https://www.youtube.com/watch?v=q07A9f-Sl6A",
+    "view": 74950,
+    "giay": 222,
+    "kenh": "IQ daotaoketoan"
+   },
+   {
+    "tieu_de": "How to Issue Invoices Using Electronic Invoice Software",
+    "link": "https://www.youtube.com/watch?v=rHyqcrrP-eI",
+    "view": 71629,
+    "giay": 155,
+    "kenh": "Kế Toán Việt Hưng Official"
+   }
+  ],
+  "tong_view_top5": 1306536
  }
 }
