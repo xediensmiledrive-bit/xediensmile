@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=V-FmegjJ1V8",
+   "nen_tang": "YouTube",
+   "luot_xem": 3167597,
+   "tieu_de": "Từ A đến Z - 24k.Right - Team B Ray | Rap Việt 2023 [MV Lyrics]"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8c1rSMYAbIU",
+   "nen_tang": "YouTube",
+   "luot_xem": 1503000,
+   "tieu_de": "Hướng Dẫn Đầu Tư Chứng Khoán Cơ Bản Từ A-Z (F0 phải biết) | Cú Thông Thái"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587928,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
   }
  ]
 }

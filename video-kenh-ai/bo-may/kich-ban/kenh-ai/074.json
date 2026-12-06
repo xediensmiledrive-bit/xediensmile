@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Đo lượt xem các",
+ "dong_duoi": "kênh về một bảng",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Ezyz0wIFPHk",
+   "nen_tang": "YouTube",
+   "luot_xem": 2407514,
+   "tieu_de": "Bảng Xếp Hạng Độ Hay Của 42 Movie Doraemon | Doraemon Movie 1 - 42 | Hải Hỏi Chấm"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=mSnG_mDllbs",
+   "nen_tang": "YouTube",
+   "luot_xem": 1623182,
+   "tieu_de": "[Vietsub-FULL]Cả đội bùng nổ diễn xuất!Trò chơi ghế bay siêu hài!|Keep Running Phần 13-Tập6 20250606"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sOvbjoxnor0",
+   "nen_tang": "YouTube",
+   "luot_xem": 564123,
+   "tieu_de": "Pretending To Be \"Ro Toi Choi's\" Brother For Views..?!"
   }
  ]
 }

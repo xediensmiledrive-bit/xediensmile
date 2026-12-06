@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ReMJIchBi2M",
+   "nen_tang": "YouTube",
+   "luot_xem": 4142278,
+   "tieu_de": "A.I LÀ AI? - TẬP 1 | Trấn Thành, Hari Won tranh cãi nảy lửa vì Song trùng, Văn Mai Hương tái mặt"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SL3t_Fxerds",
+   "nen_tang": "YouTube",
+   "luot_xem": 4126346,
+   "tieu_de": "TẤT TẦN TẬT về ĐẦU TƯ CƠ BẢN trong hơn 200 phút | Gerard Do | Tiền tài"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=yZrvuX2rrNk",
+   "nen_tang": "YouTube",
+   "luot_xem": 3404811,
+   "tieu_de": "Where does true motivation come from? The Alchemist | Better Version"
   }
  ]
 }

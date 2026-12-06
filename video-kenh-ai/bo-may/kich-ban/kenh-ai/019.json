@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Dựng video podcast từ",
+ "dong_duoi": "file ghi âm",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
+   "nen_tang": "YouTube",
+   "luot_xem": 350289,
+   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zhRh-9GDn2o",
+   "nen_tang": "YouTube",
+   "luot_xem": 333085,
+   "tieu_de": "POV: Tôi Khổ D*m Ngồi 13 Tiếng Dạy Bạn Edit Video Bằng CapCut (Miễn Phí)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=UDE5eIT2CQk",
+   "nen_tang": "YouTube",
+   "luot_xem": 290583,
+   "tieu_de": "Cách dùng Claude để tạo video minh họa, AI giờ xịn ghê"
   }
  ]
 }

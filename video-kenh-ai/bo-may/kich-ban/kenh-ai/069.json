@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Hàng chờ đăng bài",
+ "dong_duoi": "hủy, khôi phục, đổi giờ",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=IoP5ULA1tSQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 59580609,
+   "tieu_de": "Giang Hải Không Độ Nàng (Orinn Remix) - Gia Huy | Nhạc Remix Căng Cực 2019"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=hGu7BVQy5G0",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 29056484,
+   "tieu_de": "Như Một Người Rưng - Chủ Tịch Mai x Giám Đốc Hà | Official M/V"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=eedlpxUw8zg",
+   "nen_tang": "YouTube",
+   "luot_xem": 17772345,
+   "tieu_de": "CONGB - chờ chút... | TINH HÀ SAY HI [PERFORMANCE]"
   }
  ]
 }

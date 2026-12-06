@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+   "nen_tang": "YouTube",
+   "luot_xem": 466028,
+   "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "nen_tang": "YouTube",
+   "luot_xem": 376685,
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+   "nen_tang": "YouTube",
+   "luot_xem": 131065,
+   "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x"
   }
  ]
 }

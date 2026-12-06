@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=rDpJfmBI9xQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 20867426,
+   "tieu_de": "W/n  -  a b c d x y z n m a s a d (song 24) | 3107"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=k9jsrPrW7ns",
+   "nen_tang": "YouTube",
+   "luot_xem": 20133341,
+   "tieu_de": "GÃ GIANG HỒ (REMIX) |Nhạc HOT TIKTOK 2021 ♪ LẠI MỘT NGÀY NỮA SẮP  TRÔI QUA RỒI ♪"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=aid0xYw1Uw0",
+   "nen_tang": "YouTube",
+   "luot_xem": 6261912,
+   "tieu_de": "MASHUP 7 IN 1 REMIX HOT TIKTOK | CHUYẾN XE CUỘC ĐỜI x CÁNH HOA HÉO TÀN REMIX HOT TIKTOK 2024"
   }
  ]
 }

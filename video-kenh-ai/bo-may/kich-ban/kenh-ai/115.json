@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=CkHd5veb6W0",
+   "nen_tang": "YouTube",
+   "luot_xem": 2832402,
+   "tieu_de": "[Review Phim] Đặc Vụ Kim Tái Khởi Động - Full - Đặc Vụ Tử Thần Tái Xuất Để Giải Cứu Con Gái 2026"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=CbRvd8KC_dc",
+   "nen_tang": "YouTube",
+   "luot_xem": 2354801,
+   "tieu_de": "[Review Phim] Đặc Vụ Chuyên Phá Án Những Tội Phạm IQ 300 | Mèo Review Phim"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=4IXCZwTupek",
+   "nen_tang": "YouTube",
+   "luot_xem": 721896,
+   "tieu_de": "Hitman 47 Full Movie - Full Version | Barcode Killer Movie Review - Full"
   }
  ]
 }

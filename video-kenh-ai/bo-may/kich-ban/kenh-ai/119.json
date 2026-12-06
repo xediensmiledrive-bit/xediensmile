@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Chi phí chạy",
+ "dong_duoi": "agent mỗi tháng",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587939,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+   "nen_tang": "YouTube",
+   "luot_xem": 539259,
+   "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "nen_tang": "YouTube",
+   "luot_xem": 376685,
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)"
   }
  ]
 }

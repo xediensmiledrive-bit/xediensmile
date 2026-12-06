@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "AI đọc mã nguồn",
+ "dong_duoi": "cũ và giải thích",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YSiTcLPcwx0",
+   "nen_tang": "YouTube",
+   "luot_xem": 3954973,
+   "tieu_de": "[FULL] Những Phát Hiện Khó Tin Giải Mã Bí Mật Ngàn Năm Của Kim Tự Tháp Ai Cập | Vũ Trụ Nguyên Thủy"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=q-2IU8O7kRk",
+   "nen_tang": "YouTube",
+   "luot_xem": 1068457,
+   "tieu_de": "Thiên tài IQ 500 ngủ ở công ty, nữ tổng tài hiểu nhầm anh là nhân viên vô dụng ép anh từ chức"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=3jvVnqSlaNc",
+   "nen_tang": "YouTube",
+   "luot_xem": 671431,
+   "tieu_de": "TÓM TẮT TOÀN BỘ KINH THÁNH TRONG 58 PHÚT |  Dat Hoang | Thế Giới"
   }
  ]
 }

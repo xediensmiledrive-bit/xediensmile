@@ -116,5 +116,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=rWLRzQQrZA8",
+   "nen_tang": "YouTube",
+   "luot_xem": 234383,
+   "tieu_de": "Hiểu về Google VEO 3. Hướng dẫn tạo video AI trong chưa tới 2 phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Kf_ZCXkOlXY",
+   "nen_tang": "YouTube",
+   "luot_xem": 130509,
+   "tieu_de": "Cách làm VIDEO AI VEO 3.1 TỰ ĐỘNG đồng nhất nhân vật KIẾM TIỀN ĐA KÊNH từ A-Z mới nhất năm 2026"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1F5j-hisQEg",
+   "nen_tang": "YouTube",
+   "luot_xem": 102358,
+   "tieu_de": "How to create AI VEO 3.1 VIDEOS lasting from 8 SECONDS to over 1 MINUTE | Multi-field MONEY MAKIN..."
+  }
  ]
 }

@@ -20,7 +20,7 @@
   function moc(kb, s, canh, giay) { const c = kb.canh[Math.min(s.tu + (canh || 0), kb.canh.length - 1)]; return c.bd - s.bd + (giay || 0); }
 
   function viTri(kb, s, e, tS) {
-    let xoay = e.xoay ?? 0, x = e.x ?? .5, y = e.y ?? .7, tu = null, huong = e.huong, co = e.co, dangDi = false;
+    const them = {}; let xoay = e.xoay ?? 0, x = e.x ?? .5, y = e.y ?? .7, tu = null, huong = e.huong, co = e.co, dangDi = false;
     if (e.kf && e.kf.length) {
       const k = e.kf.map(([c, g, o]) => ({ t: moc(kb, s, c, g), ...o }));
       let a = k[0], b = k[0];
@@ -28,12 +28,13 @@
       if (tS < k[0].t) { a = b = k[0]; }
       const q = b === a ? 1 : kep((tS - a.t) / Math.max(.01, b.t - a.t)), qe = e.deu ? q : de.vaoRa(q);
       const ax = a.x ?? x, ay = a.y ?? y, bx = b.x ?? ax, by = b.y ?? ay;
-      x = lerp(ax, bx, qe); y = lerp(ay, by, qe); xoay = lerp(a.xoay ?? e.xoay ?? 0, b.xoay ?? a.xoay ?? e.xoay ?? 0, qe); co = lerp(a.co ?? co ?? 1, b.co ?? a.co ?? co ?? 1, qe);
+      x = lerp(ax, bx, qe); y = lerp(ay, by, qe); xoay = lerp(a.xoay ?? e.xoay ?? 0, b.xoay ?? a.xoay ?? e.xoay ?? 0, qe);
+      for (const key of new Set([...Object.keys(a), ...Object.keys(b)])) { if (['t', 'x', 'y', 'co', 'xoay', 'huong'].includes(key)) continue; const va = a[key] ?? b[key], vb = b[key] ?? a[key]; if (typeof va === 'number') them[key] = lerp(va, vb, qe); else if (va != null) them[key] = q >= 1 ? vb : va; } co = lerp(a.co ?? co ?? 1, b.co ?? a.co ?? co ?? 1, qe);
       dangDi = b !== a && q > 0 && q < 1 && (Math.abs(bx - ax) + Math.abs(by - ay)) > .005;
       tu = dangDi ? (a.tu_the_di || 'di') : (q >= 1 ? b.tu_the : a.tu_the) || null;
       if (dangDi && a.huong == null) huong = bx < ax ? -1 : 1; else huong = (q >= 1 ? b.huong : a.huong) ?? huong;
     }
-    return { x, y, tu, huong, co, dangDi, xoay };
+    return { x, y, tu, huong, co, dangDi, xoay, them };
   }
 
   // ---------- chú thích tay ----------
@@ -134,10 +135,10 @@
       if (v <= 0) return;
       let an = 1; if (e.ra) { const mr = moc(kb, s, e.ra[0], e.ra[1]); an = 1 - doan(tS, mr, mr + .4); if (an <= 0) return; }
       ctx.save(); ctx.globalAlpha *= an;
-      if (e.ve) veChuThich(ctx, e, v, st, M, ax, j);
+      if (e.ve) V.SanKhau.veChuThich(ctx, e, v, st, M, ax, j);
       else {
         const p = viTri(kb, s, e, tS); if (e.vet && e.kf) veVet(ctx, kb, s, e, tS, M, ax);
-        const e2 = { ...e, co: p.co ?? e.co, xoay: p.xoay }; if (p.huong != null) e2.huong = p.huong;
+        const e2 = { ...e, ...p.them, co: p.co ?? e.co, xoay: p.xoay }; if (p.huong != null) e2.huong = p.huong;
         if (e.nguoi && p.tu) e2.nguoi = p.tu; if (p.dangDi) e2.pha = st.t * 9;
         if (e.nhay) { const q = Math.sin(st.t * (e.nhay_toc || 3) + j) * e.nhay; p.y -= Math.abs(q) * .004; }
         S.dung(ctx, e2, p.x * W, p.y * H, v, st, 40 + j);

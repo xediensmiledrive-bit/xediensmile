@@ -1,0 +1,624 @@
+{
+ "ten": "Mở tiệm xe điện từ con số 0",
+ "kenh": "smile",
+ "phong_cach": "11-mat-cat",
+ "mat_cat": {
+  "loai": "phong",
+  "chu": "XE ĐIỆN",
+  "toi": true
+ },
+ "nguon": "https://xediensmile.com",
+ "canh": [
+  {
+   "loi": "Bạn vừa thuê được một mặt bằng trống, tối om.",
+   "loi_en": "You just rented an empty shop space, pitch dark.",
+   "nhan_manh": [
+    "tối om"
+   ],
+   "chuong": "Mở tiệm xe điện",
+   "nen": "ngay",
+   "toi": true,
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Việc đầu tiên: kéo điện, lắp đèn.",
+   "loi_en": "First job: run the power, hang the lights.",
+   "nhan_manh": [
+    "kéo điện",
+    "lắp đèn"
+   ],
+   "nen": "ngay",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Kệ phụ tùng kê sát tường trong cùng.",
+   "loi_en": "Parts shelves go against the back wall.",
+   "nhan_manh": [
+    "sát tường"
+   ],
+   "nen": "ngay",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Xe trưng bày đặt ngay cửa, đầu quay ra đường.",
+   "loi_en": "Display bikes sit by the door, facing the street.",
+   "nhan_manh": [
+    "ngay cửa"
+   ],
+   "nen": "ngay",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Góc sạc để cuối tiệm, chừa lối cho nhiệt thoát ra.",
+   "loi_en": "The charging corner sits at the back, with room for heat to escape.",
+   "nhan_manh": [
+    "nhiệt thoát ra"
+   ],
+   "nen": "chieu",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Nhưng ban đêm, kẻ gian lại rình ngoài cửa.",
+   "loi_en": "But at night, thieves lurk outside.",
+   "nhan_manh": [
+    "kẻ gian"
+   ],
+   "nen": "dem",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Thế là bạn lắp camera và khóa chống trộm.",
+   "loi_en": "So you install cameras and anti-theft locks.",
+   "nhan_manh": [
+    "camera",
+    "khóa chống trộm"
+   ],
+   "nen": "dem",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Sáng ra, khách vào là thấy xe, thấy giá, thấy bảo hành.",
+   "loi_en": "In the morning, customers see the bikes, the prices, the warranty.",
+   "nhan_manh": [
+    "thấy giá",
+    "bảo hành"
+   ],
+   "nen": "sang",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Chúc mừng, bạn đã có một tiệm xe điện chuẩn.",
+   "loi_en": "Congrats, you now have a proper EV shop.",
+   "nhan_manh": [
+    "tiệm xe điện chuẩn"
+   ],
+   "nen": "sang",
+   "tieu_de": "Tiệm xe điện chuẩn",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Cần nguồn xe sỉ chính hãng, tìm Xe Điện Smile.",
+   "loi_en": "Need genuine wholesale bikes? Find Xe Dien Smile.",
+   "nhan_manh": [
+    "Xe Điện Smile"
+   ],
+   "nen": "sang",
+   "so": "088.889.8850",
+   "thoi_luong": 3.4
+  }
+ ],
+ "san_khau": [
+  {
+   "tu": 0,
+   "den": 9,
+   "dung": [
+    {
+     "nguoi": "dung",
+     "balo": true,
+     "x": 0.3,
+     "y": 0.599,
+     "co": 1.7,
+     "vao": 0,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "x": 0.02
+       }
+      ],
+      [
+       0,
+       2.2,
+       {
+        "x": 0.3
+       }
+      ],
+      [
+       1,
+       0,
+       {
+        "x": 0.3,
+        "tu_the": "chi"
+       }
+      ],
+      [
+       2,
+       0,
+       {
+        "x": 0.3,
+        "tu_the": "dung"
+       }
+      ],
+      [
+       3,
+       0,
+       {
+        "x": 0.24
+       }
+      ],
+      [
+       4,
+       1.6,
+       {
+        "x": 0.24,
+        "tu_the": "chi"
+       }
+      ],
+      [
+       5,
+       0,
+       {
+        "x": 0.24,
+        "tu_the": "dung"
+       }
+      ],
+      [
+       5,
+       0.1,
+       {
+        "x": 0.62
+       }
+      ],
+      [
+       7,
+       0,
+       {
+        "x": 0.62,
+        "tu_the": "vay"
+       }
+      ],
+      [
+       8,
+       0,
+       {
+        "x": 0.62,
+        "tu_the": "trao"
+       }
+      ]
+     ]
+    },
+    {
+     "ve": "mui-ten",
+     "diem": [
+      [
+       0.06,
+       0.63
+      ],
+      [
+       0.18,
+       0.66
+      ],
+      [
+       0.28,
+       0.64
+      ]
+     ],
+     "net": true,
+     "vao": 0.6,
+     "ra": [
+      1,
+      0
+     ]
+    },
+    {
+     "vat": "den-tran",
+     "x": 0.36,
+     "y": 0.4375,
+     "co": 0.7,
+     "canh": 1,
+     "vao": 0.3
+    },
+    {
+     "vat": "den-tran",
+     "x": 0.72,
+     "y": 0.4375,
+     "co": 0.7,
+     "canh": 1,
+     "vao": 0.7
+    },
+    {
+     "nhan": "Điện + đèn",
+     "phu": "đi dây âm tường, 2 đèn LED",
+     "x": 0.54,
+     "y": 0.27,
+     "canh": 1,
+     "vao": 1,
+     "ra": [
+      2,
+      0
+     ]
+    },
+    {
+     "vat": "ke-hang",
+     "x": 0.86,
+     "y": 0.599,
+     "co": 0.75,
+     "canh": 2,
+     "vao": 0.2
+    },
+    {
+     "ve": "mui-ten",
+     "diem": [
+      [
+       0.62,
+       0.5
+      ],
+      [
+       0.74,
+       0.47
+      ],
+      [
+       0.8,
+       0.5
+      ]
+     ],
+     "canh": 2,
+     "vao": 0.9,
+     "ra": [
+      3,
+      0
+     ]
+    },
+    {
+     "nhan": "Kệ phụ tùng",
+     "x": 0.62,
+     "y": 0.27,
+     "canh": 2,
+     "vao": 1.1,
+     "ra": [
+      3,
+      0
+     ]
+    },
+    {
+     "vat": "xe-dien-2",
+     "x": 0.4,
+     "y": 0.599,
+     "co": 0.85,
+     "huong": -1,
+     "canh": 3,
+     "vao": 0.1
+    },
+    {
+     "vat": "xe-dien-2",
+     "x": 0.6,
+     "y": 0.599,
+     "co": 0.85,
+     "huong": -1,
+     "canh": 3,
+     "vao": 0.45,
+     "mau": true
+    },
+    {
+     "ve": "mui-ten",
+     "diem": [
+      [
+       0.36,
+       0.48
+      ],
+      [
+       0.2,
+       0.46
+      ],
+      [
+       0.06,
+       0.5
+      ]
+     ],
+     "net": true,
+     "canh": 3,
+     "vao": 1,
+     "ra": [
+      4,
+      0
+     ]
+    },
+    {
+     "nhan": "Đầu xe ra đường",
+     "x": 0.36,
+     "y": 0.27,
+     "canh": 3,
+     "vao": 1.2,
+     "ra": [
+      4,
+      0
+     ]
+    },
+    {
+     "vat": "tru-sac",
+     "x": 0.72,
+     "y": 0.599,
+     "co": 0.7,
+     "canh": 4,
+     "vao": 0.1
+    },
+    {
+     "ve": "duong",
+     "diem": [
+      [
+       0.74,
+       0.47
+      ],
+      [
+       0.76,
+       0.42
+      ],
+      [
+       0.8,
+       0.39
+      ],
+      [
+       0.9,
+       0.38
+      ]
+     ],
+     "canh": 4,
+     "vao": 0.8,
+     "ra": [
+      5,
+      0
+     ]
+    },
+    {
+     "ve": "khoi",
+     "x": 0.76,
+     "y": 0.47,
+     "co": 0.6,
+     "canh": 4,
+     "vao": 0.8,
+     "ra": [
+      5,
+      0
+     ]
+    },
+    {
+     "nhan": "Thoát nhiệt",
+     "phu": "pin sạc cần thông gió",
+     "x": 0.6,
+     "y": 0.27,
+     "canh": 4,
+     "vao": 1.2,
+     "ra": [
+      5,
+      0
+     ]
+    },
+    {
+     "nguoi": "di",
+     "x": 0.06,
+     "y": 0.599,
+     "co": 1.6,
+     "mau_ao": "#1b1d24",
+     "canh": 5,
+     "vao": 0.2,
+     "kf": [
+      [
+       5,
+       0.2,
+       {
+        "x": -0.08
+       }
+      ],
+      [
+       5,
+       1.8,
+       {
+        "x": 0.07,
+        "tu_the": "chi",
+        "huong": 1
+       }
+      ],
+      [
+       6,
+       1.8,
+       {
+        "x": 0.07
+       }
+      ],
+      [
+       6,
+       2.8,
+       {
+        "x": -0.12
+       }
+      ]
+     ],
+     "ra": [
+      6,
+      2.8
+     ]
+    },
+    {
+     "ve": "bong-nghi",
+     "chu": "?",
+     "x": 0.22,
+     "y": 0.4,
+     "tu": [
+      0.07,
+      0.5
+     ],
+     "co": 0.7,
+     "canh": 5,
+     "vao": 1.2,
+     "ra": [
+      6,
+      0.4
+     ]
+    },
+    {
+     "vat": "khien",
+     "x": 0.17,
+     "y": 0.43,
+     "co": 0.5,
+     "canh": 6,
+     "vao": 0.3
+    },
+    {
+     "ve": "tia-sang",
+     "x": 0.17,
+     "y": 0.4,
+     "co": 0.9,
+     "canh": 6,
+     "vao": 0.8,
+     "ra": [
+      7,
+      0
+     ]
+    },
+    {
+     "nhan": "Camera + khóa",
+     "phu": "báo động về điện thoại",
+     "x": 0.5,
+     "y": 0.27,
+     "canh": 6,
+     "vao": 1,
+     "ra": [
+      7,
+      0
+     ]
+    },
+    {
+     "nguoi": "di",
+     "toc": true,
+     "x": 0.45,
+     "y": 0.599,
+     "co": 1.6,
+     "mau_ao": "#3b6fd8",
+     "canh": 7,
+     "vao": 0,
+     "kf": [
+      [
+       7,
+       0,
+       {
+        "x": -0.06
+       }
+      ],
+      [
+       7,
+       2,
+       {
+        "x": 0.47
+       }
+      ]
+     ]
+    },
+    {
+     "ve": "tich",
+     "x": 0.47,
+     "y": 0.47,
+     "canh": 7,
+     "vao": 2.2
+    },
+    {
+     "nhan": "Tiệm xe điện chuẩn",
+     "phu": "sáng, sạch, an toàn",
+     "x": 0.55,
+     "y": 0.27,
+     "canh": 9,
+     "vao": 0.2
+    }
+   ],
+   "kf_quay": [
+    [
+     0,
+     0,
+     {
+      "zoom": 1.0,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    [
+     1,
+     0,
+     {
+      "zoom": 1.12,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    [
+     3,
+     0,
+     {
+      "zoom": 1.12,
+      "tam": [
+       0.42,
+       0.5
+      ]
+     }
+    ],
+    [
+     4,
+     0,
+     {
+      "zoom": 1.15,
+      "tam": [
+       0.7,
+       0.5
+      ]
+     }
+    ],
+    [
+     5,
+     0,
+     {
+      "zoom": 1.05,
+      "tam": [
+       0.3,
+       0.5
+      ]
+     }
+    ],
+    [
+     7,
+     0,
+     {
+      "zoom": 1.0,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    [
+     9,
+     0,
+     {
+      "zoom": 1.06,
+      "tam": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=5Me5t2wzkfA",
+   "nen_tang": "YouTube",
+   "luot_xem": 24745,
+   "tieu_de": "Waves WLM Loudness Meter plugin demonstration"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=uHTspIxJsPY",
+   "nen_tang": "YouTube",
+   "luot_xem": 15025,
+   "tieu_de": "MixChecker Pro - Double Check your Mix"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=oSLZrTIvgIU",
+   "nen_tang": "YouTube",
+   "luot_xem": 4314,
+   "tieu_de": "Compress It Like An Idiot - Mastering Masterminds"
   }
  ]
 }

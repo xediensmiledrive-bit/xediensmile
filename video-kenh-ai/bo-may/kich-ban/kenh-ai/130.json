@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=yqioOx2mukE",
+   "nen_tang": "YouTube",
+   "luot_xem": 4607955,
+   "tieu_de": "ĐỪNG ĐÓNG VAI NẠN NHÂN - WENDY THẢO X V2T MEDIA | OFFICIAL MUSIC VIDEO"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=2lqmsSm9qWo",
+   "nen_tang": "YouTube",
+   "luot_xem": 2934630,
+   "tieu_de": "[Review Phim] Ở Tù 10 Năm Với IQ 300 | Review Phim Hàn Hay"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=VLtIDRcYfTU",
+   "nen_tang": "YouTube",
+   "luot_xem": 1686251,
+   "tieu_de": "What to say when you don't know what to say? | Communication skills everyone needs | iammaitrang"
   }
  ]
 }

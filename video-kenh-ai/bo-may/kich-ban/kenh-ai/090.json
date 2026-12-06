@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=c6dnCnQYoLI",
+   "nen_tang": "YouTube",
+   "luot_xem": 73046,
+   "tieu_de": "Đồng bộ dữ liệu từ Google Sheet sang Excel"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=lXo1hm_Uxk4",
+   "nen_tang": "YouTube",
+   "luot_xem": 45624,
+   "tieu_de": "Tự động hóa mọi công việc với Google Apps Script – Hướng dẫn chi tiết từ A–Z"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=aJcfVCLqcKQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 42109,
+   "tieu_de": "Hướng Dẫn AppSheet Mới Nhất 2026 | Tạo App Bằng Google Sheet No-Code Từ A-Z"
   }
  ]
 }

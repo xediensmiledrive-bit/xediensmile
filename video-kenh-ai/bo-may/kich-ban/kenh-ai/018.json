@@ -99,5 +99,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=59IKR_YVeps",
+   "nen_tang": "YouTube",
+   "luot_xem": 34428384,
+   "tieu_de": "Đen x Kimmese x Lynk Lee - Mashup Rapcoustic 5"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SL3t_Fxerds",
+   "nen_tang": "YouTube",
+   "luot_xem": 4126346,
+   "tieu_de": "TẤT TẦN TẬT về ĐẦU TƯ CƠ BẢN trong hơn 200 phút | Gerard Do | Tiền tài"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=a9GnbpR96Ow",
+   "nen_tang": "YouTube",
+   "luot_xem": 1693653,
+   "tieu_de": "Làm chủ câu bị động (Passive Voice) trong 5 phút [Ngữ pháp tiếng Anh cơ bản - Các loại câu #6]"
+  }
  ]
 }

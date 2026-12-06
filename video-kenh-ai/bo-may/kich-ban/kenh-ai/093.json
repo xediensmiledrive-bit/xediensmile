@@ -104,5 +104,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=sqFzDYlm9H0",
+   "nen_tang": "YouTube",
+   "luot_xem": 1410865,
+   "tieu_de": "Thành thạo Pivot table excel trong 17 phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Za8SEJqrGNs",
+   "nen_tang": "YouTube",
+   "luot_xem": 1199143,
+   "tieu_de": "Learn Excel - Lesson 1: Office Excel for Beginners | Basic Excel for Beginners"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=XG1W44qfbYY",
+   "nen_tang": "YouTube",
+   "luot_xem": 1181621,
+   "tieu_de": "Bài 1: Excel cơ bản cho người mới bắt đầu"
+  }
  ]
 }

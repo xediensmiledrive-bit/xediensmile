@@ -6,7 +6,7 @@ import json, re, sys, glob, os, csv
 GOC = os.path.dirname(os.path.abspath(__file__))
 # Kênh AI giữ 10, 06, 05 + 11-14 (CoreSol giữ 01, 02, 03, 07, 08, 09; 04 để Smile). Chưa có 11-14 thì lùi về 3 khuôn.
 CO = sorted(f[:-3] for f in os.listdir(os.path.join(GOC, "bo-may", "phong-cach")) if f.endswith(".js"))
-KHUON7 = ["10-chu-dong-ap-phich", "06-tro-choi-dien-tu", "05-ban-ve-ky-thuat"] + [x for x in CO if x[:2] in ("11", "12", "13", "14")]
+KHUON7 = ["10-chu-dong-ap-phich", "06-tro-choi-dien-tu", "05-ban-ve-ky-thuat"] + [x for x in CO if x[:2] in ("14", "15")]
 KHUON = KHUON7
 HINH = set("nguoi nguoi-non nha cua-hang xe-dap xe-dien mat-troi trang may sao dong-ho khien tim dia-cau chip-ai bieu-do cau-thang cua tien toa-nha ghim dien-thoai bong-den ten-lua tay pin cay muc-tieu".split())
 TU = [("chi phí|tiền|giá|đồng|tín dụng|thu nhập|bán|kiếm", "tien"), ("giờ|đêm|phút|ngày|lịch|giây|sáng", "dong-ho"),
@@ -33,6 +33,10 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
         n = int(c["so_de"]); nhom = de.get(str(n), {}).get("nhom", "")
         if not 6 <= len(c["canh"]) <= 14: loi.append(f"{n}: {len(c['canh'])} cảnh")
         c["canh"][0]["chuong"] = "Khám Phá AI · " + nhom
+        if c["phong_cach"].startswith("14"):
+            t = c["ten"]; w = t.split(":", 1) if ":" in t else None
+            if not w: x = t.split(); h = (len(x) + 1) // 2; w = [" ".join(x[:h]), " ".join(x[h:])]
+            c["dong_tren"], c["dong_duoi"] = w[0].strip(), w[1].strip(); c["ten_kenh"] = "Khám Phá AI"
         cc = ct.get(str(n))
         if cc: c["can_cu"] = [{"link": x["link"], "nen_tang": "YouTube Shorts" if (x.get("giay") or 999) <= 180 else "YouTube", "luot_xem": x["view"], "tieu_de": x["tieu_de"]} for x in cc["top"][:3] if x.get("view")]
         else: loi.append(f"{n}: chưa có căn cứ content thắng")

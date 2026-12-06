@@ -13,10 +13,10 @@
   Object.assign(V.DAO_CU, {
     'lua': { kt: [140, 150], ve(g, t, k) {
       g.que([[18, 140], [122, 118]], 16, 'go'); g.que([[18, 118], [122, 140]], 16, 'go');
-      for (let i = 0; i < 7; i++) g.hinh(C(14 + i * 19, 146, 9), 'da');
+      for (let i = 0; i < 7; i++) g.hinh(C(14 + i * 19, 146, 9), 'soi');
       g.hinh(lua(70, 128, 96, 130 + Math.sin(t * 7) * 8, t, 0), 'lua'); g.hinh(lua(70, 128, 54, 78 + Math.sin(t * 11) * 6, t, 2), 'luaTrong'); } },
     'duoc': { kt: [40, 150], ve(g, t) { g.que([[20, 150], [20, 60]], 9, 'go'); g.hinh(lua(20, 62, 34, 56 + Math.sin(t * 9) * 5, t, 1), 'lua'); g.hinh(lua(20, 62, 16, 30, t, 3), 'luaTrong'); } },
-    'tuong-da': { kt: [80, 300], ve(g, t, k) { const n = k.so_hang || 9, h = 300 / n; for (let i = 0; i < n; i++) { const o = i % 2 ? 0 : 8; g.hinh(R(4 + o, i * h + 2, 66, h - 4, 6), 'da'); } } },
+    'tuong-da': { kt: [80, 300], ve(g, t, k) { const n = k.so_hang || 9, h = 300 / n; for (let i = 0; i < n; i++) { const o = i % 2 ? 0 : 8; g.hinh(R(4 + o, i * h + 2, 66, h - 4, 6), 'soi'); } } },
     'giuong-go': { kt: [260, 90], ve(g) { g.hinh(R(0, 20, 260, 26, 6), 'go'); g.que([[14, 46], [14, 90]], 12, 'go'); g.que([[246, 46], [246, 90]], 12, 'go'); g.que([[130, 46], [130, 90]], 10, 'go'); g.hinh('M6 22 Q60 -6 130 8 Q200 -6 254 22 Z', 'co'); } },
     'ke-hang': { kt: [260, 320], ve(g, t, k) { g.que([[10, 320], [10, 0]], 12, 'kim'); g.que([[250, 320], [250, 0]], 12, 'kim'); for (let i = 0; i < 4; i++) { g.hinh(R(0, 70 + i * 80, 260, 10), 'kim'); if (k.day !== false) for (let j = 0; j < 4; j++) g.hinh(R(22 + j * 58, 70 + i * 80 - 44, 44, 44, 6), (i + j) % 3 ? 'phu' : 'nhan'); } } },
     'tru-sac': { kt: [110, 280], ve(g, t, k) { g.hinh(R(10, 0, 90, 260, 18), 'khoi'); g.hinh(R(24, 26, 62, 70, 8), 'sang'); g.hinh(R(0, 256, 110, 24, 6), 'phu');
@@ -37,6 +37,6 @@
       g.hinh('M120 76 L150 30 L170 30 L150 76 Z', 'phu'); g.que([[150, 30], [176, 18]], 8, 'kim'); g.hinh(R(120, 62, 80, 16, 8), 'nhan'); g.hinh(C(270, 96, 8), 'sang'); } },
   });
   // Vai mới mà phong cách cũ chưa gán màu: lấy màu 'khoi' cho khỏi mất hình
-  const goc = V.taoBut; const MOI = ['go', 'kim', 'lua', 'luaTrong', 'da', 'co', 'loi', 'lop', 'kinh', 'kinhGong'];
+  const goc = V.taoBut; const MOI = ['go', 'kim', 'lua', 'luaTrong', 'soi', 'co', 'loi', 'lop', 'kinh', 'kinhGong'];
   V.taoBut = function (ctx, mau, p, veDan) { const m2 = (vai) => { const r = mau(vai); if (r || !MOI.includes(vai)) return r; return vai === 'luaTrong' ? mau('sang') || mau('khoi') : mau('khoi'); }; return goc(ctx, m2, p, veDan); };
 })();

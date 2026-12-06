@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Chia việc lớn thành",
+ "dong_duoi": "bước nhỏ cho AI",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=kjNyRO1XBUU",
+   "nen_tang": "YouTube",
+   "luot_xem": 7103149,
+   "tieu_de": "NGUYENN | ĐI QUA CƠN GIÔNG CỦA CHÍNH MÌNH | OFFICIAL MV"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=CtJGLqzviq8",
+   "nen_tang": "YouTube",
+   "luot_xem": 4388543,
+   "tieu_de": "AN VŨ | (Full) Khi Ta Lớn | Đặt bàn tay lên trán nghĩ bao điều..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SL3t_Fxerds",
+   "nen_tang": "YouTube",
+   "luot_xem": 4126357,
+   "tieu_de": "TẤT TẦN TẬT về ĐẦU TƯ CƠ BẢN trong hơn 200 phút | Gerard Do | Tiền tài"
   }
  ]
 }

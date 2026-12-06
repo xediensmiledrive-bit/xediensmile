@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Làm video giải thích bằng",
+ "dong_duoi": "chữ và số động",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=rkUygC0H1_o",
+   "nen_tang": "YouTube",
+   "luot_xem": 2231548,
+   "tieu_de": "Hướng dẫn A-Z CAPCUT  -  Phần mềm Edit hiệu ứng siêu đỉnh trên điện thoại | QuạHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561241,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zhRh-9GDn2o",
+   "nen_tang": "YouTube",
+   "luot_xem": 333077,
+   "tieu_de": "POV: Tôi Khổ D*m Ngồi 13 Tiếng Dạy Bạn Edit Video Bằng CapCut (Miễn Phí)"
   }
  ]
 }

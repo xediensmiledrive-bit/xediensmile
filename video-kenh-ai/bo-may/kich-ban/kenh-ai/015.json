@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -113,6 +113,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Rm3oqK4ENN8",
+   "nen_tang": "YouTube",
+   "luot_xem": 856314,
+   "tieu_de": "Đi nhận xe mới: 7 bước ko nên bỏ qua để ko cãi nhau trước khi ra khỏi showroom | TIPCAR TV"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=2gEOndrbnno",
+   "nen_tang": "YouTube",
+   "luot_xem": 758799,
+   "tieu_de": "Cách nộp  LỆ PHÍ TRƯỚC BẠ XE online chỉ 5 phút thực hiện"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=5lmPzVKwI3A",
+   "nen_tang": "YouTube",
+   "luot_xem": 531927,
+   "tieu_de": "Instructions for full vehicle registration from January 1, 2025"
   }
  ]
 }

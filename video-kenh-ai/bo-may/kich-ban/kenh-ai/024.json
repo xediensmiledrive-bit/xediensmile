@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Chọn giọng Bắc, Trung,",
+ "dong_duoi": "Nam cho từng kênh",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=8UwKhtdB3sQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 25505279,
+   "tieu_de": "Kén Cá Chọn Canh - Hòa Minzy x Tuấn Cry x Masew | Official Music Video (Genshin Impact)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=haONoWrabV8",
+   "nen_tang": "YouTube",
+   "luot_xem": 16734587,
+   "tieu_de": "Tuyển Tập Dân Ca Trữ Tình Bắc Trung Bộ Say Đắm Bao Con Tim Người Nghe | Sàn Chiến Giọng Hát Mùa 1"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=xdkJN20yQu8",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 10404957,
+   "tieu_de": "(Hoạt hình Anbecks) BẮC BLING (BẮC NINH) | HÒA MINZY ft NS XUÂN HINH x MASEW x TUẤN CRY"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=KVOtl-9ha8A",
+   "nen_tang": "YouTube",
+   "luot_xem": 6431052,
+   "tieu_de": "🔴TRỰC TIẾP: TIMOR-LESTE - VIỆT NAM | ASEAN HYUNDAI CUP 2026"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BarSx8yTQLY",
+   "nen_tang": "YouTube",
+   "luot_xem": 4457253,
+   "tieu_de": "Bản Cover ĐANG HOT TIKTOK | HOA PHẬN ÁI LƯU - Chân CaCa x Ca Sĩ Giấu Mặt | Official Music Video"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BB5GTc3ljWE",
+   "nen_tang": "YouTube",
+   "luot_xem": 3937369,
+   "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 8: Phiên Bản Khi Yêu Của Tôi "
   }
  ]
 }

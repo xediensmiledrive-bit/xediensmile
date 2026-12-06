@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -102,6 +102,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=yWE1IgJae38",
+   "nen_tang": "YouTube",
+   "luot_xem": 2296316,
+   "tieu_de": "A.I LÀ AI? - Tập 9 | Hương Tràm , song trùng Bảo Anh được Host Trấn Thành “tỏ tình” bất ngờ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=kv4_6YM7zp4",
+   "nen_tang": "YouTube",
+   "luot_xem": 1081073,
+   "tieu_de": "Tổng tài giả què để thử lòng Vợ nhà quê, ai ngờ cô không chê bai còn hết lòng chăm sóc #phimhay"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "nen_tang": "YouTube",
+   "luot_xem": 551600,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
   }
  ]
 }

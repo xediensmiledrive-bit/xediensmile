@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=p230k5yTldI",
+   "nen_tang": "YouTube",
+   "luot_xem": 970210,
+   "tieu_de": "Hacker đã hack trộm tài khoản Facebook, Gmail của bạn ra sao? Làm sao phòng tránh?"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=GCh2uyZdaug",
+   "nen_tang": "YouTube",
+   "luot_xem": 728955,
+   "tieu_de": "Tắt Ngay 3 Tính Năng Trên Điện Thoại Kẻo Mất Sạch Tiền"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=g5znv93jL1c",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 303010,
+   "tieu_de": "When using Zalo, you should check regularly to avoid being tracked."
   }
  ]
 }

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Bóc lời từ video bằng",
+ "dong_duoi": "AI, độ chính xác thật",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=p1SF1RRurTg",
+   "nen_tang": "YouTube",
+   "luot_xem": 14549555,
+   "tieu_de": "Humans are more evil than Monsters - Monster Movie Review Monster Monster"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=r1BK7n8zxVM",
+   "nen_tang": "YouTube",
+   "luot_xem": 6151345,
+   "tieu_de": "Review Phim | Động Nhầm Cô Gái Có IQ 1000 Và Màn Quay Xe Báo Thù Cực Gắt"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=2lqmsSm9qWo",
+   "nen_tang": "YouTube",
+   "luot_xem": 2934596,
+   "tieu_de": "[Review Phim] Ở Tù 10 Năm Với IQ 300 | Review Phim Hàn Hay"
   }
  ]
 }

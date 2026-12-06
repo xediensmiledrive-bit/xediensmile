@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+   "nen_tang": "YouTube",
+   "luot_xem": 3277256,
+   "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720192,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
   }
  ]
 }

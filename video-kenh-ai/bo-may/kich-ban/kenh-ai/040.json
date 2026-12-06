@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=49ZzFLazh84",
+   "nen_tang": "YouTube",
+   "luot_xem": 40407419,
+   "tieu_de": "QUANG ĐĂNG TRẦN - ANH ĐÃ KHÔNG BIẾT CÁCH YÊU EM | OFFICIAL | Những gì đã qua liệu rằng có ý nghĩa gì"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=hTZxbfyaVBU",
+   "nen_tang": "YouTube",
+   "luot_xem": 17279755,
+   "tieu_de": "Giọng ải giọng ai 5 | Tập 5 Full: Vỡ òa khi BB Trần, Quang Đăng & loạt celeb \"hóa thân\" làm thí sinh"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=d5Hsu5TBl3Q",
+   "nen_tang": "YouTube",
+   "luot_xem": 11229829,
+   "tieu_de": "Giọng ải giọng ai 5 | Tập 2 Full: Trường Giang \"khóc ngất\" khi bị Miu Lê \"trả thù\" sau 2 năm gặp lại"
   }
  ]
 }

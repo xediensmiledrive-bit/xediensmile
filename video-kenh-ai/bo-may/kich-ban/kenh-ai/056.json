@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=My_Dxz5YGwk",
+   "nen_tang": "YouTube",
+   "luot_xem": 627665,
+   "tieu_de": "Tạo nhân vật hoạt hình nói chuyện bằng AI (miễn phí) | Biến ảnh tĩnh thành video sinh động cực dễ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561255,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zhRh-9GDn2o",
+   "nen_tang": "YouTube",
+   "luot_xem": 333085,
+   "tieu_de": "POV: Tôi Khổ D*m Ngồi 13 Tiếng Dạy Bạn Edit Video Bằng CapCut (Miễn Phí)"
   }
  ]
 }

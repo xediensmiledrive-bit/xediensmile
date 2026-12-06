@@ -100,5 +100,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+   "nen_tang": "YouTube",
+   "luot_xem": 3277256,
+   "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=FmbKnhhO1rg",
+   "nen_tang": "YouTube",
+   "luot_xem": 1168255,
+   "tieu_de": "Lỗi Lầm Em Mang Đi (Thazh Remix) - Anh Không Biết Người Ấy Sẽ Yêu Em Như Thế Nào Remix TikTok"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=vrzn1w0tuk4",
+   "nen_tang": "YouTube",
+   "luot_xem": 1116679,
+   "tieu_de": "KẺ SINH TỒN TỘI LỖI - Phim Chiếu Rạp Mỹ Hot 2025 (full Thuyết Minh)"
+  }
  ]
 }

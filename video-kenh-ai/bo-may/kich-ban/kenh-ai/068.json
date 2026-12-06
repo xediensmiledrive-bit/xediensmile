@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=A0ODlR67978",
+   "nen_tang": "YouTube",
+   "luot_xem": 102268,
+   "tieu_de": "14 Điều Mình Làm SAU Khi Đăng Video YouTube Để Có Thêm Lượt Xem"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=jK0chS_MwCE",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 96501,
+   "tieu_de": "How to post Facebook posts to get many views"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=D0GTd8WDyFE",
+   "nen_tang": "YouTube",
+   "luot_xem": 94663,
+   "tieu_de": "Toàn bộ về Kiếm Tiền Facebook và Chính Sách Nội Dung được cập nhật mới nhất năm 2026"
   }
  ]
 }

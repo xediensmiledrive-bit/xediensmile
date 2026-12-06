@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=4h3zOonOm_I",
+   "nen_tang": "YouTube",
+   "luot_xem": 13112335,
+   "tieu_de": "Gương Mặt Lạ Lẫm - Mr Siro (Lyrics Video)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ovwFJb1IXoI",
+   "nen_tang": "YouTube",
+   "luot_xem": 10019193,
+   "tieu_de": "Chữ Vấn Chữ Vương - Ca Sĩ Giấu Mặt Cover ♫ Bản Chuẩn Hot TikTok"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=xwnv4J66Ndc",
+   "nen_tang": "YouTube",
+   "luot_xem": 5198886,
+   "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 6: Giải mã TIN ĐỒN - danh tính dần hé lộ"
   }
  ]
 }

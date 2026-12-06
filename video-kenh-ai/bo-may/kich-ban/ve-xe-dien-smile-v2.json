@@ -54,11 +54,6 @@
    "nen": "ngay",
    "hinh": [
     "khien"
-   ],
-   "nhan": [
-    "JVC",
-    "DK Bike",
-    "DV Mono"
    ]
   },
   {
@@ -82,23 +77,6 @@
   {
    "loi": "Từ một tiệm, thành 6 chi nhánh",
    "nen": "chieu",
-   "du_lieu": [
-    1,
-    1,
-    2,
-    3,
-    4,
-    6
-   ],
-   "nhan": [
-    "2016",
-    "2018",
-    "2020",
-    "2022",
-    "2024",
-    "2026"
-   ],
-   "bieu_do": "cot",
    "so": "6 chi nhánh",
    "vi_tri_so": 0.29
   },

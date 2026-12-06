@@ -104,5 +104,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720215,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "nen_tang": "YouTube",
+   "luot_xem": 376685,
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+   "nen_tang": "YouTube",
+   "luot_xem": 299095,
+   "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)"
+  }
  ]
 }

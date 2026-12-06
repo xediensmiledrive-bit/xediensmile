@@ -1,0 +1,332 @@
+{
+ "ten": "Chủ có hệ thống",
+ "kenh": "coresol",
+ "phong_cach": "14-the-tu-duy",
+ "dong_tren": "Chủ có hệ thống",
+ "dong_duoi": "đời mới thảnh thơi",
+ "ten_kenh": "CoreSol · Tư duy chủ doanh nghiệp",
+ "canh": [
+  {
+   "loi": "Chủ shop ôm hết mọi việc, từ kho tới chốt đơn.",
+   "loi_en": "The owner does everything, from stock to closing sales.",
+   "nhan_manh": [
+    "ôm hết"
+   ],
+   "anh_sang": 0.5,
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.74,
+     "co": 1.3,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.54,
+     "co": 0.9,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.42,
+     "y": 0.74,
+     "co": 1.25,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "ke-hang",
+     "x": 0.85,
+     "y": 0.74,
+     "co": 0.8,
+     "vao": 0.2
+    },
+    {
+     "vat": "ke-hang",
+     "x": 0.14,
+     "y": 0.74,
+     "co": 0.8,
+     "vao": 0.35
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Đi đâu cũng cầm điện thoại, sợ sót đơn.",
+   "loi_en": "Phone always in hand, afraid of missing an order.",
+   "nhan_manh": [
+    "sót đơn"
+   ],
+   "anh_sang": 0.3,
+   "dung": [
+    {
+     "nguoi": "di",
+     "x": 0.55,
+     "y": 0.74,
+     "co": 1.3,
+     "vao": 0,
+     "den": 0.62,
+     "deu": true
+    },
+    {
+     "vat": "dien-thoai",
+     "x": 0.35,
+     "y": 0.42,
+     "co": 0.7,
+     "vao": 0.3,
+     "sang": true
+    },
+    {
+     "ve": "bong-nghi",
+     "chu": "đơn?",
+     "x": 0.3,
+     "y": 0.25,
+     "tu": [
+      0.5,
+      0.4
+     ],
+     "co": 0.75,
+     "vao": 0.6
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Nhìn đối thủ mở thêm chi nhánh, mình vẫn đứng yên.",
+   "loi_en": "Rivals open new branches while you stand still.",
+   "nhan_manh": [
+    "đứng yên"
+   ],
+   "anh_sang": 0.78,
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.2,
+     "y": 0.74,
+     "co": 1.25,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.62,
+     "y": 0.74,
+     "co": 0.35,
+     "bien": "CN1",
+     "sang": true,
+     "vao": 0.2
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.77,
+     "y": 0.74,
+     "co": 0.35,
+     "bien": "CN2",
+     "sang": true,
+     "vao": 0.45
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.92,
+     "y": 0.74,
+     "co": 0.35,
+     "bien": "CN3",
+     "sang": true,
+     "vao": 0.7
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Không phải vì lười, mà vì thiếu hệ thống.",
+   "loi_en": "Not because you're lazy, but because there's no system.",
+   "nhan_manh": [
+    "thiếu hệ thống"
+   ],
+   "anh_sang": 0.5,
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.5,
+     "y": 0.74,
+     "co": 1.4,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "ve": "tia-sang",
+     "x": 0.5,
+     "y": 0.12,
+     "co": 0.9,
+     "vao": 0.4
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Người có hệ thống giao việc theo quy trình.",
+   "loi_en": "Owners with a system delegate by process.",
+   "nhan_manh": [
+    "giao việc"
+   ],
+   "nen": "sang",
+   "anh_sang": 0.5,
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.5,
+     "y": 0.74,
+     "co": 1.35,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.2,
+     "y": 0.74,
+     "co": 0.9,
+     "vao": 0.3
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.8,
+     "y": 0.74,
+     "co": 0.9,
+     "huong": -1,
+     "vao": 0.5
+    },
+    {
+     "ve": "mui-ten",
+     "diem": [
+      [
+       0.45,
+       0.4
+      ],
+      [
+       0.32,
+       0.38
+      ],
+      [
+       0.24,
+       0.45
+      ]
+     ],
+     "vao": 0.6
+    },
+    {
+     "ve": "mui-ten",
+     "diem": [
+      [
+       0.55,
+       0.4
+      ],
+      [
+       0.68,
+       0.38
+      ],
+      [
+       0.76,
+       0.45
+      ]
+     ],
+     "vao": 0.8
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Số liệu tự về mỗi sáng, chỉ nhìn bốn con số.",
+   "loi_en": "Numbers arrive every morning: just four to watch.",
+   "nhan_manh": [
+    "bốn con số"
+   ],
+   "nen": "sang",
+   "anh_sang": 0.55,
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.55,
+     "y": 0.74,
+     "co": 1.3,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "bieu-do",
+     "x": 0.55,
+     "y": 0.52,
+     "co": 1.1,
+     "sang": true,
+     "vao": 0.2
+    },
+    {
+     "nguoi": "ngoi",
+     "x": 0.3,
+     "y": 0.74,
+     "co": 1.25,
+     "vao": 0,
+     "co_san": true
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Thế là có thời gian nghĩ chuyện lớn.",
+   "loi_en": "Now there's time to think big.",
+   "nhan_manh": [
+    "chuyện lớn"
+   ],
+   "nen": "sang",
+   "anh_sang": 0.8,
+   "anh_sang_y": 0.25,
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.4,
+     "y": 0.74,
+     "co": 1.4,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "mat-troi",
+     "x": 0.8,
+     "y": 0.45,
+     "co": 0.9,
+     "vao": 0.2
+    },
+    {
+     "vat": "ten-lua",
+     "x": 0.68,
+     "y": 0.6,
+     "co": 0.8,
+     "sang": true,
+     "vao": 0.5
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Muốn dựng hệ thống như vậy, tìm CoreSol.",
+   "loi_en": "Want a system like this? Find CoreSol.",
+   "nhan_manh": [
+    "CoreSol"
+   ],
+   "nen": "sang",
+   "anh_sang": 0.5,
+   "so": "CoreSol",
+   "thoi_luong": 3.4
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.facebook.com/share/r/1EZFLx5U9t/",
+   "nen_tang": "facebook-reels",
+   "luot_xem": "mẫu anh gửi"
+  }
+ ]
+}

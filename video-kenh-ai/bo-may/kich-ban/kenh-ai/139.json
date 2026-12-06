@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Khi nào nên mở",
+ "dong_duoi": "cuộc trò chuyện mới",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=BB5GTc3ljWE",
+   "nen_tang": "YouTube",
+   "luot_xem": 3937592,
+   "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 8: Phiên Bản Khi Yêu Của Tôi "
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+   "nen_tang": "YouTube",
+   "luot_xem": 3277256,
+   "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_iinxrEMWlk",
+   "nen_tang": "YouTube",
+   "luot_xem": 2650841,
+   "tieu_de": "Cách Vượt Qua Nỗi Sợ Giao Tiếp Dở _ Nghệ Thuật Nói Chuyện Xuất Sắc"
   }
  ]
 }

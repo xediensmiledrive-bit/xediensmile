@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 630148,
+   "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "nen_tang": "YouTube",
+   "luot_xem": 283225,
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ezhxedVFbrs",
+   "nen_tang": "YouTube",
+   "luot_xem": 169320,
+   "tieu_de": "AI không chỉ xuất clip sẵn nữa, nó dựng thẳng timeline CapCut | Toàn bộ quy trình"
   }
  ]
 }

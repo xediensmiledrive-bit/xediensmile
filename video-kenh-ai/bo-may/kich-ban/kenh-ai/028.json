@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=H2x5Y65SO9w",
+   "nen_tang": "YouTube",
+   "luot_xem": 18807404,
+   "tieu_de": "Luyện Nghe Tiếng Anh Giao Tiếp Cơ Bản [Lesson 1-20]"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=lIffBpog0mY",
+   "nen_tang": "YouTube",
+   "luot_xem": 4810262,
+   "tieu_de": "500 Từ và cụm từ tiếng Anh - Bài 1-5: Nói tiếng Anh!"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=u8yX9lhhYBM",
+   "nen_tang": "YouTube",
+   "luot_xem": 4351907,
+   "tieu_de": "[Tập nói tiếng Anh] - Bài 1: Chào hỏi bằng tiếng Anh -Cho người Việt ở Hải ngoại"
   }
  ]
 }

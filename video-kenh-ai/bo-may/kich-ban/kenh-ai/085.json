@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=rfaYJJ3QyVw",
+   "nen_tang": "YouTube",
+   "luot_xem": 7310893,
+   "tieu_de": "Cách Nói Chuyện Được Người Khác TÔN TRỌNG | Nghệ thuật giao tiếp"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_iinxrEMWlk",
+   "nen_tang": "YouTube",
+   "luot_xem": 2650833,
+   "tieu_de": "Cách Vượt Qua Nỗi Sợ Giao Tiếp Dở _ Nghệ Thuật Nói Chuyện Xuất Sắc"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Tw8B7YwoJ08",
+   "nen_tang": "YouTube",
+   "luot_xem": 702499,
+   "tieu_de": "The Ultimate Way to Stop Overthinking | Who Moved My Cheese Book"
   }
  ]
 }

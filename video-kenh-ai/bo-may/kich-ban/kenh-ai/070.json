@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hb3EYiBt03s",
+   "nen_tang": "YouTube",
+   "luot_xem": 569011,
+   "tieu_de": "Hướng Dẫn Làm Tiếp Thị Liên Kết Kiếm Tiền Trên Tiktok Shop Cho Người Mới Chi Tiết"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=PLrO_RmjXUU",
+   "nen_tang": "YouTube",
+   "luot_xem": 334307,
+   "tieu_de": "Kiếm tiền từ Affiliate MKT từ A-Z cho người mới | Học Affiliate miễn phí |"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BsMccp2DuVk",
+   "nen_tang": "YouTube",
+   "luot_xem": 323757,
+   "tieu_de": "Hướng Dẫn Chi Tiết Cách Đăng Ký Làm Tiếp Thị Liên Kết Kiếm Tiền Trên Shopee 2025"
   }
  ]
 }

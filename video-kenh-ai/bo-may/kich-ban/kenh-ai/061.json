@@ -100,5 +100,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561255,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "nen_tang": "YouTube",
+   "luot_xem": 551600,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=vT2UHpmlS4Y",
+   "nen_tang": "YouTube",
+   "luot_xem": 331315,
+   "tieu_de": "Cách Tạo Video AI Miễn Phí Trên Điện Thoại Ngon Lành"
+  }
  ]
 }

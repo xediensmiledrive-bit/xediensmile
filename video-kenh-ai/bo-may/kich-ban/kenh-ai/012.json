@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=N4SEWnMFSK4",
+   "nen_tang": "YouTube",
+   "luot_xem": 2083858,
+   "tieu_de": "Returning From a Business Trip to Find My Pregnant Wife Has Been Shaved Bald, the CEO Activates H..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "nen_tang": "YouTube",
+   "luot_xem": 979201,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=WR43uy4cODk",
+   "nen_tang": "YouTube",
+   "luot_xem": 798777,
+   "tieu_de": "Nhà Họ Lục 5 Đời K Sinh Được Con Gái AiNgờ 1 Bé Con Xuất Hiện Khiến Cả Gia Tộc Tranh Nhau Cưng Chiều"
   }
  ]
 }

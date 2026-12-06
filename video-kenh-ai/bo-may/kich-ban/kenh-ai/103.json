@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
+   "nen_tang": "YouTube",
+   "luot_xem": 77275,
+   "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+   "nen_tang": "YouTube",
+   "luot_xem": 69771,
+   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=MMaYlOu35_w",
+   "nen_tang": "YouTube",
+   "luot_xem": 60851,
+   "tieu_de": "Tìm hiểu và cài đặt OpenClaw - trợ lý ảo 24/7 thông minh đa chức năng  - Mì Ai"
   }
  ]
 }

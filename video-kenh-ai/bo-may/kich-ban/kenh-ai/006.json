@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -101,6 +101,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=QBhhyxMrK-A",
+   "nen_tang": "YouTube",
+   "luot_xem": 234378,
+   "tieu_de": "CapCut Video Editing Guide From Basic To Advanced - BEGINNER 2024"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=kOAjpXUP6Xw",
+   "nen_tang": "YouTube",
+   "luot_xem": 77402,
+   "tieu_de": "Quickly fix dubbed CAPCUT with SUPPRESSED VOICE - MIXED VOICE - OVERLAPSED VOICE..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=O1VNtk0BkH0",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 51116,
+   "tieu_de": "Cách Tách - Cắt bỏ bớt âm thanh thừa trong Capcut"
   }
  ]
 }

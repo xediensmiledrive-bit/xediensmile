@@ -99,5 +99,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=6RYSHnj2CDc",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 22596580,
+   "tieu_de": "Ví Dầu Đưa Dâu (Cover) - Duy Khiêm x Diệu Kiên | Changmie x Tiến Tới"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zdfyQ2C2Y-8",
+   "nen_tang": "YouTube",
+   "luot_xem": 8922436,
+   "tieu_de": "VÍ DẦU ĐƯA DÂU || DUY KHIÊM X DIỆU KIÊN || OFFICIAL LYRICS VIDEO"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=9c-yi4vCqZg",
+   "nen_tang": "YouTube",
+   "luot_xem": 1760169,
+   "tieu_de": "What is a life worth living? | The Book of Human Values"
+  }
  ]
 }

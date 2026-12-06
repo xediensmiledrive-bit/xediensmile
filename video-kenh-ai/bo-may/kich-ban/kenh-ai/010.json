@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=1QXBNUNS3_I",
+   "nen_tang": "YouTube",
+   "luot_xem": 1012208,
+   "tieu_de": "Học EDIT CAPCUT PC A-Z | 30 phút có thành quả ngay!"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561241,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8S95KV_XXKY",
+   "nen_tang": "YouTube",
+   "luot_xem": 344416,
+   "tieu_de": "How to rotate any page horizontally in Word"
   }
  ]
 }

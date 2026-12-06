@@ -1,9 +1,11 @@
 ---
 name: video-ve-bang-code
-description: Dựng video dọc 9:16 vẽ hoàn toàn bằng code (canvas HTML + Playwright + ffmpeg) theo 10 phong cách, từ 1 kịch bản JSON, ghép giọng VieNeu, logo góc phải và đoạn kết theo luật thương hiệu từng kênh.
+description: Dựng video dọc 9:16 vẽ hoàn toàn bằng code (canvas HTML + Playwright + ffmpeg) theo 15 phong cách, từ 1 kịch bản JSON, ghép giọng VieNeu, logo góc phải và đoạn kết theo luật thương hiệu từng kênh.
 ---
 
-# Video vẽ bằng code: 10 phong cách
+# Video vẽ bằng code: 15 phong cách
+
+**Phiên bản 2.1 (07/12/2026).** Thêm 5 phong cách 11-15 dựng theo 5 reel anh gửi 07/12 (mặt cắt sinh tồn, so kè A/B, sàn đấu tỷ số, thẻ tư duy, kỹ thuật 3D kim loại), mỗi phong cách có kịch bản mẫu trong `kich-ban/mau/`. Sân khấu theo chương (bản 2.0) chính thức: phần tử giữ suốt chương, khung khóa có trường số tự nội suy (`muc`, `goc`, `dien`, `chay`...), thêm chú thích `hat`, `mach-sang`. Đạo cụ mới trong `engine/dao-cu-2.js` (lửa, đuốc, tường đá, giường gỗ, kệ hàng, trụ sạc, quầy thu ngân, đèn trần, cửa cuốn, pin lớn, bánh xe, búa, đinh, tấm gỗ, xe điện 2). Nhân vật có mặt (`k.mat`) và kính (`k.kinh`). Kịch bản 1.x chạy y nguyên.
 
 **Phiên bản 1.6 (07/12/2026 00h25).** Khuôn 10: nhãn xếp cột phải, tự thu chữ, không đè hình/nút/phụ đề; khuôn 02 nhãn không sát phụ đề; trường `nhan_manh` tô màu từ khóa trong phụ đề (mọi khuôn); kiểm can_cu. **Bản 1.5:** Sửa đè chữ: số của khuôn 02 không đè phụ đề; tựa đề dài khuôn 08 không đè nhãn chương, số khuôn 08 không đè đường kẻ phụ đề; khuôn 10 nút mũi tên tự né phụ đề, con dấu có nền và không bị hình đè. Clip không giọng tự gắn đuôi -chua-giong. **Bản 1.4:** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
 
@@ -24,6 +26,21 @@ Bộ máy: `Y:\CLAUDE\video-ve-code\` (bản chép: `/mnt/project-files/video-ve
 | 08-du-lieu-ban-do | Trang báo đồ họa dữ liệu: tít có chân, biểu đồ vùng có chú thích, bản đồ chấm | CoreSol số liệu, báo cáo |
 | 09-giao-dien-ung-dung | Màn hình app: widget, vòng tiến độ, công tắc, thông báo làm phụ đề, con trỏ bấm | App Core OS, Kênh AI |
 | 10-chu-dong-ap-phich | Áp phích chữ động: chữ khổng lồ đập vào, dải đỏ chéo, hình dán | câu chốt mạnh, hook |
+
+| 11-mat-cat | Mặt cắt sinh tồn: khối đất/căn tiệm bị cắt đôi, nhân vật nhỏ giải từng bước, ánh sáng thật trong tối, nhãn hộp cam | kể chuyện "dựng từ số 0": mở tiệm, dựng quy trình |
+| 12-so-ke | So kè A/B nền đen: khung trên SAI (nhãn đỏ), khung dưới ĐÚNG, bộ đếm, câu chốt gõ máy | ẩn dụ ngắn 10-30 giây, mẹo dùng xe, thói quen |
+| 13-san-dau | Sàn đấu: hai nhân vật đấu từng hiệp, đèn rọi xanh/đỏ, bảng tỷ số, thẻ "ỔN / SAI LỆCH" | so sánh 2 cách làm, chủ A vs chủ B (CoreSol) |
+| 14-the-tu-duy | Thẻ tư duy: tựa vàng/đỏ viền đen, khung tranh 16:9 giữa, nhân vật đầu trắng vest đen, huy hiệu kênh | tư duy kinh doanh, dòng tiền (CoreSol, Kênh AI) |
+| 15-ky-thuat-3d | Kỹ thuật 3D: linh kiện kim loại đổ bóng, hạt sáng chạy theo đường, mạch vàng, nhãn kính mờ có dây chỉ | "bên trong máy móc": pin, động cơ, quy trình, App Core OS |
+
+Gợi ý xoay theo kênh: CoreSol 02, 03, 08, 13, 14 (+09, 10). Kênh AI 05, 06, 09, 14, 15. Thầy Kỳ Tuấn (Mở tiệm) 04, 11, 12, 15 (+01). Smile 01, 04, 07, 11, 12, 15.
+
+### Trường riêng phong cách 11-15 (đặt ở gốc kịch bản hoặc từng cảnh; mẫu đầy đủ trong `kich-ban/mau/`)
+- **11**: gốc `"mat_cat": {"loai": "hang"|"phong", "chu": "chữ biển hiệu", "toi": true}`; cảnh `"khoi_day": true` (khói mù). Phần tử sáng (lửa, đèn) tự khoét quầng sáng. Nhãn hộp cam dùng `e.nhan`, `e.phu` trên phần tử.
+- **12**: cảnh `"tren": {"nhan": "SẠC SAI CÁCH", "dem": "..."}, "duoi": {...}` (bỏ trống thì giữ cảnh trước); `tieu_de` = câu chốt gõ máy; phần tử `dung` có `"o": "tren"|"duoi"`, `y` tính trong khung (0..1).
+- **13**: gốc `"doi": {"xanh": "HÙNG", "do": "QUANG"}`; cảnh `"ty_so": [1,0], "hiep": "1/3", "den": "xanh"|"do"|"ca-hai"|"trang", "bang": [{"ten": "...", "trang": "on"|"loi"}]`; phần tử có `"doi": "xanh"|"do"` để mặc áo theo phe.
+- **14**: gốc `"dong_tren"`, `"dong_duoi"` (tựa 2 dòng, cảnh có `tieu_de_tren/duoi` thì đổi), `"ten_kenh"` (huy hiệu); cảnh `"anh_sang": [x, y]` nguồn sáng ấm; `y` phần tử tính trong khung tranh.
+- **15**: `vat`: `pin-3d` (`k.muc` 0..1), `dieu-khien-3d` (`k.sang`), `dong-co-3d` (`k.goc`, `k.dien`), `tay-ga-3d`, `hop-3d` (`k.chu`); chú thích `"ve": "hat"` (`diem`, `mau`, `mat_do`, `toc_do`), `"ve": "mach-sang"` (`diem`); nhãn kính có `"day": [x, y]` chỉ vào linh kiện. Giữ zoom máy quay ≤ 1,06 khi có nhãn sát mép.
 
 Kênh nên xoay 4-5 phong cách (luật YouTube 16/7/2026: khuôn lặp không kiếm tiền được).
 
@@ -54,11 +71,11 @@ node dung.mjs kich-ban/x.json --pc 02-bang-trang              # xuất ra/02-ban
 ```
 Cần: Node 18+, `npm i playwright` (hoặc Playwright có sẵn), ffmpeg/ffprobe trong PATH, phông trong `fonts/`. Khoảng 2,5 phút cho clip 35 giây trên 4 lõi.
 
-## Sân khấu theo chương (bản 2.0 thử, chạy được từ 1.5)
+## Sân khấu theo chương (chính thức từ 2.1)
 Trường tùy chọn `san_khau` ở đầu kịch bản, kịch bản cũ không cần đổi. Xem mẫu `kich-ban/ve-xe-dien-smile-v2.json` và chú thích đầu `engine/san-khau.js`.
 - `{ "tu": 0, "den": 2, "dung": [...], "kf_quay": [[canh, giay, {"zoom", "tam"}]] }`: phần tử giữ suốt cảnh 0 tới 2, không mờ/xóa giữa chừng, máy quay chạy liền mạch.
 - Mỗi phần tử: `canh` + `vao` (giây từ đầu cảnh đó), `ra: [canh, giay]` để rút sớm, `kf` khung khóa (người đang đi tự đổi tư thế "di", quay mặt theo hướng đi), `vet: true` để lại vệt chấm.
-- Chú thích tay `ve`: mui-ten, duong, khoanh, gach, tich, chu-tay, lich, bong-nghi, khoi, tia-sang. Mỗi khuôn có bảng màu `mauChuThich`; bảng trắng tự vẽ tay theo nét.
+- Chú thích tay `ve`: mui-ten, duong, khoanh, gach, tich, chu-tay, lich, bong-nghi, khoi, tia-sang, hat, mach-sang. Trong `kf`, mọi trường số thêm vào (vd `{"muc": .3}` cho pin) được nội suy theo thời gian. Mỗi khuôn có bảng màu `mauChuThich`; bảng trắng tự vẽ tay theo nét.
 - Cảnh có `ban_do` trong sân khấu thì thêm `"giu_ban_do": true`.
 
 ## Luật thương hiệu (cổng tự chặn, `thuong-hieu.json`)
@@ -82,3 +99,6 @@ Trường tùy chọn `san_khau` ở đầu kịch bản, kịch bản cũ khôn
 - Câu VieNeu ngắn (1,2-2,9 giây) làm cảnh ngắn: để `nghi` 0,45 cho hình kịp vào.
 - Đừng ghi số giả lên widget (bản đầu phong cách 09 ghi 72% cố định, đã bỏ).
 - Phông Pixelify Sans thiếu dấu tiếng Việt, dùng VT323.
+- Chú thích `tich`/`gach` cùng màu với vật bên dưới thì chìm mất (mẫu 12: dấu tích xanh trên pin xanh). Đặt chú thích ra vùng nền trống cạnh vật.
+- Zoom máy quay cao cắt mất nhãn kính sát mép (mẫu 15). Nhãn để x .2-.8, zoom ≤ 1,06.
+- Ghi đè hàm vẽ phải đi qua `window.VVC.taoBut` / `V.SanKhau.veChuThich`, không gọi tên hàm nội bộ, nếu không phong cách riêng không ăn.

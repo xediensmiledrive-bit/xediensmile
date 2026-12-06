@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "nen_tang": "YouTube",
+   "luot_xem": 551607,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=00csE9y9jLE",
+   "nen_tang": "YouTube",
+   "luot_xem": 443109,
+   "tieu_de": "Cách Mình Nghiên Cứu, Phân Tích & Trình Bày Một Vấn Đề"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=B4I1jscxfSg",
+   "nen_tang": "YouTube",
+   "luot_xem": 422281,
+   "tieu_de": "3 BƯỚC LÀM BÀI NGHIÊN CỨU KHOA HỌC // Writing Research Papers"
   }
  ]
 }

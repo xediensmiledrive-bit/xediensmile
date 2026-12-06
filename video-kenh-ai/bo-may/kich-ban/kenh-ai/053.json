@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=wZ0rQTN4KPc",
+   "nen_tang": "YouTube",
+   "luot_xem": 565596,
+   "tieu_de": "Cách biến ảnh tĩnh thành video trên điện thoại – Ai cũng làm được"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561255,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1UXf_frViLU",
+   "nen_tang": "YouTube",
+   "luot_xem": 483441,
+   "tieu_de": "Cách sử dụng VEO3 - Tạo video AI có giọng nói \"ngon\" nhất thế giới"
   }
  ]
 }

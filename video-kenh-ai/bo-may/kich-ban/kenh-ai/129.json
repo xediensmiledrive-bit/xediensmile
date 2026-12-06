@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Prompt tiếng Việt",
+ "dong_duoi": "hay tiếng Anh",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RMoF5uRgu8Q",
+   "nen_tang": "YouTube",
+   "luot_xem": 617360,
+   "tieu_de": "I speak English fluently thanks to this learning method | Self-study roadmap + learning resources..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "nen_tang": "YouTube",
+   "luot_xem": 283225,
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=KytjftF0M1s",
+   "nen_tang": "YouTube",
+   "luot_xem": 214801,
+   "tieu_de": "Practice speaking English with AI - sound 100% like a native speaker."
   }
  ]
 }

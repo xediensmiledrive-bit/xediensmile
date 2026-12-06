@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "nen_tang": "YouTube",
+   "luot_xem": 979206,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Te8jKVLoD9M",
+   "nen_tang": "YouTube",
+   "luot_xem": 826836,
+   "tieu_de": "The Psychology of Money by Morgan Housel | Want Freedom? Start Managing Your Personal Finances"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720215,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -104,6 +104,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Đọc tài liệu 100",
+ "dong_duoi": "trang trong 5 phút",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RBQ8BNubJtI",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 6322116,
+   "tieu_de": "Coming home from school, the little girl 'CRIES OUT OF HAND' because of the test, when her mother..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=qgIppW7dVyw",
+   "nen_tang": "YouTube",
+   "luot_xem": 5402876,
+   "tieu_de": "[Review Phim] Cô Bé Mới 5 Tuổi Đã Cơ Trí Toàn Tài | Matilda"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=i4VXKh7SI8o",
+   "nen_tang": "YouTube",
+   "luot_xem": 4511115,
+   "tieu_de": "Khi Bác Hồ Thực Sự Nổi Giận"
   }
  ]
 }

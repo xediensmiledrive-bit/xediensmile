@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "nen_tang": "YouTube",
+   "luot_xem": 283225,
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
+   "nen_tang": "YouTube",
+   "luot_xem": 207881,
+   "tieu_de": "Here's how I use AI for research: my experience with NotebookLM"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+   "nen_tang": "YouTube",
+   "luot_xem": 131077,
+   "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x"
   }
  ]
 }

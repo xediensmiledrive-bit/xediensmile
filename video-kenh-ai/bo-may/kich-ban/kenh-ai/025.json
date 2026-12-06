@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=QRJRY5Xzysg",
+   "nen_tang": "YouTube",
+   "luot_xem": 9179887,
+   "tieu_de": "THIỆP HỒNG SAI TÊN - OANH TẠ ( COVER  NỮ ) NGUYỄN THÀNH ĐẠT | Em Viết Thiệp Hồng Tên Em Thì Đúng ..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SWmV0yjnZAk",
+   "nen_tang": "YouTube",
+   "luot_xem": 9017822,
+   "tieu_de": "THIỆP HỒNG SAI TÊN - OANH TẠ ( COVER  NỮ REMIX ) NGUYỄN THÀNH ĐẠT | Em Viết Thiệp Hồng Tên Em Thì .."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RX2o5M4Ljco",
+   "nen_tang": "YouTube",
+   "luot_xem": 2281289,
+   "tieu_de": "Thiệp Hồng Sai Tên 🎵 Nguyễn Thành Đạt - Em Viết Thiệp Hồng Tên Em Thì Đúng Hot Tikok"
   }
  ]
 }

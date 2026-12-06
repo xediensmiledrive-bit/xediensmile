@@ -108,5 +108,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=oxWmtbZylME",
+   "nen_tang": "YouTube",
+   "luot_xem": 1519200,
+   "tieu_de": "TOP 10 Hàm Excel Quan Trọng Nhất Trong Công Việc"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=-rlv4ODzLm0",
+   "nen_tang": "YouTube",
+   "luot_xem": 1240107,
+   "tieu_de": "10 Thứ ĐIÊN RỒ Bạn Có Thể Làm Với Lệnh Trong Minecraft"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=bl2m9eXfm_A",
+   "nen_tang": "YouTube",
+   "luot_xem": 720084,
+   "tieu_de": "Tự học Lập Trình Python trong 10 phút - Siêu Dễ Hiểu"
+  }
  ]
 }

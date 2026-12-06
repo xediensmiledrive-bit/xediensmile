@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -107,6 +107,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=EYrm2sv6PuI",
+   "nen_tang": "YouTube",
+   "luot_xem": 2763215,
+   "tieu_de": "[Sách nói] Bão Giông Mới Là Cuộc Đời - Chương 1 | Khenpo Sodargye"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=aO-iS4GSN8o",
+   "nen_tang": "YouTube",
+   "luot_xem": 2054099,
+   "tieu_de": "Nhận thức của bạn quyết định tất cả | Sách Mặt trăng và đồng sáu xu | Better Version"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_EUjl0sZTcY",
+   "nen_tang": "YouTube",
+   "luot_xem": 1800633,
+   "tieu_de": "Calmly Accepting an Imperfect Self | The Power of Emotions..."
   }
  ]
 }

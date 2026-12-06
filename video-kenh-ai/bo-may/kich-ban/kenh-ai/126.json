@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -107,6 +107,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=UCXao7aTDQM",
+   "nen_tang": "YouTube",
+   "luot_xem": 234120829,
+   "tieu_de": "Hà Anh Tuấn - Tháng Tư Là Lời Nói Dối Của Em (Official MV)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=5_ozB0ImkYA",
+   "nen_tang": "YouTube",
+   "luot_xem": 113484675,
+   "tieu_de": "MỸ TÂM - ĐÚNG CŨNG THÀNH SAI | OFFICIAL MUSIC VIDEO"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=yz9GvVNCCYg",
+   "nen_tang": "YouTube",
+   "luot_xem": 6223668,
+   "tieu_de": "Độc Lạ Sài Gòn đi xác minh vụ chú khỉ biết nói ở Bình Dương xem thực hư ra sao"
   }
  ]
 }

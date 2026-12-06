@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=4WZW3tJyiX0",
+   "nen_tang": "YouTube",
+   "luot_xem": 8029040,
+   "tieu_de": "Tưởng Cô Gái Yếu Đuối Đi Ăn Mì Đám Giang Hồ Tới Kiếm Chuyện Không Ngờ Lại Là Gái Nhà Võ | BigTV"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=7bKKzYsIOys",
+   "nen_tang": "YouTube",
+   "luot_xem": 4243487,
+   "tieu_de": "Đang Ngủ Thì Bị Con Khỉ Phá Đám, Cô Gái Dùng Khinh Công Đuổi Theo Nó Thì Phát Hiện 1 Bí Mật Bên Dưới"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=q1dut7DaqZM",
+   "nen_tang": "YouTube",
+   "luot_xem": 4231817,
+   "tieu_de": "Cô Gái Đi Tù Thay Ông Ngoại Độc Ác Vì Con, 6 Năm Sau Ra Tù Điên Cuồng Tìm Kiếm Chồng Và 2 Con Nhỏ"
   }
  ]
 }

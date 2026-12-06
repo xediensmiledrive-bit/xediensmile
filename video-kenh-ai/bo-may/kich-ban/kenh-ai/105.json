@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
+   "nen_tang": "YouTube",
+   "luot_xem": 1365562,
+   "tieu_de": "n8n Tutorial – Zero to Hero Course"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
+   "nen_tang": "YouTube",
+   "luot_xem": 234438,
+   "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content & đăng bài trong lúc ngủ. Hướng dẫn n8n người mới"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
+   "nen_tang": "YouTube",
+   "luot_xem": 224234,
+   "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu"
   }
  ]
 }

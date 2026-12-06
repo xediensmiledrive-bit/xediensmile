@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=k6NVNuAr4QU",
+   "nen_tang": "YouTube",
+   "luot_xem": 13587,
+   "tieu_de": "Kết nối Facebook với #n8n nhưng còn chi tiết hơn thế | Excel Talk #13: Facebook Graph API"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zmVmtBw5gvE",
+   "nen_tang": "YouTube",
+   "luot_xem": 12590,
+   "tieu_de": "Hướng Dẫn Cài Đặt Dataset & Pixel API Facebook Ads Mới Nhất 2025 | Đo Lường Chính Xác 100%"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sZcH-Ga0De8",
+   "nen_tang": "YouTube",
+   "luot_xem": 8742,
+   "tieu_de": "Hướng dẫn sử dụng facebook graph search đơn giản nhất"
   }
  ]
 }

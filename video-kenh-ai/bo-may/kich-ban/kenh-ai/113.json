@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=qRuSS93OEfw",
+   "nen_tang": "YouTube",
+   "luot_xem": 48782623,
+   "tieu_de": "Tràn Bộ Nhớ - Dương Domic | Lyrics Video"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=hGi0-P81vEc",
+   "nen_tang": "YouTube",
+   "luot_xem": 14004032,
+   "tieu_de": "KHI CÔ ĐƠN EM NHỚ AI (LOFI MUSIC) - VICKY NHUNG x LONG REX | CHILL WITH VICKY NHUNG (SEASON 2)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=MdmvtbAD4n0",
+   "nen_tang": "YouTube",
+   "luot_xem": 9637245,
+   "tieu_de": "Khi Cô Đơn Em Nhớ Ai / Lưu Tuấn Phong (Acoustic Cover)"
   }
  ]
 }

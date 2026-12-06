@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Đọc 100 kịch bản",
+ "dong_duoi": "một lúc bằng script",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ptJsvWjbuDM",
+   "nen_tang": "YouTube",
+   "luot_xem": 10095333,
+   "tieu_de": "Paris By Night 100 - Ghi Nhớ Một Chặng Đường (Full Program)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=N4SEWnMFSK4",
+   "nen_tang": "YouTube",
+   "luot_xem": 2084273,
+   "tieu_de": "Returning From a Business Trip to Find My Pregnant Wife Has Been Shaved Bald, the CEO Activates H..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=9qKiD9oyl3I",
+   "nen_tang": "YouTube",
+   "luot_xem": 1908759,
+   "tieu_de": "[Episode 100] BAD DEBT | LAUGH STORE SEASON 2 | THÁI SƠN x CƯỜNG CÁ x HÀN TRANG"
   }
  ]
 }

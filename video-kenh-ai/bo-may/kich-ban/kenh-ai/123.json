@@ -100,5 +100,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=gaxUAIG9Iy8",
+   "nen_tang": "YouTube",
+   "luot_xem": 1094202,
+   "tieu_de": "Thử Thách Trả Lời 15 Câu Hỏi Tư Duy Giúp Trẻ Tăng IQ| Nguyễn Thị Lan Anh"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "nen_tang": "YouTube",
+   "luot_xem": 979206,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Rm3oqK4ENN8",
+   "nen_tang": "YouTube",
+   "luot_xem": 856314,
+   "tieu_de": "Đi nhận xe mới: 7 bước ko nên bỏ qua để ko cãi nhau trước khi ra khỏi showroom | TIPCAR TV"
+  }
  ]
 }

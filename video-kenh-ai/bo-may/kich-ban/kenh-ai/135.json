@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "nen_tang": "YouTube",
+   "luot_xem": 979206,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+   "nen_tang": "YouTube",
+   "luot_xem": 923492,
+   "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "nen_tang": "YouTube",
+   "luot_xem": 575409,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
   }
  ]
 }

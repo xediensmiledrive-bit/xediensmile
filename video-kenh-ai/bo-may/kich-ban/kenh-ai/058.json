@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=N4SEWnMFSK4",
+   "nen_tang": "YouTube",
+   "luot_xem": 2084273,
+   "tieu_de": "Returning From a Business Trip to Find My Pregnant Wife Has Been Shaved Bald, the CEO Activates H..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "nen_tang": "YouTube",
+   "luot_xem": 979203,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "nen_tang": "YouTube",
+   "luot_xem": 551600,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
   }
  ]
 }

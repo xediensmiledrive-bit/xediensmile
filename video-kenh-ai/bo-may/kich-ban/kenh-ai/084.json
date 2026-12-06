@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Viết CLAUDE.md để AI",
+ "dong_duoi": "hiểu dự án",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587928,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
+   "nen_tang": "YouTube",
+   "luot_xem": 466028,
+   "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+   "nen_tang": "YouTube",
+   "luot_xem": 299062,
+   "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)"
   }
  ]
 }

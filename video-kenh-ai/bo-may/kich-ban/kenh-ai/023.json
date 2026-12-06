@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+   "nen_tang": "YouTube",
+   "luot_xem": 923478,
+   "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
+   "nen_tang": "YouTube",
+   "luot_xem": 350289,
+   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=HD_kjaLO7_4",
+   "nen_tang": "YouTube",
+   "luot_xem": 188847,
+   "tieu_de": "Free AI Voice Cloning: How to Create a Consistent Voice for AI KOLs - Minimax Audio"
   }
  ]
 }

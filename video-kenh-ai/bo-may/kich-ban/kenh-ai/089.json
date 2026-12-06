@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -104,6 +104,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Git cho người mới,",
+ "dong_duoi": "AI làm giùm",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hGu7BVQy5G0",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 29056484,
+   "tieu_de": "Như Một Người Rưng - Chủ Tịch Mai x Giám Đốc Hà | Official M/V"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BYgzu_r_RmE",
+   "nen_tang": "YouTube",
+   "luot_xem": 13536108,
+   "tieu_de": "MONSTAR - GIỮ LẤY LÀM GÌ | Official Music Video"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=jL4c_4zco_4",
+   "nen_tang": "YouTube",
+   "luot_xem": 3277256,
+   "tieu_de": "3 điều cần tìm để biết mình là ai - Thầy Giản Tư Trung | #HaveASip 113"
   }
  ]
 }

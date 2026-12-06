@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Đăng TikTok tự động,",
+ "dong_duoi": "giới hạn ở đâu",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hb3EYiBt03s",
+   "nen_tang": "YouTube",
+   "luot_xem": 569011,
+   "tieu_de": "Hướng Dẫn Làm Tiếp Thị Liên Kết Kiếm Tiền Trên Tiktok Shop Cho Người Mới Chi Tiết"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1FJ5VNOFzG4",
+   "nen_tang": "YouTube",
+   "luot_xem": 311109,
+   "tieu_de": "Khóa học TikTok cơ bản chi tiết nhất 2025 | 40 phút giúp bạn tiết kiệm hàng chục triệu | Duy Muối"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=cPcov3JewsU",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 250974,
+   "tieu_de": "Cách Bật Kiếm Tiền Trên Video TikTok"
   }
  ]
 }

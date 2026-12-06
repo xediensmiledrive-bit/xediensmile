@@ -104,5 +104,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720192,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=bl2m9eXfm_A",
+   "nen_tang": "YouTube",
+   "luot_xem": 720083,
+   "tieu_de": "Tự học Lập Trình Python trong 10 phút - Siêu Dễ Hiểu"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+  }
  ]
 }

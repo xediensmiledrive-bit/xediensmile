@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Chạy nhiều phiên AI cùng",
+ "dong_duoi": "làm một dự án",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hTZxbfyaVBU",
+   "nen_tang": "YouTube",
+   "luot_xem": 17279755,
+   "tieu_de": "Giọng ải giọng ai 5 | Tập 5 Full: Vỡ òa khi BB Trần, Quang Đăng & loạt celeb \"hóa thân\" làm thí sinh"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=eaRqBKuecIw",
+   "nen_tang": "YouTube",
+   "luot_xem": 16070133,
+   "tieu_de": "RUNNING MAN VIETNAM 2026 - CHẠY NGAY ĐI | TẬP 11: Nhiệm Vụ Hệ Thống"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Q8yCzZmvEEk",
+   "nen_tang": "YouTube",
+   "luot_xem": 15042715,
+   "tieu_de": "RUNNING MAN VIETNAM 2026 - CHẠY NGAY ĐI | TẬP 07: Tái Sinh"
   }
  ]
 }

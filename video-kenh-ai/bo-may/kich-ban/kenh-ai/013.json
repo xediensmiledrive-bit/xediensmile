@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -99,6 +99,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Q_-QJpCmZFs",
+   "nen_tang": "YouTube",
+   "luot_xem": 561241,
+   "tieu_de": "1 Tiếng nâng cấp kỹ năng CAPCUT giúp bạn trở thành Freelance Video Editor | QUẠHD"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=jStDS4iVEkk",
+   "nen_tang": "YouTube",
+   "luot_xem": 317509,
+   "tieu_de": "Công thức quay phim: 9 SHOT QUAY - 1 CÂU TRUYỆN"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=UDE5eIT2CQk",
+   "nen_tang": "YouTube",
+   "luot_xem": 290576,
+   "tieu_de": "Cách dùng Claude để tạo video minh họa, AI giờ xịn ghê"
   }
  ]
 }

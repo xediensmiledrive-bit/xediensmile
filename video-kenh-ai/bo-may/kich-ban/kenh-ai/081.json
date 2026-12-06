@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+   "nen_tang": "YouTube",
+   "luot_xem": 2116469,
+   "tieu_de": "Claude Code - Full Tutorial for Beginners"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "nen_tang": "YouTube",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720192,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
   }
  ]
 }

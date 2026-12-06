@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=grvIBKxI_IE",
+   "nen_tang": "YouTube",
+   "luot_xem": 2951718,
+   "tieu_de": "Họ yêu ai mất rồi | Chillout Cover Remake | Nhạc tắt đèn nghe đêm"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=qcK7VvIUYdA",
+   "nen_tang": "YouTube",
+   "luot_xem": 1090800,
+   "tieu_de": "BÊN ẤY EM CÓ AI RỒI (Cover) - Út Nhị x Lê Gia Quân | Bên Ấy Em Có Ai Rồi Thôi Thì Thôi Thì Tôi Đành"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=k7QcJ-ujdHg",
+   "nen_tang": "YouTube",
+   "luot_xem": 892062,
+   "tieu_de": "Sau Này Em Cưới Ai Rồi Remix (Bản Hot TikTok) - Kiều Chi Cover ♫ Sau Này Anh Cưới Ai Rồi Bỏ Lại Em"
   }
  ]
 }

@@ -20,7 +20,7 @@
   window.ve = function (t) {
     const st = V.canhTai(kb, t); st.t = t; st.kb = kb; const c = st.c;
     const san = V.SanKhau.sanCua(kb, st.i); st.san = san; st.giuaSan = !!(san && st.i < san.den); st.dauSan = !san || st.i === san.tu;
-    const coDung = !!(S.dung && (c.dung || san));
+    const coDung = !!(S.dung && (c.dung || san)), coDungCu = !!(S.dung && c.dung);
     const bc = st.bc = (S.boCuc ? S.boCuc(c, V.boCuc(c)) : V.boCuc(c)); if (c.vi_tri_so != null && bc.so) bc.so.y = c.vi_tri_so * V.H; if (c.vi_tri_tieu_de != null) bc.tieuDe.y = c.vi_tri_tieu_de * V.H;
     const vao = moc => V.doan(st.lt, moc, moc + (S.thoiGianVao || .55));
     // ra cảnh: mờ dần 0.3s cuối (trừ khi phong cách tự lo chuyển cảnh)
@@ -47,11 +47,11 @@
     });
     if (c.chuong && S.chuong) S.chuong(ctx, c.chuong, bc.chuong, vao(MOC.chuong), st);
     if (c.tieu_de && S.tieuDe) S.tieuDe(ctx, c.tieu_de, bc.tieuDe, vao(MOC.tieuDe), st);
-    if (c.ban_do && S.banDo && (!coDung || c.giu_ban_do)) S.banDo(ctx, c.ban_do, bc.vung, V.doan(st.lt, MOC.bieuDo, MOC.bieuDo + 1.6), st);
-    if (c.du_lieu && S.duLieu && !coDung) S.duLieu(ctx, c, bc.vung, V.doan(st.lt, MOC.bieuDo, MOC.bieuDo + 1.4), st);
+    if (c.ban_do && S.banDo && (!coDungCu || c.giu_ban_do)) S.banDo(ctx, c.ban_do, bc.vung, V.doan(st.lt, MOC.bieuDo, MOC.bieuDo + 1.6), st);
+    if (c.du_lieu && S.duLieu && !coDungCu) S.duLieu(ctx, c, bc.vung, V.doan(st.lt, MOC.bieuDo, MOC.bieuDo + 1.4), st);
     (coDung ? [] : c.hinh || []).forEach((ten, i) => { const h = bc.hinh[i]; if (h) S.hinh(ctx, ten, h.x, h.y, h.s, vao(MOC.hinh + i * MOC.buocHinh), st, i); });
     if (c.so && S.so) S.so(ctx, c.so, bc.so, vao(MOC.so), st);
-    if (!coDung && !c.du_lieu && c.nhan && S.nhan) c.nhan.forEach((n, j) => { const v = bc.nhan[j]; if (v) S.nhan(ctx, n, v.x, v.y, vao(MOC.nhan + j * MOC.buocNhan), st, j); });
+    if (!coDungCu && !c.du_lieu && c.nhan && S.nhan) c.nhan.forEach((n, j) => { const v = bc.nhan[j]; if (v) S.nhan(ctx, n, v.x, v.y, vao(MOC.nhan + j * MOC.buocNhan), st, j); });
     if (S.rieng) S.rieng(ctx, c, st, vao);
     ctx.restore();
 

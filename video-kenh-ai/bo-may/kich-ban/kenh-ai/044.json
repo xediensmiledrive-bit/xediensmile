@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Sửa ảnh xe thật",
+ "dong_duoi": "thành ảnh quảng cáo",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=JnT9e4a0r80",
+   "nen_tang": "YouTube",
+   "luot_xem": 12026991,
+   "tieu_de": "Vinamilk - Tổng hợp Xem quảng cáo cho bé hay nhất mới nhất 2015 - Ai mắt kiếng Ai giày độn"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=rWlU4eZiyY4",
+   "nen_tang": "YouTube",
+   "luot_xem": 9258655,
+   "tieu_de": "Anh Ba Phải | Thật Ghẻ Được Tặng Xe Mới - Bất Ngờ Chồng Chất Bất Ngờ | Giving New Bikes"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1QXBNUNS3_I",
+   "nen_tang": "YouTube",
+   "luot_xem": 1012208,
+   "tieu_de": "Học EDIT CAPCUT PC A-Z | 30 phút có thành quả ngay!"
   }
  ]
 }

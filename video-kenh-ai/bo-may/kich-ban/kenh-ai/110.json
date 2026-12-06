@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "nen_tang": "YouTube",
+   "luot_xem": 587928,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "nen_tang": "YouTube",
+   "luot_xem": 575409,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "nen_tang": "YouTube",
+   "luot_xem": 551607,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
   }
  ]
 }

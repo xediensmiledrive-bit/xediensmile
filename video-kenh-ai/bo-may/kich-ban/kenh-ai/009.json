@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -104,6 +104,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Một kịch bản, năm",
+ "dong_duoi": "hook, năm video",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=jStDS4iVEkk",
+   "nen_tang": "YouTube",
+   "luot_xem": 317509,
+   "tieu_de": "Công thức quay phim: 9 SHOT QUAY - 1 CÂU TRUYỆN"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=QBhhyxMrK-A",
+   "nen_tang": "YouTube",
+   "luot_xem": 234378,
+   "tieu_de": "CapCut Video Editing Guide From Basic To Advanced - BEGINNER 2024"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=lA_6OBWtgak",
+   "nen_tang": "YouTube",
+   "luot_xem": 196586,
+   "tieu_de": "Cách Viết Kịch Bản Cho Video Của Bạn | Hướng Dẫn Cụ Thể"
   }
  ]
 }

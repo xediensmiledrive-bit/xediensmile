@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-_uG2s_pJMQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 81921,
+   "tieu_de": "CLAUDE SKILLS: Hướng Dẫn Tạo AI Agent Tự Viết 200 Bài & Đăng Lên Facebook, Instagram mỗi tháng"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=lQiV-biPlVY",
+   "nen_tang": "YouTube",
+   "luot_xem": 15155,
+   "tieu_de": "Full Social Media Automation 2025 | Instagram, YouTube, TikTok, X, Threads, Pinterest with Make.com"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=aslP34rYRK0",
+   "nen_tang": "YouTube",
+   "luot_xem": 13629,
+   "tieu_de": "Hướng Dẫn KIẾM TIỀN Affiliate Trên Threads Cho Người Mới Bắt Đầu | Big Man Marketing"
   }
  ]
 }

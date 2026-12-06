@@ -100,5 +100,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=1QXBNUNS3_I",
+   "nen_tang": "YouTube",
+   "luot_xem": 1012208,
+   "tieu_de": "Học EDIT CAPCUT PC A-Z | 30 phút có thành quả ngay!"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=QBhhyxMrK-A",
+   "nen_tang": "YouTube",
+   "luot_xem": 234378,
+   "tieu_de": "CapCut Video Editing Guide From Basic To Advanced - BEGINNER 2024"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=T43KZ_A9WKw",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 172962,
+   "tieu_de": "Học cách tạo chuyển cảnh video mượt mà và thu hút khán giả ngay lập tức"
+  }
  ]
 }

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -100,6 +100,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=wssbBe_t-r4",
+   "nen_tang": "YouTube",
+   "luot_xem": 42049489,
+   "tieu_de": "Orange - 'Em Hát Ai Nghe' Official M/V"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=kRv7JuwjZVI",
+   "nen_tang": "YouTube",
+   "luot_xem": 5654045,
+   "tieu_de": "TINH HÀ SAY HI TẬP 10: 5 TIẾT MỤC khuấy đảo cùng Producer Quốc Tế,Anh Trai nào sẽ bước vào Chung Kết"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=uUW-_SM3qpk",
+   "nen_tang": "YouTube",
+   "luot_xem": 4285926,
+   "tieu_de": "Orange | Em Hát Ai Nghe | Live at Yên Concert"
   }
  ]
 }

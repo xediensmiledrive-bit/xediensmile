@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=BB5GTc3ljWE",
+   "nen_tang": "YouTube",
+   "luot_xem": 3937453,
+   "tieu_de": "Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026 Tập 8: Phiên Bản Khi Yêu Của Tôi "
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=vP7Qfs-mIm0",
+   "nen_tang": "YouTube",
+   "luot_xem": 3136708,
+   "tieu_de": "Cô gái bị bạn trai làm tổn thương quá nhiều lần, không do dự liền cưới vị hôn phu mà cô từng từ chối"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Xf28fGc_YUg",
+   "nen_tang": "YouTube",
+   "luot_xem": 1735601,
+   "tieu_de": "Cô gái bị ép gả cho hoàng tử xấu xí, tàn tật, đêm tân hôn chàng biến thành mỹ nam, sủng ái nàng😮🥰"
   }
  ]
 }

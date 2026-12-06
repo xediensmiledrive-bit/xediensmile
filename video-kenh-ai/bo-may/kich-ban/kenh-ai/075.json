@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=LJPY-zjyzCI",
+   "nen_tang": "YouTube",
+   "luot_xem": 19167,
+   "tieu_de": "cách tạo tin nhắn trả lời tự động trên fanpage facebook mới nhất 2024"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ygJowX0312U",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 14467,
+   "tieu_de": "Tắt tính năng trả lời tự động mặc định trên Fanpage"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ULraeG0kPUE",
+   "nen_tang": "YouTube",
+   "luot_xem": 11946,
+   "tieu_de": "Hướng dẫn cài đặt Business AI trả lời tự động trên Facebook"
   }
  ]
 }

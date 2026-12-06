@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=e6HwXTqQ0fk",
+   "nen_tang": "YouTube",
+   "luot_xem": 990561,
+   "tieu_de": "Hướng Dẫn Thiết Kế Website Bán Hàng Chuyên Nghiệp Chuẩn SEO ( Update 2026)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "nen_tang": "YouTube",
+   "luot_xem": 720192,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "nen_tang": "YouTube",
+   "luot_xem": 575409,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
   }
  ]
 }

@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "15-ky-thuat-3d",
  "nghi": 0.4,
  "canh": [
   {
@@ -111,6 +111,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=n8xX8M0U3aY",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 2500561,
+   "tieu_de": "Học Tiếng Anh Qua Những Đoạn Video Ngắn - Những Câu Nói Hay - #2 [English For Life]"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Zs5wzWwmZpY",
+   "nen_tang": "YouTube",
+   "luot_xem": 759980,
+   "tieu_de": "Bạn Có Đang BỎ LỠ Lợi Ích Của Omega-3?"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SzZEzVPdY6M",
+   "nen_tang": "YouTube",
+   "luot_xem": 401999,
+   "tieu_de": "CÁC ÔNG TRÙM TÀI CHÍNH KIẾM TIỀN LÀM GIÀU NHƯ THẾ NÀO? | THUẬT TÀI VẬN"
   }
  ]
 }

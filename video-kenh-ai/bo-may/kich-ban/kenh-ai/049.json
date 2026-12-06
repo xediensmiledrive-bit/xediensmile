@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Tạo bộ nhận diện kênh",
+ "dong_duoi": "trong một buổi tối",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=zyApRta3ZNQ",
+   "nen_tang": "YouTube",
+   "luot_xem": 1551344,
+   "tieu_de": "Tất cả các bài truyền thông của các công ty lớn trong 15 phút"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=jDksz8YJeD8",
+   "nen_tang": "YouTube",
+   "luot_xem": 1104628,
+   "tieu_de": "XÉT NGHIỆM QUAN TRỌNG NHẤT ĐỂ BIẾT THẬN TỐT HAY KHÔNG? #BacsiTranVanPhucOfficial"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=I-HI6D1ZFQo",
+   "nen_tang": "YouTube",
+   "luot_xem": 937504,
+   "tieu_de": "COMPREHENSIVE GUIDE TO 52 CHINESE RADICALS #1 | MEANINGS OF RADICALS AND RULES FOR FORMING HANZI ..."
   }
  ]
 }

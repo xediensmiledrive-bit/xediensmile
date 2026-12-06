@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hgL_U6KiOgM",
+   "nen_tang": "YouTube",
+   "luot_xem": 3730793,
+   "tieu_de": "Phần tranh biện cực \"gắt\" thu hút hàng triệu lượt xem | Trường Teen 2019 | Trích đoạn tập 10"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=UjbKZvPw1MU",
+   "nen_tang": "YouTube",
+   "luot_xem": 2506235,
+   "tieu_de": "TƯ DUY PHẢN BIỆN (CRITICAL THINKING) 🧠 | Định nghĩa & 3 cách đặt câu hỏi phản biện"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6HP5mg91ETU",
+   "nen_tang": "YouTube",
+   "luot_xem": 2305636,
+   "tieu_de": "Tư Duy Biện Luận (Critical Thinking): Cách Luyện Tập Phản Biện"
   }
  ]
 }

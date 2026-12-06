@@ -100,5 +100,25 @@
     "tim"
    ]
   }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=My_Dxz5YGwk",
+   "nen_tang": "YouTube",
+   "luot_xem": 627665,
+   "tieu_de": "Tạo nhân vật hoạt hình nói chuyện bằng AI (miễn phí) | Biến ảnh tĩnh thành video sinh động cực dễ"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1UXf_frViLU",
+   "nen_tang": "YouTube",
+   "luot_xem": 483441,
+   "tieu_de": "Cách sử dụng VEO3 - Tạo video AI có giọng nói \"ngon\" nhất thế giới"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
+   "nen_tang": "YouTube",
+   "luot_xem": 350289,
+   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút"
+  }
  ]
 }

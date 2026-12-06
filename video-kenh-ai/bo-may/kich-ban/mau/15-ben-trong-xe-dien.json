@@ -1,0 +1,429 @@
+{
+ "ten": "Bên trong xe điện",
+ "kenh": "smile",
+ "phong_cach": "15-ky-thuat-3d",
+ "canh": [
+  {
+   "loi": "Bạn vặn tay ga, bên trong xe điện chuyện gì xảy ra?",
+   "loi_en": "You twist the throttle. What happens inside an e-scooter?",
+   "nhan_manh": [
+    "tay ga"
+   ],
+   "tieu_de": "Bên trong xe điện",
+   "chuong": "Xe Điện Smile · Hiểu xe",
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Pin bốn mươi tám vôn giữ điện, giống bình xăng.",
+   "loi_en": "The 48-volt battery stores energy, like a fuel tank.",
+   "nhan_manh": [
+    "bốn mươi tám vôn"
+   ],
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Tay ga gửi tín hiệu tới bộ điều khiển.",
+   "loi_en": "The throttle sends a signal to the controller.",
+   "nhan_manh": [
+    "bộ điều khiển"
+   ],
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Bộ điều khiển mở dòng điện từ pin, đúng liều lượng.",
+   "loi_en": "The controller releases current from the battery, just the right amount.",
+   "nhan_manh": [
+    "đúng liều lượng"
+   ],
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Dòng điện chạy vào các cuộn đồng trong động cơ.",
+   "loi_en": "Current flows into the copper coils of the motor.",
+   "nhan_manh": [
+    "cuộn đồng"
+   ],
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Từ trường đẩy nam châm, bánh xe quay.",
+   "loi_en": "The magnetic field pushes the magnets, and the wheel turns.",
+   "nhan_manh": [
+    "nam châm"
+   ],
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Không xăng, không nhớt, chỉ có điện và từ.",
+   "loi_en": "No gas, no oil. Just electricity and magnetism.",
+   "nhan_manh": [
+    "điện và từ"
+   ],
+   "tieu_de": "Điện + Từ = Chạy",
+   "thoi_luong": 3.6
+  },
+  {
+   "loi": "Muốn hiểu xe trước khi mua, ghé Xe Điện Smile.",
+   "loi_en": "Want to understand before you buy? Visit Xe Dien Smile.",
+   "nhan_manh": [
+    "Xe Điện Smile"
+   ],
+   "so": "088.889.8850",
+   "thoi_luong": 3.6
+  }
+ ],
+ "san_khau": [
+  {
+   "tu": 0,
+   "den": 7,
+   "dung": [
+    {
+     "vat": "pin-3d",
+     "x": 0.3,
+     "y": 0.43,
+     "co": 0.9,
+     "vao": 0.2,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "muc": 1
+       }
+      ],
+      [
+       3,
+       0,
+       {
+        "muc": 1
+       }
+      ],
+      [
+       5,
+       3,
+       {
+        "muc": 0.82
+       }
+      ]
+     ]
+    },
+    {
+     "vat": "dieu-khien-3d",
+     "x": 0.74,
+     "y": 0.4,
+     "co": 0.9,
+     "vao": 0.4,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "sang": false
+       }
+      ],
+      [
+       2,
+       1.2,
+       {
+        "sang": true
+       }
+      ]
+     ]
+    },
+    {
+     "vat": "dong-co-3d",
+     "x": 0.52,
+     "y": 0.53,
+     "co": 0.95,
+     "vao": 0.6,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "goc": 0,
+        "dien": 0
+       }
+      ],
+      [
+       4,
+       1,
+       {
+        "goc": 0,
+        "dien": 0
+       }
+      ],
+      [
+       4,
+       2.5,
+       {
+        "goc": 0.3,
+        "dien": 1
+       }
+      ],
+      [
+       5,
+       0,
+       {
+        "goc": 0.6,
+        "dien": 1
+       }
+      ],
+      [
+       7,
+       3.6,
+       {
+        "goc": 30,
+        "dien": 1
+       }
+      ]
+     ],
+     "deu": true
+    },
+    {
+     "vat": "tay-ga-3d",
+     "x": 0.2,
+     "y": 0.22,
+     "co": 0.9,
+     "canh": 2,
+     "vao": 0,
+     "kf": [
+      [
+       2,
+       0,
+       {
+        "xoay": -0.2
+       }
+      ],
+      [
+       2,
+       0.8,
+       {
+        "xoay": -0.55
+       }
+      ]
+     ]
+    },
+    {
+     "nhan": "Pin 48V",
+     "phu": "lưu điện như bình xăng",
+     "x": 0.3,
+     "y": 0.22,
+     "day": [
+      0.3,
+      0.35
+     ],
+     "canh": 1,
+     "vao": 0.3,
+     "ra": [
+      2,
+      0
+     ]
+    },
+    {
+     "ve": "mach-sang",
+     "diem": [
+      [
+       0.3,
+       0.2
+      ],
+      [
+       0.5,
+       0.26
+      ],
+      [
+       0.74,
+       0.35
+      ]
+     ],
+     "canh": 2,
+     "vao": 0.6,
+     "lau": 1.4
+    },
+    {
+     "nhan": "Bộ điều khiển",
+     "phu": "não của xe",
+     "x": 0.72,
+     "y": 0.25,
+     "day": [
+      0.74,
+      0.35
+     ],
+     "canh": 2,
+     "vao": 1.4,
+     "ra": [
+      3,
+      0
+     ]
+    },
+    {
+     "ve": "hat",
+     "diem": [
+      [
+       0.38,
+       0.39
+      ],
+      [
+       0.5,
+       0.4
+      ],
+      [
+       0.66,
+       0.38
+      ]
+     ],
+     "mau": "#4fb3ff",
+     "canh": 3,
+     "vao": 0.3,
+     "lau": 1.2,
+     "mat_do": 1.4
+    },
+    {
+     "ve": "hat",
+     "diem": [
+      [
+       0.74,
+       0.41
+      ],
+      [
+       0.7,
+       0.48
+      ],
+      [
+       0.6,
+       0.53
+      ]
+     ],
+     "mau": "#4fb3ff",
+     "canh": 4,
+     "vao": 0.2,
+     "lau": 1.2,
+     "mat_do": 1.4
+    },
+    {
+     "nhan": "Cuộn đồng",
+     "phu": "sinh từ trường",
+     "x": 0.8,
+     "y": 0.5,
+     "day": [
+      0.6,
+      0.55
+     ],
+     "canh": 4,
+     "vao": 1,
+     "ra": [
+      5,
+      0
+     ]
+    },
+    {
+     "nhan": "Nam châm",
+     "phu": "bị đẩy, quay",
+     "x": 0.2,
+     "y": 0.5,
+     "day": [
+      0.45,
+      0.55
+     ],
+     "canh": 5,
+     "vao": 0.6,
+     "ra": [
+      6,
+      0
+     ]
+    },
+    {
+     "ve": "tia-sang",
+     "x": 0.52,
+     "y": 0.53,
+     "co": 2.6,
+     "canh": 5,
+     "vao": 0.3,
+     "ra": [
+      6,
+      0
+     ]
+    }
+   ],
+   "kf_quay": [
+    [
+     0,
+     0,
+     {
+      "zoom": 1,
+      "tam": [
+       0.5,
+       0.45
+      ]
+     }
+    ],
+    [
+     1,
+     0,
+     {
+      "zoom": 1.25,
+      "tam": [
+       0.32,
+       0.4
+      ]
+     }
+    ],
+    [
+     2,
+     0,
+     {
+      "zoom": 1.1,
+      "tam": [
+       0.5,
+       0.35
+      ]
+     }
+    ],
+    [
+     3,
+     0,
+     {
+      "zoom": 1.05,
+      "tam": [
+       0.5,
+       0.42
+      ]
+     }
+    ],
+    [
+     4,
+     0,
+     {
+      "zoom": 1.06,
+      "tam": [
+       0.5,
+       0.52
+      ]
+     }
+    ],
+    [
+     5,
+     0,
+     {
+      "zoom": 1.06,
+      "tam": [
+       0.5,
+       0.55
+      ]
+     }
+    ],
+    [
+     6,
+     0,
+     {
+      "zoom": 1,
+      "tam": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

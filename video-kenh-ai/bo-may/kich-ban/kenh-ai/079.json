@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach": "14-the-tu-duy",
  "nghi": 0.4,
  "canh": [
   {
@@ -98,6 +98,28 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "dong_tren": "Đăng lại clip cũ",
+ "dong_duoi": "hiệu quả cao",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=CdGHKsc-Rdc",
+   "nen_tang": "YouTube Shorts",
+   "luot_xem": 1715189,
+   "tieu_de": "During class, a 7th grade male student 'FALLS FROM THE 2ND FLOOR' to the school yard | 3 Minute News"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SRXjqcTJCEg",
+   "nen_tang": "YouTube",
+   "luot_xem": 209656,
+   "tieu_de": "Cách đăng video lên TikTok, Đăng video lên Tiktok lên xu hướng"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ucn2AAna4d0",
+   "nen_tang": "YouTube",
+   "luot_xem": 126970,
+   "tieu_de": "BEHIND THE FILM 111: Was Mrs. Hang Right? Leaked Video of Monk PN Profiting from Cuong and the Tr..."
   }
  ]
 }

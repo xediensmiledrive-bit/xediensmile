@@ -4,7 +4,7 @@
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
- "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
  "canh": [
   {
@@ -103,6 +103,26 @@
     "chip-ai",
     "tim"
    ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=_0UhEy79EvI",
+   "nen_tang": "YouTube",
+   "luot_xem": 221953,
+   "tieu_de": "What is an AI Agent? How to use it? When to use Cloud vs. Local AI? ft. ProArt P16 RTX Spark"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+   "nen_tang": "YouTube",
+   "luot_xem": 214227,
+   "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
+   "nen_tang": "YouTube",
+   "luot_xem": 77275,
+   "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho..."
   }
  ]
 }
