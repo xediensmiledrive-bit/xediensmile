@@ -4,7 +4,10 @@ Dòng '## 001 | Đề | [khuôn]' mở clip. Mỗi cảnh: 'A: câu | english | 
 A = giọng nam (clone anh Tuấn), B = giọng nữ. Các trường sau câu là tuỳ chọn."""
 import json, re, sys, glob, os, csv
 GOC = os.path.dirname(os.path.abspath(__file__))
-KHUON = ["09-giao-dien-ung-dung", "10-chu-dong-ap-phich", "06-tro-choi-dien-tu", "05-ban-ve-ky-thuat"]
+# Kênh AI giữ 10, 06, 05 + 11-14 (CoreSol giữ 01, 02, 03, 07, 08, 09; 04 để Smile). Chưa có 11-14 thì lùi về 3 khuôn.
+CO = sorted(f[:-3] for f in os.listdir(os.path.join(GOC, "bo-may", "phong-cach")) if f.endswith(".js"))
+KHUON7 = ["10-chu-dong-ap-phich", "06-tro-choi-dien-tu", "05-ban-ve-ky-thuat"] + [x for x in CO if x[:2] in ("11", "12", "13", "14")]
+KHUON = KHUON7
 HINH = set("nguoi nguoi-non nha cua-hang xe-dap xe-dien mat-troi trang may sao dong-ho khien tim dia-cau chip-ai bieu-do cau-thang cua tien toa-nha ghim dien-thoai bong-den ten-lua tay pin cay muc-tieu".split())
 TU = [("chi phí|tiền|giá|đồng|tín dụng|thu nhập|bán|kiếm", "tien"), ("giờ|đêm|phút|ngày|lịch|giây|sáng", "dong-ho"),
       ("an toàn|chặn|cổng|bảo mật|khóa|luật|quyền", "khien"), ("ý tưởng|bài học|mẹo|nghĩ|hiểu", "bong-den"),
@@ -38,7 +41,7 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
         if "—" in dong or "–" in dong: loi.append(f"gạch dài: {dong[:40]}")
         if dong.startswith("##"):
             xong(clip); p = [x.strip() for x in dong[2:].split("|")]; n = int(p[0])
-            k = KHUON[(n - 1) % 4] if len(p) < 3 or not p[2] else next(x for x in KHUON if x.startswith(p[2]))
+            k = KHUON[(n - 1) % len(KHUON)] if len(p) < 3 or not p[2] else next(x for x in KHUON if x.startswith(p[2]))
             clip = {"ten": p[1], "so_de": n, "kenh": "kenh-ai", "ten_kenh": "Khám Phá AI", "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
                     "phong_cach": k, "nghi": 0.4, "canh": []}; continue
         m = re.match(r"([AB]):\s*(.*)", dong)
