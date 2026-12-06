@@ -18,6 +18,7 @@ ap.add_argument("--chi-dung", action="store_true",
 ap.add_argument("--cho-ffmpeg", action="store_true",
                 help="trước mỗi clip chờ tới khi máy không còn ffmpeg của luồng khác (luật máy nhà: không chạy 2 ffmpeg cùng lúc)")
 ap.add_argument("--lap", action="store_true", help="quét lại tới khi dựng đủ (chờ giọng đọc xong dần)")
+ap.add_argument("--bo-khuon", default="", help="tạm bỏ qua các khuôn này, cách nhau dấu phẩy, vd 05,14 (đang chờ sửa lỗi khuôn)")
 A = ap.parse_args()
 
 def giong_san(k, gd):
@@ -50,6 +51,7 @@ def mot_luot():
         if os.path.exists(ra): continue
         k = json.load(open(kb, encoding="utf-8"))
         if not k.get("can_cu"): td["loi"][str(n)] = "thiếu can_cu"; luu(); continue
+        if A.bo_khuon and str(k.get("phong_cach", ""))[:2] in A.bo_khuon.split(","): continue
         if str(n) in td["loi"] and A.lap and td["loi"][str(n)] != "thiếu can_cu" and td.get("thu", {}).get(str(n), 0) >= 2: continue
         bd = time.time(); gd = os.path.join(A.giong_goc, f"{n:03d}")
         if A.chi_dung and not giong_san(k, gd): con_cho += 1; continue
