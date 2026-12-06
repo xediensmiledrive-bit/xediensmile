@@ -1,0 +1,103 @@
+{
+ "ten": "Làm ảnh minh họa số liệu bằng AI",
+ "so_de": 59,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Biểu đồ nhờ AI tạo ảnh được không?",
+   "giong": "nu",
+   "loi_en": "Can AI images make charts?",
+   "tieu_de": "Biểu đồ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Không nên. AI tạo ảnh hay vẽ sai số.",
+   "giong": "nam",
+   "loi_en": "Better not. Image AI often gets numbers wrong.",
+   "tieu_de": "Hay sai số",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Biểu đồ nên vẽ bằng code từ dữ liệu thật.",
+   "giong": "nam",
+   "loi_en": "Charts should be coded from real data.",
+   "tieu_de": "Vẽ bằng code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Vậy AI giúp phần nào?",
+   "giong": "nu",
+   "loi_en": "So where does AI help?",
+   "tieu_de": "AI giúp gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Viết code biểu đồ, chọn kiểu biểu đồ hợp với số.",
+   "giong": "nam",
+   "loi_en": "Writing chart code and picking the right chart type.",
+   "tieu_de": "Viết code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Và viết một câu kết luận dễ hiểu dưới biểu đồ.",
+   "giong": "nam",
+   "loi_en": "And writing a plain takeaway beneath it.",
+   "tieu_de": "Câu kết luận",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Số lấy ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where do numbers come from?",
+   "tieu_de": "Nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Từ bảng gốc, ghi nguồn ngay dưới biểu đồ.",
+   "giong": "nam",
+   "loi_en": "From the source sheet, cited under the chart.",
+   "tieu_de": "Ghi nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần báo cáo số liệu trực quan, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need visual reports? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

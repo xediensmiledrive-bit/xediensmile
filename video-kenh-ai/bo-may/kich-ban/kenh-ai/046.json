@@ -1,0 +1,108 @@
+{
+ "ten": "Làm banner hàng loạt cho website",
+ "so_de": 46,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web có hàng chục sản phẩm, làm banner sao kịp?",
+   "giong": "nu",
+   "loi_en": "Dozens of products. Banners in time?",
+   "tieu_de": "Banner hàng loạt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Làm một khuôn banner, dữ liệu sản phẩm để trong bảng.",
+   "giong": "nam",
+   "loi_en": "One banner template, product data in a sheet.",
+   "tieu_de": "Khuôn + bảng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Máy đọc từng dòng, ghép ảnh, tên, giá vào khuôn.",
+   "giong": "nam",
+   "loi_en": "It reads each row: image, name, price into the template.",
+   "tieu_de": "Ghép tự động",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Ảnh",
+    "Tên",
+    "Giá"
+   ]
+  },
+  {
+   "loi": "Giá đổi thì sao?",
+   "giong": "nu",
+   "loi_en": "Prices change?",
+   "tieu_de": "Đổi giá",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Sửa trong bảng, chạy lại là ra banner mới.",
+   "giong": "nam",
+   "loi_en": "Edit the sheet, rerun, new banners.",
+   "tieu_de": "Chạy lại",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Giá phải lấy từ nguồn chính thức, không gõ tay.",
+   "giong": "nam",
+   "loi_en": "Prices come from the official source, not typed.",
+   "tieu_de": "Nguồn chính thức",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Kích thước nhiều loại thì sao?",
+   "giong": "nu",
+   "loi_en": "Many sizes?",
+   "tieu_de": "Nhiều cỡ",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Mỗi cỡ một khuôn, cùng một bảng dữ liệu.",
+   "giong": "nam",
+   "loi_en": "One template per size, same data.",
+   "tieu_de": "Mỗi cỡ một khuôn",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần banner tự động cho web, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need automated banners? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

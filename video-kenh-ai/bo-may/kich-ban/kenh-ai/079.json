@@ -1,0 +1,103 @@
+{
+ "ten": "Đăng lại clip cũ hiệu quả cao",
+ "so_de": 79,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đăng lại clip cũ có ích không?",
+   "giong": "nu",
+   "loi_en": "Is reposting old clips worth it?",
+   "tieu_de": "Đăng lại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Có, nếu chọn clip đã từng kéo khách tốt.",
+   "giong": "nam",
+   "loi_en": "Yes, if they once brought customers.",
+   "tieu_de": "Chọn clip tốt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đổi câu mở đầu và ảnh bìa, đừng đăng y hệt.",
+   "giong": "nam",
+   "loi_en": "Change the opener and thumbnail, not identical.",
+   "tieu_de": "Đổi mở đầu",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Bao lâu thì đăng lại?",
+   "giong": "nu",
+   "loi_en": "How long before reposting?",
+   "tieu_de": "Bao lâu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Vài tháng, khi người theo dõi mới đã nhiều hơn.",
+   "giong": "nam",
+   "loi_en": "Months later, when new followers have grown.",
+   "tieu_de": "Vài tháng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cập nhật thông tin cũ: giá, chính sách, công cụ.",
+   "giong": "nam",
+   "loi_en": "Update stale info: prices, policies, tools.",
+   "tieu_de": "Cập nhật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có bị coi là trùng không?",
+   "giong": "nu",
+   "loi_en": "Flagged as duplicate?",
+   "tieu_de": "Trùng?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đổi đủ khác và có giá trị mới thì không.",
+   "giong": "nam",
+   "loi_en": "Not if it's changed enough with new value.",
+   "tieu_de": "Giá trị mới",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần tận dụng kho nội dung cũ, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Reuse your content library? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

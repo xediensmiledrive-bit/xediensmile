@@ -1,0 +1,108 @@
+{
+ "ten": "Tạo bộ nhận diện kênh trong một buổi tối",
+ "so_de": 49,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Mở kênh mới, bộ nhận diện làm trong một tối được không?",
+   "giong": "nu",
+   "loi_en": "New channel: branding in one evening?",
+   "tieu_de": "Một tối",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Được nếu gọn: tên, màu, phông chữ, logo, ảnh bìa.",
+   "giong": "nam",
+   "loi_en": "Yes if lean: name, colors, font, logo, banner.",
+   "tieu_de": "5 món",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tên",
+    "Màu",
+    "Phông"
+   ]
+  },
+  {
+   "loi": "Kênh này tên Khám Phá AI, chốt trong một tin nhắn.",
+   "giong": "nam",
+   "loi_en": "This channel's name, Khám Phá AI, was set in one message.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Màu chọn sao?",
+   "giong": "nu",
+   "loi_en": "Picking colors?",
+   "tieu_de": "Chọn màu",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Hai màu chính, một màu nhấn, dùng y nhau mọi nơi.",
+   "giong": "nam",
+   "loi_en": "Two main, one accent, used consistently.",
+   "tieu_de": "2 + 1 màu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "AI đưa vài phương án, người chọn một.",
+   "giong": "nam",
+   "loi_en": "AI offers options; a person picks one.",
+   "tieu_de": "Người chọn",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Có cần thuê thiết kế không?",
+   "giong": "nu",
+   "loi_en": "Hire a designer?",
+   "tieu_de": "Thuê?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Lúc đầu chưa cần. Kênh lớn rồi làm lại cho kỹ.",
+   "giong": "nam",
+   "loi_en": "Not at first. Polish when it grows.",
+   "tieu_de": "Làm sau",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần nhận diện cho doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need business branding? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

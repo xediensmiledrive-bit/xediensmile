@@ -1,0 +1,103 @@
+{
+ "ten": "Tránh bị khóa tài khoản khi đăng tự động",
+ "so_de": 73,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đăng tự động có bị khóa tài khoản không?",
+   "giong": "nu",
+   "loi_en": "Does auto-posting get accounts banned?",
+   "tieu_de": "Bị khóa?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Có, nếu làm giống máy quá: dồn dập, lặp lại.",
+   "giong": "nam",
+   "loi_en": "Yes, if it looks robotic: bursts and repeats.",
+   "tieu_de": "Giống máy quá",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Dùng cổng chính thức của nền tảng, đừng dùng công cụ lách.",
+   "giong": "nam",
+   "loi_en": "Use official APIs, not workarounds.",
+   "tieu_de": "Cổng chính thức",
+   "hinh": [
+    "cua"
+   ]
+  },
+  {
+   "loi": "Bao nhiêu bài một ngày là an toàn?",
+   "giong": "nu",
+   "loi_en": "How many posts a day is safe?",
+   "tieu_de": "Bao nhiêu bài",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Mỗi nền tảng mỗi khác, đọc hướng dẫn và bắt đầu ít.",
+   "giong": "nam",
+   "loi_en": "Varies; read the rules and start small.",
+   "tieu_de": "Bắt đầu ít",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Rải đều trong ngày, đừng đăng một lần cả chục bài.",
+   "giong": "nam",
+   "loi_en": "Spread out; don't dump ten at once.",
+   "tieu_de": "Rải đều",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Còn nội dung?",
+   "giong": "nu",
+   "loi_en": "And content?",
+   "tieu_de": "Nội dung",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Mỗi bài khác nhau thật, không chỉ đổi vài chữ.",
+   "giong": "nam",
+   "loi_en": "Truly different posts, not a few word swaps.",
+   "tieu_de": "Khác thật",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đăng tự động an toàn, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe automated posting? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

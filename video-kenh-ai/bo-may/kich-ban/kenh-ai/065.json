@@ -1,0 +1,108 @@
+{
+ "ten": "Facebook Graph API cho người mới",
+ "so_de": 65,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Graph API là gì?",
+   "giong": "nu",
+   "loi_en": "What's the Graph API?",
+   "tieu_de": "Graph API",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Là cửa để phần mềm đọc và đăng lên trang Facebook.",
+   "giong": "nam",
+   "loi_en": "A door for software to read and post to Pages.",
+   "tieu_de": "Cửa vào",
+   "hinh": [
+    "cua"
+   ]
+  },
+  {
+   "loi": "Đăng bài, đọc bình luận, xem số liệu trang.",
+   "giong": "nam",
+   "loi_en": "Post, read comments, see Page stats.",
+   "tieu_de": "Làm được gì",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Đăng",
+    "Bình luận",
+    "Số liệu"
+   ]
+  },
+  {
+   "loi": "Người mới bắt đầu từ đâu?",
+   "giong": "nu",
+   "loi_en": "Where should beginners start?",
+   "tieu_de": "Bắt đầu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Tạo ứng dụng nhà phát triển, lấy mã truy cập trang.",
+   "giong": "nam",
+   "loi_en": "Create a developer app, get a Page token.",
+   "tieu_de": "Mã truy cập",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rồi nhờ AI viết đoạn code đăng một bài thử.",
+   "giong": "nam",
+   "loi_en": "Then ask AI for code to post a test.",
+   "tieu_de": "Bài thử",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mã đó có hết hạn không?",
+   "giong": "nu",
+   "loi_en": "Does the token expire?",
+   "tieu_de": "Hết hạn?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có loại hết hạn nhanh, phải đổi sang loại dài hạn.",
+   "giong": "nam",
+   "loi_en": "Some expire fast; exchange for long-lived.",
+   "tieu_de": "Đổi dài hạn",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần nối Facebook với hệ thống công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Connect Facebook to your systems? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

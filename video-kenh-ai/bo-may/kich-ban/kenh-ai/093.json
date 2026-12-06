@@ -1,0 +1,108 @@
+{
+ "ten": "Cơ sở dữ liệu đơn giản cho người mới",
+ "so_de": 93,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cơ sở dữ liệu là gì, nói dễ hiểu đi anh?",
+   "giong": "nu",
+   "loi_en": "What's a database, simply?",
+   "tieu_de": "Cơ sở dữ liệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Là bảng tính mà máy đọc ghi được rất nhanh và an toàn.",
+   "giong": "nam",
+   "loi_en": "A spreadsheet machines read and write fast and safely.",
+   "tieu_de": "Bảng cho máy",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mỗi bảng một loại: khách, đơn, sản phẩm.",
+   "giong": "nam",
+   "loi_en": "One table per type: customers, orders, products.",
+   "tieu_de": "Mỗi bảng một loại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Khách",
+    "Đơn",
+    "Sản phẩm"
+   ]
+  },
+  {
+   "loi": "Người mới dùng cái nào?",
+   "giong": "nu",
+   "loi_en": "Which for beginners?",
+   "tieu_de": "Dùng gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bắt đầu với loại một tệp, khỏi cài máy chủ.",
+   "giong": "nam",
+   "loi_en": "Start with a single-file database, no server.",
+   "tieu_de": "Một tệp",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Lớn hơn thì chuyển lên loại chạy trên máy chủ.",
+   "giong": "nam",
+   "loi_en": "Grow into a server database later.",
+   "tieu_de": "Lớn thì chuyển",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Sao lưu thế nào?",
+   "giong": "nu",
+   "loi_en": "Backups?",
+   "tieu_de": "Sao lưu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Tự động mỗi ngày, lưu ra một nơi khác máy chính.",
+   "giong": "nam",
+   "loi_en": "Daily automatic, stored off the main machine.",
+   "tieu_de": "Mỗi ngày",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần quản lý dữ liệu khách cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need customer data management? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

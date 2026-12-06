@@ -1,0 +1,103 @@
+{
+ "ten": "Tạo nhân vật hoạt hình riêng cho kênh",
+ "so_de": 55,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kênh có nên có nhân vật hoạt hình riêng?",
+   "giong": "nu",
+   "loi_en": "Should a channel have its own cartoon?",
+   "tieu_de": "Nhân vật riêng",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Nên. Người xem nhớ nhân vật lâu hơn nhớ logo.",
+   "giong": "nam",
+   "loi_en": "Yes. Viewers remember characters longer than logos.",
+   "tieu_de": "Dễ nhớ",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Luật mới của YouTube cũng khuyến khích nội dung có dấu ấn riêng.",
+   "giong": "nam",
+   "loi_en": "YouTube's newer rules favor distinctive content.",
+   "tieu_de": "Dấu ấn riêng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Làm nhân vật thế nào?",
+   "giong": "nu",
+   "loi_en": "How to create one?",
+   "tieu_de": "Cách làm",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "AI phác vài phương án, chọn một, vẽ lại bằng code.",
+   "giong": "nam",
+   "loi_en": "AI sketches options; pick one; redraw in code.",
+   "tieu_de": "Phác rồi vẽ lại",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Vẽ bằng code thì mọi clip nhân vật giống hệt.",
+   "giong": "nam",
+   "loi_en": "Code-drawn means identical in every clip.",
+   "tieu_de": "Giống hệt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đặt tên cho nhân vật luôn?",
+   "giong": "nu",
+   "loi_en": "Name it too?",
+   "tieu_de": "Đặt tên",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có tên, có tính cách, nói đúng một kiểu.",
+   "giong": "nam",
+   "loi_en": "Name, personality, consistent voice.",
+   "tieu_de": "Có tính cách",
+   "hinh": [
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Cần nhân vật cho thương hiệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a brand mascot? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

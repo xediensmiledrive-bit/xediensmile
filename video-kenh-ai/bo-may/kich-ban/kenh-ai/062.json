@@ -1,0 +1,108 @@
+{
+ "ten": "Tự viết công cụ lên lịch đăng bài",
+ "so_de": 62,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao không dùng công cụ lên lịch có sẵn?",
+   "giong": "nu",
+   "loi_en": "Why not use an existing scheduler?",
+   "tieu_de": "Tự viết?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Có sẵn thì tiện, nhưng trả phí theo kênh.",
+   "giong": "nam",
+   "loi_en": "Ready-made is easy but charges per channel.",
+   "tieu_de": "Phí theo kênh",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Nhiều kênh thì tự viết với AI lại rẻ hơn.",
+   "giong": "nam",
+   "loi_en": "With many channels, building with AI is cheaper.",
+   "tieu_de": "Tự viết rẻ hơn",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần những phần nào?",
+   "giong": "nu",
+   "loi_en": "What parts are needed?",
+   "tieu_de": "Các phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Hàng chờ",
+    "Giờ đăng",
+    "Nhật ký"
+   ]
+  },
+  {
+   "loi": "Hàng chờ, giờ đăng, và nhật ký thành công hay lỗi.",
+   "giong": "nam",
+   "loi_en": "Queue, schedule, success and error log.",
+   "tieu_de": "Ba phần",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Chạy trên một máy luôn bật hoặc một máy chủ nhỏ.",
+   "giong": "nam",
+   "loi_en": "Run on an always-on PC or small server.",
+   "tieu_de": "Luôn bật",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Lỗi thì ai biết?",
+   "giong": "nu",
+   "loi_en": "Who notices errors?",
+   "tieu_de": "Báo lỗi",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Máy gửi tin báo về điện thoại khi đăng hỏng.",
+   "giong": "nam",
+   "loi_en": "It pings your phone when a post fails.",
+   "tieu_de": "Báo điện thoại",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Cần công cụ nội bộ riêng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a custom internal tool? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

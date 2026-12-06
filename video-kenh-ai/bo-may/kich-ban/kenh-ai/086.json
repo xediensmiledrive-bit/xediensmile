@@ -1,0 +1,103 @@
+{
+ "ten": "Đưa web lên VPS bằng AI",
+ "so_de": 86,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "VPS là gì, sao không dùng hosting?",
+   "giong": "nu",
+   "loi_en": "What's a VPS? Why not hosting?",
+   "tieu_de": "VPS",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "VPS là máy chủ thuê riêng, mình toàn quyền cài đặt.",
+   "giong": "nam",
+   "loi_en": "A rented server you fully control.",
+   "tieu_de": "Toàn quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chạy được nhiều web, nhiều công cụ trên cùng một máy.",
+   "giong": "nam",
+   "loi_en": "Runs many sites and tools on one machine.",
+   "tieu_de": "Nhiều web",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cài đặt có khó không?",
+   "giong": "nu",
+   "loi_en": "Is setup hard?",
+   "tieu_de": "Khó không",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "AI làm giùm phần lớn: cài máy chủ web, cấu hình tên miền.",
+   "giong": "nam",
+   "loi_en": "AI handles most: web server, domain config.",
+   "tieu_de": "AI làm giùm",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mình chỉ cần đưa quyền truy cập và kiểm kết quả.",
+   "giong": "nam",
+   "loi_en": "I provide access and check results.",
+   "tieu_de": "Mình kiểm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có rủi ro bảo mật không?",
+   "giong": "nu",
+   "loi_en": "Security risks?",
+   "tieu_de": "Bảo mật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có. Tắt đăng nhập mật khẩu, chỉ mở cổng cần thiết.",
+   "giong": "nam",
+   "loi_en": "Yes. Disable password login, open only needed ports.",
+   "tieu_de": "Khóa chặt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần đưa hệ thống lên máy chủ, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need systems deployed? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

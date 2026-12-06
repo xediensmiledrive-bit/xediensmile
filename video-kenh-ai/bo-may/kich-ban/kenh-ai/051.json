@@ -1,0 +1,104 @@
+{
+ "ten": "Ảnh bìa YouTube, Facebook, TikTok đúng kích thước",
+ "so_de": 51,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Mỗi nền tảng một cỡ ảnh bìa, nhớ sao hết?",
+   "giong": "nu",
+   "loi_en": "Every platform has its own banner size. How to remember?",
+   "tieu_de": "Đúng cỡ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Không cần nhớ. Lưu một bảng cỡ, cho máy xuất đủ bản.",
+   "giong": "nam",
+   "loi_en": "Don't. Keep a size table; let the machine export all.",
+   "tieu_de": "Bảng cỡ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Thiết kế một bản gốc lớn, vùng chữ nằm giữa.",
+   "giong": "nam",
+   "loi_en": "Design one large master with text centered.",
+   "tieu_de": "Bản gốc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Vì sao chữ nằm giữa?",
+   "giong": "nu",
+   "loi_en": "Why centered?",
+   "tieu_de": "Giữa",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Vì điện thoại và máy tính cắt hai bên khác nhau.",
+   "giong": "nam",
+   "loi_en": "Phones and desktops crop the sides differently.",
+   "tieu_de": "Bị cắt",
+   "hinh": [
+    "dien-thoai",
+    "may"
+   ]
+  },
+  {
+   "loi": "Xuất xong, mở thử trên điện thoại thật.",
+   "giong": "nam",
+   "loi_en": "After export, check on a real phone.",
+   "tieu_de": "Xem điện thoại",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cỡ có hay đổi không?",
+   "giong": "nu",
+   "loi_en": "Do sizes change?",
+   "tieu_de": "Hay đổi?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có. Trước khi làm, xem lại hướng dẫn mới nhất của nền tảng.",
+   "giong": "nam",
+   "loi_en": "Yes. Check the latest platform guide first.",
+   "tieu_de": "Xem lại",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần bộ ảnh bìa cho các kênh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need banners for all channels? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

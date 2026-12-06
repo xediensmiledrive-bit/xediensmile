@@ -1,0 +1,108 @@
+{
+ "ten": "Sửa lỗi web bằng cách kể cho AI nghe",
+ "so_de": 85,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web lỗi mà không biết code, sửa sao?",
+   "giong": "nu",
+   "loi_en": "Site broken, no coding skills. Fix?",
+   "tieu_de": "Web lỗi",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Kể cho AI như kể cho thợ: bấm gì, thấy gì, mong gì.",
+   "giong": "nam",
+   "loi_en": "Tell AI like a repairman: what you clicked, saw, expected.",
+   "tieu_de": "Kể như kể thợ",
+   "hinh": [
+    "nguoi"
+   ],
+   "nhan": [
+    "Bấm gì",
+    "Thấy gì",
+    "Mong gì"
+   ]
+  },
+  {
+   "loi": "Chụp màn hình lỗi đưa kèm thì càng nhanh.",
+   "giong": "nam",
+   "loi_en": "A screenshot speeds it up.",
+   "tieu_de": "Chụp màn hình",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "AI sửa xong có chắc không?",
+   "giong": "nu",
+   "loi_en": "Is the fix reliable?",
+   "tieu_de": "Chắc không",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bắt nó giải thích nguyên nhân, không chỉ đưa bản sửa.",
+   "giong": "nam",
+   "loi_en": "Make it explain the cause, not just patch.",
+   "tieu_de": "Hỏi nguyên nhân",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Rồi thử lại đúng các bước gây lỗi ban đầu.",
+   "giong": "nam",
+   "loi_en": "Then retry the exact steps that caused it.",
+   "tieu_de": "Thử lại",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Lỡ sửa hỏng thêm?",
+   "giong": "nu",
+   "loi_en": "What if it breaks more?",
+   "tieu_de": "Hỏng thêm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có git thì quay về bản trước trong một lệnh.",
+   "giong": "nam",
+   "loi_en": "With git, one command rolls back.",
+   "tieu_de": "Quay lại",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần bảo trì web cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need website maintenance? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

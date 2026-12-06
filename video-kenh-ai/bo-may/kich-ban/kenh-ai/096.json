@@ -1,0 +1,108 @@
+{
+ "ten": "Làm trang tính giá, trang trả góp bằng AI",
+ "so_de": 96,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Trang tính trả góp làm bằng AI được không?",
+   "giong": "nu",
+   "loi_en": "Can AI build an installment calculator?",
+   "tieu_de": "Trả góp",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Được. Khách nhập giá, trả trước, số tháng, ra số tiền mỗi tháng.",
+   "giong": "nam",
+   "loi_en": "Yes: price, down payment, months, monthly amount.",
+   "tieu_de": "Cách tính",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Giá",
+    "Trả trước",
+    "Số tháng"
+   ]
+  },
+  {
+   "loi": "Công thức lãi phải đúng với điều kiện của bên cho vay.",
+   "giong": "nam",
+   "loi_en": "Interest must match the lender's actual terms.",
+   "tieu_de": "Đúng công thức",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ai kiểm công thức?",
+   "giong": "nu",
+   "loi_en": "Who checks the math?",
+   "tieu_de": "Ai kiểm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Người, bằng vài phép tính tay đối chiếu.",
+   "giong": "nam",
+   "loi_en": "A person, with a few manual cross-checks.",
+   "tieu_de": "Tính tay",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ghi rõ là số tham khảo, giá thật theo hợp đồng.",
+   "giong": "nam",
+   "loi_en": "State it's indicative; contract terms rule.",
+   "tieu_de": "Ghi rõ",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Trang này giúp bán hàng không?",
+   "giong": "nu",
+   "loi_en": "Does it help sales?",
+   "tieu_de": "Giúp bán?",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Khách tự tính trước thì đến cửa hàng nhanh chốt hơn.",
+   "giong": "nam",
+   "loi_en": "Pre-calculated buyers decide faster in-store.",
+   "tieu_de": "Chốt nhanh",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần công cụ tính giá cho web, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need pricing tools on your site? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

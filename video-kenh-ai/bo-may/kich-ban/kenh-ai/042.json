@@ -1,0 +1,103 @@
+{
+ "ten": "Giữ đúng gương mặt người mẫu qua nhiều ảnh",
+ "so_de": 42,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm album người mẫu bằng AI, mặt mỗi ảnh mỗi khác?",
+   "giong": "nu",
+   "loi_en": "AI model album, but faces change?",
+   "tieu_de": "Mỗi ảnh một mặt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Luôn đưa cùng một ảnh mặt chuẩn làm tham chiếu.",
+   "giong": "nam",
+   "loi_en": "Always pass the same reference face.",
+   "tieu_de": "Ảnh chuẩn",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đổi một thứ mỗi lần: hoặc áo, hoặc nền, hoặc dáng.",
+   "giong": "nam",
+   "loi_en": "Change one thing at a time: outfit, background, or pose.",
+   "tieu_de": "Đổi một thứ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Người mẫu là người thật thì sao?",
+   "giong": "nu",
+   "loi_en": "What if it's a real person?",
+   "tieu_de": "Người thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Phải có đồng ý của người đó, ghi rõ được dùng vào đâu.",
+   "giong": "nam",
+   "loi_en": "Need their consent, with stated uses.",
+   "tieu_de": "Có đồng ý",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không thì dùng nhân vật do AI tạo ra từ đầu.",
+   "giong": "nam",
+   "loi_en": "Otherwise, use an AI-made character.",
+   "tieu_de": "Nhân vật AI",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Soát ảnh thế nào?",
+   "giong": "nu",
+   "loi_en": "How to review?",
+   "tieu_de": "Soát",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Xếp các ảnh cạnh nhau, nhìn mắt, mũi, tóc có khớp không.",
+   "giong": "nam",
+   "loi_en": "Line them up; check eyes, nose, hair.",
+   "tieu_de": "Xếp cạnh nhau",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần album sản phẩm cho thương hiệu, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a brand album? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

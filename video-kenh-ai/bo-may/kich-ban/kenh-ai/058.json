@@ -1,0 +1,104 @@
+{
+ "ten": "Kho ảnh thật hay ảnh AI cho thương hiệu",
+ "so_de": 58,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Thương hiệu nên dùng ảnh thật hay ảnh AI?",
+   "giong": "nu",
+   "loi_en": "Brand: real photos or AI?",
+   "tieu_de": "Thật hay AI",
+   "hinh": [
+    "cua-hang",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Thứ khách mua, người khách gặp: ảnh thật.",
+   "giong": "nam",
+   "loi_en": "What customers buy and who they meet: real.",
+   "tieu_de": "Ảnh thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Ý tưởng, minh họa, nền: ảnh AI hoặc vẽ.",
+   "giong": "nam",
+   "loi_en": "Concepts, illustrations, backgrounds: AI or drawn.",
+   "tieu_de": "Ảnh AI",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có nên dựng kho ảnh thật riêng?",
+   "giong": "nu",
+   "loi_en": "Build a real photo library?",
+   "tieu_de": "Kho ảnh thật",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Nên. Một buổi chụp kỹ dùng được cả năm.",
+   "giong": "nam",
+   "loi_en": "Yes. One good shoot lasts a year.",
+   "tieu_de": "Một buổi chụp",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Gắn nhãn từng ảnh để AI tìm và chọn hộ.",
+   "giong": "nam",
+   "loi_en": "Tag each photo so AI can search and pick.",
+   "tieu_de": "Gắn nhãn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Tỷ lệ thế nào là hợp?",
+   "giong": "nu",
+   "loi_en": "What ratio?",
+   "tieu_de": "Tỷ lệ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Không có số cố định. Cứ nơi nào cần tin thì dùng ảnh thật.",
+   "giong": "nam",
+   "loi_en": "No fixed number. Where trust matters, go real.",
+   "tieu_de": "Cần tin: thật",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần chiến lược hình ảnh thương hiệu, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a visual strategy? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

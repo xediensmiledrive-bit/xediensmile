@@ -1,0 +1,104 @@
+{
+ "ten": "AI viết test để web không hỏng khi sửa",
+ "so_de": 88,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Test là gì mà dân code hay nhắc?",
+   "giong": "nu",
+   "loi_en": "What are tests?",
+   "tieu_de": "Test",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Là đoạn code tự kiểm web còn chạy đúng sau mỗi lần sửa.",
+   "giong": "nam",
+   "loi_en": "Code that checks the site still works after edits.",
+   "tieu_de": "Tự kiểm",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ví dụ: trang giá vẫn hiện đúng, nút đặt hàng vẫn bấm được.",
+   "giong": "nam",
+   "loi_en": "E.g., price page shows right, order button works.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "tien",
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ai viết test?",
+   "giong": "nu",
+   "loi_en": "Who writes them?",
+   "tieu_de": "Ai viết",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "AI viết, mình chỉ liệt kê những thứ không được hỏng.",
+   "giong": "nam",
+   "loi_en": "AI writes; I list what must never break.",
+   "tieu_de": "Liệt kê",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Mỗi lần AI sửa code, test chạy trước khi đưa lên.",
+   "giong": "nam",
+   "loi_en": "Every AI change runs tests before deploying.",
+   "tieu_de": "Chạy trước",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Test báo lỗi thì sao?",
+   "giong": "nu",
+   "loi_en": "Tests fail?",
+   "tieu_de": "Test đỏ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Sửa cho xanh. Không bao giờ tắt test để cho qua.",
+   "giong": "nam",
+   "loi_en": "Fix until green. Never disable tests.",
+   "tieu_de": "Đừng tắt test",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần phần mềm ổn định cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need stable software? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

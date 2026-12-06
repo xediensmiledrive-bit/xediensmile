@@ -1,0 +1,103 @@
+{
+ "ten": "Threads và Instagram đăng tự động",
+ "so_de": 66,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Threads và Instagram đăng tự động được không?",
+   "giong": "nu",
+   "loi_en": "Can Threads and Instagram be automated?",
+   "tieu_de": "Threads, Instagram",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Được với tài khoản doanh nghiệp, qua cổng của Meta.",
+   "giong": "nam",
+   "loi_en": "Yes, for business accounts via Meta's API.",
+   "tieu_de": "Tài khoản doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Ảnh, clip phải để trên đường dẫn công khai cho máy lấy.",
+   "giong": "nam",
+   "loi_en": "Media must sit at a public URL for upload.",
+   "tieu_de": "Đường dẫn công khai",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Có điểm gì hay vấp?",
+   "giong": "nu",
+   "loi_en": "Common pitfalls?",
+   "tieu_de": "Hay vấp",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Sai tỉ lệ khung là bị từ chối.",
+   "giong": "nam",
+   "loi_en": "Wrong aspect ratio gets rejected.",
+   "tieu_de": "Sai tỉ lệ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chú thích quá dài cũng bị cắt.",
+   "giong": "nam",
+   "loi_en": "Overlong captions get cut.",
+   "tieu_de": "Quá dài",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Nên đăng giống Facebook không?",
+   "giong": "nu",
+   "loi_en": "Same as Facebook?",
+   "tieu_de": "Giống Facebook?",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không, Threads hợp câu ngắn, Instagram cần hình đẹp.",
+   "giong": "nam",
+   "loi_en": "No: Threads likes short text; Instagram wants visuals.",
+   "tieu_de": "Mỗi nơi một kiểu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đăng tự động cho thương hiệu, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need brand auto-posting? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

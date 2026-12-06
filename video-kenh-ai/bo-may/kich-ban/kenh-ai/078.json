@@ -1,0 +1,103 @@
+{
+ "ten": "Ghim bình luận và gắn link tự động",
+ "so_de": 78,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ghim bình luận có tác dụng gì?",
+   "giong": "nu",
+   "loi_en": "What does pinning a comment do?",
+   "tieu_de": "Ghim bình luận",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Là thứ người xem thấy đầu tiên dưới clip.",
+   "giong": "nam",
+   "loi_en": "It's the first thing viewers see below.",
+   "tieu_de": "Thấy đầu tiên",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Mình ghim một câu ngắn và một link đúng chủ đề.",
+   "giong": "nam",
+   "loi_en": "I pin a short line and a relevant link.",
+   "tieu_de": "Câu + link",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Làm tự động được không?",
+   "giong": "nu",
+   "loi_en": "Can it be automated?",
+   "tieu_de": "Tự động?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Một số nền tảng cho ghim qua code, số khác phải bấm tay.",
+   "giong": "nam",
+   "loi_en": "Some allow pinning via API; others need taps.",
+   "tieu_de": "Tùy nền tảng",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Bấm tay thì máy soạn sẵn nội dung, người chỉ dán.",
+   "giong": "nam",
+   "loi_en": "If manual, the machine drafts and you paste.",
+   "tieu_de": "Soạn sẵn",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Link nên dẫn về đâu?",
+   "giong": "nu",
+   "loi_en": "Where should the link go?",
+   "tieu_de": "Link về đâu",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Về đúng trang khách cần: sản phẩm, đăng ký, liên hệ.",
+   "giong": "nam",
+   "loi_en": "Exactly where needed: product, signup, contact.",
+   "tieu_de": "Đúng trang",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần biến người xem thành khách, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Turn viewers into buyers? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

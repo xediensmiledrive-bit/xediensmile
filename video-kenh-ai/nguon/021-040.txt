@@ -181,16 +181,6 @@ A: Giọng nên đúng vùng miền khách đang ở. | Match the customer's reg
 B: Có nên nói rõ là máy đang trả lời? | Say it's a machine? | Nói rõ | khien
 A: Nên, khách sẽ thông cảm hơn khi máy chưa hiểu. | Yes, customers forgive more when warned. | Minh bạch | tim
 B: Cần chatbot hay tổng đài AI cho công ty, nhắn CoreSol. | Need an AI bot or call line? Message CoreSol. | CoreSol | toa-nha
-## 039 | Đọc 10 trang tài liệu thành audio bằng AI
-B: Tài liệu dài, đọc thành audio để nghe được không? | Can long documents become audio? | Thành audio | nha
-A: Được. Chia theo đoạn, mỗi đoạn một tệp. | Yes. Split by paragraph, one file each. | Chia đoạn | cau-thang
-A: Bảng và số nên viết lại thành câu trước khi đọc. | Rewrite tables and numbers as sentences first. | Bảng thành câu | bieu-do
-B: Nghe có dễ hiểu không? | Easy to follow? | Dễ hiểu? | bong-den
-A: Dễ hơn nếu AI tóm ý chính ở đầu mỗi phần. | Easier if AI summarizes each section first. | Tóm trước | chip-ai
-A: Nghe lúc chạy xe hay nấu ăn rất tiện. | Great while commuting or cooking. | Tiện | xe-dien
-B: Tài liệu nội bộ có an toàn không? | Is it safe for internal docs? | An toàn? | khien
-A: Chạy trên máy nhà thì tài liệu không rời khỏi máy. | Running locally, docs never leave the machine. | Không rời máy | nha,khien
-B: Cần biến tài liệu công ty thành audio, tìm CoreSol. | Turn company docs into audio? Find CoreSol. | CoreSol | toa-nha
 ## 040 | Mẹo giữ giọng AI đều nhau cả loạt
 B: Làm cả loạt, sao giọng clip này to clip kia nhỏ? | Why do volumes vary across a series? | Không đều | bieu-do
 A: Vì mỗi lần đọc ra một mức khác nhau. | Each generation comes out different. | Mỗi lần mỗi khác | sao

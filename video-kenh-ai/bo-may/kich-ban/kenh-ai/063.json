@@ -1,0 +1,108 @@
+{
+ "ten": "YouTube API: đăng video bằng code",
+ "so_de": 63,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đăng YouTube bằng code có khó không?",
+   "giong": "nu",
+   "loi_en": "Is uploading to YouTube by code hard?",
+   "tieu_de": "YouTube API",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Không khó, nhưng phải tạo dự án và cấp quyền một lần.",
+   "giong": "nam",
+   "loi_en": "Not hard, but needs a project and one-time auth.",
+   "tieu_de": "Cấp quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Code gửi tệp video, tiêu đề, mô tả, thẻ và giờ công khai.",
+   "giong": "nam",
+   "loi_en": "Code sends file, title, description, tags, publish time.",
+   "tieu_de": "Gửi gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Video",
+    "Tiêu đề",
+    "Giờ"
+   ]
+  },
+  {
+   "loi": "Có giới hạn không?",
+   "giong": "nu",
+   "loi_en": "Any limits?",
+   "tieu_de": "Giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có hạn mức mỗi ngày, nên phải tính trước số clip.",
+   "giong": "nam",
+   "loi_en": "Daily quotas, so plan clip counts.",
+   "tieu_de": "Hạn mức",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Đặt chế độ riêng tư trước, duyệt rồi mới công khai.",
+   "giong": "nam",
+   "loi_en": "Upload private first; publish after review.",
+   "tieu_de": "Riêng tư trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Khóa truy cập để đâu?",
+   "giong": "nu",
+   "loi_en": "Where to keep the credentials?",
+   "tieu_de": "Khóa",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Trong tệp bí mật trên máy, không bao giờ đưa lên mạng.",
+   "giong": "nam",
+   "loi_en": "In a secret file locally, never online.",
+   "tieu_de": "Không đưa lên mạng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tự động hóa đăng video, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Automate video uploads? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

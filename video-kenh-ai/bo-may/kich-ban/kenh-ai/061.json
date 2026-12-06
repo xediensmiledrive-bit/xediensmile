@@ -1,0 +1,104 @@
+{
+ "ten": "Đăng một clip lên 5 nền tảng tự động",
+ "so_de": 61,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một clip, năm nền tảng, đăng tay mất bao lâu?",
+   "giong": "nu",
+   "loi_en": "One clip, five platforms. How long by hand?",
+   "tieu_de": "5 nền tảng",
+   "hinh": [
+    "dia-cau"
+   ],
+   "so": "5",
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Mỗi nơi vài phút, nhân lên là cả buổi.",
+   "giong": "nam",
+   "loi_en": "Minutes each, adding up to hours.",
+   "tieu_de": "Cả buổi",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Đăng tự động: một hàng chờ, máy đẩy đi từng nơi.",
+   "giong": "nam",
+   "loi_en": "Automated: one queue, pushed to each platform.",
+   "tieu_de": "Hàng chờ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Tiêu đề có giống nhau không?",
+   "giong": "nu",
+   "loi_en": "Same title everywhere?",
+   "tieu_de": "Tiêu đề",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Không. Mỗi nền tảng một kiểu tiêu đề và hashtag.",
+   "giong": "nam",
+   "loi_en": "No. Each platform gets its own title and tags.",
+   "tieu_de": "Mỗi nơi một kiểu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "AI viết các bản đó từ cùng một nội dung gốc.",
+   "giong": "nam",
+   "loi_en": "AI writes them from one source.",
+   "tieu_de": "AI viết",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Có rủi ro gì?",
+   "giong": "nu",
+   "loi_en": "Risks?",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đăng dồn quá nhanh dễ bị nền tảng nghi ngờ.",
+   "giong": "nam",
+   "loi_en": "Posting too fast can look suspicious.",
+   "tieu_de": "Đừng dồn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần đăng đa kênh cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need multi-channel posting? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

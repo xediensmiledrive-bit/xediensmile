@@ -1,0 +1,108 @@
+{
+ "ten": "Prompt ảnh tiếng Việt hay tiếng Anh tốt hơn",
+ "so_de": 45,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Viết prompt ảnh bằng tiếng Việt được không?",
+   "giong": "nu",
+   "loi_en": "Can image prompts be in Vietnamese?",
+   "tieu_de": "Tiếng Việt?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Được, nhiều công cụ giờ hiểu tiếng Việt.",
+   "giong": "nam",
+   "loi_en": "Yes, many tools understand Vietnamese now.",
+   "tieu_de": "Hiểu được",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Nhưng từ chuyên môn ảnh thì tiếng Anh thường chính xác hơn.",
+   "giong": "nam",
+   "loi_en": "But photo jargon is often more precise in English.",
+   "tieu_de": "Thuật ngữ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ví dụ từ nào?",
+   "giong": "nu",
+   "loi_en": "Examples?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "sao"
+   ],
+   "nhan": [
+    "Ánh sáng",
+    "Góc máy",
+    "Ống kính"
+   ]
+  },
+  {
+   "loi": "Kiểu ánh sáng, góc máy, ống kính.",
+   "giong": "nam",
+   "loi_en": "Lighting type, camera angle, lens.",
+   "tieu_de": "Ánh sáng, góc máy",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "Mình viết ý bằng tiếng Việt, thuật ngữ để tiếng Anh.",
+   "giong": "nam",
+   "loi_en": "I write ideas in Vietnamese, jargon in English.",
+   "tieu_de": "Trộn hai thứ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Chữ trên ảnh thì sao?",
+   "giong": "nu",
+   "loi_en": "Text in the image?",
+   "tieu_de": "Chữ trên ảnh",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chữ Việt có dấu thì nên chèn sau bằng code.",
+   "giong": "nam",
+   "loi_en": "Vietnamese text is safer added later with code.",
+   "tieu_de": "Chèn sau",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần quy trình làm ảnh cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an image workflow? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

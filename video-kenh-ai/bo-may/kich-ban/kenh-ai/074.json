@@ -1,0 +1,108 @@
+{
+ "ten": "Đo lượt xem các kênh về một bảng",
+ "so_de": 74,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Năm kênh, mở năm trang số liệu thì mệt lắm.",
+   "giong": "nu",
+   "loi_en": "Five channels, five dashboards. Exhausting.",
+   "tieu_de": "Năm trang",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Máy kéo số liệu mỗi sáng về một bảng chung.",
+   "giong": "nam",
+   "loi_en": "The machine pulls stats each morning into one sheet.",
+   "tieu_de": "Một bảng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Mỗi dòng: kênh, clip, lượt xem, thời gian xem.",
+   "giong": "nam",
+   "loi_en": "Each row: channel, clip, views, watch time.",
+   "tieu_de": "Mỗi dòng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Kênh",
+    "Lượt xem",
+    "Thời gian"
+   ]
+  },
+  {
+   "loi": "Nhìn bảng thì biết được gì?",
+   "giong": "nu",
+   "loi_en": "What does it tell you?",
+   "tieu_de": "Biết gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Chủ đề nào kéo người xem, chủ đề nào nên bỏ.",
+   "giong": "nam",
+   "loi_en": "Which topics pull viewers, which to drop.",
+   "tieu_de": "Giữ hay bỏ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Quan trọng nhất là clip nào mang khách về thật.",
+   "giong": "nam",
+   "loi_en": "Most important: which clips bring real customers.",
+   "tieu_de": "Khách thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Đo khách thật bằng gì?",
+   "giong": "nu",
+   "loi_en": "How to measure real customers?",
+   "tieu_de": "Đo khách",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bằng link có mã và câu hỏi khách biết từ đâu.",
+   "giong": "nam",
+   "loi_en": "Tracked links and asking how they found you.",
+   "tieu_de": "Link có mã",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần bảng số liệu tổng cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need one dashboard for everything? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

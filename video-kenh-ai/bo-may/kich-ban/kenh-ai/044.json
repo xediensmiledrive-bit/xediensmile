@@ -1,0 +1,103 @@
+{
+ "ten": "Sửa ảnh xe thật thành ảnh quảng cáo",
+ "so_de": 44,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ảnh xe chụp ở tiệm, biến thành ảnh quảng cáo được không?",
+   "giong": "nu",
+   "loi_en": "Shop photos of a bike into ad shots?",
+   "tieu_de": "Ảnh xe",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Được. Giữ xe, đổi nền thành đường phố hay studio.",
+   "giong": "nam",
+   "loi_en": "Yes. Keep the bike, swap in a street or studio.",
+   "tieu_de": "Đổi nền",
+   "hinh": [
+    "cua-hang"
+   ]
+  },
+  {
+   "loi": "Sửa thêm ánh sáng cho đều, bóng đổ cho thật.",
+   "giong": "nam",
+   "loi_en": "Fix lighting and add realistic shadows.",
+   "tieu_de": "Ánh sáng",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "Màu xe có bị đổi không?",
+   "giong": "nu",
+   "loi_en": "Does the color shift?",
+   "tieu_de": "Đổi màu?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có khi bị. Phải so lại với xe thật trước khi đăng.",
+   "giong": "nam",
+   "loi_en": "Sometimes. Compare with the real bike first.",
+   "tieu_de": "So xe thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Chữ, tem, logo trên xe là chỗ AI hay làm hỏng.",
+   "giong": "nam",
+   "loi_en": "Decals and logos are where AI breaks most.",
+   "tieu_de": "Tem, logo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có cần ghi là ảnh chỉnh không?",
+   "giong": "nu",
+   "loi_en": "Label it as edited?",
+   "tieu_de": "Ghi chú?",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Nên ghi nền là minh họa, xe là hàng thật.",
+   "giong": "nam",
+   "loi_en": "Note the background is illustrative, bike is real.",
+   "tieu_de": "Minh bạch",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần ảnh quảng cáo cho cửa hàng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need ad photos? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

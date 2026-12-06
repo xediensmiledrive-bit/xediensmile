@@ -1,0 +1,108 @@
+{
+ "ten": "SEO kỹ thuật: AI soát cả trang web",
+ "so_de": 97,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "SEO kỹ thuật là soát những gì?",
+   "giong": "nu",
+   "loi_en": "What does technical SEO cover?",
+   "tieu_de": "SEO kỹ thuật",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Tốc độ, tiêu đề, mô tả, đường dẫn hỏng, bản đồ trang.",
+   "giong": "nam",
+   "loi_en": "Speed, titles, descriptions, broken links, sitemap.",
+   "tieu_de": "Soát gì",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Tốc độ",
+    "Tiêu đề",
+    "Link hỏng"
+   ]
+  },
+  {
+   "loi": "AI đi hết từng trang và lập danh sách lỗi.",
+   "giong": "nam",
+   "loi_en": "AI crawls every page and lists issues.",
+   "tieu_de": "Lập danh sách",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Sửa hết một lần à?",
+   "giong": "nu",
+   "loi_en": "Fix everything at once?",
+   "tieu_de": "Sửa hết?",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Sửa lỗi ảnh hưởng nhiều trang trước.",
+   "giong": "nam",
+   "loi_en": "Fix site-wide issues first.",
+   "tieu_de": "Lỗi lớn trước",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Rồi gửi bản đồ trang mới cho Google.",
+   "giong": "nam",
+   "loi_en": "Then submit the new sitemap to Google.",
+   "tieu_de": "Gửi Google",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Bao lâu thấy kết quả?",
+   "giong": "nu",
+   "loi_en": "When do results show?",
+   "tieu_de": "Bao lâu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Thường vài tuần. Theo dõi trong Search Console.",
+   "giong": "nam",
+   "loi_en": "Usually weeks. Track in Search Console.",
+   "tieu_de": "Vài tuần",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần soát SEO web công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an SEO audit? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

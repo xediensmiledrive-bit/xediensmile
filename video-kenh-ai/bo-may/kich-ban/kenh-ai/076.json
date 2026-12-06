@@ -1,0 +1,103 @@
+{
+ "ten": "Chuyển kênh này sang chủ đề khác mà không mất người theo dõi",
+ "so_de": 76,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kênh cũ muốn đổi chủ đề, có mất người theo dõi không?",
+   "giong": "nu",
+   "loi_en": "Changing a channel's topic: lose followers?",
+   "tieu_de": "Đổi chủ đề",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Mất một phần là chắc, nhưng giảm được.",
+   "giong": "nam",
+   "loi_en": "Some loss is certain, but you can limit it.",
+   "tieu_de": "Giảm mất",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đổi dần: chủ đề mới đan xen chủ đề cũ một thời gian.",
+   "giong": "nam",
+   "loi_en": "Gradually: mix new topics with old for a while.",
+   "tieu_de": "Đổi dần",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có nên nói thẳng với người xem?",
+   "giong": "nu",
+   "loi_en": "Tell viewers directly?",
+   "tieu_de": "Nói thẳng",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Nên, một clip kể vì sao đổi và kênh sẽ có gì.",
+   "giong": "nam",
+   "loi_en": "Yes, a clip on why and what's coming.",
+   "tieu_de": "Kể lý do",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Giữ giọng đọc và phong cách cũ để người xem còn nhận ra.",
+   "giong": "nam",
+   "loi_en": "Keep the voice and style so viewers recognize you.",
+   "tieu_de": "Giữ giọng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Đổi tên kênh luôn không?",
+   "giong": "nu",
+   "loi_en": "Rename the channel too?",
+   "tieu_de": "Đổi tên",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Đổi sau, khi chủ đề mới đã chạy ổn.",
+   "giong": "nam",
+   "loi_en": "Later, once the new topic is steady.",
+   "tieu_de": "Đổi sau",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần tư vấn chiến lược kênh, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need channel strategy advice? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

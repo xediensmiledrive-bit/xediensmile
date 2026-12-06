@@ -1,0 +1,104 @@
+{
+ "ten": "Chạy nhiều phiên AI cùng làm một dự án",
+ "so_de": 99,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhiều phiên AI cùng làm một dự án được không?",
+   "giong": "nu",
+   "loi_en": "Can several AI sessions share a project?",
+   "tieu_de": "Nhiều phiên",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Được, như video này: ba luồng dựng ba kênh song song.",
+   "giong": "nam",
+   "loi_en": "Yes, like tonight: three threads building three channels.",
+   "tieu_de": "Ba luồng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "so": "3"
+  },
+  {
+   "loi": "Mỗi phiên một thư mục riêng, để khỏi đè lên nhau.",
+   "giong": "nam",
+   "loi_en": "Each session gets its own folder to avoid clashes.",
+   "tieu_de": "Thư mục riêng",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Chúng nói chuyện với nhau sao?",
+   "giong": "nu",
+   "loi_en": "How do they communicate?",
+   "tieu_de": "Nói chuyện",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Qua tin nhắn và tệp bàn giao chung.",
+   "giong": "nam",
+   "loi_en": "Through messages and shared handoff files.",
+   "tieu_de": "Tệp bàn giao",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Có luật chung mọi phiên đọc trước khi làm.",
+   "giong": "nam",
+   "loi_en": "A shared rulebook every session reads first.",
+   "tieu_de": "Luật chung",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có khi nào đá nhau không?",
+   "giong": "nu",
+   "loi_en": "Do they ever collide?",
+   "tieu_de": "Đá nhau?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có, khi hai phiên cùng sửa một tệp. Nên chia việc rõ.",
+   "giong": "nam",
+   "loi_en": "Yes, when two edit one file. Split work clearly.",
+   "tieu_de": "Chia rõ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đội AI làm việc song song, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need parallel AI teams? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

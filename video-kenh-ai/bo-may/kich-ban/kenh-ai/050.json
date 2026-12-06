@@ -1,0 +1,103 @@
+{
+ "ten": "Làm logo bằng AI rồi vẽ lại bằng code SVG",
+ "so_de": 50,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Logo AI tạo ra có dùng được luôn không?",
+   "giong": "nu",
+   "loi_en": "Can an AI logo be used directly?",
+   "tieu_de": "Logo AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Thường là ảnh mờ, phóng to là vỡ.",
+   "giong": "nam",
+   "loi_en": "Usually raster; it pixelates when enlarged.",
+   "tieu_de": "Phóng là vỡ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mình lấy ý tưởng từ AI, rồi vẽ lại bằng SVG.",
+   "giong": "nam",
+   "loi_en": "I take the AI idea and redraw it in SVG.",
+   "tieu_de": "Vẽ lại SVG",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "SVG là gì?",
+   "giong": "nu",
+   "loi_en": "What's SVG?",
+   "tieu_de": "SVG",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Là hình viết bằng code, phóng bao nhiêu cũng nét.",
+   "giong": "nam",
+   "loi_en": "Code-based graphics, sharp at any size.",
+   "tieu_de": "Luôn nét",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "AI viết được SVG cho hình đơn giản.",
+   "giong": "nam",
+   "loi_en": "AI can write SVG for simple shapes.",
+   "tieu_de": "AI viết SVG",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Có cần đăng ký bản quyền logo?",
+   "giong": "nu",
+   "loi_en": "Register the logo?",
+   "tieu_de": "Bản quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Logo dùng lâu dài thì nên hỏi luật sư về nhãn hiệu.",
+   "giong": "nam",
+   "loi_en": "For long-term use, ask a lawyer about trademarks.",
+   "tieu_de": "Hỏi luật sư",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần logo cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a company logo? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

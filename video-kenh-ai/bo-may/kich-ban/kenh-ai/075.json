@@ -1,0 +1,103 @@
+{
+ "ten": "Tự động trả lời bình luận bằng AI",
+ "so_de": 75,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Để AI trả lời bình luận có ổn không?",
+   "giong": "nu",
+   "loi_en": "Is AI replying to comments OK?",
+   "tieu_de": "Trả lời bình luận",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Ổn với câu hỏi lặp lại: giá ở đâu, mua ở đâu.",
+   "giong": "nam",
+   "loi_en": "Fine for repeats: where's the price, where to buy.",
+   "tieu_de": "Câu lặp",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "AI chỉ trả lời từ thông tin đã duyệt sẵn.",
+   "giong": "nam",
+   "loi_en": "AI answers only from approved info.",
+   "tieu_de": "Thông tin duyệt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Gặp chê bai thì sao?",
+   "giong": "nu",
+   "loi_en": "Negative comments?",
+   "tieu_de": "Bị chê",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chuyển cho người. Đừng để máy cãi nhau với khách.",
+   "giong": "nam",
+   "loi_en": "Hand to a human. Never let the bot argue.",
+   "tieu_de": "Chuyển người",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Hỏi giá thì đưa link trang giá, không tự đọc giá.",
+   "giong": "nam",
+   "loi_en": "Price questions get a link, not a quoted price.",
+   "tieu_de": "Đưa link giá",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Vì sao không đọc giá?",
+   "giong": "nu",
+   "loi_en": "Why no prices?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Giá đổi mà máy không biết là trả lời sai.",
+   "giong": "nam",
+   "loi_en": "Prices change; the bot may be outdated.",
+   "tieu_de": "Giá đổi",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cần chatbot chăm khách, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a customer-care bot? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "Hàng chờ đăng bài: hủy, khôi phục, đổi giờ",
+ "so_de": 69,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Lên lịch rồi muốn hủy một bài thì sao?",
+   "giong": "nu",
+   "loi_en": "Scheduled, then want to cancel?",
+   "tieu_de": "Hủy bài",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Hàng chờ tốt phải cho hủy, khôi phục và đổi giờ.",
+   "giong": "nam",
+   "loi_en": "A good queue allows cancel, restore, reschedule.",
+   "tieu_de": "Ba thao tác",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Hủy",
+    "Khôi phục",
+    "Đổi giờ"
+   ]
+  },
+  {
+   "loi": "Hủy không xóa hẳn, chỉ đánh dấu, để còn lấy lại.",
+   "giong": "nam",
+   "loi_en": "Cancel marks, not deletes, so it can come back.",
+   "tieu_de": "Đừng xóa hẳn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đổi giờ nhiều bài một lúc được không?",
+   "giong": "nu",
+   "loi_en": "Reschedule many at once?",
+   "tieu_de": "Đổi nhiều",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Được, chọn nhóm rồi dời cả nhóm.",
+   "giong": "nam",
+   "loi_en": "Yes, select a group and shift it.",
+   "tieu_de": "Dời cả nhóm",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Mỗi thao tác ghi vào nhật ký, ai làm, lúc nào.",
+   "giong": "nam",
+   "loi_en": "Every action logged: who and when.",
+   "tieu_de": "Nhật ký",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Sao cần nhật ký?",
+   "giong": "nu",
+   "loi_en": "Why log?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Để khi đăng nhầm còn biết lỗi ở đâu.",
+   "giong": "nam",
+   "loi_en": "To trace mistakes when something posts wrong.",
+   "tieu_de": "Tìm lỗi",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống quản lý đăng bài, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a posting system? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

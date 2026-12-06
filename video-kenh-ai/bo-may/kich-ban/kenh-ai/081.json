@@ -1,0 +1,108 @@
+{
+ "ten": "Claude Code là gì, người không biết code dùng được không",
+ "so_de": 81,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Claude Code là gì vậy anh?",
+   "giong": "nu",
+   "loi_en": "What's Claude Code?",
+   "tieu_de": "Claude Code",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Là trợ lý AI làm việc thẳng trong thư mục dự án của bạn.",
+   "giong": "nam",
+   "loi_en": "An AI assistant working directly in your project folder.",
+   "tieu_de": "Trong dự án",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Nó đọc tệp, sửa code, chạy lệnh, rồi báo kết quả.",
+   "giong": "nam",
+   "loi_en": "It reads files, edits code, runs commands, reports back.",
+   "tieu_de": "Làm được gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đọc",
+    "Sửa",
+    "Chạy"
+   ]
+  },
+  {
+   "loi": "Không biết code thì dùng được không?",
+   "giong": "nu",
+   "loi_en": "Usable without coding skills?",
+   "tieu_de": "Không biết code?",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Được, nếu bạn mô tả rõ mình muốn gì và kiểm kết quả.",
+   "giong": "nam",
+   "loi_en": "Yes, if you describe clearly and check results.",
+   "tieu_de": "Mô tả rõ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Phần lớn web và công cụ của mình làm theo cách đó.",
+   "giong": "nam",
+   "loi_en": "Most of my sites and tools were built that way.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Có rủi ro gì?",
+   "giong": "nu",
+   "loi_en": "Risks?",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nó có thể sửa sai. Luôn dùng git để quay lại được.",
+   "giong": "nam",
+   "loi_en": "It can break things. Always use git to roll back.",
+   "tieu_de": "Dùng git",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần làm công cụ nội bộ bằng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need internal tools built with AI? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "Ảnh AI cho bài viết SEO",
+ "so_de": 52,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Bài SEO có cần ảnh không?",
+   "giong": "nu",
+   "loi_en": "Do SEO posts need images?",
+   "tieu_de": "Ảnh cho SEO",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Có, ảnh giúp người đọc ở lại và hiểu nhanh.",
+   "giong": "nam",
+   "loi_en": "Yes, they keep readers and aid understanding.",
+   "tieu_de": "Giữ người đọc",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ảnh AI làm minh họa ý được, không giả làm ảnh thật.",
+   "giong": "nam",
+   "loi_en": "AI images can illustrate, not pose as real photos.",
+   "tieu_de": "Minh họa",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có cần tối ưu gì không?",
+   "giong": "nu",
+   "loi_en": "Any optimization?",
+   "tieu_de": "Tối ưu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ảnh nhẹ, tên tệp có từ khóa, mô tả đúng nội dung.",
+   "giong": "nam",
+   "loi_en": "Small files, keyword filenames, accurate alt text.",
+   "tieu_de": "Nhẹ + mô tả",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Nhẹ",
+    "Tên tệp",
+    "Mô tả"
+   ]
+  },
+  {
+   "loi": "Ảnh nặng làm web chậm, chậm là tụt hạng.",
+   "giong": "nam",
+   "loi_en": "Heavy images slow sites; slow sites rank lower.",
+   "tieu_de": "Chậm là tụt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Một trăm bài thì làm ảnh sao?",
+   "giong": "nu",
+   "loi_en": "Images for 100 posts?",
+   "tieu_de": "100 bài",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Làm khuôn, máy ghép tiêu đề bài vào ảnh.",
+   "giong": "nam",
+   "loi_en": "Template; the machine adds each title.",
+   "tieu_de": "Ghép tiêu đề",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần web chuẩn SEO cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an SEO-ready site? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

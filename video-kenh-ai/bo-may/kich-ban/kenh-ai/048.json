@@ -1,0 +1,104 @@
+{
+ "ten": "Ảnh AI bị lỗi tay, lỗi chữ: cách sửa",
+ "so_de": 48,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ảnh AI hay bị sáu ngón tay, sửa sao?",
+   "giong": "nu",
+   "loi_en": "AI images get six fingers. Fix?",
+   "tieu_de": "Lỗi tay",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Khoanh đúng vùng tay, bảo AI vẽ lại riêng chỗ đó.",
+   "giong": "nam",
+   "loi_en": "Mask the hand, regenerate just that area.",
+   "tieu_de": "Vẽ lại vùng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hoặc đổi dáng: tay cầm đồ, tay trong túi.",
+   "giong": "nam",
+   "loi_en": "Or change the pose: holding something, in a pocket.",
+   "tieu_de": "Đổi dáng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Còn chữ bị méo?",
+   "giong": "nu",
+   "loi_en": "And garbled text?",
+   "tieu_de": "Lỗi chữ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đừng bắt AI viết chữ. Để trống, chèn chữ sau.",
+   "giong": "nam",
+   "loi_en": "Don't make AI write. Leave space, add text later.",
+   "tieu_de": "Chèn sau",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chữ Việt có dấu càng nên chèn bằng phần mềm.",
+   "giong": "nam",
+   "loi_en": "Vietnamese with accents especially.",
+   "tieu_de": "Dấu tiếng Việt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có công cụ soát lỗi tự động không?",
+   "giong": "nu",
+   "loi_en": "Auto-checking tools?",
+   "tieu_de": "Soát tự động",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có thể nhờ AI khác nhìn ảnh và liệt kê lỗi.",
+   "giong": "nam",
+   "loi_en": "Ask another AI to inspect and list errors.",
+   "tieu_de": "AI soát AI",
+   "hinh": [
+    "chip-ai",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần ảnh sạch lỗi cho thương hiệu, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need clean brand images? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

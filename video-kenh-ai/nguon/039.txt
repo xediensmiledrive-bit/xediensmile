@@ -1,0 +1,10 @@
+## 039 | Đọc 100 kịch bản một lúc bằng script
+B: Một trăm kịch bản, đọc giọng từng cái có lâu không? | Voicing 100 scripts one by one: slow? | 100 kịch bản | bieu-do | | 100
+A: Không đọc từng cái. Một script đọc hết cả loạt. | Not one by one. One script voices the batch. | Một script | chip-ai
+A: Script đi qua từng kịch bản, mỗi câu ra một tệp. | It walks each script, one file per line. | Mỗi câu một tệp | cau-thang
+B: Lỗi giữa chừng thì sao? | What if it fails midway? | Lỗi giữa chừng | khien
+A: Tệp nào có rồi thì bỏ qua, chạy lại chỉ làm phần thiếu. | Existing files are skipped; reruns fill gaps. | Bỏ qua tệp có | muc-tieu
+A: Mỗi cảnh ghi giọng nam hay nữ, script tự đổi giọng. | Each scene marks male or female; it switches. | Tự đổi giọng | nguoi,nguoi-non
+B: Chạy lúc nào? | When does it run? | Lúc nào | dong-ho
+A: Ban đêm, máy rảnh, sáng ra có đủ giọng. | Overnight, while idle. Voices ready by morning. | Ban đêm | trang
+B: Cần tự động hóa việc lặp lại ở công ty, tìm CoreSol. | Automate repetitive work? Find CoreSol. | CoreSol | toa-nha

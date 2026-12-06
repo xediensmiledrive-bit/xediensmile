@@ -1,0 +1,104 @@
+{
+ "ten": "Tạo 100 ảnh không trùng cho 100 bài",
+ "so_de": 57,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một trăm bài, làm sao ảnh không trùng nhau?",
+   "giong": "nu",
+   "loi_en": "100 posts, 100 unique images?",
+   "tieu_de": "100 ảnh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "100",
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Mỗi ảnh lấy từ chính nội dung bài đó.",
+   "giong": "nam",
+   "loi_en": "Each image comes from that post's content.",
+   "tieu_de": "Từ nội dung",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "AI đọc bài, rút ý chính, viết đề bài ảnh.",
+   "giong": "nam",
+   "loi_en": "AI reads, extracts the key idea, writes a prompt.",
+   "tieu_de": "AI viết đề",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Vẫn sợ na ná nhau?",
+   "giong": "nu",
+   "loi_en": "Still risk lookalikes?",
+   "tieu_de": "Na ná",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Xoay vòng vài phong cách và bảng màu.",
+   "giong": "nam",
+   "loi_en": "Rotate a few styles and palettes.",
+   "tieu_de": "Xoay vòng",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Máy so ảnh mới với ảnh cũ, giống quá thì làm lại.",
+   "giong": "nam",
+   "loi_en": "The machine compares; too similar gets redone.",
+   "tieu_de": "So trùng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lưu ảnh thế nào cho dễ tìm?",
+   "giong": "nu",
+   "loi_en": "How to store them?",
+   "tieu_de": "Lưu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Tên tệp theo số bài và từ khóa.",
+   "giong": "nam",
+   "loi_en": "Name files by post number and keyword.",
+   "tieu_de": "Đặt tên",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần kho ảnh cho web công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an image library? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

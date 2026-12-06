@@ -1,0 +1,104 @@
+{
+ "ten": "Từ ý tưởng tới sản phẩm chạy thật trong 7 ngày",
+ "so_de": 100,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Bảy ngày từ ý tưởng tới sản phẩm, chia sao?",
+   "giong": "nu",
+   "loi_en": "Idea to product in 7 days: how to split?",
+   "tieu_de": "7 ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "7",
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Ngày một: viết rõ ai dùng, dùng để làm gì.",
+   "giong": "nam",
+   "loi_en": "Day 1: who uses it, for what.",
+   "tieu_de": "Ngày 1",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Ngày hai, ba: AI dựng bản chạy được, xấu cũng được.",
+   "giong": "nam",
+   "loi_en": "Days 2-3: AI builds a working version, ugly is fine.",
+   "tieu_de": "Ngày 2-3",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ngày bốn: đưa cho vài người dùng thật thử.",
+   "giong": "nam",
+   "loi_en": "Day 4: real users try it.",
+   "tieu_de": "Ngày 4",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ngày năm, sáu: sửa theo góp ý, bỏ tính năng thừa.",
+   "giong": "nam",
+   "loi_en": "Days 5-6: fix from feedback, cut extras.",
+   "tieu_de": "Ngày 5-6",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ngày bảy: đưa lên, bật ổ khóa, sao lưu.",
+   "giong": "nam",
+   "loi_en": "Day 7: deploy, HTTPS, backups.",
+   "tieu_de": "Ngày 7",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Bảy ngày có thực tế không?",
+   "giong": "nu",
+   "loi_en": "Is 7 days realistic?",
+   "tieu_de": "Thực tế?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Với sản phẩm nhỏ, rõ mục tiêu thì có.",
+   "giong": "nam",
+   "loi_en": "For small, focused products, yes.",
+   "tieu_de": "Nhỏ và rõ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần làm sản phẩm nhanh cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a fast product build? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

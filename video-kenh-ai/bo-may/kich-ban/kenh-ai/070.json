@@ -1,0 +1,103 @@
+{
+ "ten": "Gắn link sản phẩm tự động vào bình luận",
+ "so_de": 70,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Gắn link sản phẩm vào bình luận tự động được không?",
+   "giong": "nu",
+   "loi_en": "Auto-add product links in comments?",
+   "tieu_de": "Link bình luận",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Được, đăng xong máy viết bình luận đầu tiên kèm link.",
+   "giong": "nam",
+   "loi_en": "Yes, after posting, the machine adds a first comment with the link.",
+   "tieu_de": "Bình luận đầu",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Link phải đúng sản phẩm clip nói tới.",
+   "giong": "nam",
+   "loi_en": "The link must match the clip's product.",
+   "tieu_de": "Đúng sản phẩm",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Sao không để link trong mô tả?",
+   "giong": "nu",
+   "loi_en": "Why not in the description?",
+   "tieu_de": "Trong mô tả",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Để cả hai chỗ. Nhiều người chỉ đọc bình luận.",
+   "giong": "nam",
+   "loi_en": "Both. Many only read comments.",
+   "tieu_de": "Cả hai",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Dùng link có gắn mã nguồn để biết khách đến từ đâu.",
+   "giong": "nam",
+   "loi_en": "Use tracked links to know where visitors come from.",
+   "tieu_de": "Link có mã",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có bị coi là spam không?",
+   "giong": "nu",
+   "loi_en": "Could it look spammy?",
+   "tieu_de": "Spam?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Một bình luận mỗi clip, không lặp lại khắp nơi.",
+   "giong": "nam",
+   "loi_en": "One per clip, not everywhere.",
+   "tieu_de": "Một bình luận",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần kéo khách từ video về web, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Turn video viewers into site visitors? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

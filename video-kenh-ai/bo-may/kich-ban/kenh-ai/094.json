@@ -1,0 +1,103 @@
+{
+ "ten": "AI đọc mã nguồn cũ và giải thích",
+ "so_de": 94,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kế thừa web cũ không ai hiểu, làm sao?",
+   "giong": "nu",
+   "loi_en": "Inherited an old site nobody understands?",
+   "tieu_de": "Mã nguồn cũ",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Cho AI đọc cả thư mục, bảo nó vẽ sơ đồ các phần.",
+   "giong": "nam",
+   "loi_en": "Have AI read the folder and map its parts.",
+   "tieu_de": "Vẽ sơ đồ",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Rồi hỏi từng chỗ: tệp này làm gì, ai gọi nó.",
+   "giong": "nam",
+   "loi_en": "Then ask: what does this file do, who calls it.",
+   "tieu_de": "Hỏi từng chỗ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có tin được lời giải thích không?",
+   "giong": "nu",
+   "loi_en": "Trust the explanation?",
+   "tieu_de": "Tin được?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Phần lớn đúng, nhưng thử chạy để chắc chắn.",
+   "giong": "nam",
+   "loi_en": "Mostly, but run it to be sure.",
+   "tieu_de": "Chạy thử",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ghi lại thành tài liệu cho người sau.",
+   "giong": "nam",
+   "loi_en": "Write it up for the next person.",
+   "tieu_de": "Ghi tài liệu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Rồi có nên viết lại hết không?",
+   "giong": "nu",
+   "loi_en": "Rewrite everything?",
+   "tieu_de": "Viết lại?",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Thường không. Sửa dần từng phần an toàn hơn.",
+   "giong": "nam",
+   "loi_en": "Usually not. Improve piece by piece.",
+   "tieu_de": "Sửa dần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần soát lại phần mềm cũ, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a legacy software review? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

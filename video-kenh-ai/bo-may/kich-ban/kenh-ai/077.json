@@ -1,0 +1,104 @@
+{
+ "ten": "Lịch đăng 3 clip mỗi ngày cho 5 kênh",
+ "so_de": 77,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba clip mỗi ngày cho năm kênh là bao nhiêu clip?",
+   "giong": "nu",
+   "loi_en": "Three daily across five channels: how many?",
+   "tieu_de": "3 x 5",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Mười lăm clip một ngày, hơn bốn trăm một tháng.",
+   "giong": "nam",
+   "loi_en": "Fifteen a day, over four hundred a month.",
+   "tieu_de": "15/ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "15"
+  },
+  {
+   "loi": "Không thể làm tay. Phải có kho clip làm sẵn.",
+   "giong": "nam",
+   "loi_en": "Impossible by hand. You need a stockpile.",
+   "tieu_de": "Kho sẵn",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Kho cần bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "How big a stockpile?",
+   "tieu_de": "Kho bao nhiêu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ít nhất đủ cho vài tuần, để lỡ máy hỏng vẫn có clip.",
+   "giong": "nam",
+   "loi_en": "A few weeks' worth, in case machines fail.",
+   "tieu_de": "Vài tuần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lịch đăng xếp trong bảng, máy cứ đến giờ là đăng.",
+   "giong": "nam",
+   "loi_en": "Schedule in a sheet; the machine posts on time.",
+   "tieu_de": "Theo bảng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Kênh nào cũng ba clip sao?",
+   "giong": "nu",
+   "loi_en": "Three per channel always?",
+   "tieu_de": "Cũng ba?",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không, kênh nào khách nhiều thì tăng, kênh yếu thì giảm.",
+   "giong": "nam",
+   "loi_en": "No; scale up strong channels, down weak ones.",
+   "tieu_de": "Theo hiệu quả",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần kế hoạch nội dung cho nhiều kênh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a multi-channel plan? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

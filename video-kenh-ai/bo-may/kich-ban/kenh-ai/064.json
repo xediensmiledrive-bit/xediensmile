@@ -1,0 +1,103 @@
+{
+ "ten": "Đăng TikTok tự động, giới hạn ở đâu",
+ "so_de": 64,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "TikTok có đăng tự động được không?",
+   "giong": "nu",
+   "loi_en": "Can TikTok be auto-posted?",
+   "tieu_de": "TikTok",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Có cổng cho nhà phát triển, nhưng phải được duyệt.",
+   "giong": "nam",
+   "loi_en": "There's a developer API, but it needs approval.",
+   "tieu_de": "Phải duyệt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chưa được duyệt thì bài đăng có thể bị giới hạn.",
+   "giong": "nam",
+   "loi_en": "Unapproved apps may get restricted posts.",
+   "tieu_de": "Bị giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Dùng công cụ giả bấm tay thì sao?",
+   "giong": "nu",
+   "loi_en": "What about bots that mimic taps?",
+   "tieu_de": "Giả bấm tay",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Rủi ro bị khóa tài khoản, mình không khuyên.",
+   "giong": "nam",
+   "loi_en": "Risk of account bans. Not recommended.",
+   "tieu_de": "Rủi ro khóa",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cách an toàn: máy chuẩn bị sẵn, người bấm đăng.",
+   "giong": "nam",
+   "loi_en": "Safe way: machine prepares, a person taps post.",
+   "tieu_de": "Người bấm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Chuẩn bị sẵn những gì?",
+   "giong": "nu",
+   "loi_en": "Prepare what?",
+   "tieu_de": "Chuẩn bị",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Clip, chú thích, hashtag, giờ đăng gợi ý.",
+   "giong": "nam",
+   "loi_en": "Clip, caption, hashtags, suggested time.",
+   "tieu_de": "Đủ bộ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần quy trình TikTok cho shop, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a TikTok workflow? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

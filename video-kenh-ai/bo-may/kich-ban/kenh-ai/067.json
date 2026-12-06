@@ -1,0 +1,103 @@
+{
+ "ten": "Giờ đăng tốt nhất: để dữ liệu nói",
+ "so_de": 67,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Giờ nào đăng là tốt nhất?",
+   "giong": "nu",
+   "loi_en": "Best time to post?",
+   "tieu_de": "Giờ đăng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Không có giờ chung cho mọi kênh.",
+   "giong": "nam",
+   "loi_en": "There's no universal time.",
+   "tieu_de": "Không có giờ chung",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Xem trang số liệu: người theo dõi online lúc nào.",
+   "giong": "nam",
+   "loi_en": "Check analytics: when followers are online.",
+   "tieu_de": "Xem số liệu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Kênh mới chưa có số thì sao?",
+   "giong": "nu",
+   "loi_en": "New channels without data?",
+   "tieu_de": "Kênh mới",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Thử vài khung giờ, mỗi khung đăng vài clip.",
+   "giong": "nam",
+   "loi_en": "Test a few slots, a few clips each.",
+   "tieu_de": "Thử khung giờ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Sau vài tuần, so lượt xem giờ đầu của từng khung.",
+   "giong": "nam",
+   "loi_en": "After weeks, compare first-hour views per slot.",
+   "tieu_de": "So giờ đầu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Rồi cố định luôn?",
+   "giong": "nu",
+   "loi_en": "Then lock it in?",
+   "tieu_de": "Cố định?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cố định một thời gian, nhưng vẫn xem lại mỗi tháng.",
+   "giong": "nam",
+   "loi_en": "For a while, but review monthly.",
+   "tieu_de": "Xem lại",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần đo hiệu quả nội dung, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Measure content performance? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

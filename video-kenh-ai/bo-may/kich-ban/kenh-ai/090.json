@@ -1,0 +1,108 @@
+{
+ "ten": "Kết nối web với Google Sheets",
+ "so_de": 90,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web lấy dữ liệu từ Google Sheets được không?",
+   "giong": "nu",
+   "loi_en": "Can a website read from Google Sheets?",
+   "tieu_de": "Google Sheets",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Được. Sửa bảng là web tự đổi theo.",
+   "giong": "nam",
+   "loi_en": "Yes. Edit the sheet; the site updates.",
+   "tieu_de": "Sửa bảng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hợp cho bảng giá, danh sách sản phẩm, giờ mở cửa.",
+   "giong": "nam",
+   "loi_en": "Great for price lists, products, opening hours.",
+   "tieu_de": "Hợp với",
+   "hinh": [
+    "tien"
+   ],
+   "nhan": [
+    "Bảng giá",
+    "Sản phẩm",
+    "Giờ mở cửa"
+   ]
+  },
+  {
+   "loi": "Có chậm không?",
+   "giong": "nu",
+   "loi_en": "Is it slow?",
+   "tieu_de": "Chậm?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Nên lưu tạm vài phút, không gọi bảng mỗi lần khách mở.",
+   "giong": "nam",
+   "loi_en": "Cache for minutes; don't hit the sheet every visit.",
+   "tieu_de": "Lưu tạm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đơn khách đặt cũng có thể ghi ngược vào bảng.",
+   "giong": "nam",
+   "loi_en": "Customer orders can also write back to the sheet.",
+   "tieu_de": "Ghi ngược",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ai sửa được bảng?",
+   "giong": "nu",
+   "loi_en": "Who can edit?",
+   "tieu_de": "Ai sửa",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Chỉ người được giao. Sửa sai giá là web sai theo.",
+   "giong": "nam",
+   "loi_en": "Only assigned people. A wrong price goes live.",
+   "tieu_de": "Phân quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần nối web với dữ liệu công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Connect your site to company data? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

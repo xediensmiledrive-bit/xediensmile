@@ -1,0 +1,200 @@
+## 081 | Claude Code là gì, người không biết code dùng được không
+B: Claude Code là gì vậy anh? | What's Claude Code? | Claude Code | chip-ai
+A: Là trợ lý AI làm việc thẳng trong thư mục dự án của bạn. | An AI assistant working directly in your project folder. | Trong dự án | nha
+A: Nó đọc tệp, sửa code, chạy lệnh, rồi báo kết quả. | It reads files, edits code, runs commands, reports back. | Làm được gì | cau-thang | Đọc;Sửa;Chạy
+B: Không biết code thì dùng được không? | Usable without coding skills? | Không biết code? | nguoi
+A: Được, nếu bạn mô tả rõ mình muốn gì và kiểm kết quả. | Yes, if you describe clearly and check results. | Mô tả rõ | bong-den
+A: Phần lớn web và công cụ của mình làm theo cách đó. | Most of my sites and tools were built that way. | Chuyện thật | dia-cau
+B: Có rủi ro gì? | Risks? | Rủi ro | khien
+A: Nó có thể sửa sai. Luôn dùng git để quay lại được. | It can break things. Always use git to roll back. | Dùng git | khien
+B: Cần làm công cụ nội bộ bằng AI, nhắn CoreSol. | Need internal tools built with AI? Message CoreSol. | CoreSol | toa-nha
+## 082 | Làm web bán hàng bằng AI trong một buổi tối
+B: Một buổi tối làm xong web bán hàng, thật không? | A store website in one evening? Really? | Một buổi tối | trang
+A: Bản chạy được thì có, bản hoàn hảo thì chưa. | A working version, yes. Perfect, no. | Chạy được | muc-tieu
+A: Bắt đầu bằng danh sách trang: chủ, sản phẩm, liên hệ. | Start with pages: home, products, contact. | Danh sách trang | cau-thang | Trang chủ;Sản phẩm;Liên hệ
+B: AI làm hết sao? | AI does it all? | AI làm hết? | chip-ai
+A: AI viết code, mình đưa nội dung thật: ảnh, giá, số điện thoại. | AI codes; I supply real content: photos, prices, phone. | Nội dung thật | tay
+A: Thiếu số điện thoại, Zalo, địa chỉ là web mất khách. | Missing phone, Zalo, address loses customers. | Đừng thiếu | khien
+B: Xong rồi làm gì tiếp? | Then what? | Tiếp theo | ten-lua
+A: Mở trên điện thoại, nhờ người khác bấm thử. | Open it on a phone; have someone test it. | Thử thật | dien-thoai
+B: Cần web bán hàng cho doanh nghiệp, tìm CoreSol. | Need a business website? Find CoreSol. | CoreSol | toa-nha
+## 083 | Giao việc cho AI như giao cho lập trình viên
+B: Giao việc cho AI sao cho đúng ý? | How to brief AI so it gets it right? | Giao việc | nguoi,chip-ai
+A: Giống giao cho một lập trình viên mới: rõ mục tiêu, rõ giới hạn. | Like a new developer: clear goal, clear limits. | Mục tiêu + giới hạn | muc-tieu
+A: Nói việc xong trông thế nào, chứ không chỉ nói làm gì. | Describe what done looks like, not just the task. | Xong là gì | bong-den
+B: Có cần chỉ cách làm không? | Specify how to do it? | Chỉ cách? | cau-thang
+A: Không cần chi tiết, nhưng nói điều cấm. | Not in detail, but state what's forbidden. | Nói điều cấm | khien
+A: Ví dụ: không đổi giá, không xóa trang cũ. | E.g., don't change prices, don't delete old pages. | Ví dụ cấm | khien | Không đổi giá;Không xóa trang
+B: Làm xong kiểm thế nào? | How to check the result? | Kiểm | tay
+A: Bắt nó tự kiểm, rồi mình xem lại phần quan trọng. | Have it self-check; review what matters yourself. | Kiểm hai lớp | khien
+B: Cần quy trình giao việc cho AI, nhắn CoreSol. | Need an AI delegation process? Message CoreSol. | CoreSol | toa-nha
+## 084 | Viết CLAUDE.md để AI hiểu dự án
+B: CLAUDE.md là tệp gì? | What's a CLAUDE.md file? | CLAUDE.md | ghim
+A: Là tệp ghi chú cho AI đọc mỗi lần mở dự án. | A note file the AI reads every session. | Ghi chú cho AI | bong-den
+A: Ghi dự án làm gì, chạy thế nào, luật nào không được phá. | What it does, how to run it, which rules not to break. | Nên ghi gì | cau-thang | Làm gì;Chạy sao;Luật
+B: Viết dài có tốt không? | Is longer better? | Viết dài? | bieu-do
+A: Không. Mỗi chữ trong đó tốn hạn mức mỗi lần chat. | No. Every word costs tokens each turn. | Gọn | tien
+A: Hệ thống Javis của mình tách phần cho người làm code ra tệp riêng. | My Javis system moves developer notes to a separate file. | Tách tệp | chip-ai
+B: Khi nào cập nhật? | When to update it? | Cập nhật | dong-ho
+A: Mỗi lần AI làm sai một điều đáng nhớ, thêm một dòng luật. | Each time AI makes a memorable mistake, add a rule. | Thêm luật | khien
+B: Cần chuẩn hóa dự án cho AI, tìm CoreSol. | Need projects set up for AI? Find CoreSol. | CoreSol | toa-nha
+## 085 | Sửa lỗi web bằng cách kể cho AI nghe
+B: Web lỗi mà không biết code, sửa sao? | Site broken, no coding skills. Fix? | Web lỗi | dia-cau
+A: Kể cho AI như kể cho thợ: bấm gì, thấy gì, mong gì. | Tell AI like a repairman: what you clicked, saw, expected. | Kể như kể thợ | nguoi | Bấm gì;Thấy gì;Mong gì
+A: Chụp màn hình lỗi đưa kèm thì càng nhanh. | A screenshot speeds it up. | Chụp màn hình | dien-thoai
+B: AI sửa xong có chắc không? | Is the fix reliable? | Chắc không | khien
+A: Bắt nó giải thích nguyên nhân, không chỉ đưa bản sửa. | Make it explain the cause, not just patch. | Hỏi nguyên nhân | bong-den
+A: Rồi thử lại đúng các bước gây lỗi ban đầu. | Then retry the exact steps that caused it. | Thử lại | tay
+B: Lỡ sửa hỏng thêm? | What if it breaks more? | Hỏng thêm | khien
+A: Có git thì quay về bản trước trong một lệnh. | With git, one command rolls back. | Quay lại | cau-thang
+B: Cần bảo trì web cho công ty, nhắn CoreSol. | Need website maintenance? Message CoreSol. | CoreSol | toa-nha
+## 086 | Đưa web lên VPS bằng AI
+B: VPS là gì, sao không dùng hosting? | What's a VPS? Why not hosting? | VPS | may
+A: VPS là máy chủ thuê riêng, mình toàn quyền cài đặt. | A rented server you fully control. | Toàn quyền | khien
+A: Chạy được nhiều web, nhiều công cụ trên cùng một máy. | Runs many sites and tools on one machine. | Nhiều web | dia-cau
+B: Cài đặt có khó không? | Is setup hard? | Khó không | bong-den
+A: AI làm giùm phần lớn: cài máy chủ web, cấu hình tên miền. | AI handles most: web server, domain config. | AI làm giùm | chip-ai
+A: Mình chỉ cần đưa quyền truy cập và kiểm kết quả. | I provide access and check results. | Mình kiểm | tay
+B: Có rủi ro bảo mật không? | Security risks? | Bảo mật | khien
+A: Có. Tắt đăng nhập mật khẩu, chỉ mở cổng cần thiết. | Yes. Disable password login, open only needed ports. | Khóa chặt | khien
+B: Cần đưa hệ thống lên máy chủ, tìm CoreSol. | Need systems deployed? Find CoreSol. | CoreSol | toa-nha
+## 087 | Bật HTTPS cho web bằng AI
+B: Web không có ổ khóa, khách có sợ không? | No padlock on the site. Do customers worry? | Không ổ khóa | khien
+A: Có, trình duyệt còn báo không an toàn. | Yes, browsers even warn "not secure". | Bị cảnh báo | khien
+A: Hôm nay mình vừa bật HTTPS cho web coresol.vn bằng AI. | Today I enabled HTTPS for coresol.vn with AI. | Chuyện thật | dia-cau
+B: Làm thế nào? | How? | Cách làm | cau-thang
+A: AI cài chứng chỉ miễn phí và cấu hình máy chủ. | AI installed a free certificate and configured the server. | Chứng chỉ | chip-ai
+A: Chứng chỉ đó có hạn, nên phải đặt tự gia hạn. | Certificates expire, so set auto-renew. | Tự gia hạn | dong-ho
+B: Kiểm tra ra sao? | How to verify? | Kiểm tra | tay
+A: Mở web, thấy ổ khóa, xem ngày hết hạn chứng chỉ. | Open the site, see the padlock, check expiry. | Xem ổ khóa | muc-tieu
+B: Cần web an toàn cho công ty, nhắn CoreSol. | Need a secure site? Message CoreSol. | CoreSol | toa-nha
+## 088 | AI viết test để web không hỏng khi sửa
+B: Test là gì mà dân code hay nhắc? | What are tests? | Test | khien
+A: Là đoạn code tự kiểm web còn chạy đúng sau mỗi lần sửa. | Code that checks the site still works after edits. | Tự kiểm | chip-ai
+A: Ví dụ: trang giá vẫn hiện đúng, nút đặt hàng vẫn bấm được. | E.g., price page shows right, order button works. | Ví dụ | tien,tay
+B: Ai viết test? | Who writes them? | Ai viết | nguoi
+A: AI viết, mình chỉ liệt kê những thứ không được hỏng. | AI writes; I list what must never break. | Liệt kê | cau-thang
+A: Mỗi lần AI sửa code, test chạy trước khi đưa lên. | Every AI change runs tests before deploying. | Chạy trước | dong-ho
+B: Test báo lỗi thì sao? | Tests fail? | Test đỏ | khien
+A: Sửa cho xanh. Không bao giờ tắt test để cho qua. | Fix until green. Never disable tests. | Đừng tắt test | khien
+B: Cần phần mềm ổn định cho công ty, tìm CoreSol. | Need stable software? Find CoreSol. | CoreSol | toa-nha
+## 089 | Git cho người mới, AI làm giùm
+B: Git là gì, người không code có cần không? | What's git? Do non-coders need it? | Git | cau-thang
+A: Git lưu từng phiên bản tệp, sửa sai thì quay lại được. | Git saves versions; mistakes can be undone. | Lưu phiên bản | khien
+A: Làm với AI thì càng cần, vì AI sửa nhiều và nhanh. | Even more with AI, which edits fast and often. | Càng cần | chip-ai
+B: Học có lâu không? | Hard to learn? | Học lâu? | dong-ho
+A: Không cần học hết. AI chạy lệnh giùm. | No need. AI runs the commands. | AI làm giùm | chip-ai
+A: Mình chỉ cần hiểu ba chữ: lưu, nhánh, gộp. | Just know three words: commit, branch, merge. | Ba chữ | bong-den | Lưu;Nhánh;Gộp
+B: Lưu ở đâu cho an toàn? | Where to store safely? | Lưu ở đâu | dia-cau
+A: Đẩy lên GitHub riêng tư, máy hỏng vẫn còn. | Push to private GitHub; survives PC failure. | GitHub | dia-cau,khien
+B: Cần quy trình làm việc an toàn với AI, nhắn CoreSol. | Need safe AI workflows? Message CoreSol. | CoreSol | toa-nha
+## 090 | Kết nối web với Google Sheets
+B: Web lấy dữ liệu từ Google Sheets được không? | Can a website read from Google Sheets? | Google Sheets | bieu-do
+A: Được. Sửa bảng là web tự đổi theo. | Yes. Edit the sheet; the site updates. | Sửa bảng | muc-tieu
+A: Hợp cho bảng giá, danh sách sản phẩm, giờ mở cửa. | Great for price lists, products, opening hours. | Hợp với | tien | Bảng giá;Sản phẩm;Giờ mở cửa
+B: Có chậm không? | Is it slow? | Chậm? | dong-ho
+A: Nên lưu tạm vài phút, không gọi bảng mỗi lần khách mở. | Cache for minutes; don't hit the sheet every visit. | Lưu tạm | khien
+A: Đơn khách đặt cũng có thể ghi ngược vào bảng. | Customer orders can also write back to the sheet. | Ghi ngược | cau-thang
+B: Ai sửa được bảng? | Who can edit? | Ai sửa | nguoi
+A: Chỉ người được giao. Sửa sai giá là web sai theo. | Only assigned people. A wrong price goes live. | Phân quyền | khien
+B: Cần nối web với dữ liệu công ty, tìm CoreSol. | Connect your site to company data? Find CoreSol. | CoreSol | toa-nha
+## 091 | Làm app nội bộ cho công ty bằng AI
+B: Công ty nhỏ có cần app nội bộ không? | Do small firms need internal apps? | App nội bộ | dien-thoai
+A: Khi việc giấy tờ lặp lại mỗi ngày thì nên có. | When daily paperwork repeats, yes. | Khi nào cần | dong-ho
+A: Ví dụ: nhập đơn, theo dõi kho, chấm công. | E.g., order entry, inventory, timesheets. | Ví dụ | cau-thang | Đơn;Kho;Chấm công
+B: AI làm được tới đâu? | How far can AI go? | AI làm tới đâu | chip-ai
+A: Bản đầu chạy được trong vài ngày, nếu yêu cầu rõ. | A first version in days, with clear requirements. | Vài ngày | ten-lua
+A: Khó nhất là ghi đúng quy trình thật của công ty. | Hardest part: capturing your real process. | Quy trình thật | bong-den
+B: Nhân viên có chịu dùng không? | Will staff use it? | Chịu dùng? | nguoi
+A: Làm đơn giản hơn cách cũ thì họ dùng. | If it's simpler than the old way, yes. | Đơn giản hơn | muc-tieu
+B: Cần app nội bộ như App Core OS, nhắn CoreSol. | Need an internal app like App Core OS? Message CoreSol. | CoreSol | toa-nha
+## 092 | Next.js, Python hay WordPress: chọn cái nào khi làm với AI
+B: Làm web với AI nên chọn công nghệ nào? | Which stack for building with AI? | Chọn công nghệ | chip-ai
+A: Web giới thiệu, ít tính năng: WordPress hoặc trang tĩnh. | Simple brochure site: WordPress or static. | Web đơn giản | dia-cau
+A: Web có tính toán, đăng nhập: Next.js hoặc Python. | Logic and logins: Next.js or Python. | Web phức tạp | cau-thang
+B: AI giỏi cái nào hơn? | Which is AI better at? | AI giỏi gì | bong-den
+A: AI quen các công nghệ phổ biến, nhiều tài liệu. | AI knows popular, well-documented stacks. | Phổ biến | muc-tieu
+A: Quan trọng hơn là chọn cái mà người bảo trì sau này hiểu. | More important: pick what future maintainers understand. | Người bảo trì | nguoi
+B: Đổi giữa chừng được không? | Switch midway? | Đổi giữa chừng | khien
+A: Được nhưng tốn. Chọn kỹ từ đầu vẫn hơn. | Possible but costly. Choose carefully. | Chọn kỹ | khien
+B: Cần tư vấn công nghệ cho dự án, hỏi CoreSol. | Need tech advice? Ask CoreSol. | CoreSol | toa-nha
+## 093 | Cơ sở dữ liệu đơn giản cho người mới
+B: Cơ sở dữ liệu là gì, nói dễ hiểu đi anh? | What's a database, simply? | Cơ sở dữ liệu | bieu-do
+A: Là bảng tính mà máy đọc ghi được rất nhanh và an toàn. | A spreadsheet machines read and write fast and safely. | Bảng cho máy | chip-ai
+A: Mỗi bảng một loại: khách, đơn, sản phẩm. | One table per type: customers, orders, products. | Mỗi bảng một loại | cau-thang | Khách;Đơn;Sản phẩm
+B: Người mới dùng cái nào? | Which for beginners? | Dùng gì | bong-den
+A: Bắt đầu với loại một tệp, khỏi cài máy chủ. | Start with a single-file database, no server. | Một tệp | ghim
+A: Lớn hơn thì chuyển lên loại chạy trên máy chủ. | Grow into a server database later. | Lớn thì chuyển | ten-lua
+B: Sao lưu thế nào? | Backups? | Sao lưu | khien
+A: Tự động mỗi ngày, lưu ra một nơi khác máy chính. | Daily automatic, stored off the main machine. | Mỗi ngày | dong-ho
+B: Cần quản lý dữ liệu khách cho công ty, tìm CoreSol. | Need customer data management? Find CoreSol. | CoreSol | toa-nha
+## 094 | AI đọc mã nguồn cũ và giải thích
+B: Kế thừa web cũ không ai hiểu, làm sao? | Inherited an old site nobody understands? | Mã nguồn cũ | nha
+A: Cho AI đọc cả thư mục, bảo nó vẽ sơ đồ các phần. | Have AI read the folder and map its parts. | Vẽ sơ đồ | chip-ai
+A: Rồi hỏi từng chỗ: tệp này làm gì, ai gọi nó. | Then ask: what does this file do, who calls it. | Hỏi từng chỗ | bong-den
+B: Có tin được lời giải thích không? | Trust the explanation? | Tin được? | khien
+A: Phần lớn đúng, nhưng thử chạy để chắc chắn. | Mostly, but run it to be sure. | Chạy thử | tay
+A: Ghi lại thành tài liệu cho người sau. | Write it up for the next person. | Ghi tài liệu | ghim
+B: Rồi có nên viết lại hết không? | Rewrite everything? | Viết lại? | cau-thang
+A: Thường không. Sửa dần từng phần an toàn hơn. | Usually not. Improve piece by piece. | Sửa dần | khien
+B: Cần soát lại phần mềm cũ, nhắn CoreSol. | Need a legacy software review? Message CoreSol. | CoreSol | toa-nha
+## 095 | Đổi giao diện web cho đẹp trên điện thoại
+B: Web đẹp trên máy tính mà xấu trên điện thoại? | Looks good on desktop, bad on phone? | Xấu trên điện thoại | dien-thoai
+A: Phần lớn khách xem bằng điện thoại, nên sửa chỗ này trước. | Most customers use phones, so fix this first. | Ưu tiên | muc-tieu
+A: Bảo AI soát từng trang ở khổ màn hình điện thoại. | Have AI check every page at phone width. | Soát từng trang | chip-ai
+B: Hay hỏng chỗ nào? | Common breakages? | Hay hỏng | khien | Chữ nhỏ;Nút sát;Bảng tràn
+A: Chữ nhỏ, nút sát nhau, bảng tràn ra ngoài. | Tiny text, cramped buttons, overflowing tables. | Ba lỗi | khien
+A: Nút gọi và Zalo nên nằm cố định, dễ bấm bằng ngón cái. | Call and Zalo buttons fixed, thumb-friendly. | Nút gọi | dien-thoai
+B: Sửa xong kiểm ra sao? | Verify after? | Kiểm | tay
+A: Mở trên điện thoại thật, không chỉ xem trên máy tính. | On a real phone, not just desktop. | Điện thoại thật | dien-thoai
+B: Cần web chuẩn điện thoại, tìm CoreSol. | Need a mobile-ready site? Find CoreSol. | CoreSol | toa-nha
+## 096 | Làm trang tính giá, trang trả góp bằng AI
+B: Trang tính trả góp làm bằng AI được không? | Can AI build an installment calculator? | Trả góp | tien
+A: Được. Khách nhập giá, trả trước, số tháng, ra số tiền mỗi tháng. | Yes: price, down payment, months, monthly amount. | Cách tính | bieu-do | Giá;Trả trước;Số tháng
+A: Công thức lãi phải đúng với điều kiện của bên cho vay. | Interest must match the lender's actual terms. | Đúng công thức | khien
+B: Ai kiểm công thức? | Who checks the math? | Ai kiểm | nguoi
+A: Người, bằng vài phép tính tay đối chiếu. | A person, with a few manual cross-checks. | Tính tay | tay
+A: Ghi rõ là số tham khảo, giá thật theo hợp đồng. | State it's indicative; contract terms rule. | Ghi rõ | ghim
+B: Trang này giúp bán hàng không? | Does it help sales? | Giúp bán? | ten-lua
+A: Khách tự tính trước thì đến cửa hàng nhanh chốt hơn. | Pre-calculated buyers decide faster in-store. | Chốt nhanh | muc-tieu
+B: Cần công cụ tính giá cho web, nhắn CoreSol. | Need pricing tools on your site? Message CoreSol. | CoreSol | toa-nha
+## 097 | SEO kỹ thuật: AI soát cả trang web
+B: SEO kỹ thuật là soát những gì? | What does technical SEO cover? | SEO kỹ thuật | dia-cau
+A: Tốc độ, tiêu đề, mô tả, đường dẫn hỏng, bản đồ trang. | Speed, titles, descriptions, broken links, sitemap. | Soát gì | bieu-do | Tốc độ;Tiêu đề;Link hỏng
+A: AI đi hết từng trang và lập danh sách lỗi. | AI crawls every page and lists issues. | Lập danh sách | chip-ai
+B: Sửa hết một lần à? | Fix everything at once? | Sửa hết? | cau-thang
+A: Sửa lỗi ảnh hưởng nhiều trang trước. | Fix site-wide issues first. | Lỗi lớn trước | muc-tieu
+A: Rồi gửi bản đồ trang mới cho Google. | Then submit the new sitemap to Google. | Gửi Google | dia-cau
+B: Bao lâu thấy kết quả? | When do results show? | Bao lâu | dong-ho
+A: Thường vài tuần. Theo dõi trong Search Console. | Usually weeks. Track in Search Console. | Vài tuần | dong-ho
+B: Cần soát SEO web công ty, tìm CoreSol. | Need an SEO audit? Find CoreSol. | CoreSol | toa-nha
+## 098 | Tự làm chatbot cho web
+B: Tự làm chatbot cho web có khó không? | Is building a site chatbot hard? | Chatbot web | dien-thoai
+A: Phần khung thì AI làm nhanh. Khó là dữ liệu trả lời. | The frame is quick. The answers are the hard part. | Dữ liệu | bieu-do
+A: Gom câu hỏi khách hay hỏi và câu trả lời đã duyệt. | Collect FAQs with approved answers. | Câu hỏi thường gặp | bong-den
+B: Khách hỏi ngoài danh sách thì sao? | Off-list questions? | Ngoài danh sách | khien
+A: Chatbot nói chưa chắc và xin số để người gọi lại. | It admits uncertainty and asks for a callback number. | Xin số | dien-thoai
+A: Tuyệt đối không để chatbot tự đoán giá hay chính sách. | Never let it guess prices or policies. | Không đoán | khien
+B: Đo hiệu quả bằng gì? | Measure success how? | Đo | bieu-do
+A: Số khách để lại liên hệ, không phải số tin nhắn. | Leads captured, not message count. | Số liên hệ | muc-tieu
+B: Cần chatbot cho web công ty, nhắn CoreSol. | Need a site chatbot? Message CoreSol. | CoreSol | toa-nha
+## 099 | Chạy nhiều phiên AI cùng làm một dự án
+B: Nhiều phiên AI cùng làm một dự án được không? | Can several AI sessions share a project? | Nhiều phiên | chip-ai
+A: Được, như video này: ba luồng dựng ba kênh song song. | Yes, like tonight: three threads building three channels. | Ba luồng | cau-thang | | 3
+A: Mỗi phiên một thư mục riêng, để khỏi đè lên nhau. | Each session gets its own folder to avoid clashes. | Thư mục riêng | nha
+B: Chúng nói chuyện với nhau sao? | How do they communicate? | Nói chuyện | dien-thoai
+A: Qua tin nhắn và tệp bàn giao chung. | Through messages and shared handoff files. | Tệp bàn giao | ghim
+A: Có luật chung mọi phiên đọc trước khi làm. | A shared rulebook every session reads first. | Luật chung | khien
+B: Có khi nào đá nhau không? | Do they ever collide? | Đá nhau? | khien
+A: Có, khi hai phiên cùng sửa một tệp. Nên chia việc rõ. | Yes, when two edit one file. Split work clearly. | Chia rõ | muc-tieu
+B: Cần đội AI làm việc song song, tìm CoreSol. | Need parallel AI teams? Find CoreSol. | CoreSol | toa-nha
+## 100 | Từ ý tưởng tới sản phẩm chạy thật trong 7 ngày
+B: Bảy ngày từ ý tưởng tới sản phẩm, chia sao? | Idea to product in 7 days: how to split? | 7 ngày | dong-ho | | 7
+A: Ngày một: viết rõ ai dùng, dùng để làm gì. | Day 1: who uses it, for what. | Ngày 1 | nguoi
+A: Ngày hai, ba: AI dựng bản chạy được, xấu cũng được. | Days 2-3: AI builds a working version, ugly is fine. | Ngày 2-3 | chip-ai
+A: Ngày bốn: đưa cho vài người dùng thật thử. | Day 4: real users try it. | Ngày 4 | tay
+A: Ngày năm, sáu: sửa theo góp ý, bỏ tính năng thừa. | Days 5-6: fix from feedback, cut extras. | Ngày 5-6 | cau-thang
+A: Ngày bảy: đưa lên, bật ổ khóa, sao lưu. | Day 7: deploy, HTTPS, backups. | Ngày 7 | ten-lua
+B: Bảy ngày có thực tế không? | Is 7 days realistic? | Thực tế? | khien
+A: Với sản phẩm nhỏ, rõ mục tiêu thì có. | For small, focused products, yes. | Nhỏ và rõ | muc-tieu
+B: Cần làm sản phẩm nhanh cho công ty, nhắn CoreSol. | Need a fast product build? Message CoreSol. | CoreSol | toa-nha

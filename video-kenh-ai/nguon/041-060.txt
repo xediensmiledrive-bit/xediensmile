@@ -1,0 +1,200 @@
+## 041 | Nano Banana: làm ảnh sản phẩm trong 1 phút
+B: Nano Banana là gì mà ai cũng nhắc? | What's Nano Banana everyone mentions? | Nano Banana | sao
+A: Là tên gọi mô hình làm và sửa ảnh của Google Gemini. | A nickname for Google Gemini's image model. | Gemini | chip-ai
+A: Đưa ảnh sản phẩm thật, bảo nó đổi nền, đổi ánh sáng. | Give a real product photo; ask for new background, lighting. | Đổi nền | cua-hang
+B: Có giữ đúng sản phẩm không? | Does it keep the product accurate? | Đúng sản phẩm? | khien
+A: Thường giữ được dáng, nhưng chi tiết nhỏ có khi bị đổi. | Shape usually holds, small details may change. | Soát chi tiết | khien
+A: Logo, chữ trên sản phẩm phải soát kỹ trước khi đăng. | Check logos and text before posting. | Soát chữ | tay
+B: Dùng cho bán hàng được không? | OK for selling? | Bán hàng? | tien
+A: Được làm ảnh minh họa, nhưng đừng để khác hàng thật. | As illustration, never different from the real item. | Đừng khác hàng thật | khien
+B: Cần ảnh sản phẩm hàng loạt cho shop, nhắn CoreSol. | Need bulk product photos? Message CoreSol. | CoreSol | toa-nha
+## 042 | Giữ đúng gương mặt người mẫu qua nhiều ảnh
+B: Làm album người mẫu bằng AI, mặt mỗi ảnh mỗi khác? | AI model album, but faces change? | Mỗi ảnh một mặt | nguoi
+A: Luôn đưa cùng một ảnh mặt chuẩn làm tham chiếu. | Always pass the same reference face. | Ảnh chuẩn | muc-tieu
+A: Đổi một thứ mỗi lần: hoặc áo, hoặc nền, hoặc dáng. | Change one thing at a time: outfit, background, or pose. | Đổi một thứ | cau-thang
+B: Người mẫu là người thật thì sao? | What if it's a real person? | Người thật | nguoi
+A: Phải có đồng ý của người đó, ghi rõ được dùng vào đâu. | Need their consent, with stated uses. | Có đồng ý | khien
+A: Không thì dùng nhân vật do AI tạo ra từ đầu. | Otherwise, use an AI-made character. | Nhân vật AI | chip-ai
+B: Soát ảnh thế nào? | How to review? | Soát | tay
+A: Xếp các ảnh cạnh nhau, nhìn mắt, mũi, tóc có khớp không. | Line them up; check eyes, nose, hair. | Xếp cạnh nhau | bieu-do
+B: Cần album sản phẩm cho thương hiệu, tìm CoreSol. | Need a brand album? Find CoreSol. | CoreSol | toa-nha
+## 043 | Ảnh AI cho web bán hàng, có nên dùng
+B: Web bán hàng có nên dùng ảnh AI? | Should a store site use AI images? | Ảnh AI cho web | dia-cau
+A: Ảnh trang trí, ảnh nền thì được. | Decorative and background images: fine. | Trang trí: được | sao
+A: Ảnh sản phẩm thì nên là ảnh thật. | Product photos should be real. | Sản phẩm: ảnh thật | cua-hang
+B: Vì sao? | Why? | Vì sao | bong-den
+A: Khách nhận hàng khác ảnh là mất lòng tin, có khi đổi trả. | Mismatch kills trust and triggers returns. | Mất tin | khien
+A: Ảnh thật chỉnh đẹp bằng AI là cách cân bằng. | Real photos enhanced by AI strike the balance. | Ảnh thật + AI | muc-tieu
+B: Có ảnh hưởng SEO không? | Any SEO effect? | SEO | bieu-do
+A: Ảnh nào cũng cần tên tệp và mô tả đúng nội dung. | Every image needs an accurate filename and alt text. | Mô tả ảnh | ghim
+B: Cần làm ảnh cho web bán hàng, nhắn CoreSol. | Need images for your store? Message CoreSol. | CoreSol | toa-nha
+## 044 | Sửa ảnh xe thật thành ảnh quảng cáo
+B: Ảnh xe chụp ở tiệm, biến thành ảnh quảng cáo được không? | Shop photos of a bike into ad shots? | Ảnh xe | xe-dien
+A: Được. Giữ xe, đổi nền thành đường phố hay studio. | Yes. Keep the bike, swap in a street or studio. | Đổi nền | cua-hang
+A: Sửa thêm ánh sáng cho đều, bóng đổ cho thật. | Fix lighting and add realistic shadows. | Ánh sáng | mat-troi
+B: Màu xe có bị đổi không? | Does the color shift? | Đổi màu? | khien
+A: Có khi bị. Phải so lại với xe thật trước khi đăng. | Sometimes. Compare with the real bike first. | So xe thật | tay
+A: Chữ, tem, logo trên xe là chỗ AI hay làm hỏng. | Decals and logos are where AI breaks most. | Tem, logo | khien
+B: Có cần ghi là ảnh chỉnh không? | Label it as edited? | Ghi chú? | ghim
+A: Nên ghi nền là minh họa, xe là hàng thật. | Note the background is illustrative, bike is real. | Minh bạch | tim
+B: Cần ảnh quảng cáo cho cửa hàng, tìm CoreSol. | Need ad photos? Find CoreSol. | CoreSol | toa-nha
+## 045 | Prompt ảnh tiếng Việt hay tiếng Anh tốt hơn
+B: Viết prompt ảnh bằng tiếng Việt được không? | Can image prompts be in Vietnamese? | Tiếng Việt? | dia-cau
+A: Được, nhiều công cụ giờ hiểu tiếng Việt. | Yes, many tools understand Vietnamese now. | Hiểu được | chip-ai
+A: Nhưng từ chuyên môn ảnh thì tiếng Anh thường chính xác hơn. | But photo jargon is often more precise in English. | Thuật ngữ | bong-den
+B: Ví dụ từ nào? | Examples? | Ví dụ | sao | Ánh sáng;Góc máy;Ống kính
+A: Kiểu ánh sáng, góc máy, ống kính. | Lighting type, camera angle, lens. | Ánh sáng, góc máy | mat-troi
+A: Mình viết ý bằng tiếng Việt, thuật ngữ để tiếng Anh. | I write ideas in Vietnamese, jargon in English. | Trộn hai thứ | muc-tieu
+B: Chữ trên ảnh thì sao? | Text in the image? | Chữ trên ảnh | khien
+A: Chữ Việt có dấu thì nên chèn sau bằng code. | Vietnamese text is safer added later with code. | Chèn sau | chip-ai
+B: Cần quy trình làm ảnh cho đội, nhắn CoreSol. | Need an image workflow? Message CoreSol. | CoreSol | toa-nha
+## 046 | Làm banner hàng loạt cho website
+B: Web có hàng chục sản phẩm, làm banner sao kịp? | Dozens of products. Banners in time? | Banner hàng loạt | bieu-do
+A: Làm một khuôn banner, dữ liệu sản phẩm để trong bảng. | One banner template, product data in a sheet. | Khuôn + bảng | muc-tieu
+A: Máy đọc từng dòng, ghép ảnh, tên, giá vào khuôn. | It reads each row: image, name, price into the template. | Ghép tự động | chip-ai | Ảnh;Tên;Giá
+B: Giá đổi thì sao? | Prices change? | Đổi giá | tien
+A: Sửa trong bảng, chạy lại là ra banner mới. | Edit the sheet, rerun, new banners. | Chạy lại | ten-lua
+A: Giá phải lấy từ nguồn chính thức, không gõ tay. | Prices come from the official source, not typed. | Nguồn chính thức | khien
+B: Kích thước nhiều loại thì sao? | Many sizes? | Nhiều cỡ | dien-thoai
+A: Mỗi cỡ một khuôn, cùng một bảng dữ liệu. | One template per size, same data. | Mỗi cỡ một khuôn | cau-thang
+B: Cần banner tự động cho web, tìm CoreSol. | Need automated banners? Find CoreSol. | CoreSol | toa-nha
+## 047 | Gỡ nhãn AI và vấn đề minh bạch
+B: Có nên gỡ nhãn AI khỏi ảnh? | Should you strip AI labels? | Gỡ nhãn AI? | khien
+A: Mình không khuyên. Nhãn giúp người xem biết sự thật. | I don't recommend it. Labels tell viewers the truth. | Không nên | khien
+A: Nhiều nền tảng yêu cầu ghi rõ nội dung AI nhìn như thật. | Many platforms require labeling realistic AI content. | Nền tảng yêu cầu | dia-cau
+B: Gỡ rồi thì sao? | What if you strip it? | Gỡ thì sao | cua
+A: Có thể bị gỡ bài, mất kiếm tiền, mất lòng tin. | Possible removal, demonetization, lost trust. | Rủi ro | khien | Gỡ bài;Mất tiền;Mất tin
+A: Hình minh họa rõ là vẽ thì người xem tự hiểu. | Clearly drawn graphics speak for themselves. | Rõ là vẽ | chip-ai
+B: Kênh này ghi thế nào? | How does this channel label? | Kênh này | sao
+A: Nói thẳng: giọng AI, hình vẽ bằng code. | Plainly: AI voice, code-drawn visuals. | Nói thẳng | tim
+B: Cần chính sách dùng AI cho công ty, hỏi CoreSol. | Need an AI policy? Ask CoreSol. | CoreSol | toa-nha
+## 048 | Ảnh AI bị lỗi tay, lỗi chữ: cách sửa
+B: Ảnh AI hay bị sáu ngón tay, sửa sao? | AI images get six fingers. Fix? | Lỗi tay | tay
+A: Khoanh đúng vùng tay, bảo AI vẽ lại riêng chỗ đó. | Mask the hand, regenerate just that area. | Vẽ lại vùng | muc-tieu
+A: Hoặc đổi dáng: tay cầm đồ, tay trong túi. | Or change the pose: holding something, in a pocket. | Đổi dáng | nguoi
+B: Còn chữ bị méo? | And garbled text? | Lỗi chữ | khien
+A: Đừng bắt AI viết chữ. Để trống, chèn chữ sau. | Don't make AI write. Leave space, add text later. | Chèn sau | chip-ai
+A: Chữ Việt có dấu càng nên chèn bằng phần mềm. | Vietnamese with accents especially. | Dấu tiếng Việt | khien
+B: Có công cụ soát lỗi tự động không? | Auto-checking tools? | Soát tự động | bieu-do
+A: Có thể nhờ AI khác nhìn ảnh và liệt kê lỗi. | Ask another AI to inspect and list errors. | AI soát AI | chip-ai,khien
+B: Cần ảnh sạch lỗi cho thương hiệu, tìm CoreSol. | Need clean brand images? Find CoreSol. | CoreSol | toa-nha
+## 049 | Tạo bộ nhận diện kênh trong một buổi tối
+B: Mở kênh mới, bộ nhận diện làm trong một tối được không? | New channel: branding in one evening? | Một tối | trang
+A: Được nếu gọn: tên, màu, phông chữ, logo, ảnh bìa. | Yes if lean: name, colors, font, logo, banner. | 5 món | cau-thang | Tên;Màu;Phông
+A: Kênh này tên Khám Phá AI, chốt trong một tin nhắn. | This channel's name, Khám Phá AI, was set in one message. | Khám Phá AI | chip-ai
+B: Màu chọn sao? | Picking colors? | Chọn màu | sao
+A: Hai màu chính, một màu nhấn, dùng y nhau mọi nơi. | Two main, one accent, used consistently. | 2 + 1 màu | muc-tieu
+A: AI đưa vài phương án, người chọn một. | AI offers options; a person picks one. | Người chọn | nguoi
+B: Có cần thuê thiết kế không? | Hire a designer? | Thuê? | tien
+A: Lúc đầu chưa cần. Kênh lớn rồi làm lại cho kỹ. | Not at first. Polish when it grows. | Làm sau | ten-lua
+B: Cần nhận diện cho doanh nghiệp, nhắn CoreSol. | Need business branding? Message CoreSol. | CoreSol | toa-nha
+## 050 | Làm logo bằng AI rồi vẽ lại bằng code SVG
+B: Logo AI tạo ra có dùng được luôn không? | Can an AI logo be used directly? | Logo AI | sao
+A: Thường là ảnh mờ, phóng to là vỡ. | Usually raster; it pixelates when enlarged. | Phóng là vỡ | khien
+A: Mình lấy ý tưởng từ AI, rồi vẽ lại bằng SVG. | I take the AI idea and redraw it in SVG. | Vẽ lại SVG | chip-ai
+B: SVG là gì? | What's SVG? | SVG | bong-den
+A: Là hình viết bằng code, phóng bao nhiêu cũng nét. | Code-based graphics, sharp at any size. | Luôn nét | muc-tieu
+A: AI viết được SVG cho hình đơn giản. | AI can write SVG for simple shapes. | AI viết SVG | chip-ai
+B: Có cần đăng ký bản quyền logo? | Register the logo? | Bản quyền | khien
+A: Logo dùng lâu dài thì nên hỏi luật sư về nhãn hiệu. | For long-term use, ask a lawyer about trademarks. | Hỏi luật sư | khien
+B: Cần logo cho công ty, tìm CoreSol. | Need a company logo? Find CoreSol. | CoreSol | toa-nha
+## 051 | Ảnh bìa YouTube, Facebook, TikTok đúng kích thước
+B: Mỗi nền tảng một cỡ ảnh bìa, nhớ sao hết? | Every platform has its own banner size. How to remember? | Đúng cỡ | dien-thoai
+A: Không cần nhớ. Lưu một bảng cỡ, cho máy xuất đủ bản. | Don't. Keep a size table; let the machine export all. | Bảng cỡ | bieu-do
+A: Thiết kế một bản gốc lớn, vùng chữ nằm giữa. | Design one large master with text centered. | Bản gốc | muc-tieu
+B: Vì sao chữ nằm giữa? | Why centered? | Giữa | bong-den
+A: Vì điện thoại và máy tính cắt hai bên khác nhau. | Phones and desktops crop the sides differently. | Bị cắt | dien-thoai,may
+A: Xuất xong, mở thử trên điện thoại thật. | After export, check on a real phone. | Xem điện thoại | tay
+B: Cỡ có hay đổi không? | Do sizes change? | Hay đổi? | dong-ho
+A: Có. Trước khi làm, xem lại hướng dẫn mới nhất của nền tảng. | Yes. Check the latest platform guide first. | Xem lại | khien
+B: Cần bộ ảnh bìa cho các kênh, nhắn CoreSol. | Need banners for all channels? Message CoreSol. | CoreSol | toa-nha
+## 052 | Ảnh AI cho bài viết SEO
+B: Bài SEO có cần ảnh không? | Do SEO posts need images? | Ảnh cho SEO | dia-cau
+A: Có, ảnh giúp người đọc ở lại và hiểu nhanh. | Yes, they keep readers and aid understanding. | Giữ người đọc | dong-ho
+A: Ảnh AI làm minh họa ý được, không giả làm ảnh thật. | AI images can illustrate, not pose as real photos. | Minh họa | sao
+B: Có cần tối ưu gì không? | Any optimization? | Tối ưu | bieu-do
+A: Ảnh nhẹ, tên tệp có từ khóa, mô tả đúng nội dung. | Small files, keyword filenames, accurate alt text. | Nhẹ + mô tả | muc-tieu | Nhẹ;Tên tệp;Mô tả
+A: Ảnh nặng làm web chậm, chậm là tụt hạng. | Heavy images slow sites; slow sites rank lower. | Chậm là tụt | khien
+B: Một trăm bài thì làm ảnh sao? | Images for 100 posts? | 100 bài | bieu-do
+A: Làm khuôn, máy ghép tiêu đề bài vào ảnh. | Template; the machine adds each title. | Ghép tiêu đề | chip-ai
+B: Cần web chuẩn SEO cho công ty, tìm CoreSol. | Need an SEO-ready site? Find CoreSol. | CoreSol | toa-nha
+## 053 | Ghép sản phẩm thật vào bối cảnh AI
+B: Có sản phẩm thật, muốn đặt vào cảnh đẹp thì làm sao? | Put a real product in a nice scene? | Ghép bối cảnh | cua-hang
+A: Chụp sản phẩm trên nền trơn, ánh sáng đều. | Shoot it on a plain background, even light. | Nền trơn | mat-troi
+A: AI tách nền, rồi đặt vào cảnh mới. | AI removes the background and places it. | Tách nền | chip-ai
+B: Sao ảnh ghép hay nhìn giả? | Why do composites look fake? | Nhìn giả | khien
+A: Vì ánh sáng và bóng đổ không khớp với cảnh. | Light and shadows don't match the scene. | Ánh sáng lệch | mat-troi
+A: Bảo AI hòa ánh sáng và thêm bóng cho khớp. | Ask AI to blend light and add matching shadows. | Hòa sáng | muc-tieu
+B: Cảnh thế nào là hợp? | What scenes work? | Cảnh hợp | nha
+A: Cảnh khách thật sẽ dùng: nhà, đường, cửa hàng. | Where customers really use it: home, street, shop. | Cảnh thật | nha,cua-hang
+B: Cần ảnh sản phẩm trong bối cảnh, nhắn CoreSol. | Need lifestyle product shots? Message CoreSol. | CoreSol | toa-nha
+## 054 | So sánh các công cụ làm ảnh AI tháng này
+B: Công cụ làm ảnh nhiều quá, chọn sao? | Too many image tools. How to pick? | Chọn công cụ | muc-tieu
+A: Đừng xem bảng xếp hạng, thử chính việc của mình. | Skip rankings; test your actual task. | Thử việc thật | tay
+A: Một đề bài, chạy qua ba công cụ, so cạnh nhau. | One brief, three tools, side by side. | 3 công cụ | bieu-do | | 3
+B: So những gì? | Compare what? | So gì | bong-den | Đúng ý;Chữ;Giá
+A: Đúng ý không, chữ có lỗi không, giá mỗi ảnh. | On-brief, text errors, price per image. | Ba tiêu chí | muc-tieu
+A: Công cụ đổi rất nhanh, tháng sau kết quả có thể khác. | Tools change fast; next month may differ. | Đổi nhanh | ten-lua
+B: Có nên trả nhiều gói cùng lúc? | Pay for several at once? | Nhiều gói? | tien
+A: Không. Một gói chính, các cái khác dùng thử miễn phí. | No. One main plan; trial the rest. | Một gói chính | tien
+B: Cần chọn công cụ AI cho đội, hỏi CoreSol. | Choosing AI tools? Ask CoreSol. | CoreSol | toa-nha
+## 055 | Tạo nhân vật hoạt hình riêng cho kênh
+B: Kênh có nên có nhân vật hoạt hình riêng? | Should a channel have its own cartoon? | Nhân vật riêng | nguoi-non
+A: Nên. Người xem nhớ nhân vật lâu hơn nhớ logo. | Yes. Viewers remember characters longer than logos. | Dễ nhớ | tim
+A: Luật mới của YouTube cũng khuyến khích nội dung có dấu ấn riêng. | YouTube's newer rules favor distinctive content. | Dấu ấn riêng | muc-tieu
+B: Làm nhân vật thế nào? | How to create one? | Cách làm | bong-den
+A: AI phác vài phương án, chọn một, vẽ lại bằng code. | AI sketches options; pick one; redraw in code. | Phác rồi vẽ lại | chip-ai
+A: Vẽ bằng code thì mọi clip nhân vật giống hệt. | Code-drawn means identical in every clip. | Giống hệt | muc-tieu
+B: Đặt tên cho nhân vật luôn? | Name it too? | Đặt tên | sao
+A: Có tên, có tính cách, nói đúng một kiểu. | Name, personality, consistent voice. | Có tính cách | nguoi-non
+B: Cần nhân vật cho thương hiệu, nhắn CoreSol. | Need a brand mascot? Message CoreSol. | CoreSol | toa-nha
+## 056 | Ảnh trước sau: chỉnh màu bằng AI
+B: Ảnh chụp tối, AI chỉnh màu được tới đâu? | Dark photo. How far can AI fix color? | Chỉnh màu | mat-troi
+A: Tăng sáng, cân màu, giảm nhiễu khá tốt. | Brightening, balancing, denoising: quite good. | Làm tốt | muc-tieu | Sáng;Màu;Nhiễu
+A: Nhưng màu sản phẩm phải đúng màu thật. | But product color must stay true. | Đúng màu thật | khien
+B: Có mẹo gì giữ màu đúng không? | Tips to keep true color? | Giữ màu | bong-den
+A: Chụp kèm một tờ giấy trắng làm mốc. | Shoot with a white card as reference. | Giấy trắng | trang
+A: Chỉnh xong để ảnh trước và sau cạnh nhau mà so. | Compare before and after side by side. | Trước sau | bieu-do
+B: Chỉnh hàng loạt được không? | Batch editing? | Hàng loạt | cau-thang
+A: Được, cùng điều kiện chụp thì dùng cùng một cài đặt. | Yes, same shooting conditions, same settings. | Cùng cài đặt | chip-ai
+B: Cần ảnh sản phẩm chuẩn màu, tìm CoreSol. | Need color-accurate photos? Find CoreSol. | CoreSol | toa-nha
+## 057 | Tạo 100 ảnh không trùng cho 100 bài
+B: Một trăm bài, làm sao ảnh không trùng nhau? | 100 posts, 100 unique images? | 100 ảnh | bieu-do | | 100
+A: Mỗi ảnh lấy từ chính nội dung bài đó. | Each image comes from that post's content. | Từ nội dung | muc-tieu
+A: AI đọc bài, rút ý chính, viết đề bài ảnh. | AI reads, extracts the key idea, writes a prompt. | AI viết đề | chip-ai
+B: Vẫn sợ na ná nhau? | Still risk lookalikes? | Na ná | khien
+A: Xoay vòng vài phong cách và bảng màu. | Rotate a few styles and palettes. | Xoay vòng | cau-thang
+A: Máy so ảnh mới với ảnh cũ, giống quá thì làm lại. | The machine compares; too similar gets redone. | So trùng | khien
+B: Lưu ảnh thế nào cho dễ tìm? | How to store them? | Lưu | ghim
+A: Tên tệp theo số bài và từ khóa. | Name files by post number and keyword. | Đặt tên | bong-den
+B: Cần kho ảnh cho web công ty, nhắn CoreSol. | Need an image library? Message CoreSol. | CoreSol | toa-nha
+## 058 | Kho ảnh thật hay ảnh AI cho thương hiệu
+B: Thương hiệu nên dùng ảnh thật hay ảnh AI? | Brand: real photos or AI? | Thật hay AI | cua-hang,chip-ai
+A: Thứ khách mua, người khách gặp: ảnh thật. | What customers buy and who they meet: real. | Ảnh thật | nguoi
+A: Ý tưởng, minh họa, nền: ảnh AI hoặc vẽ. | Concepts, illustrations, backgrounds: AI or drawn. | Ảnh AI | sao
+B: Có nên dựng kho ảnh thật riêng? | Build a real photo library? | Kho ảnh thật | nha
+A: Nên. Một buổi chụp kỹ dùng được cả năm. | Yes. One good shoot lasts a year. | Một buổi chụp | dong-ho
+A: Gắn nhãn từng ảnh để AI tìm và chọn hộ. | Tag each photo so AI can search and pick. | Gắn nhãn | ghim
+B: Tỷ lệ thế nào là hợp? | What ratio? | Tỷ lệ | bieu-do
+A: Không có số cố định. Cứ nơi nào cần tin thì dùng ảnh thật. | No fixed number. Where trust matters, go real. | Cần tin: thật | tim
+B: Cần chiến lược hình ảnh thương hiệu, hỏi CoreSol. | Need a visual strategy? Ask CoreSol. | CoreSol | toa-nha
+## 059 | Làm ảnh minh họa số liệu bằng AI
+B: Biểu đồ nhờ AI tạo ảnh được không? | Can AI images make charts? | Biểu đồ | bieu-do
+A: Không nên. AI tạo ảnh hay vẽ sai số. | Better not. Image AI often gets numbers wrong. | Hay sai số | khien
+A: Biểu đồ nên vẽ bằng code từ dữ liệu thật. | Charts should be coded from real data. | Vẽ bằng code | chip-ai
+B: Vậy AI giúp phần nào? | So where does AI help? | AI giúp gì | bong-den
+A: Viết code biểu đồ, chọn kiểu biểu đồ hợp với số. | Writing chart code and picking the right chart type. | Viết code | chip-ai
+A: Và viết một câu kết luận dễ hiểu dưới biểu đồ. | And writing a plain takeaway beneath it. | Câu kết luận | muc-tieu
+B: Số lấy ở đâu? | Where do numbers come from? | Nguồn | ghim
+A: Từ bảng gốc, ghi nguồn ngay dưới biểu đồ. | From the source sheet, cited under the chart. | Ghi nguồn | ghim
+B: Cần báo cáo số liệu trực quan, tìm CoreSol. | Need visual reports? Find CoreSol. | CoreSol | toa-nha
+## 060 | Bản quyền ảnh AI ở Việt Nam
+B: Ảnh AI tạo ra có bản quyền không? | Are AI images copyrighted? | Bản quyền | khien
+A: Đây là vùng luật còn đang bàn, ở Việt Nam cũng vậy. | It's still a gray area, in Vietnam too. | Vùng xám | bong-den
+A: Mình không phải luật sư, nên nói cách mình giảm rủi ro. | I'm not a lawyer; here's how I reduce risk. | Giảm rủi ro | khien
+B: Cách đó là gì? | Which is? | Cách làm | muc-tieu
+A: Đọc điều khoản công cụ xem ai được dùng thương mại. | Read the tool's terms on commercial use. | Đọc điều khoản | ghim
+A: Không bắt AI bắt chước nhân vật, thương hiệu của người khác. | Don't make AI copy others' characters or brands. | Không bắt chước | khien
+B: Ảnh quan trọng thì sao? | High-stakes images? | Ảnh quan trọng | sao
+A: Logo, nhãn hiệu thì hỏi luật sư trước khi đăng ký. | Logos and trademarks: ask a lawyer first. | Hỏi luật sư | nguoi
+B: Cần soát rủi ro AI trong công ty, hỏi CoreSol. | Need an AI risk check? Ask CoreSol. | CoreSol | toa-nha

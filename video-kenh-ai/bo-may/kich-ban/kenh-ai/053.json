@@ -1,0 +1,104 @@
+{
+ "ten": "Ghép sản phẩm thật vào bối cảnh AI",
+ "so_de": 53,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có sản phẩm thật, muốn đặt vào cảnh đẹp thì làm sao?",
+   "giong": "nu",
+   "loi_en": "Put a real product in a nice scene?",
+   "tieu_de": "Ghép bối cảnh",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Chụp sản phẩm trên nền trơn, ánh sáng đều.",
+   "giong": "nam",
+   "loi_en": "Shoot it on a plain background, even light.",
+   "tieu_de": "Nền trơn",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "AI tách nền, rồi đặt vào cảnh mới.",
+   "giong": "nam",
+   "loi_en": "AI removes the background and places it.",
+   "tieu_de": "Tách nền",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Sao ảnh ghép hay nhìn giả?",
+   "giong": "nu",
+   "loi_en": "Why do composites look fake?",
+   "tieu_de": "Nhìn giả",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vì ánh sáng và bóng đổ không khớp với cảnh.",
+   "giong": "nam",
+   "loi_en": "Light and shadows don't match the scene.",
+   "tieu_de": "Ánh sáng lệch",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "Bảo AI hòa ánh sáng và thêm bóng cho khớp.",
+   "giong": "nam",
+   "loi_en": "Ask AI to blend light and add matching shadows.",
+   "tieu_de": "Hòa sáng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cảnh thế nào là hợp?",
+   "giong": "nu",
+   "loi_en": "What scenes work?",
+   "tieu_de": "Cảnh hợp",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Cảnh khách thật sẽ dùng: nhà, đường, cửa hàng.",
+   "giong": "nam",
+   "loi_en": "Where customers really use it: home, street, shop.",
+   "tieu_de": "Cảnh thật",
+   "hinh": [
+    "nha",
+    "cua-hang"
+   ]
+  },
+  {
+   "loi": "Cần ảnh sản phẩm trong bối cảnh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need lifestyle product shots? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

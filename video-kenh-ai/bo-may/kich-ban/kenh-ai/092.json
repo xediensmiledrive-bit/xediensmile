@@ -1,0 +1,103 @@
+{
+ "ten": "Next.js, Python hay WordPress: chọn cái nào khi làm với AI",
+ "so_de": 92,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm web với AI nên chọn công nghệ nào?",
+   "giong": "nu",
+   "loi_en": "Which stack for building with AI?",
+   "tieu_de": "Chọn công nghệ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Web giới thiệu, ít tính năng: WordPress hoặc trang tĩnh.",
+   "giong": "nam",
+   "loi_en": "Simple brochure site: WordPress or static.",
+   "tieu_de": "Web đơn giản",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Web có tính toán, đăng nhập: Next.js hoặc Python.",
+   "giong": "nam",
+   "loi_en": "Logic and logins: Next.js or Python.",
+   "tieu_de": "Web phức tạp",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "AI giỏi cái nào hơn?",
+   "giong": "nu",
+   "loi_en": "Which is AI better at?",
+   "tieu_de": "AI giỏi gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "AI quen các công nghệ phổ biến, nhiều tài liệu.",
+   "giong": "nam",
+   "loi_en": "AI knows popular, well-documented stacks.",
+   "tieu_de": "Phổ biến",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Quan trọng hơn là chọn cái mà người bảo trì sau này hiểu.",
+   "giong": "nam",
+   "loi_en": "More important: pick what future maintainers understand.",
+   "tieu_de": "Người bảo trì",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Đổi giữa chừng được không?",
+   "giong": "nu",
+   "loi_en": "Switch midway?",
+   "tieu_de": "Đổi giữa chừng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Được nhưng tốn. Chọn kỹ từ đầu vẫn hơn.",
+   "giong": "nam",
+   "loi_en": "Possible but costly. Choose carefully.",
+   "tieu_de": "Chọn kỹ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tư vấn công nghệ cho dự án, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need tech advice? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

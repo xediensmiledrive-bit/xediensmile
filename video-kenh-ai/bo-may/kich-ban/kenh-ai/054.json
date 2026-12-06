@@ -1,0 +1,109 @@
+{
+ "ten": "So sánh các công cụ làm ảnh AI tháng này",
+ "so_de": 54,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Công cụ làm ảnh nhiều quá, chọn sao?",
+   "giong": "nu",
+   "loi_en": "Too many image tools. How to pick?",
+   "tieu_de": "Chọn công cụ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Đừng xem bảng xếp hạng, thử chính việc của mình.",
+   "giong": "nam",
+   "loi_en": "Skip rankings; test your actual task.",
+   "tieu_de": "Thử việc thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Một đề bài, chạy qua ba công cụ, so cạnh nhau.",
+   "giong": "nam",
+   "loi_en": "One brief, three tools, side by side.",
+   "tieu_de": "3 công cụ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "3"
+  },
+  {
+   "loi": "So những gì?",
+   "giong": "nu",
+   "loi_en": "Compare what?",
+   "tieu_de": "So gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan": [
+    "Đúng ý",
+    "Chữ",
+    "Giá"
+   ]
+  },
+  {
+   "loi": "Đúng ý không, chữ có lỗi không, giá mỗi ảnh.",
+   "giong": "nam",
+   "loi_en": "On-brief, text errors, price per image.",
+   "tieu_de": "Ba tiêu chí",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Công cụ đổi rất nhanh, tháng sau kết quả có thể khác.",
+   "giong": "nam",
+   "loi_en": "Tools change fast; next month may differ.",
+   "tieu_de": "Đổi nhanh",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Có nên trả nhiều gói cùng lúc?",
+   "giong": "nu",
+   "loi_en": "Pay for several at once?",
+   "tieu_de": "Nhiều gói?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Không. Một gói chính, các cái khác dùng thử miễn phí.",
+   "giong": "nam",
+   "loi_en": "No. One main plan; trial the rest.",
+   "tieu_de": "Một gói chính",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cần chọn công cụ AI cho đội, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Choosing AI tools? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

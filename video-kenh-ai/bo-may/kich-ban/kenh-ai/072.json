@@ -1,0 +1,108 @@
+{
+ "ten": "Nhật ký đăng bài để biết lỗi ở đâu",
+ "so_de": 72,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Bài không lên, sao biết lỗi ở đâu?",
+   "giong": "nu",
+   "loi_en": "Post didn't go up. Where's the error?",
+   "tieu_de": "Tìm lỗi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Nhờ nhật ký: mỗi lần đăng ghi giờ, kênh, kết quả.",
+   "giong": "nam",
+   "loi_en": "The log: time, channel, result for every post.",
+   "tieu_de": "Nhật ký",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Giờ",
+    "Kênh",
+    "Kết quả"
+   ]
+  },
+  {
+   "loi": "Lỗi thì ghi luôn thông báo lỗi nền tảng trả về.",
+   "giong": "nam",
+   "loi_en": "On failure, store the platform's error message.",
+   "tieu_de": "Ghi lỗi",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Đọc nhật ký có khó không?",
+   "giong": "nu",
+   "loi_en": "Is the log hard to read?",
+   "tieu_de": "Khó đọc?",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Đưa nhật ký cho AI, nó tóm tắt lỗi nào lặp nhiều nhất.",
+   "giong": "nam",
+   "loi_en": "Give it to AI; it summarizes recurring errors.",
+   "tieu_de": "AI tóm tắt",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Lỗi lặp lại thì sửa gốc, đừng chỉ đăng lại.",
+   "giong": "nam",
+   "loi_en": "Fix root causes, don't just repost.",
+   "tieu_de": "Sửa gốc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Lưu nhật ký bao lâu?",
+   "giong": "nu",
+   "loi_en": "Keep logs how long?",
+   "tieu_de": "Lưu bao lâu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ít nhất vài tháng, đủ để so trước sau.",
+   "giong": "nam",
+   "loi_en": "At least months, to compare over time.",
+   "tieu_de": "Vài tháng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống có nhật ký rõ ràng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need well-logged systems? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

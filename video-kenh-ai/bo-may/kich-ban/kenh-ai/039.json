@@ -1,5 +1,5 @@
 {
- "ten": "Đọc 10 trang tài liệu thành audio bằng AI",
+ "ten": "Đọc 100 kịch bản một lúc bằng script",
  "so_de": 39,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,83 +8,84 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Tài liệu dài, đọc thành audio để nghe được không?",
+   "loi": "Một trăm kịch bản, đọc giọng từng cái có lâu không?",
    "giong": "nu",
-   "loi_en": "Can long documents become audio?",
-   "tieu_de": "Thành audio",
+   "loi_en": "Voicing 100 scripts one by one: slow?",
+   "tieu_de": "100 kịch bản",
    "hinh": [
-    "nha"
+    "bieu-do"
    ],
+   "so": "100",
    "chuong": "Khám Phá AI · Giọng đọc AI"
   },
   {
-   "loi": "Được. Chia theo đoạn, mỗi đoạn một tệp.",
+   "loi": "Không đọc từng cái. Một script đọc hết cả loạt.",
    "giong": "nam",
-   "loi_en": "Yes. Split by paragraph, one file each.",
-   "tieu_de": "Chia đoạn",
-   "hinh": [
-    "cau-thang"
-   ]
-  },
-  {
-   "loi": "Bảng và số nên viết lại thành câu trước khi đọc.",
-   "giong": "nam",
-   "loi_en": "Rewrite tables and numbers as sentences first.",
-   "tieu_de": "Bảng thành câu",
-   "hinh": [
-    "bieu-do"
-   ]
-  },
-  {
-   "loi": "Nghe có dễ hiểu không?",
-   "giong": "nu",
-   "loi_en": "Easy to follow?",
-   "tieu_de": "Dễ hiểu?",
-   "hinh": [
-    "bong-den"
-   ]
-  },
-  {
-   "loi": "Dễ hơn nếu AI tóm ý chính ở đầu mỗi phần.",
-   "giong": "nam",
-   "loi_en": "Easier if AI summarizes each section first.",
-   "tieu_de": "Tóm trước",
+   "loi_en": "Not one by one. One script voices the batch.",
+   "tieu_de": "Một script",
    "hinh": [
     "chip-ai"
    ]
   },
   {
-   "loi": "Nghe lúc chạy xe hay nấu ăn rất tiện.",
+   "loi": "Script đi qua từng kịch bản, mỗi câu ra một tệp.",
    "giong": "nam",
-   "loi_en": "Great while commuting or cooking.",
-   "tieu_de": "Tiện",
+   "loi_en": "It walks each script, one file per line.",
+   "tieu_de": "Mỗi câu một tệp",
    "hinh": [
-    "xe-dien"
+    "cau-thang"
    ]
   },
   {
-   "loi": "Tài liệu nội bộ có an toàn không?",
+   "loi": "Lỗi giữa chừng thì sao?",
    "giong": "nu",
-   "loi_en": "Is it safe for internal docs?",
-   "tieu_de": "An toàn?",
+   "loi_en": "What if it fails midway?",
+   "tieu_de": "Lỗi giữa chừng",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Chạy trên máy nhà thì tài liệu không rời khỏi máy.",
+   "loi": "Tệp nào có rồi thì bỏ qua, chạy lại chỉ làm phần thiếu.",
    "giong": "nam",
-   "loi_en": "Running locally, docs never leave the machine.",
-   "tieu_de": "Không rời máy",
+   "loi_en": "Existing files are skipped; reruns fill gaps.",
+   "tieu_de": "Bỏ qua tệp có",
    "hinh": [
-    "nha",
-    "khien"
+    "muc-tieu"
    ]
   },
   {
-   "loi": "Cần biến tài liệu công ty thành audio, tìm CoreSol.",
+   "loi": "Mỗi cảnh ghi giọng nam hay nữ, script tự đổi giọng.",
+   "giong": "nam",
+   "loi_en": "Each scene marks male or female; it switches.",
+   "tieu_de": "Tự đổi giọng",
+   "hinh": [
+    "nguoi",
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Chạy lúc nào?",
    "giong": "nu",
-   "loi_en": "Turn company docs into audio? Find CoreSol.",
+   "loi_en": "When does it run?",
+   "tieu_de": "Lúc nào",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ban đêm, máy rảnh, sáng ra có đủ giọng.",
+   "giong": "nam",
+   "loi_en": "Overnight, while idle. Voices ready by morning.",
+   "tieu_de": "Ban đêm",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Cần tự động hóa việc lặp lại ở công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Automate repetitive work? Find CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"

@@ -1,0 +1,103 @@
+{
+ "ten": "Hệ thống đăng bài của mình từ A đến Z",
+ "so_de": 80,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tóm lại, hệ thống đăng bài của anh gồm gì?",
+   "giong": "nu",
+   "loi_en": "So, what's your posting system?",
+   "tieu_de": "A đến Z",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Một: kho clip đã duyệt.",
+   "giong": "nam",
+   "loi_en": "One: an approved clip library.",
+   "tieu_de": "Kho clip",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Hai: bảng lịch đăng, mỗi kênh một cột.",
+   "giong": "nam",
+   "loi_en": "Two: a schedule sheet, one column per channel.",
+   "tieu_de": "Bảng lịch",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ba: AI viết tiêu đề, mô tả cho từng nền tảng.",
+   "giong": "nam",
+   "loi_en": "Three: AI writes titles and descriptions per platform.",
+   "tieu_de": "AI viết",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Bốn: máy đăng đúng giờ, ghi nhật ký.",
+   "giong": "nam",
+   "loi_en": "Four: machine posts on time and logs.",
+   "tieu_de": "Đăng + nhật ký",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Năm: mỗi sáng gom số liệu về một bảng.",
+   "giong": "nam",
+   "loi_en": "Five: daily stats in one sheet.",
+   "tieu_de": "Số liệu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Người làm gì trong đó?",
+   "giong": "nu",
+   "loi_en": "What do people do?",
+   "tieu_de": "Người làm gì",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Chọn đề, duyệt clip, và quyết định tăng giảm kênh.",
+   "giong": "nam",
+   "loi_en": "Choose topics, review clips, scale channels.",
+   "tieu_de": "Người quyết",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống như vậy cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want this for your company? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

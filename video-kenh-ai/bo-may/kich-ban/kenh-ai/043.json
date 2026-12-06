@@ -1,0 +1,103 @@
+{
+ "ten": "Ảnh AI cho web bán hàng, có nên dùng",
+ "so_de": 43,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web bán hàng có nên dùng ảnh AI?",
+   "giong": "nu",
+   "loi_en": "Should a store site use AI images?",
+   "tieu_de": "Ảnh AI cho web",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Ảnh trang trí, ảnh nền thì được.",
+   "giong": "nam",
+   "loi_en": "Decorative and background images: fine.",
+   "tieu_de": "Trang trí: được",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Ảnh sản phẩm thì nên là ảnh thật.",
+   "giong": "nam",
+   "loi_en": "Product photos should be real.",
+   "tieu_de": "Sản phẩm: ảnh thật",
+   "hinh": [
+    "cua-hang"
+   ]
+  },
+  {
+   "loi": "Vì sao?",
+   "giong": "nu",
+   "loi_en": "Why?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Khách nhận hàng khác ảnh là mất lòng tin, có khi đổi trả.",
+   "giong": "nam",
+   "loi_en": "Mismatch kills trust and triggers returns.",
+   "tieu_de": "Mất tin",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ảnh thật chỉnh đẹp bằng AI là cách cân bằng.",
+   "giong": "nam",
+   "loi_en": "Real photos enhanced by AI strike the balance.",
+   "tieu_de": "Ảnh thật + AI",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Có ảnh hưởng SEO không?",
+   "giong": "nu",
+   "loi_en": "Any SEO effect?",
+   "tieu_de": "SEO",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ảnh nào cũng cần tên tệp và mô tả đúng nội dung.",
+   "giong": "nam",
+   "loi_en": "Every image needs an accurate filename and alt text.",
+   "tieu_de": "Mô tả ảnh",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần làm ảnh cho web bán hàng, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need images for your store? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

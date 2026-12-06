@@ -1,0 +1,108 @@
+{
+ "ten": "Viết CLAUDE.md để AI hiểu dự án",
+ "so_de": 84,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "CLAUDE.md là tệp gì?",
+   "giong": "nu",
+   "loi_en": "What's a CLAUDE.md file?",
+   "tieu_de": "CLAUDE.md",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Là tệp ghi chú cho AI đọc mỗi lần mở dự án.",
+   "giong": "nam",
+   "loi_en": "A note file the AI reads every session.",
+   "tieu_de": "Ghi chú cho AI",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ghi dự án làm gì, chạy thế nào, luật nào không được phá.",
+   "giong": "nam",
+   "loi_en": "What it does, how to run it, which rules not to break.",
+   "tieu_de": "Nên ghi gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Làm gì",
+    "Chạy sao",
+    "Luật"
+   ]
+  },
+  {
+   "loi": "Viết dài có tốt không?",
+   "giong": "nu",
+   "loi_en": "Is longer better?",
+   "tieu_de": "Viết dài?",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Không. Mỗi chữ trong đó tốn hạn mức mỗi lần chat.",
+   "giong": "nam",
+   "loi_en": "No. Every word costs tokens each turn.",
+   "tieu_de": "Gọn",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Hệ thống Javis của mình tách phần cho người làm code ra tệp riêng.",
+   "giong": "nam",
+   "loi_en": "My Javis system moves developer notes to a separate file.",
+   "tieu_de": "Tách tệp",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Khi nào cập nhật?",
+   "giong": "nu",
+   "loi_en": "When to update it?",
+   "tieu_de": "Cập nhật",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Mỗi lần AI làm sai một điều đáng nhớ, thêm một dòng luật.",
+   "giong": "nam",
+   "loi_en": "Each time AI makes a memorable mistake, add a rule.",
+   "tieu_de": "Thêm luật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần chuẩn hóa dự án cho AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need projects set up for AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

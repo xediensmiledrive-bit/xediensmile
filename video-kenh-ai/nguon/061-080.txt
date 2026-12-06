@@ -1,0 +1,200 @@
+## 061 | Đăng một clip lên 5 nền tảng tự động
+B: Một clip, năm nền tảng, đăng tay mất bao lâu? | One clip, five platforms. How long by hand? | 5 nền tảng | dia-cau | | 5
+A: Mỗi nơi vài phút, nhân lên là cả buổi. | Minutes each, adding up to hours. | Cả buổi | dong-ho
+A: Đăng tự động: một hàng chờ, máy đẩy đi từng nơi. | Automated: one queue, pushed to each platform. | Hàng chờ | cau-thang
+B: Tiêu đề có giống nhau không? | Same title everywhere? | Tiêu đề | ghim
+A: Không. Mỗi nền tảng một kiểu tiêu đề và hashtag. | No. Each platform gets its own title and tags. | Mỗi nơi một kiểu | muc-tieu
+A: AI viết các bản đó từ cùng một nội dung gốc. | AI writes them from one source. | AI viết | chip-ai
+B: Có rủi ro gì? | Risks? | Rủi ro | khien
+A: Đăng dồn quá nhanh dễ bị nền tảng nghi ngờ. | Posting too fast can look suspicious. | Đừng dồn | khien
+B: Cần đăng đa kênh cho công ty, nhắn CoreSol. | Need multi-channel posting? Message CoreSol. | CoreSol | toa-nha
+## 062 | Tự viết công cụ lên lịch đăng bài
+B: Sao không dùng công cụ lên lịch có sẵn? | Why not use an existing scheduler? | Tự viết? | chip-ai
+A: Có sẵn thì tiện, nhưng trả phí theo kênh. | Ready-made is easy but charges per channel. | Phí theo kênh | tien
+A: Nhiều kênh thì tự viết với AI lại rẻ hơn. | With many channels, building with AI is cheaper. | Tự viết rẻ hơn | chip-ai
+B: Cần những phần nào? | What parts are needed? | Các phần | cau-thang | Hàng chờ;Giờ đăng;Nhật ký
+A: Hàng chờ, giờ đăng, và nhật ký thành công hay lỗi. | Queue, schedule, success and error log. | Ba phần | bieu-do
+A: Chạy trên một máy luôn bật hoặc một máy chủ nhỏ. | Run on an always-on PC or small server. | Luôn bật | may
+B: Lỗi thì ai biết? | Who notices errors? | Báo lỗi | khien
+A: Máy gửi tin báo về điện thoại khi đăng hỏng. | It pings your phone when a post fails. | Báo điện thoại | dien-thoai
+B: Cần công cụ nội bộ riêng, tìm CoreSol. | Need a custom internal tool? Find CoreSol. | CoreSol | toa-nha
+## 063 | YouTube API: đăng video bằng code
+B: Đăng YouTube bằng code có khó không? | Is uploading to YouTube by code hard? | YouTube API | dia-cau
+A: Không khó, nhưng phải tạo dự án và cấp quyền một lần. | Not hard, but needs a project and one-time auth. | Cấp quyền | khien
+A: Code gửi tệp video, tiêu đề, mô tả, thẻ và giờ công khai. | Code sends file, title, description, tags, publish time. | Gửi gì | chip-ai | Video;Tiêu đề;Giờ
+B: Có giới hạn không? | Any limits? | Giới hạn | khien
+A: Có hạn mức mỗi ngày, nên phải tính trước số clip. | Daily quotas, so plan clip counts. | Hạn mức | bieu-do
+A: Đặt chế độ riêng tư trước, duyệt rồi mới công khai. | Upload private first; publish after review. | Riêng tư trước | khien
+B: Khóa truy cập để đâu? | Where to keep the credentials? | Khóa | khien
+A: Trong tệp bí mật trên máy, không bao giờ đưa lên mạng. | In a secret file locally, never online. | Không đưa lên mạng | khien
+B: Cần tự động hóa đăng video, nhắn CoreSol. | Automate video uploads? Message CoreSol. | CoreSol | toa-nha
+## 064 | Đăng TikTok tự động, giới hạn ở đâu
+B: TikTok có đăng tự động được không? | Can TikTok be auto-posted? | TikTok | dien-thoai
+A: Có cổng cho nhà phát triển, nhưng phải được duyệt. | There's a developer API, but it needs approval. | Phải duyệt | khien
+A: Chưa được duyệt thì bài đăng có thể bị giới hạn. | Unapproved apps may get restricted posts. | Bị giới hạn | khien
+B: Dùng công cụ giả bấm tay thì sao? | What about bots that mimic taps? | Giả bấm tay | tay
+A: Rủi ro bị khóa tài khoản, mình không khuyên. | Risk of account bans. Not recommended. | Rủi ro khóa | khien
+A: Cách an toàn: máy chuẩn bị sẵn, người bấm đăng. | Safe way: machine prepares, a person taps post. | Người bấm | nguoi
+B: Chuẩn bị sẵn những gì? | Prepare what? | Chuẩn bị | cau-thang
+A: Clip, chú thích, hashtag, giờ đăng gợi ý. | Clip, caption, hashtags, suggested time. | Đủ bộ | muc-tieu
+B: Cần quy trình TikTok cho shop, tìm CoreSol. | Need a TikTok workflow? Find CoreSol. | CoreSol | toa-nha
+## 065 | Facebook Graph API cho người mới
+B: Graph API là gì? | What's the Graph API? | Graph API | dia-cau
+A: Là cửa để phần mềm đọc và đăng lên trang Facebook. | A door for software to read and post to Pages. | Cửa vào | cua
+A: Đăng bài, đọc bình luận, xem số liệu trang. | Post, read comments, see Page stats. | Làm được gì | bieu-do | Đăng;Bình luận;Số liệu
+B: Người mới bắt đầu từ đâu? | Where should beginners start? | Bắt đầu | cau-thang
+A: Tạo ứng dụng nhà phát triển, lấy mã truy cập trang. | Create a developer app, get a Page token. | Mã truy cập | khien
+A: Rồi nhờ AI viết đoạn code đăng một bài thử. | Then ask AI for code to post a test. | Bài thử | chip-ai
+B: Mã đó có hết hạn không? | Does the token expire? | Hết hạn? | dong-ho
+A: Có loại hết hạn nhanh, phải đổi sang loại dài hạn. | Some expire fast; exchange for long-lived. | Đổi dài hạn | dong-ho
+B: Cần nối Facebook với hệ thống công ty, nhắn CoreSol. | Connect Facebook to your systems? Message CoreSol. | CoreSol | toa-nha
+## 066 | Threads và Instagram đăng tự động
+B: Threads và Instagram đăng tự động được không? | Can Threads and Instagram be automated? | Threads, Instagram | dien-thoai
+A: Được với tài khoản doanh nghiệp, qua cổng của Meta. | Yes, for business accounts via Meta's API. | Tài khoản doanh nghiệp | toa-nha
+A: Ảnh, clip phải để trên đường dẫn công khai cho máy lấy. | Media must sit at a public URL for upload. | Đường dẫn công khai | dia-cau
+B: Có điểm gì hay vấp? | Common pitfalls? | Hay vấp | khien
+A: Sai tỉ lệ khung là bị từ chối. | Wrong aspect ratio gets rejected. | Sai tỉ lệ | khien
+A: Chú thích quá dài cũng bị cắt. | Overlong captions get cut. | Quá dài | ghim
+B: Nên đăng giống Facebook không? | Same as Facebook? | Giống Facebook? | sao
+A: Không, Threads hợp câu ngắn, Instagram cần hình đẹp. | No: Threads likes short text; Instagram wants visuals. | Mỗi nơi một kiểu | muc-tieu
+B: Cần đăng tự động cho thương hiệu, tìm CoreSol. | Need brand auto-posting? Find CoreSol. | CoreSol | toa-nha
+## 067 | Giờ đăng tốt nhất: để dữ liệu nói
+B: Giờ nào đăng là tốt nhất? | Best time to post? | Giờ đăng | dong-ho
+A: Không có giờ chung cho mọi kênh. | There's no universal time. | Không có giờ chung | khien
+A: Xem trang số liệu: người theo dõi online lúc nào. | Check analytics: when followers are online. | Xem số liệu | bieu-do
+B: Kênh mới chưa có số thì sao? | New channels without data? | Kênh mới | ten-lua
+A: Thử vài khung giờ, mỗi khung đăng vài clip. | Test a few slots, a few clips each. | Thử khung giờ | cau-thang
+A: Sau vài tuần, so lượt xem giờ đầu của từng khung. | After weeks, compare first-hour views per slot. | So giờ đầu | bieu-do
+B: Rồi cố định luôn? | Then lock it in? | Cố định? | khien
+A: Cố định một thời gian, nhưng vẫn xem lại mỗi tháng. | For a while, but review monthly. | Xem lại | dong-ho
+B: Cần đo hiệu quả nội dung, nhắn CoreSol. | Measure content performance? Message CoreSol. | CoreSol | toa-nha
+## 068 | Viết tiêu đề, mô tả, hashtag bằng AI cho từng nền tảng
+B: AI viết tiêu đề cho từng nền tảng thế nào? | How does AI write per-platform titles? | Tiêu đề | ghim
+A: Đưa nội dung clip và luật của từng nền tảng. | Give it the clip and each platform's rules. | Nội dung + luật | bong-den
+A: YouTube cần tiêu đề có từ khóa, TikTok cần câu tò mò. | YouTube wants keywords; TikTok wants curiosity. | Mỗi nơi một kiểu | muc-tieu
+B: Hashtag bao nhiêu là đủ? | How many hashtags? | Hashtag | ghim
+A: Vài cái đúng chủ đề, đừng nhồi. | A few relevant ones. Don't stuff. | Đừng nhồi | khien
+A: Mô tả có đường dẫn và câu kêu gọi rõ ràng. | Descriptions need links and a clear call to action. | Kêu gọi | ten-lua
+B: Có để AI tự đăng luôn không? | Let AI post directly? | Tự đăng? | chip-ai
+A: Mình cho người duyệt trước, nhất là khi có giá hay số. | A person reviews first, especially prices or numbers. | Người duyệt | nguoi
+B: Cần nội dung cho nhiều nền tảng, tìm CoreSol. | Need multi-platform copy? Find CoreSol. | CoreSol | toa-nha
+## 069 | Hàng chờ đăng bài: hủy, khôi phục, đổi giờ
+B: Lên lịch rồi muốn hủy một bài thì sao? | Scheduled, then want to cancel? | Hủy bài | cua
+A: Hàng chờ tốt phải cho hủy, khôi phục và đổi giờ. | A good queue allows cancel, restore, reschedule. | Ba thao tác | cau-thang | Hủy;Khôi phục;Đổi giờ
+A: Hủy không xóa hẳn, chỉ đánh dấu, để còn lấy lại. | Cancel marks, not deletes, so it can come back. | Đừng xóa hẳn | khien
+B: Đổi giờ nhiều bài một lúc được không? | Reschedule many at once? | Đổi nhiều | dong-ho
+A: Được, chọn nhóm rồi dời cả nhóm. | Yes, select a group and shift it. | Dời cả nhóm | muc-tieu
+A: Mỗi thao tác ghi vào nhật ký, ai làm, lúc nào. | Every action logged: who and when. | Nhật ký | bieu-do
+B: Sao cần nhật ký? | Why log? | Vì sao | bong-den
+A: Để khi đăng nhầm còn biết lỗi ở đâu. | To trace mistakes when something posts wrong. | Tìm lỗi | khien
+B: Cần hệ thống quản lý đăng bài, nhắn CoreSol. | Need a posting system? Message CoreSol. | CoreSol | toa-nha
+## 070 | Gắn link sản phẩm tự động vào bình luận
+B: Gắn link sản phẩm vào bình luận tự động được không? | Auto-add product links in comments? | Link bình luận | ghim
+A: Được, đăng xong máy viết bình luận đầu tiên kèm link. | Yes, after posting, the machine adds a first comment with the link. | Bình luận đầu | dien-thoai
+A: Link phải đúng sản phẩm clip nói tới. | The link must match the clip's product. | Đúng sản phẩm | muc-tieu
+B: Sao không để link trong mô tả? | Why not in the description? | Trong mô tả | ghim
+A: Để cả hai chỗ. Nhiều người chỉ đọc bình luận. | Both. Many only read comments. | Cả hai | tim
+A: Dùng link có gắn mã nguồn để biết khách đến từ đâu. | Use tracked links to know where visitors come from. | Link có mã | bieu-do
+B: Có bị coi là spam không? | Could it look spammy? | Spam? | khien
+A: Một bình luận mỗi clip, không lặp lại khắp nơi. | One per clip, not everywhere. | Một bình luận | khien
+B: Cần kéo khách từ video về web, tìm CoreSol. | Turn video viewers into site visitors? Find CoreSol. | CoreSol | toa-nha
+## 071 | Một máy nhà chạy đăng bài 24/7
+B: Máy nhà chạy cả ngày lẫn đêm có ổn không? | Can a home PC run 24/7? | 24/7 | may | | 24/7
+A: Ổn, nhưng phải tính mất điện và rớt mạng. | Yes, but plan for power and network outages. | Mất điện | pin,khien
+A: Hôm nay máy nhà mình mất kết nối mấy tiếng, mọi việc dừng. | Today my PC was offline for hours; everything stopped. | Chuyện thật | dong-ho
+B: Khắc phục thế nào? | How to handle it? | Khắc phục | bong-den
+A: Có máy canh, máy lên lại thì tự nối và chạy tiếp. | A watchdog reconnects and resumes when it's back. | Tự nối lại | khien
+A: Việc quan trọng thì để thêm một máy chủ thuê bên ngoài. | Critical jobs also run on a rented server. | Máy chủ thuê | dia-cau
+B: Điện bao nhiêu? | Electricity cost? | Tiền điện | tien
+A: Tùy máy, nên đo bằng ổ cắm có đồng hồ rồi mới tính. | Depends; measure with a power meter first. | Đo trước | bieu-do
+B: Cần hạ tầng AI ổn định cho công ty, nhắn CoreSol. | Need stable AI infrastructure? Message CoreSol. | CoreSol | toa-nha
+## 072 | Nhật ký đăng bài để biết lỗi ở đâu
+B: Bài không lên, sao biết lỗi ở đâu? | Post didn't go up. Where's the error? | Tìm lỗi | khien
+A: Nhờ nhật ký: mỗi lần đăng ghi giờ, kênh, kết quả. | The log: time, channel, result for every post. | Nhật ký | bieu-do | Giờ;Kênh;Kết quả
+A: Lỗi thì ghi luôn thông báo lỗi nền tảng trả về. | On failure, store the platform's error message. | Ghi lỗi | ghim
+B: Đọc nhật ký có khó không? | Is the log hard to read? | Khó đọc? | bong-den
+A: Đưa nhật ký cho AI, nó tóm tắt lỗi nào lặp nhiều nhất. | Give it to AI; it summarizes recurring errors. | AI tóm tắt | chip-ai
+A: Lỗi lặp lại thì sửa gốc, đừng chỉ đăng lại. | Fix root causes, don't just repost. | Sửa gốc | muc-tieu
+B: Lưu nhật ký bao lâu? | Keep logs how long? | Lưu bao lâu | dong-ho
+A: Ít nhất vài tháng, đủ để so trước sau. | At least months, to compare over time. | Vài tháng | dong-ho
+B: Cần hệ thống có nhật ký rõ ràng, tìm CoreSol. | Need well-logged systems? Find CoreSol. | CoreSol | toa-nha
+## 073 | Tránh bị khóa tài khoản khi đăng tự động
+B: Đăng tự động có bị khóa tài khoản không? | Does auto-posting get accounts banned? | Bị khóa? | khien
+A: Có, nếu làm giống máy quá: dồn dập, lặp lại. | Yes, if it looks robotic: bursts and repeats. | Giống máy quá | chip-ai
+A: Dùng cổng chính thức của nền tảng, đừng dùng công cụ lách. | Use official APIs, not workarounds. | Cổng chính thức | cua
+B: Bao nhiêu bài một ngày là an toàn? | How many posts a day is safe? | Bao nhiêu bài | bieu-do
+A: Mỗi nền tảng mỗi khác, đọc hướng dẫn và bắt đầu ít. | Varies; read the rules and start small. | Bắt đầu ít | cau-thang
+A: Rải đều trong ngày, đừng đăng một lần cả chục bài. | Spread out; don't dump ten at once. | Rải đều | dong-ho
+B: Còn nội dung? | And content? | Nội dung | sao
+A: Mỗi bài khác nhau thật, không chỉ đổi vài chữ. | Truly different posts, not a few word swaps. | Khác thật | muc-tieu
+B: Cần đăng tự động an toàn, nhắn CoreSol. | Need safe automated posting? Message CoreSol. | CoreSol | toa-nha
+## 074 | Đo lượt xem các kênh về một bảng
+B: Năm kênh, mở năm trang số liệu thì mệt lắm. | Five channels, five dashboards. Exhausting. | Năm trang | bieu-do
+A: Máy kéo số liệu mỗi sáng về một bảng chung. | The machine pulls stats each morning into one sheet. | Một bảng | muc-tieu
+A: Mỗi dòng: kênh, clip, lượt xem, thời gian xem. | Each row: channel, clip, views, watch time. | Mỗi dòng | bieu-do | Kênh;Lượt xem;Thời gian
+B: Nhìn bảng thì biết được gì? | What does it tell you? | Biết gì | bong-den
+A: Chủ đề nào kéo người xem, chủ đề nào nên bỏ. | Which topics pull viewers, which to drop. | Giữ hay bỏ | muc-tieu
+A: Quan trọng nhất là clip nào mang khách về thật. | Most important: which clips bring real customers. | Khách thật | nguoi
+B: Đo khách thật bằng gì? | How to measure real customers? | Đo khách | khien
+A: Bằng link có mã và câu hỏi khách biết từ đâu. | Tracked links and asking how they found you. | Link có mã | ghim
+B: Cần bảng số liệu tổng cho công ty, tìm CoreSol. | Need one dashboard for everything? Find CoreSol. | CoreSol | toa-nha
+## 075 | Tự động trả lời bình luận bằng AI
+B: Để AI trả lời bình luận có ổn không? | Is AI replying to comments OK? | Trả lời bình luận | dien-thoai
+A: Ổn với câu hỏi lặp lại: giá ở đâu, mua ở đâu. | Fine for repeats: where's the price, where to buy. | Câu lặp | dong-ho
+A: AI chỉ trả lời từ thông tin đã duyệt sẵn. | AI answers only from approved info. | Thông tin duyệt | khien
+B: Gặp chê bai thì sao? | Negative comments? | Bị chê | khien
+A: Chuyển cho người. Đừng để máy cãi nhau với khách. | Hand to a human. Never let the bot argue. | Chuyển người | nguoi
+A: Hỏi giá thì đưa link trang giá, không tự đọc giá. | Price questions get a link, not a quoted price. | Đưa link giá | ghim
+B: Vì sao không đọc giá? | Why no prices? | Vì sao | bong-den
+A: Giá đổi mà máy không biết là trả lời sai. | Prices change; the bot may be outdated. | Giá đổi | tien
+B: Cần chatbot chăm khách, nhắn CoreSol. | Need a customer-care bot? Message CoreSol. | CoreSol | toa-nha
+## 076 | Chuyển kênh này sang chủ đề khác mà không mất người theo dõi
+B: Kênh cũ muốn đổi chủ đề, có mất người theo dõi không? | Changing a channel's topic: lose followers? | Đổi chủ đề | cau-thang
+A: Mất một phần là chắc, nhưng giảm được. | Some loss is certain, but you can limit it. | Giảm mất | khien
+A: Đổi dần: chủ đề mới đan xen chủ đề cũ một thời gian. | Gradually: mix new topics with old for a while. | Đổi dần | dong-ho
+B: Có nên nói thẳng với người xem? | Tell viewers directly? | Nói thẳng | tim
+A: Nên, một clip kể vì sao đổi và kênh sẽ có gì. | Yes, a clip on why and what's coming. | Kể lý do | bong-den
+A: Giữ giọng đọc và phong cách cũ để người xem còn nhận ra. | Keep the voice and style so viewers recognize you. | Giữ giọng | nguoi
+B: Đổi tên kênh luôn không? | Rename the channel too? | Đổi tên | ghim
+A: Đổi sau, khi chủ đề mới đã chạy ổn. | Later, once the new topic is steady. | Đổi sau | dong-ho
+B: Cần tư vấn chiến lược kênh, hỏi CoreSol. | Need channel strategy advice? Ask CoreSol. | CoreSol | toa-nha
+## 077 | Lịch đăng 3 clip mỗi ngày cho 5 kênh
+B: Ba clip mỗi ngày cho năm kênh là bao nhiêu clip? | Three daily across five channels: how many? | 3 x 5 | bieu-do
+A: Mười lăm clip một ngày, hơn bốn trăm một tháng. | Fifteen a day, over four hundred a month. | 15/ngày | dong-ho | | 15
+A: Không thể làm tay. Phải có kho clip làm sẵn. | Impossible by hand. You need a stockpile. | Kho sẵn | nha
+B: Kho cần bao nhiêu? | How big a stockpile? | Kho bao nhiêu | bieu-do
+A: Ít nhất đủ cho vài tuần, để lỡ máy hỏng vẫn có clip. | A few weeks' worth, in case machines fail. | Vài tuần | khien
+A: Lịch đăng xếp trong bảng, máy cứ đến giờ là đăng. | Schedule in a sheet; the machine posts on time. | Theo bảng | dong-ho
+B: Kênh nào cũng ba clip sao? | Three per channel always? | Cũng ba? | sao
+A: Không, kênh nào khách nhiều thì tăng, kênh yếu thì giảm. | No; scale up strong channels, down weak ones. | Theo hiệu quả | muc-tieu
+B: Cần kế hoạch nội dung cho nhiều kênh, nhắn CoreSol. | Need a multi-channel plan? Message CoreSol. | CoreSol | toa-nha
+## 078 | Ghim bình luận và gắn link tự động
+B: Ghim bình luận có tác dụng gì? | What does pinning a comment do? | Ghim bình luận | ghim
+A: Là thứ người xem thấy đầu tiên dưới clip. | It's the first thing viewers see below. | Thấy đầu tiên | muc-tieu
+A: Mình ghim một câu ngắn và một link đúng chủ đề. | I pin a short line and a relevant link. | Câu + link | ghim
+B: Làm tự động được không? | Can it be automated? | Tự động? | chip-ai
+A: Một số nền tảng cho ghim qua code, số khác phải bấm tay. | Some allow pinning via API; others need taps. | Tùy nền tảng | dien-thoai
+A: Bấm tay thì máy soạn sẵn nội dung, người chỉ dán. | If manual, the machine drafts and you paste. | Soạn sẵn | tay
+B: Link nên dẫn về đâu? | Where should the link go? | Link về đâu | dia-cau
+A: Về đúng trang khách cần: sản phẩm, đăng ký, liên hệ. | Exactly where needed: product, signup, contact. | Đúng trang | muc-tieu
+B: Cần biến người xem thành khách, tìm CoreSol. | Turn viewers into buyers? Find CoreSol. | CoreSol | toa-nha
+## 079 | Đăng lại clip cũ hiệu quả cao
+B: Đăng lại clip cũ có ích không? | Is reposting old clips worth it? | Đăng lại | cau-thang
+A: Có, nếu chọn clip đã từng kéo khách tốt. | Yes, if they once brought customers. | Chọn clip tốt | muc-tieu
+A: Đổi câu mở đầu và ảnh bìa, đừng đăng y hệt. | Change the opener and thumbnail, not identical. | Đổi mở đầu | sao
+B: Bao lâu thì đăng lại? | How long before reposting? | Bao lâu | dong-ho
+A: Vài tháng, khi người theo dõi mới đã nhiều hơn. | Months later, when new followers have grown. | Vài tháng | dong-ho
+A: Cập nhật thông tin cũ: giá, chính sách, công cụ. | Update stale info: prices, policies, tools. | Cập nhật | khien
+B: Có bị coi là trùng không? | Flagged as duplicate? | Trùng? | khien
+A: Đổi đủ khác và có giá trị mới thì không. | Not if it's changed enough with new value. | Giá trị mới | bong-den
+B: Cần tận dụng kho nội dung cũ, nhắn CoreSol. | Reuse your content library? Message CoreSol. | CoreSol | toa-nha
+## 080 | Hệ thống đăng bài của mình từ A đến Z
+B: Tóm lại, hệ thống đăng bài của anh gồm gì? | So, what's your posting system? | A đến Z | cau-thang
+A: Một: kho clip đã duyệt. | One: an approved clip library. | Kho clip | nha
+A: Hai: bảng lịch đăng, mỗi kênh một cột. | Two: a schedule sheet, one column per channel. | Bảng lịch | bieu-do
+A: Ba: AI viết tiêu đề, mô tả cho từng nền tảng. | Three: AI writes titles and descriptions per platform. | AI viết | chip-ai
+A: Bốn: máy đăng đúng giờ, ghi nhật ký. | Four: machine posts on time and logs. | Đăng + nhật ký | dong-ho
+A: Năm: mỗi sáng gom số liệu về một bảng. | Five: daily stats in one sheet. | Số liệu | bieu-do
+B: Người làm gì trong đó? | What do people do? | Người làm gì | nguoi
+A: Chọn đề, duyệt clip, và quyết định tăng giảm kênh. | Choose topics, review clips, scale channels. | Người quyết | bong-den
+B: Cần hệ thống như vậy cho công ty, tìm CoreSol. | Want this for your company? Find CoreSol. | CoreSol | toa-nha

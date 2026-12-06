@@ -1,0 +1,103 @@
+{
+ "ten": "Nano Banana: làm ảnh sản phẩm trong 1 phút",
+ "so_de": 41,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nano Banana là gì mà ai cũng nhắc?",
+   "giong": "nu",
+   "loi_en": "What's Nano Banana everyone mentions?",
+   "tieu_de": "Nano Banana",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Là tên gọi mô hình làm và sửa ảnh của Google Gemini.",
+   "giong": "nam",
+   "loi_en": "A nickname for Google Gemini's image model.",
+   "tieu_de": "Gemini",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Đưa ảnh sản phẩm thật, bảo nó đổi nền, đổi ánh sáng.",
+   "giong": "nam",
+   "loi_en": "Give a real product photo; ask for new background, lighting.",
+   "tieu_de": "Đổi nền",
+   "hinh": [
+    "cua-hang"
+   ]
+  },
+  {
+   "loi": "Có giữ đúng sản phẩm không?",
+   "giong": "nu",
+   "loi_en": "Does it keep the product accurate?",
+   "tieu_de": "Đúng sản phẩm?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Thường giữ được dáng, nhưng chi tiết nhỏ có khi bị đổi.",
+   "giong": "nam",
+   "loi_en": "Shape usually holds, small details may change.",
+   "tieu_de": "Soát chi tiết",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Logo, chữ trên sản phẩm phải soát kỹ trước khi đăng.",
+   "giong": "nam",
+   "loi_en": "Check logos and text before posting.",
+   "tieu_de": "Soát chữ",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Dùng cho bán hàng được không?",
+   "giong": "nu",
+   "loi_en": "OK for selling?",
+   "tieu_de": "Bán hàng?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Được làm ảnh minh họa, nhưng đừng để khác hàng thật.",
+   "giong": "nam",
+   "loi_en": "As illustration, never different from the real item.",
+   "tieu_de": "Đừng khác hàng thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần ảnh sản phẩm hàng loạt cho shop, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need bulk product photos? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

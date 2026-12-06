@@ -1,0 +1,103 @@
+{
+ "ten": "Viết tiêu đề, mô tả, hashtag bằng AI cho từng nền tảng",
+ "so_de": 68,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI viết tiêu đề cho từng nền tảng thế nào?",
+   "giong": "nu",
+   "loi_en": "How does AI write per-platform titles?",
+   "tieu_de": "Tiêu đề",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · Tự động đăng đa kênh"
+  },
+  {
+   "loi": "Đưa nội dung clip và luật của từng nền tảng.",
+   "giong": "nam",
+   "loi_en": "Give it the clip and each platform's rules.",
+   "tieu_de": "Nội dung + luật",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "YouTube cần tiêu đề có từ khóa, TikTok cần câu tò mò.",
+   "giong": "nam",
+   "loi_en": "YouTube wants keywords; TikTok wants curiosity.",
+   "tieu_de": "Mỗi nơi một kiểu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hashtag bao nhiêu là đủ?",
+   "giong": "nu",
+   "loi_en": "How many hashtags?",
+   "tieu_de": "Hashtag",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Vài cái đúng chủ đề, đừng nhồi.",
+   "giong": "nam",
+   "loi_en": "A few relevant ones. Don't stuff.",
+   "tieu_de": "Đừng nhồi",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mô tả có đường dẫn và câu kêu gọi rõ ràng.",
+   "giong": "nam",
+   "loi_en": "Descriptions need links and a clear call to action.",
+   "tieu_de": "Kêu gọi",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Có để AI tự đăng luôn không?",
+   "giong": "nu",
+   "loi_en": "Let AI post directly?",
+   "tieu_de": "Tự đăng?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mình cho người duyệt trước, nhất là khi có giá hay số.",
+   "giong": "nam",
+   "loi_en": "A person reviews first, especially prices or numbers.",
+   "tieu_de": "Người duyệt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần nội dung cho nhiều nền tảng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need multi-platform copy? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

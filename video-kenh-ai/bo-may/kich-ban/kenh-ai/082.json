@@ -1,0 +1,108 @@
+{
+ "ten": "Làm web bán hàng bằng AI trong một buổi tối",
+ "so_de": 82,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một buổi tối làm xong web bán hàng, thật không?",
+   "giong": "nu",
+   "loi_en": "A store website in one evening? Really?",
+   "tieu_de": "Một buổi tối",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Bản chạy được thì có, bản hoàn hảo thì chưa.",
+   "giong": "nam",
+   "loi_en": "A working version, yes. Perfect, no.",
+   "tieu_de": "Chạy được",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bắt đầu bằng danh sách trang: chủ, sản phẩm, liên hệ.",
+   "giong": "nam",
+   "loi_en": "Start with pages: home, products, contact.",
+   "tieu_de": "Danh sách trang",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Trang chủ",
+    "Sản phẩm",
+    "Liên hệ"
+   ]
+  },
+  {
+   "loi": "AI làm hết sao?",
+   "giong": "nu",
+   "loi_en": "AI does it all?",
+   "tieu_de": "AI làm hết?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "AI viết code, mình đưa nội dung thật: ảnh, giá, số điện thoại.",
+   "giong": "nam",
+   "loi_en": "AI codes; I supply real content: photos, prices, phone.",
+   "tieu_de": "Nội dung thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Thiếu số điện thoại, Zalo, địa chỉ là web mất khách.",
+   "giong": "nam",
+   "loi_en": "Missing phone, Zalo, address loses customers.",
+   "tieu_de": "Đừng thiếu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Xong rồi làm gì tiếp?",
+   "giong": "nu",
+   "loi_en": "Then what?",
+   "tieu_de": "Tiếp theo",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Mở trên điện thoại, nhờ người khác bấm thử.",
+   "giong": "nam",
+   "loi_en": "Open it on a phone; have someone test it.",
+   "tieu_de": "Thử thật",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Cần web bán hàng cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a business website? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

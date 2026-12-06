@@ -1,0 +1,108 @@
+{
+ "ten": "Ảnh trước sau: chỉnh màu bằng AI",
+ "so_de": 56,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ảnh chụp tối, AI chỉnh màu được tới đâu?",
+   "giong": "nu",
+   "loi_en": "Dark photo. How far can AI fix color?",
+   "tieu_de": "Chỉnh màu",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Tăng sáng, cân màu, giảm nhiễu khá tốt.",
+   "giong": "nam",
+   "loi_en": "Brightening, balancing, denoising: quite good.",
+   "tieu_de": "Làm tốt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Sáng",
+    "Màu",
+    "Nhiễu"
+   ]
+  },
+  {
+   "loi": "Nhưng màu sản phẩm phải đúng màu thật.",
+   "giong": "nam",
+   "loi_en": "But product color must stay true.",
+   "tieu_de": "Đúng màu thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có mẹo gì giữ màu đúng không?",
+   "giong": "nu",
+   "loi_en": "Tips to keep true color?",
+   "tieu_de": "Giữ màu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Chụp kèm một tờ giấy trắng làm mốc.",
+   "giong": "nam",
+   "loi_en": "Shoot with a white card as reference.",
+   "tieu_de": "Giấy trắng",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Chỉnh xong để ảnh trước và sau cạnh nhau mà so.",
+   "giong": "nam",
+   "loi_en": "Compare before and after side by side.",
+   "tieu_de": "Trước sau",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Chỉnh hàng loạt được không?",
+   "giong": "nu",
+   "loi_en": "Batch editing?",
+   "tieu_de": "Hàng loạt",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Được, cùng điều kiện chụp thì dùng cùng một cài đặt.",
+   "giong": "nam",
+   "loi_en": "Yes, same shooting conditions, same settings.",
+   "tieu_de": "Cùng cài đặt",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần ảnh sản phẩm chuẩn màu, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need color-accurate photos? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

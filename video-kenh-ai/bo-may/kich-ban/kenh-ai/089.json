@@ -1,0 +1,109 @@
+{
+ "ten": "Git cho người mới, AI làm giùm",
+ "so_de": 89,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Git là gì, người không code có cần không?",
+   "giong": "nu",
+   "loi_en": "What's git? Do non-coders need it?",
+   "tieu_de": "Git",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Git lưu từng phiên bản tệp, sửa sai thì quay lại được.",
+   "giong": "nam",
+   "loi_en": "Git saves versions; mistakes can be undone.",
+   "tieu_de": "Lưu phiên bản",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Làm với AI thì càng cần, vì AI sửa nhiều và nhanh.",
+   "giong": "nam",
+   "loi_en": "Even more with AI, which edits fast and often.",
+   "tieu_de": "Càng cần",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Học có lâu không?",
+   "giong": "nu",
+   "loi_en": "Hard to learn?",
+   "tieu_de": "Học lâu?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Không cần học hết. AI chạy lệnh giùm.",
+   "giong": "nam",
+   "loi_en": "No need. AI runs the commands.",
+   "tieu_de": "AI làm giùm",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mình chỉ cần hiểu ba chữ: lưu, nhánh, gộp.",
+   "giong": "nam",
+   "loi_en": "Just know three words: commit, branch, merge.",
+   "tieu_de": "Ba chữ",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan": [
+    "Lưu",
+    "Nhánh",
+    "Gộp"
+   ]
+  },
+  {
+   "loi": "Lưu ở đâu cho an toàn?",
+   "giong": "nu",
+   "loi_en": "Where to store safely?",
+   "tieu_de": "Lưu ở đâu",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Đẩy lên GitHub riêng tư, máy hỏng vẫn còn.",
+   "giong": "nam",
+   "loi_en": "Push to private GitHub; survives PC failure.",
+   "tieu_de": "GitHub",
+   "hinh": [
+    "dia-cau",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần quy trình làm việc an toàn với AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe AI workflows? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

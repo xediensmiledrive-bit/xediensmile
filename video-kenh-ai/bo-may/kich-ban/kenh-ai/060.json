@@ -1,0 +1,103 @@
+{
+ "ten": "Bản quyền ảnh AI ở Việt Nam",
+ "so_de": 60,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ảnh AI tạo ra có bản quyền không?",
+   "giong": "nu",
+   "loi_en": "Are AI images copyrighted?",
+   "tieu_de": "Bản quyền",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Ảnh AI"
+  },
+  {
+   "loi": "Đây là vùng luật còn đang bàn, ở Việt Nam cũng vậy.",
+   "giong": "nam",
+   "loi_en": "It's still a gray area, in Vietnam too.",
+   "tieu_de": "Vùng xám",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Mình không phải luật sư, nên nói cách mình giảm rủi ro.",
+   "giong": "nam",
+   "loi_en": "I'm not a lawyer; here's how I reduce risk.",
+   "tieu_de": "Giảm rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cách đó là gì?",
+   "giong": "nu",
+   "loi_en": "Which is?",
+   "tieu_de": "Cách làm",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đọc điều khoản công cụ xem ai được dùng thương mại.",
+   "giong": "nam",
+   "loi_en": "Read the tool's terms on commercial use.",
+   "tieu_de": "Đọc điều khoản",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Không bắt AI bắt chước nhân vật, thương hiệu của người khác.",
+   "giong": "nam",
+   "loi_en": "Don't make AI copy others' characters or brands.",
+   "tieu_de": "Không bắt chước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ảnh quan trọng thì sao?",
+   "giong": "nu",
+   "loi_en": "High-stakes images?",
+   "tieu_de": "Ảnh quan trọng",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Logo, nhãn hiệu thì hỏi luật sư trước khi đăng ký.",
+   "giong": "nam",
+   "loi_en": "Logos and trademarks: ask a lawyer first.",
+   "tieu_de": "Hỏi luật sư",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần soát rủi ro AI trong công ty, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI risk check? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

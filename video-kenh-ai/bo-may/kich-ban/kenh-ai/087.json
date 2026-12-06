@@ -1,0 +1,103 @@
+{
+ "ten": "Bật HTTPS cho web bằng AI",
+ "so_de": 87,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web không có ổ khóa, khách có sợ không?",
+   "giong": "nu",
+   "loi_en": "No padlock on the site. Do customers worry?",
+   "tieu_de": "Không ổ khóa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Có, trình duyệt còn báo không an toàn.",
+   "giong": "nam",
+   "loi_en": "Yes, browsers even warn \"not secure\".",
+   "tieu_de": "Bị cảnh báo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hôm nay mình vừa bật HTTPS cho web coresol.vn bằng AI.",
+   "giong": "nam",
+   "loi_en": "Today I enabled HTTPS for coresol.vn with AI.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Làm thế nào?",
+   "giong": "nu",
+   "loi_en": "How?",
+   "tieu_de": "Cách làm",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "AI cài chứng chỉ miễn phí và cấu hình máy chủ.",
+   "giong": "nam",
+   "loi_en": "AI installed a free certificate and configured the server.",
+   "tieu_de": "Chứng chỉ",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chứng chỉ đó có hạn, nên phải đặt tự gia hạn.",
+   "giong": "nam",
+   "loi_en": "Certificates expire, so set auto-renew.",
+   "tieu_de": "Tự gia hạn",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Kiểm tra ra sao?",
+   "giong": "nu",
+   "loi_en": "How to verify?",
+   "tieu_de": "Kiểm tra",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Mở web, thấy ổ khóa, xem ngày hết hạn chứng chỉ.",
+   "giong": "nam",
+   "loi_en": "Open the site, see the padlock, check expiry.",
+   "tieu_de": "Xem ổ khóa",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần web an toàn cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a secure site? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "Làm app nội bộ cho công ty bằng AI",
+ "so_de": 91,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Công ty nhỏ có cần app nội bộ không?",
+   "giong": "nu",
+   "loi_en": "Do small firms need internal apps?",
+   "tieu_de": "App nội bộ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Khi việc giấy tờ lặp lại mỗi ngày thì nên có.",
+   "giong": "nam",
+   "loi_en": "When daily paperwork repeats, yes.",
+   "tieu_de": "Khi nào cần",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ví dụ: nhập đơn, theo dõi kho, chấm công.",
+   "giong": "nam",
+   "loi_en": "E.g., order entry, inventory, timesheets.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đơn",
+    "Kho",
+    "Chấm công"
+   ]
+  },
+  {
+   "loi": "AI làm được tới đâu?",
+   "giong": "nu",
+   "loi_en": "How far can AI go?",
+   "tieu_de": "AI làm tới đâu",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Bản đầu chạy được trong vài ngày, nếu yêu cầu rõ.",
+   "giong": "nam",
+   "loi_en": "A first version in days, with clear requirements.",
+   "tieu_de": "Vài ngày",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Khó nhất là ghi đúng quy trình thật của công ty.",
+   "giong": "nam",
+   "loi_en": "Hardest part: capturing your real process.",
+   "tieu_de": "Quy trình thật",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nhân viên có chịu dùng không?",
+   "giong": "nu",
+   "loi_en": "Will staff use it?",
+   "tieu_de": "Chịu dùng?",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Làm đơn giản hơn cách cũ thì họ dùng.",
+   "giong": "nam",
+   "loi_en": "If it's simpler than the old way, yes.",
+   "tieu_de": "Đơn giản hơn",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần app nội bộ như App Core OS, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an internal app like App Core OS? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

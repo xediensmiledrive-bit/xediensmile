@@ -1,0 +1,103 @@
+{
+ "ten": "Tự làm chatbot cho web",
+ "so_de": 98,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tự làm chatbot cho web có khó không?",
+   "giong": "nu",
+   "loi_en": "Is building a site chatbot hard?",
+   "tieu_de": "Chatbot web",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Phần khung thì AI làm nhanh. Khó là dữ liệu trả lời.",
+   "giong": "nam",
+   "loi_en": "The frame is quick. The answers are the hard part.",
+   "tieu_de": "Dữ liệu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Gom câu hỏi khách hay hỏi và câu trả lời đã duyệt.",
+   "giong": "nam",
+   "loi_en": "Collect FAQs with approved answers.",
+   "tieu_de": "Câu hỏi thường gặp",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Khách hỏi ngoài danh sách thì sao?",
+   "giong": "nu",
+   "loi_en": "Off-list questions?",
+   "tieu_de": "Ngoài danh sách",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chatbot nói chưa chắc và xin số để người gọi lại.",
+   "giong": "nam",
+   "loi_en": "It admits uncertainty and asks for a callback number.",
+   "tieu_de": "Xin số",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Tuyệt đối không để chatbot tự đoán giá hay chính sách.",
+   "giong": "nam",
+   "loi_en": "Never let it guess prices or policies.",
+   "tieu_de": "Không đoán",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đo hiệu quả bằng gì?",
+   "giong": "nu",
+   "loi_en": "Measure success how?",
+   "tieu_de": "Đo",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Số khách để lại liên hệ, không phải số tin nhắn.",
+   "giong": "nam",
+   "loi_en": "Leads captured, not message count.",
+   "tieu_de": "Số liên hệ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần chatbot cho web công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a site chatbot? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}
