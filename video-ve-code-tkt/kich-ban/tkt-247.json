@@ -1,0 +1,308 @@
+{
+ "ten": "Đề 247 - Đánh giá nhân viên bằng việc, không bằng cảm giác",
+ "nhom": "Nhân viên",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-247",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7596680539927498002",
+   "nen_tang": "TikTok",
+   "view": "399200",
+   "tieu_de": "Đoán giá Vinfast Viper nhận tai nghe tại Lâm Fast #vinfasttaysaigon #lamfast #viper #feliz2 #platform @ALO LÂM FAST"
+  },
+  {
+   "link": "https://www.tiktok.com/@thanhxedien3t/video/7675699700808387861",
+   "nen_tang": "TikTok",
+   "view": "380300",
+   "tieu_de": "Trả lời @chú đạt"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, đánh giá nhân viên sao cho công bằng?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, how to evaluate staff fairly?",
+   "tieu_de": "Đánh giá công bằng",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Bằng việc làm, không bằng cảm giác thích hay không.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "By work, not by liking.",
+   "tieu_de": "Bằng việc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ghi số khách tư vấn, số khách mua, khách quay lại.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Track customers advised, sales, returns.",
+   "tieu_de": "Ghi số",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ghi lời khen, lời phàn nàn của khách.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Log praise and complaints.",
+   "tieu_de": "Khen và phàn nàn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mỗi tháng ngồi lại nói chuyện một lần.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Sit down once a month.",
+   "tieu_de": "Mỗi tháng một lần",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khen cái tốt trước, góp ý cái cần sửa sau.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Praise first, then improvements.",
+   "tieu_de": "Khen trước góp sau",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhân viên thấy rõ, tự cố gắng.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Clear feedback motivates.",
+   "tieu_de": "Tự cố gắng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Công bằng là giữ được người tốt.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Fairness keeps good people.",
+   "tieu_de": "Giữ người tốt",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

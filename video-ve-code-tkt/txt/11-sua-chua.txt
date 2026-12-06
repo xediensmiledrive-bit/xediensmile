@@ -1,0 +1,340 @@
+@211|4
+Thầy ơi, tiệm bán xe có cần thợ riêng không?|Cần thợ riêng?||K
+>Teacher, does a sales shop need its own mechanic?
+Cần, khách mua xe điện hỏi đầu tiên là hư thì sửa ở đâu.|Hư sửa ở đâu||H
+>Yes, buyers first ask where to get repairs.
+Mới mở chưa đủ việc, liên kết thợ gần tiệm trước.|Liên kết trước||G
+>Not enough work yet? Partner with a nearby mechanic.
+Đủ khách rồi thì có thợ riêng, sửa nhanh hơn.|Đủ khách thì riêng||T
+>With enough customers, hire your own.
+Chủ tiệm cũng nên học nghề cơ bản để hiểu thợ.|Chủ học cơ bản||P
+>Owners should learn basics to understand mechanics.
+Nhiều người lớn tuổi vẫn đi học nghề xe điện, học được.|Học được||Q
+>Even older folks learn e-bike repair.
+Có thợ giỏi, tiệm bán xe dễ hơn nhiều.|Bán dễ hơn||XN
+>A good mechanic makes selling much easier.
+Thợ là nửa còn lại của tiệm xe.|Nửa còn lại||V
+>The mechanic is the shop's other half.
+@212|1
+Tuyển thợ sửa xe điện ở đâu?|Tuyển thợ||H
+>Where to hire an e-bike mechanic?
+Hỏi các lớp dạy nghề xe điện, học viên mới ra trường.|Lớp dạy nghề||P
+>Ask e-bike repair schools for new graduates.
+Thợ sửa xe máy muốn học thêm xe điện.|Thợ xe máy||G
+>Motorbike mechanics wanting to learn electric.
+Hỏi người làm sỉ, họ quen nhiều thợ.|Hỏi người làm sỉ||K
+>Ask wholesalers, they know many.
+Cho làm thử vài ngày, xem tay nghề và tính cẩn thận.|Làm thử||XN
+>Trial a few days for skill and care.
+Hỏi về an toàn điện, ai trả lời rõ thì ưu tiên.|Hỏi an toàn điện||S
+>Ask about electrical safety, prefer clear answers.
+Thợ thật thà quý hơn thợ nhanh mà ẩu.|Thật thà hơn nhanh||N
+>Honest beats fast and sloppy.
+Chọn người có nghề và có nết.|Nghề và nết||V
+>Choose skill and character.
+@213|3
+Dạy thợ làm đúng quy trình an toàn điện.|An toàn điện||S
+>Train mechanics in electrical safety.
+Ba bước không được bỏ.|3 bước||N
+>Three steps never skipped.
+Một: tắt nguồn, rút pin trước khi mở xe.|Bước 1|Rút pin|G|01 Ngắt điện
+>One: power off, remove the battery first.
+Hai: dụng cụ cách điện, không đeo nhẫn, đồng hồ kim loại.|Bước 2|Dụng cụ cách điện|P|02 Dụng cụ
+>Two: insulated tools, no metal rings or watches.
+Ba: lắp xong kiểm lại dây, rồi mới cắm pin.|Bước 3|Kiểm lại dây|XN|03 Kiểm lại
+>Three: recheck wiring before reconnecting.
+Bỏ một bước là chập điện, bỏng tay, hỏng xe.|Bỏ bước nguy hiểm||C
+>Skip one: shorts, burns, damage.
+Dán quy trình lên tường chỗ sửa.|Dán lên tường||T
+>Post the procedure on the workshop wall.
+An toàn cho thợ là an toàn cho tiệm.|An toàn cho tiệm||V
+>Mechanic safety is shop safety.
+@214|1
+Dụng cụ sửa xe điện tối thiểu cho tiệm.|Dụng cụ tối thiểu||G
+>Minimum e-bike repair tools for a shop.
+Đồng hồ đo điện, thứ cần nhất.|Đồng hồ đo||S
+>A multimeter, the most essential.
+Bộ tua vít, cờ lê, kìm cách điện.|Đồ cách điện||P
+>Insulated screwdrivers, wrenches, pliers.
+Đồ vá lốp, bơm hơi, đồ tháo bánh.|Đồ lốp||XN
+>Tire patch kit, pump, wheel tools.
+Mỏ hàn, dây, đầu nối, băng keo điện.|Mỏ hàn và dây||X
+>Soldering iron, wires, connectors, tape.
+Bình chữa cháy ngay góc sửa.|Bình chữa cháy||C
+>A fire extinguisher in the repair corner.
+Mua dần theo việc, đừng mua hết một lần.|Mua dần||TI
+>Buy as needed, not all at once.
+Đồ nghề gọn, sửa nhanh, an toàn.|Đồ nghề gọn||V
+>Tidy tools: fast, safe repairs.
+@215|2
+Anh Thành sửa xong mới báo giá, khách giật mình.|Sửa rồi mới báo||C
+>Thanh quoted after repairing, the customer was shocked.
+Khách nói biết vậy đã không sửa.|Biết vậy không sửa||B
+>They said they wouldn't have agreed.
+Thầy khuyên: kiểm trước, báo giá trước, khách gật mới làm.|Báo giá trước||N
+>I advised: inspect, quote, work only with a yes.
+Ghi giá lên phiếu, khách ký.|Ghi phiếu||P
+>Write it on a slip, customer signs.
+Phát sinh thêm thì gọi hỏi, không tự làm.|Phát sinh gọi hỏi||H
+>Extra work? Call first.
+Từ đó tiệm anh Thành không còn cãi giá.|Hết cãi giá||T
+>No more price arguments since.
+Khách thích biết trước, hơn thích giá rẻ.|Biết trước||G
+>Customers prefer knowing upfront over cheap.
+Giá báo trước là lời hứa giữ được.|Lời hứa||V
+>A quoted price is a promise kept.
+@216|4
+Thầy ơi, khách đem xe mua chỗ khác tới sửa, có nhận không?|Xe chỗ khác||K
+>Teacher, should we fix bikes bought elsewhere?
+Nhận, nếu là xe chính hãng, có phụ tùng.|Nhận xe chính hãng||N
+>Yes, if genuine with available parts.
+Sửa tốt thì lần sau họ mua xe ở mình.|Lần sau mua||XN
+>Fix well and they'll buy from you next.
+Xe độ, xe không rõ nguồn gốc thì cân nhắc.|Xe độ cân nhắc||C
+>Modified or unknown bikes: think twice.
+Báo giá rõ, giống như khách của tiệm.|Báo giá rõ||P
+>Quote clearly, like any customer.
+Đừng chê tiệm cũ của khách.|Đừng chê||H
+>Never bad-mouth their old shop.
+Ghi số điện thoại, mời bảo dưỡng định kỳ.|Mời bảo dưỡng||G
+>Get their number, invite regular service.
+Cửa tiệm mở cho mọi chiếc xe cần giúp.|Cửa mở||V
+>Your door is open for any bike that needs help.
+@217|1
+Bảo dưỡng định kỳ, nhắc khách quay lại.|Bảo dưỡng định kỳ||G
+>Regular maintenance brings customers back.
+Ghi ngày bảo dưỡng tiếp theo lên phiếu.|Ghi ngày||P
+>Write the next date on a card.
+Trước hẹn vài ngày nhắn tin nhắc.|Nhắn nhắc||H
+>Text a reminder days before.
+Bảo dưỡng gồm thắng, lốp, dây, pin, ốc vít.|Gồm gì||XN
+>Brakes, tires, wiring, battery, bolts.
+Giá rõ, làm nhanh, có ghế chờ.|Nhanh và rõ||T
+>Clear price, quick work, a seat to wait.
+Xe bảo dưỡng đều thì ít hư lớn.|Ít hư lớn||S
+>Regular care prevents big failures.
+Mỗi lần ghé là cơ hội chăm khách.|Cơ hội chăm||K
+>Each visit is a chance to care.
+Khách quay lại đều là tiệm sống đều.|Sống đều||V
+>Steady returns, steady shop.
+@218|3
+Phụ tùng chính hãng hay thay thế, nói sao cho thật?|Chính hãng hay thay thế||X
+>Genuine or aftermarket parts: how to explain honestly?
+Ba điều nói rõ.|3 điều||N
+>Three things to say.
+Một: chính hãng vừa khít, bảo hành rõ, giá cao hơn.|Điều 1|Chính hãng|G|01 Chính hãng
+>One: genuine fits right, clear warranty, pricier.
+Hai: thay thế rẻ hơn, chất lượng tùy nơi.|Điều 2|Thay thế|TI|02 Thay thế
+>Two: aftermarket is cheaper, quality varies.
+Ba: món liên quan an toàn như thắng, pin thì ưu tiên chính hãng.|Điều 3|An toàn ưu tiên|S|03 An toàn
+>Three: for safety parts like brakes and batteries, go genuine.
+Để khách chọn, ghi rõ trên phiếu loại nào.|Ghi trên phiếu||P
+>Let them choose, note it on the slip.
+Đừng thay đồ rẻ mà tính tiền đồ hãng.|Đừng đánh tráo||C
+>Never charge genuine for cheap parts.
+Nói thật về phụ tùng, khách tin cả tiệm.|Tin cả tiệm||V
+>Honesty about parts builds trust in everything.
+@219|2
+Thợ sửa xong, giao xe liền, khách chạy được một đoạn thì hư lại.|Hư lại||C
+>A mechanic finished, handed it over, it broke again down the road.
+Khách quay lại bực bội.|Khách bực||B
+>The customer returned upset.
+Thầy dặn: sửa xong phải chạy thử trước khi trả.|Chạy thử trước||N
+>I say: test-ride before returning.
+Chạy một vòng, thử thắng, thử ga, thử đèn.|Thử đủ||XN
+>Ride a loop, test brakes, throttle, lights.
+Kiểm lại ốc vít, dây vừa tháo lắp.|Kiểm ốc vít||G
+>Recheck bolts and wires you touched.
+Ghi vào phiếu: đã chạy thử, ai thử.|Ghi đã thử||P
+>Note on the slip: tested, by whom.
+Từ đó ít xe quay lại vì lỗi cũ.|Ít quay lại||T
+>Since then, few repeat visits.
+Năm phút chạy thử, đỡ một lần mất khách.|Năm phút||V
+>Five minutes of testing saves a customer.
+@220|1
+Nhận xe sửa, ghi tình trạng, chụp hình lại.|Ghi và chụp||P
+>At repair intake, note condition and take photos.
+Chụp bốn phía xe, chỗ trầy, đồng hồ cây số.|Chụp bốn phía||XN
+>Photograph all sides, scratches, odometer.
+Ghi đồ để trong cốp, phụ kiện kèm theo.|Ghi đồ trong cốp||G
+>Note items in the seat box and accessories.
+Khách xem và ký phiếu nhận.|Khách ký||H
+>Customer reviews and signs.
+Gửi ảnh qua Zalo cho khách giữ.|Gửi ảnh||D
+>Send photos via Zalo.
+Trả xe đối chiếu lại, hai bên yên tâm.|Đối chiếu||T
+>Compare at return, both reassured.
+Có ảnh thì không ai phải cãi.|Không cãi||N
+>With photos, nobody argues.
+Ghi rõ lúc nhận, đẹp lòng lúc trả.|Đẹp lòng||V
+>Clear intake, happy return.
+@221|4
+Thầy ơi, khách chờ sửa xe, tiệm cần chuẩn bị gì?|Khách chờ sửa||K
+>Teacher, what should we offer customers waiting for repairs?
+Một chỗ ngồi mát, sạch.|Chỗ ngồi||T
+>A cool, clean seat.
+Nước uống, wifi, ổ sạc điện thoại.|Nước và wifi||P
+>Water, wifi, phone charging.
+Báo khách sửa mất khoảng bao lâu.|Báo thời gian||D
+>Tell them roughly how long.
+Cho khách nhìn thấy thợ làm, khách yên tâm.|Thấy thợ làm||G
+>Let them watch the work.
+Trong lúc chờ, giới thiệu nhẹ phụ kiện, không ép.|Giới thiệu nhẹ||XN
+>Gently mention accessories, no pressure.
+Chờ dễ chịu thì khách không thấy lâu.|Không thấy lâu||H
+>A comfortable wait feels short.
+Ly nước nhỏ, ấn tượng lớn.|Ấn tượng lớn||V
+>A small drink, a big impression.
+@222|2
+Anh Phát hứa sửa lấy liền, ba tiếng sau khách vẫn chờ.|Hứa lấy liền||D
+>Phat promised a quick fix, three hours later they still waited.
+Khách lỡ việc, giận cả tiệm.|Lỡ việc||C
+>The customer missed work, angry.
+Thầy nói: lỗi nhỏ thì lấy liền, lỗi lớn thì hẹn ngày.|Nhỏ liền, lớn hẹn||N
+>I say: small faults now, big ones by appointment.
+Kiểm xong mới hứa giờ trả.|Kiểm rồi hứa||G
+>Inspect before promising a time.
+Trễ thì gọi báo trước, đừng để khách chờ không.|Trễ thì báo||P
+>Running late? Call ahead.
+Lỗi lớn mà khách cần đi, cho mượn xe.|Cho mượn xe||XN
+>Big job, they need to go? Lend a bike.
+Giờ anh Phát nói giờ nào trả giờ đó.|Đúng giờ||T
+>Now Phat returns bikes when he says.
+Hứa ít giờ mà giữ đúng, hơn hứa nhanh mà trễ.|Giữ đúng||V
+>A modest promise kept beats a fast one broken.
+@223|3
+Thu tiền sửa chữa, minh bạch ba điều.|Minh bạch tiền sửa||TI
+>Collect repair payment transparently, three ways.
+Ba điều này.|3 điều||N
+>These three.
+Một: phiếu ghi từng món, tiền công, tiền phụ tùng.|Điều 1|Ghi từng món|P|01 Phiếu
+>One: itemize parts and labor.
+Hai: đưa khách xem phụ tùng cũ đã thay.|Điều 2|Xem đồ cũ|G|02 Bằng chứng
+>Two: show the old parts replaced.
+Ba: nhận tiền có biên nhận, chuyển khoản đúng tài khoản tiệm.|Điều 3|Có biên nhận|H|03 Thanh toán
+>Three: receipt, payment to the shop account.
+Khách thấy rõ thì không nghi ngờ.|Không nghi||XN
+>Clarity removes suspicion.
+Thợ cũng được bảo vệ khỏi tiếng oan.|Thợ không oan||S
+>It protects mechanics from false blame.
+Tiền rõ ràng, nghề sửa mới được tin.|Nghề được tin||V
+>Clear money makes repair trusted.
+@224|1
+Dịch vụ sửa tận nhà, tiệm có nên làm?|Sửa tận nhà||O
+>Home repair service: should a shop do it?
+Clip sửa xe điện tại nhà có hàng trăm nghìn lượt xem.|Nhiều lượt xem||P
+>Home repair clips get hundreds of thousands of views.
+Nhiều khách xe hư không dắt đi được, cần thợ tới.|Khách cần thợ tới||C
+>Many broken bikes can't be pushed far.
+Tính phí đi lại rõ ràng theo khoảng cách.|Phí đi lại||TI
+>Clear travel fees by distance.
+Thợ mang đủ đồ nghề hay dùng, lỗi lớn thì chở về.|Mang đủ đồ||G
+>Bring common tools, haul big jobs back.
+Nhận đặt lịch qua điện thoại, Zalo.|Đặt lịch||H
+>Book by phone or Zalo.
+Mỗi chuyến tận nhà là một lời quảng cáo trong xóm.|Quảng cáo trong xóm||K
+>Every house call advertises to the neighborhood.
+Tới tận nơi, khách nhớ tận lòng.|Nhớ tận lòng||V
+>Come to them, they'll remember.
+@225|2
+Thợ tiệm anh Hiếu lỡ làm đứt dây, xe hư thêm.|Làm hư thêm||C
+>Hieu's mechanic cut a wire, making it worse.
+Anh Hiếu định im, tính tiền như thường.|Định im||B
+>Hieu thought about staying silent.
+Thầy nói: lỗi của tiệm thì tiệm chịu.|Tiệm chịu||N
+>I say: the shop's mistake, the shop pays.
+Nói thật với khách, xin lỗi.|Nói thật||H
+>Tell the customer honestly, apologize.
+Sửa phần hư thêm miễn phí, làm kỹ hơn.|Sửa miễn phí||G
+>Fix the extra damage for free, carefully.
+Rút kinh nghiệm với thợ, không trách nặng trước khách.|Rút kinh nghiệm||P
+>Learn with the mechanic, no scolding in front.
+Khách cảm ơn vì tiệm thật thà.|Khách cảm ơn||T
+>The customer thanked them for honesty.
+Nhận lỗi là cách giữ khách mạnh nhất.|Nhận lỗi||V
+>Owning mistakes keeps customers strongest.
+@226|4
+Thầy ơi, có cần lưu lịch sử sửa của từng khách không?|Lưu lịch sử sửa||K
+>Teacher, should we keep each customer's repair history?
+Cần, mỗi xe một trang: ngày, lỗi, đã thay gì.|Mỗi xe một trang||P
+>Yes, one page per bike: date, fault, parts.
+Khách quay lại, mở ra là biết ngay.|Biết ngay||H
+>When they return, you know instantly.
+Thấy lỗi lặp lại thì tìm gốc sớm.|Thấy lỗi lặp||C
+>Spot repeat faults early.
+Biết pin đã dùng bao lâu, tư vấn thay đúng lúc.|Tư vấn đúng lúc||S
+>Know battery age, advise replacement on time.
+Ghi sổ hay app đều được, miễn đều.|Sổ hay app||G
+>Notebook or app, just be consistent.
+Khách thấy tiệm nhớ xe mình, tin hơn.|Nhớ xe khách||XN
+>They trust a shop that remembers their bike.
+Lịch sử sửa là trí nhớ của tiệm.|Trí nhớ tiệm||V
+>Repair history is the shop's memory.
+@227|1
+Mùa mưa nhiều xe hư, sắp xếp thợ sao?|Mùa mưa nhiều xe hư||D
+>Rainy season, many breakdowns. How to schedule mechanics?
+Trước mùa mưa, trữ thêm phụ tùng hay hư khi ngấm nước.|Trữ phụ tùng||P
+>Before rains, stock water-damage parts.
+Chia ca, ưu tiên xe khách cần đi làm.|Chia ca||G
+>Split shifts, prioritize commuters.
+Lỗi nhỏ làm trước, lỗi lớn hẹn ngày.|Nhỏ trước||XN
+>Quick fixes first, big ones scheduled.
+Nhắn khách cách để xe khô trong lúc chờ.|Nhắn cách để khô||S
+>Text drying tips while they wait.
+Thêm thợ phụ theo mùa nếu cần.|Thợ phụ theo mùa||H
+>Add seasonal helpers if needed.
+Mùa bận mà làm gọn, khách nhớ cả năm.|Nhớ cả năm||T
+>Handle the rush well, remembered all year.
+Chuẩn bị trước mùa là thắng mùa.|Thắng mùa||V
+>Prepare before the season, win the season.
+@228|3
+Dạy khách tự kiểm tra xe mỗi tuần, năm phút.|Tự kiểm mỗi tuần||XN
+>Teach customers a weekly five-minute check.
+Ba thứ cần nhìn.|3 thứ||N
+>Three things to look at.
+Một: bóp thắng, xem có ăn không.|Thứ 1|Thắng|G|01 Thắng
+>One: squeeze the brakes, check grip.
+Hai: nhìn lốp, ấn thử xem có non không.|Thứ 2|Lốp|X|02 Lốp
+>Two: look at and press the tires.
+Ba: xem dây sạc, đầu cắm có cháy sém không.|Thứ 3|Dây sạc|S|03 Sạc
+>Three: check the charger cable and plug for scorching.
+Thấy lạ thì ghé tiệm sớm.|Ghé sớm||K
+>Anything odd? Come in early.
+Khách biết tự kiểm, xe bền, đỡ tốn tiền.|Xe bền||H
+>Self-checking customers keep bikes longer.
+Dạy khách là chăm khách.|Dạy là chăm||V
+>Teaching is caring.
+@229|2
+Tối muộn, chị Lan gọi: xe hết pin giữa đường.|Hết pin giữa đường||D
+>Late night, Lan called: her bike died mid-road.
+Tiệm anh Đức chưa có dịch vụ cứu hộ.|Chưa có cứu hộ||C
+>Duc's shop had no rescue service.
+Thầy gợi ý: mở cứu hộ trong bán kính gần.|Cứu hộ gần||N
+>I suggested: offer rescue within a short radius.
+Một xe chở được xe, một pin dự phòng, một số điện thoại.|Đồ cứu hộ||S
+>A transport bike, a spare battery, a hotline.
+Giá rõ theo khoảng cách và giờ.|Giá rõ||TI
+>Clear prices by distance and time.
+Khách của tiệm thì ưu đãi.|Ưu đãi khách quen||H
+>Discounts for your own customers.
+Từ đó tiệm anh Đức thành chỗ ai cũng lưu số.|Ai cũng lưu số||T
+>Now everyone saves Duc's number.
+Lúc khách kẹt, tiệm có mặt, khách theo cả đời.|Có mặt lúc kẹt||V
+>Show up when they're stuck, they'll stay for life.
+@230|1
+Tiền từ dịch vụ là nguồn sống lâu dài của tiệm.|Tiền dịch vụ||TI
+>Service income keeps the shop alive long-term.
+Bán xe có mùa, sửa xe thì quanh năm.|Sửa quanh năm||G
+>Sales are seasonal, repairs are year-round.
+Bảo dưỡng, thay pin, thay lốp, cứu hộ.|Các dịch vụ||S
+>Maintenance, batteries, tires, rescue.
+Mỗi khách mua xe là khách dịch vụ nhiều năm.|Khách nhiều năm||H
+>Every buyer is a service customer for years.
+Tính riêng lời dịch vụ mỗi tháng để thấy rõ.|Tính riêng||P
+>Track service profit monthly.
+Đầu tư thợ giỏi, đồ nghề tốt là đầu tư lâu dài.|Đầu tư lâu dài||Q
+>Good mechanics and tools are long-term investments.
+Tiệm sống bằng xe bán, lớn bằng dịch vụ.|Lớn bằng dịch vụ||T
+>Shops live on sales, grow on service.
+Chăm xe sau bán là chăm tiệm sau này.|Chăm sau bán||V
+>Caring after the sale cares for the future.

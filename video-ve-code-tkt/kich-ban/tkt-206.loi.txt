@@ -1,0 +1,9 @@
+01. Thuê pin, thuê xe theo ngày, tiệm nói sao cho đúng?
+02. Clip thuê xe theo ngày đang được nhiều người xem.
+03. Nói rõ giá mỗi ngày, giá mỗi tháng.
+04. Nói rõ sau bao lâu thì xe thuộc về khách, nếu có.
+05. Tính tổng tiền so với mua đứt, cho khách so.
+06. Ai chịu sửa, ai chịu pin trong thời gian thuê.
+07. Chương trình là của hãng thì đọc bản mới nhất.
+08. Nói đủ, khách tự quyết.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

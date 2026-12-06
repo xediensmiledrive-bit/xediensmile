@@ -1,0 +1,322 @@
+{
+ "ten": "Đề 201 - Khách ở xa tiệm, bảo hành tính sao",
+ "nhom": "Giao xe, bảo hành và pin",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-201",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@phuong.phai.phet/video/7699395880126123284",
+   "nen_tang": "TikTok",
+   "view": "40400",
+   "tieu_de": "mới đi bán hàng gặp cao thủ trả giá  #phuongphaiphet"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7653661308226718983",
+   "nen_tang": "TikTok",
+   "view": "37200",
+   "tieu_de": "Nghệ thuật thao túng đỉnh cao #xe #xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Khách ở xa tiệm, bảo hành tính sao?",
+   "nen": "ngay",
+   "hinh": [
+    "toa-nha",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Customers far away: how to handle warranty?",
+   "tieu_de": "Khách ở xa",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba cách tiệm làm được.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Three ways.",
+   "tieu_de": "3 cách",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: gọi video, chỉ khách kiểm vài lỗi đơn giản.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "One: video call to check simple faults.",
+   "tieu_de": "Cách 1",
+   "so": "Gọi video",
+   "chuong": "01 Từ xa",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: liên kết tiệm sửa gần nhà khách.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Two: partner with a shop near them.",
+   "tieu_de": "Cách 2",
+   "so": "Tiệm gần khách",
+   "chuong": "02 Liên kết",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: hẹn ngày đi một chuyến cho nhiều khách cùng khu.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Three: schedule one trip for several nearby customers.",
+   "tieu_de": "Cách 3",
+   "so": "Gom chuyến",
+   "chuong": "03 Gom chuyến",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nói trước cách này ngay lúc bán.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Explain this at sale.",
+   "tieu_de": "Nói lúc bán",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách ở xa vẫn thấy tiệm không bỏ mình.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Far customers still feel cared for.",
+   "tieu_de": "Không bỏ khách",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xa mặt mà không xa lòng.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Far away, but not forgotten.",
+   "tieu_de": "Không xa lòng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

@@ -1,0 +1,297 @@
+{
+ "ten": "Đề 197 - Pin chai sau hai năm, nói trước với khách",
+ "nhom": "Giao xe, bảo hành và pin",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-197",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7636031646822698260",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Xử lý lỗi tủ Pin Vinfast nuốt Pin #lamfast #vinfasttaysaigon #feliz2 #evomax #viper @ALO LÂM FAST"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Hai năm sau, xe chú Tám đi được ít hẳn.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Two years later, Tam's bike went much less far.",
+   "tieu_de": "Đi ít hẳn",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Chú giận, nói tiệm bán xe dỏm.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "He was angry, said the shop sold junk.",
+   "tieu_de": "Giận tiệm",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy nói: pin dùng lâu thì chai, xe nào cũng vậy.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I say: batteries fade with use, every bike does.",
+   "tieu_de": "Pin chai dần",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiệm nên nói trước điều này ngay lúc bán.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Shops should say this at sale.",
+   "tieu_de": "Nói trước",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chỉ khách cách sạc cho pin bền hơn.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Teach habits that extend battery life.",
+   "tieu_de": "Sạc cho bền",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Báo trước chi phí thay pin để khách chuẩn bị.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Mention replacement cost so they can plan.",
+   "tieu_de": "Báo chi phí",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Từ đó chú Tám hiểu, quay lại thay pin ở tiệm.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Then Tam understood and came back to replace it.",
+   "tieu_de": "Quay lại thay",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nói trước là thật thà, nói sau là chống chế.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Saying it first is honest, saying it later is excuses.",
+   "tieu_de": "Nói trước là thật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

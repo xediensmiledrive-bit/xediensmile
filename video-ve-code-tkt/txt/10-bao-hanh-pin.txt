@@ -1,0 +1,340 @@
+@191|3
+Trước khi giao xe cho khách, làm đủ năm việc.|5 việc trước khi giao||XN
+>Before handing over a bike, do five things.
+Gom lại ba nhóm.|3 nhóm||N
+>Grouped into three.
+Một: kiểm thắng, đèn, còi, sạc đầy pin.|Nhóm 1|Kiểm xe|S|01 Kiểm xe
+>One: check brakes, lights, horn, full charge.
+Hai: đủ giấy tờ, sổ bảo hành, chìa phụ, sạc.|Nhóm 2|Đủ giấy|P|02 Giấy tờ
+>Two: papers, warranty book, spare key, charger.
+Ba: chỉ khách cách chạy, cách sạc, số gọi khi cần.|Nhóm 3|Chỉ khách|H|03 Hướng dẫn
+>Three: teach riding, charging, emergency number.
+Làm đủ, khách ký nhận.|Khách ký nhận||G
+>Done, customer signs.
+Giao xe cẩn thận là giảm nửa số lần khách quay lại phàn nàn.|Đỡ phàn nàn||T
+>Careful handover halves complaint visits.
+Khâu cuối làm kỹ, cả quá trình mới đẹp.|Khâu cuối||V
+>Nail the last step, the whole sale shines.
+@192|1
+Dạy khách sạc pin đúng ngay lúc giao xe.|Dạy sạc pin||S
+>Teach correct charging at handover.
+Dùng đúng sạc theo xe, không dùng sạc lạ.|Đúng sạc||G
+>Use the matching charger, never a random one.
+Đừng để pin cạn kiệt mới sạc.|Đừng để cạn||B
+>Don't wait until it's empty.
+Sạc chỗ thoáng, không sạc trong phòng ngủ.|Chỗ thoáng||D
+>Charge in a ventilated spot, not a bedroom.
+Đầy rồi thì rút, đừng cắm cả đêm nhiều ngày liền.|Đầy thì rút||C
+>Unplug when full, don't leave it overnight daily.
+Cho khách tự cắm thử trước mặt mình.|Tự cắm thử||H
+>Let them plug in once in front of you.
+Dán giấy nhắc ba điều cạnh ổ cắm.|Giấy nhắc||P
+>Stick a three-point reminder by the socket.
+Pin bền nhờ thói quen sạc từ ngày đầu.|Thói quen sạc||V
+>Battery life starts with day-one habits.
+@193|2
+Chị Mơ thấy bình ắc quy xe điện phồng lên.|Bình phồng||S
+>Mo noticed her e-bike battery was swelling.
+Chị vẫn sạc tiếp vì xe còn chạy được.|Vẫn sạc tiếp||C
+>She kept charging since it still ran.
+Thầy dặn: bình phù là ngưng sạc ngay.|Ngưng sạc ngay||N
+>I say: a swollen battery means stop charging now.
+Để xe chỗ thoáng, xa người, xa đồ dễ cháy.|Để chỗ thoáng||D
+>Park it airy, away from people and flammables.
+Mang tới tiệm kiểm tra, đừng tự mở bình.|Đừng tự mở||G
+>Bring it to the shop, don't open it yourself.
+Thay bình đúng loại, đúng điện áp của xe.|Thay đúng loại||X
+>Replace with the right type and voltage.
+Tiệm nên dặn khách dấu hiệu này ngay lúc bán.|Dặn lúc bán||H
+>Shops should warn about this at sale.
+Một lời dặn sớm, đỡ một vụ cháy.|Dặn sớm||V
+>One early warning can prevent a fire.
+@194|4
+Thầy ơi, pin lỗi trong bảo hành, tiệm chịu hay hãng chịu?|Ai chịu pin lỗi||K
+>Teacher, a battery fails under warranty. Shop or brand pays?
+Đọc chính sách hãng: pin bảo hành bao lâu, lỗi nào được đổi.|Đọc chính sách||P
+>Read the brand policy: how long, which faults.
+Lỗi của pin thì hãng chịu, tiệm lo thủ tục cho khách.|Hãng chịu||G
+>Battery defects: brand pays, shop handles paperwork.
+Khách không phải chạy đi đâu, tiệm làm hết.|Tiệm làm hết||H
+>Customers go nowhere, the shop does it all.
+Lỗi do dùng sai thì giải thích rõ, có bằng chứng.|Dùng sai giải thích||C
+>Misuse? Explain clearly, with evidence.
+Trong lúc chờ đổi, có pin hoặc xe cho mượn thì tốt.|Cho mượn tạm||XN
+>Lend a battery or bike while waiting.
+Ghi rõ từ lúc bán ai chịu phần nào.|Ghi rõ từ đầu||TI
+>State who covers what at sale.
+Bảo hành rõ thì khách tin, tiệm nhẹ.|Rõ thì nhẹ||V
+>Clear warranty: trusting customers, lighter shop.
+@195|1
+Khách mang xe lại vì pin yếu, kiểm tra gì trước?|Pin yếu||S
+>A customer says the battery's weak. What to check first?
+Hỏi khách sạc thế nào, đi đường ra sao, chở nặng không.|Hỏi cách dùng||H
+>Ask how they charge, ride, load.
+Kiểm sạc trước, có khi sạc hỏng chứ pin không sao.|Kiểm sạc||G
+>Check the charger first, it may be the culprit.
+Đo điện áp pin lúc đầy và lúc chạy.|Đo điện áp||P
+>Measure voltage full and under load.
+Xem lốp non, thắng bó, cũng làm hao pin.|Lốp và thắng||XN
+>Soft tires or dragging brakes drain it too.
+Nói kết quả thật, đừng bán pin mới khi chưa cần.|Nói thật||N
+>Report honestly, don't sell a battery not needed.
+Khách thấy tiệm kiểm kỹ, lần sau còn tới.|Kiểm kỹ||T
+>Thorough checks bring them back.
+Kiểm đúng chỗ, sửa đúng bệnh.|Đúng bệnh||V
+>Check the right place, fix the right fault.
+@196|3
+Khách sạc xe qua đêm, dặn ba điều cho an toàn.|Sạc qua đêm||D
+>Overnight charging: three safety tips.
+Ba điều này.|3 điều||N
+>These three.
+Một: không sạc trong phòng ngủ, lối thoát hiểm.|Điều 1|Không phòng ngủ|C|01 Chỗ sạc
+>One: never in bedrooms or escape routes.
+Hai: dùng sạc đúng loại, ổ cắm chắc, không nối dây chập chờn.|Điều 2|Sạc và ổ cắm|S|02 Thiết bị
+>Two: proper charger, solid socket, no flaky extensions.
+Ba: đầy thì rút, tốt nhất sạc lúc còn thức.|Điều 3|Đầy thì rút|B|03 Thời gian
+>Three: unplug when full, ideally charge while awake.
+Nhiều vụ cháy bắt đầu từ xe sạc ban đêm.|Cháy ban đêm||O
+>Many fires start from night charging.
+Dặn kỹ, khách nhớ tiệm có tâm.|Có tâm||H
+>Warn well, they'll remember you cared.
+An toàn của khách là uy tín của tiệm.|Uy tín||V
+>Their safety is your reputation.
+@197|2
+Hai năm sau, xe chú Tám đi được ít hẳn.|Đi ít hẳn||C
+>Two years later, Tam's bike went much less far.
+Chú giận, nói tiệm bán xe dỏm.|Giận tiệm||B
+>He was angry, said the shop sold junk.
+Thầy nói: pin dùng lâu thì chai, xe nào cũng vậy.|Pin chai dần||N
+>I say: batteries fade with use, every bike does.
+Tiệm nên nói trước điều này ngay lúc bán.|Nói trước||H
+>Shops should say this at sale.
+Chỉ khách cách sạc cho pin bền hơn.|Sạc cho bền||S
+>Teach habits that extend battery life.
+Báo trước chi phí thay pin để khách chuẩn bị.|Báo chi phí||TI
+>Mention replacement cost so they can plan.
+Từ đó chú Tám hiểu, quay lại thay pin ở tiệm.|Quay lại thay||T
+>Then Tam understood and came back to replace it.
+Nói trước là thật thà, nói sau là chống chế.|Nói trước là thật||V
+>Saying it first is honest, saying it later is excuses.
+@198|4
+Thầy ơi, lỗi do khách dùng sai, từ chối bảo hành sao cho khéo?|Từ chối khéo||K
+>Teacher, how to decline warranty for misuse tactfully?
+Kiểm kỹ, chụp ảnh chỗ hư, chỉ cho khách thấy.|Chỉ chỗ hư||P
+>Inspect, photograph, show the damage.
+Giải thích vì sao lỗi này không nằm trong bảo hành.|Giải thích||N
+>Explain why it's not covered.
+Nói nhẹ, không trách khách.|Không trách||H
+>Speak gently, no blaming.
+Đưa giá sửa ưu đãi cho khách quen.|Giá ưu đãi||TI
+>Offer a fair repair price.
+Dặn cách dùng để lần sau không lặp lại.|Dặn cách dùng||S
+>Teach to avoid repeating it.
+Khách không vui lúc đầu, nhưng thấy tiệm rõ ràng.|Thấy rõ ràng||G
+>Unhappy at first, but they see your clarity.
+Từ chối có bằng chứng, có lòng, khách vẫn ở lại.|Có lòng||V
+>Decline with proof and heart, they stay.
+@199|2
+Anh Bảo muốn gắn thêm bình để xe đi xa hơn.|Gắn thêm bình||S
+>Bao wanted extra batteries for more range.
+Clip gắn thêm bình trên mạng nhiều người xem lắm.|Clip nhiều view||P
+>Extra-battery clips get lots of views.
+Thầy nói: gắn thêm là đụng tới điện áp, điều khiển, khung xe.|Đụng nhiều thứ||N
+>I say: it affects voltage, controller, frame.
+Làm sai thì nóng dây, hỏng điều khiển, có khi cháy.|Làm sai nguy hiểm||C
+>Done wrong: hot wires, fried controller, even fire.
+Xe đã độ thì mất bảo hành hãng.|Mất bảo hành||B
+>Modified bikes lose brand warranty.
+Thầy khuyên chọn xe có quãng đường đủ dùng ngay từ đầu.|Chọn đúng từ đầu||X
+>Better to buy a bike with enough range from the start.
+Anh Bảo đổi qua mẫu pin lớn hơn, yên tâm đi.|Đổi mẫu||XN
+>Bao switched to a bigger-battery model, worry-free.
+Đi xa bằng xe đúng, không bằng xe độ.|Xe đúng||V
+>Go far with the right bike, not a modded one.
+@200|1
+Bảo hành nhanh trong ngày, khách nhớ lâu.|Bảo hành trong ngày||G
+>Same-day warranty service is remembered.
+Xe hư là khách mất phương tiện đi làm.|Mất phương tiện||C
+>A broken bike means no way to work.
+Lỗi nhỏ sửa ngay, khách ngồi chờ uống ly nước.|Sửa ngay||H
+>Fix small faults while they wait with a drink.
+Lỗi lớn thì cho mượn xe tạm.|Cho mượn xe||XN
+>For big ones, lend a bike.
+Để sẵn phụ tùng hay hư nhất.|Phụ tùng sẵn||P
+>Stock the most common parts.
+Hẹn giờ trả xe, đúng hẹn.|Đúng hẹn||D
+>Promise a time and keep it.
+Khách kể cho người quen: tiệm này lo nhanh lắm.|Khách kể||K
+>They'll tell friends: this shop is quick.
+Nhanh là cách tôn trọng thời gian của khách.|Tôn trọng thời gian||V
+>Speed respects their time.
+@201|3
+Khách ở xa tiệm, bảo hành tính sao?|Khách ở xa||O
+>Customers far away: how to handle warranty?
+Ba cách tiệm làm được.|3 cách||N
+>Three ways.
+Một: gọi video, chỉ khách kiểm vài lỗi đơn giản.|Cách 1|Gọi video|P|01 Từ xa
+>One: video call to check simple faults.
+Hai: liên kết tiệm sửa gần nhà khách.|Cách 2|Tiệm gần khách|G|02 Liên kết
+>Two: partner with a shop near them.
+Ba: hẹn ngày đi một chuyến cho nhiều khách cùng khu.|Cách 3|Gom chuyến|K|03 Gom chuyến
+>Three: schedule one trip for several nearby customers.
+Nói trước cách này ngay lúc bán.|Nói lúc bán||H
+>Explain this at sale.
+Khách ở xa vẫn thấy tiệm không bỏ mình.|Không bỏ khách||T
+>Far customers still feel cared for.
+Xa mặt mà không xa lòng.|Không xa lòng||V
+>Far away, but not forgotten.
+@202|4
+Thầy ơi, khách hỏi xe đổi pin hay xe pin rời, tư vấn sao?|Đổi pin hay pin rời||K
+>Teacher, battery-swap bikes or removable-battery bikes?
+Xe đổi pin hợp người đi nhiều, gần trạm đổi.|Gần trạm đổi||O
+>Swap bikes suit heavy riders near stations.
+Xe pin rời hợp người sạc ở nhà, đi quãng vừa.|Sạc ở nhà||S
+>Removable batteries suit home chargers, moderate rides.
+Hỏi khách gần nhà có trạm đổi không.|Có trạm không||H
+>Ask if there's a station near them.
+Nói rõ chi phí thuê pin hay mua pin theo chính sách hãng.|Chi phí pin||TI
+>Explain rental versus purchase costs per brand policy.
+Chính sách đổi pin thay đổi, đọc bản mới nhất.|Đọc bản mới||P
+>Swap policies change, read the latest.
+Chọn đúng kiểu thì khách đỡ lo mỗi ngày.|Đỡ lo mỗi ngày||XN
+>The right type saves daily worry.
+Tư vấn theo đời sống khách, không theo hoa hồng.|Theo đời sống khách||V
+>Advise by their life, not your commission.
+@203|1
+Bán xe xong một tuần, gọi hỏi thăm khách.|Gọi sau một tuần||P
+>A week after sale, call the customer.
+Hỏi xe chạy ổn không, sạc có gì lạ không.|Hỏi thăm||H
+>Ask how it rides and charges.
+Khách có thắc mắc nhỏ thì giải đáp liền.|Giải đáp liền||N
+>Answer small questions right away.
+Lỗi nhỏ thì hẹn ghé kiểm tra.|Hẹn ghé||G
+>Small issues? Book a check.
+Gọi ngắn thôi, đừng quảng cáo thêm.|Gọi ngắn||D
+>Keep it short, no sales pitch.
+Ghi lại vào sổ khách.|Ghi sổ khách||X
+>Note it in the customer log.
+Một cuộc gọi làm khách nhớ tiệm cả năm.|Nhớ cả năm||T
+>One call makes them remember you all year.
+Bán xong mới là bắt đầu chăm khách.|Bắt đầu chăm||V
+>The sale is where care begins.
+@204|2
+Khách hỏi anh Vũ: đổi pin với thay pin khác gì?|Đổi hay thay||K
+>A customer asked Vu: swapping vs replacing batteries?
+Anh Vũ trả lời lộn xộn, khách càng rối.|Khách rối||C
+>His muddled answer confused them more.
+Thầy chỉ: đổi pin là đổi ở trạm, pin của hệ thống.|Đổi là ở trạm||N
+>I explained: swapping is at stations, system batteries.
+Thay pin là mua pin mới cho xe của mình khi pin cũ chai.|Thay là mua mới||S
+>Replacing is buying a new one when yours fades.
+Mỗi cách có chi phí riêng, theo chính sách từng hãng.|Chi phí riêng||TI
+>Each has its own cost by brand policy.
+Vẽ ra giấy cho khách dễ hiểu.|Vẽ ra giấy||P
+>Sketch it on paper.
+Khách hiểu rồi tự chọn kiểu hợp mình.|Tự chọn||XN
+>Once clear, they choose.
+Giải thích đơn giản là bán hàng giỏi.|Đơn giản||V
+>Simple explanation is great selling.
+@205|3
+Xe ngâm nước mưa, tiệm dặn khách ba điều.|Xe ngâm nước||D
+>Bike soaked in rain: three tips.
+Ba điều này.|3 điều||N
+>These three.
+Một: đừng cố chạy, đừng bật nguồn liên tục.|Điều 1|Đừng cố chạy|C|01 Dừng lại
+>One: don't force it, don't keep switching on.
+Hai: dắt chỗ cao, để khô, đừng sạc ngay.|Điều 2|Để khô|S|02 Để khô
+>Two: move it high, let it dry, don't charge yet.
+Ba: mang tới tiệm kiểm điện, kiểm pin.|Điều 3|Đến tiệm|G|03 Kiểm tra
+>Three: bring it in for electrical and battery checks.
+Mùa mưa nên nhắn tin nhắc khách trước.|Nhắc trước mùa mưa||P
+>Message reminders before rainy season.
+Hướng dẫn kịp, đỡ hỏng lớn.|Đỡ hỏng lớn||H
+>Timely advice prevents big damage.
+Tiệm nhắc trước, khách nhớ ơn.|Nhớ ơn||V
+>Warn ahead, earn gratitude.
+@206|1
+Thuê pin, thuê xe theo ngày, tiệm nói sao cho đúng?|Thuê theo ngày||TI
+>Battery or bike rental by day: how to explain right?
+Clip thuê xe theo ngày đang được nhiều người xem.|Nhiều người xem||P
+>Daily rental clips get lots of views.
+Nói rõ giá mỗi ngày, giá mỗi tháng.|Giá ngày, tháng||G
+>State daily and monthly prices.
+Nói rõ sau bao lâu thì xe thuộc về khách, nếu có.|Khi nào sở hữu||XN
+>Say when ownership transfers, if ever.
+Tính tổng tiền so với mua đứt, cho khách so.|So tổng tiền||H
+>Compare total cost with buying outright.
+Ai chịu sửa, ai chịu pin trong thời gian thuê.|Ai chịu sửa||S
+>Who pays repairs and battery during rental.
+Chương trình là của hãng thì đọc bản mới nhất.|Đọc bản mới||N
+>For brand programs, read the latest terms.
+Nói đủ, khách tự quyết.|Nói đủ||V
+>Tell it all, let them decide.
+@207|4
+Thầy ơi, khách đòi đổi xe mới vì vết xước nhỏ, sao đây?|Đòi đổi xe mới||K
+>Teacher, a customer wants a new bike over a tiny scratch.
+Nghe khách hết, hiểu khách khó chịu thật.|Hiểu khách||N
+>Listen, understand their frustration.
+Xem lỗi có đúng diện đổi mới theo chính sách không.|Theo chính sách||P
+>Check if it qualifies for replacement.
+Không đúng diện thì sửa đẹp, dặm sơn, miễn phí.|Sửa đẹp miễn phí||G
+>If not, fix it nicely, free.
+Tặng thêm món nhỏ cho khách vui.|Tặng thêm||XN
+>Add a small gift.
+Đừng hứa đổi mới rồi không làm được.|Đừng hứa suông||C
+>Never promise a swap you can't deliver.
+Khách thấy tiệm có lòng, thường sẽ dịu.|Khách dịu||H
+>Seeing your goodwill, they usually soften.
+Lỗi nhỏ xử lý lớn lòng, khách thành khách quen.|Lớn lòng||V
+>Small fault, big heart: a regular is born.
+@208|2
+Xe chị Hồng hư cùng một lỗi lần thứ ba.|Lỗi lần ba||C
+>Hong's bike failed the same way a third time.
+Chị mệt, tiệm cũng ngại.|Ai cũng mệt||B
+>She's tired, the shop is embarrassed.
+Thầy nói: lần ba là phải tìm gốc, không vá nữa.|Tìm gốc||N
+>I say: the third time, find the root, stop patching.
+Kiểm toàn bộ hệ điện, không chỉ chỗ hư.|Kiểm toàn bộ||G
+>Check the whole electrical system.
+Không tìm ra thì báo hãng, xin đổi linh kiện hoặc đổi xe.|Báo hãng||P
+>If not found, escalate to the brand.
+Trong lúc chờ, cho chị mượn xe đi làm.|Cho mượn xe||XN
+>Lend her a bike meanwhile.
+Xử lý dứt điểm, chị Hồng giới thiệu cả cơ quan.|Giới thiệu cơ quan||T
+>Fixed for good, Hong referred her whole office.
+Sửa tận gốc một lần, hơn vá ba lần.|Tận gốc||V
+>Fix the root once beats patching thrice.
+@209|1
+Tủ đổi pin nuốt pin, khách hoảng, tiệm chỉ sao?|Tủ nuốt pin||S
+>The swap cabinet swallowed the battery. How to guide customers?
+Clip xử lý lỗi này có hơn triệu người xem.|Triệu người xem||P
+>A clip on this has over a million views.
+Bình tĩnh, chụp màn hình tủ và mã giao dịch.|Chụp màn hình||G
+>Stay calm, photograph the screen and transaction code.
+Gọi tổng đài của hệ thống đổi pin ngay tại chỗ.|Gọi tổng đài||H
+>Call the swap network's hotline on the spot.
+Đừng cạy tủ, đừng tự mở.|Đừng cạy||C
+>Don't pry or open it.
+Tiệm lưu sẵn số tổng đài, dán trong cốp cho khách.|Lưu số tổng đài||XN
+>Keep the hotline number in the seat box.
+Khách gọi tiệm thì tiệm hướng dẫn từng bước.|Hướng dẫn từng bước||N
+>If they call you, guide step by step.
+Lúc khách hoảng, một lời chỉ rõ là ân tình.|Chỉ rõ là ân tình||V
+>In a panic, clear guidance is a kindness.
+@210|3
+Phiếu kiểm tra xe định kỳ, tiệm nên có.|Phiếu kiểm tra||P
+>A periodic inspection card every shop should have.
+Phiếu gồm ba phần.|3 phần||N
+>Three sections.
+Một: thắng, lốp, đèn, còi.|Phần 1|An toàn|XN|01 An toàn
+>One: brakes, tires, lights, horn.
+Hai: pin, sạc, dây điện, điều khiển.|Phần 2|Điện|S|02 Điện
+>Two: battery, charger, wiring, controller.
+Ba: ngày hẹn lần sau, chữ ký thợ.|Phần 3|Hẹn lần sau|D|03 Hẹn
+>Three: next date, mechanic's signature.
+Khách giữ một bản, tiệm giữ một bản.|Mỗi bên một bản||G
+>Each side keeps a copy.
+Phiếu nhắc khách quay lại đúng hẹn.|Nhắc quay lại||H
+>The card brings them back on time.
+Tờ giấy nhỏ, giữ khách lâu.|Giữ khách lâu||V
+>A small card keeps customers long.

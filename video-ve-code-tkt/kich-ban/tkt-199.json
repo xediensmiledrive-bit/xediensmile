@@ -1,0 +1,301 @@
+{
+ "ten": "Đề 199 - Gắn thêm bình cho xe điện, nên hay không",
+ "nhom": "Giao xe, bảo hành và pin",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-199",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@nghiasuaxedien/video/7624115348664519957",
+   "nen_tang": "TikTok",
+   "view": "343500",
+   "tieu_de": "Giải pháp cho anh em đi xe điện 133 thích gắn nhiều bình#dichvusuaxedientainhanghiasuaxedien #cuuhoxedientainhahochiminh"
+  },
+  {
+   "link": "https://www.tiktok.com/@nghiasuaxedien/video/7588123146901966100",
+   "nen_tang": "TikTok",
+   "view": "417600",
+   "tieu_de": "Nâng cấp xe điện Samurai DK bike lên 5 bình#nghiasuaxedientainha #nghiasuaxedien #cuuhoxedientainhahochiminh #suaxedient"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Anh Bảo muốn gắn thêm bình để xe đi xa hơn.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Bao wanted extra batteries for more range.",
+   "tieu_de": "Gắn thêm bình",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Clip gắn thêm bình trên mạng nhiều người xem lắm.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Extra-battery clips get lots of views.",
+   "tieu_de": "Clip nhiều view",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy nói: gắn thêm là đụng tới điện áp, điều khiển, khung xe.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I say: it affects voltage, controller, frame.",
+   "tieu_de": "Đụng nhiều thứ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Làm sai thì nóng dây, hỏng điều khiển, có khi cháy.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Done wrong: hot wires, fried controller, even fire.",
+   "tieu_de": "Làm sai nguy hiểm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe đã độ thì mất bảo hành hãng.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Modified bikes lose brand warranty.",
+   "tieu_de": "Mất bảo hành",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy khuyên chọn xe có quãng đường đủ dùng ngay từ đầu.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Better to buy a bike with enough range from the start.",
+   "tieu_de": "Chọn đúng từ đầu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Anh Bảo đổi qua mẫu pin lớn hơn, yên tâm đi.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Bao switched to a bigger-battery model, worry-free.",
+   "tieu_de": "Đổi mẫu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đi xa bằng xe đúng, không bằng xe độ.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Go far with the right bike, not a modded one.",
+   "tieu_de": "Xe đúng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

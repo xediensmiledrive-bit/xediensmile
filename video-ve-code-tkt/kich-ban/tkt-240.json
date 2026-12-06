@@ -1,0 +1,307 @@
+{
+ "ten": "Đề 240 - Nhân viên giỏi muốn ra mở tiệm riêng",
+ "nhom": "Nhân viên",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-240",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/DAkJzUpdyo0",
+   "nen_tang": "YouTube Shorts",
+   "view": "159039",
+   "tieu_de": "TOÀN CẢNH SIÊU SỰ KIỆN KHAI TRƯƠNG CỬA HÀNG XE ĐIỆN MOVE THỨ 299 | MOVE"
+  },
+  {
+   "link": "https://www.tiktok.com/@tiem_tra_moc_cau/video/7666265080501177618",
+   "nen_tang": "TikTok",
+   "view": "134000",
+   "tieu_de": "Dạo này nhiều anh chị hỏi My dùng gì để quản lý nhân sự khi mở quán hoặc muốn nhân rộng thêm chi nhánh, thì đây nha!😆 #i"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Cậu Minh làm tiệm ba năm, giờ muốn ra mở tiệm riêng.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Minh worked three years and wants his own shop.",
+   "tieu_de": "Muốn mở riêng",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Chủ tiệm buồn, sợ mất khách.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "The owner was sad, afraid of losing customers.",
+   "tieu_de": "Sợ mất khách",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy khuyên: mừng cho người giỏi, chúc phúc đàng hoàng.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I advised: be glad for a talented person, bless them.",
+   "tieu_de": "Chúc phúc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nói rõ chuyện khách cũ, giữ tình nghĩa.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Talk openly about old customers, keep goodwill.",
+   "tieu_de": "Nói rõ khách cũ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Có khi Minh lấy hàng sỉ từ tiệm mình.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Minh might even buy wholesale from you.",
+   "tieu_de": "Lấy hàng sỉ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ra đi đẹp thì thành bạn làm ăn.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "A good parting makes a business ally.",
+   "tieu_de": "Thành bạn làm ăn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiệm đào tạo được người giỏi là tiệm có tiếng.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "A shop that trains talent earns a name.",
+   "tieu_de": "Có tiếng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Người đi mang theo tiếng tốt của tiệm mình.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "They carry your good name with them.",
+   "tieu_de": "Mang tiếng tốt",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

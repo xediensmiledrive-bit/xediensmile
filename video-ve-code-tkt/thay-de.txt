@@ -28,7 +28,7 @@
 261|An toàn, sạc và giấy tờ|Doanh thu dưới một tỷ, tiệm xe lưu ý gì|43683040520,35510191367
 262|An toàn, sạc và giấy tờ|Ngân hàng báo giao dịch cho thuế, tiệm xe nên làm gì|40793189650,75829497095
 265|An toàn, sạc và giấy tờ|Kê khai thuế năm nay cho tiệm xe nhỏ|35510191367,44647515399
-270|An toàn, sạc và giấy tờ|Hóa đơn điện tử cho tiệm xe, chuẩn bị từ bây giờ|84789202184
+270|An toàn, sạc và giấy tờ|Ngưỡng hóa đơn điện tử đang được xem xét, tiệm theo dõi sao|84789202184
 272|Quảng bá tiệm|Livestream bán xe, coi chừng nhầm vai|efZcWHyoRkc
 273|Quảng bá tiệm|Clip mở hộp xe mới, tiệm nhỏ quay sao cho hút|36202960136,74673292551
 275|Quảng bá tiệm|Clip test độ bền xe, vì sao triệu người xem|57043170581,57725973767
@@ -46,7 +46,7 @@
 321|Giữ khách và mở rộng|Mở cửa hàng lần ba, cái gì phải chuẩn trước|63213825297,987941702929
 322|Giữ khách và mở rộng|Hơn sáu mươi tuổi vẫn học nghề, tiệm già mà không cũ|19920698641
 323|Giữ khách và mở rộng|Thợ sửa xe máy có nên học sửa xe điện|53411050769,15116913937
-326|Giữ khách và mở rộng|Dịch vụ sửa xe điện tại nhà, tiệm có nên mở|21850451221,32913214741
+326|Giữ khách và mở rộng|Sửa xe điện lưu động, tiệm mở thêm được không|21850451221,32913214741
 327|Giữ khách và mở rộng|Học nghề xong về mở tiệm, vì sao người này tự tin|21770976529,95190357264
 328|Giữ khách và mở rộng|Nâng cấp động cơ xe điện cho khách, làm sao cho chắc|14844040468,55788172565
 329|Giữ khách và mở rộng|Mười năm làm tiệm xe, Thầy rút ra điều gì|21363311893,21770976529

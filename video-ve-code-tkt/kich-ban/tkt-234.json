@@ -1,0 +1,318 @@
+{
+ "ten": "Đề 234 - Dạy nhân viên mới thuộc xe trong một tuần",
+ "nhom": "Nhân viên",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-234",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@tiem_tra_moc_cau/video/7666265080501177618",
+   "nen_tang": "TikTok",
+   "view": "134000",
+   "tieu_de": "Dạo này nhiều anh chị hỏi My dùng gì để quản lý nhân sự khi mở quán hoặc muốn nhân rộng thêm chi nhánh, thì đây nha!😆 #i"
+  },
+  {
+   "link": "https://www.tiktok.com/@nguoicamtien/video/7713943722114714886",
+   "nen_tang": "TikTok",
+   "view": "87300",
+   "tieu_de": "Bán hàng đắt khách, doanh thu tăng mà vẫn thiếu vốn kinh doanh? 🤔 Nhiều chủ shop không thiếu khách, chỉ thiếu dòng tiền "
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Dạy nhân viên mới thuộc xe trong một tuần.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Teach a new hire the bikes in one week.",
+   "tieu_de": "Thuộc xe một tuần",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chia ba phần.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Three parts.",
+   "tieu_de": "3 phần",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: hai ngày đầu, thuộc tên mẫu, giá, màu.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One: days one and two, names, prices, colors.",
+   "tieu_de": "Phần 1",
+   "so": "Tên và giá",
+   "chuong": "01 Mẫu xe",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: ngày ba, bốn, học pin, sạc, quãng đường thật.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Two: days three and four, battery, charging, real range.",
+   "tieu_de": "Phần 2",
+   "so": "Pin và sạc",
+   "chuong": "02 Pin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: cuối tuần, đóng vai bán cho chủ tiệm.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Three: weekend, role-play selling to the owner.",
+   "tieu_de": "Phần 3",
+   "so": "Đóng vai",
+   "chuong": "03 Thực hành",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mỗi ngày tự chạy thử một mẫu.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Test-ride one model daily.",
+   "tieu_de": "Chạy thử mỗi ngày",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Không biết thì nói em hỏi lại, đừng đoán.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Unsure? Say you'll check, never guess.",
+   "tieu_de": "Đừng đoán",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một tuần học kỹ, cả năm bán vững.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One week of study, a year of solid selling.",
+   "tieu_de": "Bán vững",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

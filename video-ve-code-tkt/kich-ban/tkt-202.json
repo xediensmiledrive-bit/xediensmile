@@ -1,0 +1,315 @@
+{
+ "ten": "Đề 202 - Xe đổi pin hay xe pin rời, tư vấn khách thế nào",
+ "nhom": "Giao xe, bảo hành và pin",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-202",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7615622168600251668",
+   "nen_tang": "TikTok",
+   "view": "459400",
+   "tieu_de": "Evo Max 2026 đổi pin đã sẵn hàng tại Lâm Fast #vinfasttaysaigon #lamfast #viper #evomax #feliz2 @ALO LÂM FAST"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7605415517007924500",
+   "nen_tang": "TikTok",
+   "view": "409200",
+   "tieu_de": "Vinfast Tăng thời hạn đổi pin miễn phí đến tháng 06/2028 #vinfasttaysaigon #lamfast #evomax #feliz2 #viper @ALO LÂM FAST"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, khách hỏi xe đổi pin hay xe pin rời, tư vấn sao?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, battery-swap bikes or removable-battery bikes?",
+   "tieu_de": "Đổi pin hay pin rời",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Xe đổi pin hợp người đi nhiều, gần trạm đổi.",
+   "nen": "ngay",
+   "hinh": [
+    "toa-nha",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Swap bikes suit heavy riders near stations.",
+   "tieu_de": "Gần trạm đổi",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe pin rời hợp người sạc ở nhà, đi quãng vừa.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Removable batteries suit home chargers, moderate rides.",
+   "tieu_de": "Sạc ở nhà",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hỏi khách gần nhà có trạm đổi không.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Ask if there's a station near them.",
+   "tieu_de": "Có trạm không",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nói rõ chi phí thuê pin hay mua pin theo chính sách hãng.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Explain rental versus purchase costs per brand policy.",
+   "tieu_de": "Chi phí pin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chính sách đổi pin thay đổi, đọc bản mới nhất.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Swap policies change, read the latest.",
+   "tieu_de": "Đọc bản mới",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chọn đúng kiểu thì khách đỡ lo mỗi ngày.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "The right type saves daily worry.",
+   "tieu_de": "Đỡ lo mỗi ngày",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tư vấn theo đời sống khách, không theo hoa hồng.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Advise by their life, not your commission.",
+   "tieu_de": "Theo đời sống khách",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

@@ -1,0 +1,303 @@
+{
+ "ten": "Đề 250 - Cho nhân viên nghỉ việc mà không mang tiếng",
+ "nhom": "Nhân viên",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-250",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/DAkJzUpdyo0",
+   "nen_tang": "YouTube Shorts",
+   "view": "159039",
+   "tieu_de": "TOÀN CẢNH SIÊU SỰ KIỆN KHAI TRƯƠNG CỬA HÀNG XE ĐIỆN MOVE THỨ 299 | MOVE"
+  },
+  {
+   "link": "https://www.tiktok.com/@tiem_tra_moc_cau/video/7666265080501177618",
+   "nen_tang": "TikTok",
+   "view": "134000",
+   "tieu_de": "Dạo này nhiều anh chị hỏi My dùng gì để quản lý nhân sự khi mở quán hoặc muốn nhân rộng thêm chi nhánh, thì đây nha!😆 #i"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Tiệm cần cho một nhân viên nghỉ việc.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "The shop needed to let someone go.",
+   "tieu_de": "Cho nghỉ việc",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Chủ tiệm nói gấp, nhân viên ra đi nói xấu khắp nơi.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Done abruptly, the ex-staffer spread bad words.",
+   "tieu_de": "Nói xấu",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy khuyên: báo trước, nói lý do thật, nhẹ nhàng.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I advised: notice, real reasons, gently.",
+   "tieu_de": "Báo trước nhẹ nhàng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Trả đủ lương, đủ phần đã hứa.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Pay everything owed.",
+   "tieu_de": "Trả đủ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bàn giao rõ tiền, đồ, khách đang theo.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Clear handover of cash, items, ongoing customers.",
+   "tieu_de": "Bàn giao rõ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cảm ơn những gì người đó đã làm.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Thank them for their work.",
+   "tieu_de": "Cảm ơn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ra đi tử tế, ít ai nói xấu.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "A kind exit means few bad words.",
+   "tieu_de": "Ra đi tử tế",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cách cho người nghỉ nói lên chủ tiệm là ai.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "How you let people go shows who you are.",
+   "tieu_de": "Chủ tiệm là ai",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

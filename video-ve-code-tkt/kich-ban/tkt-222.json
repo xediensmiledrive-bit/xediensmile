@@ -1,0 +1,298 @@
+{
+ "ten": "Đề 222 - Sửa lấy liền hay hẹn ngày, nói rõ",
+ "nhom": "Sửa chữa và hậu mãi",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-222",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7582361785622121729",
+   "nen_tang": "TikTok",
+   "view": "406900",
+   "tieu_de": "Ae sửa xe điện đã gặp ca như này chưa - Dương Xe Điện Dạy Nghề #suaxedien #daynghexedien #duongxedien #kinhdoanhxedien #"
+  },
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7581619438210780417",
+   "nen_tang": "TikTok",
+   "view": "405700",
+   "tieu_de": "anh em thợ sửa xe điện mới rất sợ - Dương Xe Điện Dạy Nghề sửa xe #suaxedien #daynghexedien #duongxedien #kinhdoanhxedie"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Anh Phát hứa sửa lấy liền, ba tiếng sau khách vẫn chờ.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Phat promised a quick fix, three hours later they still waited.",
+   "tieu_de": "Hứa lấy liền",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Khách lỡ việc, giận cả tiệm.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "The customer missed work, angry.",
+   "tieu_de": "Lỡ việc",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy nói: lỗi nhỏ thì lấy liền, lỗi lớn thì hẹn ngày.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I say: small faults now, big ones by appointment.",
+   "tieu_de": "Nhỏ liền, lớn hẹn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Kiểm xong mới hứa giờ trả.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Inspect before promising a time.",
+   "tieu_de": "Kiểm rồi hứa",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Trễ thì gọi báo trước, đừng để khách chờ không.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Running late? Call ahead.",
+   "tieu_de": "Trễ thì báo",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Lỗi lớn mà khách cần đi, cho mượn xe.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Big job, they need to go? Lend a bike.",
+   "tieu_de": "Cho mượn xe",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Giờ anh Phát nói giờ nào trả giờ đó.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Now Phat returns bikes when he says.",
+   "tieu_de": "Đúng giờ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hứa ít giờ mà giữ đúng, hơn hứa nhanh mà trễ.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "A modest promise kept beats a fast one broken.",
+   "tieu_de": "Giữ đúng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

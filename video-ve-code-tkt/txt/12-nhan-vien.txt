@@ -1,0 +1,338 @@
+@231|4
+Thầy ơi, tuyển nhân viên bán hàng đầu tiên, chọn ai?|Nhân viên đầu tiên||K
+>Teacher, who should be my first salesperson?
+Chọn người nói chuyện dễ chịu, chịu học.|Dễ chịu, chịu học||N
+>Pick someone pleasant and willing to learn.
+Biết xe chưa cần lắm, dạy được.|Dạy được||XN
+>Bike knowledge can be taught.
+Thật thà quan trọng hơn khéo nói.|Thật thà hơn khéo||H
+>Honesty beats smooth talk.
+Cho đứng thử vài ngày, xem cách chào khách.|Đứng thử||T
+>Trial a few days, watch how they greet.
+Hỏi tình huống: khách trả giá dữ thì em làm sao.|Hỏi tình huống||P
+>Ask scenarios: what if a customer haggles hard?
+Người đầu tiên sẽ thành khuôn cho người sau.|Thành khuôn||G
+>The first hire becomes the model for the rest.
+Chọn đúng người đầu, tiệm đi đúng hướng.|Đúng hướng||V
+>Right first hire, right direction.
+@232|2
+Chú Ba cho cháu vào tiệm làm, không nói rõ lương, giờ giấc.|Cháu vào làm||H
+>Ba hired his nephew with no clear pay or hours.
+Cháu đi trễ, lấy tiền két tiêu tạm.|Đi trễ, lấy tiền||C
+>The nephew came late, borrowed from the till.
+Chú ngại nói, tiệm rối.|Ngại nói||B
+>Ba felt awkward, the shop got messy.
+Thầy khuyên: người nhà làm, rõ ràng như người ngoài.|Rõ như người ngoài||N
+>I advised: family staff, same rules as anyone.
+Ghi lương, giờ làm, việc phải làm, ký tên.|Ghi và ký||P
+>Write pay, hours, duties, and sign.
+Tiền két ai cũng phải ghi sổ, kể cả người nhà.|Két ai cũng ghi||TI
+>Everyone logs the till, family too.
+Rõ ràng rồi, chú cháu lại vui vẻ.|Vui vẻ lại||T
+>With clarity, uncle and nephew got along again.
+Rõ việc thì giữ được tình.|Giữ được tình||V
+>Clear work keeps family close.
+@233|1
+Lương cứng hay hoa hồng cho nhân viên bán xe?|Lương hay hoa hồng||TI
+>Fixed salary or commission for salespeople?
+Toàn lương cứng thì nhân viên dễ thụ động.|Lương cứng thụ động||B
+>All salary can breed passivity.
+Toàn hoa hồng thì dễ ép khách để bán.|Hoa hồng dễ ép||C
+>All commission can push customers.
+Nên có lương cứng đủ sống, cộng hoa hồng vừa phải.|Cứng cộng hoa hồng||G
+>A livable base plus moderate commission.
+Thêm thưởng khi khách quay lại, khách khen.|Thưởng khách khen||H
+>Bonus for returning customers and praise.
+Ghi rõ cách tính, nhân viên tự tính được.|Tự tính được||P
+>Clear formula they can calculate themselves.
+Lương công bằng thì người giỏi ở lại.|Người giỏi ở lại||T
+>Fair pay keeps good people.
+Thưởng cho việc tốt với khách, không chỉ cho số bán.|Thưởng việc tốt||V
+>Reward good service, not just sales numbers.
+@234|3
+Dạy nhân viên mới thuộc xe trong một tuần.|Thuộc xe một tuần||XN
+>Teach a new hire the bikes in one week.
+Chia ba phần.|3 phần||N
+>Three parts.
+Một: hai ngày đầu, thuộc tên mẫu, giá, màu.|Phần 1|Tên và giá|X|01 Mẫu xe
+>One: days one and two, names, prices, colors.
+Hai: ngày ba, bốn, học pin, sạc, quãng đường thật.|Phần 2|Pin và sạc|S|02 Pin
+>Two: days three and four, battery, charging, real range.
+Ba: cuối tuần, đóng vai bán cho chủ tiệm.|Phần 3|Đóng vai|H|03 Thực hành
+>Three: weekend, role-play selling to the owner.
+Mỗi ngày tự chạy thử một mẫu.|Chạy thử mỗi ngày||K
+>Test-ride one model daily.
+Không biết thì nói em hỏi lại, đừng đoán.|Đừng đoán||P
+>Unsure? Say you'll check, never guess.
+Một tuần học kỹ, cả năm bán vững.|Bán vững||V
+>One week of study, a year of solid selling.
+@235|2
+Nhân viên mới nói với khách xe đi được xa gấp rưỡi thực tế.|Tư vấn sai||C
+>A new hire overstated range by half.
+Khách mua về, chạy không tới, quay lại giận.|Khách giận||B
+>The customer came back angry.
+Chủ tiệm xin lỗi khách, hỗ trợ thêm dịch vụ.|Xin lỗi khách||H
+>The owner apologized, added service.
+Thầy dặn: không mắng nhân viên trước khách.|Không mắng trước khách||N
+>I say: never scold staff in front of customers.
+Sau đó ngồi lại, chỉ cách nói con số thật.|Chỉ con số thật||P
+>Later, sit down and teach real numbers.
+In bảng thông số thật để nhân viên đọc theo.|Bảng thông số||G
+>Print a real spec sheet to follow.
+Từ đó tiệm không còn nói quá.|Không nói quá||T
+>No more exaggerating since.
+Sửa người bằng cách dạy, không bằng cách mắng.|Dạy không mắng||V
+>Correct people by teaching, not scolding.
+@236|1
+Nhân viên giữ tiền mặt, quy định rõ.|Giữ tiền mặt||TI
+>Staff handling cash need clear rules.
+Đầu ca đếm két, ghi số, hai người ký.|Đầu ca đếm||P
+>Count the till at shift start, both sign.
+Thu tiền có phiếu, chi tiền có chữ ký chủ.|Thu chi có phiếu||G
+>Receipts for income, owner signs expenses.
+Không cho mượn tiền két, kể cả tạm.|Không mượn két||C
+>No borrowing from the till, ever.
+Cuối ca đếm lại, khớp sổ mới giao.|Cuối ca khớp||D
+>Recount at shift end before handover.
+Ưu tiên chuyển khoản để đỡ giữ tiền mặt.|Ưu tiên chuyển khoản||H
+>Prefer transfers to reduce cash.
+Quy định rõ là bảo vệ cả nhân viên.|Bảo vệ nhân viên||N
+>Clear rules protect staff too.
+Tiền rõ thì lòng tin không sứt.|Lòng tin không sứt||V
+>Clear money keeps trust whole.
+@238|4
+Thầy ơi, nhân viên nghỉ ngang đúng mùa cao điểm, sao đây?|Nghỉ ngang||K
+>Teacher, a staffer quit mid peak season.
+Bình tĩnh, chia lại việc cho người còn lại.|Chia lại việc||N
+>Stay calm, redistribute work.
+Chủ tiệm đứng bán, ưu tiên khách đang chờ.|Chủ đứng bán||T
+>The owner sells, prioritize waiting customers.
+Gọi người phụ quen, người nhà hỗ trợ tạm.|Người phụ tạm||H
+>Call familiar helpers or family.
+Sau mùa, viết sổ tay để người mới học nhanh.|Viết sổ tay||P
+>After the season, write a handbook for quick training.
+Hợp đồng ghi rõ báo trước bao lâu khi nghỉ.|Báo trước khi nghỉ||G
+>Contracts state notice periods.
+Luôn có một người dự phòng biết việc.|Người dự phòng||Q
+>Always have a trained backup.
+Tiệm không dựa vào một người thì không sập vì một người.|Không dựa một người||V
+>Don't rely on one person, don't collapse over one.
+@239|3
+Khen thưởng nhân viên ngoài tiền, ba cách.|Thưởng ngoài tiền||H
+>Rewarding staff beyond money, three ways.
+Ba cách này.|3 cách||N
+>These three.
+Một: khen trước mặt mọi người khi làm tốt.|Cách 1|Khen công khai|T|01 Lời khen
+>One: praise publicly when they do well.
+Hai: cho học thêm nghề, thêm kỹ năng.|Cách 2|Cho học thêm|P|02 Học thêm
+>Two: let them learn new skills.
+Ba: giao việc lớn hơn, tin tưởng hơn.|Cách 3|Giao việc lớn|Q|03 Tin tưởng
+>Three: give bigger tasks, more trust.
+Người được tin thường làm hết lòng.|Hết lòng||G
+>Trusted people give their all.
+Tiền giữ người một tháng, lòng tin giữ người nhiều năm.|Giữ nhiều năm||V
+>Money keeps people a month, trust keeps them years.
+@240|2
+Cậu Minh làm tiệm ba năm, giờ muốn ra mở tiệm riêng.|Muốn mở riêng||K
+>Minh worked three years and wants his own shop.
+Chủ tiệm buồn, sợ mất khách.|Sợ mất khách||B
+>The owner was sad, afraid of losing customers.
+Thầy khuyên: mừng cho người giỏi, chúc phúc đàng hoàng.|Chúc phúc||N
+>I advised: be glad for a talented person, bless them.
+Nói rõ chuyện khách cũ, giữ tình nghĩa.|Nói rõ khách cũ||H
+>Talk openly about old customers, keep goodwill.
+Có khi Minh lấy hàng sỉ từ tiệm mình.|Lấy hàng sỉ||X
+>Minh might even buy wholesale from you.
+Ra đi đẹp thì thành bạn làm ăn.|Thành bạn làm ăn||G
+>A good parting makes a business ally.
+Tiệm đào tạo được người giỏi là tiệm có tiếng.|Có tiếng||T
+>A shop that trains talent earns a name.
+Người đi mang theo tiếng tốt của tiệm mình.|Mang tiếng tốt||V
+>They carry your good name with them.
+@241|1
+Đồng phục và bảng tên, khách tin hơn.|Đồng phục bảng tên||H
+>Uniforms and name tags build trust.
+Khách biết ai là nhân viên, dễ hỏi.|Dễ hỏi||K
+>Customers know who to ask.
+Bảng tên giúp khách gọi đúng tên, nhớ người tư vấn.|Nhớ người tư vấn||P
+>Name tags help them remember who helped.
+Áo cùng màu, sạch, gọn.|Gọn sạch||T
+>Same color, clean, neat.
+Không cần đắt, cần đều.|Không cần đắt||TI
+>Not expensive, just consistent.
+Nhân viên mặc đồng phục cũng giữ ý hơn.|Giữ ý hơn||N
+>Uniformed staff carry themselves better.
+Chụp ảnh đăng mạng, tiệm trông chuyên nghiệp.|Trông chuyên nghiệp||XN
+>Photos online look professional.
+Chi tiết nhỏ làm nên hình ảnh lớn.|Hình ảnh lớn||V
+>Small details make a big image.
+@243|2
+Khách chê xe, nhân viên cãi tay đôi.|Cãi tay đôi||C
+>A customer criticized a bike, the staffer argued back.
+Khách bỏ về, còn đăng lên mạng.|Đăng lên mạng||B
+>They left and posted about it.
+Thầy dạy: khách chê thì cảm ơn, hỏi thêm.|Cảm ơn, hỏi thêm||N
+>I teach: when criticized, thank and ask more.
+Khách đúng thì nhận, khách sai thì giải thích nhẹ.|Đúng nhận, sai giải thích||H
+>If right, accept; if wrong, explain gently.
+Thấy căng thì gọi chủ tiệm ra.|Gọi chủ ra||G
+>If tense, call the owner.
+Chủ tiệm trả lời bài đăng lịch sự, mời quay lại.|Trả lời lịch sự||P
+>The owner replied politely, inviting them back.
+Khách đổi giọng, còn khen tiệm biết điều.|Khen biết điều||T
+>The customer softened, praised the shop.
+Thắng khách một câu là thua cả tiệm.|Đừng thắng khách||V
+>Win an argument, lose the shop.
+@246|1
+Viết sổ tay bán hàng cho nhân viên.|Sổ tay bán hàng||P
+>Write a sales handbook for staff.
+Trang một: cách chào, ba câu hỏi khách.|Chào và hỏi||H
+>Page one: greeting, three questions.
+Trang hai: thông số thật từng mẫu.|Thông số thật||X
+>Page two: real specs per model.
+Trang ba: trả lời khi khách trả giá, khi khách lo cháy nổ.|Câu trả lời mẫu||S
+>Page three: answers for haggling and fire worries.
+Trang bốn: quy trình giao xe, bảo hành.|Giao xe, bảo hành||G
+>Page four: handover and warranty process.
+Viết đơn giản, ai đọc cũng làm được.|Viết đơn giản||N
+>Keep it simple, anyone can follow.
+Cập nhật khi có mẫu mới, chính sách mới.|Cập nhật||Q
+>Update with new models and policies.
+Sổ tay tốt là chủ tiệm có mặt mọi lúc.|Chủ có mặt||V
+>A good handbook is the owner, always present.
+@247|4
+Thầy ơi, đánh giá nhân viên sao cho công bằng?|Đánh giá công bằng||K
+>Teacher, how to evaluate staff fairly?
+Bằng việc làm, không bằng cảm giác thích hay không.|Bằng việc||N
+>By work, not by liking.
+Ghi số khách tư vấn, số khách mua, khách quay lại.|Ghi số||P
+>Track customers advised, sales, returns.
+Ghi lời khen, lời phàn nàn của khách.|Khen và phàn nàn||H
+>Log praise and complaints.
+Mỗi tháng ngồi lại nói chuyện một lần.|Mỗi tháng một lần||D
+>Sit down once a month.
+Khen cái tốt trước, góp ý cái cần sửa sau.|Khen trước góp sau||G
+>Praise first, then improvements.
+Nhân viên thấy rõ, tự cố gắng.|Tự cố gắng||T
+>Clear feedback motivates.
+Công bằng là giữ được người tốt.|Giữ người tốt||V
+>Fairness keeps good people.
+@248|3
+Nhân viên bán thêm phụ kiện, thưởng sao cho đúng?|Thưởng phụ kiện||XN
+>Rewarding accessory sales correctly?
+Ba nguyên tắc.|3 nguyên tắc||N
+>Three principles.
+Một: thưởng theo phụ kiện khách thật sự cần.|Nguyên tắc 1|Khách cần|H|01 Đúng nhu cầu
+>One: reward items customers truly need.
+Hai: không thưởng nếu khách phàn nàn bị ép mua.|Nguyên tắc 2|Không ép|C|02 Không ép
+>Two: no bonus if customers felt pushed.
+Ba: thưởng thêm khi khách quay lại mua tiếp.|Nguyên tắc 3|Khách quay lại|K|03 Lâu dài
+>Three: extra bonus when they return.
+Thưởng đúng thì nhân viên bán đúng.|Bán đúng||G
+>Right rewards, right selling.
+Bán thêm để giúp khách, không phải để vét túi khách.|Giúp khách||TI
+>Upsell to help, not to drain wallets.
+Cái mình thưởng là cái nhân viên làm theo.|Thưởng gì làm nấy||V
+>What you reward is what they do.
+@249|1
+Thử việc bao lâu là đủ?|Thử việc||D
+>How long should probation be?
+Đủ để thấy người đó qua một mùa đông khách và một mùa vắng.|Đông và vắng||K
+>Long enough to see busy and quiet times.
+Thường một, hai tháng là thấy được tính nết.|Một hai tháng||P
+>Usually one or two months reveals character.
+Ghi rõ việc cần học được sau thử việc.|Ghi việc cần học||G
+>List what they must learn.
+Giữa kỳ ngồi lại góp ý.|Giữa kỳ góp ý||H
+>Mid-way feedback.
+Thử việc vẫn trả lương đàng hoàng.|Trả lương đàng hoàng||TI
+>Pay properly during probation.
+Hết kỳ nói rõ có nhận hay không, vì sao.|Nói rõ||N
+>At the end, say clearly yes or no, and why.
+Thử kỹ đầu vào, đỡ khổ về sau.|Thử kỹ đầu vào||V
+>Test well at entry, fewer troubles later.
+@250|2
+Tiệm cần cho một nhân viên nghỉ việc.|Cho nghỉ việc||B
+>The shop needed to let someone go.
+Chủ tiệm nói gấp, nhân viên ra đi nói xấu khắp nơi.|Nói xấu||C
+>Done abruptly, the ex-staffer spread bad words.
+Thầy khuyên: báo trước, nói lý do thật, nhẹ nhàng.|Báo trước nhẹ nhàng||N
+>I advised: notice, real reasons, gently.
+Trả đủ lương, đủ phần đã hứa.|Trả đủ||TI
+>Pay everything owed.
+Bàn giao rõ tiền, đồ, khách đang theo.|Bàn giao rõ||P
+>Clear handover of cash, items, ongoing customers.
+Cảm ơn những gì người đó đã làm.|Cảm ơn||H
+>Thank them for their work.
+Ra đi tử tế, ít ai nói xấu.|Ra đi tử tế||G
+>A kind exit means few bad words.
+Cách cho người nghỉ nói lên chủ tiệm là ai.|Chủ tiệm là ai||V
+>How you let people go shows who you are.
+@237|3
+Bốn cấp quản lý trong tiệm, đừng dùng sai người.|4 cấp quản lý||G
+>Four management levels in a shop, don't misplace people.
+Tiệm nhỏ gom lại ba vai cần rõ.|3 vai||N
+>A small shop needs three clear roles.
+Một: người bán, lo khách và tư vấn.|Vai 1|Người bán|H|01 Bán
+>One: the seller, handling customers.
+Hai: người thợ, lo xe và bảo hành.|Vai 2|Người thợ|XN|02 Thợ
+>Two: the mechanic, handling bikes and warranty.
+Ba: người quản lý, lo tiền, hàng, lịch làm.|Vai 3|Quản lý|P|03 Quản lý
+>Three: the manager, handling money, stock, schedules.
+Thợ giỏi chưa chắc quản lý giỏi, đừng ép.|Đừng ép vai||C
+>A great mechanic isn't always a good manager.
+Đặt người đúng vai, ai cũng giỏi hơn.|Đúng vai||T
+>Right role, everyone shines.
+Dùng người đúng chỗ là nửa việc quản lý.|Đúng chỗ||V
+>Placing people right is half of management.
+@242|1
+Tiệm đông, quản lý nhân viên bằng phần mềm.|Phần mềm quản lý||P
+>Busy shop? Manage staff with software.
+Chấm công, lịch ca, doanh số từng người.|Chấm công, ca||D
+>Attendance, shifts, sales per person.
+Nhiều chủ cửa hàng đang hỏi dùng gì cho gọn.|Nhiều người hỏi||H
+>Many owners ask what to use.
+Chọn loại đơn giản, dùng được trên điện thoại.|Đơn giản||G
+>Choose something simple, phone-friendly.
+Nhập liệu đều mỗi ngày thì số mới đúng.|Nhập đều||X
+>Enter data daily for accurate numbers.
+Đừng dùng phần mềm để soi người, dùng để giúp người.|Giúp không soi||N
+>Use it to help, not to spy.
+Số rõ thì thưởng phạt công bằng.|Công bằng||TI
+>Clear numbers, fair rewards.
+Công cụ tốt, chủ tiệm bớt mệt.|Bớt mệt||V
+>Good tools, less tired owners.
+@244|4
+Thầy ơi, quản lý nhân viên tiệm xe theo nguyên tắc nào?|Nguyên tắc quản lý||K
+>Teacher, what principles for managing shop staff?
+Việc rõ: ai làm gì, ghi ra.|Việc rõ||P
+>Clear tasks: who does what, in writing.
+Giờ rõ: ca làm, giờ nghỉ.|Giờ rõ||D
+>Clear hours: shifts and breaks.
+Tiền rõ: lương, thưởng, cách tính.|Tiền rõ||TI
+>Clear money: pay, bonus, formula.
+Góp ý riêng, khen chung.|Góp riêng khen chung||H
+>Critique in private, praise in public.
+Chủ làm gương, đúng giờ, giữ lời.|Chủ làm gương||T
+>Owners lead by example.
+Năm điều đơn giản, làm đều mới khó.|Làm đều||G
+>Five simple rules, hard part is consistency.
+Quản người bằng cái rõ, giữ người bằng cái tình.|Rõ và tình||V
+>Manage with clarity, keep people with heart.
+@245|2
+Chị Linh làm quản lý cửa hàng tuần đầu, rối tung.|Quản lý tuần đầu||C
+>Linh's first week as store manager was chaos.
+Không biết việc nào trước, việc nào sau.|Việc nào trước||B
+>She didn't know what came first.
+Thầy đưa chị một danh sách mỗi ngày.|Danh sách mỗi ngày||N
+>I gave her a daily list.
+Sáng: kiểm két, kiểm xe trưng bày, họp năm phút.|Buổi sáng||D
+>Morning: till, display check, five-minute huddle.
+Trưa: xem lịch giao xe, lịch sửa.|Buổi trưa||P
+>Noon: delivery and repair schedules.
+Tối: đếm két, ghi sổ, khóa cửa, kiểm góc sạc.|Buổi tối||S
+>Evening: count, log, lock up, check chargers.
+Hai tuần sau, tiệm chạy êm.|Chạy êm||T
+>Two weeks later, the shop ran smoothly.
+Quản lý giỏi là làm đều những việc nhỏ.|Việc nhỏ đều||V
+>Good management is doing small things daily.
