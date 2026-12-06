@@ -59,12 +59,12 @@
     duLieu(ctx, c, vg, p) { const d = c.du_lieu, m = Math.max(...d), n = d.length, bw = 80, gap = (760 - bw * n) / Math.max(1, n - 1), day = KY + KH - 80;
       d.forEach((val, i) => { const h = 380 * val / m * de.ra(doan(p, i * .08, .5 + i * .08)), x = 160 + i * (bw + gap); ctx.save(); ctx.shadowColor = 'rgba(255,190,110,.7)'; ctx.shadowBlur = 30; ctx.fillStyle = i === n - 1 ? '#ffd27a' : '#8a939c'; ctx.fillRect(x, day - h, bw, h); ctx.restore(); }); },
     phuDe(ctx, chu, p, v, r) {
-      if (v <= 0) return; ctx.save(); const L = V.xepPhuDe(ctx, chu.toUpperCase(), '800 56px "Be Vietnam Pro"', 880); const y = Math.max(1250, Math.min(p.y, 1440 - L.h / 2));
+      if (v <= 0) return; ctx.save(); const L = V.xepPhuDe(ctx, chu.toUpperCase(), '800 56px "Be Vietnam Pro"', 880); const y = Math.max(KY + KH + 26 + L.h / 2, Math.min(p.y, 1515 - L.h / 2)); // 2.2: phụ đề 3 dòng không lấn lên khung tranh/nhãn
       V.vietPhuDe(ctx, L, p.x, y, { mau: '#ffffff', vien: '#0a0a0a', doVien: 12, mauNhan: VANG }); ctx.restore();
     },
     phu(ctx, st) {
       ctx.strokeStyle = 'rgba(0,0,0,.6)'; ctx.lineWidth = 6; ctx.strokeRect(0, KY, W, KH);
-      const ten = st.kb.ten_kenh; if (ten) { ctx.save(); ctx.globalAlpha = .9; const y = 1500; ctx.font = '700 30px "Be Vietnam Pro"'; const w = ctx.measureText(ten).width; const x = W / 2 - (w + 70) / 2;
+      const ten = st.kb.ten_kenh; if (ten) { ctx.save(); ctx.globalAlpha = .9; const y = 1572; ctx.font = '700 30px "Be Vietnam Pro"'; const w = ctx.measureText(ten).width; const x = W / 2 - (w + 70) / 2;
         ctx.fillStyle = '#0f1216'; ctx.beginPath(); ctx.arc(x + 24, y, 26, 0, 7); ctx.fill(); ctx.strokeStyle = VANG; ctx.lineWidth = 3; ctx.stroke(); V.vietChu(ctx, ten[0], x + 24, y + 1, { font: '800 26px "Be Vietnam Pro"', mau: VANG });
         V.vietChu(ctx, ten, x + 64, y, { font: '700 30px "Be Vietnam Pro"', mau: 'rgba(255,255,255,.85)', canh: 'left' }); ctx.restore(); }
       // chớp cắt cảnh ngắn

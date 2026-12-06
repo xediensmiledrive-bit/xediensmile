@@ -37,11 +37,15 @@
       V.vietChu(ctx, 'TIÊU ĐỀ', p.x - w / 2 + 8, p.y - 74, { font: MONO(20), mau: XANH, canh: 'left' });
     },
     chuong(ctx, chu, p, v) { if (v > 0) chuGo(ctx, '§ ' + chu.toUpperCase(), 80, 190, v, { font: MONO(28), mau: XANH, canh: 'left' }); },
+    boCuc(c, bc) { // 2.2: cảnh có cả so lẫn nhan thì số nhỏ lại, đặt giữa hình và nhãn, không đè nhau
+      if (bc.so && bc.nhan.length) { bc.so.y = 1010; bc.so.co = 100; bc.hinh.forEach(h => { h.y = 640; h.s = Math.min(h.s, 300); }); bc.nhan.forEach(n => { n.y = 1335; }); }
+      return bc;
+    },
     so(ctx, chu, p, v) {
-      if (v <= 0) return; ctx.save(); ctx.font = '800 ' + MONO(140); const he = Math.min(1, 860 / ctx.measureText(chu).width); ctx.font = `800 ${Math.floor(140 * he)}px "JetBrains Mono"`;
+      if (v <= 0) return; ctx.save(); const CO = p.co || 140; ctx.font = '800 ' + MONO(CO); const he = Math.min(1, 860 / ctx.measureText(chu).width); ctx.font = `800 ${Math.floor(CO * he)}px "JetBrains Mono"`;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.strokeStyle = NET; ctx.lineWidth = 2.5; ctx.setLineDash([3000 * de.ra(v), 6000]); ctx.strokeText(chu, p.x, p.y);
       ctx.setLineDash([]); ctx.globalAlpha *= doan(v, .6, 1) * .25; ctx.fillStyle = XANH; ctx.fillText(chu, p.x, p.y); ctx.restore();
-      const w = Math.min(860, chu.length * 84 * Math.min(1, 860 / (chu.length * 84))); kichThuoc(ctx, p.x - w / 2, p.x + w / 2, p.y - 110, 'SỐ LIỆU', doan(v, .4, 1));
+      const w = Math.min(860, chu.length * 84 * Math.min(1, 860 / (chu.length * 84))); kichThuoc(ctx, p.x - w / 2, p.x + w / 2, p.y - (p.co ? p.co * .78 : 110), 'SỐ LIỆU', doan(v, .4, 1));
     },
     nhan(ctx, chu, x, y, v, st, j) {
       if (v <= 0) return; const ox = x, oy = y - 140 - (j % 2) * 40;
