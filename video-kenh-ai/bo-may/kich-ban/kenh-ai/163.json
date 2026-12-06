@@ -1,0 +1,124 @@
+{
+ "ten": "Công cụ AI miễn phí đáng dùng nhất tháng",
+ "so_de": 163,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Em chưa muốn trả tiền, có AI miễn phí nào dùng được không?",
+   "giong": "nu",
+   "loi_en": "Not ready to pay. Any useful free AI?",
+   "tieu_de": "Miễn phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video so chatbot miễn phí có gần một trăm ba mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A free chatbot comparison has nearly 130K views.",
+   "tieu_de": "129k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "129k"
+  },
+  {
+   "loi": "Bản miễn phí đủ cho viết, tóm tắt, hỏi đáp mỗi ngày.",
+   "giong": "nam",
+   "loi_en": "Free tiers cover writing, summaries and Q&A.",
+   "tieu_de": "Đủ dùng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Vậy giới hạn ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where's the limit?",
+   "tieu_de": "Giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Số lượt mỗi ngày, độ dài tài liệu, và mô hình mạnh nhất thường bị khóa.",
+   "giong": "nam",
+   "loi_en": "Daily caps, document length, and top models locked.",
+   "tieu_de": "Ba giới hạn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Số lượt",
+    "Độ dài",
+    "Mô hình"
+   ]
+  },
+  {
+   "loi": "Làm video thì miễn phí hết nhanh. Flow tài khoản thường chỉ năm mươi tín dụng một ngày.",
+   "giong": "nam",
+   "loi_en": "Video burns free credits fast. Flow free gives 50 credits daily.",
+   "tieu_de": "50 tín dụng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "50"
+  },
+  {
+   "loi": "Khi nào nên trả tiền?",
+   "giong": "nu",
+   "loi_en": "When to pay?",
+   "tieu_de": "Khi nào trả",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Khi bạn đụng giới hạn mỗi ngày trên việc kiếm ra tiền.",
+   "giong": "nam",
+   "loi_en": "When you hit daily limits on paying work.",
+   "tieu_de": "Đụng giới hạn",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần tính chi phí AI cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI costs planned? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=uk5nCcKDHiI",
+   "luot_xem": 129201,
+   "tieu_de": "So sánh Chatbot AI miễn phí: ChatGPT, Gemini hay Grok 3?",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=m38FvvDsvLM",
+   "luot_xem": 35354,
+   "tieu_de": "How to get Veo 4 Omni and Gemini Pro for FREE for 1 year – Best kept secret 2026",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "ten": "Gói trả phí nào đáng tiền cho người làm nội dung",
+ "so_de": 166,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Gói AI nào đáng tiền cho người làm nội dung hả anh?",
+   "giong": "nu",
+   "loi_en": "Which paid AI plan is worth it for creators?",
+   "tieu_de": "Gói nào đáng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video chỉ cách hết lượt chat Claude nhanh có gần bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on running out of Claude chats has nearly 70K views.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Ai làm nhiều cũng đụng giới hạn. Nên chọn gói theo việc tốn nhất.",
+   "giong": "nam",
+   "loi_en": "Heavy users hit limits. Choose by your costliest task.",
+   "tieu_de": "Việc tốn nhất",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Việc tốn nhất của anh là gì?",
+   "giong": "nu",
+   "loi_en": "Your costliest task?",
+   "tieu_de": "Tốn nhất",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Video Flow. Mỗi cảnh tám giây tốn mười tín dụng, một clip chín cảnh gần một trăm.",
+   "giong": "nam",
+   "loi_en": "Flow video. 10 credits per 8s scene, about 100 per clip.",
+   "tieu_de": "100 tín dụng/clip",
+   "hinh": [
+    "tien"
+   ],
+   "so": "100"
+  },
+  {
+   "loi": "Gói Pro cho một nghìn không trăm năm mươi tín dụng mỗi tháng, tức khoảng mười clip.",
+   "giong": "nam",
+   "loi_en": "Pro gives 1,050 credits a month, roughly ten clips.",
+   "tieu_de": "1.050/tháng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1050"
+  },
+  {
+   "loi": "Vậy clip vẽ bằng code thì sao?",
+   "giong": "nu",
+   "loi_en": "And code-drawn clips?",
+   "tieu_de": "Vẽ bằng code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chạy trên máy nhà, không tốn tín dụng. Nên mình xen hai loại.",
+   "giong": "nam",
+   "loi_en": "Runs on the home PC, no credits. So I mix both.",
+   "tieu_de": "Xen hai loại",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần tính chi phí nội dung AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI content costs planned? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-Nfb82_he_g",
+   "luot_xem": 66093,
+   "tieu_de": "Ngừng trả $20/tháng cho Claude Code — Đây Là Cách Dùng Miễn Phí Vĩnh Viễn",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+## 161 | Thử ngay công cụ AI vừa ra mắt
+B: Mỗi tuần lại có công cụ AI mới, thử hết sao nổi anh? | New AI tools every week. How to keep up? | Tuần nào cũng mới | dong-ho,chip-ai
+A: Video kể chín tính năng mới của Claude có hơn ba trăm sáu mươi nghìn lượt xem. | A video on nine new Claude features has 360K+ views. | 363k view | bieu-do | | 363k
+A: Người ta tò mò thật, nhưng thử hết thì mất cả tuần. | People are curious, but testing everything eats a week. | Mất cả tuần | dong-ho
+B: Vậy anh lọc kiểu gì? | So how do you filter? | Cách lọc | muc-tieu
+A: Mình chỉ hỏi một câu: nó có làm nhanh hơn việc mình đang làm không. | One question: does it speed up work I already do? | Một câu hỏi | bong-den
+A: Có thì thử ba mươi phút trên việc thật, không thì bỏ qua. | If yes, test 30 minutes on real work. If not, skip. | 30 phút | dong-ho | | 30
+B: Thử trên việc thật là sao? | Real work meaning? | Việc thật | tay
+A: Lấy một file, một clip, một email hôm nay, đừng thử bằng ví dụ mẫu. | Use today's file, clip or email, not demo examples. | Không dùng mẫu | ghim
+B: Doanh nghiệp muốn lọc công cụ AI cho đội, tìm CoreSol. | Want AI tools vetted for your team? Find CoreSol. | CoreSol | toa-nha
+## 162 | So sánh Claude, ChatGPT, Gemini cho việc thật
+B: Claude, ChatGPT hay Gemini, rốt cuộc dùng cái nào anh? | Claude, ChatGPT or Gemini: which one? | Chọn cái nào | chip-ai
+A: Video so cả ba có hơn hai trăm mười nghìn lượt xem, ai cũng phân vân. | A three-way comparison has 210K+ views. Everyone wonders. | 218k view | bieu-do | | 218k
+A: Mình không chọn một. Mình chọn theo việc. | I don't pick one. I pick by task. | Theo việc | muc-tieu
+B: Việc nào dùng cái nào? | Which for what? | Việc nào | cau-thang
+A: Viết code và chạy dây chuyền dài, mình dùng Claude Code. | Code and long pipelines: Claude Code. | Code: Claude | chip-ai
+A: Tài liệu Google và tóm tắt nhanh, Gemini tiện vì nằm sẵn trong Workspace. | Google docs and quick summaries: Gemini, built into Workspace. | Tài liệu: Gemini | trang
+B: Còn ChatGPT? | And ChatGPT? | ChatGPT | bong-den
+A: Tạo ảnh và trò chuyện hằng ngày vẫn ổn. Quan trọng là thử cùng một đề. | Fine for images and daily chat. Test all on the same task. | Cùng một đề | tay
+B: Cần chọn đúng AI cho từng việc của công ty, nhắn CoreSol. | Need the right AI per task? Message CoreSol. | CoreSol | toa-nha
+## 163 | Công cụ AI miễn phí đáng dùng nhất tháng
+B: Em chưa muốn trả tiền, có AI miễn phí nào dùng được không? | Not ready to pay. Any useful free AI? | Miễn phí | tien
+A: Video so chatbot miễn phí có gần một trăm ba mươi nghìn lượt xem. | A free chatbot comparison has nearly 130K views. | 129k view | bieu-do | | 129k
+A: Bản miễn phí đủ cho viết, tóm tắt, hỏi đáp mỗi ngày. | Free tiers cover writing, summaries and Q&A. | Đủ dùng | muc-tieu
+B: Vậy giới hạn ở đâu? | Where's the limit? | Giới hạn | khien
+A: Số lượt mỗi ngày, độ dài tài liệu, và mô hình mạnh nhất thường bị khóa. | Daily caps, document length, and top models locked. | Ba giới hạn | cau-thang | Số lượt;Độ dài;Mô hình
+A: Làm video thì miễn phí hết nhanh. Flow tài khoản thường chỉ năm mươi tín dụng một ngày. | Video burns free credits fast. Flow free gives 50 credits daily. | 50 tín dụng | dong-ho | | 50
+B: Khi nào nên trả tiền? | When to pay? | Khi nào trả | tien
+A: Khi bạn đụng giới hạn mỗi ngày trên việc kiếm ra tiền. | When you hit daily limits on paying work. | Đụng giới hạn | bieu-do
+B: Cần tính chi phí AI cho doanh nghiệp, tìm CoreSol. | Need AI costs planned? Find CoreSol. | CoreSol | toa-nha
+## 164 | Bản cập nhật mới của Claude có gì
+B: Claude cập nhật liên tục, anh theo dõi kiểu gì? | Claude updates constantly. How do you follow? | Cập nhật | chip-ai
+A: Video tổng hợp mọi thứ mới của Claude trong tháng có hơn một triệu lượt xem. | A monthly Claude roundup has over 1M views. | 1 triệu view | bieu-do | | 1M
+A: Nhiều người theo dõi, nhưng không phải tính năng nào cũng hợp mình. | Many follow, but not every feature fits you. | Không phải tất cả | khien
+B: Anh hay dùng tính năng nào? | Which do you use? | Hay dùng | tay
+A: Skill để dạy AI một quy trình, và nối công cụ ngoài qua MCP. | Skills to teach a workflow, MCP to connect tools. | Skill và MCP | cau-thang | Skill;MCP
+A: Bộ dựng clip này cũng là một skill, có luật và cổng kiểm riêng. | This video builder is itself a skill with rules and checks. | Là một skill | khien
+B: Cập nhật xong có phải sửa lại không? | Need fixes after updates? | Sửa lại? | bong-den
+A: Có lúc có. Mình giữ file luật riêng nên đổi mô hình vẫn chạy. | Sometimes. Separate rule files keep things running. | File luật | trang
+B: Muốn dựng skill AI cho quy trình công ty, nhắn CoreSol. | Want AI skills for your workflows? Message CoreSol. | CoreSol | toa-nha
+## 165 | Công cụ làm video AI mới: thử thật
+B: Công cụ video AI mới ra, quảng cáo trăm video một ngày. Thật không anh? | New video AI tools promise 100 videos a day. True? | 100 video/ngày? | ten-lua
+A: Video hướng dẫn làm trăm video một ngày có gần bốn trăm nghìn lượt xem. | A 100-videos-a-day tutorial has nearly 400K views. | 396k view | bieu-do | | 396k
+A: Ra file thì nhanh. Ra clip đủ giọng, phụ đề, đúng thương hiệu thì chậm hơn nhiều. | Files are fast. Finished, on-brand clips are slower. | Clip hoàn chỉnh | trang
+B: Dàn của anh ra được bao nhiêu? | What does your setup do? | Dàn của anh | may
+A: Đọc giọng trên máy nhà khoảng mười bảy clip một giờ cho một luồng. | Voicing on the home PC: about 17 clips an hour per lane. | 17 clip/giờ | dong-ho | | 17
+A: Con số thật thấp hơn quảng cáo, nhưng clip ra là dùng được. | Real numbers are lower, but every clip is usable. | Dùng được | muc-tieu
+B: Vậy có nên thử công cụ mới? | Try new tools then? | Có nên thử | bong-den
+A: Nên, nhưng đo bằng clip hoàn chỉnh, không đo bằng clip nháp. | Yes, but measure finished clips, not drafts. | Đo đúng | bieu-do
+B: Cần dây chuyền video cho doanh nghiệp, tìm CoreSol. | Need a video pipeline? Find CoreSol. | CoreSol | toa-nha
+## 166 | Gói trả phí nào đáng tiền cho người làm nội dung
+B: Gói AI nào đáng tiền cho người làm nội dung hả anh? | Which paid AI plan is worth it for creators? | Gói nào đáng | tien
+A: Video chỉ cách hết lượt chat Claude nhanh có gần bảy mươi nghìn lượt xem. | A video on running out of Claude chats has nearly 70K views. | 67k view | bieu-do | | 67k
+A: Ai làm nhiều cũng đụng giới hạn. Nên chọn gói theo việc tốn nhất. | Heavy users hit limits. Choose by your costliest task. | Việc tốn nhất | muc-tieu
+B: Việc tốn nhất của anh là gì? | Your costliest task? | Tốn nhất | tien
+A: Video Flow. Mỗi cảnh tám giây tốn mười tín dụng, một clip chín cảnh gần một trăm. | Flow video. 10 credits per 8s scene, about 100 per clip. | 100 tín dụng/clip | tien | | 100
+A: Gói Pro cho một nghìn không trăm năm mươi tín dụng mỗi tháng, tức khoảng mười clip. | Pro gives 1,050 credits a month, roughly ten clips. | 1.050/tháng | bieu-do | | 1050
+B: Vậy clip vẽ bằng code thì sao? | And code-drawn clips? | Vẽ bằng code | chip-ai
+A: Chạy trên máy nhà, không tốn tín dụng. Nên mình xen hai loại. | Runs on the home PC, no credits. So I mix both. | Xen hai loại | cau-thang
+B: Cần tính chi phí nội dung AI, nhắn CoreSol. | Need AI content costs planned? Message CoreSol. | CoreSol | toa-nha
+## 167 | AI chạy trên máy nhà, không cần internet
+B: Chạy AI trên máy nhà không cần mạng được không anh? | Can AI run at home, offline? | Không cần mạng | nha
+A: Video hỏi AI chạy trên máy có phải chỉ là chiêu quảng cáo có hơn sáu mươi nghìn lượt xem. | A video asking if local AI is hype has 60K+ views. | 60k view | bieu-do | | 60k
+A: Với giọng đọc thì được thật. Giọng kênh này đọc ngay trên máy ở nhà. | For voice, yes. This channel's voices are made at home. | Giọng trên máy | chip-ai
+B: Máy phải mạnh lắm không? | Need a powerful PC? | Máy mạnh? | may
+A: Máy mình chạy giọng bằng CPU, không cần card đồ họa xịn. | Mine voices on CPU, no fancy GPU needed. | Chạy CPU | pin
+A: Đổi lại chậm hơn chạy trên mây, và máy phải bật suốt. | Trade-off: slower than cloud, PC stays on. | Đánh đổi | dong-ho
+B: Lợi nhất ở điểm nào? | Biggest win? | Lợi nhất | muc-tieu
+A: Không tốn phí mỗi lượt, và dữ liệu không ra khỏi nhà. | No per-use fees, data stays home. | Dữ liệu ở nhà | khien
+B: Muốn dựng AI chạy nội bộ cho công ty, tìm CoreSol. | Want in-house AI? Find CoreSol. | CoreSol | toa-nha
+## 168 | Công cụ AI cho người Việt, làm bởi người Việt
+B: Có công cụ AI nào của người Việt dùng được không anh? | Any usable AI tools made by Vietnamese? | Hàng Việt | dia-cau
+A: Video giới thiệu dịch vụ đưa web làm bằng AI lên mạng của một hãng Việt có hơn năm trăm nghìn lượt xem. | A Vietnamese host's vibe-code hosting video has 500K+ views. | 530k view | bieu-do | | 530k
+A: Người làm web bằng AI cần chỗ đặt web dễ, và hãng Việt đã bắt kịp. | AI web builders need easy hosting. Local firms caught up. | Bắt kịp | ten-lua
+B: Còn giọng đọc tiếng Việt? | Vietnamese voices? | Giọng Việt | chip-ai
+A: Kênh này dùng VieNeu, một bộ giọng tiếng Việt chạy trên máy nhà. | This channel uses VieNeu, a Vietnamese voice engine at home. | VieNeu | nha
+A: Giọng nam là giọng nhân bản của anh Tuấn, giọng nữ là Mỹ Duyên. | The male voice clones Tuấn, the female is Mỹ Duyên. | Hai giọng | nguoi
+B: Đồ Việt có kém đồ ngoại không? | Worse than foreign tools? | Kém hơn? | khien
+A: Tiếng Việt thì nhiều khi tốt hơn, vì hiểu dấu và cách đọc số. | For Vietnamese, often better: tones and numbers. | Hiểu tiếng Việt | muc-tieu
+B: Cần chọn công cụ AI hợp người Việt, nhắn CoreSol. | Need AI tools that fit Vietnam? Message CoreSol. | CoreSol | toa-nha
+## 169 | Đánh giá thật: công cụ hứa nhiều làm được ít
+B: Có công cụ AI nào hứa nhiều mà làm được ít không anh? | Any AI tools that overpromise? | Hứa nhiều | khien
+A: Video hỏi AI trên máy có phải chiêu quảng cáo có hơn sáu mươi nghìn lượt xem. Người ta nghi ngờ thật. | A video doubting local AI hype has 60K+ views. | 60k view | bieu-do | | 60k
+A: Dấu hiệu dễ thấy nhất là bản demo đẹp, nhưng không cho thử bằng file của bạn. | Red flag: pretty demos, but you can't test your own files. | Demo đẹp | sao
+B: Còn dấu hiệu nào nữa? | Other signs? | Dấu hiệu | muc-tieu
+A: Hứa thay cả đội, nhưng không nói ai sửa khi nó sai. | Promises to replace a team, but nobody fixes errors. | Ai sửa lỗi | nguoi
+A: Và giá rẻ ban đầu, sau đó tính theo lượt rất đắt. | Cheap start, expensive per-use later. | Giá về sau | tien
+B: Anh tự kiểm thế nào? | How do you check? | Tự kiểm | tay
+A: Thử ba ngày trên việc thật, ghi số giờ tiết kiệm được. | Three days on real work, log hours saved. | Ghi số giờ | dong-ho
+B: Cần đánh giá công cụ AI trước khi mua, tìm CoreSol. | Need AI tools vetted before buying? Find CoreSol. | CoreSol | toa-nha
+## 170 | Thay đổi chính sách nền tảng ảnh hưởng người làm AI
+B: Nghe nói YouTube đổi luật với video AI hả anh? | YouTube changed rules on AI videos? | Luật mới | khien
+A: Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem. | A video asking if AI videos can monetize has nearly 70K views. | 69k view | bieu-do | | 69k
+A: Từ mười sáu tháng bảy năm hai không hai sáu, video AI lặp một khuôn khó kiếm tiền. | Since July 16, 2026, repetitive AI videos struggle to monetize. | 16/7/2026 | trang
+B: Vậy kênh này làm sao? | So what does this channel do? | Kênh này | chip-ai
+A: Xoay năm phong cách hình khác nhau, kịch bản riêng từng clip. | Five rotating visual styles, unique scripts. | 5 phong cách | cau-thang | | 5
+A: Kịch bản dựa trên chuyện thật của hệ thống, không chép một mẫu. | Scripts come from a real system, not a template. | Chuyện thật | muc-tieu
+B: Còn nền tảng khác? | Other platforms? | Nền tảng khác | dia-cau
+A: Luật đổi liên tục, nên mình đọc lại chính sách mỗi khi đổi kế hoạch lớn. | Rules change, so I reread policies before big moves. | Đọc lại luật | trang
+B: Cần kế hoạch nội dung AI đúng luật, nhắn CoreSol. | Need a compliant AI content plan? Message CoreSol. | CoreSol | toa-nha
+## 171 | Mô hình AI mới: nhanh hơn, rẻ hơn bao nhiêu
+B: Mô hình AI mới ra, có nên đổi ngay không anh? | New AI model out. Switch right away? | Đổi ngay? | ten-lua
+A: Video giải thích bản cập nhật lớn của Claude có hơn bảy trăm bảy mươi nghìn lượt xem. | A big Claude update explainer has 770K+ views. | 775k view | bieu-do | | 775k
+A: Ai cũng muốn nhanh hơn, rẻ hơn. Nhưng đổi mô hình có rủi ro. | Everyone wants faster and cheaper. Switching has risks. | Có rủi ro | khien
+B: Rủi ro gì? | What risks? | Rủi ro | khien
+A: Cùng một lệnh, mô hình mới có thể làm khác đi một chút. | Same prompt, slightly different behavior. | Làm khác đi | bong-den
+A: Trong Javis, mình đổi bộ não ở trang Models, khả năng không đổi theo. | In Javis, I swap brains on the Models page; abilities stay. | Đổi bộ não | chip-ai
+B: Vậy kiểm thế nào trước khi đổi? | How to test first? | Kiểm trước | tay
+A: Chạy lại mười việc quen, so kết quả với bản cũ rồi mới đổi hẳn. | Rerun ten familiar tasks, compare, then switch. | 10 việc quen | muc-tieu | | 10
+B: Cần chọn mô hình AI hợp chi phí, tìm CoreSol. | Need the right model for your budget? Find CoreSol. | CoreSol | toa-nha
+## 172 | Tiện ích trình duyệt AI nên cài
+B: Có tiện ích AI nào cài vào trình duyệt đáng dùng không anh? | Any AI browser extension worth installing? | Tiện ích | dia-cau
+A: Video về tiện ích Claude cho Chrome, hứa tiết kiệm năm giờ một tuần, có hơn bảy mươi nghìn lượt xem. | A Claude for Chrome video, promising 5 hours saved weekly, has 70K+ views. | 74k view | bieu-do | | 74k
+A: AI trong trình duyệt đọc được trang bạn đang mở, điền form, so sánh giá. | Browser AI reads pages, fills forms, compares prices. | Ba việc | cau-thang | Đọc trang;Điền form;So giá
+B: Anh dùng nó làm gì? | What do you use it for? | Anh dùng | tay
+A: Lấy số liệu từ trang có đăng nhập, như Search Console, mà không cần nối API. | Pull data from logged-in pages like Search Console without APIs. | Search Console | bieu-do
+B: Có an toàn không? | Is it safe? | An toàn? | khien
+A: Chỉ cho nó vào trang cần thiết, và không để nó bấm nút thanh toán. | Only allow needed sites, never let it click pay. | Không bấm trả tiền | khien
+A: Mình cũng tránh để nó mở hộp thoại, vì dễ treo cả phiên. | I avoid popups too; they can freeze the session. | Tránh hộp thoại | bong-den
+B: Muốn tự động hóa việc trên web cho công ty, nhắn CoreSol. | Want web tasks automated? Message CoreSol. | CoreSol | toa-nha
+## 173 | AI trên điện thoại: làm được gì
+B: Em chỉ có điện thoại, dùng AI được tới đâu anh? | Only a phone. How far can AI go? | Chỉ điện thoại | dien-thoai
+A: Chatbot miễn phí đều có app. Video so sánh chúng có gần một trăm ba mươi nghìn lượt xem. | Free chatbots all have apps. A comparison has nearly 130K views. | 129k view | bieu-do | | 129k
+A: Hỏi đáp, viết, dịch, chụp ảnh giấy tờ hỏi AI, điện thoại làm tốt. | Q&A, writing, translating, snapping documents: phones do well. | Làm tốt | muc-tieu
+B: Còn việc nặng? | Heavy work? | Việc nặng | may
+A: Mình ra lệnh từ điện thoại, máy ở nhà chạy phần nặng. | I command from the phone; the home PC does heavy lifting. | Điện thoại ra lệnh | nha
+A: Clip của kênh này cũng dựng như vậy, mình không cần ngồi máy. | This channel's clips are built that way, no desk needed. | Không ngồi máy | tay
+B: Có cần cài gì không? | Need anything installed? | Cài gì | chip-ai
+A: Máy nhà cần bật và nối mạng ổn định. Mất kết nối là việc dừng. | The home PC must stay on and online. Disconnects stop work. | Máy bật | pin
+B: Cần hệ thống AI điều khiển từ xa, tìm CoreSol. | Need remotely controlled AI? Find CoreSol. | CoreSol | toa-nha
+## 174 | Chi phí API AI giảm, cơ hội cho ai
+B: Nghe nói giá API AI đang giảm, ai được lợi hả anh? | API prices are falling. Who benefits? | Giá giảm | tien
+A: Video chỉ cách khỏi trả hai mươi đô một tháng cho Claude Code có hơn sáu mươi sáu nghìn lượt xem. | A video on skipping the $20/month Claude Code fee has 66K+ views. | 66k view | bieu-do | | 66k
+A: Người ta rất nhạy với chi phí. Giá giảm thì việc nhỏ cũng đáng tự động. | People watch costs. Cheaper prices make small tasks worth automating. | Việc nhỏ đáng làm | bong-den
+B: Ví dụ việc nhỏ nào? | Example small tasks? | Việc nhỏ | tay
+A: Soát trả lời của bot trước khi gửi khách, phân loại tin nhắn, tóm tắt báo cáo. | Checking bot replies, sorting messages, summarizing reports. | Ba việc | cau-thang | Soát bot;Phân loại;Tóm tắt
+A: Nhưng phải đặt trần chi tiêu, vì vòng lặp lỗi có thể đốt tiền cả đêm. | But set spend caps; a looping bug can burn money overnight. | Đặt trần | khien
+B: Ai lợi nhất? | Who wins most? | Ai lợi nhất | nguoi
+A: Doanh nghiệp nhỏ có việc lặp lại mỗi ngày mà trước đây không đáng thuê người. | Small firms with daily repetitive tasks. | Doanh nghiệp nhỏ | toa-nha
+B: Cần tính bài toán chi phí AI, nhắn CoreSol. | Need AI cost math done? Message CoreSol. | CoreSol | toa-nha
+## 175 | Tổng kết AI tháng này trong 60 giây
+B: Tháng này AI có gì đáng nhớ anh tóm nhanh đi. | Quick recap of AI this month. | Tháng này | dong-ho
+A: Video tổng kết tháng của Claude có hơn một triệu lượt xem. Ai cũng muốn bản tóm tắt. | Claude's monthly recap has over 1M views. People want summaries. | 1 triệu view | bieu-do | | 1M
+A: Với người làm thật, câu hỏi là cái mới nào thay đổi quy trình. | For practitioners: which update changes the workflow? | Đổi quy trình | cau-thang
+B: Bên anh tháng này đổi gì? | What changed for you? | Bên anh | may
+A: Bộ dựng clip vẽ code lên mười lăm phong cách, mỗi kênh xoay năm đến bảy khuôn. | The code video builder hit 15 styles; each channel rotates five to seven. | 15 phong cách | sao | | 15
+A: Và một luật mới: kịch bản phải dựa trên nội dung đã thắng, có số lượt xem. | And a new rule: scripts must draw on proven content with views. | Luật mới | khien
+B: Vì sao có luật đó? | Why that rule? | Vì sao | bong-den
+A: Để khỏi đoán. Đề nào không có căn cứ thì thay đề khác. | No guessing. Topics without evidence get replaced. | Không đoán | muc-tieu
+B: Muốn bắt kịp AI mà không mất thời gian, tìm CoreSol. | Keep up with AI without wasting time? Find CoreSol. | CoreSol | toa-nha
+## 176 | Thử 3 công cụ làm cùng một việc
+B: Cho ba AI làm cùng một việc thì cái nào thắng anh? | Three AIs, one task. Who wins? | Ba AI | chip-ai
+A: Video một bạn thử bốn chatbot cùng lúc có gần chín mươi nghìn lượt xem. | A video testing four chatbots has nearly 90K views. | 88k view | bieu-do | | 88k
+A: Cách thử đúng là cùng một đề, cùng một tài liệu, chấm cùng một thang điểm. | Same prompt, same document, same scoring. | Cùng thang điểm | muc-tieu
+B: Anh chấm theo gì? | How do you score? | Chấm theo gì | trang
+A: Đúng thông tin, đúng giọng văn, và mình phải sửa bao nhiêu chỗ. | Accuracy, tone, and how many edits I need. | Ba tiêu chí | cau-thang | Đúng tin;Đúng giọng;Số chỗ sửa
+A: Số chỗ phải sửa là con số thật nhất, vì nó là thời gian của mình. | Edit count is the truest number: it's my time. | Số chỗ sửa | dong-ho
+B: Kết quả có giữ mãi không? | Do results last? | Giữ mãi? | khien
+A: Không. Mô hình đổi là phải thử lại. Mình lưu đề thử để chạy lại nhanh. | No. Models change, so retest. I keep test prompts. | Lưu đề thử | ghim
+B: Cần bộ đề thử AI cho công ty, nhắn CoreSol. | Need an AI test set for your company? Message CoreSol. | CoreSol | toa-nha
+## 177 | Công cụ AI bị khai tử, chuyển sang đâu
+B: Đang dùng quen mà công cụ AI dừng thì làm sao anh? | Your AI tool shuts down. Now what? | Bị khai tử | khien
+A: Video hỏi vì sao nhiều người bỏ ChatGPT sang Gemini có hơn hai trăm tám mươi nghìn lượt xem. | A video on leaving ChatGPT for Gemini has 280K+ views. | 285k view | bieu-do | | 285k
+A: Người dùng đổi công cụ liên tục. Và có lúc nhà cung cấp tự cắt. | Users switch often. Sometimes vendors cut you off. | Nhà cung cấp cắt | trang
+B: Anh gặp chưa? | Happened to you? | Anh gặp chưa | nguoi
+A: Rồi. Ngày mười tám tháng sáu, Google cắt Gemini CLI với mọi gói cá nhân. | Yes. On June 18, Google cut Gemini CLI for all personal plans. | 18/6 | dong-ho
+A: Javis gỡ nó ra và chuyển người dùng sang Antigravity CLI hoặc OpenRouter. | Javis removed it and moved users to Antigravity CLI or OpenRouter. | Chuyển hướng | cau-thang | Antigravity;OpenRouter
+B: Bài học là gì? | The lesson? | Bài học | bong-den
+A: Đừng xây hệ thống dính chặt một nhà cung cấp. Luôn có đường lùi. | Don't lock into one vendor. Keep an exit. | Có đường lùi | muc-tieu
+B: Cần hệ thống AI không phụ thuộc một hãng, tìm CoreSol. | Need vendor-independent AI? Find CoreSol. | CoreSol | toa-nha
+## 178 | Vì sao nhiều người bỏ ChatGPT sang Claude
+B: Dạo này nhiều người chuyển sang Claude quá, vì sao anh? | Many people switch to Claude. Why? | Chuyển sang Claude | chip-ai
+A: Video kể lý do bỏ ChatGPT sang Claude có hơn hai trăm hai mươi nghìn lượt xem. | A video on switching to Claude has 220K+ views. | 224k view | bieu-do | | 224k
+A: Thêm hai video cùng chủ đề, mỗi cái hơn sáu mươi nghìn. Đây là xu hướng thật. | Two more on the same theme, 60K+ each. A real trend. | Xu hướng thật | ten-lua
+B: Lý do họ hay nhắc là gì? | Common reasons? | Lý do | bong-den
+A: Viết văn tự nhiên hơn, đọc tài liệu dài tốt, và Claude Code làm được việc thật. | More natural writing, long documents, and Claude Code does real work. | Ba lý do | cau-thang | Văn tự nhiên;Tài liệu dài;Claude Code
+A: Phần lớn hệ thống ở đây chạy trên Claude Code, nhưng Javis vẫn đổi được mười một bộ não. | Most of this system runs on Claude Code, but Javis can swap eleven brains. | 11 bộ não | chip-ai | | 11
+B: Vậy có nên bỏ hẳn ChatGPT? | Drop ChatGPT entirely? | Bỏ hẳn? | khien
+A: Không cần. Chọn theo việc, và đừng để hệ thống phụ thuộc một hãng. | No need. Pick by task, avoid single-vendor lock-in. | Chọn theo việc | muc-tieu
+B: Cần chọn AI cho đội ngũ, nhắn CoreSol. | Need AI chosen for your team? Message CoreSol. | CoreSol | toa-nha
+## 179 | AI tìm kiếm thay Google được chưa
+B: Giờ hỏi AI thay vì tìm Google được chưa anh? | Can AI replace Google search yet? | Thay Google? | dia-cau
+A: Video dạy dùng Gemini hỏi đáp và tóm file Drive có gần bảy mươi nghìn lượt xem. | A Gemini Q&A and Drive summary tutorial has nearly 70K views. | 68k view | bieu-do | | 68k
+A: Hỏi cách làm, tóm tài liệu, AI nhanh hơn hẳn. | For how-tos and summaries, AI is much faster. | Nhanh hơn | ten-lua
+B: Còn thông tin mới? | Fresh information? | Tin mới | dong-ho
+A: Giá, luật, tin tức thì phải bắt AI tìm trên web và đưa link. | Prices, laws, news: make AI search the web with links. | Đưa link | ghim
+A: Mình có luật: thông tin có thể đổi thì luôn tìm lại, dù AI nghĩ nó biết. | My rule: anything that changes gets searched again. | Luôn tìm lại | khien
+B: Link AI đưa có tin được không? | Trust AI's links? | Tin link? | khien
+A: Bấm vào đọc một lần. Có khi link đúng mà nội dung không như AI tóm. | Click once. Sometimes the summary misreads the page. | Bấm đọc | tay
+B: Cần đội ngũ dùng AI tra cứu đúng cách, tìm CoreSol. | Need your team searching right with AI? Find CoreSol. | CoreSol | toa-nha
+## 180 | Bộ công cụ AI mình đang dùng hằng ngày
+B: Anh dùng những công cụ AI nào mỗi ngày? | Which AI tools do you use daily? | Hằng ngày | dong-ho
+A: Video kể cách một người dùng AI để học và làm có hơn năm trăm bảy mươi nghìn lượt xem. | A video on using AI to learn and work has 570K+ views. | 575k view | bieu-do | | 575k
+A: Của mình chia ba lớp: bộ não, tay chân, và giọng hình. | Mine has three layers: brain, hands, voice and visuals. | Ba lớp | cau-thang | Bộ não;Tay chân;Giọng hình
+B: Bộ não là gì? | The brain? | Bộ não | chip-ai
+A: Claude Code và Javis, đổi được mô hình khi cần. | Claude Code and Javis, models swappable. | Claude Code | chip-ai
+A: Tay chân là máy nhà, VPS, và các MCP nối công cụ. Giọng hình là VieNeu, Flow, bộ vẽ code. | Hands: home PC, VPS, MCPs. Voice and visuals: VieNeu, Flow, code drawing. | Tay chân | may
+B: Nhiều vậy có rối không? | Isn't it messy? | Có rối? | khien
+A: Có file luật chung và bàn giao, phiên nào vào cũng đọc trước. | Shared rule and handoff files; every session reads them first. | File luật chung | trang
+B: Cần dựng bộ công cụ AI cho doanh nghiệp, nhắn CoreSol. | Need an AI toolkit built? Message CoreSol. | CoreSol | toa-nha

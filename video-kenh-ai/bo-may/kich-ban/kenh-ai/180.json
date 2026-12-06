@@ -1,0 +1,123 @@
+{
+ "ten": "Bộ công cụ AI mình đang dùng hằng ngày",
+ "so_de": 180,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Anh dùng những công cụ AI nào mỗi ngày?",
+   "giong": "nu",
+   "loi_en": "Which AI tools do you use daily?",
+   "tieu_de": "Hằng ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video kể cách một người dùng AI để học và làm có hơn năm trăm bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on using AI to learn and work has 570K+ views.",
+   "tieu_de": "575k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "575k"
+  },
+  {
+   "loi": "Của mình chia ba lớp: bộ não, tay chân, và giọng hình.",
+   "giong": "nam",
+   "loi_en": "Mine has three layers: brain, hands, voice and visuals.",
+   "tieu_de": "Ba lớp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Bộ não",
+    "Tay chân",
+    "Giọng hình"
+   ]
+  },
+  {
+   "loi": "Bộ não là gì?",
+   "giong": "nu",
+   "loi_en": "The brain?",
+   "tieu_de": "Bộ não",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Claude Code và Javis, đổi được mô hình khi cần.",
+   "giong": "nam",
+   "loi_en": "Claude Code and Javis, models swappable.",
+   "tieu_de": "Claude Code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Tay chân là máy nhà, VPS, và các MCP nối công cụ. Giọng hình là VieNeu, Flow, bộ vẽ code.",
+   "giong": "nam",
+   "loi_en": "Hands: home PC, VPS, MCPs. Voice and visuals: VieNeu, Flow, code drawing.",
+   "tieu_de": "Tay chân",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Nhiều vậy có rối không?",
+   "giong": "nu",
+   "loi_en": "Isn't it messy?",
+   "tieu_de": "Có rối?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có file luật chung và bàn giao, phiên nào vào cũng đọc trước.",
+   "giong": "nam",
+   "loi_en": "Shared rule and handoff files; every session reads them first.",
+   "tieu_de": "File luật chung",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Cần dựng bộ công cụ AI cho doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI toolkit built? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "luot_xem": 575397,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_QR-aFLa_mI",
+   "luot_xem": 131543,
+   "tieu_de": "How I Use AI (2026): When to use Gemini vs. Claude, how to use MCP, making slides, and motion gra...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "ten": "AI tìm kiếm thay Google được chưa",
+ "so_de": 179,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Giờ hỏi AI thay vì tìm Google được chưa anh?",
+   "giong": "nu",
+   "loi_en": "Can AI replace Google search yet?",
+   "tieu_de": "Thay Google?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video dạy dùng Gemini hỏi đáp và tóm file Drive có gần bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Gemini Q&A and Drive summary tutorial has nearly 70K views.",
+   "tieu_de": "68k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "68k"
+  },
+  {
+   "loi": "Hỏi cách làm, tóm tài liệu, AI nhanh hơn hẳn.",
+   "giong": "nam",
+   "loi_en": "For how-tos and summaries, AI is much faster.",
+   "tieu_de": "Nhanh hơn",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Còn thông tin mới?",
+   "giong": "nu",
+   "loi_en": "Fresh information?",
+   "tieu_de": "Tin mới",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Giá, luật, tin tức thì phải bắt AI tìm trên web và đưa link.",
+   "giong": "nam",
+   "loi_en": "Prices, laws, news: make AI search the web with links.",
+   "tieu_de": "Đưa link",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Mình có luật: thông tin có thể đổi thì luôn tìm lại, dù AI nghĩ nó biết.",
+   "giong": "nam",
+   "loi_en": "My rule: anything that changes gets searched again.",
+   "tieu_de": "Luôn tìm lại",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Link AI đưa có tin được không?",
+   "giong": "nu",
+   "loi_en": "Trust AI's links?",
+   "tieu_de": "Tin link?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bấm vào đọc một lần. Có khi link đúng mà nội dung không như AI tóm.",
+   "giong": "nam",
+   "loi_en": "Click once. Sometimes the summary misreads the page.",
+   "tieu_de": "Bấm đọc",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần đội ngũ dùng AI tra cứu đúng cách, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your team searching right with AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "AI tìm kiếm thay",
+ "dong_duoi": "Google được chưa",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=_EBZPuCNWY4",
+   "luot_xem": 68477,
+   "tieu_de": "Anyone can do it: How to use Gemini to ask questions, summarize Google Drive files, and create yo...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

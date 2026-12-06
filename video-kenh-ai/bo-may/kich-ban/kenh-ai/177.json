@@ -1,0 +1,122 @@
+{
+ "ten": "Công cụ AI bị khai tử, chuyển sang đâu",
+ "so_de": 177,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đang dùng quen mà công cụ AI dừng thì làm sao anh?",
+   "giong": "nu",
+   "loi_en": "Your AI tool shuts down. Now what?",
+   "tieu_de": "Bị khai tử",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video hỏi vì sao nhiều người bỏ ChatGPT sang Gemini có hơn hai trăm tám mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on leaving ChatGPT for Gemini has 280K+ views.",
+   "tieu_de": "285k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "285k"
+  },
+  {
+   "loi": "Người dùng đổi công cụ liên tục. Và có lúc nhà cung cấp tự cắt.",
+   "giong": "nam",
+   "loi_en": "Users switch often. Sometimes vendors cut you off.",
+   "tieu_de": "Nhà cung cấp cắt",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Anh gặp chưa?",
+   "giong": "nu",
+   "loi_en": "Happened to you?",
+   "tieu_de": "Anh gặp chưa",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Rồi. Ngày mười tám tháng sáu, Google cắt Gemini CLI với mọi gói cá nhân.",
+   "giong": "nam",
+   "loi_en": "Yes. On June 18, Google cut Gemini CLI for all personal plans.",
+   "tieu_de": "18/6",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Javis gỡ nó ra và chuyển người dùng sang Antigravity CLI hoặc OpenRouter.",
+   "giong": "nam",
+   "loi_en": "Javis removed it and moved users to Antigravity CLI or OpenRouter.",
+   "tieu_de": "Chuyển hướng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Antigravity",
+    "OpenRouter"
+   ]
+  },
+  {
+   "loi": "Bài học là gì?",
+   "giong": "nu",
+   "loi_en": "The lesson?",
+   "tieu_de": "Bài học",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Đừng xây hệ thống dính chặt một nhà cung cấp. Luôn có đường lùi.",
+   "giong": "nam",
+   "loi_en": "Don't lock into one vendor. Keep an exit.",
+   "tieu_de": "Có đường lùi",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI không phụ thuộc một hãng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need vendor-independent AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=cGExijtHUKk",
+   "luot_xem": 285095,
+   "tieu_de": "Vì Sao Nhiều Người Bỏ ChatGPT sang dùng Gemini?",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=vNFhXoBeDt0",
+   "luot_xem": 224043,
+   "tieu_de": "Vì Sao Mình Bỏ ChatGPT Sang Claude",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

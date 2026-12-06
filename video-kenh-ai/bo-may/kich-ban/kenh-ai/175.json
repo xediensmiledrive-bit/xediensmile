@@ -1,0 +1,119 @@
+{
+ "ten": "Tổng kết AI tháng này trong 60 giây",
+ "so_de": 175,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tháng này AI có gì đáng nhớ anh tóm nhanh đi.",
+   "giong": "nu",
+   "loi_en": "Quick recap of AI this month.",
+   "tieu_de": "Tháng này",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video tổng kết tháng của Claude có hơn một triệu lượt xem. Ai cũng muốn bản tóm tắt.",
+   "giong": "nam",
+   "loi_en": "Claude's monthly recap has over 1M views. People want summaries.",
+   "tieu_de": "1 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1M"
+  },
+  {
+   "loi": "Với người làm thật, câu hỏi là cái mới nào thay đổi quy trình.",
+   "giong": "nam",
+   "loi_en": "For practitioners: which update changes the workflow?",
+   "tieu_de": "Đổi quy trình",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Bên anh tháng này đổi gì?",
+   "giong": "nu",
+   "loi_en": "What changed for you?",
+   "tieu_de": "Bên anh",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Bộ dựng clip vẽ code lên mười lăm phong cách, mỗi kênh xoay năm đến bảy khuôn.",
+   "giong": "nam",
+   "loi_en": "The code video builder hit 15 styles; each channel rotates five to seven.",
+   "tieu_de": "15 phong cách",
+   "hinh": [
+    "sao"
+   ],
+   "so": "15"
+  },
+  {
+   "loi": "Và một luật mới: kịch bản phải dựa trên nội dung đã thắng, có số lượt xem.",
+   "giong": "nam",
+   "loi_en": "And a new rule: scripts must draw on proven content with views.",
+   "tieu_de": "Luật mới",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vì sao có luật đó?",
+   "giong": "nu",
+   "loi_en": "Why that rule?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Để khỏi đoán. Đề nào không có căn cứ thì thay đề khác.",
+   "giong": "nam",
+   "loi_en": "No guessing. Topics without evidence get replaced.",
+   "tieu_de": "Không đoán",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Muốn bắt kịp AI mà không mất thời gian, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Keep up with AI without wasting time? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+   "luot_xem": 1022073,
+   "tieu_de": "Everything new in Claude this month",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ICGS7LlRfpI",
+   "luot_xem": 377925,
+   "tieu_de": "What's new in Claude: September recap",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "ten": "Tiện ích trình duyệt AI nên cài",
+ "so_de": 172,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có tiện ích AI nào cài vào trình duyệt đáng dùng không anh?",
+   "giong": "nu",
+   "loi_en": "Any AI browser extension worth installing?",
+   "tieu_de": "Tiện ích",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video về tiện ích Claude cho Chrome, hứa tiết kiệm năm giờ một tuần, có hơn bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude for Chrome video, promising 5 hours saved weekly, has 70K+ views.",
+   "tieu_de": "74k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "74k"
+  },
+  {
+   "loi": "AI trong trình duyệt đọc được trang bạn đang mở, điền form, so sánh giá.",
+   "giong": "nam",
+   "loi_en": "Browser AI reads pages, fills forms, compares prices.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đọc trang",
+    "Điền form",
+    "So giá"
+   ]
+  },
+  {
+   "loi": "Anh dùng nó làm gì?",
+   "giong": "nu",
+   "loi_en": "What do you use it for?",
+   "tieu_de": "Anh dùng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Lấy số liệu từ trang có đăng nhập, như Search Console, mà không cần nối API.",
+   "giong": "nam",
+   "loi_en": "Pull data from logged-in pages like Search Console without APIs.",
+   "tieu_de": "Search Console",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có an toàn không?",
+   "giong": "nu",
+   "loi_en": "Is it safe?",
+   "tieu_de": "An toàn?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chỉ cho nó vào trang cần thiết, và không để nó bấm nút thanh toán.",
+   "giong": "nam",
+   "loi_en": "Only allow needed sites, never let it click pay.",
+   "tieu_de": "Không bấm trả tiền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mình cũng tránh để nó mở hộp thoại, vì dễ treo cả phiên.",
+   "giong": "nam",
+   "loi_en": "I avoid popups too; they can freeze the session.",
+   "tieu_de": "Tránh hộp thoại",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Muốn tự động hóa việc trên web cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want web tasks automated? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=NHr9hsGLwpE",
+   "luot_xem": 74051,
+   "tieu_de": "Claude Extension for Chrome: A Feature That Saves You 5 Hours a Week | Befriending AI EP 69",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

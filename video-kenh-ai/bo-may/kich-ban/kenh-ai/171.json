@@ -1,0 +1,119 @@
+{
+ "ten": "Mô hình AI mới: nhanh hơn, rẻ hơn bao nhiêu",
+ "so_de": 171,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Mô hình AI mới ra, có nên đổi ngay không anh?",
+   "giong": "nu",
+   "loi_en": "New AI model out. Switch right away?",
+   "tieu_de": "Đổi ngay?",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video giải thích bản cập nhật lớn của Claude có hơn bảy trăm bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A big Claude update explainer has 770K+ views.",
+   "tieu_de": "775k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "775k"
+  },
+  {
+   "loi": "Ai cũng muốn nhanh hơn, rẻ hơn. Nhưng đổi mô hình có rủi ro.",
+   "giong": "nam",
+   "loi_en": "Everyone wants faster and cheaper. Switching has risks.",
+   "tieu_de": "Có rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rủi ro gì?",
+   "giong": "nu",
+   "loi_en": "What risks?",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cùng một lệnh, mô hình mới có thể làm khác đi một chút.",
+   "giong": "nam",
+   "loi_en": "Same prompt, slightly different behavior.",
+   "tieu_de": "Làm khác đi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Trong Javis, mình đổi bộ não ở trang Models, khả năng không đổi theo.",
+   "giong": "nam",
+   "loi_en": "In Javis, I swap brains on the Models page; abilities stay.",
+   "tieu_de": "Đổi bộ não",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Vậy kiểm thế nào trước khi đổi?",
+   "giong": "nu",
+   "loi_en": "How to test first?",
+   "tieu_de": "Kiểm trước",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Chạy lại mười việc quen, so kết quả với bản cũ rồi mới đổi hẳn.",
+   "giong": "nam",
+   "loi_en": "Rerun ten familiar tasks, compare, then switch.",
+   "tieu_de": "10 việc quen",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "10"
+  },
+  {
+   "loi": "Cần chọn mô hình AI hợp chi phí, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right model for your budget? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=J5EbL1UaqG8",
+   "luot_xem": 775112,
+   "tieu_de": "Claude 2.0 is Insane (All Updates Explained)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
+   "luot_xem": 249251,
+   "tieu_de": "This NEW Claude Update Literally Changed Everything",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

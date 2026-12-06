@@ -1,0 +1,119 @@
+{
+ "ten": "Công cụ làm video AI mới: thử thật",
+ "so_de": 165,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Công cụ video AI mới ra, quảng cáo trăm video một ngày. Thật không anh?",
+   "giong": "nu",
+   "loi_en": "New video AI tools promise 100 videos a day. True?",
+   "tieu_de": "100 video/ngày?",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video hướng dẫn làm trăm video một ngày có gần bốn trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 100-videos-a-day tutorial has nearly 400K views.",
+   "tieu_de": "396k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "396k"
+  },
+  {
+   "loi": "Ra file thì nhanh. Ra clip đủ giọng, phụ đề, đúng thương hiệu thì chậm hơn nhiều.",
+   "giong": "nam",
+   "loi_en": "Files are fast. Finished, on-brand clips are slower.",
+   "tieu_de": "Clip hoàn chỉnh",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Dàn của anh ra được bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "What does your setup do?",
+   "tieu_de": "Dàn của anh",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Đọc giọng trên máy nhà khoảng mười bảy clip một giờ cho một luồng.",
+   "giong": "nam",
+   "loi_en": "Voicing on the home PC: about 17 clips an hour per lane.",
+   "tieu_de": "17 clip/giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "17"
+  },
+  {
+   "loi": "Con số thật thấp hơn quảng cáo, nhưng clip ra là dùng được.",
+   "giong": "nam",
+   "loi_en": "Real numbers are lower, but every clip is usable.",
+   "tieu_de": "Dùng được",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Vậy có nên thử công cụ mới?",
+   "giong": "nu",
+   "loi_en": "Try new tools then?",
+   "tieu_de": "Có nên thử",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nên, nhưng đo bằng clip hoàn chỉnh, không đo bằng clip nháp.",
+   "giong": "nam",
+   "loi_en": "Yes, but measure finished clips, not drafts.",
+   "tieu_de": "Đo đúng",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần dây chuyền video cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a video pipeline? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ZPEGZrLDXtI",
+   "luot_xem": 417079,
+   "tieu_de": "Seedance 2.5 Miễn Phí - Thay Đổi Mạnh Mẽ Cách Làm Video Bằng AI | Hướng Dẫn Cách Sử Dụng Dola AI",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=-6Mh-CMwcfM",
+   "luot_xem": 395771,
+   "tieu_de": "Cách tạo video bằng AI: Làm 100 video/ngày quá dễ khi có công cụ AI này",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

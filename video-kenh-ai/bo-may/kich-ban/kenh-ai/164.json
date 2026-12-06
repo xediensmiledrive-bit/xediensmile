@@ -1,0 +1,130 @@
+{
+ "ten": "Bản cập nhật mới của Claude có gì",
+ "so_de": 164,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Claude cập nhật liên tục, anh theo dõi kiểu gì?",
+   "giong": "nu",
+   "loi_en": "Claude updates constantly. How do you follow?",
+   "tieu_de": "Cập nhật",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video tổng hợp mọi thứ mới của Claude trong tháng có hơn một triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A monthly Claude roundup has over 1M views.",
+   "tieu_de": "1 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1M"
+  },
+  {
+   "loi": "Nhiều người theo dõi, nhưng không phải tính năng nào cũng hợp mình.",
+   "giong": "nam",
+   "loi_en": "Many follow, but not every feature fits you.",
+   "tieu_de": "Không phải tất cả",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Anh hay dùng tính năng nào?",
+   "giong": "nu",
+   "loi_en": "Which do you use?",
+   "tieu_de": "Hay dùng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Skill để dạy AI một quy trình, và nối công cụ ngoài qua MCP.",
+   "giong": "nam",
+   "loi_en": "Skills to teach a workflow, MCP to connect tools.",
+   "tieu_de": "Skill và MCP",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Skill",
+    "MCP"
+   ]
+  },
+  {
+   "loi": "Bộ dựng clip này cũng là một skill, có luật và cổng kiểm riêng.",
+   "giong": "nam",
+   "loi_en": "This video builder is itself a skill with rules and checks.",
+   "tieu_de": "Là một skill",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cập nhật xong có phải sửa lại không?",
+   "giong": "nu",
+   "loi_en": "Need fixes after updates?",
+   "tieu_de": "Sửa lại?",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có lúc có. Mình giữ file luật riêng nên đổi mô hình vẫn chạy.",
+   "giong": "nam",
+   "loi_en": "Sometimes. Separate rule files keep things running.",
+   "tieu_de": "File luật",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Muốn dựng skill AI cho quy trình công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want AI skills for your workflows? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Bản cập nhật mới",
+ "dong_duoi": "của Claude có gì",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+   "luot_xem": 1022073,
+   "tieu_de": "Everything new in Claude this month",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ICGS7LlRfpI",
+   "luot_xem": 377925,
+   "tieu_de": "What's new in Claude: September recap",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=cl_kxZi5gBk",
+   "luot_xem": 363447,
+   "tieu_de": "Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
