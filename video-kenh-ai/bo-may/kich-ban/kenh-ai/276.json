@@ -1,0 +1,124 @@
+{
+ "ten": "ChatGPT, Gemini hay Claude: chọn theo việc",
+ "so_de": 276,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Thấy người bỏ ChatGPT sang Gemini, người sang Claude, em nên theo ai anh?",
+   "giong": "nu",
+   "loi_en": "Some switch to Gemini, some to Claude. Who to follow?",
+   "tieu_de": "Theo ai",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video vì sao nhiều người bỏ ChatGPT sang Gemini có hơn 280 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A leaving-ChatGPT-for-Gemini video has 280K+ views.",
+   "tieu_de": "285k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "285k"
+  },
+  {
+   "loi": "Video thử cả ba để bạn khỏi thử có hơn 210 nghìn.",
+   "giong": "nam",
+   "loi_en": "A tested-all-three video has 210K+.",
+   "tieu_de": "218k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "218k"
+  },
+  {
+   "loi": "Vậy chọn sao?",
+   "giong": "nu",
+   "loi_en": "How to choose?",
+   "tieu_de": "Chọn sao",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đừng theo người. Theo việc của bạn và thử cùng một đề.",
+   "giong": "nam",
+   "loi_en": "Don't follow people. Follow your tasks and test the same prompt.",
+   "tieu_de": "Theo việc",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Mình dùng Claude Code cho dây chuyền, Gemini cho tài liệu Google, ChatGPT cho ảnh.",
+   "giong": "nam",
+   "loi_en": "Claude Code for pipelines, Gemini for Google docs, ChatGPT for images.",
+   "tieu_de": "Mỗi việc một AI",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Claude",
+    "Gemini",
+    "ChatGPT"
+   ]
+  },
+  {
+   "loi": "Dùng nhiều có tốn không?",
+   "giong": "nu",
+   "loi_en": "Isn't that costly?",
+   "tieu_de": "Tốn không",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Bản miễn phí đủ cho nhiều việc. Chỉ trả cho cái bạn dùng nặng nhất.",
+   "giong": "nam",
+   "loi_en": "Free tiers cover a lot. Pay only for your heaviest use.",
+   "tieu_de": "Trả cái nặng nhất",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần chọn AI cho từng việc, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI matched to tasks? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=cGExijtHUKk",
+   "luot_xem": 285095,
+   "tieu_de": "Vì Sao Nhiều Người Bỏ ChatGPT sang dùng Gemini?",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=18mkropUvl0",
+   "luot_xem": 218124,
+   "tieu_de": "I Tested Gemini vs Claude vs ChatGPT So You Don't Have To",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

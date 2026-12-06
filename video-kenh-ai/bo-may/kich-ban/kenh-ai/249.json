@@ -1,0 +1,119 @@
+{
+ "ten": "Phân quyền cho agent: đừng cho quyền quá rộng",
+ "so_de": 249,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Agent có nên được toàn quyền không anh?",
+   "giong": "nu",
+   "loi_en": "Should agents get full access?",
+   "tieu_de": "Phân quyền",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. Quyền rộng là cửa hở.",
+   "giong": "nam",
+   "loi_en": "A video on API protection has nearly 36K views. Broad access is an open door.",
+   "tieu_de": "36k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "36k"
+  },
+  {
+   "loi": "Nguyên tắc: cho đúng quyền cần cho việc đó, không hơn.",
+   "giong": "nam",
+   "loi_en": "Principle: exactly the access needed, no more.",
+   "tieu_de": "Đúng quyền",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Javis chia quyền thế nào?",
+   "giong": "nu",
+   "loi_en": "How does Javis split it?",
+   "tieu_de": "Javis",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ba mức: chỉ đọc và gợi ý, viết nháp, và làm thật.",
+   "giong": "nam",
+   "loi_en": "Three levels: read and suggest, draft, act.",
+   "tieu_de": "Ba mức",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Gợi ý",
+    "Nháp",
+    "Làm thật"
+   ]
+  },
+  {
+   "loi": "Việc mới thì bắt đầu ở mức nhẹ, chạy ổn rồi mới nâng.",
+   "giong": "nam",
+   "loi_en": "New jobs start light, then get upgraded.",
+   "tieu_de": "Nhẹ trước",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Plugin tự viết thì sao?",
+   "giong": "nu",
+   "loi_en": "Self-written plugins?",
+   "tieu_de": "Plugin",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Plugin tạo từ chat luôn tắt, người tự bật sau khi xem code.",
+   "giong": "nam",
+   "loi_en": "Chat-made plugins stay off until a person enables them.",
+   "tieu_de": "Mặc định tắt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần phân quyền agent cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need agent permissions set up? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Phân quyền cho agent",
+ "dong_duoi": "đừng cho quyền quá rộng",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ylJOHPioZ7s",
+   "luot_xem": 35985,
+   "tieu_de": "Hacker sẽ Phá Nát API của bạn nếu không có 4 Lớp Bảo Mật này!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

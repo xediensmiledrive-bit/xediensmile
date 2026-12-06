@@ -1,0 +1,112 @@
+{
+ "ten": "Quên kiểm tra trên điện thoại",
+ "so_de": 235,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm xong web đẹp trên máy tính mà điện thoại vỡ hết, anh gặp chưa?",
+   "giong": "nu",
+   "loi_en": "Site looks great on desktop, broken on phones. Seen that?",
+   "tieu_de": "Quên điện thoại",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video thiết kế website tự động bằng AI có gần 70 nghìn lượt xem. Làm nhanh thì dễ quên kiểm.",
+   "giong": "nam",
+   "loi_en": "An AI website design video has nearly 70K views. Speed skips checks.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Phần lớn khách xem bằng điện thoại. Không kiểm là mất khách.",
+   "giong": "nam",
+   "loi_en": "Most visitors use phones. Unchecked means lost customers.",
+   "tieu_de": "Phần lớn điện thoại",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Kiểm thế nào nhanh?",
+   "giong": "nu",
+   "loi_en": "Quick check?",
+   "tieu_de": "Kiểm nhanh",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cho máy chụp trang ở khung điện thoại trước khi giao.",
+   "giong": "nam",
+   "loi_en": "Have the machine screenshot phone views before delivery.",
+   "tieu_de": "Chụp khung đt",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Clip kênh này cũng vậy: khung dọc, chữ to, phụ đề không bị nút che.",
+   "giong": "nam",
+   "loi_en": "Same for clips: vertical, big text, no buttons over subtitles.",
+   "tieu_de": "Khung dọc",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Anh từng bị nút che chữ à?",
+   "giong": "nu",
+   "loi_en": "Buttons covered text?",
+   "tieu_de": "Nút che chữ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có. Một khuôn để mũi tên đè lên phụ đề. Sửa xong mới chạy loạt.",
+   "giong": "nam",
+   "loi_en": "Yes. One template's arrow covered subtitles. Fixed before batching.",
+   "tieu_de": "Sửa trước",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần web và video chuẩn điện thoại, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need mobile-ready web and video? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=dfkkBaJnarY",
+   "luot_xem": 67313,
+   "tieu_de": "Cách Tạo & Thiết Kế Website TỰ ĐỘNG 100% bằng AI (Không cần code)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

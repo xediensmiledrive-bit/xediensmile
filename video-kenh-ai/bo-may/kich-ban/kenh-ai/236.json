@@ -1,0 +1,113 @@
+{
+ "ten": "Một lỗi nhỏ nhân 300 clip",
+ "so_de": 236,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một lỗi nhỏ trong khuôn mà chạy 300 clip thì sao anh?",
+   "giong": "nu",
+   "loi_en": "A small template bug times 300 clips?",
+   "tieu_de": "Nhân 300",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "300",
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video làm video Veo tự động kiếm tiền đa kênh có hơn 130 nghìn lượt xem. Ai cũng muốn chạy số lượng.",
+   "giong": "nam",
+   "loi_en": "An automated multi-channel Veo video has 130K+ views. Everyone wants volume.",
+   "tieu_de": "130k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "130k"
+  },
+  {
+   "loi": "Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là 300 clip phải dựng lại.",
+   "giong": "nam",
+   "loi_en": "Volume magnifies errors. One second's bug means 300 rebuilds.",
+   "tieu_de": "Dựng lại",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Anh từng gặp chưa?",
+   "giong": "nu",
+   "loi_en": "Happened to you?",
+   "tieu_de": "Gặp chưa",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Có. Khuôn thẻ tư duy từng không hiện tiêu đề. May phát hiện ở clip mẫu.",
+   "giong": "nam",
+   "loi_en": "Yes. A template hid titles. Caught on the sample.",
+   "tieu_de": "Phát hiện sớm",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Vì vậy luôn dựng clip mẫu cho từng khuôn trước khi chạy cả loạt.",
+   "giong": "nam",
+   "loi_en": "So every template gets a sample before batching.",
+   "tieu_de": "Mẫu từng khuôn",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Còn chạy dở mà phát hiện lỗi?",
+   "giong": "nu",
+   "loi_en": "Bug found mid-run?",
+   "tieu_de": "Đang chạy",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bộ chạy dừng khi có file dừng. Sửa khuôn, xóa clip lỗi, chạy tiếp.",
+   "giong": "nam",
+   "loi_en": "The runner stops on a stop file. Fix, remove bad clips, resume.",
+   "tieu_de": "File dừng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần sản xuất số lượng lớn không lỗi, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need error-free volume production? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Kf_ZCXkOlXY",
+   "luot_xem": 130509,
+   "tieu_de": "Cách làm VIDEO AI VEO 3.1 TỰ ĐỘNG đồng nhất nhân vật KIẾM TIỀN ĐA KÊNH từ A-Z mới nhất năm 2026",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

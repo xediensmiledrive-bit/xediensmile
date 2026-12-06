@@ -1,0 +1,121 @@
+{
+ "ten": "Lộ trình 90 ngày học AI để làm nghề",
+ "so_de": 220,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Muốn làm nghề với AI trong ba tháng thì học sao anh?",
+   "giong": "nu",
+   "loi_en": "Learn AI for a career in 90 days?",
+   "tieu_de": "90 ngày",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video làm chủ Claude từ A tới Z cho người mới có hơn 260 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A beginner Claude A-to-Z video has 260K+ views.",
+   "tieu_de": "267k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "267k"
+  },
+  {
+   "loi": "Tháng một: dùng AI cho việc của mình mỗi ngày, ghi lại cái gì chạy được.",
+   "giong": "nam",
+   "loi_en": "Month one: use AI daily on your work; log what works.",
+   "tieu_de": "Tháng 1",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "1"
+  },
+  {
+   "loi": "Tháng hai?",
+   "giong": "nu",
+   "loi_en": "Month two?",
+   "tieu_de": "Tháng 2",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "2"
+  },
+  {
+   "loi": "Tự động một quy trình hoàn chỉnh, có luật, có bước kiểm.",
+   "giong": "nam",
+   "loi_en": "Automate a full workflow with rules and checks.",
+   "tieu_de": "Quy trình đủ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Tháng ba: làm cho một người khác, đo kết quả, viết thành bài kể lại.",
+   "giong": "nam",
+   "loi_en": "Month three: do it for someone else, measure, write it up.",
+   "tieu_de": "Tháng 3",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "3"
+  },
+  {
+   "loi": "Có cần học lập trình?",
+   "giong": "nu",
+   "loi_en": "Need programming?",
+   "tieu_de": "Lập trình?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Đọc hiểu là đủ lúc đầu. AI viết code, bạn kiểm kết quả.",
+   "giong": "nam",
+   "loi_en": "Reading it is enough at first. AI codes, you check.",
+   "tieu_de": "Đọc hiểu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp cần lộ trình AI cho đội, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI roadmap for your team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=kn_6-0cwLiI",
+   "luot_xem": 267021,
+   "tieu_de": "Làm Chủ Claude AI Từ A-Z Toàn Tập Cho Người Mới 2026 (Thực Hành Cùng Mình)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Muyb8QK-kjI",
+   "luot_xem": 148976,
+   "tieu_de": "Làm Chủ Claude AI Dành Cho Người Mới (Mini-Course)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

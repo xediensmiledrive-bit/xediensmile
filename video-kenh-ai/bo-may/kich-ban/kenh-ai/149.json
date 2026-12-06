@@ -1,0 +1,114 @@
+{
+ "ten": "Tạo biểu mẫu khảo sát và phân tích kết quả",
+ "so_de": 149,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm khảo sát khách hàng bằng AI được không?",
+   "giong": "nu",
+   "loi_en": "Can AI build customer surveys?",
+   "tieu_de": "Khảo sát",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Được. AI soạn câu hỏi ngắn, không dẫn dắt.",
+   "giong": "nam",
+   "loi_en": "Yes. AI drafts short, unbiased questions.",
+   "tieu_de": "Câu hỏi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Video dạy tạo form nhập liệu tự động trong Excel có gần 700 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An Excel auto data-entry form tutorial has nearly 700K views.",
+   "tieu_de": "687k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "687k"
+  },
+  {
+   "loi": "Thu xong thì phân tích sao?",
+   "giong": "nu",
+   "loi_en": "Then analysis?",
+   "tieu_de": "Phân tích",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Đưa bảng kết quả, AI gom ý kiến thành nhóm và đếm.",
+   "giong": "nam",
+   "loi_en": "Give results; AI groups comments and counts.",
+   "tieu_de": "Gom nhóm",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Câu trả lời tự do mới là chỗ AI giúp nhiều nhất.",
+   "giong": "nam",
+   "loi_en": "Open-ended answers are where AI helps most.",
+   "tieu_de": "Câu tự do",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bao nhiêu câu hỏi là vừa?",
+   "giong": "nu",
+   "loi_en": "How many questions?",
+   "tieu_de": "Bao nhiêu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Dưới 10 câu, làm trong hai phút.",
+   "giong": "nam",
+   "loi_en": "Under ten, done in two minutes.",
+   "tieu_de": "Dưới 10 câu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần khảo sát khách cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need customer surveys? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Tạo biểu mẫu khảo sát",
+ "dong_duoi": "và phân tích kết quả",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=v6cVD_NbFcQ",
+   "luot_xem": 687865,
+   "tieu_de": "Cách tạo form nhập dữ liệu tự động trong Excel",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

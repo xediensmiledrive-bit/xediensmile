@@ -1,0 +1,118 @@
+{
+ "ten": "Mình học AI mỗi ngày bằng cách nào",
+ "so_de": 198,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI đổi nhanh vậy, anh học mỗi ngày kiểu gì?",
+   "giong": "nu",
+   "loi_en": "AI changes fast. How do you learn daily?",
+   "tieu_de": "Học mỗi ngày",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video tự học để không bị thay thế, kể cả bởi AI, có hơn 240 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A self-learning to stay irreplaceable video has 240K+ views.",
+   "tieu_de": "245k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "245k"
+  },
+  {
+   "loi": "Mình học bằng việc thật. Mỗi ngày giao AI một việc chưa từng giao.",
+   "giong": "nam",
+   "loi_en": "I learn through real work: one new task for AI daily.",
+   "tieu_de": "Việc mới",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Không đọc tin tức sao?",
+   "giong": "nu",
+   "loi_en": "No news reading?",
+   "tieu_de": "Tin tức",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Có đọc, nhưng chỉ giữ cái gì thử được ngay trong tuần.",
+   "giong": "nam",
+   "loi_en": "Yes, but I keep only what I can try this week.",
+   "tieu_de": "Thử được ngay",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cái gì chạy được thì ghi thành skill để lần sau khỏi học lại.",
+   "giong": "nam",
+   "loi_en": "What works becomes a skill. No relearning.",
+   "tieu_de": "Ghi thành skill",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Người mới nên bắt đầu đâu?",
+   "giong": "nu",
+   "loi_en": "Where do beginners start?",
+   "tieu_de": "Người mới",
+   "hinh": [
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Một việc lặp lại hằng ngày của bạn. Tự động nó trước.",
+   "giong": "nam",
+   "loi_en": "One daily repetitive task. Automate it first.",
+   "tieu_de": "Một việc lặp",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần lộ trình học AI cho đội ngũ, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI learning path for your team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+   "luot_xem": 244711,
+   "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "luot_xem": 575397,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

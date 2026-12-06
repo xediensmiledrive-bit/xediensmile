@@ -1,0 +1,117 @@
+{
+ "ten": "Bàn giao việc giữa các phiên AI",
+ "so_de": 195,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Phiên AI hết bộ nhớ thì việc dở dang ra sao anh?",
+   "giong": "nu",
+   "loi_en": "When an AI session runs out, what happens to work?",
+   "tieu_de": "Bàn giao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video học Claude Code từ số không, dựng agent con và tự động hóa, có gần 600 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A zero-to-agents Claude Code course has nearly 600K views.",
+   "tieu_de": "588k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "588k"
+  },
+  {
+   "loi": "Làm việc dài thì phiên nào cũng có lúc kết thúc. Phải có bàn giao.",
+   "giong": "nam",
+   "loi_en": "Long work outlives sessions. Handoffs are a must.",
+   "tieu_de": "Phải bàn giao",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Bàn giao gồm gì?",
+   "giong": "nu",
+   "loi_en": "What's in a handoff?",
+   "tieu_de": "Gồm gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Việc đã xong, việc đang dở, luật mới, và đường dẫn file.",
+   "giong": "nam",
+   "loi_en": "Done, in progress, new rules, file paths.",
+   "tieu_de": "Bốn mục",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đã xong",
+    "Đang dở",
+    "Luật mới"
+   ]
+  },
+  {
+   "loi": "Mình ghi vào file bàn giao có giờ, như bản lúc sáu giờ 55 tối.",
+   "giong": "nam",
+   "loi_en": "Timestamped handoff files, like the 6:55 PM one.",
+   "tieu_de": "Có giờ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Còn trí nhớ dài hạn?",
+   "giong": "nu",
+   "loi_en": "Long-term memory?",
+   "tieu_de": "Trí nhớ",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mỗi chủ đề một file ghi chú ngắn. Phiên mới đọc là biết làm tiếp.",
+   "giong": "nam",
+   "loi_en": "One short note per topic. New sessions pick up instantly.",
+   "tieu_de": "Ghi chú ngắn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần quy trình AI làm việc liên tục, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need continuous AI workflows? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

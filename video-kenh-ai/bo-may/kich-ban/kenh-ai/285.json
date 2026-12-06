@@ -1,0 +1,124 @@
+{
+ "ten": "Dựng một web từ đầu bằng AI, bấm giờ",
+ "so_de": 285,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dựng một web từ đầu bằng AI mất bao lâu anh?",
+   "giong": "nu",
+   "loi_en": "How long to build a site from scratch with AI?",
+   "tieu_de": "Bấm giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video dựng app bằng Claude Code trong 23 phút có hơn 63 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 23-minute Claude Code app video has 63K+ views.",
+   "tieu_de": "63k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "63k"
+  },
+  {
+   "loi": "Video thiết kế website tự động 100% bằng AI cũng gần 70 nghìn.",
+   "giong": "nam",
+   "loi_en": "A fully automated AI website video has nearly 70K too.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Vậy 23 phút là xong?",
+   "giong": "nu",
+   "loi_en": "So 23 minutes and done?",
+   "tieu_de": "Xong chưa",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bản chạy được thì nhanh. Đưa lên mạng, có HTTPS, đẹp trên điện thoại thì thêm thời gian.",
+   "giong": "nam",
+   "loi_en": "A working version is fast. Hosting, HTTPS, mobile polish take longer.",
+   "tieu_de": "Thêm thời gian",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Lên mạng",
+    "HTTPS",
+    "Điện thoại"
+   ]
+  },
+  {
+   "loi": "Mình từng gặp web chạy rồi mà quên HTTPS, như coresol.vn phải sửa lại.",
+   "giong": "nam",
+   "loi_en": "I've shipped without HTTPS before; coresol.vn needed fixing.",
+   "tieu_de": "Quên HTTPS",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Phần nào nên để người làm?",
+   "giong": "nu",
+   "loi_en": "What stays human?",
+   "tieu_de": "Phần người làm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Nội dung, giá, và lời kêu gọi. Đó là phần bán hàng.",
+   "giong": "nam",
+   "loi_en": "Content, prices, calls to action. That's the selling.",
+   "tieu_de": "Phần bán hàng",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cần web dựng nhanh bằng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a fast AI-built website? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=m8PKrtPr55Q",
+   "luot_xem": 63292,
+   "tieu_de": "Hướng dẫn Build App bằng Claude Code trong 23 Phút (Ai cũng làm được)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=dfkkBaJnarY",
+   "luot_xem": 67313,
+   "tieu_de": "Cách Tạo & Thiết Kế Website TỰ ĐỘNG 100% bằng AI (Không cần code)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

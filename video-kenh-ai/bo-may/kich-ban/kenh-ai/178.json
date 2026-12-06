@@ -1,0 +1,130 @@
+{
+ "ten": "Vì sao nhiều người bỏ ChatGPT sang Claude",
+ "so_de": 178,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dạo này nhiều người chuyển sang Claude quá, vì sao anh?",
+   "giong": "nu",
+   "loi_en": "Many people switch to Claude. Why?",
+   "tieu_de": "Chuyển sang Claude",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video kể lý do bỏ ChatGPT sang Claude có hơn 220 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on switching to Claude has 220K+ views.",
+   "tieu_de": "224k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "224k"
+  },
+  {
+   "loi": "Thêm hai video cùng chủ đề, mỗi cái hơn 60 nghìn. Đây là xu hướng thật.",
+   "giong": "nam",
+   "loi_en": "Two more on the same theme, 60K+ each. A real trend.",
+   "tieu_de": "Xu hướng thật",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Lý do họ hay nhắc là gì?",
+   "giong": "nu",
+   "loi_en": "Common reasons?",
+   "tieu_de": "Lý do",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Viết văn tự nhiên hơn, đọc tài liệu dài tốt, và Claude Code làm được việc thật.",
+   "giong": "nam",
+   "loi_en": "More natural writing, long documents, and Claude Code does real work.",
+   "tieu_de": "Ba lý do",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Văn tự nhiên",
+    "Tài liệu dài",
+    "Claude Code"
+   ]
+  },
+  {
+   "loi": "Phần lớn hệ thống ở đây chạy trên Claude Code, nhưng Javis vẫn đổi được 11 bộ não.",
+   "giong": "nam",
+   "loi_en": "Most of this system runs on Claude Code, but Javis can swap eleven brains.",
+   "tieu_de": "11 bộ não",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "11"
+  },
+  {
+   "loi": "Vậy có nên bỏ hẳn ChatGPT?",
+   "giong": "nu",
+   "loi_en": "Drop ChatGPT entirely?",
+   "tieu_de": "Bỏ hẳn?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không cần. Chọn theo việc, và đừng để hệ thống phụ thuộc một hãng.",
+   "giong": "nam",
+   "loi_en": "No need. Pick by task, avoid single-vendor lock-in.",
+   "tieu_de": "Chọn theo việc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần chọn AI cho đội ngũ, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI chosen for your team? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=vNFhXoBeDt0",
+   "luot_xem": 224043,
+   "tieu_de": "Vì Sao Mình Bỏ ChatGPT Sang Claude",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=mR6uzXh1DqM",
+   "luot_xem": 62972,
+   "tieu_de": "Mình Đã Chuyển Hẳn Sang Claude Sau 2 Năm Dùng ChatGPT/Gemini: Đây Là Lý Do",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=4bTs-QWy5zs",
+   "luot_xem": 71510,
+   "tieu_de": "Tại sao Claude lại dần được ưa chuộng hơn Gemini?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "ten": "AI trả lời khách Zalo tự động",
+ "so_de": 262,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cho AI trả lời khách trên Zalo tự động có ổn không anh?",
+   "giong": "nu",
+   "loi_en": "Auto-replying customers on Zalo with AI. OK?",
+   "tieu_de": "Zalo tự động",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video chatbot Zalo trợ lý ảo tự trả lời theo kịch bản có gần 27 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A scripted Zalo auto-reply bot video has nearly 27K views.",
+   "tieu_de": "27k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "27k"
+  },
+  {
+   "loi": "Video tạo bot Zalo miễn phí nối n8n cũng hơn 25 nghìn. Nhu cầu đều đặn.",
+   "giong": "nam",
+   "loi_en": "A free Zalo bot with n8n video has 25K+ too. Steady demand.",
+   "tieu_de": "25k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "25k"
+  },
+  {
+   "loi": "Câu nào nên cho AI trả lời?",
+   "giong": "nu",
+   "loi_en": "Which questions should AI answer?",
+   "tieu_de": "Câu nào",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Giờ mở cửa, địa chỉ, tình trạng đơn, câu hỏi lặp lại.",
+   "giong": "nam",
+   "loi_en": "Hours, address, order status, repeat questions.",
+   "tieu_de": "Câu lặp lại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Giờ mở",
+    "Địa chỉ",
+    "Đơn hàng"
+   ]
+  },
+  {
+   "loi": "Câu có giá, khuyến mãi, bảo hành thì chuyển người, hoặc qua cổng tiền.",
+   "giong": "nam",
+   "loi_en": "Prices, promos, warranties go to a person or the money gate.",
+   "tieu_de": "Chuyển người",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Khách có khó chịu khi nói chuyện với máy không?",
+   "giong": "nu",
+   "loi_en": "Do customers mind bots?",
+   "tieu_de": "Khó chịu?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Khách chỉ khó chịu khi máy trả lời sai hoặc vòng vo. Nhanh và đúng thì ổn.",
+   "giong": "nam",
+   "loi_en": "Only when wrong or evasive. Fast and right is fine.",
+   "tieu_de": "Nhanh và đúng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần chatbot Zalo cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a Zalo chatbot? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=d9_iwF4hg2o",
+   "luot_xem": 26985,
+   "tieu_de": "✅ N8N - Personal Zalo Chatbot virtual assistant automatically responds according to the script",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=uA9BIGT8hvw",
+   "luot_xem": 25852,
+   "tieu_de": "✅ N8N - How to create a free Zalo Bot and connect with n8n",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

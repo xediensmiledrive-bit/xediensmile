@@ -1,0 +1,125 @@
+{
+ "ten": "Prompt mơ hồ, kết quả tệ",
+ "so_de": 224,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Em hỏi AI mà kết quả cứ tệ, sao vậy anh?",
+   "giong": "nu",
+   "loi_en": "My AI results are bad. Why?",
+   "tieu_de": "Kết quả tệ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem. Ai cũng gặp.",
+   "giong": "nam",
+   "loi_en": "A beginner prompt-thinking video has 280K+ views. Everyone struggles.",
+   "tieu_de": "283k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "283k"
+  },
+  {
+   "loi": "Thường là vì yêu cầu thiếu bối cảnh: cho ai, để làm gì, dài bao nhiêu.",
+   "giong": "nam",
+   "loi_en": "Usually missing context: for whom, why, how long.",
+   "tieu_de": "Thiếu bối cảnh",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Cho ai",
+    "Làm gì",
+    "Dài bao nhiêu"
+   ]
+  },
+  {
+   "loi": "Ví dụ cho dễ hiểu đi anh.",
+   "giong": "nu",
+   "loi_en": "Give an example.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Viết kịch bản video là mơ hồ. Mười cảnh, hai giọng đối đáp, có số thật là rõ.",
+   "giong": "nam",
+   "loi_en": "\"Write a video script\" is vague. Ten scenes, two voices, real numbers is clear.",
+   "tieu_de": "Mơ hồ và rõ",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Kèm một mẫu đã duyệt, AI bắt chước nhanh hơn mọi lời giải thích.",
+   "giong": "nam",
+   "loi_en": "Add an approved sample; AI copies it faster than explanations.",
+   "tieu_de": "Kèm mẫu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Có cần prompt thật dài?",
+   "giong": "nu",
+   "loi_en": "Need long prompts?",
+   "tieu_de": "Prompt dài?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Cần đúng ý, không cần dài. Ý nào lặp lại thì ghi thành skill.",
+   "giong": "nam",
+   "loi_en": "No. Precise, not long. Repeated ideas become skills.",
+   "tieu_de": "Đúng ý",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đội ngũ viết yêu cầu AI giỏi, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a team that prompts well? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Prompt mơ hồ,",
+ "dong_duoi": "kết quả tệ",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "luot_xem": 283225,
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=IP_sg5rcALY",
+   "luot_xem": 87902,
+   "tieu_de": "x10 Prompt Quality | Prompt Writing Course For Beginners (From Basic To Advanced)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

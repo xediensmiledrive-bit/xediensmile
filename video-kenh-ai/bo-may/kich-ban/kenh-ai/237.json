@@ -1,0 +1,113 @@
+{
+ "ten": "AI trả lời khách sai giá",
+ "so_de": 237,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chatbot báo sai giá cho khách thì xử lý sao anh?",
+   "giong": "nu",
+   "loi_en": "Chatbot quotes wrong prices. Fix?",
+   "tieu_de": "Sai giá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video dựng chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Bot bán hàng đang rất hot.",
+   "giong": "nam",
+   "loi_en": "An n8n Zalo chatbot video has 170K+ views. Sales bots are hot.",
+   "tieu_de": "172k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "172k"
+  },
+  {
+   "loi": "Bot nhớ giá cũ, hoặc tự làm tròn. Khách chụp lại là thành cam kết.",
+   "giong": "nam",
+   "loi_en": "Bots remember old prices or round. Screenshots become commitments.",
+   "tieu_de": "Thành cam kết",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chặn thế nào?",
+   "giong": "nu",
+   "loi_en": "How to prevent?",
+   "tieu_de": "Chặn sao",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cổng tiền: mọi con số tiền trong câu trả lời phải khớp bảng giá hiện tại.",
+   "giong": "nam",
+   "loi_en": "A money gate: every price must match the current list.",
+   "tieu_de": "Cổng tiền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Thêm 20 câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy.",
+   "giong": "nam",
+   "loi_en": "Plus 20 trap questions on every update. One fail blocks release.",
+   "tieu_de": "20 câu bẫy",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "20"
+  },
+  {
+   "loi": "Lỡ báo sai rồi?",
+   "giong": "nu",
+   "loi_en": "Already wrong?",
+   "tieu_de": "Lỡ sai",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Người liên hệ khách ngay, xin lỗi rõ ràng, rồi thêm câu đó vào bộ bẫy.",
+   "giong": "nam",
+   "loi_en": "A person contacts the customer, apologizes, adds a trap question.",
+   "tieu_de": "Thêm câu bẫy",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần chatbot không sai giá, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a chatbot that never misquotes? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+   "luot_xem": 171790,
+   "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

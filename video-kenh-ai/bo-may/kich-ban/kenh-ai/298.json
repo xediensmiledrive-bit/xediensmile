@@ -1,0 +1,123 @@
+{
+ "ten": "Tạo trợ lý GPT riêng từ tài liệu công ty",
+ "so_de": 298,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tạo một trợ lý AI hiểu tài liệu công ty có khó không anh?",
+   "giong": "nu",
+   "loi_en": "Hard to build an AI assistant that knows company docs?",
+   "tieu_de": "GPT riêng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video tạo ChatGPT riêng lấy kiến thức từ file tải lên có hơn 270 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A custom ChatGPT from your files video has 270K+ views.",
+   "tieu_de": "273k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "273k"
+  },
+  {
+   "loi": "Không khó. Tải lên quy trình, bảng giá, câu hỏi thường gặp, viết vài dòng hướng dẫn.",
+   "giong": "nam",
+   "loi_en": "Not hard. Upload processes, prices, FAQs, add instructions.",
+   "tieu_de": "Ba loại file",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Quy trình",
+    "Bảng giá",
+    "Hỏi đáp"
+   ]
+  },
+  {
+   "loi": "Có sợ nó trả lời sai không?",
+   "giong": "nu",
+   "loi_en": "Wrong answers?",
+   "tieu_de": "Trả lời sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có. Nên dặn nó chỉ trả lời từ tài liệu, không có thì nói không biết.",
+   "giong": "nam",
+   "loi_en": "Yes. Tell it to answer only from documents, or say it doesn't know.",
+   "tieu_de": "Chỉ từ tài liệu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Giá thì phải cập nhật file mỗi khi đổi, không là nó báo giá cũ.",
+   "giong": "nam",
+   "loi_en": "Update price files whenever prices change, or it quotes old ones.",
+   "tieu_de": "Cập nhật giá",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cho nhân viên dùng được không?",
+   "giong": "nu",
+   "loi_en": "Can staff use it?",
+   "tieu_de": "Nhân viên dùng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Được, nhưng không tải tài liệu mật hay thông tin cá nhân khách lên.",
+   "giong": "nam",
+   "loi_en": "Yes, but no confidential docs or customer personal data.",
+   "tieu_de": "Không tài liệu mật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần trợ lý AI hiểu công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI that knows your company? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g_M8rsrmUeM",
+   "luot_xem": 272863,
+   "tieu_de": "Instructions on how to make your own ChatGPT, taking knowledge from the file you upload",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=qvgrk8917OE",
+   "luot_xem": 44458,
+   "tieu_de": "Create Your Own ChatGPT Assistant – Write Prompts Better Than You!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

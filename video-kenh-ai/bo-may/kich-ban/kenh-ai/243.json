@@ -1,0 +1,114 @@
+{
+ "ten": "Tính chi phí AI trước khi làm lớn",
+ "so_de": 243,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Muốn làm lớn với AI thì tính chi phí trước thế nào anh?",
+   "giong": "nu",
+   "loi_en": "How to estimate AI costs before scaling?",
+   "tieu_de": "Tính trước",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Hết giữa chừng là dở việc.",
+   "giong": "nam",
+   "loi_en": "A running-out-of-Claude video has nearly 70K views. Running out mid-job hurts.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Tính chi phí một đơn vị, rồi nhân số lượng. Với mình đơn vị là một clip.",
+   "giong": "nam",
+   "loi_en": "Cost one unit, multiply. My unit is one clip.",
+   "tieu_de": "Một đơn vị",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ví dụ cụ thể đi anh.",
+   "giong": "nu",
+   "loi_en": "Concrete example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Clip Flow gần 100 tín dụng. 300 clip là 30 nghìn, vượt xa gói Pro.",
+   "giong": "nam",
+   "loi_en": "A Flow clip is about 100 credits. 300 clips is 30,000, far over Pro.",
+   "tieu_de": "30.000 tín dụng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "30000"
+  },
+  {
+   "loi": "Nên 300 clip kênh này dùng vẽ code trên máy nhà, gần như không tốn tín dụng.",
+   "giong": "nam",
+   "loi_en": "So these 300 clips are code-drawn at home, almost no credits.",
+   "tieu_de": "Vẽ code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Còn thời gian máy?",
+   "giong": "nu",
+   "loi_en": "Machine time?",
+   "tieu_de": "Thời gian máy",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Khoảng 17 clip một giờ một luồng. 300 clip là gần 18 giờ máy.",
+   "giong": "nam",
+   "loi_en": "About 17 clips an hour per lane. 300 clips is nearly 18 machine hours.",
+   "tieu_de": "18 giờ máy",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "18"
+  },
+  {
+   "loi": "Cần lập bài toán chi phí AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI cost math? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

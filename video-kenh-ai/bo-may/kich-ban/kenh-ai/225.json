@@ -1,0 +1,115 @@
+{
+ "ten": "Đốt hết tín dụng trong một đêm",
+ "so_de": 225,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có khi nào AI đốt hết tín dụng một đêm không anh?",
+   "giong": "nu",
+   "loi_en": "Can AI burn all credits overnight?",
+   "tieu_de": "Đốt tín dụng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Ai cũng từng hết lượt giữa chừng.",
+   "giong": "nam",
+   "loi_en": "A running-out-of-Claude video has nearly 70K views.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Video Flow là chỗ dễ cháy nhất: một clip chín cảnh gần 100 tín dụng.",
+   "giong": "nam",
+   "loi_en": "Flow burns fastest: nine scenes, about 100 credits.",
+   "tieu_de": "100/clip",
+   "hinh": [
+    "tien"
+   ],
+   "so": "100"
+  },
+  {
+   "loi": "Vậy anh giới hạn thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you cap it?",
+   "tieu_de": "Giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Tính trước: gói Pro 1.050 tín dụng là khoảng 10 clip một tháng.",
+   "giong": "nam",
+   "loi_en": "Plan ahead: 1,050 Pro credits is about ten clips a month.",
+   "tieu_de": "10 clip/tháng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "10"
+  },
+  {
+   "loi": "Việc số lượng lớn thì dùng clip vẽ code chạy máy nhà, không tốn tín dụng.",
+   "giong": "nam",
+   "loi_en": "Bulk work uses code-drawn clips on the home PC, no credits.",
+   "tieu_de": "Vẽ code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Còn hạn mức mô hình?",
+   "giong": "nu",
+   "loi_en": "Model quotas?",
+   "tieu_de": "Hạn mức",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có trần 98%. Chạm là dừng, ghi lại làm tới đâu.",
+   "giong": "nam",
+   "loi_en": "A 98% ceiling. Hit it, stop, log progress.",
+   "tieu_de": "Trần 98%",
+   "hinh": [
+    "khien"
+   ],
+   "so": "98%"
+  },
+  {
+   "loi": "Cần kiểm soát chi phí AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI cost control? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

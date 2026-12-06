@@ -1,0 +1,114 @@
+{
+ "ten": "Đánh giá thật: công cụ hứa nhiều làm được ít",
+ "so_de": 169,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có công cụ AI nào hứa nhiều mà làm được ít không anh?",
+   "giong": "nu",
+   "loi_en": "Any AI tools that overpromise?",
+   "tieu_de": "Hứa nhiều",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video hỏi AI trên máy có phải chiêu quảng cáo có hơn 60 nghìn lượt xem. Người ta nghi ngờ thật.",
+   "giong": "nam",
+   "loi_en": "A video doubting local AI hype has 60K+ views.",
+   "tieu_de": "60k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "60k"
+  },
+  {
+   "loi": "Dấu hiệu dễ thấy nhất là bản demo đẹp, nhưng không cho thử bằng file của bạn.",
+   "giong": "nam",
+   "loi_en": "Red flag: pretty demos, but you can't test your own files.",
+   "tieu_de": "Demo đẹp",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Còn dấu hiệu nào nữa?",
+   "giong": "nu",
+   "loi_en": "Other signs?",
+   "tieu_de": "Dấu hiệu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hứa thay cả đội, nhưng không nói ai sửa khi nó sai.",
+   "giong": "nam",
+   "loi_en": "Promises to replace a team, but nobody fixes errors.",
+   "tieu_de": "Ai sửa lỗi",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Và giá rẻ ban đầu, sau đó tính theo lượt rất đắt.",
+   "giong": "nam",
+   "loi_en": "Cheap start, expensive per-use later.",
+   "tieu_de": "Giá về sau",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Anh tự kiểm thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you check?",
+   "tieu_de": "Tự kiểm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Thử ba ngày trên việc thật, ghi số giờ tiết kiệm được.",
+   "giong": "nam",
+   "loi_en": "Three days on real work, log hours saved.",
+   "tieu_de": "Ghi số giờ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần đánh giá công cụ AI trước khi mua, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI tools vetted before buying? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Đánh giá thật",
+ "dong_duoi": "công cụ hứa nhiều làm được ít",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+   "luot_xem": 60531,
+   "tieu_de": "Are \"Local AI\" and NPUs Just Hype? What Can They Actually Do Now?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

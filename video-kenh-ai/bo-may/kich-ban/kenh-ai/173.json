@@ -1,0 +1,112 @@
+{
+ "ten": "AI trên điện thoại: làm được gì",
+ "so_de": 173,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Em chỉ có điện thoại, dùng AI được tới đâu anh?",
+   "giong": "nu",
+   "loi_en": "Only a phone. How far can AI go?",
+   "tieu_de": "Chỉ điện thoại",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Chatbot miễn phí đều có app. Video so sánh chúng có gần 130 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Free chatbots all have apps. A comparison has nearly 130K views.",
+   "tieu_de": "129k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "129k"
+  },
+  {
+   "loi": "Hỏi đáp, viết, dịch, chụp ảnh giấy tờ hỏi AI, điện thoại làm tốt.",
+   "giong": "nam",
+   "loi_en": "Q&A, writing, translating, snapping documents: phones do well.",
+   "tieu_de": "Làm tốt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Còn việc nặng?",
+   "giong": "nu",
+   "loi_en": "Heavy work?",
+   "tieu_de": "Việc nặng",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Mình ra lệnh từ điện thoại, máy ở nhà chạy phần nặng.",
+   "giong": "nam",
+   "loi_en": "I command from the phone; the home PC does heavy lifting.",
+   "tieu_de": "Điện thoại ra lệnh",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Clip của kênh này cũng dựng như vậy, mình không cần ngồi máy.",
+   "giong": "nam",
+   "loi_en": "This channel's clips are built that way, no desk needed.",
+   "tieu_de": "Không ngồi máy",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có cần cài gì không?",
+   "giong": "nu",
+   "loi_en": "Need anything installed?",
+   "tieu_de": "Cài gì",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Máy nhà cần bật và nối mạng ổn định. Mất kết nối là việc dừng.",
+   "giong": "nam",
+   "loi_en": "The home PC must stay on and online. Disconnects stop work.",
+   "tieu_de": "Máy bật",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI điều khiển từ xa, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need remotely controlled AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=uk5nCcKDHiI",
+   "luot_xem": 129201,
+   "tieu_de": "So sánh Chatbot AI miễn phí: ChatGPT, Gemini hay Grok 3?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

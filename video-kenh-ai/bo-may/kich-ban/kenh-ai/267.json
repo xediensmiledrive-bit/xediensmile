@@ -1,0 +1,121 @@
+{
+ "ten": "Video Veo 3.1 từ 8 giây lên hơn 1 phút",
+ "so_de": 267,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Veo mỗi lần chỉ ra tám giây, làm clip dài sao anh?",
+   "giong": "nu",
+   "loi_en": "Veo makes 8 seconds. How to go longer?",
+   "tieu_de": "8 giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "8",
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
+  },
+  {
+   "loi": "Video làm video Veo 3 từ tám giây lên hơn một phút có hơn 100 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An 8-seconds-to-1-minute Veo 3.1 video has 100K+ views.",
+   "tieu_de": "102k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "102k"
+  },
+  {
+   "loi": "Video làm clip AI dài một đến 10 phút đồng nhất nhân vật có gần 190 nghìn.",
+   "giong": "nam",
+   "loi_en": "A 1-to-10-minute consistent character video has nearly 190K.",
+   "tieu_de": "190k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "190k"
+  },
+  {
+   "loi": "Cách ghép là gì?",
+   "giong": "nu",
+   "loi_en": "How to stitch?",
+   "tieu_de": "Cách ghép",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Chia kịch bản thành nhiều cảnh tám giây, giữ mô tả nhân vật giống hệt nhau.",
+   "giong": "nam",
+   "loi_en": "Split into 8-second scenes with identical character descriptions.",
+   "tieu_de": "Giữ nhân vật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bên mình một clip Flow chín cảnh, tức hơn một phút, tốn gần 100 tín dụng.",
+   "giong": "nam",
+   "loi_en": "Our Flow clip is nine scenes, over a minute, about 100 credits.",
+   "tieu_de": "9 cảnh",
+   "hinh": [
+    "tien"
+   ],
+   "so": "9"
+  },
+  {
+   "loi": "Khó nhất là gì?",
+   "giong": "nu",
+   "loi_en": "Hardest part?",
+   "tieu_de": "Khó nhất",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhân vật đổi mặt giữa các cảnh. Mô tả càng cụ thể, càng ít lệch.",
+   "giong": "nam",
+   "loi_en": "Faces drift between scenes. Specific descriptions reduce it.",
+   "tieu_de": "Mô tả cụ thể",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần video AI dài cho doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need long AI videos? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=1F5j-hisQEg",
+   "luot_xem": 102358,
+   "tieu_de": "How to create AI VEO 3.1 VIDEOS lasting from 8 SECONDS to over 1 MINUTE | Multi-field MONEY MAKIN...",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Oa98oXJ0Iu4",
+   "luot_xem": 189863,
+   "tieu_de": "Hướng Dẫn Làm Video AI Dài 1–10 Phút Miễn Phí, Đồng nhất nhân vật bằng công cụ Grok.com....!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

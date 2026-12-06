@@ -1,0 +1,123 @@
+{
+ "ten": "Cài đặt chạy trên máy này, hỏng trên máy kia",
+ "so_de": 231,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chạy được trên máy này mà sang máy kia hỏng, sao vậy anh?",
+   "giong": "nu",
+   "loi_en": "Works on one machine, breaks on another. Why?",
+   "tieu_de": "Máy này máy kia",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video đưa web lên mạng không cần cấu hình VPS có hơn 500 nghìn lượt xem. Ai cũng sợ cài đặt.",
+   "giong": "nam",
+   "loi_en": "A no-config deploy video has 500K+ views. Setup scares everyone.",
+   "tieu_de": "530k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "530k"
+  },
+  {
+   "loi": "Mình gặp hoài: máy nhà chạy Windows, máy trên mây chạy Linux.",
+   "giong": "nam",
+   "loi_en": "Constantly: home is Windows, cloud is Linux.",
+   "tieu_de": "Hai hệ điều hành",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Khác nhau ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where's the difference?",
+   "tieu_de": "Khác ở đâu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Đường dẫn file, công cụ cài sẵn, và mạng. Máy mây còn bị chặn YouTube.",
+   "giong": "nam",
+   "loi_en": "File paths, installed tools, network. The cloud even blocks YouTube.",
+   "tieu_de": "Ba chỗ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đường dẫn",
+    "Công cụ",
+    "Mạng"
+   ]
+  },
+  {
+   "loi": "Nên việc dò YouTube chạy ở máy nhà, viết kịch bản chạy trên mây.",
+   "giong": "nam",
+   "loi_en": "So YouTube research runs at home, scripting in the cloud.",
+   "tieu_de": "Chia việc",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Làm sao cho chắc?",
+   "giong": "nu",
+   "loi_en": "How to be safe?",
+   "tieu_de": "Cho chắc",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ghi rõ lệnh chạy cho từng máy, và thử một clip trước khi chạy cả loạt.",
+   "giong": "nam",
+   "loi_en": "Document commands per machine; test one clip before batches.",
+   "tieu_de": "Thử một clip",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI chạy ổn định, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need stable AI systems? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=fGLn59az8Us",
+   "luot_xem": 32010,
+   "tieu_de": "Cách Cài Đặt n8n Bằng Docker Desktop Trong 5 Phút (Miễn Phí)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=V7-pjhT-IMY",
+   "luot_xem": 530771,
+   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

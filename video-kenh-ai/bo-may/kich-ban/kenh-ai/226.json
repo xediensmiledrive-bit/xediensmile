@@ -1,0 +1,112 @@
+{
+ "ten": "AI làm đúng lệnh nhưng sai ý",
+ "so_de": 226,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI làm đúng lệnh mà vẫn sai ý em, sao vậy anh?",
+   "giong": "nu",
+   "loi_en": "AI follows orders but misses the point. Why?",
+   "tieu_de": "Đúng lệnh sai ý",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Hướng dẫn viết prompt sáu bước của Anthropic có hơn 65 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Anthropic's six-step prompting guide video has 65K+ views.",
+   "tieu_de": "65k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "65k"
+  },
+  {
+   "loi": "Vì nó làm đúng chữ, không đúng mục đích. Bạn phải nói mục đích.",
+   "giong": "nam",
+   "loi_en": "It follows words, not goals. State the goal.",
+   "tieu_de": "Nói mục đích",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Anh gặp chuyện gì chưa?",
+   "giong": "nu",
+   "loi_en": "Happened to you?",
+   "tieu_de": "Anh gặp",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Có lúc luật bảo mọi clip gắn một logo, AI gắn cả vào clip không liên quan.",
+   "giong": "nam",
+   "loi_en": "A rule said one logo for all; AI put it on unrelated clips.",
+   "tieu_de": "Gắn sai",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Nó đúng lệnh. Lệnh mới sai. Nên mình sửa luật thành chọn logo theo nội dung.",
+   "giong": "nam",
+   "loi_en": "It obeyed; the rule was wrong. Now logos follow content.",
+   "tieu_de": "Sửa luật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Làm sao tránh từ đầu?",
+   "giong": "nu",
+   "loi_en": "Avoid it upfront?",
+   "tieu_de": "Tránh từ đầu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Nói vì sao có luật. AI hiểu lý do thì xử lý trường hợp lạ tốt hơn.",
+   "giong": "nam",
+   "loi_en": "Explain why. AI handles edge cases better.",
+   "tieu_de": "Nói lý do",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần AI hiểu đúng ý công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI that gets your intent? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+   "luot_xem": 65323,
+   "tieu_de": "Anthropic’s Guide to AI Prompt Engineering: 6 Steps Anyone Can Master",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "ten": "Chi phí AI thật mỗi tháng của mình",
+ "so_de": 185,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chạy cả hệ thống AI vậy mỗi tháng tốn bao nhiêu anh?",
+   "giong": "nu",
+   "loi_en": "What does your AI system cost monthly?",
+   "tieu_de": "Chi phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video chỉ 12 cách quản lý lượt chat Claude có gần 70 nghìn lượt xem. Ai cũng lo chi phí.",
+   "giong": "nam",
+   "loi_en": "A video on managing Claude usage has nearly 70K views.",
+   "tieu_de": "67k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "67k"
+  },
+  {
+   "loi": "Mình tính theo đơn vị dễ đo nhất: tín dụng và hạn mức.",
+   "giong": "nam",
+   "loi_en": "I measure in credits and quotas.",
+   "tieu_de": "Tín dụng",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Video Flow tốn bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "Flow videos cost?",
+   "tieu_de": "Flow",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Gói Pro 1.050 tín dụng một tháng, mỗi clip gần 100.",
+   "giong": "nam",
+   "loi_en": "Pro: 1,050 credits monthly, about 100 per clip.",
+   "tieu_de": "1.050 tín dụng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1050"
+  },
+  {
+   "loi": "Thêm hai tài khoản miễn phí, mỗi cái 50 tín dụng một ngày.",
+   "giong": "nam",
+   "loi_en": "Plus two free accounts, 50 credits a day each.",
+   "tieu_de": "50/ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "50"
+  },
+  {
+   "loi": "Còn mô hình ngôn ngữ?",
+   "giong": "nu",
+   "loi_en": "Language models?",
+   "tieu_de": "Mô hình",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mình đặt trần hạn mức. Chạm 98% là dừng hết.",
+   "giong": "nam",
+   "loi_en": "I set a quota ceiling. At 98%, everything stops.",
+   "tieu_de": "Trần 98%",
+   "hinh": [
+    "khien"
+   ],
+   "so": "98%"
+  },
+  {
+   "loi": "Cần lập ngân sách AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI budget? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=-Nfb82_he_g",
+   "luot_xem": 66093,
+   "tieu_de": "Ngừng trả $20/tháng cho Claude Code — Đây Là Cách Dùng Miễn Phí Vĩnh Viễn",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

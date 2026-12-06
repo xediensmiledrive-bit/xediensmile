@@ -1,0 +1,112 @@
+{
+ "ten": "Mở cửa hậu trường: hỏi gì mình trả lời",
+ "so_de": 200,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Người xem hỏi nhiều nhất về hậu trường là gì anh?",
+   "giong": "nu",
+   "loi_en": "What do viewers ask most about behind the scenes?",
+   "tieu_de": "Hỏi gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video cho đội AI agent vận hành công ty có hơn 50 nghìn lượt xem. Ai cũng tò mò bên trong.",
+   "giong": "nam",
+   "loi_en": "An AI-run company video has 50K+ views. Everyone's curious.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Câu đầu tiên luôn là: có phải AI làm hết không.",
+   "giong": "nam",
+   "loi_en": "First question: does AI do it all?",
+   "tieu_de": "AI làm hết?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Anh trả lời sao?",
+   "giong": "nu",
+   "loi_en": "Your answer?",
+   "tieu_de": "Trả lời",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Không. AI làm phần lặp lại, người chốt luật, duyệt mẫu và quyết định đăng.",
+   "giong": "nam",
+   "loi_en": "No. AI repeats; people set rules, approve, decide.",
+   "tieu_de": "Không hết",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Câu thứ hai là có tốn nhiều tiền không. Mình trả lời bằng tín dụng và hạn mức thật.",
+   "giong": "nam",
+   "loi_en": "Second: is it expensive? I answer with real credits and quotas.",
+   "tieu_de": "Tốn bao nhiêu",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Còn câu nào hay gặp?",
+   "giong": "nu",
+   "loi_en": "Others?",
+   "tieu_de": "Câu khác",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bắt đầu từ đâu. Câu trả lời: một việc nhỏ, đo được, làm mỗi ngày.",
+   "giong": "nam",
+   "loi_en": "Where to start: one small, measurable, daily task.",
+   "tieu_de": "Bắt đầu nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Có câu hỏi về AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Questions about AI for your company? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

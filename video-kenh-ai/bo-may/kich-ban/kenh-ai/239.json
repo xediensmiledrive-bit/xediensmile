@@ -1,0 +1,119 @@
+{
+ "ten": "Không ghi nhật ký, không biết lỗi ở đâu",
+ "so_de": 239,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Hệ thống chạy lỗi mà không biết lỗi ở đâu thì sao anh?",
+   "giong": "nu",
+   "loi_en": "System fails, no idea where. Now?",
+   "tieu_de": "Không nhật ký",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A beginner AI agent programming video has 530K+ views.",
+   "tieu_de": "539k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "539k"
+  },
+  {
+   "loi": "Agent chạy nhiều bước. Không ghi lại từng bước thì lỗi như mò kim.",
+   "giong": "nam",
+   "loi_en": "Agents run many steps. Without logs, bugs are needles in haystacks.",
+   "tieu_de": "Mò kim",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ghi gì vào nhật ký?",
+   "giong": "nu",
+   "loi_en": "Log what?",
+   "tieu_de": "Ghi gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Đang làm clip nào, xong bao nhiêu, lỗi gì, lúc mấy giờ.",
+   "giong": "nam",
+   "loi_en": "Which clip, how many done, errors, timestamps.",
+   "tieu_de": "Bốn thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Clip nào",
+    "Bao nhiêu",
+    "Lỗi gì"
+   ]
+  },
+  {
+   "loi": "Bộ chạy hàng loạt ghi tiến độ vào một file, nhìn là biết làm tới đâu.",
+   "giong": "nam",
+   "loi_en": "The batch runner writes a progress file you can read anytime.",
+   "tieu_de": "File tiến độ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có cần đọc hằng ngày?",
+   "giong": "nu",
+   "loi_en": "Read it daily?",
+   "tieu_de": "Đọc hằng ngày",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Không cần. Có lỗi thì mở ra, tìm dòng cuối trước khi hỏng.",
+   "giong": "nam",
+   "loi_en": "No. When errors happen, check the last good line.",
+   "tieu_de": "Dòng cuối",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI dễ theo dõi, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need traceable AI systems? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Không ghi nhật ký, không",
+ "dong_duoi": "biết lỗi ở đâu",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+   "luot_xem": 539254,
+   "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

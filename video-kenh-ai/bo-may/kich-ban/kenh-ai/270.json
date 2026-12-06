@@ -1,0 +1,123 @@
+{
+ "ten": "Chatbot Messenger cho shop Việt bằng AI",
+ "so_de": 270,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Shop bán trên Facebook có nên dùng chatbot AI không anh?",
+   "giong": "nu",
+   "loi_en": "Should Facebook shops use AI chatbots?",
+   "tieu_de": "Chatbot Messenger",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video hướng dẫn chatbot AI trong một phần mềm bán hàng Việt có gần 1 triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Vietnamese sales software chatbot tutorial has nearly 1M views.",
+   "tieu_de": "990k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "990k"
+  },
+  {
+   "loi": "Chủ shop rất cần, vì tin nhắn đến cả đêm.",
+   "giong": "nam",
+   "loi_en": "Shop owners need it; messages arrive all night.",
+   "tieu_de": "Tin cả đêm",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Bot làm được gì?",
+   "giong": "nu",
+   "loi_en": "What can it do?",
+   "tieu_de": "Làm được gì",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chào khách, hỏi nhu cầu, gửi ảnh và giá đúng bảng, ghi số điện thoại.",
+   "giong": "nam",
+   "loi_en": "Greet, ask needs, send photos and listed prices, collect phones.",
+   "tieu_de": "Bốn việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Chào",
+    "Hỏi nhu cầu",
+    "Gửi giá"
+   ]
+  },
+  {
+   "loi": "Giá phải lấy từ bảng giá, không để bot tự nhớ. Đó là luật cổng tiền.",
+   "giong": "nam",
+   "loi_en": "Prices from the list, never bot memory. The money gate rule.",
+   "tieu_de": "Cổng tiền",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Khách khó thì sao?",
+   "giong": "nu",
+   "loi_en": "Difficult customers?",
+   "tieu_de": "Khách khó",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bot nhận ra và chuyển người ngay. Đừng để bot cãi khách.",
+   "giong": "nam",
+   "loi_en": "The bot hands off fast. Never let it argue.",
+   "tieu_de": "Chuyển người",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần chatbot cho shop, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a shop chatbot? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=l95K-4TBEcw",
+   "luot_xem": 989750,
+   "tieu_de": "[Sapo OmniAI] Hướng dẫn sử dụng công cụ ChatbotAI trong phần mềm",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=P9QKrzGmWaA",
+   "luot_xem": 55583,
+   "tieu_de": "Fchat Chatbot - Giải pháp Bán Hàng Trên Facebook",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "ten": "Sao lưu dữ liệu tự động",
+ "so_de": 250,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dữ liệu AI làm ra sao lưu thế nào anh?",
+   "giong": "nu",
+   "loi_en": "How to back up AI-made data?",
+   "tieu_de": "Sao lưu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video nuôi agent và n8n trên một VPS có gần 150 nghìn lượt xem. Chạy nhiều thì càng cần sao lưu.",
+   "giong": "nam",
+   "loi_en": "A VPS agent setup video has nearly 150K views. More running, more backups.",
+   "tieu_de": "148k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "148k"
+  },
+  {
+   "loi": "Mình dùng git cho kịch bản và bộ máy. Mỗi lô xong là đẩy lên.",
+   "giong": "nam",
+   "loi_en": "Git for scripts and engine. Each batch gets pushed.",
+   "tieu_de": "Đẩy git",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Còn clip nặng?",
+   "giong": "nu",
+   "loi_en": "Heavy clips?",
+   "tieu_de": "Clip nặng",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Clip để ở máy nhà và thư mục chung của dự án. Hai nơi, không phải một.",
+   "giong": "nam",
+   "loi_en": "Clips live at home and in the shared project folder. Two places.",
+   "tieu_de": "Hai nơi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Máy nhà",
+    "Thư mục chung"
+   ]
+  },
+  {
+   "loi": "Nguyên tắc: thứ gì làm lại mất hơn một giờ thì phải có bản thứ hai.",
+   "giong": "nam",
+   "loi_en": "Rule: anything taking an hour to redo needs a second copy.",
+   "tieu_de": "Hơn một giờ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có cần thử khôi phục không?",
+   "giong": "nu",
+   "loi_en": "Test restores?",
+   "tieu_de": "Thử khôi phục",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có. Sao lưu chưa thử khôi phục thì chưa chắc là sao lưu.",
+   "giong": "nam",
+   "loi_en": "Yes. An untested backup isn't a backup.",
+   "tieu_de": "Thử khôi phục",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống sao lưu cho dữ liệu AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI data backups? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=DUCK708P1E0",
+   "luot_xem": 148155,
+   "tieu_de": "Dùng 1 con VPS nuôi AI Agent, VPN, n8n và vài chục app giá siêu rẻ",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

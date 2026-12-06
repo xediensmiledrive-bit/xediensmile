@@ -1,0 +1,118 @@
+{
+ "ten": "Clip AI nào ra khách, clip nào chỉ ra view",
+ "so_de": 193,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Clip nhiều view có ra khách không anh?",
+   "giong": "nu",
+   "loi_en": "Do high-view clips bring customers?",
+   "tieu_de": "View hay khách",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Ai cũng nhìn view trước.",
+   "giong": "nam",
+   "loi_en": "A video on monetizing AI clips has nearly 70K views.",
+   "tieu_de": "69k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "69k"
+  },
+  {
+   "loi": "Nhưng view không trả lương. Mình làm video để kéo khách về Smile và CoreSol.",
+   "giong": "nam",
+   "loi_en": "Views don't pay. My videos pull customers to Smile and CoreSol.",
+   "tieu_de": "Kéo khách",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Vậy đo gì?",
+   "giong": "nu",
+   "loi_en": "Measure what?",
+   "tieu_de": "Đo gì",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Số tin nhắn hỏi sau clip, số người bấm link, không chỉ lượt xem.",
+   "giong": "nam",
+   "loi_en": "Messages and link clicks after clips, not just views.",
+   "tieu_de": "Tin nhắn hỏi",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Mỗi clip có câu chốt rõ: muốn làm gì thì tìm ai.",
+   "giong": "nam",
+   "loi_en": "Every clip ends with a clear call to action.",
+   "tieu_de": "Câu chốt",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Clip nào hay ra khách?",
+   "giong": "nu",
+   "loi_en": "Which convert?",
+   "tieu_de": "Clip ra khách",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Clip giải một vấn đề cụ thể của người xem, thay vì khoe công cụ.",
+   "giong": "nam",
+   "loi_en": "Clips solving a viewer's specific problem, not tool showcases.",
+   "tieu_de": "Giải vấn đề",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần nội dung ra khách thật, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need content that converts? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RIuYROuzgNc",
+   "luot_xem": 69493,
+   "tieu_de": "Làm Youtube Bằng AI, Video AI Có BẬT KIẾM TIỀN Được Không? Đây Là Câu Trả Lời Chính Xác",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=E5Iq9OO4siM",
+   "luot_xem": 36016,
+   "tieu_de": "Làm Video Affiliate Bằng AI: Không Kỹ Năng Vẫn Tạo VIDEO ĐẸP Trong 1 PHÚT | Big Man Marketing",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

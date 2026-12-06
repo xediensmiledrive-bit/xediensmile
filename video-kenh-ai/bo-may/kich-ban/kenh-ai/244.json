@@ -1,0 +1,118 @@
+{
+ "ten": "Gói thuê bao hay trả theo lượt",
+ "so_de": 244,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nên mua gói tháng hay trả theo lượt dùng AI anh?",
+   "giong": "nu",
+   "loi_en": "Subscription or pay-per-use?",
+   "tieu_de": "Gói hay lượt",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video chỉ cách khỏi trả 20 đô một tháng cho Claude Code có hơn 66 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A skip-the-$20/month video has 66K+ views.",
+   "tieu_de": "66k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "66k"
+  },
+  {
+   "loi": "Gói tháng hợp người dùng đều mỗi ngày. Trả theo lượt hợp việc lúc nhiều lúc ít.",
+   "giong": "nam",
+   "loi_en": "Subscriptions suit daily users. Pay-per-use suits uneven work.",
+   "tieu_de": "Tùy kiểu dùng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Gói tháng",
+    "Theo lượt"
+   ]
+  },
+  {
+   "loi": "Anh dùng loại nào?",
+   "giong": "nu",
+   "loi_en": "Which do you use?",
+   "tieu_de": "Anh dùng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cả hai. Gói Pro Flow cho video, khóa API cho việc chạy nền.",
+   "giong": "nam",
+   "loi_en": "Both. Flow Pro for video, API keys for background jobs.",
+   "tieu_de": "Cả hai",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Gói cá nhân dành cho dùng cá nhân. Chạy nền suốt ngày thì khóa API yên tâm hơn.",
+   "giong": "nam",
+   "loi_en": "Personal plans are for personal use. API keys are safer for 24/7.",
+   "tieu_de": "Khóa API",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Làm sao biết mình hợp gói nào?",
+   "giong": "nu",
+   "loi_en": "How do I know?",
+   "tieu_de": "Biết sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ghi lại một tháng dùng thật, rồi so hai cách tính.",
+   "giong": "nam",
+   "loi_en": "Log one real month, compare both.",
+   "tieu_de": "Ghi một tháng",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần chọn gói AI cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right AI plan? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Gói thuê bao hay",
+ "dong_duoi": "trả theo lượt",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-Nfb82_he_g",
+   "luot_xem": 66093,
+   "tieu_de": "Ngừng trả $20/tháng cho Claude Code — Đây Là Cách Dùng Miễn Phí Vĩnh Viễn",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

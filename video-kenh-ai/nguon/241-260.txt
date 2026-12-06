@@ -1,0 +1,200 @@
+## 241 | Dữ liệu bạn đưa cho AI đi đâu
+B: Dữ liệu em đưa cho AI rồi nó đi đâu anh? | Where does data I give AI go? | Dữ liệu đi đâu | dia-cau
+A: Video hỏi AI chạy trên máy có phải chiêu quảng cáo có hơn 60 nghìn lượt xem. Người ta lo dữ liệu thật. | A local AI hype video has 60K+ views. Data worries are real. | 60k view | bieu-do | | 60k
+A: Dùng AI trên mây thì dữ liệu được gửi lên máy chủ của hãng. | Cloud AI sends data to the vendor's servers. | Lên máy chủ | may
+B: Vậy có nên lo không? | Should I worry? | Có nên lo | khien
+A: Đọc chính sách của gói bạn dùng: có dùng dữ liệu để huấn luyện không, giữ bao lâu. | Read your plan's policy: training use, retention. | Đọc chính sách | trang
+A: Dữ liệu nhạy cảm như giọng, hồ sơ khách thì mình xử lý trên máy nhà. | Sensitive data like voices and client files stays on the home PC. | Ở máy nhà | nha
+B: Còn thông tin cá nhân khách? | Customer personal info? | Thông tin khách | nguoi
+A: Che bớt tên, số điện thoại trước khi đưa AI. Nó vẫn làm được việc. | Mask names and phones first. AI still works. | Che bớt | khien
+B: Cần chính sách dữ liệu khi dùng AI, nhắn CoreSol. | Need an AI data policy? Message CoreSol. | CoreSol | toa-nha
+## 242 | Giữ mật khẩu, khóa API an toàn
+B: Mật khẩu với khóa API để đâu cho an toàn anh? | Where to keep passwords and API keys? | Giữ khóa | khien
+A: Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. | A video on four API protection layers has nearly 36K views. | 36k view | bieu-do | | 36k
+A: Không để trong code, không dán vào chat, không đẩy lên git. | Not in code, not in chat, not in git. | Ba điều cấm | cau-thang | Code;Chat;Git
+B: Vậy để ở đâu? | So where? | Để đâu | ghim
+A: Biến môi trường trên máy chạy, hoặc trình quản lý mật khẩu. | Environment variables or a password manager. | Biến môi trường | chip-ai
+A: Ví dụ token của Claude Code chỉ nằm trong máy chạy, có hạn một năm và có nhắc gia hạn. | E.g., the Claude Code token lives on the machine, lasts a year, with reminders. | Hạn một năm | dong-ho
+B: Chia khóa cho nhân viên sao? | Share keys with staff? | Chia khóa | nguoi
+A: Mỗi người một khóa riêng, có trần chi tiêu. Ai nghỉ thì thu hồi khóa đó. | One key each, with caps. Revoke when people leave. | Mỗi người một khóa | tay
+B: Cần rà bảo mật khi dùng AI, tìm CoreSol. | Need an AI security check? Find CoreSol. | CoreSol | toa-nha
+## 243 | Tính chi phí AI trước khi làm lớn
+B: Muốn làm lớn với AI thì tính chi phí trước thế nào anh? | How to estimate AI costs before scaling? | Tính trước | tien
+A: Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Hết giữa chừng là dở việc. | A running-out-of-Claude video has nearly 70K views. Running out mid-job hurts. | 67k view | bieu-do | | 67k
+A: Tính chi phí một đơn vị, rồi nhân số lượng. Với mình đơn vị là một clip. | Cost one unit, multiply. My unit is one clip. | Một đơn vị | muc-tieu
+B: Ví dụ cụ thể đi anh. | Concrete example? | Ví dụ | trang
+A: Clip Flow gần 100 tín dụng. 300 clip là 30 nghìn, vượt xa gói Pro. | A Flow clip is about 100 credits. 300 clips is 30,000, far over Pro. | 30.000 tín dụng | bieu-do | | 30000
+A: Nên 300 clip kênh này dùng vẽ code trên máy nhà, gần như không tốn tín dụng. | So these 300 clips are code-drawn at home, almost no credits. | Vẽ code | chip-ai
+B: Còn thời gian máy? | Machine time? | Thời gian máy | dong-ho
+A: Khoảng 17 clip một giờ một luồng. 300 clip là gần 18 giờ máy. | About 17 clips an hour per lane. 300 clips is nearly 18 machine hours. | 18 giờ máy | dong-ho | | 18
+B: Cần lập bài toán chi phí AI, nhắn CoreSol. | Need AI cost math? Message CoreSol. | CoreSol | toa-nha
+## 244 | Gói thuê bao hay trả theo lượt
+B: Nên mua gói tháng hay trả theo lượt dùng AI anh? | Subscription or pay-per-use? | Gói hay lượt | tien
+A: Video chỉ cách khỏi trả 20 đô một tháng cho Claude Code có hơn 66 nghìn lượt xem. | A skip-the-$20/month video has 66K+ views. | 66k view | bieu-do | | 66k
+A: Gói tháng hợp người dùng đều mỗi ngày. Trả theo lượt hợp việc lúc nhiều lúc ít. | Subscriptions suit daily users. Pay-per-use suits uneven work. | Tùy kiểu dùng | cau-thang | Gói tháng;Theo lượt
+B: Anh dùng loại nào? | Which do you use? | Anh dùng | tay
+A: Cả hai. Gói Pro Flow cho video, khóa API cho việc chạy nền. | Both. Flow Pro for video, API keys for background jobs. | Cả hai | chip-ai
+A: Gói cá nhân dành cho dùng cá nhân. Chạy nền suốt ngày thì khóa API yên tâm hơn. | Personal plans are for personal use. API keys are safer for 24/7. | Khóa API | khien
+B: Làm sao biết mình hợp gói nào? | How do I know? | Biết sao | bong-den
+A: Ghi lại một tháng dùng thật, rồi so hai cách tính. | Log one real month, compare both. | Ghi một tháng | bieu-do
+B: Cần chọn gói AI cho công ty, tìm CoreSol. | Need the right AI plan? Find CoreSol. | CoreSol | toa-nha
+## 245 | Có nên ghi nhãn nội dung AI
+B: Video làm bằng AI có cần ghi là AI không anh? | Should AI videos be labeled? | Ghi nhãn AI | trang
+A: Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Minh bạch là câu hỏi lớn. | A monetization video has nearly 70K views. Transparency matters. | 69k view | bieu-do | | 69k
+A: Nhiều nền tảng yêu cầu ghi nhãn khi nội dung trông như thật. Đọc luật từng nơi. | Many platforms require labels for realistic content. Check each. | Đọc luật | khien
+B: Kênh này có ghi không? | Does this channel label? | Kênh này | chip-ai
+A: Kênh nói thẳng là làm bằng AI. Đó cũng là chủ đề của kênh. | It says outright it's AI-made. That's the topic. | Nói thẳng | tim
+A: Và không dựng người thật nói điều họ chưa nói. | And no real people saying things they didn't. | Không giả người | nguoi
+B: Ghi nhãn có làm giảm view không? | Do labels hurt views? | Giảm view? | bieu-do
+A: Có thể một chút. Nhưng mất lòng tin thì mất nhiều hơn. | Maybe slightly. Lost trust costs more. | Giữ lòng tin | muc-tieu
+B: Cần chính sách nội dung AI minh bạch, nhắn CoreSol. | Need a transparent AI content policy? Message CoreSol. | CoreSol | toa-nha
+## 246 | Deepfake và lừa đảo: cách nhận biết
+B: Deepfake giờ giống thật quá, làm sao nhận biết anh? | Deepfakes look so real. How to spot them? | Deepfake | khien
+A: Video tạo KOL AI siêu thật có gần 190 nghìn lượt xem. Làm giả giờ rất dễ. | A hyper-real AI influencer video has nearly 190K views. Faking is easy now. | 190k view | bieu-do | | 190k
+A: Đừng tin mắt. Tin quy trình xác minh. | Don't trust your eyes. Trust verification. | Xác minh | muc-tieu
+B: Xác minh thế nào? | Verify how? | Cách xác minh | tay
+A: Ai gọi xin chuyển tiền, gọi lại bằng số bạn đã lưu từ trước. | Money requests by call? Call back on a saved number. | Gọi lại | dien-thoai
+A: Đặt một câu hỏi riêng trong gia đình hay công ty, kẻ giả không biết. | Set a private family or company question fakes can't answer. | Câu hỏi riêng | khien
+B: Dấu hiệu trên video? | Signs in video? | Dấu hiệu | bong-den
+A: Miệng lệch tiếng, mắt ít chớp, ánh sáng lạ. Nhưng bản tốt có thể không lộ gì. | Off lip-sync, few blinks, odd light. Good fakes may show nothing. | Có thể không lộ | sao
+B: Cần đào tạo nhân viên chống lừa đảo AI, tìm CoreSol. | Need staff trained against AI scams? Find CoreSol. | CoreSol | toa-nha
+## 247 | Dùng giọng, mặt người thật: cần đồng ý
+B: Nhân bản giọng người khác có được không anh? | Can I clone someone else's voice? | Giọng người thật | nguoi
+A: Video nhân bản giọng y hệt mình trong năm phút có hơn 350 nghìn lượt xem. | A clone-your-voice-in-5-minutes video has 350K+ views. | 350k view | bieu-do | | 350k
+A: Giọng của mình thì được. Giọng người khác thì phải có họ đồng ý. | Your own voice, yes. Others need consent. | Phải đồng ý | khien
+B: Giọng nam trong kênh này của ai? | Whose is the male voice here? | Giọng nam | chip-ai
+A: Giọng nhân bản của anh Tuấn, chủ hệ thống, và anh đồng ý dùng. | A clone of Tuấn, the system owner, with consent. | Có đồng ý | tay
+A: Giọng nữ là giọng có sẵn của bộ VieNeu, không nhân bản ai. | The female voice is a VieNeu preset, cloning no one. | Giọng có sẵn | sao
+B: Còn mặt người thật? | Real faces? | Mặt thật | nguoi
+A: Cũng vậy. Kênh này dùng hình vẽ, không dựng mặt người thật. | Same. This channel uses drawings, no real faces. | Hình vẽ | muc-tieu
+B: Cần dùng giọng AI đúng luật, nhắn CoreSol. | Need lawful AI voice use? Message CoreSol. | CoreSol | toa-nha
+## 248 | Bảo mật khi cho AI điều khiển máy tính
+B: Cho AI điều khiển máy tính có nguy hiểm không anh? | Is letting AI control your computer dangerous? | Điều khiển máy | may
+A: Video tiện ích Claude cho Chrome có hơn 70 nghìn lượt xem. AI bấm thay người là xu hướng thật. | A Claude for Chrome video has 70K+ views. AI clicking for you is real. | 74k view | bieu-do | | 74k
+A: Có rủi ro. Nó bấm được nút gì thì cũng bấm nhầm được nút đó. | Yes. Whatever it can click, it can misclick. | Bấm nhầm | khien
+B: Anh giới hạn thế nào? | How do you limit it? | Giới hạn | tay
+A: Chỉ mở thư mục cần dùng, chỉ cho vào trang cần thiết. | Only needed folders and sites. | Chỉ chỗ cần | ghim
+A: Không cho bấm thanh toán, không cho nhập mật khẩu thay mình. | No payments, no password entry. | Hai điều cấm | cau-thang | Thanh toán;Mật khẩu
+B: Còn khi chạy từ xa? | Remote runs? | Chạy từ xa | dien-thoai
+A: Mỗi lần mở quyền máy từ xa đều phải người bấm đồng ý. Có lúc việc kẹt chờ Allow, mình chấp nhận. | Every remote access needs a human OK. Sometimes work waits on Allow; that's fine. | Người đồng ý | nguoi
+B: Cần cho AI dùng máy tính an toàn, tìm CoreSol. | Need safe AI computer use? Find CoreSol. | CoreSol | toa-nha
+## 249 | Phân quyền cho agent: đừng cho quyền quá rộng
+B: Agent có nên được toàn quyền không anh? | Should agents get full access? | Phân quyền | khien
+A: Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. Quyền rộng là cửa hở. | A video on API protection has nearly 36K views. Broad access is an open door. | 36k view | bieu-do | | 36k
+A: Nguyên tắc: cho đúng quyền cần cho việc đó, không hơn. | Principle: exactly the access needed, no more. | Đúng quyền | muc-tieu
+B: Javis chia quyền thế nào? | How does Javis split it? | Javis | chip-ai
+A: Ba mức: chỉ đọc và gợi ý, viết nháp, và làm thật. | Three levels: read and suggest, draft, act. | Ba mức | cau-thang | Gợi ý;Nháp;Làm thật
+A: Việc mới thì bắt đầu ở mức nhẹ, chạy ổn rồi mới nâng. | New jobs start light, then get upgraded. | Nhẹ trước | tay
+B: Plugin tự viết thì sao? | Self-written plugins? | Plugin | trang
+A: Plugin tạo từ chat luôn tắt, người tự bật sau khi xem code. | Chat-made plugins stay off until a person enables them. | Mặc định tắt | khien
+B: Cần phân quyền agent cho công ty, nhắn CoreSol. | Need agent permissions set up? Message CoreSol. | CoreSol | toa-nha
+## 250 | Sao lưu dữ liệu tự động
+B: Dữ liệu AI làm ra sao lưu thế nào anh? | How to back up AI-made data? | Sao lưu | trang
+A: Video nuôi agent và n8n trên một VPS có gần 150 nghìn lượt xem. Chạy nhiều thì càng cần sao lưu. | A VPS agent setup video has nearly 150K views. More running, more backups. | 148k view | bieu-do | | 148k
+A: Mình dùng git cho kịch bản và bộ máy. Mỗi lô xong là đẩy lên. | Git for scripts and engine. Each batch gets pushed. | Đẩy git | dia-cau
+B: Còn clip nặng? | Heavy clips? | Clip nặng | may
+A: Clip để ở máy nhà và thư mục chung của dự án. Hai nơi, không phải một. | Clips live at home and in the shared project folder. Two places. | Hai nơi | cau-thang | Máy nhà;Thư mục chung
+A: Nguyên tắc: thứ gì làm lại mất hơn một giờ thì phải có bản thứ hai. | Rule: anything taking an hour to redo needs a second copy. | Hơn một giờ | dong-ho
+B: Có cần thử khôi phục không? | Test restores? | Thử khôi phục | tay
+A: Có. Sao lưu chưa thử khôi phục thì chưa chắc là sao lưu. | Yes. An untested backup isn't a backup. | Thử khôi phục | khien
+B: Cần hệ thống sao lưu cho dữ liệu AI, tìm CoreSol. | Need AI data backups? Find CoreSol. | CoreSol | toa-nha
+## 251 | Cho AI làm 80% việc văn phòng: thật hay quảng cáo
+B: AI làm 80% việc văn phòng, nghe có quá không anh? | AI doing 80% of office work. Overhyped? | 80% việc | toa-nha | | 80%
+A: Video tự động hóa 80% việc bằng Claude Cowork có hơn 370 nghìn lượt xem. | An 80%-automated-with-Claude-Cowork video has 370K+ views. | 377k view | bieu-do | | 377k
+A: Thêm hai video hướng dẫn Cowork, mỗi cái trên 100 nghìn. Người ta muốn thật. | Two more Cowork tutorials, 100K+ each. People want it. | Hơn 100k | ten-lua
+B: Vậy có thật không? | Is it real? | Thật không | khien
+A: Với việc lặp lại như báo cáo, email, bảng tính thì gần thật. | For repetitive reports, emails, sheets: close to real. | Gần thật | bieu-do | Báo cáo;Email;Bảng tính
+A: Việc cần quyết định, cần chịu trách nhiệm thì vẫn của người. | Decisions and accountability stay human. | Vẫn của người | nguoi
+B: Bắt đầu từ đâu? | Start where? | Bắt đầu | cau-thang
+A: Ghi một tuần việc của bạn, đánh dấu việc lặp. Đó là phần giao được. | Log a week, mark repetitive tasks. That's what you can hand off. | Ghi một tuần | dong-ho
+B: Cần đưa AI vào việc văn phòng, nhắn CoreSol. | Need AI in your office work? Message CoreSol. | CoreSol | toa-nha
+## 252 | Chạy AI trên máy riêng để giữ dữ liệu
+B: Chạy AI trên máy riêng có giữ dữ liệu an toàn hơn không anh? | Is local AI safer for data? | Máy riêng | nha
+A: Video hỏi khi nào dùng AI trên mây, khi nào dùng AI trên máy, có hơn 220 nghìn lượt xem. | A cloud versus local AI video has 220K+ views. | 222k view | bieu-do | | 222k
+A: An toàn hơn ở chỗ dữ liệu không rời máy. | Safer: data never leaves the machine. | Không rời máy | khien
+B: Anh chạy gì trên máy nhà? | What runs at home? | Máy nhà | may
+A: Bộ giọng VieNeu, gồm cả giọng nhân bản của anh Tuấn. Giọng là dữ liệu nhạy cảm. | VieNeu voices, including Tuấn's clone. Voices are sensitive. | Giọng nhạy cảm | chip-ai
+A: Mô hình lớn thì vẫn dùng trên mây, vì máy nhà không đủ sức. | Large models stay in the cloud; the home PC can't handle them. | Lớn thì lên mây | dia-cau
+B: Vậy chia sao? | Split how? | Chia sao | cau-thang
+A: Dữ liệu nhạy cảm xử lý ở nhà, việc suy nghĩ chung lên mây, chỉ gửi phần cần. | Sensitive data at home, general thinking in the cloud, send only what's needed. | Chia theo dữ liệu | muc-tieu
+B: Cần AI nội bộ giữ dữ liệu công ty, tìm CoreSol. | Need in-house AI for your data? Find CoreSol. | CoreSol | toa-nha
+## 253 | Agent đầu tiên trong 20 phút: thử thật mất bao lâu
+B: Tạo agent AI đầu tiên trong 20 phút, thật không anh? | First AI agent in 20 minutes. Really? | 20 phút | dong-ho | | 20
+A: Video tạo agent đầu tiên trong 20 phút không cần code có hơn 1 triệu lượt xem. | A first-agent-in-20-minutes video has over 1M views. | 1 triệu view | bieu-do | | 1M
+A: Dựng một agent chạy được thì 20 phút là có thể. | A working agent in 20 minutes is possible. | Có thể | ten-lua
+B: Vậy khó ở đâu? | Where's the catch? | Khó ở đâu | khien
+A: Cho nó chạy ổn mỗi ngày, xử lý trường hợp lạ, mới mất thời gian. | Making it reliable daily, handling edge cases. | Chạy ổn | cau-thang
+A: Bộ dựng clip này cũng vậy: bản đầu nhanh, phần còn lại là sửa từng lỗi và ghi luật. | This builder too: fast first version, then fixing and rules. | Sửa từng lỗi | tay
+B: Người mới nên làm agent gì? | What agent for beginners? | Agent đầu tiên | nguoi-non
+A: Agent làm một việc nhỏ, mỗi ngày, có kết quả kiểm được. Như tóm email buổi sáng. | One small daily task with checkable output, like morning email summaries. | Việc nhỏ | muc-tieu
+B: Cần agent chạy ổn cho công ty, nhắn CoreSol. | Need a reliable company agent? Message CoreSol. | CoreSol | toa-nha
+## 254 | Video AI kéo view nước ngoài: góc nhìn thật
+B: Làm video AI kéo view nước ngoài kiếm tiền YouTube có ổn không anh? | AI videos for foreign views and YouTube money. Viable? | View nước ngoài | dia-cau
+A: Video làm video Veo 3 kiếm tiền YouTube bằng view nước ngoài có hơn 220 nghìn lượt xem. | A Veo 3 foreign-views YouTube video has 220K+ views. | 226k view | bieu-do | | 226k
+A: Nhiều người làm. Nhưng từ 16 tháng 7 năm 2026, video AI lặp khuôn khó kiếm tiền. | Many try. Since July 16, 2026, repetitive AI videos struggle. | Luật 16/7 | khien
+B: Vậy còn cửa không? | Still a chance? | Còn cửa | cua
+A: Còn, nếu mỗi clip có giá trị riêng, không phải một khuôn nhân trăm lần. | Yes, if each clip has unique value, not one template cloned. | Giá trị riêng | sao
+A: Và tính chi phí: Veo tốn tín dụng mỗi cảnh, view nước ngoài chưa chắc bù được. | And count costs: Veo charges per scene; foreign views may not cover it. | Tính chi phí | tien
+B: Anh làm thế nào? | Your approach? | Anh làm | tay
+A: Dùng video để kéo khách thật về doanh nghiệp, không trông vào tiền quảng cáo. | Video drives real customers, not ad revenue. | Kéo khách thật | muc-tieu
+B: Cần kênh video ra khách, tìm CoreSol. | Need a channel that brings customers? Find CoreSol. | CoreSol | toa-nha
+## 255 | Kiểm tra nguồn trước khi tin AI
+B: AI trả lời chắc nịch, em có nên tin luôn không anh? | AI sounds confident. Trust it? | Tin luôn? | khien
+A: Video cẩm nang về mô hình ngôn ngữ cho người không muốn tụt hậu có gần 380 nghìn lượt xem. | An LLM handbook video has nearly 380K views. | 380k view | bieu-do | | 380k
+A: Mô hình ngôn ngữ đoán chữ tiếp theo. Nghe chắc không có nghĩa là đúng. | LLMs predict the next word. Confident isn't correct. | Đoán chữ | bong-den
+B: Kiểm sao cho nhanh? | Quick check? | Kiểm nhanh | tay
+A: Bắt AI đưa nguồn. Bấm vào ít nhất một link xem có đúng không. | Make AI cite sources. Click at least one. | Đưa nguồn | ghim
+A: Số liệu, luật, giá thì bắt buộc kiểm. Ý tưởng, văn phong thì nhẹ tay hơn. | Numbers, laws, prices: must check. Ideas and style: lighter. | Mức kiểm | cau-thang | Số liệu;Luật;Giá
+B: Kênh này kiểm thế nào? | How does this channel check? | Kênh này | chip-ai
+A: Mỗi số lượt xem trong clip đều có link và được máy nhà ghi lại. | Every view count has a link logged by the home PC. | Có link | bieu-do
+B: Cần quy trình kiểm thông tin AI, nhắn CoreSol. | Need an AI fact-check process? Message CoreSol. | CoreSol | toa-nha
+## 256 | Chính sách YouTube về nội dung AI
+B: YouTube giờ đối xử với video AI thế nào anh? | How does YouTube treat AI videos now? | YouTube và AI | khien
+A: Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. | A video on AI monetization has nearly 70K views. | 69k view | bieu-do | | 69k
+A: Video khác kể Claude Code giúp bật kiếm tiền trong 15 ngày có hơn 80 nghìn. Vậy là vẫn có người làm được. | Another, monetized in 15 days with Claude Code, has 80K+. Some succeed. | 86k view | bieu-do | | 86k
+B: Luật mới là gì? | What's the new rule? | Luật mới | trang
+A: Từ 16 tháng 7 năm 2026, nội dung AI lặp khuôn, ít giá trị khó kiếm tiền. | Since July 16, 2026, repetitive low-value AI content struggles to monetize. | 16/7/2026 | dong-ho
+A: Còn dựng người thật nói chuyện tài chính là vùng rất dễ bị phạt. | Fake real people discussing finance is high-risk. | Vùng nguy hiểm | khien
+B: Kênh này tuân thủ sao? | How does this channel comply? | Tuân thủ | chip-ai
+A: Năm khuôn xoay vòng, kịch bản riêng, nhân vật hoạt hình, nói thẳng là AI. | Five rotating templates, unique scripts, cartoons, openly AI. | Bốn điều | cau-thang | 5 khuôn;Kịch bản riêng;Hoạt hình;Minh bạch
+B: Cần kênh YouTube đúng chính sách, tìm CoreSol. | Need a policy-compliant YouTube channel? Find CoreSol. | CoreSol | toa-nha
+## 257 | Nhân viên AI chạy 24/7 trên máy riêng
+B: Có thật dựng được nhân viên AI chạy suốt ngày đêm không anh? | A 24/7 AI employee. Real? | Chạy 24/7 | dong-ho
+A: Video hướng dẫn toàn tập Hermes Agent có hơn 620 nghìn lượt xem. | A complete Hermes Agent guide has 620K+ views. | 623k view | bieu-do | | 623k
+A: Hai video khác về chạy agent trên VPS, nhắn qua Telegram, đều trên 40 nghìn. | Two more on VPS agents via Telegram, 40K+ each. | Hơn 40k | dien-thoai
+B: Chạy suốt có tốn không? | Costly to run nonstop? | Tốn không | tien
+A: Máy thì rẻ. Tốn ở lượt gọi mô hình. Phải đặt trần và lịch chạy. | Machines are cheap. Model calls cost. Set caps and schedules. | Đặt trần | khien
+A: Javis cũng làm vậy: vòng lặp, lịch nhắc, kết quả gửi về đúng kênh người hỏi. | Javis does this: loops, reminders, results sent back to the asker. | Javis | chip-ai
+B: Có rủi ro gì? | Risks? | Rủi ro | khien
+A: Chạy suốt bằng gói cá nhân có thể vượt mức cho phép. Nên dùng khóa API cho việc nền. | 24/7 on personal plans may exceed terms. Use API keys for background. | Khóa API | tay
+B: Cần nhân viên AI cho doanh nghiệp, nhắn CoreSol. | Need an AI employee? Message CoreSol. | CoreSol | toa-nha
+## 258 | AI dựng thẳng timeline CapCut
+B: Nghe nói AI dựng thẳng timeline CapCut luôn hả anh? | AI builds the CapCut timeline directly? | Timeline CapCut | may
+A: Video AI không chỉ xuất clip mà dựng thẳng timeline CapCut có gần 170 nghìn lượt xem. | An AI-builds-CapCut-timelines video has nearly 170K views. | 169k view | bieu-do | | 169k
+A: Video dùng ChatGPT cộng CapCut tạo video tự động cũng gần 180 nghìn. | A ChatGPT plus CapCut auto video has nearly 180K too. | 180k view | bieu-do | | 180k
+B: Lợi gì so với xuất clip sẵn? | Benefit over finished clips? | Lợi gì | bong-den
+A: Bạn vẫn sửa tay được từng đoạn. AI làm nháp, người chỉnh gu. | You can still edit each piece. AI drafts, humans refine. | Sửa tay được | tay
+A: Kênh này đi đường khác: vẽ bằng code, xuất thẳng, không qua CapCut. | This channel differs: code-drawn, exported directly. | Vẽ code | chip-ai
+B: Nên chọn cách nào? | Which to pick? | Chọn cách nào | muc-tieu
+A: Ít clip, cần gu: timeline. Nhiều clip, cùng khuôn: dựng bằng code. | Few clips needing taste: timeline. Many on templates: code. | Theo số lượng | cau-thang | Ít: timeline;Nhiều: code
+B: Cần dây chuyền dựng video phù hợp, tìm CoreSol. | Need the right video pipeline? Find CoreSol. | CoreSol | toa-nha
+## 259 | Dạy con dùng AI an toàn
+B: Con em mới học cấp hai, có nên cho dùng AI không anh? | My kid's in middle school. Use AI? | Trẻ dùng AI | nguoi-non
+A: Tập Trường Teen tranh luận học sinh dưới 15 tuổi có nên dùng ChatGPT có hơn 450 nghìn lượt xem. | A Trường Teen debate on under-15s using ChatGPT has 450K+ views. | 452k view | bieu-do | | 452k
+A: Phụ huynh đang lo thật. Câu trả lời không phải cấm hẳn, mà dùng có cách. | Parents worry. The answer isn't banning, it's guided use. | Dùng có cách | khien
+B: Có cách là sao? | Guided how? | Cách dùng | tay
+A: Dùng AI để hỏi lại, giải thích bài, không dùng để chép đáp án. | Use AI to explain, not to copy answers. | Hỏi, không chép | bong-den
+A: Xem điều kiện độ tuổi của từng ứng dụng, và dùng chung với con lúc đầu. | Check age terms; use it together at first. | Dùng chung | nguoi
+B: Còn an toàn thông tin? | Privacy? | Thông tin | khien
+A: Dặn con không đưa tên trường, địa chỉ, ảnh cá nhân cho AI. | Teach kids not to share school, address, photos. | Không đưa thông tin | khien
+B: Doanh nghiệp cần đào tạo AI an toàn, nhắn CoreSol. | Need safe-AI training? Message CoreSol. | CoreSol | toa-nha
+## 260 | Học cách kỹ sư SpaceX dựng đội AI agent
+B: Kỹ sư SpaceX dựng đội AI agent thế nào hả anh? | How does a SpaceX engineer build AI agent teams? | Đội agent | ten-lua
+A: Video tóm 55 phút chia sẻ của kỹ sư Lauren Tan về đội AI agent có gần 150 nghìn lượt xem. | A summary of Lauren Tan's 55-minute agent team talk has nearly 150K views. | 148k view | bieu-do | | 148k
+A: Ý chính dễ áp dụng: mỗi agent một việc hẹp, có người điều phối. | Key idea: each agent does one narrow job, with a coordinator. | Việc hẹp | cau-thang
+B: Hệ thống của anh có giống không? | Is yours similar? | Giống không | chip-ai
+A: Có. Một luồng điều phối, mỗi kênh video một luồng riêng. | Yes. One coordinator, one thread per video channel. | Luồng riêng | dien-thoai
+A: Các luồng không làm thay việc của nhau, chỉ báo nhau khi phụ thuộc. | Threads don't do each other's work; they message when dependent. | Không giẫm chân | khien
+B: Khó nhất là gì? | Hardest part? | Khó nhất | bong-den
+A: Chia tài nguyên. Ba luồng cùng xuất video trên một máy phải xếp hàng. | Sharing resources. Three threads exporting on one PC must queue. | Xếp hàng | dong-ho
+B: Cần dựng đội AI agent cho công ty, tìm CoreSol. | Need an AI agent team built? Find CoreSol. | CoreSol | toa-nha

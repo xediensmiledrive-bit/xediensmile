@@ -1,0 +1,117 @@
+{
+ "ten": "Hợp đồng dịch vụ AI cần ghi gì",
+ "so_de": 215,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm hợp đồng dịch vụ AI thì cần ghi những gì anh?",
+   "giong": "nu",
+   "loi_en": "What goes in an AI service contract?",
+   "tieu_de": "Hợp đồng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video Claude làm slide, bảng tính và sửa hợp đồng có hơn 850 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude slides, sheets and contract redlines video has 850K+ views.",
+   "tieu_de": "852k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "852k"
+  },
+  {
+   "loi": "AI giúp soạn nháp nhanh, nhưng các điều khoản chính phải tự hiểu.",
+   "giong": "nam",
+   "loi_en": "AI drafts fast, but you must understand key clauses.",
+   "tieu_de": "Tự hiểu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Điều khoản nào quan trọng?",
+   "giong": "nu",
+   "loi_en": "Which clauses matter?",
+   "tieu_de": "Điều khoản",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Phạm vi việc, ai duyệt bản mẫu, và dữ liệu khách để ở đâu.",
+   "giong": "nam",
+   "loi_en": "Scope, who approves samples, where client data lives.",
+   "tieu_de": "Ba điều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Phạm vi",
+    "Người duyệt",
+    "Dữ liệu"
+   ]
+  },
+  {
+   "loi": "Ghi rõ chi phí công cụ ai trả, vì tín dụng AI có thể tăng.",
+   "giong": "nam",
+   "loi_en": "State who pays tool costs; AI credits can rise.",
+   "tieu_de": "Ai trả phí",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Còn khi AI làm sai?",
+   "giong": "nu",
+   "loi_en": "When AI errs?",
+   "tieu_de": "AI sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ghi trách nhiệm soát và sửa, và thời gian sửa. Đừng để mơ hồ.",
+   "giong": "nam",
+   "loi_en": "Define review, fix duties and timelines. No ambiguity.",
+   "tieu_de": "Không mơ hồ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Văn bản quan trọng nên có luật sư xem. Cần quy trình AI rõ ràng, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Have a lawyer review. Need clear AI processes? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=LpGpwhORWr0",
+   "luot_xem": 852938,
+   "tieu_de": "Claude works with you on slides, spreadsheets, and contract redlines",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

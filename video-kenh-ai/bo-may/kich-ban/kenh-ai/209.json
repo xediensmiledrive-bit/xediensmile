@@ -1,0 +1,119 @@
+{
+ "ten": "Chủ doanh nghiệp tự học AI hay thuê người",
+ "so_de": 209,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chủ doanh nghiệp nên tự học AI hay thuê người làm anh?",
+   "giong": "nu",
+   "loi_en": "Should owners learn AI or hire?",
+   "tieu_de": "Học hay thuê",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video cho đội AI agent vận hành cả công ty có hơn 50 nghìn lượt xem. Chủ nào cũng muốn vậy.",
+   "giong": "nam",
+   "loi_en": "An AI-run company video has 50K+ views. Every owner wants that.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Mình nghĩ là cả hai. Chủ phải hiểu đủ để ra luật, người khác dựng chi tiết.",
+   "giong": "nam",
+   "loi_en": "Both. Owners learn enough to set rules; others build details.",
+   "tieu_de": "Cả hai",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Chủ cần hiểu tới đâu?",
+   "giong": "nu",
+   "loi_en": "How much should owners know?",
+   "tieu_de": "Hiểu tới đâu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Biết AI làm tốt gì, hay sai gì, và tốn bao nhiêu.",
+   "giong": "nam",
+   "loi_en": "What AI does well, where it fails, what it costs.",
+   "tieu_de": "Ba điều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Làm tốt",
+    "Hay sai",
+    "Chi phí"
+   ]
+  },
+  {
+   "loi": "Như anh Tuấn: không viết code, nhưng chốt từng luật cho hệ thống.",
+   "giong": "nam",
+   "loi_en": "Like Tuấn: no code, but sets every system rule.",
+   "tieu_de": "Chốt luật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Thuê người thì thuê ai?",
+   "giong": "nu",
+   "loi_en": "Hire whom?",
+   "tieu_de": "Thuê ai",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Người dựng được việc thật trong xưởng của bạn, không chỉ dạy lý thuyết.",
+   "giong": "nam",
+   "loi_en": "Someone who builds real work in your business.",
+   "tieu_de": "Việc thật",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần người đồng hành AI cho chủ doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI partner for owners? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Chủ doanh nghiệp tự học",
+ "dong_duoi": "AI hay thuê người",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "ten": "Mười bài học khi làm với AI",
+ "so_de": 240,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm với AI nhiều vậy, anh rút ra bài học gì?",
+   "giong": "nu",
+   "loi_en": "After all this AI work, what lessons?",
+   "tieu_de": "Bài học",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem. Người ta thích nghe bài học thật.",
+   "giong": "nam",
+   "loi_en": "The 1.4M-view 1,000-hour video: people want real lessons.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Một: mẫu trước, loạt sau. Hai: số liệu phải có nguồn. Ba: sửa là ghi luật.",
+   "giong": "nam",
+   "loi_en": "One: sample first. Two: sourced numbers. Three: every fix is a rule.",
+   "tieu_de": "Bài 1 đến 3",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Mẫu trước",
+    "Có nguồn",
+    "Ghi luật"
+   ]
+  },
+  {
+   "loi": "Tiếp đi anh.",
+   "giong": "nu",
+   "loi_en": "Go on.",
+   "tieu_de": "Tiếp",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Bốn: luật quan trọng phải có cổng kiểm. Năm: không phụ thuộc một hãng. Sáu: việc một chiều người duyệt.",
+   "giong": "nam",
+   "loi_en": "Four: key rules need checks. Five: no vendor lock-in. Six: humans approve irreversible tasks.",
+   "tieu_de": "Bài 4 đến 6",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bảy: luôn bàn giao. Tám: đặt trần chi phí. Chín: kiểm trên điện thoại. Mười: bỏ cái không ra việc.",
+   "giong": "nam",
+   "loi_en": "Seven: hand off. Eight: cap costs. Nine: check phones. Ten: cut what doesn't work.",
+   "tieu_de": "Bài 7 đến 10",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bài nào quan trọng nhất?",
+   "giong": "nu",
+   "loi_en": "The most important?",
+   "tieu_de": "Quan trọng nhất",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Mẫu trước, loạt sau. Nó cứu mình khỏi nhiều lỗi nhất.",
+   "giong": "nam",
+   "loi_en": "Sample first, batch later. It saved me most.",
+   "tieu_de": "Mẫu trước",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần áp các bài học này vào công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want these lessons applied in your company? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

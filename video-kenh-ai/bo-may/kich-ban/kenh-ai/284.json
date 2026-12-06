@@ -1,0 +1,126 @@
+{
+ "ten": "Chấm điểm prompt của người xem",
+ "so_de": 284,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Prompt thế nào thì được điểm cao anh?",
+   "giong": "nu",
+   "loi_en": "What makes a high-scoring prompt?",
+   "tieu_de": "Chấm prompt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A beginner prompt-thinking video has 280K+ views.",
+   "tieu_de": "283k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "283k"
+  },
+  {
+   "loi": "Mình chấm theo bốn câu: ai đọc, để làm gì, theo mẫu nào, kiểm bằng gì.",
+   "giong": "nam",
+   "loi_en": "I score four things: reader, purpose, sample, check.",
+   "tieu_de": "Bốn tiêu chí",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Ai đọc",
+    "Làm gì",
+    "Mẫu"
+   ]
+  },
+  {
+   "loi": "Ví dụ prompt điểm thấp?",
+   "giong": "nu",
+   "loi_en": "A low-scoring example?",
+   "tieu_de": "Điểm thấp",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Viết bài về xe điện. Không biết cho ai, dài bao nhiêu, để làm gì.",
+   "giong": "nam",
+   "loi_en": "\"Write about EVs.\" No reader, length, or purpose.",
+   "tieu_de": "Thiếu hết",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Điểm cao: bài 500 chữ cho chủ tiệm muốn bán xe điện, kèm bài mẫu đã duyệt.",
+   "giong": "nam",
+   "loi_en": "High: 500 words for shop owners selling EVs, with an approved sample.",
+   "tieu_de": "Đủ bốn",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Có cần chữ đẹp?",
+   "giong": "nu",
+   "loi_en": "Need fancy wording?",
+   "tieu_de": "Chữ đẹp",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không. Rõ ràng thắng văn hay. Video dạy viết prompt dễ cũng gần 100 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "No. Clarity beats eloquence. An easy prompting video has nearly 100K views.",
+   "tieu_de": "98k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "98k"
+  },
+  {
+   "loi": "Cần đào tạo viết yêu cầu AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need prompt training? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Chấm điểm prompt",
+ "dong_duoi": "của người xem",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "luot_xem": 283225,
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=JGPwSFftqgU",
+   "luot_xem": 98445,
+   "tieu_de": "How to write prompts for AI effectively, so easy that anyone can do it",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

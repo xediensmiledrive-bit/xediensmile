@@ -1,0 +1,118 @@
+{
+ "ten": "Định giá dịch vụ tự động hóa",
+ "so_de": 211,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm dịch vụ tự động hóa thì tính giá sao anh?",
+   "giong": "nu",
+   "loi_en": "How to price automation services?",
+   "tieu_de": "Định giá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video tự động hóa mọi thứ bằng Make có hơn 80 nghìn lượt xem. Người bán dịch vụ này ngày càng nhiều.",
+   "giong": "nam",
+   "loi_en": "A Make automation video has 80K+ views. More sellers every day.",
+   "tieu_de": "84k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "84k"
+  },
+  {
+   "loi": "Đừng tính theo số bước. Tính theo số giờ khách được tiết kiệm.",
+   "giong": "nam",
+   "loi_en": "Don't price by steps. Price by hours saved.",
+   "tieu_de": "Giờ tiết kiệm",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Đo giờ tiết kiệm sao?",
+   "giong": "nu",
+   "loi_en": "Measure hours saved?",
+   "tieu_de": "Đo sao",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ngồi với khách, bấm giờ việc đó làm tay một lần, nhân với số lần mỗi tháng.",
+   "giong": "nam",
+   "loi_en": "Time the manual task once, multiply by monthly frequency.",
+   "tieu_de": "Bấm giờ",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Thêm phí giữ cho nó chạy, vì công cụ đổi là phải sửa.",
+   "giong": "nam",
+   "loi_en": "Add a maintenance fee; tool changes need fixes.",
+   "tieu_de": "Phí bảo trì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Khách chê đắt thì sao?",
+   "giong": "nu",
+   "loi_en": "Clients say too pricey?",
+   "tieu_de": "Chê đắt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cho xem con số giờ tiết kiệm. Nếu không đủ lớn, có khi việc đó chưa cần tự động.",
+   "giong": "nam",
+   "loi_en": "Show hours saved. If small, maybe it doesn't need automating.",
+   "tieu_de": "Chưa cần",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần tính bài toán tự động hóa, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need automation ROI worked out? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=enxD6-tZ2lg",
+   "luot_xem": 83635,
+   "tieu_de": "Bí Mật Tự Động Hóa Mọi Thứ với AI & Make.com - Hướng Dẫn Sử Dụng MAKE chi tiết, dễ hiểu cho Beginner",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RE13JBnf-Kg",
+   "luot_xem": 137465,
+   "tieu_de": "Tự động hóa tác vụ thường làm mà KHÔNG CẦN CODE: Automation và No-Code là gì?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

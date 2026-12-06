@@ -1,0 +1,109 @@
+{
+ "ten": "NotebookLM, Gemini, AI Studio: dùng cái nào khi nào",
+ "so_de": 151,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba công cụ của Google, em không biết dùng cái nào.",
+   "giong": "nu",
+   "loi_en": "Three Google tools. Which one when?",
+   "tieu_de": "Ba công cụ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video so sánh ba cái này có hơn 130 nghìn lượt xem, vì ai cũng rối.",
+   "giong": "nam",
+   "loi_en": "A comparison video has 130K+ views; everyone's confused.",
+   "tieu_de": "131k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "131k"
+  },
+  {
+   "loi": "NotebookLM: hỏi đáp trên chính tài liệu của bạn.",
+   "giong": "nam",
+   "loi_en": "NotebookLM: Q&A over your own documents.",
+   "tieu_de": "NotebookLM",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Gemini: trợ lý chung, làm việc trong Gmail, Docs, Sheets.",
+   "giong": "nam",
+   "loi_en": "Gemini: general assistant inside Gmail, Docs, Sheets.",
+   "tieu_de": "Gemini",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "AI Studio: chỗ thử mô hình, cho người muốn làm sản phẩm.",
+   "giong": "nam",
+   "loi_en": "AI Studio: model playground for builders.",
+   "tieu_de": "AI Studio",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Người văn phòng nên bắt đầu từ đâu?",
+   "giong": "nu",
+   "loi_en": "Office workers start where?",
+   "tieu_de": "Bắt đầu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Gemini trong công cụ đang dùng, rồi NotebookLM cho tài liệu dài.",
+   "giong": "nam",
+   "loi_en": "Gemini in your tools, then NotebookLM for long docs.",
+   "tieu_de": "Thứ tự",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần chọn công cụ AI cho công ty, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Choosing AI tools for your company? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+   "luot_xem": 131132,
+   "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=NHr9hsGLwpE",
+   "luot_xem": 74051,
+   "tieu_de": "Claude Extension for Chrome: A Feature That Saves You 5 Hours a Week | Befriending AI EP 69",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

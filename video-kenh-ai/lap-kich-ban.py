@@ -26,13 +26,15 @@ CT = os.path.join(GOC, "do-content", "content-thang.json")
 ct = json.load(open(CT, encoding="utf-8")) if os.path.exists(CT) else {}
 TAY = os.path.join(GOC, "do-content", "can-cu-tay.json")
 tay = json.load(open(TAY, encoding="utf-8")) if os.path.exists(TAY) else {}
+THAY = os.path.join(GOC, "do-content", "de-thay.json")   # đề thay (không có căn cứ thì thay): {số: nhóm mới}
+thay = json.load(open(THAY, encoding="utf-8")) if os.path.exists(THAY) else {}
 loi = []; ra = os.path.join(GOC, "bo-may", "kich-ban", "kenh-ai"); os.makedirs(ra, exist_ok=True); dem = 0
 for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
     clip = None
     def xong(c):
         global dem
         if not c: return
-        n = int(c["so_de"]); nhom = de.get(str(n), {}).get("nhom", "")
+        n = int(c["so_de"]); nhom = thay.get(str(n)) or de.get(str(n), {}).get("nhom", "")
         if not 6 <= len(c["canh"]) <= 14: loi.append(f"{n}: {len(c['canh'])} cảnh")
         c["canh"][0]["chuong"] = "Khám Phá AI · " + nhom
         if c["phong_cach"].startswith("14"):

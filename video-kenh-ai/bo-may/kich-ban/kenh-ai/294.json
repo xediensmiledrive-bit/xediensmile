@@ -1,0 +1,126 @@
+{
+ "ten": "Thử AI làm việc của một nghề",
+ "so_de": 294,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI làm được bao nhiêu phần việc của một nghề hả anh?",
+   "giong": "nu",
+   "loi_en": "How much of a job can AI do?",
+   "tieu_de": "Thử một nghề",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video 15 nghề có nguy cơ bị AI xóa sổ có hơn 340 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 15-jobs-at-risk video has 340K+ views.",
+   "tieu_de": "341k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "341k"
+  },
+  {
+   "loi": "Video tự học để khó bị thay thế hơn 240 nghìn. Người ta vừa lo vừa tìm đường.",
+   "giong": "nam",
+   "loi_en": "A stay-irreplaceable video has 240K+. Worry and searching.",
+   "tieu_de": "245k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "245k"
+  },
+  {
+   "loi": "Thử nghề dựng video đi anh.",
+   "giong": "nu",
+   "loi_en": "Try video editing.",
+   "tieu_de": "Nghề dựng",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Ở kênh này, AI làm phụ đề, giọng, vẽ hình, xuất clip. Phần lặp gần như hết.",
+   "giong": "nam",
+   "loi_en": "Here, AI does subtitles, voice, visuals, export. Nearly all repetition.",
+   "tieu_de": "Phần lặp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Phụ đề",
+    "Giọng",
+    "Hình"
+   ]
+  },
+  {
+   "loi": "Phần còn của người: chọn đề, chốt khuôn, duyệt mẫu, quyết định đăng.",
+   "giong": "nam",
+   "loi_en": "People keep: topics, templates, approval, posting.",
+   "tieu_de": "Phần người",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Vậy nghề có mất không?",
+   "giong": "nu",
+   "loi_en": "Does the job disappear?",
+   "tieu_de": "Mất nghề?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Việc đổi, nghề không mất. Người dựng một clip thành người vận hành 300 clip.",
+   "giong": "nam",
+   "loi_en": "The work changes. Editing one clip becomes operating 300.",
+   "tieu_de": "Đổi vai",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần chuyển đổi vai trò nhân sự với AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need staff roles adapted for AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Thử AI làm việc",
+ "dong_duoi": "của một nghề",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+   "luot_xem": 244711,
+   "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=dXZXxw0efNg",
+   "luot_xem": 340509,
+   "tieu_de": "Năm 2025 trí tuệ nhân tạo AI sẽ bùng nổ - 15 nghề này có nguy cơ bị xóa sổ vĩnh viễn",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

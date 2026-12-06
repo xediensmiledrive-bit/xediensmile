@@ -1,0 +1,112 @@
+{
+ "ten": "Khi AI làm sai thương hiệu",
+ "so_de": 196,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI có bao giờ làm sai thương hiệu của anh không?",
+   "giong": "nu",
+   "loi_en": "Has AI ever got your brand wrong?",
+   "tieu_de": "Sai thương hiệu",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video cho đội AI agent vận hành công ty có hơn 50 nghìn lượt xem, và thương hiệu là chỗ dễ sai nhất.",
+   "giong": "nam",
+   "loi_en": "An AI-run company video has 50K+ views; branding is where it slips.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Có. Có lúc luật cũ bắt mọi clip gắn một logo, kể cả clip không liên quan.",
+   "giong": "nam",
+   "loi_en": "Yes. An old rule forced one logo on every clip.",
+   "tieu_de": "Luật cũ",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Anh sửa thế nào?",
+   "giong": "nu",
+   "loi_en": "How did you fix it?",
+   "tieu_de": "Cách sửa",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Đổi sang chọn logo theo nội dung. Clip nói về xe điện Smile thì không gắn logo khác.",
+   "giong": "nam",
+   "loi_en": "Logos now follow content. Smile clips carry no other logo.",
+   "tieu_de": "Theo nội dung",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ghi luật mới, sửa skill, và thêm cổng kiểm ngay trong lượt đó.",
+   "giong": "nam",
+   "loi_en": "New rule, updated skill, new check, same turn.",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Sao AI không tự biết?",
+   "giong": "nu",
+   "loi_en": "Why doesn't AI know?",
+   "tieu_de": "Tự biết?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Vì thương hiệu là quyết định của người. AI chỉ giữ đúng khi có luật rõ.",
+   "giong": "nam",
+   "loi_en": "Branding is a human call. AI holds it only with clear rules.",
+   "tieu_de": "Người quyết",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần giữ thương hiệu khi dùng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Keep your brand safe with AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

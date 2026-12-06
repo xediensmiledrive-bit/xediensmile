@@ -1,0 +1,117 @@
+{
+ "ten": "Dàn máy, VPS và tài khoản mình dùng",
+ "so_de": 190,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dàn máy của anh gồm những gì?",
+   "giong": "nu",
+   "loi_en": "What's your setup?",
+   "tieu_de": "Dàn máy",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video nuôi agent và n8n trên một VPS giá rẻ có gần 150 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A cheap VPS for agents and n8n video has nearly 150K views.",
+   "tieu_de": "148k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "148k"
+  },
+  {
+   "loi": "Một máy nhà, một VPS, và các tài khoản AI chia theo việc.",
+   "giong": "nam",
+   "loi_en": "One home PC, one VPS, AI accounts split by task.",
+   "tieu_de": "Ba phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Máy nhà",
+    "VPS",
+    "Tài khoản"
+   ]
+  },
+  {
+   "loi": "Máy nhà cấu hình sao?",
+   "giong": "nu",
+   "loi_en": "Home PC specs?",
+   "tieu_de": "Cấu hình",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chip i5-13600K, card RTX 4060.",
+   "giong": "nam",
+   "loi_en": "An i5-13600K and an RTX 4060.",
+   "tieu_de": "i5 + RTX 4060",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Không phải máy khủng. Đủ đọc giọng và xuất video hàng loạt.",
+   "giong": "nam",
+   "loi_en": "Not a monster. Enough for batch voice and video.",
+   "tieu_de": "Đủ dùng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Tài khoản chia sao?",
+   "giong": "nu",
+   "loi_en": "Accounts split how?",
+   "tieu_de": "Tài khoản",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Một gói Pro Flow cho video, hai tài khoản miễn phí làm dự phòng.",
+   "giong": "nam",
+   "loi_en": "One Flow Pro plan, two free accounts as backup.",
+   "tieu_de": "Pro + 2 miễn phí",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cần tư vấn dàn máy AI cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI hardware plan? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=DUCK708P1E0",
+   "luot_xem": 148155,
+   "tieu_de": "Dùng 1 con VPS nuôi AI Agent, VPN, n8n và vài chục app giá siêu rẻ",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

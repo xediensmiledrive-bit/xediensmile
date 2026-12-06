@@ -1,0 +1,124 @@
+{
+ "ten": "AI quản lý lịch hẹn qua Zalo",
+ "so_de": 277,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Khách đặt lịch qua Zalo lộn xộn quá, AI giúp được không anh?",
+   "giong": "nu",
+   "loi_en": "Zalo bookings are chaos. Can AI help?",
+   "tieu_de": "Lịch hẹn Zalo",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Đặt lịch là việc hay làm nhất.",
+   "giong": "nam",
+   "loi_en": "An n8n Zalo chatbot video has 170K+ views. Booking is top use.",
+   "tieu_de": "172k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "172k"
+  },
+  {
+   "loi": "Video hẹn giờ cho AI tự chạy việc cũng hơn 20 nghìn.",
+   "giong": "nam",
+   "loi_en": "A schedule-AI-tasks video has 20K+ too.",
+   "tieu_de": "23k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "23k"
+  },
+  {
+   "loi": "Quy trình thế nào?",
+   "giong": "nu",
+   "loi_en": "The flow?",
+   "tieu_de": "Quy trình",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Khách nhắn, AI hỏi ngày giờ, kiểm lịch trống, ghi vào lịch, nhắc trước một ngày.",
+   "giong": "nam",
+   "loi_en": "Customer messages, AI asks time, checks slots, books, reminds a day ahead.",
+   "tieu_de": "Bốn bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Hỏi giờ",
+    "Kiểm lịch",
+    "Ghi lịch"
+   ]
+  },
+  {
+   "loi": "Javis có lịch nhắc sẵn, nhưng chỉ tạo khi lịch và kênh báo đã nối đủ.",
+   "giong": "nam",
+   "loi_en": "Javis has reminders, created only when calendar and channels are connected.",
+   "tieu_de": "Nối đủ mới tạo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Trùng lịch thì sao?",
+   "giong": "nu",
+   "loi_en": "Double bookings?",
+   "tieu_de": "Trùng lịch",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "AI đề xuất giờ khác, không tự dời lịch khách đã chốt.",
+   "giong": "nam",
+   "loi_en": "AI suggests alternatives, never moves confirmed bookings.",
+   "tieu_de": "Không tự dời",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần đặt lịch tự động qua Zalo, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need Zalo booking automated? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+   "luot_xem": 171790,
+   "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=zxdI5bWcnGs",
+   "luot_xem": 22951,
+   "tieu_de": "How to Schedule AI to Run Tasks for You Automatically (Claude Cowork)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

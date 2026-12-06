@@ -1,0 +1,198 @@
+## 141 | Soạn email trả lời khách trong 30 giây
+B: Ngày nào cũng trả lời cả chục email khách, mệt quá anh. | Dozens of customer emails daily. Exhausting. | Email khách | dien-thoai
+A: Đưa email của khách và vài ý chính, AI soạn nháp trong vài giây. | Give AI the email and key points; it drafts in seconds. | Vài giây | dong-ho
+A: Mình chỉ đọc lại, sửa giá và tên, rồi bấm gửi. | I just review, fix prices and names, then send. | Sửa rồi gửi | tay
+B: Có mẫu sẵn được không? | Can I use templates? | Mẫu sẵn | ghim
+A: Có. Mười loại email hay gặp, mỗi loại một mẫu cho AI theo. | Yes. Ten common types, one template each. | 10 mẫu | cau-thang
+A: Giọng văn của công ty để trong mẫu, email nào cũng đồng đều. | Company tone lives in the template. | Đúng giọng | muc-tieu
+B: Có nên cho AI tự gửi luôn? | Let AI send automatically? | Tự gửi? | khien
+A: Email có giá, hạn chót, cam kết thì người phải đọc trước. | Prices, deadlines, commitments: a human reads first. | Người đọc | nguoi
+B: Cần quy trình email nhanh cho đội, nhắn CoreSol. | Need faster email workflows? Message CoreSol. | CoreSol | toa-nha
+## 142 | Tóm tắt cuộc họp tự động
+B: Họp xong không ai nhớ ai làm gì, anh có cách không? | After meetings nobody remembers who does what. | Sau cuộc họp | nguoi
+A: Ghi âm cuộc họp, AI bóc lời và tóm ba phần. | Record it; AI transcribes and summarizes in three parts. | Ba phần | cau-thang | Đã chốt;Ai làm gì;Hạn chót
+A: NotebookLM hay Gemini đều tóm tắt tài liệu khá tốt. | NotebookLM or Gemini summarize documents well. | NotebookLM | chip-ai
+B: Gửi biên bản cho mọi người luôn? | Send minutes to everyone? | Gửi biên bản | dien-thoai
+A: Người chủ trì đọc lại năm phút rồi mới gửi. | The chair reviews for five minutes first. | Đọc lại | tay
+A: Việc được giao thì đưa thẳng vào bảng việc, có hạn chót. | Action items go straight into the task board. | Vào bảng việc | bieu-do
+B: Ghi âm có cần xin phép không? | Need consent to record? | Xin phép | khien
+A: Có, báo mọi người trước khi bật ghi âm. | Yes, tell everyone before recording. | Báo trước | khien
+B: Cần tự động hóa văn phòng, tìm CoreSol. | Need office automation? Find CoreSol. | CoreSol | toa-nha
+## 143 | Biến file Excel lộn xộn thành bảng sạch
+B: File Excel ghép từ nhiều người, lộn xộn hết, cứu sao? | Messy Excel merged from many people. Fix? | Excel lộn xộn | bieu-do
+A: Video dạy gom dữ liệu bằng Power Query có hơn 400 nghìn lượt xem. | A Power Query merging tutorial has 400K+ views. | 425k view | bieu-do | | 425k
+A: Nghĩa là ai cũng khổ vì bảng bẩn. AI giúp được nhiều. | Everyone suffers from dirty data. AI helps a lot. | Ai cũng khổ | nguoi
+B: AI làm sạch thế nào? | How does AI clean it? | Làm sạch | chip-ai
+A: Chuẩn tên cột, gộp dòng trùng, sửa định dạng ngày và số. | Standardize columns, merge duplicates, fix dates and numbers. | Ba việc | cau-thang | Tên cột;Dòng trùng;Ngày tháng
+A: Bảo AI viết công thức hoặc code, đừng để nó sửa tay từng ô. | Have AI write formulas or code, not edit cells by hand. | Viết công thức | bong-den
+B: Lỡ AI làm mất dữ liệu? | What if AI loses data? | Mất dữ liệu | khien
+A: Luôn làm trên bản sao, so tổng số dòng trước và sau. | Work on a copy; compare row counts. | So số dòng | khien
+B: Cần chuẩn hóa dữ liệu công ty, nhắn CoreSol. | Need your data cleaned up? Message CoreSol. | CoreSol | toa-nha
+## 144 | Làm slide thuyết trình bằng AI
+B: Video tự động tạo slide có gần 400 nghìn lượt xem, làm được thật không? | An auto-slides video has nearly 400K views. Real? | Slide tự động | may | | 387k
+A: Được bản nháp nhanh. Bản đẹp vẫn cần người chỉnh. | A fast draft, yes. Polish still needs a human. | Bản nháp | dong-ho
+A: Đưa dàn ý và số liệu thật, AI chia slide và gợi ý hình. | Give an outline and real data; AI splits slides. | Dàn ý + số | bieu-do
+B: Công cụ nào hay dùng? | Which tools? | Công cụ | chip-ai | NotebookLM;Gemini;Canva
+A: NotebookLM, Gemini rồi Canva để làm đẹp là cách nhiều người dùng. | NotebookLM, Gemini, then Canva is a common combo. | Bộ ba | cau-thang
+A: Mỗi slide một ý, chữ ít, số to. | One idea per slide, few words, big numbers. | Một ý | muc-tieu
+B: Số liệu AI tự điền thì sao? | AI-filled numbers? | Số tự điền | khien
+A: Xóa hết. Chỉ giữ số từ báo cáo thật. | Delete them. Keep only real report numbers. | Chỉ số thật | khien
+B: Cần bộ slide chuẩn cho công ty, tìm CoreSol. | Need company slide decks? Find CoreSol. | CoreSol | toa-nha
+## 145 | Viết hợp đồng mẫu và soát rủi ro
+B: Claude có tính năng soát hợp đồng, video giới thiệu hơn 800 nghìn lượt xem. | Claude's contract redlining demo has 850K+ views. | Soát hợp đồng | ghim | | 852k
+A: AI đọc nhanh và đánh dấu điều khoản lạ, điều khoản thiếu. | AI quickly flags odd or missing clauses. | Đánh dấu | chip-ai
+A: Ví dụ: phạt chậm thanh toán, bảo hành, chấm dứt hợp đồng. | E.g., late fees, warranty, termination. | Điều khoản | cau-thang | Phạt;Bảo hành;Chấm dứt
+B: Vậy khỏi cần luật sư? | So no lawyer needed? | Khỏi luật sư? | khien
+A: Không. AI giúp hỏi luật sư đúng câu, đỡ tốn giờ. | No. AI helps you ask the lawyer the right questions. | Hỏi đúng câu | bong-den
+A: Hợp đồng giá trị lớn thì luật sư phải duyệt. | Big contracts need a lawyer's sign-off. | Luật sư duyệt | nguoi
+B: Đưa hợp đồng lên AI có lộ không? | Is uploading contracts safe? | Lộ thông tin | khien
+A: Xóa tên, số tiền nhạy cảm trước, hoặc dùng gói có cam kết dữ liệu. | Redact names and amounts, or use plans with data terms. | Che thông tin | khien
+B: Cần chuẩn hóa hợp đồng công ty, nhắn CoreSol. | Need standardized contracts? Message CoreSol. | CoreSol | toa-nha
+## 146 | Dịch tài liệu giữ đúng định dạng
+B: Dịch tài liệu bằng AI xong mất hết bảng, mất định dạng. | AI translation wrecks tables and formatting. | Mất định dạng | khien
+A: Đừng dán chữ vào khung chat. Đưa nguyên tệp. | Don't paste text. Upload the file. | Đưa nguyên tệp | ghim
+A: Nhiều công cụ giờ xuất lại được Word, Excel, PDF. | Many tools now export Word, Excel, PDF again. | Xuất lại tệp | chip-ai | Word;Excel;PDF
+B: Thuật ngữ ngành thì sao? | Industry jargon? | Thuật ngữ | bong-den
+A: Đưa trước bảng thuật ngữ, AI dịch thống nhất cả tài liệu. | Give a glossary first for consistency. | Bảng thuật ngữ | bieu-do
+A: Đọc lại phần số liệu và tên riêng, chỗ hay sai nhất. | Recheck numbers and names, the usual errors. | Soát số | tay
+B: Tài liệu gửi đối tác nước ngoài thì sao? | Docs for foreign partners? | Gửi đối tác | dia-cau
+A: Nhờ người giỏi ngoại ngữ đọc lại lần cuối. | Have a fluent person do a final read. | Người đọc lại | nguoi
+B: Cần dịch tài liệu cho công ty, tìm CoreSol. | Need document translation? Find CoreSol. | CoreSol | toa-nha
+## 147 | Lập kế hoạch tuần với AI
+B: Đầu tuần nhiều việc quá, không biết làm gì trước. | Too much on Monday. What first? | Đầu tuần | dong-ho
+A: Liệt kê hết việc cho AI, kèm hạn chót và mức quan trọng. | List everything for AI with deadlines and priority. | Liệt kê | cau-thang
+A: AI xếp theo ba nhóm: làm ngay, lên lịch, giao người khác. | AI sorts into: do now, schedule, delegate. | Ba nhóm | muc-tieu | Làm ngay;Lên lịch;Giao
+B: Có xếp vào lịch luôn không? | Into the calendar too? | Vào lịch | dong-ho
+A: Có, chừa khoảng trống cho việc phát sinh. | Yes, with buffer time for surprises. | Chừa trống | bong-den
+A: Cuối tuần hỏi AI: việc nào trễ, vì sao. | End of week, ask AI what slipped and why. | Xem lại | bieu-do
+B: Kế hoạch đổi giữa tuần thì sao? | Mid-week changes? | Đổi giữa tuần | khien
+A: Nhắn AI một câu, nó xếp lại phần còn lại. | One message, and it reshuffles the rest. | Xếp lại | chip-ai
+B: Cần quy trình kế hoạch cho đội, nhắn CoreSol. | Need team planning workflows? Message CoreSol. | CoreSol | toa-nha
+## 148 | Viết báo cáo tháng từ số liệu thô
+B: Cuối tháng ngồi viết báo cáo mất cả ngày. | Monthly reports take a whole day. | Báo cáo tháng | bieu-do
+A: Gemini giờ làm việc trực tiếp trong Google Sheets, video hướng dẫn hơn 100 nghìn lượt xem. | Gemini now works inside Google Sheets; tutorials have 100K+ views. | Gemini trong Sheets | chip-ai | | 121k
+A: Đưa bảng số, AI tính so tháng trước và viết nhận xét. | Give the sheet; AI compares to last month and comments. | So tháng trước | bieu-do
+B: Báo cáo nên có gì? | What goes in a report? | Nên có gì | cau-thang | Số thật;So kỳ trước;Nguyên nhân
+A: Số thật, so kỳ trước, nguyên nhân, và việc nên làm. | Real numbers, comparison, causes, next actions. | Bốn phần | muc-tieu
+A: Số nào bất thường thì AI đánh dấu để người kiểm. | Odd numbers get flagged for checking. | Đánh dấu | khien
+B: AI tính có sai không? | Can AI miscalculate? | Tính sai? | khien
+A: Có thể. Bảo nó dùng công thức, rồi đối chiếu vài con số. | Possibly. Have it use formulas; spot-check figures. | Đối chiếu | tay
+B: Cần báo cáo tự động cho công ty, tìm CoreSol. | Need automated reports? Find CoreSol. | CoreSol | toa-nha
+## 149 | Tạo biểu mẫu khảo sát và phân tích kết quả
+B: Làm khảo sát khách hàng bằng AI được không? | Can AI build customer surveys? | Khảo sát | bieu-do
+A: Được. AI soạn câu hỏi ngắn, không dẫn dắt. | Yes. AI drafts short, unbiased questions. | Câu hỏi | bong-den
+A: Video dạy tạo form nhập liệu tự động trong Excel có gần 700 nghìn lượt xem. | An Excel auto data-entry form tutorial has nearly 700K views. | 687k view | bieu-do | | 687k
+B: Thu xong thì phân tích sao? | Then analysis? | Phân tích | chip-ai
+A: Đưa bảng kết quả, AI gom ý kiến thành nhóm và đếm. | Give results; AI groups comments and counts. | Gom nhóm | cau-thang
+A: Câu trả lời tự do mới là chỗ AI giúp nhiều nhất. | Open-ended answers are where AI helps most. | Câu tự do | muc-tieu
+B: Bao nhiêu câu hỏi là vừa? | How many questions? | Bao nhiêu | dong-ho
+A: Dưới 10 câu, làm trong hai phút. | Under ten, done in two minutes. | Dưới 10 câu | dong-ho
+B: Cần khảo sát khách cho công ty, nhắn CoreSol. | Need customer surveys? Message CoreSol. | CoreSol | toa-nha
+## 150 | Quản lý lịch hẹn bằng AI
+B: Lịch hẹn khách hay bị trùng, quên, anh làm sao? | Appointments clash or get forgotten. Fix? | Lịch hẹn | dong-ho
+A: AI nối với lịch Google, nhận yêu cầu qua chat rồi xếp giờ. | AI connects to Google Calendar, books via chat. | Nối lịch | chip-ai
+A: Claude giờ làm việc trực tiếp trong Google Workspace. | Claude now works inside Google Workspace. | Workspace | dia-cau
+B: Khách có tự đặt được không? | Can customers self-book? | Khách tự đặt | nguoi
+A: Được, qua một trang đặt lịch, AI chỉ nhắc và xác nhận. | Yes, via a booking page; AI reminds and confirms. | Trang đặt lịch | dien-thoai
+A: Nhắc trước một ngày giảm hẳn chuyện khách quên. | A day-before reminder cuts no-shows. | Nhắc trước | dong-ho
+B: Trùng lịch thì sao? | Clashes? | Trùng lịch | khien
+A: AI kiểm giờ trống trước khi nhận, trùng là đề nghị giờ khác. | It checks availability and suggests alternatives. | Kiểm giờ trống | muc-tieu
+B: Cần quản lý lịch hẹn tự động, tìm CoreSol. | Need automated scheduling? Find CoreSol. | CoreSol | toa-nha
+## 151 | NotebookLM, Gemini, AI Studio: dùng cái nào khi nào
+B: Ba công cụ của Google, em không biết dùng cái nào. | Three Google tools. Which one when? | Ba công cụ | chip-ai
+A: Video so sánh ba cái này có hơn 130 nghìn lượt xem, vì ai cũng rối. | A comparison video has 130K+ views; everyone's confused. | 131k view | bieu-do | | 131k
+A: NotebookLM: hỏi đáp trên chính tài liệu của bạn. | NotebookLM: Q&A over your own documents. | NotebookLM | ghim
+A: Gemini: trợ lý chung, làm việc trong Gmail, Docs, Sheets. | Gemini: general assistant inside Gmail, Docs, Sheets. | Gemini | dien-thoai
+A: AI Studio: chỗ thử mô hình, cho người muốn làm sản phẩm. | AI Studio: model playground for builders. | AI Studio | cau-thang
+B: Người văn phòng nên bắt đầu từ đâu? | Office workers start where? | Bắt đầu | muc-tieu
+A: Gemini trong công cụ đang dùng, rồi NotebookLM cho tài liệu dài. | Gemini in your tools, then NotebookLM for long docs. | Thứ tự | bong-den
+B: Cần chọn công cụ AI cho công ty, hỏi CoreSol. | Choosing AI tools for your company? Ask CoreSol. | CoreSol | toa-nha
+## 152 | Tìm thông tin trong 1000 file
+B: Công ty có cả nghìn tệp, tìm một điều khoản mất cả buổi. | Thousands of files; finding one clause takes hours. | 1000 file | bieu-do | | 1000
+A: Gemini giờ hỏi được trên Google Drive: hỏi một câu, nó tìm tệp. | Gemini can now query Google Drive: ask, it finds files. | Hỏi Drive | chip-ai
+A: Hoặc gom tài liệu vào NotebookLM, hỏi đáp có trích dẫn. | Or load docs into NotebookLM for cited answers. | Có trích dẫn | ghim
+B: Câu trả lời có tin được không? | Can answers be trusted? | Tin được? | khien
+A: Mở đúng đoạn được trích để kiểm, mất vài giây. | Open the cited passage to check; takes seconds. | Mở trích dẫn | tay
+A: Đặt tên tệp rõ ràng giúp AI tìm đúng hơn nhiều. | Clear filenames help AI a lot. | Tên tệp rõ | bong-den
+B: Tài liệu mật thì sao? | Confidential files? | Tài liệu mật | khien
+A: Phân quyền như cũ. AI chỉ thấy tệp mà người hỏi được xem. | Keep permissions. AI only sees what the user can. | Phân quyền | khien
+B: Cần sắp xếp kho tài liệu công ty, nhắn CoreSol. | Need your document library organized? Message CoreSol. | CoreSol | toa-nha
+## 153 | Soạn quy trình làm việc cho nhân viên
+B: Nhân viên mới vào, ai cũng hỏi lại từ đầu. | New hires ask everything from scratch. | Nhân viên mới | nguoi
+A: Viết quy trình một lần, AI giúp soạn từ lời kể của người làm giỏi nhất. | Write the SOP once, drafted from your best person's explanation. | Từ người giỏi | bong-den
+A: Ghi âm họ kể cách làm, AI chuyển thành các bước rõ ràng. | Record them; AI turns it into clear steps. | Thành các bước | cau-thang
+B: Quy trình nên dài bao nhiêu? | How long should an SOP be? | Dài bao nhiêu | ghim
+A: Một trang mỗi việc, có ảnh màn hình chỗ dễ sai. | One page per task, screenshots where errors happen. | Một trang | muc-tieu
+A: Video dạy dùng Claude Cowork tự động 80% công việc có gần 400 nghìn lượt xem. | A Claude Cowork 80% automation guide has nearly 400K views. | 376k view | bieu-do | | 376k
+B: Quy trình rồi thì AI làm thay luôn được không? | With SOPs, can AI just do it? | AI làm thay | chip-ai
+A: Việc lặp lại thì có. Quy trình rõ là bước đầu để tự động. | Repetitive ones, yes. Clear SOPs come first. | Bước đầu | ten-lua
+B: Cần chuẩn hóa quy trình công ty, tìm CoreSol. | Need SOPs standardized? Find CoreSol. | CoreSol | toa-nha
+## 154 | Tạo form nhập dữ liệu tự động trong Excel nhờ AI
+B: Video tạo form nhập dữ liệu trong Excel gần 700 nghìn lượt xem! | An Excel data-entry form video has nearly 700K views! | 687k view | bieu-do | | 687k
+A: Vì nhập tay vào bảng lớn rất dễ sai dòng, sai cột. | Typing into big sheets causes row and column errors. | Dễ sai | khien
+A: Một form nhỏ, mỗi lần nhập là một dòng mới, đúng chỗ. | A small form adds each entry as a new row, correctly placed. | Form nhỏ | muc-tieu
+B: AI giúp phần nào? | Where does AI help? | AI giúp gì | chip-ai
+A: Viết đoạn mã cho form, và kiểm dữ liệu trước khi ghi. | Writes the form code and validates before saving. | Viết mã | chip-ai
+A: Ví dụ: số điện thoại phải đủ số, ngày phải đúng dạng. | E.g., phone numbers complete, dates valid. | Kiểm dữ liệu | cau-thang
+B: Dùng chung nhiều người được không? | Shared use? | Dùng chung | nguoi
+A: Nhiều người thì nên chuyển sang Google Sheets hoặc app nội bộ. | For many users, move to Google Sheets or an internal app. | Chuyển lên mạng | dia-cau
+B: Cần app nhập liệu cho công ty, nhắn CoreSol. | Need a data-entry app? Message CoreSol. | CoreSol | toa-nha
+## 155 | Chuẩn bị phỏng vấn cùng AI
+B: Sắp phỏng vấn, AI giúp được gì? | Interview coming. How can AI help? | Phỏng vấn | nguoi
+A: Đưa mô tả công việc, AI đoán câu hỏi hay gặp. | Give the job description; AI predicts likely questions. | Đoán câu hỏi | bong-den
+A: Rồi cho AI đóng vai người phỏng vấn, hỏi từng câu. | Then AI role-plays the interviewer. | Đóng vai | chip-ai
+B: Luyện tiếng Anh được không? | English practice too? | Tiếng Anh | dia-cau
+A: Được, luyện phản xạ nói với ChatGPT có video hơn 130 nghìn lượt xem. | Yes; a ChatGPT speaking-practice video has 130K+ views. | 133k view | bieu-do | | 133k
+A: Bảo AI chấm câu trả lời: rõ chưa, có ví dụ thật chưa. | Ask AI to grade clarity and real examples. | Chấm điểm | muc-tieu
+B: Có nên học thuộc câu AI viết? | Memorize AI's answers? | Học thuộc? | khien
+A: Không. Dùng chuyện thật của mình, AI chỉ giúp nói gọn. | No. Use your real stories; AI just tightens them. | Chuyện thật | tim
+B: Cần đào tạo kỹ năng cho nhân viên, tìm CoreSol. | Need staff skills training? Find CoreSol. | CoreSol | toa-nha
+## 156 | AI trong Google Docs, Sheets
+B: Gemini giờ tạo được cả Docs, Sheets, slide, video hướng dẫn hơn 200 nghìn lượt xem. | Gemini now makes Docs, Sheets, slides; 200K+ views. | Gemini Workspace | chip-ai | | 222k
+A: Trong Docs: viết nháp, tóm tắt, đổi giọng văn. | In Docs: draft, summarize, change tone. | Trong Docs | ghim
+A: Trong Sheets: viết công thức, phân loại, tóm tắt bảng. | In Sheets: formulas, categorizing, summaries. | Trong Sheets | bieu-do
+B: Có cần trả thêm tiền không? | Extra cost? | Trả thêm? | tien
+A: Tùy gói Workspace, xem trang giá mới nhất của Google. | Depends on your plan; check Google's latest pricing. | Tùy gói | tien
+A: Claude cũng có bản cho Google Workspace. | Claude has a Google Workspace version too. | Claude | chip-ai
+B: Dùng cho công ty có an toàn không? | Safe for business? | An toàn? | khien
+A: Gói doanh nghiệp có cam kết dữ liệu, đọc kỹ trước khi bật. | Business plans have data terms; read before enabling. | Đọc cam kết | khien
+B: Cần đưa AI vào Workspace công ty, nhắn CoreSol. | Bring AI into your Workspace? Message CoreSol. | CoreSol | toa-nha
+## 157 | Ghi chú thông minh, không mất ý tưởng
+B: Ý tưởng đến lúc đang chạy xe, về nhà là quên mất. | Ideas come while riding, gone by home. | Mất ý tưởng | xe-dien
+A: Nói vào điện thoại, AI bóc lời và lưu thành ghi chú. | Speak into your phone; AI transcribes and saves. | Nói là lưu | dien-thoai
+A: Mỗi tối AI gom ghi chú trong ngày, xếp theo chủ đề. | Each night AI groups notes by topic. | Gom mỗi tối | trang
+B: Lưu ở đâu cho dễ tìm? | Where to store them? | Lưu đâu | ghim
+A: Một chỗ duy nhất. Hỏi NotebookLM hay trợ lý là tìm lại được. | One place. Ask NotebookLM or your assistant to find them. | Một chỗ | muc-tieu
+A: Trợ lý Javis của mình lưu ghi chú vào bộ não riêng. | My Javis assistant saves notes to its own brain. | Javis | chip-ai
+B: Ghi chú cũ có bị quên không? | Do old notes get lost? | Ghi chú cũ | dong-ho
+A: Định kỳ AI chưng cất ý đáng giá thành tài liệu dùng lâu. | AI periodically distills the best into lasting docs. | Chưng cất | bong-den
+B: Cần hệ thống quản lý tri thức, tìm CoreSol. | Need a knowledge system? Find CoreSol. | CoreSol | toa-nha
+## 158 | Tạo sơ đồ, biểu đồ bằng câu lệnh
+B: Vẽ sơ đồ quy trình bằng một câu lệnh được không? | Draw a process diagram from one prompt? | Sơ đồ | cau-thang
+A: Được. AI viết mã sơ đồ, máy vẽ ra hình. | Yes. AI writes diagram code; it renders. | Mã sơ đồ | chip-ai
+A: Claude làm cả motion graphics, video hướng dẫn hơn 80 nghìn lượt xem. | Claude even does motion graphics; 80K+ views. | 85k view | bieu-do | | 85k
+B: Biểu đồ số liệu thì sao? | Data charts? | Biểu đồ | bieu-do
+A: Đưa bảng số thật, AI chọn kiểu biểu đồ và vẽ bằng code. | Give real data; AI picks the chart and codes it. | Từ số thật | muc-tieu
+A: Kênh này cũng vẽ mọi hình bằng code như vậy. | This channel draws everything with code too. | Kênh này | sao
+B: Sửa sơ đồ có dễ không? | Easy to edit? | Sửa | tay
+A: Dễ, chỉ cần nói: thêm bước này, đổi màu kia. | Easy: add this step, change that color. | Nói là sửa | bong-den
+B: Cần sơ đồ quy trình cho công ty, nhắn CoreSol. | Need process diagrams? Message CoreSol. | CoreSol | toa-nha
+## 159 | Trả lời Zalo khách nhanh mà vẫn đúng giọng
+B: Khách nhắn Zalo cả trăm tin, trả lời không xuể. | Hundreds of Zalo messages. Can't keep up. | Zalo khách | dien-thoai
+A: Video dạy làm chatbot Zalo cá nhân bằng n8n có hơn 170 nghìn lượt xem. | A Zalo chatbot with n8n tutorial has 170K+ views. | 171k view | bieu-do | | 171k
+A: AI soạn sẵn câu trả lời theo giọng cửa hàng, người bấm gửi. | AI drafts in your shop's voice; a person sends. | Soạn sẵn | chip-ai
+B: Giọng cửa hàng là sao? | Shop voice? | Giọng cửa hàng | nguoi
+A: Cách xưng hô, độ dài câu, câu chào câu cảm ơn quen thuộc. | Forms of address, sentence length, usual greetings. | Xưng hô | tim
+A: Đưa AI vài chục tin nhắn cũ trả lời tốt làm mẫu. | Give AI dozens of good past replies as examples. | Tin mẫu | ghim
+B: Hỏi giá thì AI trả lời luôn? | Price questions? | Hỏi giá | tien
+A: Chỉ đưa link bảng giá chính thức, không tự đọc giá. | Only link the official price list. | Link bảng giá | khien
+B: Cần chăm khách Zalo bằng AI, tìm CoreSol. | Need AI for Zalo customer care? Find CoreSol. | CoreSol | toa-nha
+## 160 | Một ngày làm việc của mình với AI
+B: Một ngày làm việc với AI của anh trông thế nào? | What's your AI workday like? | Một ngày | mat-troi
+A: Sáng: đọc bàn giao đêm qua, xem máy đã làm được gì. | Morning: read last night's handoff. | Sáng | mat-troi
+A: Trưa: giao việc mới qua chat, việc nặng cho máy nhà. | Midday: new tasks via chat; heavy work to the home PC. | Trưa | dien-thoai
+A: Chiều: duyệt clip, duyệt bài, sửa luật khi AI làm sai. | Afternoon: review clips and posts, fix rules. | Chiều | tay
+A: Tối: đặt việc chạy đêm, có trần hạn mức. | Evening: queue overnight jobs with a cap. | Tối | trang
+B: Vậy anh còn làm việc gì bằng tay? | What do you still do by hand? | Làm tay | nguoi
+A: Quyết định, nói chuyện với khách, và chọn hướng đi. | Decisions, customers, and direction. | Người quyết | bong-den
+B: Muốn một ngày như vậy ở công ty, nhắn CoreSol. | Want workdays like this? Message CoreSol. | CoreSol | toa-nha

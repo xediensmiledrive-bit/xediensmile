@@ -1,0 +1,114 @@
+{
+ "ten": "Tự động hóa việc chưa cần tự động",
+ "so_de": 234,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có việc nào không nên tự động hóa không anh?",
+   "giong": "nu",
+   "loi_en": "Any task not worth automating?",
+   "tieu_de": "Chưa cần tự động",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video giải thích tự động hóa không cần code có hơn 130 nghìn lượt xem. Ai cũng hào hứng.",
+   "giong": "nam",
+   "loi_en": "A no-code automation explainer has 130K+ views. Everyone's excited.",
+   "tieu_de": "137k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "137k"
+  },
+  {
+   "loi": "Việc làm một lần mỗi tháng, mất năm phút, thì tự động còn tốn hơn làm tay.",
+   "giong": "nam",
+   "loi_en": "A five-minute monthly task costs more to automate.",
+   "tieu_de": "Tốn hơn",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Vậy chọn sao?",
+   "giong": "nu",
+   "loi_en": "How to choose?",
+   "tieu_de": "Chọn sao",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bấm giờ, nhân số lần. Tiết kiệm ít hơn công dựng và bảo trì thì bỏ.",
+   "giong": "nam",
+   "loi_en": "Time it, multiply. If savings beat building and upkeep, do it.",
+   "tieu_de": "Tính công",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cũng có việc mình dựng xong rồi gỡ, như cổng chống lặp chặn nhầm clip tốt.",
+   "giong": "nam",
+   "loi_en": "I've removed automation too, like an over-blocking duplicate gate.",
+   "tieu_de": "Dựng rồi gỡ",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Còn việc chưa rõ quy trình?",
+   "giong": "nu",
+   "loi_en": "Unclear workflows?",
+   "tieu_de": "Chưa rõ",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Làm tay vài lần cho rõ, rồi mới tự động. Tự động thứ mơ hồ là nhân lỗi.",
+   "giong": "nam",
+   "loi_en": "Do it manually first. Automating vagueness multiplies errors.",
+   "tieu_de": "Rõ rồi mới làm",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần chọn đúng việc để tự động, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right tasks automated? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Tự động hóa việc",
+ "dong_duoi": "chưa cần tự động",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RE13JBnf-Kg",
+   "luot_xem": 137465,
+   "tieu_de": "Tự động hóa tác vụ thường làm mà KHÔNG CẦN CODE: Automation và No-Code là gì?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

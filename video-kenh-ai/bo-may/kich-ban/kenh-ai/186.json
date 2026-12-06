@@ -1,0 +1,112 @@
+{
+ "ten": "Lỗi lớn nhất mình gặp khi tự động hóa",
+ "so_de": 186,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Lỗi lớn nhất khi tự động hóa của anh là gì?",
+   "giong": "nu",
+   "loi_en": "Your biggest automation mistake?",
+   "tieu_de": "Lỗi lớn nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video một người dùng Claude Code hơn 1 nghìn giờ có hơn 1,4 triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 1,000-hour Claude Code video has over 1.4M views.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Ai làm lâu cũng có lỗi. Lỗi của mình là sai một chỗ, nhân lên cả loạt.",
+   "giong": "nam",
+   "loi_en": "Long-time users all have one. Mine: one error, multiplied.",
+   "tieu_de": "Nhân cả loạt",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cụ thể là gì?",
+   "giong": "nu",
+   "loi_en": "Specifically?",
+   "tieu_de": "Cụ thể",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Gắn logo một thương hiệu lên clip của thương hiệu khác.",
+   "giong": "nam",
+   "loi_en": "Putting one brand's logo on another brand's clips.",
+   "tieu_de": "Sai logo",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Từ đó có cổng thương hiệu: clip sai logo không xuất ra được.",
+   "giong": "nam",
+   "loi_en": "Since then, a brand gate blocks wrong-logo clips.",
+   "tieu_de": "Cổng thương hiệu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Còn bài học chung?",
+   "giong": "nu",
+   "loi_en": "General lesson?",
+   "tieu_de": "Bài học",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Dựng một clip mẫu, người duyệt, rồi mới chạy hàng loạt.",
+   "giong": "nam",
+   "loi_en": "Build one sample, get approval, then batch.",
+   "tieu_de": "Mẫu trước",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần tự động hóa có cổng kiểm, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need automation with checks? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

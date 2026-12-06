@@ -1,0 +1,117 @@
+{
+ "ten": "Kỹ năng nào AI chưa thay được",
+ "so_de": 207,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kỹ năng nào AI chưa thay được hả anh?",
+   "giong": "nu",
+   "loi_en": "Which skills can't AI replace yet?",
+   "tieu_de": "Chưa thay được",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video tự học để khó bị thay thế, kể cả bởi AI, có hơn 240 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on becoming irreplaceable has 240K+ views.",
+   "tieu_de": "245k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "245k"
+  },
+  {
+   "loi": "Từ hệ thống của mình, có ba thứ AI vẫn cần người.",
+   "giong": "nam",
+   "loi_en": "From my system, three things still need people.",
+   "tieu_de": "Ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Chốt luật",
+    "Hiểu khách",
+    "Chịu trách nhiệm"
+   ]
+  },
+  {
+   "loi": "Chốt luật là sao?",
+   "giong": "nu",
+   "loi_en": "Setting rules?",
+   "tieu_de": "Chốt luật",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Quyết định thương hiệu, giá, cái gì được đăng. AI chỉ làm theo luật đã chốt.",
+   "giong": "nam",
+   "loi_en": "Deciding brand, price, what gets posted. AI follows.",
+   "tieu_de": "Người quyết",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hiểu khách là biết họ sợ gì, cần gì. Còn chịu trách nhiệm thì máy không ký được.",
+   "giong": "nam",
+   "loi_en": "Knowing customer fears and needs. And machines can't take responsibility.",
+   "tieu_de": "Máy không ký",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Vậy nên học gì?",
+   "giong": "nu",
+   "loi_en": "What to learn?",
+   "tieu_de": "Học gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Học dùng AI làm phần lặp, và giữ phần quyết định cho mình.",
+   "giong": "nam",
+   "loi_en": "Use AI for repetition, keep decisions yourself.",
+   "tieu_de": "Giữ quyết định",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo đội ngũ làm việc cùng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your team trained to work with AI? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+   "luot_xem": 244711,
+   "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

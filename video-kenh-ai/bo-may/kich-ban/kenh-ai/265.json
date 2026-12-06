@@ -1,0 +1,125 @@
+{
+ "ten": "Trợ lý AI 40 dòng Python: tự làm được không",
+ "so_de": 265,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Trợ lý AI chỉ 40 dòng code, thật không anh?",
+   "giong": "nu",
+   "loi_en": "An AI assistant in 40 lines of code?",
+   "tieu_de": "40 dòng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "40",
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Video lập trình trợ lý ảo bằng Python 40 dòng có hơn 160 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 40-line Python assistant video has 160K+ views.",
+   "tieu_de": "166k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "166k"
+  },
+  {
+   "loi": "Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần 57 nghìn.",
+   "giong": "nam",
+   "loi_en": "An OpenAI API Vietnamese chatbot video has nearly 57K too.",
+   "tieu_de": "57k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "57k"
+  },
+  {
+   "loi": "Vậy ai cũng làm được?",
+   "giong": "nu",
+   "loi_en": "So anyone can?",
+   "tieu_de": "Ai cũng làm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bản chạy được thì có. 40 dòng gọi API, nhận câu trả lời, in ra.",
+   "giong": "nam",
+   "loi_en": "A working version, yes. Call the API, get a reply, print.",
+   "tieu_de": "Bản đầu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Thứ làm nó hữu ích là phần sau: nhớ ngữ cảnh, dùng công cụ, giới hạn chi phí.",
+   "giong": "nam",
+   "loi_en": "What makes it useful: memory, tools, cost limits.",
+   "tieu_de": "Phần sau",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Nhớ",
+    "Công cụ",
+    "Chi phí"
+   ]
+  },
+  {
+   "loi": "Có nên tự viết không?",
+   "giong": "nu",
+   "loi_en": "Should I build it?",
+   "tieu_de": "Tự viết?",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nên viết một lần để hiểu. Dùng hằng ngày thì chọn khung có sẵn như Javis.",
+   "giong": "nam",
+   "loi_en": "Build once to learn. For daily use, pick a framework.",
+   "tieu_de": "Viết để hiểu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần trợ lý AI riêng cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a custom company assistant? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=URllgQrzvbM",
+   "luot_xem": 166290,
+   "tieu_de": "Lập Trình Trợ Lý Ảo AI thông minh (siêu dễ) bằng Python với 40 dòng code",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=IuYNIvXs_qE",
+   "luot_xem": 56789,
+   "tieu_de": "Hướng dẫn dùng OpenAI API tạo chatbot nói tiếng Việt cho người mới học lập trình",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

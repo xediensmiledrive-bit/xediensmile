@@ -1,0 +1,118 @@
+{
+ "ten": "Deepfake và lừa đảo: cách nhận biết",
+ "so_de": 246,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Deepfake giờ giống thật quá, làm sao nhận biết anh?",
+   "giong": "nu",
+   "loi_en": "Deepfakes look so real. How to spot them?",
+   "tieu_de": "Deepfake",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video tạo KOL AI siêu thật có gần 190 nghìn lượt xem. Làm giả giờ rất dễ.",
+   "giong": "nam",
+   "loi_en": "A hyper-real AI influencer video has nearly 190K views. Faking is easy now.",
+   "tieu_de": "190k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "190k"
+  },
+  {
+   "loi": "Đừng tin mắt. Tin quy trình xác minh.",
+   "giong": "nam",
+   "loi_en": "Don't trust your eyes. Trust verification.",
+   "tieu_de": "Xác minh",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Xác minh thế nào?",
+   "giong": "nu",
+   "loi_en": "Verify how?",
+   "tieu_de": "Cách xác minh",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ai gọi xin chuyển tiền, gọi lại bằng số bạn đã lưu từ trước.",
+   "giong": "nam",
+   "loi_en": "Money requests by call? Call back on a saved number.",
+   "tieu_de": "Gọi lại",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Đặt một câu hỏi riêng trong gia đình hay công ty, kẻ giả không biết.",
+   "giong": "nam",
+   "loi_en": "Set a private family or company question fakes can't answer.",
+   "tieu_de": "Câu hỏi riêng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Dấu hiệu trên video?",
+   "giong": "nu",
+   "loi_en": "Signs in video?",
+   "tieu_de": "Dấu hiệu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Miệng lệch tiếng, mắt ít chớp, ánh sáng lạ. Nhưng bản tốt có thể không lộ gì.",
+   "giong": "nam",
+   "loi_en": "Off lip-sync, few blinks, odd light. Good fakes may show nothing.",
+   "tieu_de": "Có thể không lộ",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo nhân viên chống lừa đảo AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need staff trained against AI scams? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=yqEg0zx0I_k",
+   "luot_xem": 189750,
+   "tieu_de": "Cách Tạo Video KOL AI SIÊU THẬT (Hướng Dẫn Đầy Đủ + Prompt)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8-QzpAgU9b0",
+   "luot_xem": 638454,
+   "tieu_de": "Elon Musk: Thông qua AI, chúng ta đang triệu hồi quỷ dữ….",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

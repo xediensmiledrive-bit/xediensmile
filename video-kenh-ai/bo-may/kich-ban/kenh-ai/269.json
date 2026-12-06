@@ -1,0 +1,114 @@
+{
+ "ten": "Website tự chấm điểm bằng AI trong 10 phút",
+ "so_de": 269,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dựng web tự chấm điểm bằng AI trong 10 phút, có thật không anh?",
+   "giong": "nu",
+   "loi_en": "An AI self-grading website in 10 minutes?",
+   "tieu_de": "Web chấm điểm",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Video dựng website tự chấm điểm bằng AI trong 10 phút có gần 47 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 10-minute AI grading website video has nearly 47K views.",
+   "tieu_de": "47k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "47k"
+  },
+  {
+   "loi": "Bản đầu thì có. AI viết giao diện, câu hỏi, và phần chấm.",
+   "giong": "nam",
+   "loi_en": "A first version, yes. AI writes UI, questions, grading.",
+   "tieu_de": "Bản đầu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp dùng vào việc gì?",
+   "giong": "nu",
+   "loi_en": "Business uses?",
+   "tieu_de": "Dùng gì",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Kiểm tra nhân viên mới về sản phẩm, quy trình, bảng giá.",
+   "giong": "nam",
+   "loi_en": "Testing new staff on products, processes, prices.",
+   "tieu_de": "Kiểm tra nhân viên",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Giống 20 câu bẫy mình dùng thử chatbot, nhưng cho người.",
+   "giong": "nam",
+   "loi_en": "Like my 20 chatbot trap questions, but for people.",
+   "tieu_de": "Như câu bẫy",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần lưu ý gì?",
+   "giong": "nu",
+   "loi_en": "Watch out for?",
+   "tieu_de": "Lưu ý",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đáp án phải do người duyệt. AI chấm theo đáp án sai thì cả bài sai.",
+   "giong": "nam",
+   "loi_en": "Answers need human approval. Wrong keys ruin everything.",
+   "tieu_de": "Người duyệt đáp án",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần web đào tạo nội bộ bằng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI training site? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Website tự chấm điểm bằng",
+ "dong_duoi": "AI trong 10 phút",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ugd8c4gN72o",
+   "luot_xem": 46838,
+   "tieu_de": "Guide to Creating an AI-powered Self-Gradeing Website in 10 Minutes",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

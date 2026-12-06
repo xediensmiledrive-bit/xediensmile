@@ -1,0 +1,112 @@
+{
+ "ten": "Xây portfolio bằng dự án AI thật",
+ "so_de": 210,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Muốn nhận việc AI thì portfolio để gì vào anh?",
+   "giong": "nu",
+   "loi_en": "What goes in an AI portfolio?",
+   "tieu_de": "Portfolio",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video học Claude Code từ số không tới dựng dự án có gần 600 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A zero-to-projects Claude Code course has nearly 600K views.",
+   "tieu_de": "588k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "588k"
+  },
+  {
+   "loi": "Ai cũng học được. Khác biệt nằm ở dự án thật có số liệu.",
+   "giong": "nam",
+   "loi_en": "Anyone can learn. Real projects with data stand out.",
+   "tieu_de": "Có số liệu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Dự án thật là gì?",
+   "giong": "nu",
+   "loi_en": "Real projects like?",
+   "tieu_de": "Dự án thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Một dây chuyền chạy được, có trước và sau. Ví dụ bộ dựng clip này.",
+   "giong": "nam",
+   "loi_en": "A working pipeline with before and after, like this builder.",
+   "tieu_de": "Có trước sau",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ghi rõ: bao nhiêu clip, bao nhiêu giờ, lỗi gì đã chặn được.",
+   "giong": "nam",
+   "loi_en": "State clips, hours, errors caught.",
+   "tieu_de": "Ghi rõ",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Không có khách thì sao?",
+   "giong": "nu",
+   "loi_en": "No clients yet?",
+   "tieu_de": "Chưa có khách",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Tự động việc của chính bạn hoặc người quen. Việc thật nhỏ vẫn hơn demo đẹp.",
+   "giong": "nam",
+   "loi_en": "Automate your own or a friend's work. Small and real beats a demo.",
+   "tieu_de": "Hơn demo",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần dự án AI thật cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a real AI project done? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

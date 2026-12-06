@@ -1,0 +1,112 @@
+{
+ "ten": "AI chạy trên máy nhà, không cần internet",
+ "so_de": 167,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chạy AI trên máy nhà không cần mạng được không anh?",
+   "giong": "nu",
+   "loi_en": "Can AI run at home, offline?",
+   "tieu_de": "Không cần mạng",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video hỏi AI chạy trên máy có phải chỉ là chiêu quảng cáo có hơn 60 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video asking if local AI is hype has 60K+ views.",
+   "tieu_de": "60k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "60k"
+  },
+  {
+   "loi": "Với giọng đọc thì được thật. Giọng kênh này đọc ngay trên máy ở nhà.",
+   "giong": "nam",
+   "loi_en": "For voice, yes. This channel's voices are made at home.",
+   "tieu_de": "Giọng trên máy",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Máy phải mạnh lắm không?",
+   "giong": "nu",
+   "loi_en": "Need a powerful PC?",
+   "tieu_de": "Máy mạnh?",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Máy mình chạy giọng bằng CPU, không cần card đồ họa xịn.",
+   "giong": "nam",
+   "loi_en": "Mine voices on CPU, no fancy GPU needed.",
+   "tieu_de": "Chạy CPU",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Đổi lại chậm hơn chạy trên mây, và máy phải bật suốt.",
+   "giong": "nam",
+   "loi_en": "Trade-off: slower than cloud, PC stays on.",
+   "tieu_de": "Đánh đổi",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Lợi nhất ở điểm nào?",
+   "giong": "nu",
+   "loi_en": "Biggest win?",
+   "tieu_de": "Lợi nhất",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Không tốn phí mỗi lượt, và dữ liệu không ra khỏi nhà.",
+   "giong": "nam",
+   "loi_en": "No per-use fees, data stays home.",
+   "tieu_de": "Dữ liệu ở nhà",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn dựng AI chạy nội bộ cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want in-house AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+   "luot_xem": 60531,
+   "tieu_de": "Are \"Local AI\" and NPUs Just Hype? What Can They Actually Do Now?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

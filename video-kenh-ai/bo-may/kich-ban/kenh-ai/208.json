@@ -1,0 +1,123 @@
+{
+ "ten": "Sinh viên học AI gì để dễ xin việc",
+ "so_de": 208,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sinh viên nên học AI gì để dễ xin việc anh?",
+   "giong": "nu",
+   "loi_en": "What AI should students learn for jobs?",
+   "tieu_de": "Sinh viên",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video học AI trong ba phút có gần 1 triệu lượt xem. Ai cũng bắt đầu từ cơ bản.",
+   "giong": "nam",
+   "loi_en": "A learn-AI-in-3-minutes video has nearly 1M views.",
+   "tieu_de": "979k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "979k"
+  },
+  {
+   "loi": "Nhà tuyển dụng không cần bạn biết tên công cụ. Họ cần bạn làm xong việc nhanh hơn.",
+   "giong": "nam",
+   "loi_en": "Employers want faster results, not tool names.",
+   "tieu_de": "Làm xong việc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cụ thể học gì?",
+   "giong": "nu",
+   "loi_en": "Learn what exactly?",
+   "tieu_de": "Học gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Viết yêu cầu rõ, kiểm kết quả, và tự động hóa một việc nhỏ.",
+   "giong": "nam",
+   "loi_en": "Clear prompts, checking output, automating one small task.",
+   "tieu_de": "Ba kỹ năng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Yêu cầu rõ",
+    "Kiểm",
+    "Tự động"
+   ]
+  },
+  {
+   "loi": "Có thêm Excel hoặc Google Sheets với AI là cộng điểm lớn ở văn phòng.",
+   "giong": "nam",
+   "loi_en": "Excel or Sheets with AI is a big office plus.",
+   "tieu_de": "Sheets + AI",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Đưa vào CV thế nào?",
+   "giong": "nu",
+   "loi_en": "Put it on a CV how?",
+   "tieu_de": "Vào CV",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Kể một dự án thật: trước làm mất bao lâu, sau còn bao lâu.",
+   "giong": "nam",
+   "loi_en": "Describe a real project: time before and after.",
+   "tieu_de": "Trước và sau",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp cần đào tạo nhân sự trẻ dùng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need young staff trained in AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
+   "luot_xem": 979201,
+   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=kn_6-0cwLiI",
+   "luot_xem": 267021,
+   "tieu_de": "Làm Chủ Claude AI Từ A-Z Toàn Tập Cho Người Mới 2026 (Thực Hành Cùng Mình)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

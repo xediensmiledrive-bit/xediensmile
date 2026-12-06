@@ -1,0 +1,122 @@
+{
+ "ten": "Bảo mật khi cho AI điều khiển máy tính",
+ "so_de": 248,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cho AI điều khiển máy tính có nguy hiểm không anh?",
+   "giong": "nu",
+   "loi_en": "Is letting AI control your computer dangerous?",
+   "tieu_de": "Điều khiển máy",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video tiện ích Claude cho Chrome có hơn 70 nghìn lượt xem. AI bấm thay người là xu hướng thật.",
+   "giong": "nam",
+   "loi_en": "A Claude for Chrome video has 70K+ views. AI clicking for you is real.",
+   "tieu_de": "74k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "74k"
+  },
+  {
+   "loi": "Có rủi ro. Nó bấm được nút gì thì cũng bấm nhầm được nút đó.",
+   "giong": "nam",
+   "loi_en": "Yes. Whatever it can click, it can misclick.",
+   "tieu_de": "Bấm nhầm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Anh giới hạn thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you limit it?",
+   "tieu_de": "Giới hạn",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Chỉ mở thư mục cần dùng, chỉ cho vào trang cần thiết.",
+   "giong": "nam",
+   "loi_en": "Only needed folders and sites.",
+   "tieu_de": "Chỉ chỗ cần",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Không cho bấm thanh toán, không cho nhập mật khẩu thay mình.",
+   "giong": "nam",
+   "loi_en": "No payments, no password entry.",
+   "tieu_de": "Hai điều cấm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Thanh toán",
+    "Mật khẩu"
+   ]
+  },
+  {
+   "loi": "Còn khi chạy từ xa?",
+   "giong": "nu",
+   "loi_en": "Remote runs?",
+   "tieu_de": "Chạy từ xa",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Mỗi lần mở quyền máy từ xa đều phải người bấm đồng ý. Có lúc việc kẹt chờ Allow, mình chấp nhận.",
+   "giong": "nam",
+   "loi_en": "Every remote access needs a human OK. Sometimes work waits on Allow; that's fine.",
+   "tieu_de": "Người đồng ý",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần cho AI dùng máy tính an toàn, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe AI computer use? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=NHr9hsGLwpE",
+   "luot_xem": 74051,
+   "tieu_de": "Claude Extension for Chrome: A Feature That Saves You 5 Hours a Week | Befriending AI EP 69",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ylJOHPioZ7s",
+   "luot_xem": 35985,
+   "tieu_de": "Hacker sẽ Phá Nát API của bạn nếu không có 4 Lớp Bảo Mật này!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

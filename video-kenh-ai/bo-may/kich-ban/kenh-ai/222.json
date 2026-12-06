@@ -1,0 +1,117 @@
+{
+ "ten": "Tự động đăng nhầm kênh, xử lý thế nào",
+ "so_de": 222,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tự động đăng mà nhầm kênh thì sao anh?",
+   "giong": "nu",
+   "loi_en": "Auto-post to the wrong channel. Now what?",
+   "tieu_de": "Đăng nhầm",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video agent tạo nội dung và đăng bài trong lúc ngủ có hơn 230 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An agent-posts-while-you-sleep video has 230K+ views.",
+   "tieu_de": "234k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "234k"
+  },
+  {
+   "loi": "Đăng tự động nghe sướng, nhưng đăng nhầm là việc không rút lại được hoàn toàn.",
+   "giong": "nam",
+   "loi_en": "Auto-posting sounds great, but mistakes can't be fully undone.",
+   "tieu_de": "Không rút lại",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vậy anh làm sao?",
+   "giong": "nu",
+   "loi_en": "So what do you do?",
+   "tieu_de": "Anh làm sao",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Kênh này chỉ dựng, chưa tự đăng. Người quyết định đăng.",
+   "giong": "nam",
+   "loi_en": "This channel only builds. A person decides posting.",
+   "tieu_de": "Chỉ dựng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Mỗi clip ghi rõ tên kênh trong file, cổng kiểm so tên kênh với logo.",
+   "giong": "nam",
+   "loi_en": "Each clip names its channel; checks match it to the logo.",
+   "tieu_de": "Ghi tên kênh",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Lỡ đăng nhầm rồi?",
+   "giong": "nu",
+   "loi_en": "Already posted wrong?",
+   "tieu_de": "Lỡ đăng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Gỡ ngay, ghi lại vì sao nhầm, và thêm một bước kiểm cho lần sau.",
+   "giong": "nam",
+   "loi_en": "Remove it, log why, add a check.",
+   "tieu_de": "Gỡ và ghi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Gỡ",
+    "Ghi lý do",
+    "Thêm kiểm"
+   ]
+  },
+  {
+   "loi": "Cần đăng đa kênh an toàn, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe multi-channel posting? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
+   "luot_xem": 234438,
+   "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content & đăng bài trong lúc ngủ. Hướng dẫn n8n người mới",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

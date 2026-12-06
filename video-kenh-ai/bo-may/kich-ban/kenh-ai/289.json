@@ -1,0 +1,115 @@
+{
+ "ten": "99% người dùng AI chưa biết 5 điều cơ bản",
+ "so_de": 289,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có điều cơ bản nào về AI mà nhiều người chưa biết không anh?",
+   "giong": "nu",
+   "loi_en": "Basics most AI users miss?",
+   "tieu_de": "5 điều cơ bản",
+   "hinh": [
+    "bong-den"
+   ],
+   "so": "5",
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video 99% người dùng AI không biết năm điều cơ bản có hơn 550 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 99%-don't-know-these-5-basics video has 550K+ views.",
+   "tieu_de": "552k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "552k"
+  },
+  {
+   "loi": "Theo kinh nghiệm của mình: một, AI không nhớ giữa các phiên nếu không ghi ra file.",
+   "giong": "nam",
+   "loi_en": "From experience: one, AI forgets between sessions unless written down.",
+   "tieu_de": "Không nhớ",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Còn gì nữa?",
+   "giong": "nu",
+   "loi_en": "What else?",
+   "tieu_de": "Còn gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Hai, nghe chắc chưa chắc đúng. Ba, mẫu tốt hơn mô tả dài.",
+   "giong": "nam",
+   "loi_en": "Two, confident isn't correct. Three, samples beat long descriptions.",
+   "tieu_de": "Điều 2 và 3",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bốn, thông tin hay đổi thì bắt nó tìm lại. Năm, việc một chiều phải có người duyệt.",
+   "giong": "nam",
+   "loi_en": "Four, make it re-search changing info. Five, irreversible tasks need review.",
+   "tieu_de": "Điều 4 và 5",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Điều nào hay bị quên nhất?",
+   "giong": "nu",
+   "loi_en": "Most forgotten?",
+   "tieu_de": "Hay quên",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Điều một. Nhiều người dặn đi dặn lại mỗi ngày, thay vì ghi một file luật.",
+   "giong": "nam",
+   "loi_en": "Number one. People repeat instructions instead of writing a rules file.",
+   "tieu_de": "Ghi file luật",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần đội ngũ dùng AI đúng cơ bản, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your team solid on AI basics? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "99% người dùng AI chưa",
+ "dong_duoi": "biết 5 điều cơ bản",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
+   "luot_xem": 551590,
+   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

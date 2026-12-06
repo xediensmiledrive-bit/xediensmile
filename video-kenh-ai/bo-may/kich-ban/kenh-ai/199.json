@@ -1,0 +1,119 @@
+{
+ "ten": "Hệ thống AI: giữ gì, bỏ gì",
+ "so_de": 199,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Hệ thống AI của anh có bỏ bớt thứ gì không?",
+   "giong": "nu",
+   "loi_en": "Did you cut anything from your AI system?",
+   "tieu_de": "Giữ hay bỏ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem, và nhiều bài học là bỏ bớt.",
+   "giong": "nam",
+   "loi_en": "The 1.4M-view 1,000-hour video: many lessons are about cutting.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Có. Bỏ hẳn Gemini CLI vì Google cắt gói cá nhân.",
+   "giong": "nam",
+   "loi_en": "Yes. Dropped Gemini CLI after Google cut personal plans.",
+   "tieu_de": "Bỏ Gemini CLI",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Còn gì nữa?",
+   "giong": "nu",
+   "loi_en": "What else?",
+   "tieu_de": "Còn gì",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Bỏ luật gắn một logo cho mọi clip, và gỡ cổng chống lặp khi nó chặn nhầm.",
+   "giong": "nam",
+   "loi_en": "Dropped one-logo-for-all, removed an over-blocking duplicate gate.",
+   "tieu_de": "Bỏ luật thừa",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Vậy giữ gì?",
+   "giong": "nu",
+   "loi_en": "What stays?",
+   "tieu_de": "Giữ gì",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Giữ luật ba bước sau mỗi lần sửa, giữ bàn giao, giữ người duyệt clip mẫu.",
+   "giong": "nam",
+   "loi_en": "The three-step fix rule, handoffs, sample approval.",
+   "tieu_de": "Giữ ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Luật ba bước",
+    "Bàn giao",
+    "Duyệt mẫu"
+   ]
+  },
+  {
+   "loi": "Cái gì không giúp ra việc thật thì bỏ, dù trông xịn.",
+   "giong": "nam",
+   "loi_en": "If it doesn't produce real work, cut it, however fancy.",
+   "tieu_de": "Bỏ cái xịn vô ích",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần tinh gọn hệ thống AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your AI system streamlined? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Hệ thống AI",
+ "dong_duoi": "giữ gì, bỏ gì",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

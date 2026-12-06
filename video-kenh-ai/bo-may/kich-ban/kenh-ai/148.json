@@ -1,0 +1,123 @@
+{
+ "ten": "Viết báo cáo tháng từ số liệu thô",
+ "so_de": 148,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cuối tháng ngồi viết báo cáo mất cả ngày.",
+   "giong": "nu",
+   "loi_en": "Monthly reports take a whole day.",
+   "tieu_de": "Báo cáo tháng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Gemini giờ làm việc trực tiếp trong Google Sheets, video hướng dẫn hơn 100 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Gemini now works inside Google Sheets; tutorials have 100K+ views.",
+   "tieu_de": "Gemini trong Sheets",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "121k"
+  },
+  {
+   "loi": "Đưa bảng số, AI tính so tháng trước và viết nhận xét.",
+   "giong": "nam",
+   "loi_en": "Give the sheet; AI compares to last month and comments.",
+   "tieu_de": "So tháng trước",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Báo cáo nên có gì?",
+   "giong": "nu",
+   "loi_en": "What goes in a report?",
+   "tieu_de": "Nên có gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Số thật",
+    "So kỳ trước",
+    "Nguyên nhân"
+   ]
+  },
+  {
+   "loi": "Số thật, so kỳ trước, nguyên nhân, và việc nên làm.",
+   "giong": "nam",
+   "loi_en": "Real numbers, comparison, causes, next actions.",
+   "tieu_de": "Bốn phần",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Số nào bất thường thì AI đánh dấu để người kiểm.",
+   "giong": "nam",
+   "loi_en": "Odd numbers get flagged for checking.",
+   "tieu_de": "Đánh dấu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "AI tính có sai không?",
+   "giong": "nu",
+   "loi_en": "Can AI miscalculate?",
+   "tieu_de": "Tính sai?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có thể. Bảo nó dùng công thức, rồi đối chiếu vài con số.",
+   "giong": "nam",
+   "loi_en": "Possibly. Have it use formulas; spot-check figures.",
+   "tieu_de": "Đối chiếu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần báo cáo tự động cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need automated reports? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hPglmtJqv7k",
+   "luot_xem": 121416,
+   "tieu_de": "How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=QiRUQBwA4EA",
+   "luot_xem": 121110,
+   "tieu_de": "Work Smarter with Google Sheets AI (Spreadsheet Gemini AI Tutorial)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

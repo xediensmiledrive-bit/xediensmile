@@ -1,0 +1,120 @@
+{
+ "ten": "Thử ngay công cụ AI vừa ra mắt",
+ "so_de": 161,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Mỗi tuần lại có công cụ AI mới, thử hết sao nổi anh?",
+   "giong": "nu",
+   "loi_en": "New AI tools every week. How to keep up?",
+   "tieu_de": "Tuần nào cũng mới",
+   "hinh": [
+    "dong-ho",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video kể chín tính năng mới của Claude có hơn 360 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on nine new Claude features has 360K+ views.",
+   "tieu_de": "363k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "363k"
+  },
+  {
+   "loi": "Người ta tò mò thật, nhưng thử hết thì mất cả tuần.",
+   "giong": "nam",
+   "loi_en": "People are curious, but testing everything eats a week.",
+   "tieu_de": "Mất cả tuần",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Vậy anh lọc kiểu gì?",
+   "giong": "nu",
+   "loi_en": "So how do you filter?",
+   "tieu_de": "Cách lọc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Mình chỉ hỏi một câu: nó có làm nhanh hơn việc mình đang làm không.",
+   "giong": "nam",
+   "loi_en": "One question: does it speed up work I already do?",
+   "tieu_de": "Một câu hỏi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có thì thử 30 phút trên việc thật, không thì bỏ qua.",
+   "giong": "nam",
+   "loi_en": "If yes, test 30 minutes on real work. If not, skip.",
+   "tieu_de": "30 phút",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "30"
+  },
+  {
+   "loi": "Thử trên việc thật là sao?",
+   "giong": "nu",
+   "loi_en": "Real work meaning?",
+   "tieu_de": "Việc thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Lấy một file, một clip, một email hôm nay, đừng thử bằng ví dụ mẫu.",
+   "giong": "nam",
+   "loi_en": "Use today's file, clip or email, not demo examples.",
+   "tieu_de": "Không dùng mẫu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp muốn lọc công cụ AI cho đội, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want AI tools vetted for your team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=cl_kxZi5gBk",
+   "luot_xem": 363447,
+   "tieu_de": "Claude Just Dropped 9 INSANE New Features (Master all in 19 mins)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=F7QcpCl0Lg4",
+   "luot_xem": 249251,
+   "tieu_de": "This NEW Claude Update Literally Changed Everything",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

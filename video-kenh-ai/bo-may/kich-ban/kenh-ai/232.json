@@ -1,0 +1,122 @@
+{
+ "ten": "Lộ khóa API lên mạng",
+ "so_de": 232,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Lỡ để lộ khóa API lên mạng thì sao anh?",
+   "giong": "nu",
+   "loi_en": "Leaked an API key online. Now what?",
+   "tieu_de": "Lộ khóa API",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on hackers breaking unprotected APIs has nearly 36K views.",
+   "tieu_de": "36k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "36k"
+  },
+  {
+   "loi": "Khóa lộ là người khác dùng tiền của bạn. Phải thu hồi ngay.",
+   "giong": "nam",
+   "loi_en": "A leaked key spends your money. Revoke it now.",
+   "tieu_de": "Thu hồi ngay",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Hay lộ ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where do leaks happen?",
+   "tieu_de": "Lộ ở đâu",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Đẩy file chứa khóa lên git, hoặc dán khóa vào ảnh chụp màn hình.",
+   "giong": "nam",
+   "loi_en": "Committing key files to git, or screenshots.",
+   "tieu_de": "Hai chỗ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Git",
+    "Ảnh chụp"
+   ]
+  },
+  {
+   "loi": "Mình có luật: không đẩy file bí mật lên git, khóa để riêng trong biến môi trường.",
+   "giong": "nam",
+   "loi_en": "My rule: no secret files in git; keys live in environment variables.",
+   "tieu_de": "Để riêng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Còn cách phòng thêm?",
+   "giong": "nu",
+   "loi_en": "More prevention?",
+   "tieu_de": "Phòng thêm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Đặt trần chi tiêu cho mỗi khóa, lỡ lộ cũng không mất quá nhiều.",
+   "giong": "nam",
+   "loi_en": "Set spend caps per key to limit damage.",
+   "tieu_de": "Trần chi tiêu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần rà bảo mật hệ thống AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI security review? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=DVVYHlGYIHY",
+   "luot_xem": 33967,
+   "tieu_de": "Store & manage secrets like API keys in Python - Tech Tip Tuesdays",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ylJOHPioZ7s",
+   "luot_xem": 35985,
+   "tieu_de": "Hacker sẽ Phá Nát API của bạn nếu không có 4 Lớp Bảo Mật này!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

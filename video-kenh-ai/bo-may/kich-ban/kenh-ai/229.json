@@ -1,0 +1,115 @@
+{
+ "ten": "Tài khoản bị khóa vì đăng quá nhiều",
+ "so_de": 229,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đăng quá nhiều có bị khóa tài khoản không anh?",
+   "giong": "nu",
+   "loi_en": "Can posting too much get you banned?",
+   "tieu_de": "Bị khóa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Nhiều người hỏi vì sợ bị phạt.",
+   "giong": "nam",
+   "loi_en": "A monetization video has nearly 70K views; many fear penalties.",
+   "tieu_de": "69k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "69k"
+  },
+  {
+   "loi": "Nền tảng ghét nội dung lặp lại hàng loạt. Đăng dồn dập càng dễ bị để ý.",
+   "giong": "nam",
+   "loi_en": "Platforms dislike repetitive bulk content. Bursts get noticed.",
+   "tieu_de": "Lặp hàng loạt",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Kênh này dựng 300 clip, có sợ không?",
+   "giong": "nu",
+   "loi_en": "300 clips here. Worried?",
+   "tieu_de": "300 clip",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "300"
+  },
+  {
+   "loi": "Dựng một lượt, nhưng đăng rải theo lịch. Và xoay năm khuôn khác nhau.",
+   "giong": "nam",
+   "loi_en": "Built at once, posted on a schedule, five rotating templates.",
+   "tieu_de": "Đăng rải",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Mỗi clip một đề riêng, có căn cứ riêng, không chép một mẫu.",
+   "giong": "nam",
+   "loi_en": "Each clip has its own topic and evidence.",
+   "tieu_de": "Đề riêng",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Còn chuyện chia sẻ tài khoản?",
+   "giong": "nu",
+   "loi_en": "Shared accounts?",
+   "tieu_de": "Chia tài khoản",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Đọc kỹ điều khoản gói bạn dùng. Chạy nền suốt ngày có thể vượt mức cá nhân.",
+   "giong": "nam",
+   "loi_en": "Read your plan's terms. 24/7 background use may exceed personal use.",
+   "tieu_de": "Đọc điều khoản",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần lịch đăng an toàn cho nhiều kênh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a safe posting schedule? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Tài khoản bị khóa",
+ "dong_duoi": "vì đăng quá nhiều",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RIuYROuzgNc",
+   "luot_xem": 69493,
+   "tieu_de": "Làm Youtube Bằng AI, Video AI Có BẬT KIẾM TIỀN Được Không? Đây Là Câu Trả Lời Chính Xác",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

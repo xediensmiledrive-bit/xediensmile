@@ -1,0 +1,114 @@
+{
+ "ten": "Trả lời Zalo khách nhanh mà vẫn đúng giọng",
+ "so_de": 159,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Khách nhắn Zalo cả trăm tin, trả lời không xuể.",
+   "giong": "nu",
+   "loi_en": "Hundreds of Zalo messages. Can't keep up.",
+   "tieu_de": "Zalo khách",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video dạy làm chatbot Zalo cá nhân bằng n8n có hơn 170 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Zalo chatbot with n8n tutorial has 170K+ views.",
+   "tieu_de": "171k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "171k"
+  },
+  {
+   "loi": "AI soạn sẵn câu trả lời theo giọng cửa hàng, người bấm gửi.",
+   "giong": "nam",
+   "loi_en": "AI drafts in your shop's voice; a person sends.",
+   "tieu_de": "Soạn sẵn",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Giọng cửa hàng là sao?",
+   "giong": "nu",
+   "loi_en": "Shop voice?",
+   "tieu_de": "Giọng cửa hàng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cách xưng hô, độ dài câu, câu chào câu cảm ơn quen thuộc.",
+   "giong": "nam",
+   "loi_en": "Forms of address, sentence length, usual greetings.",
+   "tieu_de": "Xưng hô",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Đưa AI vài chục tin nhắn cũ trả lời tốt làm mẫu.",
+   "giong": "nam",
+   "loi_en": "Give AI dozens of good past replies as examples.",
+   "tieu_de": "Tin mẫu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Hỏi giá thì AI trả lời luôn?",
+   "giong": "nu",
+   "loi_en": "Price questions?",
+   "tieu_de": "Hỏi giá",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Chỉ đưa link bảng giá chính thức, không tự đọc giá.",
+   "giong": "nam",
+   "loi_en": "Only link the official price list.",
+   "tieu_de": "Link bảng giá",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần chăm khách Zalo bằng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI for Zalo customer care? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Trả lời Zalo khách nhanh",
+ "dong_duoi": "mà vẫn đúng giọng",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+   "luot_xem": 171790,
+   "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "ten": "Lỗi phụ đề lệch giọng",
+ "so_de": 227,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Phụ đề chạy lệch giọng đọc thì sửa sao anh?",
+   "giong": "nu",
+   "loi_en": "Subtitles out of sync. Fix?",
+   "tieu_de": "Lệch phụ đề",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video tạo phụ đề chạy theo từng chữ trên CapCut có gần 90 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A word-by-word CapCut subtitles video has nearly 90K views.",
+   "tieu_de": "88k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "88k"
+  },
+  {
+   "loi": "Phụ đề lệch làm người xem bỏ đi rất nhanh.",
+   "giong": "nam",
+   "loi_en": "Off-sync subtitles drive viewers away.",
+   "tieu_de": "Người xem bỏ",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bộ dựng của anh làm sao?",
+   "giong": "nu",
+   "loi_en": "How does your builder handle it?",
+   "tieu_de": "Bộ dựng",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mỗi cảnh một file giọng riêng. Cảnh dài đúng bằng giọng, phụ đề theo cảnh.",
+   "giong": "nam",
+   "loi_en": "One voice file per scene. Scene length equals voice length.",
+   "tieu_de": "Mỗi cảnh một file",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Số được đọc thành chữ trước khi tạo giọng, để giọng và phụ đề khớp nhau.",
+   "giong": "nam",
+   "loi_en": "Numbers become words before voicing so audio and subtitles match.",
+   "tieu_de": "Đọc số",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Còn phụ đề tiếng Anh?",
+   "giong": "nu",
+   "loi_en": "English subtitles?",
+   "tieu_de": "Tiếng Anh",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Dòng tiếng Anh nằm dưới dòng Việt, cùng cảnh, nên không lệch.",
+   "giong": "nam",
+   "loi_en": "English sits under Vietnamese, same scene, no drift.",
+   "tieu_de": "Cùng cảnh",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần dây chuyền video chuẩn phụ đề, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a subtitle-accurate video pipeline? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Z3yPpMmtM68",
+   "luot_xem": 87858,
+   "tieu_de": "Cách tạo phụ đề tự động từng chữ chạy theo lời nói trên capcut pc",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "ten": "AI quên luật giữa chừng",
+ "so_de": 230,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dặn AI rồi mà làm một lúc nó quên, sao vậy anh?",
+   "giong": "nu",
+   "loi_en": "AI forgets instructions mid-task. Why?",
+   "tieu_de": "Quên luật",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video giải thích Claude Skills có hơn 140 nghìn lượt xem. Skill sinh ra để chống quên.",
+   "giong": "nam",
+   "loi_en": "A Claude Skills explainer has 140K+ views. Skills fight forgetting.",
+   "tieu_de": "142k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "142k"
+  },
+  {
+   "loi": "Phiên làm việc dài thì phần đầu bị tóm gọn, luật dặn miệng dễ rơi mất.",
+   "giong": "nam",
+   "loi_en": "Long sessions get summarized; spoken rules slip.",
+   "tieu_de": "Bị tóm gọn",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Vậy giữ luật ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where to keep rules?",
+   "tieu_de": "Giữ ở đâu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Trong file. File luật chung, file skill, và ghi chú theo chủ đề.",
+   "giong": "nam",
+   "loi_en": "In files: shared rules, skills, topic notes.",
+   "tieu_de": "Ba chỗ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Luật chung",
+    "Skill",
+    "Ghi chú"
+   ]
+  },
+  {
+   "loi": "Mọi phiên phải đọc file luật chung trước khi làm.",
+   "giong": "nam",
+   "loi_en": "Every session reads the shared rules first.",
+   "tieu_de": "Đọc trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đọc rồi vẫn quên?",
+   "giong": "nu",
+   "loi_en": "Still forgets?",
+   "tieu_de": "Vẫn quên",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Thì cổng kiểm chặn. Luật quan trọng phải có bước kiểm tự động.",
+   "giong": "nam",
+   "loi_en": "Then checks block it. Key rules need automatic checks.",
+   "tieu_de": "Cổng chặn",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần AI giữ đúng luật công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI that keeps your rules? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+   "luot_xem": 142341,
+   "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token Thông Minh | Làm Bạn Với AI EP 75",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

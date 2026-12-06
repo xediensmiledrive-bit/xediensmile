@@ -1,0 +1,123 @@
+{
+ "ten": "Thử 3 công cụ làm cùng một việc",
+ "so_de": 176,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cho ba AI làm cùng một việc thì cái nào thắng anh?",
+   "giong": "nu",
+   "loi_en": "Three AIs, one task. Who wins?",
+   "tieu_de": "Ba AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video một bạn thử bốn chatbot cùng lúc có gần 90 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video testing four chatbots has nearly 90K views.",
+   "tieu_de": "88k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "88k"
+  },
+  {
+   "loi": "Cách thử đúng là cùng một đề, cùng một tài liệu, chấm cùng một thang điểm.",
+   "giong": "nam",
+   "loi_en": "Same prompt, same document, same scoring.",
+   "tieu_de": "Cùng thang điểm",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Anh chấm theo gì?",
+   "giong": "nu",
+   "loi_en": "How do you score?",
+   "tieu_de": "Chấm theo gì",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Đúng thông tin, đúng giọng văn, và mình phải sửa bao nhiêu chỗ.",
+   "giong": "nam",
+   "loi_en": "Accuracy, tone, and how many edits I need.",
+   "tieu_de": "Ba tiêu chí",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đúng tin",
+    "Đúng giọng",
+    "Số chỗ sửa"
+   ]
+  },
+  {
+   "loi": "Số chỗ phải sửa là con số thật nhất, vì nó là thời gian của mình.",
+   "giong": "nam",
+   "loi_en": "Edit count is the truest number: it's my time.",
+   "tieu_de": "Số chỗ sửa",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Kết quả có giữ mãi không?",
+   "giong": "nu",
+   "loi_en": "Do results last?",
+   "tieu_de": "Giữ mãi?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Mô hình đổi là phải thử lại. Mình lưu đề thử để chạy lại nhanh.",
+   "giong": "nam",
+   "loi_en": "No. Models change, so retest. I keep test prompts.",
+   "tieu_de": "Lưu đề thử",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần bộ đề thử AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI test set for your company? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=18mkropUvl0",
+   "luot_xem": 218124,
+   "tieu_de": "I Tested Gemini vs Claude vs ChatGPT So You Don't Have To",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

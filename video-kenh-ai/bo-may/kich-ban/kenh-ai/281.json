@@ -1,0 +1,125 @@
+{
+ "ten": "Thử thách 7 ngày: tự động hóa một việc của bạn",
+ "so_de": 281,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Bảy ngày tự động hóa được một việc không anh?",
+   "giong": "nu",
+   "loi_en": "Automate one task in seven days?",
+   "tieu_de": "Thử thách 7 ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "7",
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video tự động hóa mọi thứ với Claude không cần biết code có gần 300 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An automate-everything-with-Claude no-code video has nearly 300K views.",
+   "tieu_de": "299k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "299k"
+  },
+  {
+   "loi": "Video giải thích tự động hóa không cần code cũng hơn 130 nghìn.",
+   "giong": "nam",
+   "loi_en": "A no-code automation explainer has 130K+ too.",
+   "tieu_de": "137k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "137k"
+  },
+  {
+   "loi": "Ngày một làm gì?",
+   "giong": "nu",
+   "loi_en": "Day one?",
+   "tieu_de": "Ngày 1",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ngày một, hai: chọn một việc lặp lại, bấm giờ làm tay.",
+   "giong": "nam",
+   "loi_en": "Days one and two: pick a repetitive task, time it.",
+   "tieu_de": "Ngày 1-2",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ngày ba tới năm: nhờ AI dựng từng bước. Ngày sáu, bảy: chạy thật và đo giờ tiết kiệm.",
+   "giong": "nam",
+   "loi_en": "Days three to five: build with AI. Six and seven: run and measure.",
+   "tieu_de": "Ngày 3-7",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Chọn việc gì cho dễ?",
+   "giong": "nu",
+   "loi_en": "Easy task ideas?",
+   "tieu_de": "Việc dễ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Báo cáo tuần, tóm email, hay đổi tên hàng loạt file.",
+   "giong": "nam",
+   "loi_en": "Weekly reports, email summaries, batch file renaming.",
+   "tieu_de": "Ba gợi ý",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Báo cáo",
+    "Email",
+    "Đổi tên file"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp muốn chạy thử thách này cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want this challenge for your team? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
+   "luot_xem": 299062,
+   "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RE13JBnf-Kg",
+   "luot_xem": 137465,
+   "tieu_de": "Tự động hóa tác vụ thường làm mà KHÔNG CẦN CODE: Automation và No-Code là gì?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

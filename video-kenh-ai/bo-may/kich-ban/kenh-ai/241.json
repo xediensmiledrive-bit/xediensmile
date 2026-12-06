@@ -1,0 +1,112 @@
+{
+ "ten": "Dữ liệu bạn đưa cho AI đi đâu",
+ "so_de": 241,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dữ liệu em đưa cho AI rồi nó đi đâu anh?",
+   "giong": "nu",
+   "loi_en": "Where does data I give AI go?",
+   "tieu_de": "Dữ liệu đi đâu",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video hỏi AI chạy trên máy có phải chiêu quảng cáo có hơn 60 nghìn lượt xem. Người ta lo dữ liệu thật.",
+   "giong": "nam",
+   "loi_en": "A local AI hype video has 60K+ views. Data worries are real.",
+   "tieu_de": "60k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "60k"
+  },
+  {
+   "loi": "Dùng AI trên mây thì dữ liệu được gửi lên máy chủ của hãng.",
+   "giong": "nam",
+   "loi_en": "Cloud AI sends data to the vendor's servers.",
+   "tieu_de": "Lên máy chủ",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Vậy có nên lo không?",
+   "giong": "nu",
+   "loi_en": "Should I worry?",
+   "tieu_de": "Có nên lo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đọc chính sách của gói bạn dùng: có dùng dữ liệu để huấn luyện không, giữ bao lâu.",
+   "giong": "nam",
+   "loi_en": "Read your plan's policy: training use, retention.",
+   "tieu_de": "Đọc chính sách",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Dữ liệu nhạy cảm như giọng, hồ sơ khách thì mình xử lý trên máy nhà.",
+   "giong": "nam",
+   "loi_en": "Sensitive data like voices and client files stays on the home PC.",
+   "tieu_de": "Ở máy nhà",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Còn thông tin cá nhân khách?",
+   "giong": "nu",
+   "loi_en": "Customer personal info?",
+   "tieu_de": "Thông tin khách",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Che bớt tên, số điện thoại trước khi đưa AI. Nó vẫn làm được việc.",
+   "giong": "nam",
+   "loi_en": "Mask names and phones first. AI still works.",
+   "tieu_de": "Che bớt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần chính sách dữ liệu khi dùng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI data policy? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+   "luot_xem": 60531,
+   "tieu_de": "Are \"Local AI\" and NPUs Just Hype? What Can They Actually Do Now?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

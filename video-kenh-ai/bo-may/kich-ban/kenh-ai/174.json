@@ -1,0 +1,119 @@
+{
+ "ten": "Chi phí API AI giảm, cơ hội cho ai",
+ "so_de": 174,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nghe nói giá API AI đang giảm, ai được lợi hả anh?",
+   "giong": "nu",
+   "loi_en": "API prices are falling. Who benefits?",
+   "tieu_de": "Giá giảm",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video chỉ cách khỏi trả 20 đô một tháng cho Claude Code có hơn 66 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on skipping the $20/month Claude Code fee has 66K+ views.",
+   "tieu_de": "66k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "66k"
+  },
+  {
+   "loi": "Người ta rất nhạy với chi phí. Giá giảm thì việc nhỏ cũng đáng tự động.",
+   "giong": "nam",
+   "loi_en": "People watch costs. Cheaper prices make small tasks worth automating.",
+   "tieu_de": "Việc nhỏ đáng làm",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ví dụ việc nhỏ nào?",
+   "giong": "nu",
+   "loi_en": "Example small tasks?",
+   "tieu_de": "Việc nhỏ",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Soát trả lời của bot trước khi gửi khách, phân loại tin nhắn, tóm tắt báo cáo.",
+   "giong": "nam",
+   "loi_en": "Checking bot replies, sorting messages, summarizing reports.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Soát bot",
+    "Phân loại",
+    "Tóm tắt"
+   ]
+  },
+  {
+   "loi": "Nhưng phải đặt trần chi tiêu, vì vòng lặp lỗi có thể đốt tiền cả đêm.",
+   "giong": "nam",
+   "loi_en": "But set spend caps; a looping bug can burn money overnight.",
+   "tieu_de": "Đặt trần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ai lợi nhất?",
+   "giong": "nu",
+   "loi_en": "Who wins most?",
+   "tieu_de": "Ai lợi nhất",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp nhỏ có việc lặp lại mỗi ngày mà trước đây không đáng thuê người.",
+   "giong": "nam",
+   "loi_en": "Small firms with daily repetitive tasks.",
+   "tieu_de": "Doanh nghiệp nhỏ",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Cần tính bài toán chi phí AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI cost math done? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Chi phí API AI giảm,",
+ "dong_duoi": "cơ hội cho ai",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-Nfb82_he_g",
+   "luot_xem": 66093,
+   "tieu_de": "Ngừng trả $20/tháng cho Claude Code — Đây Là Cách Dùng Miễn Phí Vĩnh Viễn",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

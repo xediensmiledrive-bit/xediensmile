@@ -1,0 +1,116 @@
+{
+ "ten": "Cảnh giác lừa đảo CapCut Pro bản lậu",
+ "so_de": 271,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có người rủ cài CapCut Pro miễn phí, có sao không anh?",
+   "giong": "nu",
+   "loi_en": "Someone offers free CapCut Pro. Risky?",
+   "tieu_de": "CapCut Pro lậu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Phóng sự bị chiếm đoạt iPhone vì cài CapCut Pro có gần 200 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A report on iPhones hijacked via CapCut Pro has nearly 200K views.",
+   "tieu_de": "199k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "199k"
+  },
+  {
+   "loi": "Kẻ gian dụ đăng nhập tài khoản lạ để mở khóa Pro, rồi khóa luôn máy bạn.",
+   "giong": "nam",
+   "loi_en": "Scammers lure you into a foreign account, then lock your phone.",
+   "tieu_de": "Khóa máy",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Dấu hiệu nhận biết?",
+   "giong": "nu",
+   "loi_en": "Warning signs?",
+   "tieu_de": "Dấu hiệu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bảo bạn đăng nhập tài khoản của họ, hoặc cài từ link ngoài cửa hàng ứng dụng.",
+   "giong": "nam",
+   "loi_en": "Asking you to log into their account or install outside the store.",
+   "tieu_de": "Hai dấu hiệu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tài khoản lạ",
+    "Link ngoài"
+   ]
+  },
+  {
+   "loi": "Công cụ AI cũng vậy: bản bẻ khóa, khóa API cho không, thường là bẫy.",
+   "giong": "nam",
+   "loi_en": "Same with AI: cracked versions and free API keys are often traps.",
+   "tieu_de": "Bẻ khóa là bẫy",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lỡ bị rồi thì sao?",
+   "giong": "nu",
+   "loi_en": "Already caught?",
+   "tieu_de": "Lỡ bị",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Liên hệ hãng ngay, đổi mật khẩu, báo ngân hàng nếu có liên kết thẻ.",
+   "giong": "nam",
+   "loi_en": "Contact the vendor, change passwords, alert your bank.",
+   "tieu_de": "Xử lý ngay",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo nhân viên an toàn số, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need digital safety training? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=uOfPE8_DlU4",
+   "luot_xem": 198590,
+   "tieu_de": "LỪA ĐẢO - CHIẾM ĐOẠT iPhone vì cài CapCut Pro: Xử lý kịp vẫn có khả năng cứu!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

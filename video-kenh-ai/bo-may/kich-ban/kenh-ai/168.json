@@ -1,0 +1,118 @@
+{
+ "ten": "Công cụ AI cho người Việt, làm bởi người Việt",
+ "so_de": 168,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có công cụ AI nào của người Việt dùng được không anh?",
+   "giong": "nu",
+   "loi_en": "Any usable AI tools made by Vietnamese?",
+   "tieu_de": "Hàng Việt",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video giới thiệu dịch vụ đưa web làm bằng AI lên mạng của một hãng Việt có hơn 500 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Vietnamese host's vibe-code hosting video has 500K+ views.",
+   "tieu_de": "530k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "530k"
+  },
+  {
+   "loi": "Người làm web bằng AI cần chỗ đặt web dễ, và hãng Việt đã bắt kịp.",
+   "giong": "nam",
+   "loi_en": "AI web builders need easy hosting. Local firms caught up.",
+   "tieu_de": "Bắt kịp",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Còn giọng đọc tiếng Việt?",
+   "giong": "nu",
+   "loi_en": "Vietnamese voices?",
+   "tieu_de": "Giọng Việt",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Kênh này dùng VieNeu, một bộ giọng tiếng Việt chạy trên máy nhà.",
+   "giong": "nam",
+   "loi_en": "This channel uses VieNeu, a Vietnamese voice engine at home.",
+   "tieu_de": "VieNeu",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Giọng nam là giọng nhân bản của anh Tuấn, giọng nữ là Mỹ Duyên.",
+   "giong": "nam",
+   "loi_en": "The male voice clones Tuấn, the female is Mỹ Duyên.",
+   "tieu_de": "Hai giọng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Đồ Việt có kém đồ ngoại không?",
+   "giong": "nu",
+   "loi_en": "Worse than foreign tools?",
+   "tieu_de": "Kém hơn?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Tiếng Việt thì nhiều khi tốt hơn, vì hiểu dấu và cách đọc số.",
+   "giong": "nam",
+   "loi_en": "For Vietnamese, often better: tones and numbers.",
+   "tieu_de": "Hiểu tiếng Việt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần chọn công cụ AI hợp người Việt, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI tools that fit Vietnam? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=V7-pjhT-IMY",
+   "luot_xem": 530771,
+   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=04yq-bAf6xw",
+   "luot_xem": 151844,
+   "tieu_de": "Easily get your Vibe code project online | Mat Bao Vibe Hosting",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

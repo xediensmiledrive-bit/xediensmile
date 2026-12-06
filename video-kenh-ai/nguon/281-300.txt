@@ -1,0 +1,200 @@
+## 281 | Thử thách 7 ngày: tự động hóa một việc của bạn
+B: Bảy ngày tự động hóa được một việc không anh? | Automate one task in seven days? | Thử thách 7 ngày | dong-ho | | 7
+A: Video tự động hóa mọi thứ với Claude không cần biết code có gần 300 nghìn lượt xem. | An automate-everything-with-Claude no-code video has nearly 300K views. | 299k view | bieu-do | | 299k
+A: Video giải thích tự động hóa không cần code cũng hơn 130 nghìn. | A no-code automation explainer has 130K+ too. | 137k view | bieu-do | | 137k
+B: Ngày một làm gì? | Day one? | Ngày 1 | cau-thang
+A: Ngày một, hai: chọn một việc lặp lại, bấm giờ làm tay. | Days one and two: pick a repetitive task, time it. | Ngày 1-2 | dong-ho
+A: Ngày ba tới năm: nhờ AI dựng từng bước. Ngày sáu, bảy: chạy thật và đo giờ tiết kiệm. | Days three to five: build with AI. Six and seven: run and measure. | Ngày 3-7 | tay
+B: Chọn việc gì cho dễ? | Easy task ideas? | Việc dễ | bong-den
+A: Báo cáo tuần, tóm email, hay đổi tên hàng loạt file. | Weekly reports, email summaries, batch file renaming. | Ba gợi ý | cau-thang | Báo cáo;Email;Đổi tên file
+B: Doanh nghiệp muốn chạy thử thách này cho đội, nhắn CoreSol. | Want this challenge for your team? Message CoreSol. | CoreSol | toa-nha
+## 282 | Việc lặp lại người xem hay gửi: chuyển dữ liệu giữa các sheet
+B: Việc lặp lại nào người ta hay muốn tự động nhất anh? | Which repetitive task do people most want automated? | Việc lặp nhất | bieu-do
+A: Video tự động cập nhật dữ liệu từ sheet này sang sheet khác có gần 600 nghìn lượt xem. | An auto-update-between-sheets video has nearly 600K views. | 599k view | bieu-do | | 599k
+A: Video gom dữ liệu nhiều file vào một bằng Power Query hơn 420 nghìn. Chép dán là nỗi khổ chung. | A Power Query merge video has 420K+. Copy-paste pain is universal. | 425k view | bieu-do | | 425k
+B: AI giúp thế nào? | How does AI help? | AI giúp | chip-ai
+A: Bạn mô tả bảng nguồn và bảng đích, AI viết công thức hoặc đoạn code nối hai bên. | Describe source and target; AI writes formulas or code to link them. | Viết công thức | trang
+A: Chạy một lần trên bản sao, so số dòng, rồi mới dùng thật. | Test on a copy, compare row counts, then go live. | So số dòng | khien
+B: Nhiều file mỗi ngày thì sao? | Many files daily? | Nhiều file | dong-ho
+A: Đặt lịch chạy mỗi sáng, có lỗi thì báo về, không âm thầm bỏ qua. | Schedule mornings; report errors, never fail silently. | Báo lỗi | dien-thoai
+B: Cần tự động hóa dữ liệu công ty, tìm CoreSol. | Need data workflows automated? Find CoreSol. | CoreSol | toa-nha
+## 283 | Python 10 phút: đủ để nhờ AI viết code chưa
+B: Học Python 10 phút có đủ để nhờ AI viết code không anh? | Is 10 minutes of Python enough to work with AI code? | Python 10 phút | chip-ai | | 10
+A: Video tự học Python trong 10 phút có hơn 720 nghìn lượt xem. | A learn-Python-in-10-minutes video has 720K+ views. | 720k view | bieu-do | | 720k
+A: Đủ để đọc hiểu đại khái. Và đọc hiểu là kỹ năng quan trọng nhất khi AI viết code. | Enough to roughly read. Reading matters most when AI writes code. | Đọc hiểu | trang
+B: Sao đọc quan trọng hơn viết? | Why reading over writing? | Đọc hơn viết | bong-den
+A: Vì bạn phải biết AI định làm gì trước khi cho chạy, nhất là lệnh xóa. | You must know what AI will do before running, especially deletes. | Biết trước | khien
+A: Bộ máy của kênh này cũng do AI viết, người đọc và duyệt từng thay đổi lớn. | This channel's engine was AI-written; people review big changes. | Người duyệt | nguoi
+B: Học tiếp gì sau 10 phút? | What next? | Học tiếp | cau-thang
+A: Biến, vòng lặp, đọc ghi file. Ba thứ đó gặp trong hầu hết code AI viết. | Variables, loops, file I/O. They appear in most AI code. | Ba thứ | cau-thang | Biến;Vòng lặp;File
+B: Cần đội ngũ làm việc cùng AI viết code, nhắn CoreSol. | Need a team that codes with AI? Message CoreSol. | CoreSol | toa-nha
+## 284 | Chấm điểm prompt của người xem
+B: Prompt thế nào thì được điểm cao anh? | What makes a high-scoring prompt? | Chấm prompt | muc-tieu
+A: Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem. | A beginner prompt-thinking video has 280K+ views. | 283k view | bieu-do | | 283k
+A: Mình chấm theo bốn câu: ai đọc, để làm gì, theo mẫu nào, kiểm bằng gì. | I score four things: reader, purpose, sample, check. | Bốn tiêu chí | cau-thang | Ai đọc;Làm gì;Mẫu;Kiểm
+B: Ví dụ prompt điểm thấp? | A low-scoring example? | Điểm thấp | khien
+A: Viết bài về xe điện. Không biết cho ai, dài bao nhiêu, để làm gì. | "Write about EVs." No reader, length, or purpose. | Thiếu hết | trang
+A: Điểm cao: bài 500 chữ cho chủ tiệm muốn bán xe điện, kèm bài mẫu đã duyệt. | High: 500 words for shop owners selling EVs, with an approved sample. | Đủ bốn | ten-lua
+B: Có cần chữ đẹp? | Need fancy wording? | Chữ đẹp | sao
+A: Không. Rõ ràng thắng văn hay. Video dạy viết prompt dễ cũng gần 100 nghìn lượt xem. | No. Clarity beats eloquence. An easy prompting video has nearly 100K views. | 98k view | bieu-do | | 98k
+B: Cần đào tạo viết yêu cầu AI, tìm CoreSol. | Need prompt training? Find CoreSol. | CoreSol | toa-nha
+## 285 | Dựng một web từ đầu bằng AI, bấm giờ
+B: Dựng một web từ đầu bằng AI mất bao lâu anh? | How long to build a site from scratch with AI? | Bấm giờ | dong-ho
+A: Video dựng app bằng Claude Code trong 23 phút có hơn 63 nghìn lượt xem. | A 23-minute Claude Code app video has 63K+ views. | 63k view | bieu-do | | 63k
+A: Video thiết kế website tự động 100% bằng AI cũng gần 70 nghìn. | A fully automated AI website video has nearly 70K too. | 67k view | bieu-do | | 67k
+B: Vậy 23 phút là xong? | So 23 minutes and done? | Xong chưa | khien
+A: Bản chạy được thì nhanh. Đưa lên mạng, có HTTPS, đẹp trên điện thoại thì thêm thời gian. | A working version is fast. Hosting, HTTPS, mobile polish take longer. | Thêm thời gian | cau-thang | Lên mạng;HTTPS;Điện thoại
+A: Mình từng gặp web chạy rồi mà quên HTTPS, như coresol.vn phải sửa lại. | I've shipped without HTTPS before; coresol.vn needed fixing. | Quên HTTPS | khien
+B: Phần nào nên để người làm? | What stays human? | Phần người làm | nguoi
+A: Nội dung, giá, và lời kêu gọi. Đó là phần bán hàng. | Content, prices, calls to action. That's the selling. | Phần bán hàng | tien
+B: Cần web dựng nhanh bằng AI, nhắn CoreSol. | Need a fast AI-built website? Message CoreSol. | CoreSol | toa-nha
+## 286 | Thử thách 30 clip trong 30 ngày bằng AI
+B: 30 ngày 30 clip bằng AI có khó không anh? | 30 AI clips in 30 days. Hard? | 30 clip 30 ngày | dong-ho | | 30
+A: Video làm 100 video mỗi ngày với công cụ AI có gần 400 nghìn lượt xem. | A 100-videos-a-day AI tool video has nearly 400K views. | 396k view | bieu-do | | 396k
+A: Ra số lượng thì dễ. Khó là clip nào cũng có ý riêng, không lặp. | Volume is easy. Unique value per clip is hard. | Có ý riêng | sao
+B: Vậy bắt đầu sao? | How to start? | Bắt đầu | cau-thang
+A: Ngày đầu lập 30 đề, mỗi đề có một video thắng làm căn cứ. | Day one: thirty topics, each backed by a winning video. | 30 đề có căn cứ | muc-tieu
+A: Chọn hai, ba khuôn hình và xoay vòng. Kênh này xoay năm khuôn. | Pick two or three templates and rotate. This channel rotates five. | Xoay khuôn | cau-thang
+B: Mỗi ngày mất bao lâu? | Daily time? | Mỗi ngày | dong-ho
+A: Dựng một lần cả loạt thì mỗi ngày chỉ cần duyệt và đăng. | Batch-build once, then just review and post daily. | Dựng một lần | tay
+B: Cần lịch nội dung AI cho thương hiệu, tìm CoreSol. | Need an AI content calendar? Find CoreSol. | CoreSol | toa-nha
+## 287 | Thử thách ảnh AI: Nano Banana và Dreamina
+B: Làm ảnh AI giờ dùng gì cho đẹp anh? | Best AI image tools now? | Ảnh AI | sao
+A: Video Nano Banana Pro và Seedream miễn phí có hơn 1,6 triệu lượt xem. | A free Nano Banana Pro and Seedream video has over 1.6M views. | 1,6 triệu view | bieu-do | | 1.6M
+A: Video làm poster chuyên nghiệp bằng Dreamina cũng hơn 1,4 triệu. Ảnh AI đang rất hot. | A Dreamina poster video has over 1.4M too. AI images are hot. | 1,4 triệu view | bieu-do | | 1.4M
+B: Thử thách là gì? | The challenge? | Thử thách | muc-tieu
+A: Cùng một đề, làm poster cho một sản phẩm thật, so hai công cụ. | Same brief, a real product poster, two tools compared. | Cùng đề | cau-thang
+A: Chấm theo ba thứ: chữ có đúng không, sản phẩm có giống thật không, có dùng được ngay không. | Score: correct text, faithful product, ready to use. | Ba tiêu chí | cau-thang | Chữ đúng;Giống thật;Dùng ngay
+B: Chữ tiếng Việt có hay sai không? | Vietnamese text errors? | Chữ Việt | khien
+A: Hay sai dấu. Nên chữ quan trọng thường thêm sau bằng công cụ thiết kế. | Diacritics often break. Add key text afterward in a design tool. | Thêm chữ sau | tay
+B: Cần ảnh AI cho thương hiệu, nhắn CoreSol. | Need AI brand images? Message CoreSol. | CoreSol | toa-nha
+## 288 | Claude Code cho người mới: hơn 2 triệu view học gì
+B: Người mới học Claude Code nên bắt đầu đâu anh? | Where should beginners start with Claude Code? | Claude Code | chip-ai
+A: Video hướng dẫn Claude Code đầy đủ cho người mới có hơn 2,1 triệu lượt xem. | A full beginner Claude Code tutorial has over 2.1M views. | 2,1 triệu view | bieu-do | | 2.1M
+A: Ba thứ người mới cần biết đầu tiên: thư mục làm việc, file hướng dẫn, và cho phép lệnh. | Beginners need: a working folder, an instructions file, command permissions. | Ba thứ | cau-thang | Thư mục;File hướng dẫn;Quyền
+B: File hướng dẫn là gì? | Instructions file? | File hướng dẫn | trang
+A: Một file ghi luật của dự án. Phiên nào mở ra cũng đọc trước. | A project rules file every session reads first. | Đọc trước | ghim
+A: Bộ máy của kênh này có file như vậy, ghi cả số phiên bản khi nâng cấp. | This channel's engine has one, with version numbers. | Có phiên bản | sao
+B: Có nên cho nó toàn quyền? | Give it full permissions? | Toàn quyền | khien
+A: Lúc đầu thì không. Hỏi trước lệnh xóa, đẩy code, và gì gửi ra ngoài. | Not at first. Ask before deletes, pushes, external sends. | Hỏi trước | tay
+B: Cần đưa Claude Code vào đội kỹ thuật, tìm CoreSol. | Need Claude Code in your tech team? Find CoreSol. | CoreSol | toa-nha
+## 289 | 99% người dùng AI chưa biết 5 điều cơ bản
+B: Có điều cơ bản nào về AI mà nhiều người chưa biết không anh? | Basics most AI users miss? | 5 điều cơ bản | bong-den | | 5
+A: Video 99% người dùng AI không biết năm điều cơ bản có hơn 550 nghìn lượt xem. | A 99%-don't-know-these-5-basics video has 550K+ views. | 552k view | bieu-do | | 552k
+A: Theo kinh nghiệm của mình: một, AI không nhớ giữa các phiên nếu không ghi ra file. | From experience: one, AI forgets between sessions unless written down. | Không nhớ | trang
+B: Còn gì nữa? | What else? | Còn gì | cau-thang
+A: Hai, nghe chắc chưa chắc đúng. Ba, mẫu tốt hơn mô tả dài. | Two, confident isn't correct. Three, samples beat long descriptions. | Điều 2 và 3 | khien
+A: Bốn, thông tin hay đổi thì bắt nó tìm lại. Năm, việc một chiều phải có người duyệt. | Four, make it re-search changing info. Five, irreversible tasks need review. | Điều 4 và 5 | nguoi
+B: Điều nào hay bị quên nhất? | Most forgotten? | Hay quên | dong-ho
+A: Điều một. Nhiều người dặn đi dặn lại mỗi ngày, thay vì ghi một file luật. | Number one. People repeat instructions instead of writing a rules file. | Ghi file luật | ghim
+B: Cần đội ngũ dùng AI đúng cơ bản, nhắn CoreSol. | Need your team solid on AI basics? Message CoreSol. | CoreSol | toa-nha
+## 290 | Chia sẻ cách viết prompt 5 tầng
+B: Prompt viết kịch bản chạm cảm xúc thì làm sao anh? | How to prompt for emotional scripts? | Prompt 5 tầng | trang
+A: Video năm tầng viết prompt giúp ChatGPT viết kịch bản chạm cảm xúc có hơn 630 nghìn lượt xem. | A five-layer prompting for emotional scripts video has 630K+ views. | 630k view | bieu-do | | 630k
+A: Cách của mình cho kịch bản kênh này cũng có tầng. | My scripts for this channel are layered too. | Có tầng | cau-thang
+B: Gồm những tầng nào? | Which layers? | Các tầng | cau-thang
+A: Đề có căn cứ, người xem là ai, hai giọng hỏi đáp, số liệu thật, câu chốt. | Proven topic, audience, two-voice Q&A, real data, call to action. | Năm tầng | cau-thang | Căn cứ;Người xem;Hỏi đáp;Số thật;Câu chốt
+A: Tầng quan trọng nhất là căn cứ. Đề không có video thắng thì thay đề. | The key layer is evidence. No winning video, new topic. | Căn cứ | muc-tieu
+B: Vậy prompt có dài không? | Long prompts? | Dài không | khien
+A: Luật để trong skill, prompt mỗi lần chỉ cần tên đề. Video khóa viết prompt cũng gần 90 nghìn lượt xem. | Rules live in the skill; each prompt is just a topic. A prompting course has nearly 90K views. | 88k view | bieu-do | | 88k
+B: Cần quy trình viết kịch bản bằng AI, tìm CoreSol. | Need an AI scripting workflow? Find CoreSol. | CoreSol | toa-nha
+## 291 | Đội quân AI agent n8n làm việc mỗi ngày
+B: Dựng sáu agent tự làm 200 việc mỗi ngày, có thật không anh? | Six agents doing 200 tasks daily. Real? | Đội 6 agent | nguoi | | 6
+A: Video dựng đội sáu AI agent bằng n8n trong 30 phút có gần 70 nghìn lượt xem. | A six-agent n8n team in 30 minutes video has nearly 70K views. | 70k view | bieu-do | | 70k
+A: Khóa n8n từ số không có hơn 1,3 triệu lượt xem. Công cụ này đang rất được quan tâm. | A zero-to-hero n8n course has over 1.3M views. Huge interest. | 1,3 triệu view | bieu-do | | 1.3M
+B: Sáu agent làm gì? | What do six agents do? | Làm gì | cau-thang
+A: Mỗi con một việc hẹp: đọc tin, phân loại, viết nháp, đăng, báo cáo. | Each one narrow job: read, sort, draft, post, report. | Việc hẹp | cau-thang
+A: Hệ thống của mình cũng chia vậy: mỗi kênh video một luồng, có một điều phối. | Mine splits the same: one thread per channel, one coordinator. | Một điều phối | chip-ai
+B: 200 việc có kiểm hết không? | Are 200 tasks checked? | Kiểm hết? | khien
+A: Không kiểm tay từng việc. Có cổng kiểm tự động và nhật ký để tra khi lỗi. | Not by hand. Automatic checks and logs for tracing. | Cổng và nhật ký | trang
+B: Cần đội agent cho doanh nghiệp, nhắn CoreSol. | Need an agent team? Message CoreSol. | CoreSol | toa-nha
+## 292 | Cùng làm một agent từ đầu đến cuối
+B: Làm một agent từ đầu tới cuối gồm những bước nào anh? | Building an agent end to end: the steps? | Từ đầu đến cuối | cau-thang
+A: Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem. | A beginner agent programming process video has 530K+ views. | 539k view | bieu-do | | 539k
+A: Video hướng dẫn chi tiết dựng agent tự động mọi việc hơn 210 nghìn. | A detailed automate-everything agent guide has 210K+. | 214k view | bieu-do | | 214k
+B: Bước một là gì? | Step one? | Bước 1 | trang
+A: Viết rõ việc nó làm và không được làm. Như agent soát trả lời của bot bán xe. | Define what it does and doesn't. Like our car-bot answer checker. | Việc và cấm | khien
+A: Rồi nối dữ liệu, viết bộ câu thử, chạy thử, đặt lịch và nơi báo kết quả. | Then connect data, write tests, trial run, schedule, report channel. | Năm bước | cau-thang | Dữ liệu;Câu thử;Chạy thử;Lịch;Báo
+B: Bước nào hay bị bỏ? | Most skipped? | Hay bỏ | bong-den
+A: Bộ câu thử. Không có câu thử thì không biết agent sai lúc nào. | Tests. Without them, you can't tell when it fails. | Câu thử | muc-tieu
+B: Cần dựng agent cho công ty, tìm CoreSol. | Need an agent built? Find CoreSol. | CoreSol | toa-nha
+## 293 | Bốn chatbot cùng một đề
+B: Cho bốn chatbot cùng làm một đề thì kết quả sao anh? | Four chatbots, one task. Results? | 4 chatbot | chip-ai | | 4
+A: Video một bạn thử ChatGPT, Claude, Gemini, DeepSeek có gần 90 nghìn lượt xem. | A ChatGPT, Claude, Gemini, DeepSeek test has nearly 90K views. | 88k view | bieu-do | | 88k
+A: Video so chatbot miễn phí ChatGPT, Gemini, Grok cũng gần 130 nghìn. | A free ChatGPT, Gemini, Grok comparison has nearly 130K. | 129k view | bieu-do | | 129k
+B: Làm sao so cho công bằng? | Fair comparison how? | Công bằng | muc-tieu
+A: Cùng đề, cùng tài liệu, cùng lúc. Che tên khi chấm để khỏi thiên vị. | Same prompt, document, time. Hide names when scoring. | Che tên | khien
+A: Chấm bằng số chỗ phải sửa. Ít sửa nhất là thắng. | Score by edits needed. Fewest wins. | Số chỗ sửa | cau-thang
+B: Kết quả có giữ lâu không? | Do results last? | Giữ lâu | dong-ho
+A: Không. Mỗi lần mô hình cập nhật nên chạy lại. Lưu đề thử để chạy nhanh. | No. Rerun after updates. Save the test. | Lưu đề | ghim
+B: Cần chọn AI bằng thử nghiệm thật, nhắn CoreSol. | Need AI chosen by real tests? Message CoreSol. | CoreSol | toa-nha
+## 294 | Thử AI làm việc của một nghề
+B: AI làm được bao nhiêu phần việc của một nghề hả anh? | How much of a job can AI do? | Thử một nghề | nguoi
+A: Video 15 nghề có nguy cơ bị AI xóa sổ có hơn 340 nghìn lượt xem. | A 15-jobs-at-risk video has 340K+ views. | 341k view | bieu-do | | 341k
+A: Video tự học để khó bị thay thế hơn 240 nghìn. Người ta vừa lo vừa tìm đường. | A stay-irreplaceable video has 240K+. Worry and searching. | 245k view | bieu-do | | 245k
+B: Thử nghề dựng video đi anh. | Try video editing. | Nghề dựng | may
+A: Ở kênh này, AI làm phụ đề, giọng, vẽ hình, xuất clip. Phần lặp gần như hết. | Here, AI does subtitles, voice, visuals, export. Nearly all repetition. | Phần lặp | cau-thang | Phụ đề;Giọng;Hình;Xuất
+A: Phần còn của người: chọn đề, chốt khuôn, duyệt mẫu, quyết định đăng. | People keep: topics, templates, approval, posting. | Phần người | tay
+B: Vậy nghề có mất không? | Does the job disappear? | Mất nghề? | khien
+A: Việc đổi, nghề không mất. Người dựng một clip thành người vận hành 300 clip. | The work changes. Editing one clip becomes operating 300. | Đổi vai | ten-lua
+B: Cần chuyển đổi vai trò nhân sự với AI, tìm CoreSol. | Need staff roles adapted for AI? Find CoreSol. | CoreSol | toa-nha
+## 295 | Claude có gì mới tháng này: cái nào đáng dùng
+B: Claude ra nhiều tính năng quá, cái nào đáng dùng anh? | So many Claude features. Which are worth it? | Claude mới | chip-ai
+A: Video mọi thứ mới của Claude trong tháng có hơn 1 triệu lượt xem. | A Claude monthly news video has over 1M views. | 1 triệu view | bieu-do | | 1M
+A: Mình chỉ giữ cái nào giảm việc tay ngay trong tuần. | I keep only what cuts manual work this week. | Giảm việc tay | muc-tieu
+B: Anh giữ cái gì? | What did you keep? | Giữ gì | tay
+A: Skill để lưu quy trình, MCP để nối công cụ, và điều khiển từ xa để chạy máy nhà. | Skills for workflows, MCP for tools, remote control for the home PC. | Ba thứ | cau-thang | Skill;MCP;Từ xa
+A: Ba thứ đó chạy cả dây chuyền 300 clip của kênh này. | Those three run this channel's 300-clip pipeline. | 300 clip | ten-lua | | 300
+B: Còn tính năng bỏ qua? | Skipped features? | Bỏ qua | khien
+A: Cái nào đẹp mà không ra việc thật. Thử 30 phút, không ích thì bỏ. | Pretty but unproductive. Thirty-minute trial, drop if useless. | 30 phút | dong-ho
+B: Cần cập nhật AI đúng việc cho công ty, nhắn CoreSol. | Need the right AI updates for your work? Message CoreSol. | CoreSol | toa-nha
+## 296 | CapCut AI tạo video viral trong 5 phút: thử thật
+B: CapCut AI hứa video viral trong năm phút, thật không anh? | CapCut AI promises viral videos in 5 minutes. True? | CapCut AI | may
+A: Video tính năng AI mới của CapCut làm video viral năm phút có hơn 150 nghìn lượt xem. | A CapCut AI viral-in-5-minutes video has 150K+ views. | 157k view | bieu-do | | 157k
+A: Video tạo video tự động bằng CapCut AI từ A tới Z gần 90 nghìn. | A CapCut AI auto video A-to-Z has nearly 90K. | 89k view | bieu-do | | 89k
+B: Năm phút có ra clip dùng được không? | Usable in 5 minutes? | Dùng được? | muc-tieu
+A: Ra clip thì có. Viral thì không ai hứa được. | A clip, yes. Viral, nobody can promise. | Không hứa viral | khien
+A: Thứ quyết định vẫn là đề có người cần, và câu mở đầu ba giây. | What matters: a topic people want and a three-second hook. | Đề và câu mở | bong-den
+B: Kênh này mở đầu thế nào? | How does this channel open? | Mở đầu | chip-ai
+A: Một câu hỏi thật của người xem, rồi một con số lượt xem có link. | A real viewer question, then a linked view count. | Câu hỏi và số | bieu-do
+B: Cần video ngắn ra khách, tìm CoreSol. | Need short videos that convert? Find CoreSol. | CoreSol | toa-nha
+## 297 | Mẫu quy trình n8n đầu tiên cho người mới
+B: Người mới học n8n nên làm quy trình nào đầu tiên anh? | First n8n workflow for beginners? | n8n đầu tiên | cau-thang
+A: Video hướng dẫn n8n dựng AI agent và tự động hóa có hơn 220 nghìn lượt xem. | An n8n AI agent and automation guide has 220K+ views. | 224k view | bieu-do | | 224k
+A: Khóa n8n từ A tới Z không cần code cũng hơn 150 nghìn. | An A-to-Z no-code n8n course has 150K+. | 152k view | bieu-do | | 152k
+B: Vậy làm gì trước? | So what first? | Làm gì trước | bong-den
+A: Một quy trình ba bước: có email mới, AI tóm ba dòng, gửi về Telegram. | Three steps: new email, AI summarizes, send to Telegram. | Ba bước | cau-thang | Email;Tóm;Telegram
+A: Nhỏ, chạy mỗi ngày, thấy kết quả ngay. Đó là mẫu tốt để học. | Small, daily, instant results. A great learning template. | Thấy ngay | muc-tieu
+B: Chạy n8n ở đâu? | Where to run n8n? | Chạy ở đâu | may
+A: Máy mình hoặc một VPS rẻ. Việc chạy suốt thì VPS ổn định hơn. | Your PC or a cheap VPS. For 24/7, VPS is steadier. | VPS | dia-cau
+B: Cần quy trình tự động đầu tiên cho công ty, nhắn CoreSol. | Need your first automation? Message CoreSol. | CoreSol | toa-nha
+## 298 | Tạo trợ lý GPT riêng từ tài liệu công ty
+B: Tạo một trợ lý AI hiểu tài liệu công ty có khó không anh? | Hard to build an AI assistant that knows company docs? | GPT riêng | trang
+A: Video tạo ChatGPT riêng lấy kiến thức từ file tải lên có hơn 270 nghìn lượt xem. | A custom ChatGPT from your files video has 270K+ views. | 273k view | bieu-do | | 273k
+A: Không khó. Tải lên quy trình, bảng giá, câu hỏi thường gặp, viết vài dòng hướng dẫn. | Not hard. Upload processes, prices, FAQs, add instructions. | Ba loại file | cau-thang | Quy trình;Bảng giá;Hỏi đáp
+B: Có sợ nó trả lời sai không? | Wrong answers? | Trả lời sai | khien
+A: Có. Nên dặn nó chỉ trả lời từ tài liệu, không có thì nói không biết. | Yes. Tell it to answer only from documents, or say it doesn't know. | Chỉ từ tài liệu | khien
+A: Giá thì phải cập nhật file mỗi khi đổi, không là nó báo giá cũ. | Update price files whenever prices change, or it quotes old ones. | Cập nhật giá | tien
+B: Cho nhân viên dùng được không? | Can staff use it? | Nhân viên dùng | nguoi
+A: Được, nhưng không tải tài liệu mật hay thông tin cá nhân khách lên. | Yes, but no confidential docs or customer personal data. | Không tài liệu mật | khien
+B: Cần trợ lý AI hiểu công ty, tìm CoreSol. | Need an AI that knows your company? Find CoreSol. | CoreSol | toa-nha
+## 299 | Học tiếng Anh với AI hiệu quả hơn
+B: Học tiếng Anh với AI có hiệu quả không anh? | Is learning English with AI effective? | Tiếng Anh | dia-cau
+A: Video học ngoại ngữ hiệu quả hơn với Claude có hơn 280 nghìn lượt xem. | A learn-languages-with-Claude video has 280K+ views. | 286k view | bieu-do | | 286k
+A: Video luyện phản xạ tiếng Anh với ChatGPT cũng hơn 130 nghìn. | An English reflexes with ChatGPT video has 130K+ too. | 134k view | bieu-do | | 134k
+B: Học kiểu gì? | How? | Cách học | cau-thang
+A: Cho AI đóng vai khách hàng nước ngoài, bạn trả lời, nó sửa lỗi sau mỗi câu. | AI plays a foreign customer; you reply; it corrects each line. | Đóng vai | nguoi
+A: Học từ vựng theo ngành của bạn, ví dụ xe điện, thay vì sách chung chung. | Learn your industry's vocabulary, like EVs, not generic books. | Theo ngành | xe-dien
+B: Kênh này có tiếng Anh không? | Does this channel use English? | Kênh này | chip-ai
+A: Có. Mỗi câu có phụ đề tiếng Anh ngay dưới tiếng Việt, xem là học luôn. | Yes. English subtitles sit under every Vietnamese line. | Phụ đề Anh | trang
+B: Cần đào tạo tiếng Anh ngành bằng AI cho đội, nhắn CoreSol. | Need industry English training with AI? Message CoreSol. | CoreSol | toa-nha
+## 300 | Claude làm slide, bảng tính, hợp đồng: thử trên việc thật
+B: Claude làm slide, bảng tính, sửa hợp đồng được thật không anh? | Can Claude really do slides, sheets, contracts? | Việc văn phòng | trang
+A: Video Claude làm slide, bảng tính và sửa hợp đồng có hơn 850 nghìn lượt xem. | A Claude slides, sheets, contract redlines video has 850K+ views. | 852k view | bieu-do | | 852k
+A: Video Claude cho Google Workspace cũng hơn 380 nghìn. | A Claude for Google Workspace video has 380K+ too. | 384k view | bieu-do | | 384k
+B: Việc nào làm tốt nhất? | Best at what? | Tốt nhất | muc-tieu
+A: Nháp slide từ ghi chú, dọn bảng tính, và đánh dấu điều khoản rủi ro trong hợp đồng. | Drafting slides, cleaning sheets, flagging risky clauses. | Ba việc | cau-thang | Slide;Bảng tính;Hợp đồng
+A: Hợp đồng thì AI chỉ đánh dấu chỗ cần xem. Người có chuyên môn quyết định. | For contracts, AI flags; experts decide. | Người quyết | nguoi
+B: Thử trên việc thật thế nào? | Test on real work how? | Thử thật | tay
+A: Lấy đúng file tuần này, bấm giờ làm tay và làm với AI, so số phút. | Use this week's file, time manual versus AI, compare minutes. | So số phút | dong-ho
+B: Cần đưa AI vào việc văn phòng, tìm CoreSol. | Need AI in your office work? Find CoreSol. | CoreSol | toa-nha

@@ -1,0 +1,111 @@
+{
+ "ten": "Ghi chú thông minh, không mất ý tưởng",
+ "so_de": 157,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ý tưởng đến lúc đang chạy xe, về nhà là quên mất.",
+   "giong": "nu",
+   "loi_en": "Ideas come while riding, gone by home.",
+   "tieu_de": "Mất ý tưởng",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Nói vào điện thoại, AI bóc lời và lưu thành ghi chú.",
+   "giong": "nam",
+   "loi_en": "Speak into your phone; AI transcribes and saves.",
+   "tieu_de": "Nói là lưu",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Mỗi tối AI gom ghi chú trong ngày, xếp theo chủ đề.",
+   "giong": "nam",
+   "loi_en": "Each night AI groups notes by topic.",
+   "tieu_de": "Gom mỗi tối",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Lưu ở đâu cho dễ tìm?",
+   "giong": "nu",
+   "loi_en": "Where to store them?",
+   "tieu_de": "Lưu đâu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Một chỗ duy nhất. Hỏi NotebookLM hay trợ lý là tìm lại được.",
+   "giong": "nam",
+   "loi_en": "One place. Ask NotebookLM or your assistant to find them.",
+   "tieu_de": "Một chỗ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Trợ lý Javis của mình lưu ghi chú vào bộ não riêng.",
+   "giong": "nam",
+   "loi_en": "My Javis assistant saves notes to its own brain.",
+   "tieu_de": "Javis",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ghi chú cũ có bị quên không?",
+   "giong": "nu",
+   "loi_en": "Do old notes get lost?",
+   "tieu_de": "Ghi chú cũ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Định kỳ AI chưng cất ý đáng giá thành tài liệu dùng lâu.",
+   "giong": "nam",
+   "loi_en": "AI periodically distills the best into lasting docs.",
+   "tieu_de": "Chưng cất",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống quản lý tri thức, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a knowledge system? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+   "luot_xem": 131132,
+   "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

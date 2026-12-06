@@ -1,0 +1,118 @@
+{
+ "ten": "Soạn quy trình làm việc cho nhân viên",
+ "so_de": 153,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhân viên mới vào, ai cũng hỏi lại từ đầu.",
+   "giong": "nu",
+   "loi_en": "New hires ask everything from scratch.",
+   "tieu_de": "Nhân viên mới",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Viết quy trình một lần, AI giúp soạn từ lời kể của người làm giỏi nhất.",
+   "giong": "nam",
+   "loi_en": "Write the SOP once, drafted from your best person's explanation.",
+   "tieu_de": "Từ người giỏi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ghi âm họ kể cách làm, AI chuyển thành các bước rõ ràng.",
+   "giong": "nam",
+   "loi_en": "Record them; AI turns it into clear steps.",
+   "tieu_de": "Thành các bước",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Quy trình nên dài bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "How long should an SOP be?",
+   "tieu_de": "Dài bao nhiêu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Một trang mỗi việc, có ảnh màn hình chỗ dễ sai.",
+   "giong": "nam",
+   "loi_en": "One page per task, screenshots where errors happen.",
+   "tieu_de": "Một trang",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Video dạy dùng Claude Cowork tự động 80% công việc có gần 400 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude Cowork 80% automation guide has nearly 400K views.",
+   "tieu_de": "376k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "376k"
+  },
+  {
+   "loi": "Quy trình rồi thì AI làm thay luôn được không?",
+   "giong": "nu",
+   "loi_en": "With SOPs, can AI just do it?",
+   "tieu_de": "AI làm thay",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Việc lặp lại thì có. Quy trình rõ là bước đầu để tự động.",
+   "giong": "nam",
+   "loi_en": "Repetitive ones, yes. Clear SOPs come first.",
+   "tieu_de": "Bước đầu",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần chuẩn hóa quy trình công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need SOPs standardized? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "luot_xem": 376685,
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
+   "luot_xem": 131055,
+   "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "ten": "Soạn email trả lời khách trong 30 giây",
+ "so_de": 141,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ngày nào cũng trả lời cả chục email khách, mệt quá anh.",
+   "giong": "nu",
+   "loi_en": "Dozens of customer emails daily. Exhausting.",
+   "tieu_de": "Email khách",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Đưa email của khách và vài ý chính, AI soạn nháp trong vài giây.",
+   "giong": "nam",
+   "loi_en": "Give AI the email and key points; it drafts in seconds.",
+   "tieu_de": "Vài giây",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Mình chỉ đọc lại, sửa giá và tên, rồi bấm gửi.",
+   "giong": "nam",
+   "loi_en": "I just review, fix prices and names, then send.",
+   "tieu_de": "Sửa rồi gửi",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có mẫu sẵn được không?",
+   "giong": "nu",
+   "loi_en": "Can I use templates?",
+   "tieu_de": "Mẫu sẵn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Có. Mười loại email hay gặp, mỗi loại một mẫu cho AI theo.",
+   "giong": "nam",
+   "loi_en": "Yes. Ten common types, one template each.",
+   "tieu_de": "10 mẫu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Giọng văn của công ty để trong mẫu, email nào cũng đồng đều.",
+   "giong": "nam",
+   "loi_en": "Company tone lives in the template.",
+   "tieu_de": "Đúng giọng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Có nên cho AI tự gửi luôn?",
+   "giong": "nu",
+   "loi_en": "Let AI send automatically?",
+   "tieu_de": "Tự gửi?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Email có giá, hạn chót, cam kết thì người phải đọc trước.",
+   "giong": "nam",
+   "loi_en": "Prices, deadlines, commitments: a human reads first.",
+   "tieu_de": "Người đọc",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần quy trình email nhanh cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need faster email workflows? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+   "luot_xem": 247709,
+   "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=J6GhcjSUYkc",
+   "luot_xem": 46016,
+   "tieu_de": "What Are ChatGPT Agents? How Do They Differ From Prompts and Skills in ChatGPT Work? | Befriendin...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

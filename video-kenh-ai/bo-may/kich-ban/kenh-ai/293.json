@@ -1,0 +1,120 @@
+{
+ "ten": "Bốn chatbot cùng một đề",
+ "so_de": 293,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cho bốn chatbot cùng làm một đề thì kết quả sao anh?",
+   "giong": "nu",
+   "loi_en": "Four chatbots, one task. Results?",
+   "tieu_de": "4 chatbot",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "4",
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video một bạn thử ChatGPT, Claude, Gemini, DeepSeek có gần 90 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A ChatGPT, Claude, Gemini, DeepSeek test has nearly 90K views.",
+   "tieu_de": "88k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "88k"
+  },
+  {
+   "loi": "Video so chatbot miễn phí ChatGPT, Gemini, Grok cũng gần 130 nghìn.",
+   "giong": "nam",
+   "loi_en": "A free ChatGPT, Gemini, Grok comparison has nearly 130K.",
+   "tieu_de": "129k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "129k"
+  },
+  {
+   "loi": "Làm sao so cho công bằng?",
+   "giong": "nu",
+   "loi_en": "Fair comparison how?",
+   "tieu_de": "Công bằng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cùng đề, cùng tài liệu, cùng lúc. Che tên khi chấm để khỏi thiên vị.",
+   "giong": "nam",
+   "loi_en": "Same prompt, document, time. Hide names when scoring.",
+   "tieu_de": "Che tên",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chấm bằng số chỗ phải sửa. Ít sửa nhất là thắng.",
+   "giong": "nam",
+   "loi_en": "Score by edits needed. Fewest wins.",
+   "tieu_de": "Số chỗ sửa",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Kết quả có giữ lâu không?",
+   "giong": "nu",
+   "loi_en": "Do results last?",
+   "tieu_de": "Giữ lâu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Không. Mỗi lần mô hình cập nhật nên chạy lại. Lưu đề thử để chạy nhanh.",
+   "giong": "nam",
+   "loi_en": "No. Rerun after updates. Save the test.",
+   "tieu_de": "Lưu đề",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cần chọn AI bằng thử nghiệm thật, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI chosen by real tests? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=uk5nCcKDHiI",
+   "luot_xem": 129201,
+   "tieu_de": "So sánh Chatbot AI miễn phí: ChatGPT, Gemini hay Grok 3?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

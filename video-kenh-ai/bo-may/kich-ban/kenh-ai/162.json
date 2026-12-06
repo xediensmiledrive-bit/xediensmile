@@ -1,0 +1,124 @@
+{
+ "ten": "So sánh Claude, ChatGPT, Gemini cho việc thật",
+ "so_de": 162,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Claude, ChatGPT hay Gemini, rốt cuộc dùng cái nào anh?",
+   "giong": "nu",
+   "loi_en": "Claude, ChatGPT or Gemini: which one?",
+   "tieu_de": "Chọn cái nào",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video so cả ba có hơn 210 nghìn lượt xem, ai cũng phân vân.",
+   "giong": "nam",
+   "loi_en": "A three-way comparison has 210K+ views. Everyone wonders.",
+   "tieu_de": "218k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "218k"
+  },
+  {
+   "loi": "Mình không chọn một. Mình chọn theo việc.",
+   "giong": "nam",
+   "loi_en": "I don't pick one. I pick by task.",
+   "tieu_de": "Theo việc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Việc nào dùng cái nào?",
+   "giong": "nu",
+   "loi_en": "Which for what?",
+   "tieu_de": "Việc nào",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Viết code và chạy dây chuyền dài, mình dùng Claude Code.",
+   "giong": "nam",
+   "loi_en": "Code and long pipelines: Claude Code.",
+   "tieu_de": "Code: Claude",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Tài liệu Google và tóm tắt nhanh, Gemini tiện vì nằm sẵn trong Workspace.",
+   "giong": "nam",
+   "loi_en": "Google docs and quick summaries: Gemini, built into Workspace.",
+   "tieu_de": "Tài liệu: Gemini",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Còn ChatGPT?",
+   "giong": "nu",
+   "loi_en": "And ChatGPT?",
+   "tieu_de": "ChatGPT",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Tạo ảnh và trò chuyện hằng ngày vẫn ổn. Quan trọng là thử cùng một đề.",
+   "giong": "nam",
+   "loi_en": "Fine for images and daily chat. Test all on the same task.",
+   "tieu_de": "Cùng một đề",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần chọn đúng AI cho từng việc của công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right AI per task? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=18mkropUvl0",
+   "luot_xem": 218124,
+   "tieu_de": "I Tested Gemini vs Claude vs ChatGPT So You Don't Have To",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=uk5nCcKDHiI",
+   "luot_xem": 129201,
+   "tieu_de": "So sánh Chatbot AI miễn phí: ChatGPT, Gemini hay Grok 3?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

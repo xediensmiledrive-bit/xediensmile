@@ -1,0 +1,123 @@
+{
+ "ten": "Từ nhân viên văn phòng thành người làm AI",
+ "so_de": 216,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhân viên văn phòng có chuyển sang làm AI được không anh?",
+   "giong": "nu",
+   "loi_en": "Can office workers move into AI?",
+   "tieu_de": "Chuyển nghề",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video tự động hóa 80% việc bằng Claude Cowork có hơn 370 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An 80%-automated-work video has 370K+ views.",
+   "tieu_de": "377k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "377k"
+  },
+  {
+   "loi": "Dân văn phòng có lợi thế: hiểu rõ việc lặp lại nằm ở đâu.",
+   "giong": "nam",
+   "loi_en": "Office workers know where repetition lives.",
+   "tieu_de": "Lợi thế",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bắt đầu từ đâu?",
+   "giong": "nu",
+   "loi_en": "Where to start?",
+   "tieu_de": "Bắt đầu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Từ chính việc của mình: báo cáo tuần, email khách, bảng Excel.",
+   "giong": "nam",
+   "loi_en": "Your own work: weekly reports, emails, Excel.",
+   "tieu_de": "Việc của mình",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Báo cáo",
+    "Email",
+    "Excel"
+   ]
+  },
+  {
+   "loi": "Tự động một việc, đo giờ tiết kiệm, kể cho sếp bằng con số.",
+   "giong": "nam",
+   "loi_en": "Automate one task, measure saved hours, show your boss.",
+   "tieu_de": "Kể bằng số",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có cần nghỉ việc học không?",
+   "giong": "nu",
+   "loi_en": "Quit to study?",
+   "tieu_de": "Nghỉ việc?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không cần. Học ngay trên việc đang làm là nhanh nhất.",
+   "giong": "nam",
+   "loi_en": "No. Learning on the job is fastest.",
+   "tieu_de": "Học trên việc",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo nhân viên dùng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need staff trained in AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "luot_xem": 376685,
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc (Full Guide 2026)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "luot_xem": 720144,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
