@@ -18,6 +18,9 @@ ap.add_argument("--chi-dung", action="store_true",
 ap.add_argument("--cho-ffmpeg", action="store_true",
                 help="trước mỗi clip chờ tới khi máy không còn ffmpeg của luồng khác (luật máy nhà: không chạy 2 ffmpeg cùng lúc)")
 ap.add_argument("--lap", action="store_true", help="quét lại tới khi dựng đủ (chờ giọng đọc xong dần)")
+ap.add_argument("--theo-tai", action="store_true",
+                help="tự chọn theo tải máy trước mỗi clip: RAM trống >= 6 GB và tổng ffmpeg <= 2 thì dựng song song; "
+                     "RAM trống < 4 GB thì chờ máy hết ffmpeg; ở giữa thì giữ chế độ đang dùng")
 ap.add_argument("--bo-khuon", default="", help="tạm bỏ qua các khuôn này, cách nhau dấu phẩy, vd 05,14 (đang chờ sửa lỗi khuôn)")
 A = ap.parse_args()
 
@@ -36,6 +39,29 @@ def cho_ffmpeg():
         if not bao: print("  chờ ffmpeg luồng khác...", flush=True); bao = True
         time.sleep(5)
     if bao: print("  đã chờ %.0fs" % (time.time() - dau), flush=True)
+
+def ram_trong_gb():
+    out = subprocess.run(["powershell", "-NoProfile", "-Command", "(Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory"],
+                         capture_output=True, text=True).stdout.strip()
+    try: return int(out) / 1048576
+    except ValueError: return 99.0
+
+def so_ffmpeg():
+    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq ffmpeg.exe", "/NH"], capture_output=True, text=True).stdout.lower()
+    return out.count("ffmpeg.exe")
+
+CHE_DO = {"song_song": False}
+def theo_tai():
+    ram, ff = ram_trong_gb(), so_ffmpeg()
+    cu = CHE_DO["song_song"]
+    if ram >= 6 and ff <= 2: CHE_DO["song_song"] = True
+    elif ram < 4: CHE_DO["song_song"] = False
+    if CHE_DO["song_song"] != cu:
+        print(f"  ĐỔI CHẾ ĐỘ: {'song song' if CHE_DO['song_song'] else 'chờ'} (RAM trống {ram:.1f} GB, {ff} ffmpeg)", flush=True)
+    if not CHE_DO["song_song"]:
+        cho_ffmpeg()
+        # chờ xong mà RAM vẫn quá thấp thì đợi thêm
+        while ram_trong_gb() < 2: time.sleep(10)
 BM = os.path.join(GOC, "bo-may"); os.makedirs(A.ra, exist_ok=True)
 TD = os.path.join(A.ra, "tien-do.json")
 td = json.load(open(TD, encoding="utf-8")) if os.path.exists(TD) else {"xong": [], "loi": {}}
@@ -59,7 +85,8 @@ def mot_luot():
             if not A.chi_dung and len(glob.glob(os.path.join(gd, "*.wav"))) != len(k["canh"]):
                 subprocess.run([A.py_vieneu, os.path.join(GOC, "doc_giong_kb.py"), kb, gd], check=True)
             if A.chi_giong: print(f"{n:03d}: đã có giọng"); continue
-            if A.cho_ffmpeg: cho_ffmpeg()
+            if A.theo_tai: theo_tai()
+            elif A.cho_ffmpeg: cho_ffmpeg()
             subprocess.run(["node", "dung.mjs", kb, "--giong", gd, "--ra", ra], cwd=BM, check=True)
             if not os.path.exists(ra): raise RuntimeError("không thấy tệp ra (có thể bị đổi đuôi -chua-giong/-chua-can-cu)")
             td["xong"].append({"so": n, "giay": round(time.time() - bd), "luc": time.strftime("%H:%M")}); td["loi"].pop(str(n), None)
