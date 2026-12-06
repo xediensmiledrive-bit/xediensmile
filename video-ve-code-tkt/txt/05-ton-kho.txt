@@ -1,0 +1,340 @@
+@111|3
+Lô hàng đầu tiên, chọn mẫu nào để khỏi ôm hàng?|Lô đầu chọn mẫu||X
+>First batch: which models avoid dead stock?
+Theo ba cách này.|3 cách||N
+>Follow these three ways.
+Một: hỏi người làm sỉ, mẫu nào khu mình bán chạy.|Cách 1|Hỏi người làm sỉ|H|01 Hỏi
+>One: ask a wholesaler what sells in your area.
+Hai: mỗi mẫu nhập ít, nhiều mẫu khác giá.|Cách 2|Ít mỗi mẫu|TI|02 Chia nhỏ
+>Two: few of each model, spread across prices.
+Ba: chọn màu dễ bán, đừng chọn màu mình thích.|Cách 3|Màu dễ bán|XN|03 Màu
+>Three: pick sellable colors, not your favorites.
+Bán hai tuần, xem mẫu nào khách hỏi nhiều.|Xem khách hỏi||P
+>Sell two weeks, see what's asked most.
+Lô sau mới dồn vào mẫu đó.|Lô sau dồn||Q
+>Then focus the next batch on it.
+Lô đầu để học, lô sau mới để lời.|Lô đầu để học||V
+>The first batch teaches, the next one earns.
+@112|2
+Chị Mai nhập toàn xe màu tím vì chị thích.|Màu tím||X
+>Mai stocked all purple bikes because she liked it.
+Khách hỏi đen, trắng, xám, tiệm không có.|Không có màu||C
+>Customers asked for black, white, gray. None.
+Thầy chỉ: màu trung tính dễ bán, nhiều người hợp.|Màu trung tính||N
+>I showed: neutral colors suit most people.
+Màu nổi chỉ nhập ít, cho khách trẻ thích lạ.|Màu nổi nhập ít||K
+>Bright colors in small numbers, for young customers.
+Ghi lại màu khách hỏi mà tiệm không có.|Ghi màu khách hỏi||P
+>Note colors asked that you don't have.
+Lô sau chị nhập theo sổ, không theo sở thích.|Nhập theo sổ||G
+>Next batch, she ordered by the book.
+Xe tím vẫn bán được, mà chậm hơn nhiều.|Bán chậm hơn||D
+>Purple still sold, just much slower.
+Màu đẹp là màu khách mua.|Màu khách mua||V
+>The pretty color is the one customers buy.
+@113|4
+Thầy ơi, xe nằm kho lâu, pin có sao không?|Pin nằm kho||K
+>Teacher, does a battery suffer in long storage?
+Pin để lâu tự hao, để cạn quá thì khó cứu.|Pin tự hao||S
+>Batteries self-drain, too empty is hard to save.
+Mỗi tháng kiểm mức pin một lần.|Kiểm mỗi tháng||P
+>Check charge once a month.
+Giữ pin ở mức vừa, đừng đầy quá, đừng cạn.|Mức vừa||G
+>Keep it mid-level, not full, not empty.
+Kho khô, mát, tránh nắng chiếu.|Khô mát||O
+>Dry, cool storage, no direct sun.
+Xe nằm lâu, trước khi giao kiểm pin thật kỹ.|Kiểm kỹ khi giao||XN
+>Before handing over an old-stock bike, check the battery.
+Nói thật với khách xe nhập từ lúc nào.|Nói thật||H
+>Tell customers honestly when it arrived.
+Pin khỏe là khách vui, pin yếu là khách về.|Pin khỏe||V
+>A healthy battery keeps customers happy.
+@114|1
+Kiểm kê kho mỗi tuần, mất có năm phút.|Kiểm kê tuần||P
+>Weekly stocktake, just five minutes.
+Đếm xe từng mẫu, từng màu.|Đếm xe||X
+>Count bikes by model and color.
+So với sổ, khớp thì đánh dấu.|So với sổ||G
+>Compare to the book, tick if it matches.
+Lệch thì tìm liền trong tuần.|Lệch tìm liền||C
+>Off? Find it within the week.
+Đếm cả pin dự phòng, sạc, phụ kiện đắt tiền.|Đếm cả phụ kiện||S
+>Count spare batteries, chargers, pricey parts.
+Nhân viên biết có kiểm, tự khắc giữ gìn.|Ai cũng giữ||H
+>Staff who know you check take care.
+Năm phút mỗi tuần, đỡ mất cả triệu.|Năm phút||TI
+>Five minutes a week saves a lot.
+Biết mình có gì, mới bán được cái mình có.|Biết mình có gì||V
+>Know what you have to sell what you have.
+@115|3
+Mẫu bán chậm, xả sao cho đỡ lỗ?|Xả mẫu chậm||X
+>A slow model: how to clear it without loss?
+Ba cách xả.|3 cách||N
+>Three ways to clear.
+Một: đặt ra cửa, chỗ khách thấy đầu tiên.|Cách 1|Ra cửa|T|01 Vị trí
+>One: put it at the front, first thing seen.
+Hai: tặng kèm quà thay vì giảm sâu.|Cách 2|Tặng quà|XN|02 Quà
+>Two: bundle gifts instead of deep cuts.
+Ba: xin nhà cung cấp hỗ trợ giá xả.|Cách 3|Xin hỗ trợ|P|03 Hỗ trợ
+>Three: ask the supplier for clearance support.
+Giảm thì giảm một lần cho đáng, đừng giảm lắt nhắt.|Giảm một lần||TI
+>If you cut, cut once meaningfully.
+Xả xong, ghi lại vì sao mẫu đó chậm.|Ghi vì sao||G
+>After clearing, note why it was slow.
+Lỗ ít hôm nay, đỡ lỗ nhiều mai sau.|Lỗ ít hôm nay||V
+>A small loss now prevents a big one later.
+@116|4
+Thầy ơi, nhập theo mùa hay nhập đều mỗi tháng?|Theo mùa hay đều||K
+>Teacher, buy seasonally or evenly each month?
+Mẫu bán đều quanh năm thì nhập đều.|Bán đều nhập đều||X
+>Year-round sellers: buy evenly.
+Mùa tựu trường, Tết thì nhập thêm trước một tháng.|Nhập trước mùa||Q
+>Before school season and Tet, add stock a month early.
+Hết mùa thì giảm, đừng ôm.|Hết mùa giảm||D
+>After the season, cut back, don't hoard.
+Xem sổ năm ngoái, tháng nào bán mạnh.|Xem sổ cũ||P
+>Check last year's book for strong months.
+Năm đầu chưa có sổ, hỏi người làm sỉ.|Hỏi người làm sỉ||H
+>First year, no records? Ask a wholesaler.
+Nhập theo nhịp khách, tiền không bị đọng.|Theo nhịp khách||TI
+>Follow customer rhythm, money won't get stuck.
+Hàng tới đúng lúc là hàng có lời.|Đúng lúc||V
+>Stock that arrives on time is stock that profits.
+@117|1
+Mỗi chiếc xe nhập vào, dán nhãn ngày nhập.|Nhãn ngày nhập||P
+>Label every bike with its arrival date.
+Nhãn nhỏ, dán chỗ khách không thấy.|Dán chỗ kín||X
+>Small label, somewhere hidden.
+Nhìn nhãn là biết xe nào nằm lâu.|Biết xe nằm lâu||D
+>A glance tells which bikes are old stock.
+Xe vào trước bán trước.|Vào trước bán trước||XN
+>First in, first out.
+Xe quá ba tháng thì đưa ra chỗ dễ thấy.|Quá ba tháng||T
+>Over three months? Move it to a visible spot.
+Kiểm pin những xe nằm lâu.|Kiểm pin||S
+>Check batteries on long-stay bikes.
+Một miếng nhãn rẻ, giữ được tiền vốn.|Nhãn rẻ||TI
+>A cheap label protects your capital.
+Thứ tự rõ thì kho không già.|Kho không già||V
+>Clear order keeps stock from aging.
+@118|2
+Khách nhận xe về, gọi lại hỏi sao thiếu sạc.|Thiếu sạc||C
+>A customer called back: where's the charger?
+Tiệm anh Hải để sạc, chìa phụ lẫn lộn trong thùng.|Lẫn lộn||D
+>Hai's shop kept chargers and spare keys mixed in a box.
+Thầy chỉ: mỗi xe một túi phụ kiện, ghi số khung.|Túi riêng||N
+>I showed: one accessory bag per bike, labeled with frame number.
+Sạc, chìa phụ, sổ bảo hành, hướng dẫn, bỏ chung túi.|Bỏ chung túi||P
+>Charger, spare key, warranty, manual, all in one.
+Giao xe thì đọc tên từng món cho khách nghe.|Đọc từng món||H
+>At handover, name each item aloud.
+Khách ký nhận đủ.|Khách ký nhận||G
+>The customer signs for everything.
+Từ đó tiệm anh Hải không còn ai gọi lại hỏi thiếu.|Không còn thiếu||T
+>Since then, no more missing-item calls.
+Đủ món là tôn trọng khách.|Đủ món||V
+>Complete sets show respect.
+@119|3
+Xe trưng bày bị trầy, bán sao cho đúng?|Xe trầy||X
+>A display bike got scratched. How to sell it right?
+Ba điều nên làm.|3 điều||N
+>Three things to do.
+Một: chỉ rõ chỗ trầy cho khách xem.|Điều 1|Chỉ rõ|H|01 Nói thật
+>One: point out the scratch clearly.
+Hai: giảm giá hợp lý, hoặc dặm sơn lại.|Điều 2|Giảm hoặc dặm|TI|02 Giá
+>Two: fair discount, or touch up the paint.
+Ba: bảo hành đầy đủ như xe mới.|Điều 3|Bảo hành đủ|S|03 Bảo hành
+>Three: full warranty like a new bike.
+Giấu chỗ trầy, khách phát hiện là mất lòng tin.|Đừng giấu||C
+>Hide it, and trust is gone when they find it.
+Nhiều khách thích xe trầy nhẹ mà giá tốt.|Khách thích giá tốt||XN
+>Many like a lightly scratched bike at a good price.
+Nói thật, bán được mà giữ được tên.|Giữ tên||V
+>Honesty sells and protects your name.
+@120|4
+Thầy ơi, hàng về thiếu, báo sao cho kịp?|Hàng về thiếu||K
+>Teacher, a delivery came short. How to report it?
+Kiểm ngay lúc nhận, trước mặt người giao.|Kiểm lúc nhận||X
+>Check on arrival, in front of the driver.
+Thiếu thì ghi vào biên bản, hai bên ký.|Biên bản||P
+>Note shortages on the delivery form, both sign.
+Chụp ảnh thùng, ảnh nhãn, gửi nhà cung cấp trong ngày.|Gửi trong ngày||G
+>Photograph boxes and labels, send that day.
+Để qua hôm sau, họ khó tin.|Để lâu khó tin||C
+>Wait a day and they'll doubt you.
+Ghi lại lần thiếu, xem nhà cung cấp xử lý có nhanh không.|Xem xử lý||D
+>Log it, see how fast they resolve it.
+Kiểm kỹ không phải nghi ngờ, mà là làm đúng.|Làm đúng||N
+>Careful checking isn't distrust, it's doing it right.
+Báo trong ngày, giữ được quyền lợi.|Giữ quyền lợi||V
+>Report same day, keep your rights.
+@121|1
+Đặt hàng theo khách hỏi, hay theo cảm tính?|Khách hỏi hay cảm tính||P
+>Order by customer requests or gut feeling?
+Cảm tính hay sai, nhất là lúc mới mở.|Cảm tính hay sai||C
+>Gut feeling often fails, especially early.
+Để một cuốn sổ nhỏ cạnh bàn.|Sổ cạnh bàn||G
+>Keep a small notebook by the desk.
+Khách hỏi mẫu gì, màu gì, giá nào, ghi hết.|Ghi hết||H
+>Write down every model, color, price asked.
+Cuối tuần đọc lại, thấy xu hướng.|Đọc cuối tuần||D
+>Read it weekly, spot the trend.
+Đặt hàng theo sổ, thêm chút cho mẫu mới thử.|Theo sổ||X
+>Order by the book, plus a little for new tests.
+Khách nói cho mình biết cần nhập gì.|Khách nói||K
+>Customers tell you what to stock.
+Nghe khách, kho nhẹ, túi nặng.|Nghe khách||V
+>Listen to customers: light stock, heavy wallet.
+@122|2
+Sổ kho của tiệm anh Quang ghi mười chiếc.|Sổ ghi mười||P
+>Quang's stock book said ten bikes.
+Ra kho đếm, chỉ có tám.|Đếm có tám||C
+>He counted, only eight.
+Hai chiếc đã giao khách, quên gạch sổ.|Quên gạch sổ||B
+>Two were sold and never crossed off.
+Thầy khuyên: bán xong là gạch sổ ngay.|Gạch ngay||N
+>I advised: cross off right after selling.
+Cuối tuần đếm thật, khớp sổ.|Đếm thật||X
+>Count physically weekly, match the book.
+Đừng tin sổ hơn tin mắt.|Tin mắt||G
+>Don't trust the book over your eyes.
+Giờ sổ và kho của anh Quang luôn khớp.|Luôn khớp||T
+>Now Quang's book and stock always match.
+Sổ đẹp mà kho sai thì sổ vô dụng.|Sổ phải đúng||V
+>A pretty book with wrong stock is useless.
+@123|3
+Xe mẫu cho khách chạy thử, khấu hao tính sao?|Xe chạy thử||XN
+>Test-ride bikes: how to account for wear?
+Ba điều cần tính.|3 điều||N
+>Three things to count.
+Một: chọn một chiếc riêng làm xe thử.|Điều 1|Xe thử riêng|X|01 Chọn xe
+>One: pick one bike just for test rides.
+Hai: ghi số lần chạy, số cây số.|Điều 2|Ghi số|P|02 Ghi chép
+>Two: log rides and kilometers.
+Ba: sau vài tháng, bán xe thử với giá xe đã dùng.|Điều 3|Bán giá đã dùng|TI|03 Bán lại
+>Three: after months, sell it as used.
+Nói rõ với người mua đó là xe chạy thử.|Nói rõ||H
+>Tell the buyer clearly it was a demo.
+Đừng cho chạy thử xe mới nguyên hộp.|Đừng thử xe mới||C
+>Never test-ride boxed new bikes.
+Xe thử là chi phí bán hàng, tính trước thì không đau.|Tính trước||V
+>Demo bikes are a sales cost; plan it, no pain.
+@124|4
+Thầy ơi, có mẫu bán chạy quá, dồn hết vốn nhập không?|Dồn vốn mẫu chạy||K
+>Teacher, one model sells great. All-in on it?
+Đừng, bán chạy hôm nay chưa chắc chạy mãi.|Chưa chắc mãi||N
+>No, a hit today may not last.
+Hãng ra mẫu mới, đối thủ giảm giá, là chững liền.|Dễ chững||C
+>A new model or rival discount, and it stalls.
+Nhập thêm vừa phải, giữ tiền cho mẫu khác.|Vừa phải||TI
+>Add moderately, keep money for others.
+Theo dõi mỗi tuần bán được bao nhiêu.|Theo dõi tuần||P
+>Track weekly sales.
+Thấy chậm lại là ngưng nhập.|Chậm là ngưng||D
+>When it slows, stop ordering.
+Đừng bỏ hết trứng vào một giỏ.|Nhiều giỏ||X
+>Don't put all eggs in one basket.
+Ăn chắc mặc bền, tiệm đi lâu.|Ăn chắc||V
+>Play it steady, the shop lasts.
+@125|1
+Khách chốt mua, mà tìm xe trong kho mất nửa tiếng.|Tìm xe lâu||O
+>A customer buys, but finding the bike takes half an hour.
+Khách đứng chờ, nguội luôn niềm vui.|Khách nguội||C
+>They wait, and the joy cools off.
+Xếp kho theo mẫu, theo màu, có bảng ghi.|Xếp theo mẫu||G
+>Arrange by model and color, with a chart.
+Mẫu bán chạy để gần cửa kho.|Chạy để gần||X
+>Best-sellers near the storage door.
+Lối đi trong kho đủ rộng dắt xe ra.|Lối rộng||XN
+>Aisles wide enough to wheel bikes out.
+Mỗi xe có thẻ treo ghi mẫu, màu, ngày nhập.|Thẻ treo||P
+>Each bike has a tag: model, color, date.
+Khách chốt là năm phút sau có xe.|Năm phút có xe||H
+>Five minutes after the sale, the bike is ready.
+Kho gọn, khách vui, tiệm nhanh.|Kho gọn||V
+>Tidy storage, happy customers, fast shop.
+@126|2
+Lô hàng mới có một chiếc thắng không ăn.|Thắng không ăn||XN
+>One bike in a new batch had weak brakes.
+Anh Tài định cứ bày, khách mua thì sửa sau.|Định bày luôn||C
+>Tai planned to display it, fix it later.
+Thầy cản: xe lỗi phải xử lý trước khi bán.|Xử lý trước||N
+>I stopped him: fix faults before selling.
+Ghi lỗi, chụp ảnh, báo nhà cung cấp.|Báo nhà cung cấp||P
+>Log it, photograph it, tell the supplier.
+Sửa được thì sửa, ghi vào lý lịch xe.|Ghi lý lịch||G
+>Repair if possible, record it in the bike's history.
+Không sửa được thì đổi, không bán.|Không bán xe lỗi||X
+>If not, exchange it, don't sell it.
+Một chiếc lỗi tới tay khách là một lời đồn xấu.|Lời đồn xấu||H
+>One faulty bike sold is one bad rumor.
+Xe ra khỏi tiệm phải an toàn.|An toàn trước||V
+>Every bike leaving must be safe.
+@127|3
+Phụ tùng thay thế, nên để sẵn món nào?|Phụ tùng sẵn||G
+>Which spare parts to keep on hand?
+Ba nhóm cần có.|3 nhóm||N
+>Three groups you need.
+Một: má phanh, ruột, vỏ xe, hay mòn nhất.|Nhóm 1|Hay mòn|X|01 Hao mòn
+>One: brake pads, tubes, tires, fastest wearing.
+Hai: bóng đèn, còi, công tắc, rẻ mà hay hư.|Nhóm 2|Rẻ hay hư|P|02 Điện nhỏ
+>Two: bulbs, horns, switches, cheap but fragile.
+Ba: sạc dự phòng đúng loại mỗi hãng.|Nhóm 3|Sạc|S|03 Sạc
+>Three: spare chargers for each brand.
+Món đắt như pin, mô tơ thì đặt khi cần.|Món đắt đặt sau||TI
+>Expensive ones like batteries: order when needed.
+Khách sửa xong trong ngày, quay lại mua xe.|Sửa trong ngày||H
+>Fixed same day, they come back to buy.
+Có sẵn món nhỏ là giữ được khách lớn.|Món nhỏ khách lớn||V
+>Small parts on hand keep big customers.
+@128|4
+Thầy ơi, pin dự phòng trong kho cất sao?|Cất pin dự phòng||K
+>Teacher, how to store spare batteries?
+Để chỗ khô, mát, xa nguồn nhiệt.|Khô mát||O
+>Dry, cool, away from heat.
+Không chất chồng, không để vật nặng đè lên.|Không chất chồng||C
+>Don't stack, nothing heavy on top.
+Giữ mức sạc vừa phải, kiểm mỗi tháng.|Kiểm tháng||S
+>Keep moderate charge, check monthly.
+Pin phồng, chảy dịch thì tách riêng, báo hãng ngay.|Pin phồng tách riêng||B
+>Swollen or leaking? Isolate, call the brand.
+Ghi ngày nhập trên từng pin.|Ghi ngày||P
+>Date every battery.
+Có bình chữa cháy gần kho pin.|Bình chữa cháy||G
+>Keep an extinguisher near battery storage.
+Pin là trái tim xe, cất như cất tiền.|Trái tim xe||V
+>The battery is the bike's heart, store it like cash.
+@129|1
+Hàng tồn cuối năm, tính từ tháng mười.|Tính từ tháng mười||D
+>Year-end stock: plan from October.
+Tháng mười xem mẫu nào còn nhiều.|Xem tồn||P
+>In October, see which models remain.
+Ngưng nhập mẫu đó, đẩy bán trước Tết.|Đẩy trước Tết||X
+>Stop ordering them, push before Tet.
+Tết khách mua nhiều, dễ xả nhất.|Tết dễ xả||K
+>Tet brings buyers, easiest to clear.
+Đầu năm hãng ra mẫu mới, xe cũ khó bán hơn.|Đầu năm khó||C
+>New year brings new models, old ones slow down.
+Tính trước hai tháng, không phải giảm sâu.|Không giảm sâu||TI
+>Two months' planning avoids deep cuts.
+Vào năm mới với kho gọn, tiền mặt dày.|Kho gọn tiền dày||Q
+>Enter the new year with lean stock, more cash.
+Lo xa thì đỡ lo gần.|Lo xa||V
+>Plan far, worry less.
+@130|2
+Tiệm vợ chồng chú Năm có hai người, không ai ghi sổ kho.|Không ai ghi||H
+>Nam and his wife run a shop, nobody logs stock.
+Ai cũng nghĩ người kia đã ghi.|Tưởng người kia ghi||C
+>Each thought the other did.
+Thầy đưa một mẫu sổ ba cột.|Sổ ba cột||N
+>I gave them a three-column book.
+Cột một ngày, cột hai mẫu xe, cột ba nhập hay bán.|Ba cột||P
+>Date, model, in or out.
+Treo sổ cạnh cửa kho, ai lấy xe thì ghi.|Treo cạnh kho||G
+>Hang it by the storage door, whoever takes a bike writes.
+Cuối tuần hai vợ chồng đếm chung, năm phút.|Đếm chung||X
+>Weekly, they count together, five minutes.
+Từ đó không còn cãi nhau xe đâu.|Hết cãi||T
+>No more arguing about missing bikes.
+Sổ đơn giản mà đều tay, hơn sổ hay mà bỏ xó.|Đơn giản đều tay||V
+>A simple book used daily beats a fancy one ignored.

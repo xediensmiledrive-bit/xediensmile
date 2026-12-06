@@ -1,0 +1,290 @@
+{
+ "ten": "Đề 117 - Dán nhãn ngày nhập cho từng chiếc xe",
+ "nhom": "Nhập hàng và tồn kho",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "01-phim-tu-lieu",
+ "khuon": "K1 Thầy giảng",
+ "nghi": 0.45,
+ "giong": "giong/tkt-117",
+ "canh": [
+  {
+   "loi": "Mỗi chiếc xe nhập vào, dán nhãn ngày nhập.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Label every bike with its arrival date.",
+   "tieu_de": "Nhãn ngày nhập",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhãn nhỏ, dán chỗ khách không thấy.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Small label, somewhere hidden.",
+   "tieu_de": "Dán chỗ kín",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhìn nhãn là biết xe nào nằm lâu.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "A glance tells which bikes are old stock.",
+   "tieu_de": "Biết xe nằm lâu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe vào trước bán trước.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "First in, first out.",
+   "tieu_de": "Vào trước bán trước",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe quá ba tháng thì đưa ra chỗ dễ thấy.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Over three months? Move it to a visible spot.",
+   "tieu_de": "Quá ba tháng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Kiểm pin những xe nằm lâu.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Check batteries on long-stay bikes.",
+   "tieu_de": "Kiểm pin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một miếng nhãn rẻ, giữ được tiền vốn.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "A cheap label protects your capital.",
+   "tieu_de": "Nhãn rẻ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thứ tự rõ thì kho không già.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Clear order keeps stock from aging.",
+   "tieu_de": "Kho không già",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

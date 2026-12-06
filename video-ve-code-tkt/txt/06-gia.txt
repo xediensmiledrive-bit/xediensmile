@@ -1,0 +1,340 @@
+@131|1
+Định giá bán lẻ, đừng chỉ cộng thêm cho tròn.|Định giá||TI
+>Setting retail price: don't just round it up.
+Bắt đầu từ giá vốn, cộng phí vận chuyển.|Giá vốn cộng phí||P
+>Start from cost, add shipping.
+Cộng quà tặng, phí bảo hành mình chịu.|Cộng quà, bảo hành||S
+>Add gifts and warranty costs you cover.
+Cộng phần chi phí tiệm chia cho mỗi chiếc.|Chi phí tiệm||T
+>Add your share of shop overhead per bike.
+Rồi mới cộng phần lời mình muốn.|Rồi mới cộng lời||G
+>Then add the profit you want.
+So với giá hãng đề nghị và giá khu mình.|So giá||O
+>Compare with suggested and local prices.
+Giá tròn đẹp mà lỗ thì tròn cũng vô ích.|Tròn mà lỗ||C
+>A round price that loses money is useless.
+Tính ra con số thật, rồi mới làm đẹp con số.|Số thật trước||N
+>Find the real number first, then make it neat.
+@132|4
+Thầy ơi, khách cầm điện thoại nói trên mạng rẻ hơn.|Trên mạng rẻ hơn||K
+>Teacher, customers say it's cheaper online.
+Đừng cãi, hỏi khách xem chỗ đó bán kèm gì.|Hỏi kèm gì||N
+>Don't argue, ask what's included there.
+Có bảo hành tại chỗ không, có giao tận nhà không.|Bảo hành tại chỗ||S
+>On-site warranty? Home delivery?
+Kể ra cái tiệm mình có: sửa ngay, đổi pin, kiểm định kỳ.|Tiệm có gì||G
+>List what you offer: quick repairs, battery swap, checkups.
+Chênh ít thì khách hiểu, chọn chỗ gần nhà.|Chênh ít||H
+>Small gap? They'll choose the nearby shop.
+Chênh nhiều thì xem lại giá nhập của mình.|Chênh nhiều||TI
+>Big gap? Check your own cost.
+Tặng thêm dịch vụ thay vì giảm giá.|Tặng dịch vụ||XN
+>Add service instead of cutting price.
+Khách mua giá, mà ở lại vì người.|Ở lại vì người||V
+>They come for price, stay for people.
+@133|2
+Tiệm bên cạnh phá giá, anh Toàn sốt ruột.|Bên cạnh phá giá||D
+>The shop next door slashed prices, Toan got anxious.
+Anh tính giảm theo, còn thấp hơn.|Tính giảm theo||C
+>He planned to undercut them.
+Thầy hỏi: giảm theo rồi lời còn bao nhiêu?|Còn lời không||N
+>I asked: after cutting, what profit is left?
+Tiệm bên kia có khi đang xả hàng, không giữ được lâu.|Không giữ được lâu||B
+>They might be clearing stock, can't last.
+Anh Toàn giữ giá, tăng chăm sóc, bảo dưỡng miễn phí.|Giữ giá tăng chăm||G
+>Toan held prices, added care and free maintenance.
+Khách so ra, thấy ở anh yên tâm hơn.|Yên tâm hơn||H
+>Customers compared and felt safer with him.
+Hai tháng sau, tiệm bên kia trở lại giá cũ.|Trở lại giá cũ||T
+>Two months later, the other shop went back to normal.
+Đua giá là đua xuống, đua dịch vụ là đua lên.|Đua dịch vụ||V
+>A price race goes down, a service race goes up.
+@134|3
+Tặng quà thay vì giảm giá, lợi ba điều.|Tặng quà||XN
+>Gifts instead of discounts: three benefits.
+Ba điều lợi.|3 lợi||N
+>Three gains.
+Một: giá niêm yết giữ nguyên, không mất giá.|Lợi 1|Giữ giá|X|01 Giá
+>One: listed price stays, no devaluation.
+Hai: quà có giá trị với khách, mình mua sỉ rẻ hơn.|Lợi 2|Mua sỉ rẻ|TI|02 Chi phí
+>Two: gifts feel valuable, cost you less wholesale.
+Ba: quà như nón, áo mưa có in tên tiệm, đi đâu cũng quảng cáo.|Lợi 3|Quảng cáo đi động|K|03 Quảng bá
+>Three: branded helmets and raincoats advertise everywhere.
+Chọn quà khách thật sự cần.|Quà cần thiết||H
+>Pick gifts customers truly need.
+Đừng tặng đồ dỏm, khách nhớ cái dỏm.|Đừng tặng đồ dỏm||C
+>No cheap junk, they'll remember it.
+Quà tốt là lời cảm ơn có ích.|Quà có ích||V
+>A good gift is a useful thank-you.
+@135|1
+Giá niêm yết rõ ràng, khách tin hơn.|Niêm yết rõ||X
+>Clear listed prices build trust.
+Mỗi xe một bảng giá, in rõ, dễ đọc.|Bảng giá in||P
+>Each bike, a printed, readable price tag.
+Ghi luôn quà kèm, bảo hành bao lâu.|Ghi quà và bảo hành||S
+>Include gifts and warranty length.
+Khách không phải hỏi, đỡ ngại.|Đỡ ngại hỏi||H
+>Customers needn't ask, less awkward.
+Ai hỏi cũng một giá, không phân biệt.|Một giá||G
+>Same price for everyone.
+Khách lớn tuổi, khách ít nói càng thích.|Khách ít nói thích||K
+>Older and quiet customers love it.
+Giá rõ thì người bán đỡ phải nói dối.|Đỡ nói dối||N
+>Clear prices spare sellers from fibbing.
+Thật thà từ cái bảng giá.|Thật từ bảng giá||V
+>Honesty starts at the price tag.
+@136|2
+Khách mua xe xong là đi, tiệm anh Dũng chỉ lời mỏng.|Lời mỏng||TI
+>Customers bought and left, Dung earned thin margins.
+Thầy gợi ý: bán kèm phụ kiện khách thật sự cần.|Bán kèm||N
+>I suggested: bundle accessories they need.
+Nón bảo hiểm vừa đầu, khóa chống trộm, áo mưa.|Phụ kiện cần||XN
+>A fitting helmet, an anti-theft lock, a raincoat.
+Gói sẵn thành bộ, giá bộ tốt hơn mua lẻ.|Gói thành bộ||P
+>Bundle them, cheaper than separately.
+Anh Dũng nói lợi ích, không ép.|Nói lợi ích||H
+>Dung explained benefits, didn't push.
+Khách thấy đáng, mua luôn cả bộ.|Mua cả bộ||G
+>Customers saw the value and took the set.
+Lời mỗi đơn tăng, khách lại vui vì đủ đồ.|Lời tăng khách vui||T
+>Profit per sale rose, customers happy with everything.
+Bán kèm đúng là giúp khách, không phải móc túi.|Giúp khách||V
+>Right bundling helps customers, not picks pockets.
+@137|4
+Thầy ơi, khách trả giá dữ quá, giữ giá sao?|Khách trả giá||K
+>Teacher, a customer haggles hard. How to hold price?
+Nghe hết, đừng cắt ngang.|Nghe hết||N
+>Listen fully, don't interrupt.
+Giải thích giá gồm những gì: bảo hành, quà, dịch vụ.|Giá gồm gì||S
+>Explain what's included: warranty, gifts, service.
+Giữ giá, nhưng thêm một món nhỏ cho vui lòng.|Thêm món nhỏ||XN
+>Hold price, add a small extra.
+Đưa lựa chọn: mẫu thấp hơn hợp túi tiền hơn.|Mẫu thấp hơn||X
+>Offer a cheaper model that fits the budget.
+Khách đi rồi vẫn chào vui, mời lần sau.|Chào vui||H
+>If they leave, smile and invite them back.
+Nhiều người đi một vòng rồi quay lại vì tiệm giữ giá thật.|Quay lại||T
+>Many return because your price was honest.
+Giữ giá bằng sự tử tế, không bằng sự cứng.|Tử tế||V
+>Hold price with kindness, not stiffness.
+@138|1
+Bán xe lời mỏng, kiếm lại ở dịch vụ.|Lời ở dịch vụ||G
+>Thin margins on bikes? Earn back in service.
+Bảo dưỡng định kỳ, thay má phanh, thay lốp.|Bảo dưỡng||P
+>Regular maintenance, brake pads, tires.
+Kiểm pin, thay pin khi chai.|Kiểm và thay pin||S
+>Battery checks and replacements.
+Khách mua xe ở mình, nhớ hẹn ngày bảo dưỡng.|Hẹn bảo dưỡng||H
+>Remind buyers of their service dates.
+Mỗi lần tới là một lần mình chăm, một lần có lời.|Mỗi lần tới||T
+>Each visit is care, and a bit of profit.
+Thợ giỏi, làm nhanh, giá rõ, khách quay lại mãi.|Thợ giỏi||XN
+>Good, fast, fair mechanics keep them coming.
+Xe là lần đầu, dịch vụ là cả chục năm.|Cả chục năm||Q
+>The bike is once, service lasts a decade.
+Tiệm sống bền nhờ khách quay lại.|Khách quay lại||V
+>Shops survive on returning customers.
+@139|3
+Giá cho khách quen, giá cho khách mới, có nên khác?|Khách quen khách mới||H
+>Different prices for regulars and new customers?
+Giữ ba nguyên tắc.|3 nguyên tắc||N
+>Keep three principles.
+Một: giá niêm yết ai cũng như ai.|Nguyên tắc 1|Một giá|X|01 Giá chung
+>One: listed price is the same for all.
+Hai: khách quen được ưu đãi bằng dịch vụ.|Nguyên tắc 2|Ưu đãi dịch vụ|S|02 Ưu đãi
+>Two: regulars get service perks.
+Bảo dưỡng ưu tiên, kiểm tra miễn phí, quà sinh nhật.|Ưu tiên||P
+>Priority service, free checks, birthday gifts.
+Ba: khách giới thiệu bạn thì cả hai cùng có quà.|Nguyên tắc 3|Giới thiệu có quà|K|03 Giới thiệu
+>Three: referrals earn gifts for both.
+Khách mới không thấy bị thiệt, khách cũ thấy được thương.|Ai cũng vui||G
+>New feel fair, old feel valued.
+Thương khách quen bằng việc làm, không bằng giá rẻ.|Thương bằng việc||V
+>Love regulars through deeds, not discounts.
+@140|2
+Hãng tung khuyến mãi lớn, chị Thảo mừng mà lo.|Khuyến mãi hãng||X
+>The brand launched a big promo, Thao was glad but worried.
+Mừng vì khách đông, lo vì không biết hãng bù cho tiệm ra sao.|Hãng bù sao||C
+>Glad for crowds, worried about brand compensation.
+Thầy khuyên: hỏi rõ bằng văn bản, ai chịu phần giảm.|Ai chịu phần giảm||N
+>I advised: get in writing who pays the discount.
+Hãng bù thì tiệm bán mạnh, giữ được lời.|Hãng bù||TI
+>If the brand covers it, sell hard, keep margin.
+Tiệm phải tự chịu thì tính kỹ từng chiếc.|Tự chịu tính kỹ||P
+>If you bear it, count each bike.
+Tận dụng lúc đông khách để xin số điện thoại.|Xin số điện thoại||H
+>Use the crowds to collect phone numbers.
+Hết đợt, chị Thảo có thêm cả trăm khách để chăm.|Thêm khách chăm||T
+>After it, Thao had many new customers to care for.
+Khuyến mãi qua đi, khách quen ở lại.|Khách ở lại||V
+>Promos end, regulars stay.
+@141|4
+Thầy ơi, tiệm vắng một tuần, có nên giảm giá?|Vắng một tuần||K
+>Teacher, a slow week. Should I cut prices?
+Khoan, một tuần vắng chưa nói lên gì.|Chưa nói lên gì||N
+>Wait, one slow week means nothing yet.
+Xem lại: thời tiết, mùa, đường sá, đối thủ.|Xem lý do||O
+>Check weather, season, roads, rivals.
+Giảm vì hoảng, khách quen giá giảm.|Giảm vì hoảng||C
+>Panic cuts teach customers lower prices.
+Thay vì giảm, đăng bài, gọi khách cũ hỏi thăm.|Gọi khách cũ||P
+>Instead, post and call past customers.
+Mời khách cũ bảo dưỡng miễn phí, họ dẫn người mới tới.|Mời bảo dưỡng||H
+>Offer free checkups, they bring new people.
+Vắng là lúc chăm khách, không phải lúc phá giá.|Lúc chăm khách||G
+>Slow time is for care, not price cuts.
+Bình tĩnh qua tuần vắng, tuần sau khác.|Bình tĩnh||V
+>Stay calm, next week is different.
+@142|1
+Khách đổi xe cũ lấy xe mới, định giá sao cho chắc?|Định giá xe cũ||XN
+>Trade-ins: how to value used bikes safely?
+Kiểm pin trước tiên, pin chiếm phần lớn giá trị.|Kiểm pin trước||S
+>Check the battery first, it's most of the value.
+Xem khung, thắng, mô tơ, giấy tờ.|Xem khung giấy tờ||G
+>Check frame, brakes, motor, papers.
+Hỏi xe đi bao lâu, sửa gì rồi.|Hỏi lịch sử||H
+>Ask age and repair history.
+Định giá có tính tiền sửa lại để bán.|Tính tiền sửa||P
+>Factor in refurbishing costs.
+Nói rõ cách tính cho khách nghe.|Nói rõ cách tính||N
+>Explain your math to the customer.
+Thiếu giấy tờ thì không nhận.|Thiếu giấy không nhận||C
+>No papers, no deal.
+Định giá thật, khách đổi vui, tiệm bán lại không lỗ.|Định giá thật||V
+>Fair valuation: happy trade-in, no loss on resale.
+@143|3
+Bán xe thanh lý, mà không làm mất giá mẫu mới?|Thanh lý||X
+>Clearance sales without devaluing new models?
+Làm ba điều.|3 điều||N
+>Do three things.
+Một: để xe thanh lý góc riêng, bảng ghi rõ.|Điều 1|Góc riêng|T|01 Khu riêng
+>One: separate corner, clearly marked.
+Hai: nói rõ vì sao thanh lý: trầy, đời cũ, xe thử.|Điều 2|Nói lý do|H|02 Lý do
+>Two: say why: scratched, older, demo.
+Ba: giá mẫu mới giữ nguyên, không giảm theo.|Điều 3|Giữ giá mới|TI|03 Giá mới
+>Three: new model prices stay put.
+Khách hiểu xe thanh lý rẻ là có lý do.|Rẻ có lý do||G
+>Customers get that clearance is cheap for a reason.
+Đừng thanh lý liên tục, khách chờ giảm mới mua.|Đừng liên tục||C
+>Don't clear constantly, they'll wait for sales.
+Thanh lý gọn, rõ, đúng lúc.|Gọn rõ đúng lúc||V
+>Clear neatly, clearly, timely.
+@144|2
+Khách sửa xe xong, tính tiền, giật mình vì đắt.|Giật mình vì giá||C
+>Repair done, customer shocked at the bill.
+Anh Kha báo giá miệng, khách không nhớ.|Báo miệng||H
+>Kha quoted verbally, the customer forgot.
+Thầy chỉ: niêm yết giá sửa những món hay làm.|Niêm yết giá sửa||N
+>I showed: post prices for common repairs.
+Thay má phanh, vá lốp, thay đèn, bảng ghi rõ.|Bảng giá sửa||P
+>Brake pads, tire patch, bulbs, clearly listed.
+Món lớn thì kiểm trước, báo giá, khách đồng ý mới làm.|Báo giá trước||G
+>Big jobs: inspect, quote, work only with consent.
+Phát sinh thêm thì gọi khách hỏi lại.|Phát sinh gọi lại||XN
+>Unexpected extras? Call first.
+Từ đó khách tin, không còn giật mình.|Hết giật mình||T
+>Since then, trust and no surprises.
+Giá rõ trước, tiền nhận sau, không ai buồn.|Không ai buồn||V
+>Price first, pay after, nobody upset.
+@145|4
+Thầy ơi, khách mua hai chiếc, bớt sao cho hợp lý?|Mua hai chiếc||K
+>Teacher, a customer buys two. What's a fair discount?
+Tính lời cả hai chiếc trước khi nói bớt.|Tính lời trước||P
+>Count profit on both before discounting.
+Bớt vừa đủ để khách thấy được quý.|Vừa đủ||TI
+>Enough to show appreciation.
+Hoặc tặng thêm phụ kiện cho cả hai.|Tặng phụ kiện||XN
+>Or add accessories for both.
+Giao cùng lúc, hướng dẫn cả nhà dùng xe.|Hướng dẫn cả nhà||H
+>Deliver together, teach the whole family.
+Khách mua hai chiếc thường là cả gia đình tin mình.|Cả nhà tin||T
+>Two bikes often means a whole family's trust.
+Chăm kỹ, họ giới thiệu cả họ hàng.|Giới thiệu họ hàng||K
+>Care well, they'll refer relatives.
+Bớt có tính toán, chăm không tính toán.|Chăm hết lòng||V
+>Discount with math, care without.
+@146|1
+Tính lời trên từng chiếc, đừng tính trên tổng.|Lời từng chiếc||P
+>Count profit per bike, not in total.
+Tổng tháng có lời, chưa chắc chiếc nào cũng lời.|Tổng chưa chắc||TI
+>A profitable month doesn't mean every bike was.
+Có mẫu lời dày, có mẫu lỗ mà mình không biết.|Mẫu lỗ ngầm||C
+>Some fat margins hide losing models.
+Ghi giá nhập, giá bán, quà, phí từng chiếc.|Ghi từng chiếc||G
+>Log cost, price, gifts, fees per bike.
+Thấy mẫu lỗ thì ngưng hoặc sửa giá.|Ngưng hoặc sửa giá||X
+>Losing model? Stop or reprice.
+Dồn sức cho mẫu lời tốt mà khách cũng thích.|Dồn mẫu tốt||Q
+>Focus on profitable models customers like.
+Nhìn chi tiết mới thấy tiền rò ở đâu.|Thấy tiền rò||N
+>Details reveal where money leaks.
+Từng chiếc lời thì cả tiệm lời.|Từng chiếc lời||V
+>Every bike profitable, the whole shop profitable.
+@147|2
+Cuối tháng thiếu vài chiếc mới đạt chỉ tiêu hãng.|Thiếu chỉ tiêu||D
+>Month-end, a few bikes short of the brand target.
+Anh Lực giảm mạnh để bán cho đủ số.|Giảm mạnh||TI
+>Luc slashed prices to hit the number.
+Đạt chỉ tiêu, mà tháng sau khách đòi giá đó.|Khách đòi giá đó||C
+>Hit the target, but next month customers wanted that price.
+Thầy nói: tính xem thưởng chỉ tiêu có bù phần giảm không.|Thưởng có bù không||N
+>I say: does the target bonus cover the discount?
+Bù được thì giảm có giới hạn, có hạn chót.|Có giới hạn||P
+>If yes, discount with limits and a deadline.
+Không bù thì thôi, giữ giá, tháng sau cố.|Giữ giá||G
+>If not, hold price, try next month.
+Bán cho đủ số mà mất giá là được ít mất nhiều.|Được ít mất nhiều||B
+>Hitting numbers but losing price value: small gain, big loss.
+Chỉ tiêu là của hãng, giá là của mình.|Giá là của mình||V
+>Targets are the brand's, prices are yours.
+@148|3
+Giá bán online và tại tiệm, có nên khác nhau?|Online và tại tiệm||P
+>Online vs in-store prices: should they differ?
+Ba điều cần cân.|3 điều||N
+>Three things to weigh.
+Một: khách so giá trên mạng, chênh nhiều là mất tin.|Điều 1|Chênh mất tin|C|01 Niềm tin
+>One: big gaps online kill trust.
+Hai: bán online có phí giao, phí sàn.|Điều 2|Phí online|TI|02 Chi phí
+>Two: online has delivery and platform fees.
+Ba: tại tiệm có chạy thử, có tư vấn tận tay.|Điều 3|Tại tiệm có thử|XN|03 Trải nghiệm
+>Three: in-store has test rides and hands-on advice.
+Tốt nhất giữ một giá, khác nhau ở quà và dịch vụ.|Một giá khác quà||G
+>Best: one price, differ in gifts and service.
+Khách đến tiệm thì tặng kiểm tra xe miễn phí.|Đến tiệm có quà||H
+>In-store buyers get a free checkup.
+Một giá mọi nơi, khách khỏi nghi.|Một giá mọi nơi||V
+>One price everywhere, no doubts.
+@149|1
+Giao xe tận nhà, thu phí hay miễn?|Phí giao xe||XN
+>Home delivery: charge or free?
+Gần tiệm thì miễn, coi như chăm khách.|Gần thì miễn||K
+>Nearby: free, as customer care.
+Xa thì thu theo cây số, báo trước rõ ràng.|Xa thì thu||O
+>Far: charge per kilometer, stated upfront.
+Có thể gộp phí giao vào giá, ghi miễn phí giao.|Gộp vào giá||TI
+>Or include it in the price, label it free.
+Giao xe là dịp hướng dẫn tận nơi, sạc ở đâu, cất ở đâu.|Hướng dẫn tận nơi||S
+>Delivery is a chance to teach charging and storage.
+Người giao lịch sự, đúng giờ, là quảng cáo sống.|Quảng cáo sống||H
+>Polite, punctual delivery is living advertising.
+Chụp ảnh khách nhận xe, xin phép đăng.|Ảnh nhận xe||P
+>Photo the handover, ask to post it.
+Thu hay miễn đều được, miễn rõ và chu đáo.|Rõ và chu đáo||V
+>Either way, be clear and caring.
+@150|4
+Thầy ơi, khi nào nên tăng giá dịch vụ sửa?|Tăng giá dịch vụ||K
+>Teacher, when should I raise repair prices?
+Khi phụ tùng, công thợ tăng mà mình gánh lâu rồi.|Chi phí tăng||TI
+>When parts and labor costs rose long ago.
+Khi thợ giỏi hơn, làm nhanh hơn, có bảo hành sửa.|Tay nghề lên||G
+>When skills grew, work is faster, repairs are warrantied.
+Báo trước cho khách quen ít nhất vài tuần.|Báo trước||P
+>Tell regulars weeks in advance.
+Tăng vừa phải, giải thích lý do thật.|Giải thích thật||H
+>Raise modestly, explain honestly.
+Kèm thêm cái mới: kiểm tra kỹ hơn, bảo hành dài hơn.|Kèm cái mới||S
+>Add something: deeper checks, longer warranty.
+Khách chịu trả thêm khi thấy được thêm.|Thấy được thêm||XN
+>They'll pay more when they get more.
+Giá đi cùng giá trị, khách không bỏ đi.|Giá đi cùng giá trị||V
+>Price that matches value keeps customers.

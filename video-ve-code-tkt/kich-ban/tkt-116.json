@@ -1,0 +1,297 @@
+{
+ "ten": "Đề 116 - Nhập theo mùa hay nhập đều mỗi tháng",
+ "nhom": "Nhập hàng và tồn kho",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-116",
+ "canh": [
+  {
+   "loi": "Thầy ơi, nhập theo mùa hay nhập đều mỗi tháng?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, buy seasonally or evenly each month?",
+   "tieu_de": "Theo mùa hay đều",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Mẫu bán đều quanh năm thì nhập đều.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Year-round sellers: buy evenly.",
+   "tieu_de": "Bán đều nhập đều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mùa tựu trường, Tết thì nhập thêm trước một tháng.",
+   "nen": "sang",
+   "hinh": [
+    "cau-thang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cau-thang",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "leo",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Before school season and Tet, add stock a month early.",
+   "tieu_de": "Nhập trước mùa",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hết mùa thì giảm, đừng ôm.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "After the season, cut back, don't hoard.",
+   "tieu_de": "Hết mùa giảm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xem sổ năm ngoái, tháng nào bán mạnh.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Check last year's book for strong months.",
+   "tieu_de": "Xem sổ cũ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Năm đầu chưa có sổ, hỏi người làm sỉ.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "First year, no records? Ask a wholesaler.",
+   "tieu_de": "Hỏi người làm sỉ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhập theo nhịp khách, tiền không bị đọng.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Follow customer rhythm, money won't get stuck.",
+   "tieu_de": "Theo nhịp khách",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hàng tới đúng lúc là hàng có lời.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Stock that arrives on time is stock that profits.",
+   "tieu_de": "Đúng lúc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

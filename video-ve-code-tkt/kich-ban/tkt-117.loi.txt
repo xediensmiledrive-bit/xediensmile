@@ -1,0 +1,9 @@
+01. Mỗi chiếc xe nhập vào, dán nhãn ngày nhập.
+02. Nhãn nhỏ, dán chỗ khách không thấy.
+03. Nhìn nhãn là biết xe nào nằm lâu.
+04. Xe vào trước bán trước.
+05. Xe quá ba tháng thì đưa ra chỗ dễ thấy.
+06. Kiểm pin những xe nằm lâu.
+07. Một miếng nhãn rẻ, giữ được tiền vốn.
+08. Thứ tự rõ thì kho không già.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

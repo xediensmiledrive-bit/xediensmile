@@ -1,0 +1,9 @@
+01. Tính lời trên từng chiếc, đừng tính trên tổng.
+02. Tổng tháng có lời, chưa chắc chiếc nào cũng lời.
+03. Có mẫu lời dày, có mẫu lỗ mà mình không biết.
+04. Ghi giá nhập, giá bán, quà, phí từng chiếc.
+05. Thấy mẫu lỗ thì ngưng hoặc sửa giá.
+06. Dồn sức cho mẫu lời tốt mà khách cũng thích.
+07. Nhìn chi tiết mới thấy tiền rò ở đâu.
+08. Từng chiếc lời thì cả tiệm lời.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

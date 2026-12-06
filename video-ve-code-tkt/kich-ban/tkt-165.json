@@ -1,0 +1,309 @@
+{
+ "ten": "Đề 165 - Khách hỏi giá qua điện thoại, giữ khách đến tiệm",
+ "nhom": "Bán hàng tại tiệm",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-165",
+ "canh": [
+  {
+   "loi": "Khách gọi hỏi giá qua điện thoại, giữ khách đến tiệm.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Price inquiry by phone: get them to the shop.",
+   "tieu_de": "Hỏi giá qua điện thoại",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Làm ba điều.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Do three things.",
+   "tieu_de": "3 điều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: báo giá thật, đừng né.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "One: give the real price, don't dodge.",
+   "tieu_de": "Điều 1",
+   "so": "Báo giá thật",
+   "chuong": "01 Giá",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: hỏi khách cần xe làm gì, gợi ý thêm mẫu hợp.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Two: ask their use, suggest fitting models.",
+   "tieu_de": "Điều 2",
+   "so": "Gợi ý mẫu",
+   "chuong": "02 Tư vấn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: mời tới chạy thử, hẹn giờ cụ thể.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Three: invite a test ride at a set time.",
+   "tieu_de": "Điều 3",
+   "so": "Hẹn giờ",
+   "chuong": "03 Hẹn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Gửi định vị tiệm, nhắn nhắc trước giờ hẹn.",
+   "nen": "ngay",
+   "hinh": [
+    "toa-nha",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Send the location, remind before the visit.",
+   "tieu_de": "Gửi định vị",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tới nơi, gọi đúng tên khách, chuẩn bị sẵn xe.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "On arrival, greet by name, bike ready.",
+   "tieu_de": "Gọi đúng tên",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cuộc gọi tốt là nửa đường tới chốt đơn.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "A good call is halfway to a sale.",
+   "tieu_de": "Nửa đường",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

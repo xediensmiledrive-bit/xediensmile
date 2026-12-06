@@ -1,0 +1,9 @@
+01. Khách chốt mua, mà tìm xe trong kho mất nửa tiếng.
+02. Khách đứng chờ, nguội luôn niềm vui.
+03. Xếp kho theo mẫu, theo màu, có bảng ghi.
+04. Mẫu bán chạy để gần cửa kho.
+05. Lối đi trong kho đủ rộng dắt xe ra.
+06. Mỗi xe có thẻ treo ghi mẫu, màu, ngày nhập.
+07. Khách chốt là năm phút sau có xe.
+08. Kho gọn, khách vui, tiệm nhanh.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

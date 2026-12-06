@@ -2,7 +2,8 @@
 # Dòng "@31|3" mở đề 31 khuôn 3. Dòng cảnh: loi|tieu_de|so|ma|chuong|hinh
 import json, sys, os, re
 CHOT = "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà."
-PC = {1: "02-bang-trang", 2: "04-giay-cat", 3: "10-chu-dong-ap-phich", 4: "07-mo-hinh-3d"}
+# 6 phong cách xoay (anh cho 5-7/kênh, 07/12): mỗi khuôn 1-2 phong cách, xen theo số đề chẵn lẻ
+PC = {1: ["02-bang-trang", "01-phim-tu-lieu"], 2: ["04-giay-cat", "04-giay-cat"], 3: ["10-chu-dong-ap-phich", "05-ban-ve-ky-thuat"], 4: ["07-mo-hinh-3d", "07-mo-hinh-3d"]}
 TEN_K = {1: "K1 Thầy giảng", 2: "K2 Tình huống", 3: "K3 Ba điều", 4: "K4 Hỏi đáp"}
 Y = 0.646
 def nguoi(tt, x, vao=0.0, **k): return {"nguoi": tt, "x": x, "y": Y, "co": k.pop("co", 2.25), "vao": vao, **k}
@@ -66,7 +67,7 @@ def tao(d, ten_de, nhom):
     canh.append({"loi": CHOT, "giong_doc": "nam", "nen": "sang", "tieu_de": "Thầy Kỳ Tuấn Xe Điện", "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.", "ket": True, "hinh": ["xe-dien"],
                  "dung": [{"vat": "chim", "x": .15, "y": .2, "co": 1.3, "vao": 0, "khong_nay": True}, vat("xe-dien", .55, co=.95), {"nguoi": "lai-xe", "x": .55, "y": .62, "co": 2.2, "vao": .2}]})
     return {"ten": f"Đề {d['so']} - {ten_de}", "nhom": nhom, "nguon": "Kinh nghiệm mở tiệm (không số liệu)", "kenh": "thay-ky-tuan",
-            "phong_cach": PC[d["k"]], "khuon": TEN_K[d["k"]], "nghi": 0.45, "giong": f"giong/tkt-{d['so']}", "canh": canh}
+            "phong_cach": PC[d["k"]][d["so"] % 2 if d["so"] != 31 else 0], "khuon": TEN_K[d["k"]], "nghi": 0.45, "giong": f"giong/tkt-{d['so']}", "canh": canh}
 if __name__ == "__main__":
     de = {}
     for ln in open("/mnt/project-files/video-chu-de/thay-ky-tuan-mo-tiem-300-de.csv", encoding="utf-8-sig").read().splitlines()[1:]:

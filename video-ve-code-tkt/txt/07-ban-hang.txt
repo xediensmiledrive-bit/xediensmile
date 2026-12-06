@@ -1,0 +1,340 @@
+@151|1
+Khách bước vô tiệm, mười giây đầu nói gì?|Mười giây đầu||K
+>A customer walks in. What to say in the first ten seconds?
+Đứng dậy, nhìn khách, chào một câu vui.|Đứng dậy chào||H
+>Stand up, look at them, greet warmly.
+Đừng hỏi ngay mua xe gì, khách giật mình.|Đừng hỏi ngay||C
+>Don't ask what they'll buy right away.
+Mời khách cứ xem thoải mái.|Cứ xem thoải mái||T
+>Invite them to browse freely.
+Đứng gần vừa đủ, khách cần là có mặt.|Gần vừa đủ||N
+>Stay close enough to help when needed.
+Thấy khách dừng lâu ở xe nào, giới thiệu xe đó.|Giới thiệu đúng xe||XN
+>When they linger at a bike, introduce it.
+Mười giây đầu là cảm giác, chưa phải bán hàng.|Cảm giác trước||G
+>The first ten seconds are feeling, not selling.
+Khách thấy dễ chịu thì mới ở lại nghe.|Dễ chịu ở lại||V
+>Comfortable customers stay to listen.
+@152|3
+Trước khi giới thiệu xe, hỏi khách ba câu.|Hỏi ba câu||H
+>Before showing bikes, ask three questions.
+Ba câu này.|3 câu||N
+>These three.
+Một: xe dùng cho ai đi, đi đâu.|Câu 1|Ai đi, đi đâu|K|01 Người dùng
+>One: who rides it, where to?
+Hai: mỗi ngày đi chừng bao xa.|Câu 2|Bao xa|O|02 Quãng đường
+>Two: roughly how far daily?
+Ba: anh chị dự tính chừng bao nhiêu tiền.|Câu 3|Ngân sách|TI|03 Túi tiền
+>Three: what budget are you thinking?
+Nghe xong mới chọn hai, ba mẫu hợp.|Chọn hai ba mẫu||X
+>Then pick two or three fitting models.
+Đừng giới thiệu cả tiệm, khách rối.|Đừng giới thiệu hết||C
+>Don't show the whole shop, they'll get lost.
+Hỏi đúng thì bán trúng.|Hỏi đúng bán trúng||V
+>Ask right, sell right.
+@153|2
+Chị Thu vào tiệm, mua xe cho con đi học.|Mua cho con||K
+>Thu came in to buy a bike for her child's school.
+Nhân viên giới thiệu xe nhanh, mạnh, đẹp.|Xe nhanh mạnh||X
+>The staff pitched fast, powerful, stylish bikes.
+Chị Thu lo lắng, định đi.|Chị lo lắng||C
+>Thu got worried, about to leave.
+Thầy ra nói: mua cho con, an toàn là đầu tiên.|An toàn đầu tiên||N
+>I stepped in: for a child, safety comes first.
+Tốc độ vừa phải, thắng tốt, đèn sáng, xe nhẹ dắt.|Vừa phải nhẹ dắt||XN
+>Moderate speed, good brakes, bright lights, light weight.
+Chỉ con cách sạc, cách khóa xe ở trường.|Chỉ con cách dùng||S
+>Teach the child charging and locking at school.
+Chị Thu yên tâm, mua luôn.|Yên tâm mua||H
+>Thu felt reassured and bought it.
+Bán cho con là bán cho nỗi lo của cha mẹ.|Nỗi lo cha mẹ||V
+>Selling for a child is easing a parent's worry.
+@154|4
+Thầy ơi, khách lớn tuổi mua xe, tư vấn sao?|Khách lớn tuổi||K
+>Teacher, how to advise older customers?
+Nói chậm, rõ, đừng dùng chữ khó.|Nói chậm rõ||N
+>Speak slowly and clearly, no jargon.
+Chọn xe thấp, nhẹ, dễ lên xuống.|Xe thấp nhẹ||XN
+>Choose low, light bikes, easy to mount.
+Chỉ từng nút một, để khách tự bấm thử.|Tự bấm thử||H
+>Show each button, let them press it.
+Cho chạy thử chỗ vắng, đi kèm bên cạnh.|Chạy thử chỗ vắng||V
+>Test ride somewhere quiet, walk alongside.
+Viết giấy hướng dẫn chữ to, dán trong cốp.|Giấy chữ to||P
+>Write large-print instructions for the seat box.
+Hẹn ghé lại kiểm tra sau một tuần.|Hẹn ghé lại||T
+>Schedule a checkup in a week.
+Kiên nhẫn với người lớn tuổi là cách bán bền nhất.|Kiên nhẫn||G
+>Patience with elders is the most lasting sale.
+@155|1
+Cho khách chạy thử, dặn trước mấy điều.|Chạy thử||XN
+>Before a test ride, give a few instructions.
+Đội nón bảo hiểm, tiệm có sẵn.|Đội nón||H
+>Wear a helmet, the shop has one.
+Chỉ tay ga, thắng, nút chế độ trước khi đi.|Chỉ nút trước||G
+>Show throttle, brakes, mode button first.
+Chạy trong đoạn đường quy định, gần tiệm.|Đường quy định||O
+>Ride only on the set route nearby.
+Ga từ từ, xe điện vọt nhanh hơn xe xăng.|Ga từ từ||C
+>Throttle gently, e-bikes surge faster than gas.
+Giữ giấy tờ tùy thân của khách cho an tâm hai bên.|Giữ giấy tờ||P
+>Hold an ID for both sides' peace of mind.
+Chạy xong hỏi khách thấy sao, nghe thật lòng.|Hỏi cảm nhận||T
+>After, ask how it felt, listen honestly.
+Chạy thử an toàn là bước chốt đơn chắc chắn.|Chạy thử an toàn||V
+>A safe test ride leads to a sure sale.
+@156|2
+Khách xem xe ưng ý, nói để về hỏi vợ.|Về hỏi vợ||H
+>A customer liked a bike, said he'd ask his wife.
+Nhân viên ép: nay có quà, mai hết.|Nhân viên ép||C
+>The staff pushed: gifts today, gone tomorrow.
+Khách khó chịu, đi luôn không quay lại.|Đi luôn||B
+>He got annoyed and never came back.
+Thầy dặn: khách muốn hỏi nhà, đừng ép.|Đừng ép||N
+>I say: if they want to ask family, don't push.
+Đưa tờ thông tin xe, giá, quà, số điện thoại.|Đưa tờ thông tin||P
+>Give a sheet with bike, price, gifts, phone.
+Mời cả nhà ghé chạy thử cuối tuần.|Mời cả nhà||K
+>Invite the family for a weekend test ride.
+Hôm sau khách quay lại với vợ, mua luôn.|Quay lại mua||XN
+>Next day he returned with his wife and bought.
+Tôn trọng việc nhà khách, khách tôn trọng tiệm mình.|Tôn trọng||V
+>Respect their family, they'll respect your shop.
+@157|3
+Khách đi cả nhà, ai là người quyết?|Cả nhà đi||K
+>A whole family comes in. Who decides?
+Để ý ba điều.|3 điều||N
+>Notice three things.
+Một: ai hỏi giá, người đó giữ tiền.|Điều 1|Ai hỏi giá|TI|01 Túi tiền
+>One: whoever asks the price holds the money.
+Hai: ai sẽ đi xe, người đó chọn kiểu.|Điều 2|Ai đi xe|XN|02 Người dùng
+>Two: whoever rides it picks the style.
+Ba: ai im lặng nhìn kỹ, có khi là người quyết cuối.|Điều 3|Người im lặng|H|03 Người quyết
+>Three: the quiet observer may decide last.
+Nói chuyện với cả nhà, đừng bỏ ai.|Đừng bỏ ai||G
+>Talk to everyone, leave no one out.
+Trẻ con đi theo, cho cầm thử chìa khóa, vui cả nhà.|Vui cả nhà||T
+>Let kids hold the key, the family enjoys it.
+Cả nhà vui thì quyết nhanh.|Cả nhà vui||V
+>Happy family, quick decision.
+@158|4
+Thầy ơi, khách bảo so sánh hai mẫu, con nói sao?|So sánh hai mẫu||K
+>Teacher, a customer wants two models compared.
+Nói thật ưu nhược từng mẫu, không chê hãng khác.|Nói ưu nhược||N
+>State each model's pros and cons honestly.
+Mẫu này pin bền hơn, mẫu kia nhẹ hơn.|Mỗi mẫu một mạnh||X
+>This one's battery lasts, that one's lighter.
+Hỏi lại khách cần cái nào hơn.|Hỏi khách cần gì||H
+>Ask which matters more to them.
+Chê hãng khác, khách nghĩ mình cũng sẽ chê họ sau lưng.|Đừng chê||C
+>Bash rivals and they'll think you'll bash them too.
+Để khách chạy thử cả hai.|Thử cả hai||XN
+>Let them test both.
+Khách tự chọn thì mua vui, không hối hận.|Tự chọn||T
+>Self-chosen purchases bring no regret.
+Người bán thật là người giúp chọn, không phải người ép.|Giúp chọn||V
+>An honest seller helps choose, never forces.
+@159|1
+Khách hỏi xe nào bền nhất, trả lời thật.|Xe nào bền nhất||K
+>Customers ask which bike lasts longest. Be honest.
+Bền là tùy cách dùng, cách sạc, cách giữ.|Tùy cách dùng||S
+>Durability depends on use, charging, care.
+Nói mẫu nào khung chắc, phụ tùng dễ thay.|Khung chắc||X
+>Say which has a sturdy frame and easy parts.
+Nói mẫu nào ở tiệm ít khách quay lại sửa nhất.|Ít sửa nhất||P
+>Say which brings fewest repairs in your experience.
+Đừng nói xe này đi mười năm không hư.|Đừng nói quá||C
+>Never claim ten years without a fault.
+Dặn cách dùng cho bền, như dặn người nhà.|Dặn như người nhà||H
+>Give care tips like you would to family.
+Khách nhớ người nói thật hơn người nói hay.|Nói thật||G
+>They remember honest sellers over smooth talkers.
+Bền xe nhờ cách dùng, bền khách nhờ lời thật.|Bền khách||V
+>Bikes last through care, customers through truth.
+@160|2
+Bà Sáu sợ xe điện cháy nổ, không dám mua.|Sợ cháy nổ||C
+>Old Mrs. Sau feared e-bike fires, wouldn't buy.
+Nhân viên nói: không sao đâu bà.|Không sao đâu||H
+>The staff said: don't worry.
+Bà càng lo, vì nghe như nói qua loa.|Càng lo||B
+>She worried more, it sounded dismissive.
+Thầy ra giải thích: cháy thường do sạc sai, sạc qua đêm, sạc dỏm.|Cháy do đâu||N
+>I explained: fires usually come from wrong, overnight, or fake chargers.
+Chỉ bà dùng sạc chính hãng, sạc chỗ thoáng, sạc đầy thì rút.|Sạc đúng||S
+>Use the original charger, ventilated spot, unplug when full.
+Viết ba điều đó ra giấy, dán cạnh ổ cắm ở nhà.|Dán cạnh ổ cắm||P
+>Write those three and stick them by the socket.
+Bà Sáu hiểu, yên tâm mua.|Yên tâm mua||XN
+>Mrs. Sau understood and bought it.
+Giải thích rõ thì nỗi sợ thành sự cẩn thận.|Sợ thành cẩn thận||V
+>Clear explanation turns fear into care.
+@161|3
+Khách hỏi xe đi được bao xa, đừng nói quá.|Đi bao xa||O
+>Customers ask the range. Don't exaggerate.
+Ba điều nên nói rõ.|3 điều||N
+>Three things to say clearly.
+Một: con số của hãng là đo trong điều kiện lý tưởng.|Điều 1|Số của hãng|P|01 Số hãng
+>One: brand figures are measured in ideal conditions.
+Hai: chở nặng, đường dốc, trời lạnh thì đi ít hơn.|Điều 2|Đi ít hơn|C|02 Thực tế
+>Two: heavy loads, hills, cold weather reduce it.
+Ba: pin dùng lâu năm cũng giảm dần.|Điều 3|Pin giảm dần|S|03 Theo năm
+>Three: batteries fade over years.
+Nói con số thực tế mình thấy khách đi.|Số thực tế||XN
+>Share the real numbers you see customers get.
+Khách đi được hơn mình nói thì vui, kém thì giận.|Hơn thì vui||H
+>Beat the promise, they're happy; fall short, they're angry.
+Hứa ít, làm nhiều.|Hứa ít làm nhiều||V
+>Promise less, deliver more.
+@162|4
+Thầy ơi, bán xe cho anh shipper, nói chuyện gì?|Bán cho shipper||K
+>Teacher, selling to a delivery rider. What to say?
+Nói chuyện chi phí mỗi ngày, họ tính rất kỹ.|Chi phí mỗi ngày||TI
+>Talk daily costs, they count carefully.
+Tiền sạc mỗi ngày so với tiền xăng.|Sạc so với xăng||S
+>Charging cost versus fuel cost.
+Pin đi đủ một ca không, có đổi pin nhanh không.|Đủ một ca||O
+>Does the battery last a shift? Quick swaps?
+Xe chở hàng nặng có chịu được không.|Chở nặng||XN
+>Can it handle heavy cargo?
+Sửa nhanh trong ngày, vì nghỉ một ngày là mất tiền.|Sửa nhanh||G
+>Same-day repairs, a lost day is lost money.
+Shipper hài lòng thì giới thiệu cả nhóm.|Giới thiệu cả nhóm||H
+>Happy riders refer their whole crew.
+Hiểu nghề của khách, bán được cho cả nghề.|Hiểu nghề khách||V
+>Understand their trade, sell to the whole trade.
+@163|1
+Khách đặt cọc rồi đổi ý, xử lý sao?|Cọc rồi đổi ý||P
+>A customer paid a deposit, then changed their mind.
+Hỏi lý do nhẹ nhàng, đừng trách.|Hỏi nhẹ nhàng||H
+>Ask gently why, don't blame.
+Nếu đổi mẫu khác trong tiệm, chuyển cọc qua luôn.|Chuyển cọc||X
+>If switching models in your shop, transfer the deposit.
+Nếu không mua nữa, làm theo điều ghi trên phiếu cọc.|Theo phiếu cọc||G
+>If canceling, follow what the deposit slip says.
+Vì vậy phiếu cọc phải ghi rõ từ đầu.|Ghi rõ từ đầu||TI
+>That's why deposit slips must be clear.
+Có lý do chính đáng, nên mềm mỏng.|Mềm mỏng||N
+>For good reasons, be flexible.
+Mất chút tiền cọc, giữ được tiếng tốt.|Giữ tiếng tốt||T
+>Lose a bit of deposit, keep a good name.
+Phiếu rõ, lòng rộng, ai cũng vui.|Phiếu rõ lòng rộng||V
+>Clear slips, generous heart, everyone's fine.
+@164|2
+Khách vào xem rồi đi, anh Phong không xin được số.|Khách xem rồi đi||K
+>Customers browse and leave, Phong never got numbers.
+Mất luôn cơ hội nhắn lại.|Mất cơ hội||C
+>No chance to follow up.
+Thầy chỉ: xin khéo bằng một món quà.|Xin khéo||N
+>I showed: ask smartly with a gift.
+Để lại số, tiệm gửi bảng giá, ảnh xe qua Zalo.|Gửi qua Zalo||P
+>Leave a number, get price list and photos.
+Có xe mới về, màu khách thích, tiệm báo liền.|Báo xe mới||XN
+>When their color arrives, the shop will tell them.
+Khách thấy có lợi, vui vẻ cho số.|Vui vẻ cho số||H
+>Seeing the benefit, they share happily.
+Nhắn thưa thôi, đừng làm phiền.|Nhắn thưa||D
+>Message rarely, don't pester.
+Một số điện thoại là một khách còn có thể quay lại.|Còn quay lại||V
+>A phone number is a customer who may return.
+@165|3
+Khách gọi hỏi giá qua điện thoại, giữ khách đến tiệm.|Hỏi giá qua điện thoại||P
+>Price inquiry by phone: get them to the shop.
+Làm ba điều.|3 điều||N
+>Do three things.
+Một: báo giá thật, đừng né.|Điều 1|Báo giá thật|TI|01 Giá
+>One: give the real price, don't dodge.
+Hai: hỏi khách cần xe làm gì, gợi ý thêm mẫu hợp.|Điều 2|Gợi ý mẫu|X|02 Tư vấn
+>Two: ask their use, suggest fitting models.
+Ba: mời tới chạy thử, hẹn giờ cụ thể.|Điều 3|Hẹn giờ|D|03 Hẹn
+>Three: invite a test ride at a set time.
+Gửi định vị tiệm, nhắn nhắc trước giờ hẹn.|Gửi định vị||O
+>Send the location, remind before the visit.
+Tới nơi, gọi đúng tên khách, chuẩn bị sẵn xe.|Gọi đúng tên||H
+>On arrival, greet by name, bike ready.
+Cuộc gọi tốt là nửa đường tới chốt đơn.|Nửa đường||V
+>A good call is halfway to a sale.
+@166|4
+Thầy ơi, chốt đơn sao cho khách không thấy bị ép?|Chốt không ép||K
+>Teacher, how to close without pressure?
+Hỏi khách còn băn khoăn gì không.|Còn băn khoăn||H
+>Ask if anything still worries them.
+Trả lời hết, đừng giấu.|Trả lời hết||N
+>Answer everything, hide nothing.
+Tóm lại giá, quà, bảo hành, giao xe khi nào.|Tóm lại||P
+>Summarize price, gifts, warranty, delivery.
+Hỏi nhẹ: mình chọn màu nào ạ?|Chọn màu nào||XN
+>Ask softly: which color would you like?
+Khách chưa sẵn sàng thì để khách nghĩ thêm.|Để khách nghĩ||D
+>Not ready? Let them think.
+Khách thấy được tôn trọng thì tự chốt.|Tự chốt||T
+>Respected customers close on their own.
+Chốt đơn là kết quả của tin tưởng, không phải của ép.|Kết quả của tin||V
+>A close comes from trust, not pressure.
+@167|1
+Khách mua lần hai, nhớ tên khách.|Nhớ tên khách||H
+>Second-time buyers: remember their name.
+Gọi tên là khách thấy mình được nhớ.|Được nhớ||K
+>Using their name shows they're remembered.
+Ghi sổ khách: tên, xe đã mua, ngày mua.|Sổ khách||P
+>Keep a log: name, bike, date.
+Hỏi thăm xe cũ chạy ra sao.|Hỏi thăm xe cũ||XN
+>Ask how the old bike is doing.
+Nhớ cả chuyện nhỏ: con đi học lớp mấy rồi.|Nhớ chuyện nhỏ||T
+>Remember small things: the child's grade.
+Khách quen được chào như người nhà.|Như người nhà||G
+>Regulars get greeted like family.
+Người ta quay lại chỗ mình được nhớ.|Quay lại chỗ nhớ||N
+>People return where they're remembered.
+Nhớ một cái tên, giữ một mối lâu dài.|Mối lâu dài||V
+>Remember a name, keep a lasting bond.
+@168|2
+Cuối ngày, anh Nam quên hết ai hỏi mà chưa mua.|Quên khách hỏi||D
+>At day's end, Nam forgot who asked but didn't buy.
+Mấy khách đó đi mua tiệm khác.|Mua tiệm khác||C
+>Those customers bought elsewhere.
+Thầy khuyên: cuối ngày ghi lại năm phút.|Ghi năm phút||N
+>I advised: five minutes of notes each night.
+Ghi tên, mẫu hỏi, lý do chưa mua.|Ghi lý do||P
+>Name, model, reason for not buying.
+Lý do giá thì báo khi có quà, lý do màu thì báo khi hàng về.|Báo đúng lúc||XN
+>Price reason? Tell them about gifts. Color? Tell them when it arrives.
+Sau một tháng, anh Nam chốt thêm được nhiều đơn từ sổ đó.|Chốt từ sổ||T
+>A month later, Nam closed many sales from that book.
+Lý do chưa mua cũng là bài học cho tiệm.|Bài học cho tiệm||G
+>Reasons for not buying teach the shop.
+Khách chưa mua chưa phải khách mất.|Chưa phải mất||V
+>Not yet buying isn't lost.
+@169|3
+Bán thêm nón, áo mưa, khóa chống trộm, sao cho khéo?|Bán thêm phụ kiện||XN
+>Selling helmets, raincoats, locks tactfully?
+Ba cách khéo.|3 cách||N
+>Three tactful ways.
+Một: nói vì an toàn của khách, không vì tiền.|Cách 1|Vì an toàn|H|01 An toàn
+>One: frame it for their safety, not money.
+Hai: cho thử nón vừa đầu, cầm thử khóa chắc tay.|Cách 2|Cho thử|T|02 Thử tận tay
+>Two: let them try the helmet, feel the lock.
+Ba: gói thành bộ, giá bộ tốt hơn mua lẻ.|Cách 3|Gói bộ|TI|03 Gói bộ
+>Three: bundle it, cheaper than separately.
+Khách không lấy cũng vui vẻ, không nói thêm.|Không lấy cũng vui||G
+>If they decline, smile, say no more.
+Phụ kiện tốt làm khách đi xe an tâm hơn.|An tâm hơn||S
+>Good gear means safer rides.
+Bán thứ khách cần, khách cảm ơn mình.|Khách cảm ơn||V
+>Sell what they need, they'll thank you.
+@170|4
+Thầy ơi, gặp khách khó tính, con giữ sao?|Khách khó tính||K
+>Teacher, how to handle a difficult customer?
+Hít một hơi, nghe hết, đừng cãi.|Nghe hết||N
+>Breathe, listen fully, don't argue.
+Nhận chỗ tiệm sai, xin lỗi thật lòng.|Xin lỗi thật||H
+>Admit the shop's mistakes sincerely.
+Hỏi khách muốn tiệm làm gì để vui lòng.|Hỏi khách muốn gì||P
+>Ask what would make it right.
+Làm được thì làm ngay, không được thì nói rõ vì sao.|Làm ngay||G
+>Do it now if possible, else explain why not.
+Đừng nói to trước mặt khách khác.|Đừng nói to||C
+>Never raise your voice in front of others.
+Khách khó tính được chăm tốt thường thành khách trung thành.|Thành trung thành||T
+>Well-handled tough customers often become loyal.
+Giữ bình tĩnh là giữ được khách và giữ được mình.|Giữ bình tĩnh||V
+>Stay calm, keep the customer, keep yourself.

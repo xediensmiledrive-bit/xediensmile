@@ -1,0 +1,9 @@
+01. Lô hàng đầu tiên, chọn mẫu nào để khỏi ôm hàng?
+02. Theo ba cách này.
+03. Một: hỏi người làm sỉ, mẫu nào khu mình bán chạy.
+04. Hai: mỗi mẫu nhập ít, nhiều mẫu khác giá.
+05. Ba: chọn màu dễ bán, đừng chọn màu mình thích.
+06. Bán hai tuần, xem mẫu nào khách hỏi nhiều.
+07. Lô sau mới dồn vào mẫu đó.
+08. Lô đầu để học, lô sau mới để lời.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

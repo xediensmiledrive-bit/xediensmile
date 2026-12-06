@@ -1,0 +1,9 @@
+01. Thầy ơi, nhập theo mùa hay nhập đều mỗi tháng?
+02. Mẫu bán đều quanh năm thì nhập đều.
+03. Mùa tựu trường, Tết thì nhập thêm trước một tháng.
+04. Hết mùa thì giảm, đừng ôm.
+05. Xem sổ năm ngoái, tháng nào bán mạnh.
+06. Năm đầu chưa có sổ, hỏi người làm sỉ.
+07. Nhập theo nhịp khách, tiền không bị đọng.
+08. Hàng tới đúng lúc là hàng có lời.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.
