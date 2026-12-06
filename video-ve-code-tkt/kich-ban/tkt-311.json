@@ -1,0 +1,273 @@
+{
+ "ten": "Đề 311 - Giữ khách cũ rẻ hơn tìm khách mới",
+ "nhom": "Giữ khách và mở rộng",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "01-phim-tu-lieu",
+ "khuon": "K1 Thầy giảng",
+ "nghi": 0.45,
+ "giong": "giong/tkt-311",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@phuong.phai.phet/video/7699395880126123284",
+   "nen_tang": "TikTok",
+   "view": "40400",
+   "tieu_de": "mới đi bán hàng gặp cao thủ trả giá  #phuongphaiphet"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7653661308226718983",
+   "nen_tang": "TikTok",
+   "view": "37200",
+   "tieu_de": "Nghệ thuật thao túng đỉnh cao #xe #xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Giữ khách cũ rẻ hơn tìm khách mới.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Keeping old customers costs less than finding new ones.",
+   "tieu_de": "Giữ khách cũ",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tìm khách mới tốn quảng cáo, tốn công tư vấn.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "New customers cost ads and consulting time.",
+   "tieu_de": "Tốn công",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách cũ đã tin tiệm, chỉ cần chăm sóc.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Old customers already trust you, just care for them.",
+   "tieu_de": "Đã tin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhắc bảo dưỡng đúng hạn, hỏi thăm xe chạy ra sao.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Remind maintenance, ask how the bike runs.",
+   "tieu_de": "Nhắc bảo dưỡng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách cũ mua pin, phụ kiện, rồi đổi xe mới.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "They buy batteries, accessories, then new bikes.",
+   "tieu_de": "Mua tiếp",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Họ còn giới thiệu người thân, không tốn đồng nào.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "They refer family for free.",
+   "tieu_de": "Giới thiệu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chăm một khách cũ, được thêm nhiều khách mới.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Care for one old customer, gain many new ones.",
+   "tieu_de": "Chăm khách cũ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

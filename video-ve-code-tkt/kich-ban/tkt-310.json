@@ -1,0 +1,276 @@
+{
+ "ten": "Đề 310 - Bán xuyên Tết, có nên mở cửa mùng mấy",
+ "nhom": "Mùa vụ",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-310",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/saqrr2TGIiY",
+   "nen_tang": "YouTube Shorts",
+   "view": "126159",
+   "tieu_de": "BÁN HÀNG XUYÊN TẾT - NHẬN LỘC MÙNG 4 TẾT - GIẢM TỚI 50% - ĐIỆN MÁY MEDIAMART"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, Tết có nên mở cửa sớm, mùng mấy?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, should I open early during Tet, which day?",
+   "tieu_de": "Mở cửa Tết",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Tùy khu, nhiều người đi chơi Tết cần sửa xe gấp.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Depends, many holiday riders need urgent repairs.",
+   "tieu_de": "Sửa xe gấp",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, nhân viên muốn nghỉ thì sao?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, what if staff want time off?",
+   "tieu_de": "Nhân viên nghỉ",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Chia ca, trả công Tết rõ ràng, ai tự nguyện thì làm.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Split shifts, clear holiday pay, volunteers only.",
+   "tieu_de": "Chia ca",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, mở sớm có lời không?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, is opening early profitable?",
+   "tieu_de": "Có lời",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Ít tiệm mở thì khách nhớ tiệm mình cứu lúc khó.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "When few shops open, customers remember who helped.",
+   "tieu_de": "Cứu lúc khó",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Có mặt lúc khách cần, khách ở lại cả năm.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Be there when needed, keep customers all year.",
+   "tieu_de": "Có mặt",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

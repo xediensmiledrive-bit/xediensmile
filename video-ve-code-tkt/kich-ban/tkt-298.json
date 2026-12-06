@@ -1,0 +1,281 @@
+{
+ "ten": "Đề 298 - Học sinh thi xong, khách mua xe tăng",
+ "nhom": "Mùa vụ",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-298",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/_y2g6OA0XKk",
+   "nen_tang": "YouTube Shorts",
+   "view": "2538200",
+   "tieu_de": "Đặc Quyền Trả Góp Sinh Viên Đến 15 Triệu"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, học sinh thi xong, sao khách mua xe tăng?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, why do sales rise after exams?",
+   "tieu_de": "Thi xong",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Phụ huynh hứa thưởng, con chuẩn bị lên cấp mới.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Parents promised rewards, kids move up a grade.",
+   "tieu_de": "Thưởng con",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, tiệm chuẩn bị gì?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, how should the shop prepare?",
+   "tieu_de": "Chuẩn bị gì",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Đủ mẫu, đủ màu, quay clip xe hợp lứa tuổi.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Enough models and colors, clips by age group.",
+   "tieu_de": "Đủ mẫu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, có nên khuyến mãi?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, should I run promotions?",
+   "tieu_de": "Khuyến mãi",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Quà thiết thực như mũ, khóa, hơn là giảm sâu.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Practical gifts like helmets and locks beat deep cuts.",
+   "tieu_de": "Quà thiết thực",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Biết lúc khách cần, tiệm đón đúng lúc.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Know when buyers need you, and be ready.",
+   "tieu_de": "Đón đúng lúc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

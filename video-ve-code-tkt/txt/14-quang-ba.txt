@@ -1,0 +1,322 @@
+@271|1
+Khai trương tiệm xe điện, làm gì cho đông?|Khai trương||T
+>Opening an e-bike shop: how to draw a crowd?
+Báo trước một tuần cho khu xóm, trường, chợ gần tiệm.|Báo trước||P
+>Announce a week ahead to nearby homes, schools, markets.
+Ngày khai trương có quà nhỏ, ai ghé cũng có.|Quà nhỏ||G
+>Small gifts for everyone who drops by.
+Cho chạy thử xe, đừng chỉ đứng xem.|Chạy thử||X
+>Let people test ride, not just look.
+Kiểm pin, sửa lặt vặt miễn phí cho xe cũ trong xóm.|Kiểm miễn phí||XN
+>Free battery checks and small fixes for local bikes.
+Xin số điện thoại để báo ưu đãi sau này.|Xin số||TI
+>Collect phone numbers for later offers.
+Đông một ngày chưa đủ, phải nhớ được người đến.|Nhớ người đến||H
+>One busy day is not enough, remember who came.
+Khai trương là ngày làm quen, không phải ngày bán hết.|Ngày làm quen||V
+>Opening day is for meeting people, not selling out.
+@272|2
+Chị Hoa livestream bán xe, nói cả buổi mà không ai mua.|Livestream ế||H
+>Hoa livestreamed for hours, nobody bought.
+Chị vừa đọc giá, vừa trả lời, vừa quay xe, rối tung.|Một người ôm hết||C
+>She read prices, answered, filmed, all at once.
+Khách hỏi pin đi được bao xa, chị quên trả lời.|Quên trả lời||B
+>A viewer asked about range, she forgot to answer.
+Thầy bảo: livestream cần chia vai rõ ràng.|Chia vai||N
+>I told her: a livestream needs clear roles.
+Một người nói chuyện với khách, một người đọc bình luận.|Hai người||P
+>One person talks, one reads comments.
+Một người cầm máy quay cho xe rõ từng chi tiết.|Người quay||G
+>One holds the camera on every detail.
+Lần sau chị có ba người, khách hỏi gì đáp nấy.|Hỏi gì đáp nấy||T
+>Next time with three people, every question got answered.
+Livestream không phải nói nhiều, mà là nghe khách.|Nghe khách||V
+>Livestreaming is not talking more, it's listening.
+@273|3
+Clip mở hộp xe mới, tiệm nhỏ quay sao cho hút?|Mở hộp xe||S
+>Unboxing a new e-bike: how can a small shop make it gripping?
+Ba điều làm clip mở hộp có người xem.|3 điều||N
+>Three things that get unboxing clips watched.
+Một: ba giây đầu cho thấy xe, đừng chào hỏi dài.|01 Ba giây đầu|Thấy xe ngay|X
+>One: show the bike in the first three seconds.
+Hai: quay cận chi tiết khách hay hỏi, pin, phanh, đèn.|02 Cận chi tiết|Pin phanh đèn|XN
+>Two: close-ups of what buyers ask, battery, brakes, lights.
+Ba: nói thật điểm mạnh, điểm yếu của mẫu xe.|03 Nói thật|Mạnh và yếu|H
+>Three: honestly say the model's strengths and weaknesses.
+Điện thoại đủ dùng, ánh sáng cửa tiệm là đủ đẹp.|Điện thoại đủ||G
+>A phone is enough, shopfront light looks good.
+Khách tin clip thật hơn clip bóng bẩy.|Thật hơn bóng||D
+>Buyers trust real clips over glossy ones.
+Mở hộp thật, khách mở lòng tin.|Mở lòng tin||V
+>Real unboxing opens real trust.
+@274|4
+Thầy ơi, nhờ khách đánh giá Google Maps, có kỳ không?|Đánh giá Maps||K
+>Teacher, is it awkward to ask for Google Maps reviews?
+Không kỳ, khách hài lòng thường sẵn lòng giúp.|Không kỳ||S
+>Not awkward, happy customers usually help.
+Thầy ơi, nhờ lúc nào thì hợp?|Lúc nào||K
+>Teacher, when is the right moment?
+Lúc giao xe xong, khách đang vui nhất.|Lúc giao xe||X
+>Right after handover, when they're happiest.
+Thầy ơi, có nên tặng quà đổi lấy đánh giá?|Tặng quà||K
+>Teacher, should I give gifts for reviews?
+Đừng mua đánh giá, chỉ nhờ khách nói thật.|Đừng mua||C
+>Don't buy reviews, just ask for honest ones.
+Đánh giá chê thì trả lời lịch sự, sửa thật.|Trả lời chê||H
+>Reply politely to complaints, then fix things.
+Đánh giá thật là biển hiệu thứ hai của tiệm.|Biển hiệu thứ hai||V
+>Real reviews are your shop's second sign.
+@275|1
+Clip test độ bền xe, vì sao triệu người xem?|Test độ bền||S
+>Why do bike durability tests get millions of views?
+Vì khách sợ nhất mua phải xe yếu.|Sợ xe yếu||B
+>Because buyers fear a weak bike most.
+Clip test trả lời nỗi sợ đó bằng mắt thấy.|Mắt thấy||X
+>A test answers that fear with visible proof.
+Tiệm có thể quay leo dốc, chở nặng, đi mưa.|Leo dốc chở nặng||XN
+>Shops can film hills, heavy loads, rain rides.
+Nhưng phải an toàn, không làm liều cho có view.|An toàn trước||C
+>But stay safe, no stunts for views.
+Nói rõ điều kiện test, đừng phóng đại.|Không phóng đại||H
+>State test conditions, don't exaggerate.
+Clip thật vừa kéo view, vừa kéo khách.|View và khách||D
+>Honest tests bring both views and buyers.
+Cho khách thấy, khách sẽ tin.|Thấy thì tin||V
+>Show them, and they'll believe.
+@276|2
+Anh Nam in năm nghìn tờ rơi phát ở cổng trường.|Tờ rơi||P
+>Nam printed five thousand flyers for a school gate.
+Hôm sau tờ rơi nằm đầy đường, không ai gọi.|Đầy đường||C
+>Next day flyers littered the road, no calls.
+Anh hỏi Thầy: tờ rơi hết thời rồi sao?|Hết thời?||B
+>He asked me: are flyers dead?
+Thầy nói: tờ rơi chỉ sống khi có lý do giữ lại.|Lý do giữ||N
+>I said: flyers live only if there's a reason to keep them.
+In thành phiếu kiểm pin miễn phí, có hạn dùng.|Phiếu miễn phí||TI
+>Print them as free battery-check vouchers with expiry.
+Đưa tận tay phụ huynh, không ném cho học sinh.|Đưa phụ huynh||G
+>Hand them to parents, not toss to kids.
+Lần này ít tờ hơn, mà khách cầm phiếu đến tiệm.|Khách cầm phiếu||T
+>Fewer flyers this time, but people came with vouchers.
+Tờ rơi có giá trị thì khách mới giữ.|Có giá trị||V
+>A flyer worth something is a flyer kept.
+@277|3
+Nhóm Zalo khách hàng, ba điều để nhóm sống lâu.|Nhóm Zalo||S
+>A customer Zalo group: three things to keep it alive.
+Ba điều này giữ nhóm không thành nơi rao vặt.|3 điều||N
+>These keep it from becoming a spam board.
+Một: chia mẹo giữ pin, đi mưa, sạc đúng cách.|01 Mẹo hay|Giữ pin|G
+>One: share tips on batteries, rain, charging right.
+Hai: trả lời nhanh khi khách hỏi lỗi xe.|02 Trả lời nhanh|Hỏi lỗi xe|XN
+>Two: answer fast when someone reports a problem.
+Ba: ưu đãi ít mà thật, đừng ngày nào cũng rao.|03 Ưu đãi thật|Không rao suốt|TI
+>Three: few real offers, no daily sales spam.
+Nhóm có ích thì khách tự mời thêm người.|Tự mời người||H
+>Useful groups grow by invitation.
+Một tin nhắn bổ ích hơn mười tin quảng cáo.|Bổ ích||D
+>One helpful message beats ten ads.
+Nhóm là nơi giữ khách, không phải nơi ép khách.|Giữ, không ép||V
+>A group keeps customers, it doesn't push them.
+@278|4
+Thầy ơi, tiệm mở lâu rồi, có nên làm lại khai trương?|Khai trương lại||K
+>Teacher, should an old shop hold another opening?
+Nên, khi tiệm có thay đổi thật, sửa mới, thêm dịch vụ.|Có thay đổi thật||S
+>Yes, when something really changed, renovation, new service.
+Thầy ơi, khai trương lại thì nói gì với khách?|Nói gì||K
+>Teacher, what do I tell customers?
+Nói rõ tiệm mới có gì, khách được lợi gì.|Lợi gì||H
+>Say what's new and how customers benefit.
+Thầy ơi, quay clip ngày đó thế nào?|Quay clip||K
+>Teacher, how do I film that day?
+Quay khách cũ quay lại, họ là lời chứng thật nhất.|Khách cũ quay lại||X
+>Film returning customers, they're the truest testimony.
+Mỗi lần đổi mới là một lần chào khách lại.|Chào lại||V
+>Every renewal is a chance to greet customers again.
+@279|1
+Khách giới thiệu khách, cảm ơn sao cho đúng?|Cảm ơn giới thiệu||T
+>When customers refer others, how to thank them?
+Gọi điện cảm ơn ngay khi người mới đến.|Gọi ngay||P
+>Call to thank them as soon as the new buyer arrives.
+Quà nhỏ mà thiết thực, như phiếu bảo dưỡng.|Quà thiết thực||G
+>A small, useful gift, like a service voucher.
+Đừng hứa quà to rồi quên.|Đừng hứa suông||C
+>Don't promise big gifts and forget.
+Ghi sổ ai giới thiệu ai để nhớ ơn.|Ghi sổ||TI
+>Log who referred whom so you remember.
+Phục vụ người mới thật tốt, đó là cảm ơn lớn nhất.|Phục vụ tốt||H
+>Serve the newcomer well, that's the biggest thanks.
+Khách giới thiệu là gửi chữ tín của họ cho tiệm.|Gửi chữ tín||V
+>A referral is someone lending you their trust.
+@280|2
+Chị Lan hỏi khách: con chị cao bao nhiêu, học xa không?|Hỏi khách||H
+>Lan asked: how tall is your child, how far is school?
+Chị quay lại cuộc hỏi đáp, đăng lên mạng.|Quay hỏi đáp||X
+>She filmed the Q&A and posted it.
+Phụ huynh khác xem, thấy giống nhà mình.|Thấy giống mình||D
+>Other parents watched and saw themselves.
+Thầy khen: clip hỏi đáp kéo khách vì đúng nỗi lo.|Đúng nỗi lo||N
+>I praised it: Q&A clips work because they hit real worries.
+Hỏi chiều cao, quãng đường, ai sạc pin ở nhà.|Hỏi đúng||P
+>Ask height, distance, who charges at home.
+Xin phép trước khi quay, che mặt trẻ nếu cần.|Xin phép||C
+>Ask permission first, blur kids if needed.
+Tuần sau nhiều phụ huynh nhắn: tư vấn giúp con tôi.|Phụ huynh nhắn||T
+>Next week many parents messaged: please advise my child.
+Hỏi đúng câu, khách tự tìm đến.|Hỏi đúng câu||V
+>Ask the right question, customers come to you.
+@281|3
+Trả lời bình luận hỏi giá, ba điều nên làm.|Hỏi giá||S
+>Answering price comments: three things to do.
+Khách hỏi giá dưới clip, đừng bỏ qua.|Đừng bỏ qua||B
+>Don't ignore price questions under clips.
+Một: trả lời trong ngày, càng sớm càng tốt.|01 Trả lời sớm|Trong ngày|P
+>One: reply the same day, the sooner the better.
+Hai: nói khoảng giá thật, kèm điều kiện rõ ràng.|02 Giá thật|Kèm điều kiện|TI
+>Two: give a real price range with clear conditions.
+Ba: mời khách ghé xem, chạy thử.|03 Mời ghé|Chạy thử|X
+>Three: invite them to visit and test ride.
+Im lặng là khách sang tiệm khác.|Im là mất||C
+>Silence sends buyers elsewhere.
+Một câu trả lời thật thà có thể thành một chiếc xe bán được.|Thành xe bán||V
+>One honest reply can become a sale.
+@282|4
+Thầy ơi, kể hành trình mở tiệm lên mạng có ai xem?|Kể hành trình||K
+>Teacher, would anyone watch my shop-opening journey?
+Có, người ta thích xem chuyện thật, có khó khăn.|Chuyện thật||S
+>Yes, people love real stories with struggles.
+Thầy ơi, kể gì mỗi ngày?|Kể gì||K
+>Teacher, what do I share each day?
+Ngày nhập hàng, ngày ế, ngày khách khen, đều đáng kể.|Ngày nào cũng có||P
+>Stock days, slow days, praised days, all worth sharing.
+Thầy ơi, kể cả chuyện lỗ à?|Kể chuyện lỗ||K
+>Teacher, even the losses?
+Kể bài học rút ra, đừng than vãn.|Kể bài học||H
+>Share the lesson, not complaints.
+Người theo dõi lâu sẽ thành khách quen.|Thành khách quen||D
+>Long-time followers become regulars.
+Hành trình thật là quảng cáo bền nhất.|Bền nhất||V
+>A real journey is the longest-lasting ad.
+@283|1
+Đừng đăng giá ảo để câu khách.|Giá ảo||C
+>Don't post fake prices to bait customers.
+Đăng giá thấp, khách đến lại báo giá khác.|Báo giá khác||B
+>Post low, then quote higher in person.
+Khách thấy bị lừa, quay đi, kể cho người khác.|Kể người khác||H
+>They feel cheated, leave, and tell others.
+Một lời chê lan nhanh hơn mười lời khen.|Lan nhanh||D
+>One complaint spreads faster than ten praises.
+Đăng giá thật, ghi rõ đã gồm gì, chưa gồm gì.|Ghi rõ||TI
+>Post the real price, say what's included.
+Khách đến vì tin thì dễ chốt hơn.|Dễ chốt||G
+>Buyers who come trusting are easier to close.
+Giá thật là cách câu khách lâu dài.|Giá thật||V
+>Honest prices attract customers for the long run.
+@284|2
+Anh Hùng mở tiệm gần khu trọ công nhân, bán chậm.|Bán chậm||H
+>Hung's shop near worker dorms sold slowly.
+Anh tự đi gặp chủ khu trọ, phòng nhân sự công ty.|Đi gặp||P
+>He met dorm owners and company HR.
+Ngại lắm, sợ bị từ chối.|Ngại||B
+>He was nervous about rejection.
+Thầy dặn: đến để giúp, đừng đến để bán.|Đến để giúp||N
+>I said: go to help, not to sell.
+Anh đề nghị kiểm xe miễn phí một buổi cho công nhân.|Kiểm miễn phí||XN
+>He offered a free bike check day for workers.
+Công ty vui vẻ đồng ý, công nhân xếp hàng.|Xếp hàng||G
+>The company agreed, workers lined up.
+Từ đó, mỗi tháng tiệm có khách từ khu đó.|Khách đều||T
+>Since then customers come monthly from there.
+Giúp trước, bán sau, khách đến tự nhiên.|Giúp trước||V
+>Help first, sell later, customers come naturally.
+@285|3
+Trả lời bình luận bằng video, ba điều nên nhớ.|Trả lời bằng video||S
+>Replying to comments with video: three things to remember.
+Khách thấy câu hỏi của mình được làm thành clip, họ thấy được nghe.|Được nghe||H
+>Seeing their question turned into a clip, they feel heard.
+Một: chọn câu hỏi nhiều người cùng thắc mắc.|01 Câu hỏi chung|Nhiều người hỏi|TI
+>One: pick questions many people share.
+Hai: trả lời ngắn, cầm xe thật minh họa.|02 Ngắn, có xe|Minh họa|X
+>Two: answer briefly with a real bike.
+Ba: cảm ơn người hỏi, gọi tên nếu họ đồng ý.|03 Cảm ơn|Gọi tên|G
+>Three: thank the asker, by name if they agree.
+Mỗi câu trả lời là một clip mới, không lo hết ý.|Không hết ý||D
+>Every answer is a new clip, ideas never run out.
+Lắng nghe khách cũng là làm nội dung.|Lắng nghe||V
+>Listening to customers is content creation.
+@286|4
+Thầy ơi, biển hiệu ban đêm có quan trọng không?|Biển ban đêm||K
+>Teacher, does a night sign really matter?
+Rất quan trọng, người đi làm về tối mới để ý tiệm.|Đi làm về||S
+>Very, commuters notice shops in the evening.
+Thầy ơi, nên làm biển thế nào?|Làm thế nào||K
+>Teacher, how should I make it?
+Chữ to, ít chữ, đèn sáng đều, đọc được từ xa.|Chữ to ít chữ||T
+>Big, few words, even light, readable from afar.
+Thầy ơi, tốn điện lắm không?|Tốn điện||K
+>Teacher, does it cost much power?
+Dùng đèn tiết kiệm, hẹn giờ tắt khuya.|Hẹn giờ tắt||P
+>Use efficient lights with a timer.
+Đèn điện phải an toàn, nhờ thợ có nghề lắp.|Lắp an toàn||C
+>Wiring must be safe, hire a skilled electrician.
+Tiệm sáng đèn, khách nhớ đường về.|Sáng đèn||V
+>A lit shop is a shop remembered.
+@287|1
+Khách khen trên mạng, cảm ơn sao cho có duyên?|Khách khen||D
+>When customers praise you online, how to thank gracefully?
+Trả lời bằng tên khách, nhắc lại chiếc xe họ mua.|Gọi tên||H
+>Reply by name, mention the bike they bought.
+Đừng chép một câu cảm ơn cho tất cả.|Đừng chép||C
+>Don't copy one thank-you for everyone.
+Kèm một lời dặn nhỏ, như nhớ sạc đúng giờ.|Lời dặn||G
+>Add a small tip, like charge at the right time.
+Mời khách ghé kiểm xe khi cần.|Mời ghé||XN
+>Invite them back for checkups.
+Người khác đọc, thấy tiệm quan tâm thật.|Quan tâm thật||T
+>Others read it and see real care.
+Một lời cảm ơn chân thành giữ khách lâu hơn quà.|Chân thành||V
+>Sincere thanks keep customers longer than gifts.
+@288|2
+Anh Khoa học nghề sửa xe điện ba tháng, quay lại từng ngày.|Học nghề||XN
+>Khoa filmed every day of his three-month e-bike repair course.
+Ngày đầu tháo pin còn run tay.|Run tay||B
+>Day one, his hands shook removing a battery.
+Người xem theo dõi, bình luận động viên.|Động viên||D
+>Viewers followed and cheered him on.
+Thầy bảo: câu chuyện học nghề làm khách tin tay nghề.|Khách tin||N
+>I told him: a learning story builds trust in your skill.
+Anh mở tiệm, khách theo dõi kéo đến sửa xe.|Khách kéo đến||T
+>He opened a shop, followers came for repairs.
+Nhớ chỉ quay khi người dạy và bạn học đồng ý.|Xin phép||C
+>Film only with teachers' and classmates' consent.
+Khách tin người chịu học.|Tin người học||V
+>People trust those who keep learning.
+@289|3
+Trao quà cho học sinh khó khăn, làm sao cho đúng?|Trao quà||G
+>Giving gifts to students in need: doing it right.
+Ba điều để việc tốt không thành phô trương.|3 điều||N
+>Three things so good deeds don't become showing off.
+Một: hỏi nhà trường để chọn đúng em cần giúp.|01 Hỏi trường|Đúng người|P
+>One: ask the school who really needs help.
+Hai: giữ thể diện cho em, không quay mặt nếu em ngại.|02 Giữ thể diện|Không quay mặt|C
+>Two: protect their dignity, don't show faces if shy.
+Ba: quà thiết thực, như kiểm xe, mũ bảo hiểm.|03 Quà thiết thực|Mũ, kiểm xe|S
+>Three: practical gifts, like checkups and helmets.
+Làm vì thật lòng, khách tự thấy.|Thật lòng||H
+>Do it sincerely, people will notice.
+Tiệm có tâm thì khách có lòng.|Có tâm||V
+>A caring shop earns caring customers.
+@290|4
+Thầy ơi, sao biết khách biết tiệm từ đâu?|Khách từ đâu||K
+>Teacher, how do I know where customers found me?
+Hỏi thẳng lúc khách vào, ghi vào sổ.|Hỏi thẳng||TI
+>Ask directly when they arrive, write it down.
+Thầy ơi, hỏi xong để làm gì?|Để làm gì||K
+>Teacher, what's that for?
+Cuối tháng cộng lại, biết kênh nào kéo khách.|Cộng cuối tháng||P
+>Tally monthly, see which channel works.
+Thầy ơi, kênh không kéo khách thì sao?|Kênh yếu||K
+>Teacher, and the weak channels?
+Bớt tiền, bớt công ở đó, dồn sang kênh mạnh.|Dồn kênh mạnh||G
+>Cut spending there, focus on strong ones.
+Biết khách từ đâu, tiền quảng cáo không đổ sông.|Không đổ sông||V
+>Know your sources, and ad money isn't wasted.

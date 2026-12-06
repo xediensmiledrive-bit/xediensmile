@@ -1,0 +1,279 @@
+{
+ "ten": "Đề 297 - Mùa tựu trường, xe nào hợp học sinh lần đầu lái",
+ "nhom": "Mùa vụ",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-297",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/QlAUeRhSyvo",
+   "nen_tang": "YouTube Shorts",
+   "view": "778928",
+   "tieu_de": "Tự tin lần đầu lái, háo hức mùa tựu trường - Cùng Xe gắn máy điện Honda ICON e:"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7654070859681893640",
+   "nen_tang": "TikTok",
+   "view": "130800",
+   "tieu_de": "Nhất quỉ nhì mà thứ 3 học trò xe gì phù hợp cho học sinh???#xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals #vespađiệ"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Mùa tựu trường, xe cho học sinh lần đầu lái.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Back to school: bikes for first-time riders.",
+   "tieu_de": "Lần đầu lái",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba điều phụ huynh nên xem khi chọn xe cho con.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Three things parents should check.",
+   "tieu_de": "3 điều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: xe vừa người, con chống chân chạm đất.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One: right size, feet touch the ground.",
+   "tieu_de": "01 Vừa người",
+   "so": "Chạm đất",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: tốc độ phù hợp lứa tuổi theo quy định.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Two: speed suited to age, per regulations.",
+   "tieu_de": "02 Đúng quy định",
+   "so": "Tốc độ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: phanh tốt, đèn rõ, có mũ bảo hiểm.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Three: good brakes, clear lights, a helmet.",
+   "tieu_de": "03 Phanh, đèn, mũ",
+   "so": "An toàn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Quy định độ tuổi, loại xe, hỏi kỹ trước khi mua.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Check age and vehicle rules before buying.",
+   "tieu_de": "Hỏi quy định",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe hợp con, phụ huynh yên tâm.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "The right bike gives parents peace of mind.",
+   "tieu_de": "Yên tâm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

@@ -1,0 +1,272 @@
+{
+ "ten": "Đề 315 - Lãi mối quan hệ là cái lớn nhất của tiệm",
+ "nhom": "Giữ khách và mở rộng",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "01-phim-tu-lieu",
+ "khuon": "K1 Thầy giảng",
+ "nghi": 0.45,
+ "giong": "giong/tkt-315",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@nhimotors.official/video/7632976521363311893",
+   "nen_tang": "TikTok",
+   "view": "45100",
+   "tieu_de": "Trả lời @Quang Nguyenhuy Lãi mối quan hệ là cái lớn nhất trong kinh doanh #nhístore #nhívespa #nhímotors"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Lãi mối quan hệ là cái lớn nhất của tiệm.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Relationship profit is a shop's biggest gain.",
+   "tieu_de": "Lãi quan hệ",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bán một xe lãi một lần.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Selling a bike profits once.",
+   "tieu_de": "Lãi một lần",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Giữ một khách lãi nhiều năm, cả nhà họ.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Keeping a customer profits for years, and their whole family.",
+   "tieu_de": "Lãi nhiều năm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Quan hệ tốt với nhà cung cấp, hàng về ưu tiên.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Good supplier ties mean priority stock.",
+   "tieu_de": "Nhà cung cấp",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Quan hệ tốt với hàng xóm, có chuyện có người giúp.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Good neighbor ties mean help when needed.",
+   "tieu_de": "Hàng xóm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đừng vì vài đồng mà mất lòng người.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Don't lose people over small change.",
+   "tieu_de": "Đừng mất lòng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiền có thể mất, quan hệ tốt thì còn mãi.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Money comes and goes, good relationships last.",
+   "tieu_de": "Còn mãi",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

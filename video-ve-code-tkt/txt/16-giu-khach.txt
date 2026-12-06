@@ -1,0 +1,310 @@
+@311|1
+Giữ khách cũ rẻ hơn tìm khách mới.|Giữ khách cũ||S
+>Keeping old customers costs less than finding new ones.
+Tìm khách mới tốn quảng cáo, tốn công tư vấn.|Tốn công||B
+>New customers cost ads and consulting time.
+Khách cũ đã tin tiệm, chỉ cần chăm sóc.|Đã tin||H
+>Old customers already trust you, just care for them.
+Nhắc bảo dưỡng đúng hạn, hỏi thăm xe chạy ra sao.|Nhắc bảo dưỡng||XN
+>Remind maintenance, ask how the bike runs.
+Khách cũ mua pin, phụ kiện, rồi đổi xe mới.|Mua tiếp||G
+>They buy batteries, accessories, then new bikes.
+Họ còn giới thiệu người thân, không tốn đồng nào.|Giới thiệu||D
+>They refer family for free.
+Chăm một khách cũ, được thêm nhiều khách mới.|Chăm khách cũ||V
+>Care for one old customer, gain many new ones.
+@312|2
+Chị Hạnh nhận tin nhắn chúc sinh nhật từ tiệm xe.|Tin sinh nhật||G
+>Hanh got a birthday message from her bike shop.
+Chị bất ngờ, mua xe hai năm rồi mà tiệm vẫn nhớ.|Vẫn nhớ||H
+>She was surprised the shop remembered after two years.
+Tuần đó chị ghé thay pin, dẫn theo em gái.|Ghé thay pin||XN
+>That week she came for a battery, bringing her sister.
+Chủ tiệm kể với Thầy, Thầy gật đầu.|Thầy gật||N
+>The owner told me, and I nodded.
+Ghi ngày sinh khi khách đồng ý, nhắc lịch tự động.|Ghi khi đồng ý||TI
+>Record birthdays with consent, set reminders.
+Lời chúc ngắn, gọi tên, không kèm quảng cáo.|Chúc ngắn||P
+>A short wish, by name, no ad attached.
+Một tin nhắn nhỏ, khách nhớ tiệm cả năm.|Nhớ cả năm||T
+>One small message, remembered all year.
+Nhớ khách thì khách nhớ mình.|Nhớ nhau||V
+>Remember customers, and they'll remember you.
+@313|3
+Khách giới thiệu ba người, tặng gì cho xứng?|Giới thiệu ba||G
+>A customer referred three people: what's a fitting gift?
+Ba điều khi làm chương trình giới thiệu.|3 điều||N
+>Three things for a referral program.
+Một: quà tăng dần theo số người, nói rõ từ đầu.|01 Tăng dần|Rõ từ đầu|TI
+>One: gifts that grow with referrals, stated upfront.
+Hai: quà dùng được, như bảo dưỡng, phụ kiện.|02 Dùng được|Bảo dưỡng|XN
+>Two: useful gifts, like servicing or accessories.
+Ba: trao đúng hẹn, công khai cảm ơn nếu khách muốn.|03 Đúng hẹn|Cảm ơn|P
+>Three: deliver on time, thank publicly if they wish.
+Đừng để quà làm khách giới thiệu ép người thân.|Đừng ép||C
+>Don't let gifts make them pressure relatives.
+Quà là lời cảm ơn, không phải tiền công.|Lời cảm ơn||V
+>A gift is a thank-you, not a wage.
+@314|4
+Thầy ơi, chuỗi lớn mở gần tiệm, tiệm nhỏ sống sao?|Chuỗi lớn||K
+>Teacher, a big chain opened nearby, how does a small shop survive?
+Đừng đua giá, chuỗi lớn có vốn dày hơn.|Đừng đua giá||C
+>Don't fight on price, chains have deeper pockets.
+Thầy ơi, vậy tiệm nhỏ hơn ở điểm nào?|Hơn ở đâu||K
+>Teacher, where can a small shop win?
+Gần gũi, nhớ tên khách, sửa nhanh, đến tận nhà.|Gần gũi||XN
+>Closeness, knowing names, fast repairs, house calls.
+Thầy ơi, khách có bỏ đi không?|Bỏ đi||K
+>Teacher, will customers leave?
+Vài người thử, nhưng người được chăm sẽ quay về.|Quay về||H
+>Some will try, but well-cared customers return.
+Tiệm nhỏ thắng bằng tình, không bằng tiền.|Thắng bằng tình||V
+>Small shops win with heart, not money.
+@315|1
+Lãi mối quan hệ là cái lớn nhất của tiệm.|Lãi quan hệ||S
+>Relationship profit is a shop's biggest gain.
+Bán một xe lãi một lần.|Lãi một lần||TI
+>Selling a bike profits once.
+Giữ một khách lãi nhiều năm, cả nhà họ.|Lãi nhiều năm||G
+>Keeping a customer profits for years, and their whole family.
+Quan hệ tốt với nhà cung cấp, hàng về ưu tiên.|Nhà cung cấp||P
+>Good supplier ties mean priority stock.
+Quan hệ tốt với hàng xóm, có chuyện có người giúp.|Hàng xóm||H
+>Good neighbor ties mean help when needed.
+Đừng vì vài đồng mà mất lòng người.|Đừng mất lòng||C
+>Don't lose people over small change.
+Tiền có thể mất, quan hệ tốt thì còn mãi.|Còn mãi||V
+>Money comes and goes, good relationships last.
+@316|2
+Anh Đức thấy khách du lịch hỏi thuê xe điện.|Khách hỏi thuê||H
+>Duc noticed tourists asking to rent e-bikes.
+Anh lấy vài xe cũ ra cho thuê, không giấy tờ gì.|Không giấy tờ||C
+>He rented out old bikes with no paperwork.
+Một khách làm hỏng xe, hai bên cãi nhau.|Cãi nhau||B
+>One renter damaged a bike, they argued.
+Thầy khuyên: cho thuê là một nghề, phải có quy tắc.|Có quy tắc||N
+>I advised: renting is a business, it needs rules.
+Hợp đồng ngắn, đặt cọc rõ, chụp ảnh xe trước khi giao.|Hợp đồng, cọc||TI
+>Short contract, clear deposit, photos before handover.
+Xe cho thuê phải kiểm kỹ phanh, đèn, pin.|Kiểm kỹ||XN
+>Rental bikes need checked brakes, lights, battery.
+Tìm hiểu giấy phép kinh doanh cho thuê tại địa phương.|Hỏi giấy phép||P
+>Check local licensing for rentals.
+Rõ quy tắc thì cho thuê thành nguồn thu đều.|Nguồn thu đều||V
+>Clear rules turn rentals into steady income.
+@317|3
+Xe cho người giao hàng, nói chuyện tiền mỗi ngày.|Xe giao hàng||S
+>Bikes for delivery riders: talk daily money.
+Người giao hàng tính từng đồng mỗi ngày.|Từng đồng||TI
+>Delivery riders count every coin daily.
+Một: so tiền sạc mỗi ngày với tiền xăng họ đang đổ.|01 Sạc so xăng|Mỗi ngày|G
+>One: compare daily charging with their fuel cost.
+Hai: pin đi đủ một ca, có chỗ đổi hoặc sạc giữa ca.|02 Đủ một ca|Sạc giữa ca|S
+>Two: range for a full shift, swap or charge midway.
+Ba: sửa nhanh, vì xe nằm một ngày là mất thu nhập.|03 Sửa nhanh|Không mất ngày|XN
+>Three: fast repairs, a day off the road is lost income.
+Số liệu cụ thể tùy xe, tính cùng khách bằng số thật.|Tính số thật||H
+>Exact figures vary, calculate with real numbers together.
+Nói chuyện tiền của khách, khách mới nghe.|Tiền của khách||V
+>Talk about their money, and they'll listen.
+@318|4
+Thầy ơi, làm đại lý cấp hai cho tiệm nhỏ hơn được không?|Đại lý cấp hai||K
+>Teacher, can I supply smaller shops as a sub-distributor?
+Được, khi tiệm mình đã vững vốn và nguồn hàng.|Vững trước||TI
+>Yes, once your capital and supply are solid.
+Thầy ơi, cái khó nhất là gì?|Khó nhất||K
+>Teacher, what's the hardest part?
+Công nợ, tiệm nhỏ hay xin nợ lâu.|Công nợ||C
+>Credit, small shops often ask for long terms.
+Thầy ơi, vậy làm sao cho an toàn?|An toàn||K
+>Teacher, how do I stay safe?
+Hạn mức nợ rõ, ghi sổ, ký nhận từng lô.|Hạn mức rõ||P
+>Clear credit limits, records, signed receipts per batch.
+Đi xa bằng sổ sách rõ ràng.|Sổ sách rõ||V
+>Go far with clear books.
+@319|1
+Khi nào nên mở tiệm thứ hai?|Tiệm thứ hai||S
+>When should you open a second shop?
+Khi tiệm một chạy được mà không cần mình đứng cả ngày.|Không cần mình||H
+>When shop one runs without you there all day.
+Khi có lãi đều ít nhất nhiều tháng liền.|Lãi đều||TI
+>When profit is steady for many months straight.
+Khi có người tin cậy để giao việc.|Người tin cậy||N
+>When you have someone trustworthy to delegate to.
+Đừng mở vì thấy tiệm khác mở.|Đừng chạy theo||C
+>Don't open because others did.
+Tiền mở tiệm hai không lấy từ vốn xoay tiệm một.|Tách vốn||P
+>Don't fund shop two from shop one's working capital.
+Vững một rồi mới tính hai.|Vững một||V
+>Get one solid before planning two.
+@320|2
+Anh Long mở tiệm thứ hai, giao em trai quản lý.|Giao em trai||O
+>Long opened a second shop, run by his brother.
+Em trai giỏi sửa xe nhưng không quen sổ sách.|Không quen sổ||B
+>The brother repairs well but can't keep books.
+Ba tháng sau, tiền hàng lệch, hai anh em căng thẳng.|Tiền lệch||C
+>Three months later, money didn't match, tension grew.
+Thầy nói: người quản lý cần cả nghề lẫn sổ.|Nghề và sổ||N
+>I said: a manager needs both skill and bookkeeping.
+Anh Long dạy em ghi sổ mỗi ngày, gửi ảnh cuối ca.|Ghi sổ mỗi ngày||TI
+>Long taught him daily logs, photos at shift end.
+Mỗi tuần hai anh em đối chiếu một lần.|Đối chiếu||P
+>They reconcile weekly.
+Sổ rõ rồi, tiệm hai chạy ổn, tình anh em giữ được.|Chạy ổn||T
+>With clear books, shop two ran fine, the bond held.
+Chọn người quản lý bằng việc, không chỉ bằng tình.|Chọn bằng việc||V
+>Choose managers by skill, not only by love.
+@321|3
+Mở cửa hàng lần ba, ba thứ phải chuẩn trước.|Lần ba||O
+>Opening a third shop: three things to standardize first.
+Một tiệm thì mình lo được, ba tiệm thì phải có quy trình.|Phải có quy trình||H
+>One shop you can manage, three need systems.
+Một: quy trình bán hàng, ai làm cũng giống nhau.|01 Bán giống nhau|Quy trình|P
+>One: a sales process everyone follows the same way.
+Hai: sổ sách chung, xem được số mỗi tiệm mỗi ngày.|02 Sổ chung|Số mỗi ngày|TI
+>Two: shared books, see each shop's numbers daily.
+Ba: người quản lý được đào tạo, có quyền quyết định.|03 Quản lý|Có quyền|N
+>Three: trained managers with decision power.
+Chưa chuẩn mà mở thêm, rối nhân ba.|Rối nhân ba||C
+>Expand without systems and chaos triples.
+Chuẩn trước, mở sau.|Chuẩn trước||V
+>Standardize first, expand later.
+@322|4
+Thầy ơi, hơn sáu mươi tuổi còn học nghề sửa xe điện được không?|Sáu mươi học nghề||K
+>Teacher, can someone over sixty learn e-bike repair?
+Được, nhiều người lớn tuổi vẫn học, vì có kinh nghiệm sống.|Vẫn học được||XN
+>Yes, many older people learn, with life experience on their side.
+Thầy ơi, học chậm hơn người trẻ thì sao?|Học chậm||K
+>Teacher, what if I learn slower?
+Chậm mà chắc, khách lại tin người đứng tuổi.|Chậm mà chắc||H
+>Slow but sure, and customers trust experience.
+Thầy ơi, tiệm già có cũ không?|Tiệm già||K
+>Teacher, does an old owner mean an old shop?
+Không, chịu học cái mới thì tiệm không bao giờ cũ.|Không cũ||G
+>No, keep learning and the shop never ages.
+Tuổi nào cũng học được nghề mới.|Tuổi nào cũng học||V
+>Any age can learn a new trade.
+@323|1
+Thợ sửa xe máy có nên học sửa xe điện?|Thợ xe máy||XN
+>Should motorbike mechanics learn e-bike repair?
+Nên, vì xe điện ngày càng nhiều trên đường.|Xe điện nhiều||X
+>Yes, more e-bikes hit the road every year.
+Phần cơ khí như phanh, lốp, thợ đã giỏi sẵn.|Giỏi sẵn||G
+>You already know mechanics like brakes and tires.
+Cần học thêm pin, mô tơ, bộ điều khiển.|Học thêm||TI
+>You need to learn batteries, motors, controllers.
+Học ở nơi có thầy, có xe thật để thực hành.|Có thực hành||P
+>Learn where there are teachers and real bikes to practice on.
+An toàn điện là bài học đầu tiên.|An toàn điện||C
+>Electrical safety is lesson one.
+Thêm một nghề, thêm một nguồn khách.|Thêm nghề||V
+>One more skill, one more source of customers.
+@324|2
+Tiệm chú Sáu cháy sổ ghi chép, mất hết danh sách khách.|Mất danh sách||C
+>Uncle Sau's notebook burned, all customer records gone.
+Chú tiếc nhất không phải hàng, mà là cuốn sổ đó.|Tiếc cuốn sổ||B
+>He missed the notebook more than the stock.
+Ngồi nhớ lại, chú chỉ nhớ được vài chục người.|Nhớ vài chục||H
+>He could only recall a few dozen names.
+Thầy dặn: danh sách khách là tài sản lớn nhất, phải giữ kỹ.|Tài sản lớn nhất||N
+>I said: your customer list is your biggest asset, guard it.
+Ghi sổ giấy, chép thêm vào điện thoại, sao lưu.|Sao lưu||TI
+>Paper log, copy to phone, keep backups.
+Giữ kín thông tin khách, không cho ai mượn.|Giữ kín||P
+>Keep customer data private, never lend it out.
+Giờ chú có hai bản, ngủ yên.|Hai bản||T
+>Now he keeps two copies and sleeps well.
+Mất hàng còn mua lại, mất khách khó tìm lại.|Mất khách khó tìm||V
+>Lost stock can be rebought, lost customers rarely return.
+@325|3
+Khách bỏ sang tiệm khác, ba câu nên hỏi.|Khách bỏ đi||B
+>When a customer leaves for another shop: three questions.
+Đừng giận, hỏi để biết mình thiếu gì.|Đừng giận||H
+>Don't be angry, ask to learn what you lack.
+Một: mình sửa có lâu quá không?|01 Sửa lâu?|Thời gian|XN
+>One: were our repairs too slow?
+Hai: mình nói giá có rõ ràng không?|02 Giá rõ?|Minh bạch|TI
+>Two: were our prices clear?
+Ba: lần cuối khách đến, có ai chăm sóc không?|03 Ai chăm?|Lần cuối|P
+>Three: last visit, did anyone take care of them?
+Hỏi nhẹ nhàng qua tin nhắn, cảm ơn dù họ không quay lại.|Hỏi nhẹ nhàng||G
+>Ask gently by message, thank them either way.
+Mỗi khách bỏ đi là một bài học miễn phí.|Bài học miễn phí||V
+>Every lost customer is a free lesson.
+@326|4
+Thầy ơi, tiệm mở thêm dịch vụ sửa xe điện lưu động được không?|Sửa lưu động||K
+>Teacher, can my shop add mobile e-bike repair?
+Được, khách hỏng xe giữa đường rất cần.|Khách rất cần||XN
+>Yes, riders stranded mid-road need it badly.
+Thầy ơi, cần chuẩn bị gì?|Chuẩn bị gì||K
+>Teacher, what do I need?
+Thùng đồ nghề gọn, pin dự phòng, số điện thoại dễ nhớ.|Đồ nghề gọn||G
+>A compact toolkit, spare battery, a memorable number.
+Thầy ơi, giá đi sửa tính sao?|Tính giá||K
+>Teacher, how do I price call-outs?
+Báo phí đi lại trước, rồi mới sửa.|Báo phí trước||TI
+>Quote travel fees before starting.
+Đến đúng lúc khách cần, khách theo mình mãi.|Theo mãi||V
+>Arrive when they need you, and they stay with you.
+@327|1
+Học nghề xong về mở tiệm, vì sao người này tự tin?|Tự tin mở tiệm||O
+>Why was this trainee so confident opening a shop?
+Vì anh học có thực hành, sửa xe thật nhiều tháng.|Có thực hành||XN
+>He trained hands-on, fixing real bikes for months.
+Vì anh tính vốn kỹ, không vay quá sức.|Tính vốn kỹ||TI
+>He planned capital carefully, no overborrowing.
+Vì anh chọn chỗ gần khu đông xe điện.|Chọn chỗ||O
+>He picked a spot near many e-bike riders.
+Vì anh bắt đầu nhỏ, sửa trước, bán xe sau.|Bắt đầu nhỏ||G
+>He started small, repairs first, sales later.
+Tự tin không phải liều, mà là chuẩn bị kỹ.|Chuẩn bị kỹ||H
+>Confidence isn't recklessness, it's preparation.
+Chuẩn bị đủ, mở tiệm không run.|Không run||V
+>Prepared enough, you open without fear.
+@328|2
+Khách anh Toàn đòi độ động cơ cho xe chạy nhanh hơn.|Đòi độ máy||K
+>Toan's customer wanted a motor upgrade for more speed.
+Anh định nhận vì tiền công cao.|Tiền công cao||B
+>He nearly agreed for the high fee.
+Rồi anh nhớ lời Thầy dặn hôm trước.|Nhớ lời dặn||H
+>Then he remembered my advice.
+Thầy dặn: độ quá giới hạn của hãng và luật là không làm.|Không độ quá giới hạn||C
+>I'd said: never modify beyond maker specs or the law.
+Xe chạy quá sức thì pin, phanh, khung không chịu nổi.|Không chịu nổi||XN
+>Overpowered bikes strain battery, brakes, frame.
+Anh tư vấn khách nâng cấp đúng thông số cho phép, kiểm an toàn.|Đúng thông số||TI
+>He advised upgrades within allowed specs, with safety checks.
+Khách hiểu, tin anh hơn, giới thiệu bạn bè.|Tin hơn||T
+>The customer understood, trusted him more, referred friends.
+Từ chối đúng lúc cũng là giữ khách.|Từ chối đúng lúc||V
+>Saying no at the right time also keeps customers.
+@329|3
+Mười năm làm tiệm xe, Thầy rút ra ba điều.|Mười năm||N
+>Ten years running a bike shop: three lessons I learned.
+Ba điều này Thầy ước biết sớm hơn.|Ước biết sớm||H
+>Three things I wish I'd known sooner.
+Một: tiền mặt quan trọng hơn hàng đầy kho.|01 Tiền mặt|Hơn hàng|TI
+>One: cash matters more than a full warehouse.
+Hai: khách nhớ cách mình đối xử, hơn nhớ giá.|02 Cách đối xử|Hơn giá|G
+>Two: customers remember how you treated them, more than price.
+Ba: chịu học cái mới, tiệm mới sống lâu.|03 Chịu học|Sống lâu|XN
+>Three: keep learning, and the shop lasts.
+Mười năm qua nhanh, chữ tín ở lại.|Chữ tín ở lại||D
+>Ten years fly by, trust remains.
+Làm thật, sống lâu.|Làm thật||V
+>Work honestly, last long.
+@330|4
+Thầy ơi, muốn đi xa thì tiệm phải làm gì?|Muốn đi xa||K
+>Teacher, what must a shop do to go far?
+Bán xe thật thà, đúng như lời nói.|Thật thà||H
+>Sell bikes honestly, as promised.
+Thầy ơi, thật thà có bị thiệt không?|Có thiệt không||K
+>Teacher, doesn't honesty cost you?
+Thiệt một lần, lời cả đời vì khách tin.|Lời cả đời||G
+>Lose once, gain a lifetime of trust.
+Thầy ơi, vậy bắt đầu từ đâu?|Bắt đầu từ đâu||K
+>Teacher, where do I start?
+Từ chiếc xe tiếp theo, bán như bán cho người nhà.|Như người nhà||X
+>From your next bike, sell it as if to family.
+Ba trăm bài, gom lại chỉ một chữ: thật.|Một chữ thật||V
+>Three hundred lessons, one word: honesty.

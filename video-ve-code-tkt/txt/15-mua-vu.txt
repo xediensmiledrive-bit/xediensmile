@@ -1,0 +1,310 @@
+@291|1
+Mùa tựu trường, tiệm chuẩn bị từ tháng năm.|Tựu trường||S
+>Back-to-school season: prepare from May.
+Tháng tám phụ huynh mới hỏi, nhưng hàng phải về trước.|Hàng về trước||P
+>Parents ask in August, stock must arrive earlier.
+Tháng năm xem lại năm ngoái bán mẫu nào chạy.|Xem năm ngoái||TI
+>In May, review last year's best sellers.
+Tháng sáu đặt hàng, chốt giá với nhà cung cấp.|Đặt hàng||G
+>In June, order and lock prices with suppliers.
+Tháng bảy quay clip, chạy thử, mời phụ huynh.|Quay clip||X
+>In July, film clips, run test rides, invite parents.
+Đừng nhập quá tay, còn vốn xoay vòng.|Đừng quá tay||C
+>Don't overstock, keep cash flowing.
+Chuẩn bị sớm thì mùa đông khách không cuống.|Không cuống||H
+>Prepare early, peak season stays calm.
+Mùa vụ thắng nhờ lịch, không nhờ may.|Nhờ lịch||V
+>Seasons are won by planning, not luck.
+@292|2
+Tháng bảy âm lịch, tiệm chị Mai vắng hẳn khách.|Vắng khách||B
+>In the seventh lunar month, Mai's shop went quiet.
+Chị lo, định giảm giá thật sâu để bán.|Định giảm sâu||C
+>Worried, she planned deep discounts.
+Rồi chị hỏi ý Thầy.|Hỏi Thầy||H
+>Then she asked me.
+Thầy nói: khách hoãn mua chứ không mất, đừng đốt lãi.|Hoãn chứ không mất||N
+>I said: buyers postpone, they don't vanish, don't burn margin.
+Tháng vắng thì làm dịch vụ, kiểm pin, bảo dưỡng.|Làm dịch vụ||XN
+>Slow months are for service, battery checks, maintenance.
+Dọn kho, đào tạo nhân viên, quay sẵn clip.|Chuẩn bị||P
+>Clean stock, train staff, film clips in advance.
+Hết tháng, khách quay lại, tiệm đã sẵn sàng.|Sẵn sàng||T
+>When the month ended, buyers returned to a ready shop.
+Tháng vắng là tháng chuẩn bị.|Tháng chuẩn bị||V
+>A slow month is a preparation month.
+@293|3
+Bán xe dịp Tết, ba mốc nhập hàng.|Nhập hàng Tết||S
+>Selling for Tet: three stocking milestones.
+Tết khách mua nhiều, nhưng hàng hay khan cuối năm.|Hàng khan||B
+>Tet demand is high, but stock runs short late in the year.
+Một: hai tháng trước Tết, hỏi nhà cung cấp lịch hàng.|01 Hỏi lịch|Hai tháng trước|TI
+>One: two months before, ask suppliers for schedules.
+Hai: sáu tuần trước Tết, nhập đợt chính.|02 Đợt chính|Sáu tuần|G
+>Two: six weeks before, bring in the main stock.
+Ba: ba tuần trước Tết, nhập bù mẫu chạy.|03 Nhập bù|Ba tuần|P
+>Three: three weeks before, top up best sellers.
+Mốc cụ thể tùy nguồn hàng, hỏi trước cho chắc.|Hỏi cho chắc||H
+>Exact timing depends on your source, confirm early.
+Hàng đúng lúc, Tết bán vui.|Đúng lúc||V
+>Stock on time makes a happy Tet.
+@294|4
+Thầy ơi, sau Tết vắng khách, giữ tiền sao?|Sau Tết||K
+>Teacher, after Tet it's quiet, how do I protect cash?
+Trước Tết đã phải để dành tiền cho tháng giêng.|Để dành||TI
+>Set money aside before Tet for the first month.
+Thầy ơi, hàng tồn sau Tết thì sao?|Hàng tồn||K
+>Teacher, what about leftover stock?
+Đẩy nhẹ bằng quà kèm, đừng phá giá.|Đừng phá giá||C
+>Push gently with add-on gifts, don't slash prices.
+Thầy ơi, chi phí cố định vẫn chạy?|Chi phí||K
+>Teacher, fixed costs still run?
+Cắt khoản không cần, giữ khoản giữ khách.|Cắt đúng chỗ||P
+>Cut the unnecessary, keep what retains customers.
+Tiền mặt là áo phao của tiệm tháng vắng.|Áo phao||V
+>Cash is the shop's life jacket in slow months.
+@295|1
+Mùa mưa, khách cần gì ở tiệm xe điện?|Mùa mưa||S
+>Rainy season: what do customers need from an e-bike shop?
+Cần kiểm chống nước cho ổ cắm sạc, đầu nối.|Chống nước||XN
+>Waterproof checks on charge ports and connectors.
+Cần áo mưa, chắn bùn, phụ kiện đi mưa.|Phụ kiện mưa||G
+>Raincoats, mudguards, rain accessories.
+Cần lời dặn: không chạy qua chỗ ngập sâu.|Không lội ngập||C
+>A warning: don't ride through deep water.
+Xe bị ngập thì đừng sạc ngay, mang ra tiệm kiểm.|Đừng sạc ngay||B
+>If flooded, don't charge, bring it in for checks.
+Tiệm nên quay clip dặn dò trước mùa mưa.|Clip dặn dò||X
+>Film a care clip before the rains.
+Mùa mưa là mùa tiệm chứng tỏ mình có tâm.|Có tâm||V
+>Rainy season is when a shop shows it cares.
+@296|2
+Hè nóng, khách anh Tâm để xe phơi nắng cả trưa.|Phơi nắng||B
+>In summer heat, Tam's customer left a bike baking at noon.
+Về nhà cắm sạc ngay khi pin còn nóng.|Sạc khi nóng||C
+>Then charged it while the battery was still hot.
+Pin nhanh chai, khách ra tiệm than.|Pin chai||H
+>The battery wore fast, the customer complained.
+Thầy dặn: tiệm phải nói trước khi khách gặp chuyện.|Nói trước||N
+>I said: shops must warn before trouble happens.
+Đỗ chỗ râm, chờ pin nguội rồi mới sạc.|Chờ nguội||S
+>Park in shade, let the battery cool before charging.
+Gửi tin nhắn nhắc khách đầu mùa nóng.|Nhắn đầu mùa||P
+>Send a reminder at the start of hot season.
+Năm sau khách anh Tâm ít than hẳn.|Ít than||T
+>Next year Tam's customers complained far less.
+Dặn trước một câu, đỡ một lần hỏng.|Dặn trước||V
+>One warning saves one breakdown.
+@297|3
+Mùa tựu trường, xe cho học sinh lần đầu lái.|Lần đầu lái||S
+>Back to school: bikes for first-time riders.
+Ba điều phụ huynh nên xem khi chọn xe cho con.|3 điều||N
+>Three things parents should check.
+Một: xe vừa người, con chống chân chạm đất.|01 Vừa người|Chạm đất|X
+>One: right size, feet touch the ground.
+Hai: tốc độ phù hợp lứa tuổi theo quy định.|02 Đúng quy định|Tốc độ|TI
+>Two: speed suited to age, per regulations.
+Ba: phanh tốt, đèn rõ, có mũ bảo hiểm.|03 Phanh, đèn, mũ|An toàn|XN
+>Three: good brakes, clear lights, a helmet.
+Quy định độ tuổi, loại xe, hỏi kỹ trước khi mua.|Hỏi quy định||H
+>Check age and vehicle rules before buying.
+Xe hợp con, phụ huynh yên tâm.|Yên tâm||V
+>The right bike gives parents peace of mind.
+@298|4
+Thầy ơi, học sinh thi xong, sao khách mua xe tăng?|Thi xong||K
+>Teacher, why do sales rise after exams?
+Phụ huynh hứa thưởng, con chuẩn bị lên cấp mới.|Thưởng con||G
+>Parents promised rewards, kids move up a grade.
+Thầy ơi, tiệm chuẩn bị gì?|Chuẩn bị gì||K
+>Teacher, how should the shop prepare?
+Đủ mẫu, đủ màu, quay clip xe hợp lứa tuổi.|Đủ mẫu||X
+>Enough models and colors, clips by age group.
+Thầy ơi, có nên khuyến mãi?|Khuyến mãi||K
+>Teacher, should I run promotions?
+Quà thiết thực như mũ, khóa, hơn là giảm sâu.|Quà thiết thực||P
+>Practical gifts like helmets and locks beat deep cuts.
+Biết lúc khách cần, tiệm đón đúng lúc.|Đón đúng lúc||V
+>Know when buyers need you, and be ready.
+@299|1
+Cuối năm khách có thưởng Tết, tiệm bán gì?|Thưởng Tết||S
+>Year-end bonuses: what should a shop sell?
+Người đi làm muốn đổi xe mới cho mình.|Đổi xe mới||X
+>Workers want a new bike for themselves.
+Bố mẹ muốn mua xe tặng con, tặng ông bà.|Mua tặng||G
+>Parents buy bikes for kids and grandparents.
+Người chưa đủ tiền cần trả góp rõ ràng.|Trả góp rõ||TI
+>Others need clear installment plans.
+Phụ kiện, pin thay, bảo dưỡng trước Tết cũng chạy.|Phụ kiện||XN
+>Accessories, batteries, pre-Tet servicing sell too.
+Đừng ép khách tiêu hết thưởng.|Đừng ép||C
+>Don't push buyers to spend their whole bonus.
+Bán đúng nhu cầu, khách nhớ tiệm cả năm.|Đúng nhu cầu||V
+>Sell to real needs, be remembered all year.
+@300|2
+Anh Bình muốn mua xe điện tặng vợ sắp cưới.|Quà cưới||G
+>Binh wanted an e-bike for his bride-to-be.
+Anh chọn chiếc đắt nhất, không hỏi vợ đi đâu.|Chọn đắt nhất||C
+>He chose the priciest, without asking her commute.
+Chị Linh ở tiệm ngăn lại, hỏi kỹ vài câu.|Hỏi kỹ||H
+>Linh at the shop stopped him and asked a few questions.
+Thầy dạy chị: bán quà thì hỏi về người nhận.|Hỏi người nhận||N
+>I taught her: for gifts, ask about the recipient.
+Vợ anh đi gần, thích xe nhẹ, màu nhạt.|Xe nhẹ||X
+>His wife rides short trips, likes light bikes, soft colors.
+Chiếc xe vừa ý, rẻ hơn, anh còn tiền đi trăng mật.|Vừa ý||T
+>The right bike, cheaper, money left for the honeymoon.
+Bán quà đúng người nhận, cả hai đều nhớ tiệm.|Cả hai nhớ||V
+>Sell the right gift and both remember you.
+@301|3
+Tiệm ở khu công nghiệp, ba điều mùa lương về.|Mùa lương||S
+>Shops near factories: three things on payday.
+Công nhân nhận lương theo ngày cố định, tiệm phải biết lịch.|Biết lịch lương||TI
+>Workers get paid on fixed days, know the schedule.
+Một: mở cửa muộn hơn những ngày lương về.|01 Mở muộn|Sau giờ tan ca|O
+>One: stay open later on paydays.
+Hai: trả góp nhẹ, giấy tờ đơn giản, nói rõ phí.|02 Trả góp rõ|Nói rõ phí|P
+>Two: light installments, simple papers, clear fees.
+Ba: kiểm xe nhanh trong giờ nghỉ.|03 Kiểm nhanh|Giờ nghỉ|XN
+>Three: quick checkups during breaks.
+Hiểu nhịp sống khách, tiệm đúng lúc.|Nhịp sống||H
+>Understand their rhythm, be there at the right time.
+Tiệm sống theo nhịp của khách.|Theo nhịp khách||V
+>A shop lives by its customers' rhythm.
+@302|4
+Thầy ơi, lịch nhập hàng cả năm vẽ thế nào?|Lịch cả năm||K
+>Teacher, how do I map a full-year stocking plan?
+Ghi ra các mùa đông khách: Tết, tựu trường, hè.|Mùa đông khách||TI
+>Mark the peaks: Tet, back to school, summer.
+Thầy ơi, rồi sao nữa?|Rồi sao||K
+>Teacher, then what?
+Lùi lại một đến hai tháng, đó là mốc nhập.|Lùi một hai tháng||P
+>Go back one or two months, those are your order dates.
+Thầy ơi, mùa vắng thì nhập ít?|Mùa vắng||K
+>Teacher, order less in slow months?
+Đúng, mùa vắng nhập ít, dồn vốn cho dịch vụ.|Nhập ít||G
+>Yes, order less, put cash into service.
+Có lịch thì vốn không chết trong kho.|Vốn không chết||V
+>With a plan, capital doesn't die in storage.
+@303|1
+Ngày lễ dài, tiệm mở hay nghỉ?|Lễ dài||S
+>Long holidays: open or close?
+Xem khách khu mình: đi chơi xa hay ở nhà.|Xem khách||H
+>Check if locals travel or stay home.
+Khu đông người ở lại, mở nửa ngày cho sửa xe.|Mở nửa ngày||XN
+>If many stay, open half-days for repairs.
+Khu vắng hẳn, nghỉ cho nhân viên nghỉ ngơi.|Cho nghỉ||G
+>If it empties out, let staff rest.
+Dù mở hay nghỉ, báo lịch trước cho khách.|Báo lịch||P
+>Either way, post your schedule in advance.
+Để số điện thoại cứu hộ cho khách gặp sự cố.|Số cứu hộ||TI
+>Leave an emergency number for breakdowns.
+Nghỉ đúng lúc, mở đúng lúc, khách đều yên tâm.|Đúng lúc||V
+>Rest and open at the right times, customers stay reassured.
+@304|2
+Mùa thấp điểm, anh Phúc ngồi chơi điện thoại cả ngày.|Ngồi không||B
+>In off season, Phuc scrolled his phone all day.
+Tiệm bán chậm, anh nghĩ chỉ chờ mùa sau.|Chờ mùa||C
+>Sales slowed, he just waited for next season.
+Một hôm anh ghé hỏi Thầy.|Ghé hỏi Thầy||H
+>One day he came to ask me.
+Thầy nói: mùa vắng là mùa đầu tư vào dịch vụ.|Đầu tư dịch vụ||N
+>I said: slow seasons are for investing in service.
+Anh học thêm sửa pin, sửa bo mạch.|Học sửa||XN
+>He learned battery and controller repair.
+Anh gọi lại khách cũ mời bảo dưỡng.|Gọi khách cũ||P
+>He called old customers for maintenance.
+Mùa sau, tiệm vừa bán xe vừa có tiền sửa đều.|Hai nguồn tiền||T
+>Next season, he had sales plus steady repair income.
+Mùa vắng không phải để ngồi không.|Không ngồi không||V
+>Slow seasons aren't for sitting idle.
+@305|3
+Hãng làm khuyến mãi lớn, tiệm chuẩn bị ba điều.|Khuyến mãi hãng||S
+>When a brand runs a big promotion: three preparations.
+Khách sẽ hỏi dồn dập, tiệm phải sẵn.|Hỏi dồn||B
+>Questions will flood in, be ready.
+Một: hỏi rõ điều kiện khuyến mãi, ghi ra giấy.|01 Điều kiện|Ghi rõ|TI
+>One: get the exact terms in writing.
+Hai: đủ hàng mẫu khách hỏi nhiều.|02 Đủ hàng|Mẫu chạy|G
+>Two: stock the models people ask about.
+Ba: nói thật với khách, không thêm bớt.|03 Nói thật|Không thêm bớt|H
+>Three: tell customers the truth, no spin.
+Khách tin tiệm vì nói đúng như hãng.|Đúng như hãng||D
+>Customers trust shops that match the brand's word.
+Khuyến mãi qua đi, chữ tín ở lại.|Chữ tín ở lại||V
+>Promotions end, trust remains.
+@306|4
+Thầy ơi, cuối năm khách muốn đổi xe cũ lấy xe mới.|Đổi xe cũ||K
+>Teacher, at year's end customers want to trade in old bikes.
+Nhận được, nhưng định giá công khai, rõ ràng.|Định giá rõ||TI
+>You can, but price trade-ins openly.
+Thầy ơi, xe cũ pin yếu thì sao?|Pin yếu||K
+>Teacher, what if the battery is weak?
+Kiểm pin trước mặt khách, trừ tiền có lý do.|Kiểm trước mặt||XN
+>Test the battery in front of them, explain deductions.
+Thầy ơi, xe cũ nhận về bán lại được không?|Bán lại||K
+>Teacher, can I resell the trade-ins?
+Được, nếu sửa chắc, nói rõ tình trạng với người mua.|Nói rõ tình trạng||P
+>Yes, if fixed properly and condition is disclosed.
+Đổi xe thật thà, khách đổi tiếp ở tiệm mình.|Đổi tiếp||V
+>Honest trade-ins bring customers back to trade again.
+@307|1
+Mùa nước nổi ở miền Tây, tiệm xe điện tính sao?|Nước nổi||S
+>Flood season in the Mekong Delta: what should shops do?
+Đường ngập, khách ngại đi xe điện.|Khách ngại||B
+>Roads flood, people hesitate to ride.
+Tiệm dặn khách không chạy qua nước sâu.|Không lội sâu||C
+>Warn customers not to ride through deep water.
+Nhận kiểm xe bị ngập, sấy khô, kiểm điện.|Kiểm xe ngập||XN
+>Offer flood checks, drying, electrical tests.
+Kê hàng trong kho lên cao, che chắn pin.|Kê cao||P
+>Raise stock off the floor, protect batteries.
+Mùa nước là mùa sửa, đừng chỉ chờ bán.|Mùa sửa||G
+>Flood season is repair season, not just a sales wait.
+Hiểu vùng mình, tiệm sống qua mọi mùa.|Hiểu vùng mình||V
+>Know your region, and the shop survives every season.
+@308|2
+Đầu hè, chị Thu ở tiệm nhận nhiều cuộc gọi của phụ huynh.|Phụ huynh gọi||H
+>Early summer, Thu got many calls from parents.
+Ai cũng hỏi: hè này mua xe cho con tập trước được không?|Tập trước||K
+>All asked: can my child practice over summer?
+Chị chưa biết trả lời sao cho chuẩn.|Chưa biết||B
+>She didn't know how to answer properly.
+Thầy chỉ: hè là lúc con tập ở chỗ an toàn, có người lớn kèm.|Tập có người kèm||N
+>I said: summer is for practice in safe places with adults.
+Tư vấn xe đúng lứa tuổi, đúng quy định.|Đúng quy định||TI
+>Recommend age-appropriate, legal bikes.
+Tặng buổi hướng dẫn lái an toàn tại tiệm.|Hướng dẫn lái||X
+>Offer a free safe-riding session.
+Phụ huynh yên tâm, giới thiệu thêm hàng xóm.|Giới thiệu thêm||T
+>Parents felt safe and referred neighbors.
+Bán xe kèm sự an tâm, khách nhớ lâu.|Kèm an tâm||V
+>Sell bikes with peace of mind, be remembered.
+@309|3
+Tháng mười hai, nhìn lại một năm bán xe.|Nhìn lại năm||TI
+>December: looking back on a year of sales.
+Ba câu hỏi chủ tiệm nên tự trả lời.|3 câu hỏi||N
+>Three questions every owner should answer.
+Một: mẫu nào bán chạy, mẫu nào nằm kho.|01 Mẫu chạy|Mẫu nằm kho|G
+>One: which models sold, which sat in stock.
+Hai: khách đến từ đâu, kênh nào hiệu quả.|02 Khách từ đâu|Kênh hiệu quả|P
+>Two: where customers came from, which channel worked.
+Ba: tiền lãi thật còn bao nhiêu sau mọi chi phí.|03 Lãi thật|Sau chi phí|S
+>Three: real profit after every cost.
+Ghi ra giấy, năm sau đỡ lặp lỗi cũ.|Ghi ra||H
+>Write it down, avoid repeating mistakes.
+Nhìn lại để đi xa hơn.|Đi xa hơn||V
+>Look back to go further.
+@310|4
+Thầy ơi, Tết có nên mở cửa sớm, mùng mấy?|Mở cửa Tết||K
+>Teacher, should I open early during Tet, which day?
+Tùy khu, nhiều người đi chơi Tết cần sửa xe gấp.|Sửa xe gấp||XN
+>Depends, many holiday riders need urgent repairs.
+Thầy ơi, nhân viên muốn nghỉ thì sao?|Nhân viên nghỉ||K
+>Teacher, what if staff want time off?
+Chia ca, trả công Tết rõ ràng, ai tự nguyện thì làm.|Chia ca||P
+>Split shifts, clear holiday pay, volunteers only.
+Thầy ơi, mở sớm có lời không?|Có lời||K
+>Teacher, is opening early profitable?
+Ít tiệm mở thì khách nhớ tiệm mình cứu lúc khó.|Cứu lúc khó||H
+>When few shops open, customers remember who helped.
+Có mặt lúc khách cần, khách ở lại cả năm.|Có mặt||V
+>Be there when needed, keep customers all year.

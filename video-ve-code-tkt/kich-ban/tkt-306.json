@@ -1,0 +1,273 @@
+{
+ "ten": "Đề 306 - Khách đổi xe cũ dịp cuối năm",
+ "nhom": "Mùa vụ",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-306",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@phuong.phai.phet/video/7699395880126123284",
+   "nen_tang": "TikTok",
+   "view": "40400",
+   "tieu_de": "mới đi bán hàng gặp cao thủ trả giá  #phuongphaiphet"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7653661308226718983",
+   "nen_tang": "TikTok",
+   "view": "37200",
+   "tieu_de": "Nghệ thuật thao túng đỉnh cao #xe #xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, cuối năm khách muốn đổi xe cũ lấy xe mới.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, at year's end customers want to trade in old bikes.",
+   "tieu_de": "Đổi xe cũ",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Nhận được, nhưng định giá công khai, rõ ràng.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "You can, but price trade-ins openly.",
+   "tieu_de": "Định giá rõ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, xe cũ pin yếu thì sao?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, what if the battery is weak?",
+   "tieu_de": "Pin yếu",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Kiểm pin trước mặt khách, trừ tiền có lý do.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Test the battery in front of them, explain deductions.",
+   "tieu_de": "Kiểm trước mặt",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy ơi, xe cũ nhận về bán lại được không?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, can I resell the trade-ins?",
+   "tieu_de": "Bán lại",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Được, nếu sửa chắc, nói rõ tình trạng với người mua.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Yes, if fixed properly and condition is disclosed.",
+   "tieu_de": "Nói rõ tình trạng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đổi xe thật thà, khách đổi tiếp ở tiệm mình.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Honest trade-ins bring customers back to trade again.",
+   "tieu_de": "Đổi tiếp",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

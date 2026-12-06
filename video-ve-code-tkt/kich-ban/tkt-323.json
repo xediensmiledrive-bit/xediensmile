@@ -1,0 +1,276 @@
+{
+ "ten": "Đề 323 - Thợ sửa xe máy có nên học sửa xe điện",
+ "nhom": "Giữ khách và mở rộng",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "01-phim-tu-lieu",
+ "khuon": "K1 Thầy giảng",
+ "nghi": 0.45,
+ "giong": "giong/tkt-323",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7582920753411050769",
+   "nen_tang": "TikTok",
+   "view": "72200",
+   "tieu_de": "Anh em sửa xe máy có nên học sửa xe điện không - Dương Xe Điện Dạy Nghề Online từ a-z #suaxedien #daynghexedien #duongxe"
+  },
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7651592015116913937",
+   "nen_tang": "TikTok",
+   "view": "114300",
+   "tieu_de": "Bao nhiêu tuổi phù hợp học nghề xe điện - Dương xe điện dạy nghề xe điện trực tiếp và online hỗ trợ đồng hành trọn đời #"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thợ sửa xe máy có nên học sửa xe điện?",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Should motorbike mechanics learn e-bike repair?",
+   "tieu_de": "Thợ xe máy",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nên, vì xe điện ngày càng nhiều trên đường.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Yes, more e-bikes hit the road every year.",
+   "tieu_de": "Xe điện nhiều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Phần cơ khí như phanh, lốp, thợ đã giỏi sẵn.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "You already know mechanics like brakes and tires.",
+   "tieu_de": "Giỏi sẵn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cần học thêm pin, mô tơ, bộ điều khiển.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "You need to learn batteries, motors, controllers.",
+   "tieu_de": "Học thêm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Học ở nơi có thầy, có xe thật để thực hành.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Learn where there are teachers and real bikes to practice on.",
+   "tieu_de": "Có thực hành",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "An toàn điện là bài học đầu tiên.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Electrical safety is lesson one.",
+   "tieu_de": "An toàn điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thêm một nghề, thêm một nguồn khách.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One more skill, one more source of customers.",
+   "tieu_de": "Thêm nghề",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

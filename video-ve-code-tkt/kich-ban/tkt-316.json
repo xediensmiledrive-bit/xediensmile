@@ -1,0 +1,302 @@
+{
+ "ten": "Đề 316 - Mở thêm dịch vụ cho thuê xe điện",
+ "nhom": "Giữ khách và mở rộng",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-316",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@landaumoquan/video/7662743277380144402",
+   "nen_tang": "TikTok",
+   "view": "595100",
+   "tieu_de": "9 điều cần tránh khi chọn mặt bằng mở quán #congthucmoquan #moneyb #fnb #startupshowup #khoinghiepthanhcong"
+  },
+  {
+   "link": "https://www.tiktok.com/@khoinghiep.garan/video/7625883143035243796",
+   "nen_tang": "TikTok",
+   "view": "392000",
+   "tieu_de": "Nguyên tắc cần biết khi chọn mặt bằng!! 😲 #habanga #moquangaran #kinhdoanhfnb #khoinghiepgaran #garanjimama #viraltiktok"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Anh Đức thấy khách du lịch hỏi thuê xe điện.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Duc noticed tourists asking to rent e-bikes.",
+   "tieu_de": "Khách hỏi thuê",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Anh lấy vài xe cũ ra cho thuê, không giấy tờ gì.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "He rented out old bikes with no paperwork.",
+   "tieu_de": "Không giấy tờ",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Một khách làm hỏng xe, hai bên cãi nhau.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "One renter damaged a bike, they argued.",
+   "tieu_de": "Cãi nhau",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy khuyên: cho thuê là một nghề, phải có quy tắc.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I advised: renting is a business, it needs rules.",
+   "tieu_de": "Có quy tắc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hợp đồng ngắn, đặt cọc rõ, chụp ảnh xe trước khi giao.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Short contract, clear deposit, photos before handover.",
+   "tieu_de": "Hợp đồng, cọc",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe cho thuê phải kiểm kỹ phanh, đèn, pin.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Rental bikes need checked brakes, lights, battery.",
+   "tieu_de": "Kiểm kỹ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tìm hiểu giấy phép kinh doanh cho thuê tại địa phương.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Check local licensing for rentals.",
+   "tieu_de": "Hỏi giấy phép",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Rõ quy tắc thì cho thuê thành nguồn thu đều.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Clear rules turn rentals into steady income.",
+   "tieu_de": "Nguồn thu đều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

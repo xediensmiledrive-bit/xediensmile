@@ -1,0 +1,309 @@
+{
+ "ten": "Đề 273 - Clip mở hộp xe mới, tiệm nhỏ quay sao cho hút",
+ "nhom": "Quảng bá tiệm",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-273",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7686009936202960136",
+   "nen_tang": "TikTok",
+   "view": "157600",
+   "tieu_de": "🚨 Ê KHOAN LƯỚT! DIBAO GOGO CROSS VỀ HÀNG NGẬP SHOP RỒI ĐÂY! 🔥🛵 #XeDienTrangDuan #Dibao #GogoCross #TopXeBanChay #XeDienN"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7650742174673292551",
+   "nen_tang": "TikTok",
+   "view": "174700",
+   "tieu_de": "Bạn thích kiểu nào của Trang Duẩn, hãy cho mình biết nhé. #Xedientrangduan #espero #dibao #JVC #powelldd"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Clip mở hộp xe mới, tiệm nhỏ quay sao cho hút?",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Unboxing a new e-bike: how can a small shop make it gripping?",
+   "tieu_de": "Mở hộp xe",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba điều làm clip mở hộp có người xem.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Three things that get unboxing clips watched.",
+   "tieu_de": "3 điều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: ba giây đầu cho thấy xe, đừng chào hỏi dài.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One: show the bike in the first three seconds.",
+   "tieu_de": "01 Ba giây đầu",
+   "so": "Thấy xe ngay",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: quay cận chi tiết khách hay hỏi, pin, phanh, đèn.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Two: close-ups of what buyers ask, battery, brakes, lights.",
+   "tieu_de": "02 Cận chi tiết",
+   "so": "Pin phanh đèn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: nói thật điểm mạnh, điểm yếu của mẫu xe.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Three: honestly say the model's strengths and weaknesses.",
+   "tieu_de": "03 Nói thật",
+   "so": "Mạnh và yếu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Điện thoại đủ dùng, ánh sáng cửa tiệm là đủ đẹp.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "A phone is enough, shopfront light looks good.",
+   "tieu_de": "Điện thoại đủ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách tin clip thật hơn clip bóng bẩy.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Buyers trust real clips over glossy ones.",
+   "tieu_de": "Thật hơn bóng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mở hộp thật, khách mở lòng tin.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Real unboxing opens real trust.",
+   "tieu_de": "Mở lòng tin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
+}

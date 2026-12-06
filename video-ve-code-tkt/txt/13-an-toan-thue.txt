@@ -1,0 +1,340 @@
+@251|3
+Phòng cháy cho tiệm xe điện, ba thứ không được thiếu.|Phòng cháy||S
+>Fire safety for e-bike shops: three must-haves.
+Ba thứ này.|3 thứ||N
+>These three.
+Một: bình chữa cháy đúng loại, còn hạn, dễ lấy.|Thứ 1|Bình chữa cháy|G|01 Bình
+>One: right-type extinguishers, in date, reachable.
+Hai: ổ điện, cầu dao chắc chắn, có người kiểm định kỳ.|Thứ 2|Điện chắc|P|02 Điện
+>Two: solid sockets and breakers, regularly checked.
+Ba: lối thoát thông thoáng, không chất xe chắn cửa.|Thứ 3|Lối thoát|O|03 Lối thoát
+>Three: clear exits, no bikes blocking doors.
+Quy định cụ thể theo từng nơi, hỏi cơ quan phòng cháy địa phương.|Hỏi địa phương||H
+>For exact rules, ask your local fire authority.
+Phòng trước một đồng, đỡ mất cả tiệm.|Phòng trước||D
+>Prevention costs little, saves the shop.
+An toàn là nền móng của tiệm xe điện.|Nền móng||V
+>Safety is an e-bike shop's foundation.
+@252|1
+Bình chữa cháy để đâu trong tiệm?|Bình để đâu||G
+>Where to place extinguishers in a shop?
+Một bình gần góc sạc.|Gần góc sạc||S
+>One near the charging corner.
+Một bình gần cửa ra vào.|Gần cửa||O
+>One near the entrance.
+Một bình ở chỗ sửa xe.|Chỗ sửa||XN
+>One at the repair area.
+Treo ngang tầm tay, không để sau đống đồ.|Ngang tầm tay||P
+>At hand height, not behind clutter.
+Mọi người trong tiệm phải biết cách dùng.|Ai cũng biết dùng||H
+>Everyone must know how to use them.
+Kiểm hạn định kỳ, ghi ngày lên bình.|Kiểm hạn||D
+>Check expiry, date the tag.
+Bình đúng chỗ, vài giây cứu cả tiệm.|Vài giây||V
+>The right spot saves the shop in seconds.
+@253|4
+Thầy ơi, sạc nhiều xe một lúc, điện nhà có chịu nổi không?|Sạc nhiều xe||K
+>Teacher, can home wiring handle many bikes charging?
+Mỗi sạc ăn một lượng điện, cộng lại có khi quá tải.|Cộng lại quá tải||S
+>Each charger draws power, together it may overload.
+Nhờ thợ điện tính tải, đi dây riêng cho góc sạc.|Đi dây riêng||G
+>Have an electrician size the load, separate circuit.
+Cầu dao riêng, có chống giật.|Cầu dao riêng||P
+>Dedicated breaker with shock protection.
+Không cắm nhiều sạc vào một ổ nối dài.|Không ổ nối dài||C
+>No chaining chargers on one power strip.
+Chia giờ sạc, đừng sạc dồn một lúc.|Chia giờ sạc||D
+>Stagger charging times.
+Dây nóng, ổ cắm nóng là dấu hiệu phải dừng.|Nóng là dừng||B
+>Hot wires or sockets mean stop.
+Điện an toàn trước, sạc nhanh sau.|Điện an toàn||V
+>Safe power first, fast charging second.
+@254|1
+Đóng cửa tiệm rồi, đừng để xe nào đang sạc.|Đóng cửa không sạc||D
+>When closing, leave nothing charging.
+Ban đêm không ai trông, có chuyện không ai biết.|Không ai trông||C
+>At night, no one watches.
+Sạc xe trưng bày, xe khách vào giờ làm việc.|Sạc giờ làm||S
+>Charge during business hours.
+Trước khi khóa cửa, đi một vòng rút hết sạc.|Rút hết sạc||G
+>Before locking, unplug everything.
+Ghi vào việc phải làm cuối ngày.|Việc cuối ngày||P
+>Make it part of the closing checklist.
+Camera nhìn góc sạc, báo về điện thoại.|Camera góc sạc||O
+>A camera on the charging corner.
+Một vòng năm phút, ngủ ngon cả đêm.|Ngủ ngon||T
+>A five-minute walk, a peaceful night.
+Thói quen nhỏ giữ được cả tiệm.|Giữ cả tiệm||V
+>Small habits protect the whole shop.
+@255|2
+Tiệm anh Cường gom pin hỏng vào một góc kho.|Pin hỏng một góc||S
+>Cuong piled dead batteries in a storeroom corner.
+Có cục pin phồng nằm giữa đống thùng giấy.|Pin phồng giữa giấy||C
+>A swollen one sat among cardboard boxes.
+Thầy thấy, bảo dời ra ngay.|Dời ra ngay||N
+>I saw it and said move it now.
+Pin hỏng để riêng, xa đồ dễ cháy, chỗ thoáng.|Để riêng||O
+>Dead batteries apart, away from flammables, ventilated.
+Pin phồng, chảy dịch thì cách ly hẳn.|Cách ly||B
+>Swollen or leaking: isolate fully.
+Liên hệ hãng hoặc nơi thu gom pin đúng quy định.|Thu gom đúng||P
+>Contact the brand or a proper collection point.
+Ghi sổ pin hỏng, ngày nào đi thu gom.|Ghi sổ||G
+>Log dead batteries and pickup dates.
+Pin chết vẫn còn nguy, cất cho đúng.|Cất cho đúng||V
+>Dead batteries are still dangerous, store them right.
+@256|1
+Ba hành vi bị coi là trốn thuế dù không cố ý.|Trốn thuế không cố ý||P
+>Three acts seen as tax evasion even if unintended.
+Clip về chủ đề này có hàng trăm nghìn người xem.|Nhiều người quan tâm||H
+>Clips on this get hundreds of thousands of views.
+Một: bán hàng không xuất hóa đơn khi phải xuất.|Không hóa đơn||TI
+>One: not invoicing when required.
+Hai: nhận tiền bán hàng qua tài khoản cá nhân mà không kê khai.|Tài khoản cá nhân||G
+>Two: sales into personal accounts, undeclared.
+Ba: khai doanh thu thấp hơn thực tế.|Khai thấp||C
+>Three: under-reporting revenue.
+Cụ thể ra sao, hỏi cán bộ thuế hoặc kế toán.|Hỏi cho chắc||N
+>For details, ask a tax officer or accountant.
+Ghi chép đúng từ đầu là cách tránh rắc rối nhẹ nhất.|Ghi đúng từ đầu||X
+>Correct records from the start avoid trouble.
+Thật thà với khách, cũng thật thà với thuế.|Thật thà với thuế||V
+>Honest with customers, honest with taxes.
+@257|3
+Bán xe xong, giấy tờ phải đưa khách đủ ba nhóm.|Giấy tờ cho khách||P
+>After a sale, give customers three groups of papers.
+Ba nhóm này.|3 nhóm||N
+>These three.
+Một: hóa đơn bán hàng đúng tên, đúng giá.|Nhóm 1|Hóa đơn|TI|01 Hóa đơn
+>One: invoice, correct name and price.
+Hai: giấy tờ xe theo hãng để đăng ký.|Nhóm 2|Giấy tờ xe|X|02 Đăng ký
+>Two: vehicle papers for registration.
+Ba: sổ bảo hành, hướng dẫn sử dụng.|Nhóm 3|Bảo hành|S|03 Bảo hành
+>Three: warranty book and manual.
+Kiểm trước mặt khách, bỏ chung một túi.|Bỏ chung túi||H
+>Check in front of them, one folder.
+Chụp lại bản sao cho tiệm lưu.|Lưu bản sao||G
+>Keep copies for the shop.
+Đủ giấy tờ, khách đi đường yên tâm.|Yên tâm||V
+>Full papers, worry-free riding.
+@258|4
+Thầy ơi, khách hỏi đăng ký biển số xe điện làm sao?|Đăng ký biển số||K
+>Teacher, customers ask how to register plates.
+Chỉ khách chuẩn bị đủ giấy tờ tiệm đã đưa.|Đủ giấy||P
+>Prepare all papers the shop gave.
+Mang xe và giấy tờ tới nơi đăng ký theo hướng dẫn hiện hành.|Theo hướng dẫn||G
+>Bring the bike and papers per current procedure.
+Nhiều nơi đã làm được trực tuyến một phần.|Trực tuyến||H
+>Many steps can now be done online.
+Quy trình có thể đổi, tiệm cập nhật để chỉ khách đúng.|Cập nhật||N
+>Procedures change, keep updated.
+Tiệm có thể hỗ trợ làm giúp, báo rõ phí dịch vụ nếu có.|Hỗ trợ có phí rõ||TI
+>Shops can help, with a clear fee if any.
+Chỉ đúng một lần, khách đỡ chạy nhiều lần.|Đỡ chạy||XN
+>Guide right once, save them trips.
+Giúp khách xong thủ tục là bán trọn chiếc xe.|Bán trọn||V
+>Helping with paperwork completes the sale.
+@259|1
+Khách hỏi tuổi nào được đi xe gì, trả lời đúng luật.|Tuổi nào đi xe gì||K
+>Customers ask which age can ride what. Answer by law.
+Xe đạp điện, xe máy điện có quy định khác nhau.|Khác nhau||X
+>E-bicycles and e-scooters have different rules.
+Có loại cần bằng lái, có loại không.|Bằng lái||P
+>Some need a license, some don't.
+Tiệm in bảng quy định hiện hành, dán ở quầy.|Bảng quy định||G
+>Print current rules, post at the counter.
+Bán xe cho học sinh, chọn đúng loại theo tuổi.|Đúng tuổi||H
+>For students, match bike to age.
+Không chắc thì tra văn bản mới nhất, đừng nói đại.|Đừng nói đại||C
+>Unsure? Check the latest law, don't guess.
+Bán đúng luật, phụ huynh tin tiệm.|Phụ huynh tin||T
+>Legal sales earn parents' trust.
+Nói đúng luật là bảo vệ khách và tiệm.|Bảo vệ cả hai||V
+>Legal accuracy protects both.
+@260|2
+Tin cháy cửa hàng xe điện làm chú Hòa mất ngủ.|Tin cháy cửa hàng||D
+>News of an e-bike shop fire kept Hoa awake.
+Tiệm chú cũng sạc nhiều xe, dây điện cũ.|Dây điện cũ||C
+>His shop charges many bikes, old wiring.
+Thầy khuyên làm ngay ba việc.|Làm ngay||N
+>I advised three things right away.
+Gọi thợ điện kiểm lại toàn bộ, thay dây cũ.|Kiểm điện||G
+>Electrician inspects, replaces old wires.
+Dời góc sạc ra chỗ thoáng, có bình chữa cháy.|Dời góc sạc||S
+>Move charging to an airy spot with extinguishers.
+Ban đêm không sạc, có camera báo khói.|Đêm không sạc||O
+>No night charging, camera and smoke alarm.
+Chú Hòa ngủ ngon lại, khách cũng yên tâm.|Ngủ ngon||T
+>Hoa sleeps well again, customers feel safe.
+Học từ tin xấu của người khác, đừng chờ tới mình.|Học từ tin xấu||V
+>Learn from others' bad news, don't wait for yours.
+@261|1
+Doanh thu dưới một tỷ, tiệm xe lưu ý gì?|Dưới một tỷ||TI
+>Revenue under a billion dong: what to watch?
+Clip lưu ý này có gần bốn trăm nghìn người xem.|Nhiều người xem||H
+>This topic's clip has nearly 400 thousand views.
+Mức miễn và cách tính có thể thay đổi theo quy định mới.|Có thể thay đổi||P
+>Exemptions and methods may change.
+Dù được miễn hay không, vẫn phải ghi doanh thu đầy đủ.|Vẫn ghi đủ||G
+>Exempt or not, record all revenue.
+Bán xe giá trị lớn, doanh thu lên nhanh, theo dõi hàng tháng.|Theo dõi hàng tháng||X
+>Bikes are pricey, revenue climbs fast, track monthly.
+Gần ngưỡng thì hỏi kế toán chuẩn bị trước.|Gần ngưỡng hỏi||N
+>Near the threshold, ask an accountant.
+Biết mình đang ở đâu thì không bị bất ngờ.|Không bất ngờ||D
+>Know where you stand, no surprises.
+Sổ đúng là tấm khiên của tiệm nhỏ.|Tấm khiên||V
+>Accurate books shield small shops.
+@262|4
+Thầy ơi, nghe nói ngân hàng báo giao dịch cho thuế, tiệm làm sao?|Ngân hàng báo thuế||K
+>Teacher, banks report transactions to tax authorities?
+Clip tin này có hơn một triệu người xem.|Triệu người xem||P
+>This news clip has over a million views.
+Đừng hoảng, tiệm làm ăn đàng hoàng thì không sợ.|Đừng hoảng||N
+>Don't panic, honest shops have nothing to fear.
+Tách tài khoản tiệm và tài khoản nhà.|Tách tài khoản||TI
+>Separate shop and personal accounts.
+Ghi nội dung chuyển khoản rõ: bán xe gì, cho ai.|Ghi nội dung rõ||G
+>Label transfers clearly.
+Doanh thu khai đúng với tiền vào tài khoản.|Khai khớp||H
+>Declared revenue matches deposits.
+Chi tiết quy định, theo dõi tin chính thức, hỏi kế toán.|Tin chính thức||D
+>Follow official news, ask an accountant.
+Minh bạch thì giao dịch nào cũng không sợ ai xem.|Không sợ ai xem||V
+>Transparent shops fear no review.
+@263|3
+Thuế của hộ kinh doanh bán xe, hiểu cơ bản ba điều.|Thuế cơ bản||P
+>Household business tax basics: three points.
+Ba điều này.|3 điều||N
+>These three.
+Một: thuế tính trên doanh thu hoặc thu nhập theo quy định hiện hành.|Điều 1|Cách tính|TI|01 Cách tính
+>One: tax is based on revenue or income per current rules.
+Hai: phải kê khai đúng kỳ, nộp đúng hạn.|Điều 2|Đúng hạn|D|02 Đúng hạn
+>Two: declare and pay on time.
+Ba: giữ hóa đơn, chứng từ đủ năm theo quy định.|Điều 3|Giữ chứng từ|G|03 Lưu trữ
+>Three: keep invoices and records as required.
+Mức cụ thể đổi theo năm, hỏi cán bộ thuế nơi mình.|Hỏi cán bộ thuế||H
+>Rates change yearly, ask your local officer.
+Hiểu cơ bản thì không bị ai dọa.|Không bị dọa||C
+>Know the basics, nobody can scare you.
+Biết luật là bớt lo, làm đúng là hết lo.|Làm đúng hết lo||V
+>Knowing reduces worry, doing it right ends it.
+@264|1
+Hóa đơn điện tử cho tiệm xe, bắt đầu thế nào?|Hóa đơn điện tử||P
+>E-invoices for bike shops: how to start?
+Chọn đơn vị cung cấp hóa đơn điện tử uy tín.|Chọn nhà cung cấp||G
+>Pick a reputable e-invoice provider.
+Đăng ký với cơ quan thuế theo hướng dẫn.|Đăng ký||H
+>Register with the tax office as guided.
+Mỗi xe bán ra, xuất hóa đơn ngay, gửi khách qua tin nhắn.|Xuất ngay||XN
+>Issue an invoice per bike, send it by message.
+Nhân viên được dạy cách xuất, cách sửa khi sai.|Dạy nhân viên||T
+>Train staff to issue and correct.
+Hóa đơn điện tử dễ lưu, dễ tra, đỡ thất lạc.|Dễ lưu||S
+>Easy to store, search, never lost.
+Khách nhận hóa đơn ngay, thấy tiệm đàng hoàng.|Tiệm đàng hoàng||K
+>Instant invoices look professional.
+Làm quen sớm, sau này không vội.|Làm quen sớm||V
+>Start early, no rush later.
+@265|2
+Tới kỳ kê khai, chị Thúy cuống vì sổ sách lộn xộn.|Cuống vì sổ||C
+>At filing time, Thuy panicked over messy books.
+Hóa đơn nằm rải rác, tiền chuyển khoản không ghi nội dung.|Rải rác||B
+>Invoices scattered, transfers unlabeled.
+Thầy khuyên: gom chứng từ mỗi tuần một lần.|Gom mỗi tuần||N
+>I advised: gather records weekly.
+Ghi doanh thu từng ngày vào một sổ.|Ghi từng ngày||P
+>Log daily revenue in one book.
+Có hướng dẫn kê khai năm nay, xem bản chính thức.|Xem bản chính thức||G
+>Check the official guide for this year.
+Lần đầu thì nhờ kế toán làm cùng.|Nhờ kế toán||H
+>First time, file with an accountant.
+Kỳ sau chị Thúy tự khai trong một buổi.|Tự khai một buổi||T
+>Next time she filed in one session.
+Kê khai nhẹ nhàng là nhờ ghi chép mỗi ngày.|Ghi mỗi ngày||V
+>Easy filing comes from daily records.
+@266|4
+Thầy ơi, khách muốn độ xe chạy nhanh hơn, tiệm có nên làm?|Độ xe nhanh hơn||K
+>Teacher, customers want speed mods. Should we?
+Độ quá thông số hãng thì mất bảo hành.|Mất bảo hành||C
+>Exceeding factory specs voids warranty.
+Xe chạy nhanh hơn mà thắng, khung không theo kịp thì nguy.|Nguy hiểm||B
+>Faster without matching brakes and frame is dangerous.
+Có thể vi phạm quy định về phương tiện.|Vi phạm||P
+>It may break vehicle regulations.
+Tiệm nói thật rủi ro, gợi ý mẫu mạnh hơn chính hãng.|Gợi ý mẫu mạnh||X
+>Explain risks, suggest a stronger stock model.
+Từ chối việc nguy hiểm là bảo vệ khách.|Bảo vệ khách||N
+>Refusing danger protects customers.
+Khách hiểu thì nể tiệm.|Khách nể||H
+>They'll respect you for it.
+Bán an toàn, không bán liều.|Không bán liều||V
+>Sell safety, not risk.
+@267|2
+Khách chạy thử, ôm cua quá nhanh, té nhẹ.|Té khi chạy thử||C
+>A test rider took a corner too fast and fell.
+Nhân viên lúng túng, không biết làm gì.|Lúng túng||B
+>Staff froze.
+Thầy dạy: lo người trước, hỏi han, sơ cứu.|Lo người trước||N
+>I teach: people first, check on them, first aid.
+Không trách khách, không cãi chuyện xe trầy lúc đó.|Không trách||H
+>No blaming, no arguing about scratches then.
+Sau đó ghi lại sự việc, có camera thì lưu.|Ghi lại||P
+>Afterward, record it, save camera footage.
+Rút kinh nghiệm: đường chạy thử an toàn, dặn kỹ trước.|Đường chạy thử||O
+>Lesson: safe test routes, clear instructions.
+Khách cảm động vì tiệm lo cho mình trước.|Khách cảm động||T
+>The customer was moved you cared first.
+Chiếc xe sửa được, lòng tin mất khó lấy lại.|Lòng tin||V
+>Bikes can be fixed, lost trust is hard to regain.
+@268|1
+Xe khách gửi sửa qua đêm, ai chịu trách nhiệm?|Xe gửi qua đêm||D
+>Repair bikes left overnight: who's responsible?
+Đã nhận xe là tiệm giữ trách nhiệm trông coi.|Tiệm trông coi||G
+>Once accepted, the shop must safeguard it.
+Phiếu nhận ghi rõ tình trạng, đồ trong cốp.|Phiếu nhận rõ||P
+>The intake slip notes condition and items.
+Xe để trong tiệm, khóa cửa, có camera.|Khóa và camera||O
+>Indoors, locked, with cameras.
+Không sạc xe khách khi tiệm đóng cửa.|Không sạc đêm||S
+>Never charge customer bikes after hours.
+Báo khách nếu phải để qua đêm, hẹn giờ lấy.|Báo khách||H
+>Tell them if it stays overnight, set pickup time.
+Có bảo hiểm tài sản cho tiệm thì càng yên tâm.|Bảo hiểm||TI
+>Shop property insurance adds peace of mind.
+Giữ xe khách như giữ xe nhà mình.|Như xe nhà||V
+>Guard their bike like your own.
+@269|3
+Khách ở nhà trọ, sạc xe sao cho an toàn?|Sạc ở nhà trọ||K
+>Renting a room: how to charge safely?
+Dặn ba điều.|3 điều||N
+>Three tips.
+Một: hỏi chủ trọ chỗ sạc chung, có cầu dao riêng.|Điều 1|Chỗ sạc chung|O|01 Chỗ sạc
+>One: ask for a shared charging spot with its own breaker.
+Hai: không sạc trong phòng ngủ, cạnh cầu thang.|Điều 2|Không trong phòng|C|02 Tránh
+>Two: never in the bedroom or by stairs.
+Ba: sạc lúc còn thức, đầy thì rút.|Điều 3|Đầy thì rút|S|03 Giờ sạc
+>Three: charge while awake, unplug when full.
+Pin rời thì mang pin lên sạc chỗ thoáng, có người trông.|Pin rời||D
+>Removable battery? Charge it somewhere airy, supervised.
+Nhà trọ đông người, một sơ suất ảnh hưởng nhiều nhà.|Ảnh hưởng nhiều nhà||B
+>One mistake affects many families.
+Dặn kỹ một lần, cả dãy trọ an toàn.|Cả dãy an toàn||V
+>Warn once, the whole row is safer.
+@270|4
+Thầy ơi, nghe nói ngưỡng bắt buộc hóa đơn điện tử đang được xem xét?|Ngưỡng hóa đơn||K
+>Teacher, I heard e-invoice thresholds are under review?
+Đúng, có đề xuất đang được bàn, chưa chắc chốt.|Đang bàn||P
+>Yes, proposals are being discussed, not final.
+Đừng chờ, tiệm làm quen hóa đơn điện tử từ bây giờ.|Làm quen sớm||G
+>Don't wait, get used to e-invoices now.
+Theo dõi tin chính thức của cơ quan thuế, không nghe tin đồn.|Tin chính thức||H
+>Follow official sources, not rumors.
+Doanh thu tiệm xe lên nhanh, dễ vượt ngưỡng.|Dễ vượt ngưỡng||TI
+>Bike revenue grows fast, easy to cross thresholds.
+Chuẩn bị trước thì đổi luật cũng không rối.|Không rối||N
+>Prepared shops handle rule changes calmly.
+Lưu hồ sơ bán xe đầy đủ, thuế hỏi là có.|Hồ sơ đầy đủ||X
+>Keep full sales records.
+Đi trước luật một bước, tiệm đi êm.|Đi trước||V
+>One step ahead of the law, a smooth ride.
