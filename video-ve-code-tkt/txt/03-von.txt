@@ -287,40 +287,6 @@ Chú sắp xe, tư vấn lại, lời tăng rõ.|Lời tăng||Q
 >He rearranged and re-pitched, profits rose.
 Biết từng chiếc, mới biết cả tiệm.|Biết từng chiếc||V
 >Know each bike to know the whole shop.
-@88|3
-Cuối tháng đầu tiên, đừng chỉ đếm tiền.|Cuối tháng đầu||D
->At the end of month one, don't just count money.
-Nhìn ba con số này.|3 con số||N
->Look at these three numbers.
-Một: bán được bao nhiêu chiếc, lời mỗi chiếc bao nhiêu.|Số 1|Chiếc và lời|X|01 Bán ra
->One: bikes sold and profit per bike.
-Hai: tổng chi phí tháng, đã đủ trả chưa.|Số 2|Chi phí|TI|02 Chi phí
->Two: total monthly costs, are they covered?
-Ba: có bao nhiêu khách hỏi mà chưa mua.|Số 3|Khách hỏi|H|03 Khách hỏi
->Three: how many asked but didn't buy.
-Khách hỏi mà không mua, tìm hiểu vì sao.|Vì sao chưa mua||P
->Find out why those people didn't buy.
-Ba con số này, tháng sau so lại.|So tháng sau||Q
->Compare these three next month.
-Đo được thì mới sửa được.|Đo rồi sửa||V
->What you measure, you can fix.
-@89|4
-Thầy ơi, tiệm lỗ hai tháng liền, con phải làm gì?|Lỗ hai tháng||K
->Teacher, my shop lost money two months straight.
-Bình tĩnh, đừng giảm giá vội.|Đừng giảm vội||N
->Stay calm, don't cut prices yet.
-Mở sổ ra, xem lỗ vì bán ít hay vì chi nhiều.|Bán ít hay chi nhiều||P
->Open the books: low sales or high costs?
-Chi nhiều thì cắt khoản không cần.|Cắt chi||TI
->High costs: cut what isn't needed.
-Bán ít thì hỏi khách, xem họ cần gì mà mình chưa có.|Hỏi khách||H
->Low sales: ask customers what you lack.
-Xả bớt hàng tồn lâu để có tiền mặt.|Xả hàng tồn||X
->Clear old stock to get cash.
-Đặt mốc ba tháng, sửa không được thì tính lại.|Mốc ba tháng||D
->Set a three-month mark, rethink if it doesn't improve.
-Lỗ không đáng sợ bằng lỗ mà không biết vì sao.|Biết vì sao||V
->Losing isn't as scary as not knowing why.
 @90|1
 Tiền thuế của tiệm, để riêng ra từ đầu.|Tiền thuế||TI
 >Set tax money aside from day one.

@@ -117,40 +117,6 @@ Một miếng nhãn rẻ, giữ được tiền vốn.|Nhãn rẻ||TI
 >A cheap label protects your capital.
 Thứ tự rõ thì kho không già.|Kho không già||V
 >Clear order keeps stock from aging.
-@118|2
-Khách nhận xe về, gọi lại hỏi sao thiếu sạc.|Thiếu sạc||C
->A customer called back: where's the charger?
-Tiệm anh Hải để sạc, chìa phụ lẫn lộn trong thùng.|Lẫn lộn||D
->Hai's shop kept chargers and spare keys mixed in a box.
-Thầy chỉ: mỗi xe một túi phụ kiện, ghi số khung.|Túi riêng||N
->I showed: one accessory bag per bike, labeled with frame number.
-Sạc, chìa phụ, sổ bảo hành, hướng dẫn, bỏ chung túi.|Bỏ chung túi||P
->Charger, spare key, warranty, manual, all in one.
-Giao xe thì đọc tên từng món cho khách nghe.|Đọc từng món||H
->At handover, name each item aloud.
-Khách ký nhận đủ.|Khách ký nhận||G
->The customer signs for everything.
-Từ đó tiệm anh Hải không còn ai gọi lại hỏi thiếu.|Không còn thiếu||T
->Since then, no more missing-item calls.
-Đủ món là tôn trọng khách.|Đủ món||V
->Complete sets show respect.
-@119|3
-Xe trưng bày bị trầy, bán sao cho đúng?|Xe trầy||X
->A display bike got scratched. How to sell it right?
-Ba điều nên làm.|3 điều||N
->Three things to do.
-Một: chỉ rõ chỗ trầy cho khách xem.|Điều 1|Chỉ rõ|H|01 Nói thật
->One: point out the scratch clearly.
-Hai: giảm giá hợp lý, hoặc dặm sơn lại.|Điều 2|Giảm hoặc dặm|TI|02 Giá
->Two: fair discount, or touch up the paint.
-Ba: bảo hành đầy đủ như xe mới.|Điều 3|Bảo hành đủ|S|03 Bảo hành
->Three: full warranty like a new bike.
-Giấu chỗ trầy, khách phát hiện là mất lòng tin.|Đừng giấu||C
->Hide it, and trust is gone when they find it.
-Nhiều khách thích xe trầy nhẹ mà giá tốt.|Khách thích giá tốt||XN
->Many like a lightly scratched bike at a good price.
-Nói thật, bán được mà giữ được tên.|Giữ tên||V
->Honesty sells and protects your name.
 @120|4
 Thầy ơi, hàng về thiếu, báo sao cho kịp?|Hàng về thiếu||K
 >Teacher, a delivery came short. How to report it?

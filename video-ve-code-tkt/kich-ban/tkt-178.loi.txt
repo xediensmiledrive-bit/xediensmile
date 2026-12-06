@@ -1,0 +1,9 @@
+01. Chị Vy bán xe góp, giao xe rồi mà chưa thấy tiền về.
+02. Chị lo, gọi hỏi mới biết phải đủ giấy mới giải ngân.
+03. Thầy nói: hỏi rõ tiền về sau mấy ngày, cần giấy gì.
+04. Làm danh sách giấy cần nộp lại sau khi giao xe.
+05. Nộp đủ, đúng hạn, ghi ngày nộp.
+06. Tính trước tiền đọng mấy ngày đó vào dòng tiền.
+07. Giờ chị Vy biết trước, không còn hồi hộp.
+08. Biết đường tiền đi, tiệm mới chủ động.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.

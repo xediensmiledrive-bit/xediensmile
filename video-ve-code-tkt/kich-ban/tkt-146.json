@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-146",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7596680539927498002",
+   "nen_tang": "TikTok",
+   "view": "399200",
+   "tieu_de": "Đoán giá Vinfast Viper nhận tai nghe tại Lâm Fast #vinfasttaysaigon #lamfast #viper #feliz2 #platform @ALO LÂM FAST"
+  },
+  {
+   "link": "https://www.tiktok.com/@thanhxedien3t/video/7675699700808387861",
+   "nen_tang": "TikTok",
+   "view": "380300",
+   "tieu_de": "Trả lời @chú đạt"
+  }
+ ],
  "canh": [
   {
    "loi": "Tính lời trên từng chiếc, đừng tính trên tổng.",
@@ -282,5 +296,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

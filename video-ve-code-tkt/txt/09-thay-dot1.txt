@@ -1,0 +1,272 @@
+@34|1
+Bỏ thuế khoán rồi, mở tiệm xe điện phải biết gì về thuế?|Bỏ thuế khoán||P
+>Flat tax is gone. What should a new e-bike shop know about tax?
+Giờ hộ kinh doanh tự kê khai theo doanh thu thật.|Kê khai theo doanh thu||TI
+>Household businesses now declare based on real revenue.
+Bán chiếc nào, ghi chiếc đó, có hóa đơn.|Bán đâu ghi đó||X
+>Every bike sold gets recorded and invoiced.
+Nhập hàng phải có hóa đơn đầu vào, đừng nhập trôi nổi.|Hóa đơn đầu vào||G
+>Buy only with input invoices, no untraceable stock.
+Mở một tài khoản riêng cho tiệm, đừng trộn tiền nhà.|Tài khoản riêng||H
+>Open a shop-only account, don't mix in family money.
+Mức miễn, mức đóng có thể đổi, hỏi cán bộ thuế nơi mình.|Hỏi cán bộ thuế||N
+>Thresholds may change, ask your local tax office.
+Có người làm kế toán giúp từ đầu thì đỡ lo về sau.|Nhờ kế toán||T
+>Get bookkeeping help early, save worries later.
+Làm đúng từ ngày đầu, tiệm ngủ ngon.|Đúng từ đầu||V
+>Do it right from day one, sleep well.
+@35|3
+Mở tiệm xe điện lần thứ hai, Thầy ưu tiên điều gì?|Mở tiệm lần hai||T
+>Opening a second shop: what comes first?
+Ba điều rút ra từ lần đầu.|3 điều||N
+>Three lessons from the first time.
+Một: chỗ sửa xe phải có trước, rồi mới tới chỗ bày.|Điều 1|Sửa trước|G|01 Sửa chữa
+>One: repair space first, then display.
+Lần đầu bày xe đẹp mà sửa không kịp, khách bỏ đi.|Khách bỏ đi||C
+>First time: pretty display, slow repairs, customers left.
+Hai: thợ vững tay nghề đi cùng từ ngày khai trương.|Điều 2|Thợ vững|H|02 Thợ
+>Two: a skilled mechanic from opening day.
+Ba: nguồn hàng và phụ tùng chốt xong trước khi thuê mặt bằng.|Điều 3|Nguồn hàng|X|03 Nguồn hàng
+>Three: lock in stock and parts before renting.
+Lần hai không cần to hơn, cần chắc hơn.|Chắc hơn||Q
+>The second time isn't bigger, it's sturdier.
+Ai từng thất bại một lần, lần sau đi vững hơn.|Đi vững hơn||V
+>Fail once, walk steadier next time.
+@45|4
+Thầy ơi, tiệm mới nên bán xe học sinh hay xe người lớn?|Học sinh hay người lớn||K
+>Teacher, should a new shop sell student bikes or adult bikes?
+Xe học sinh đang được tìm nhiều, nhất là xe không cần bằng lái.|Xe học sinh hot||XN
+>Student bikes are searched a lot, especially license-free ones.
+Gần trường, khu dân cư đông con nhỏ, chọn xe học sinh.|Gần trường||O
+>Near schools and family areas: student bikes.
+Khu công nhân, người đi làm xa, chọn xe người lớn.|Khu đi làm||K
+>Worker areas, long commutes: adult bikes.
+Xe học sinh thì phụ huynh quyết, nói chuyện an toàn là chính.|Phụ huynh quyết||H
+>For students, parents decide: talk safety first.
+Mùa tựu trường bán mạnh, chuẩn bị hàng trước một tháng.|Chuẩn bị trước||Q
+>Back-to-school sells hard, stock a month ahead.
+Hỏi người làm sỉ mẫu nào học sinh khu mình đang chuộng.|Hỏi người làm sỉ||P
+>Ask a wholesaler which models local students like.
+Chọn theo khách quanh tiệm, không theo phong trào.|Theo khách quanh tiệm||N
+>Choose by nearby customers, not trends.
+@57|3
+Chín điều cần tránh khi chọn mặt bằng, Thầy rút gọn còn ba.|Tránh khi chọn mặt bằng||O
+>Nine things to avoid when choosing a space, I'll boil it to three.
+Ba điều này tránh trước tiên.|3 điều||N
+>Avoid these three first.
+Một: chỗ xe chạy nhanh, không ai dừng lại được.|Điều 1|Xe chạy nhanh|K|01 Dòng xe
+>One: fast traffic where no one can stop.
+Hai: không có chỗ để xe khách, không có chỗ sửa.|Điều 2|Không chỗ để xe|C|02 Chỗ để
+>Two: no parking, no repair room.
+Ba: hợp đồng ngắn, chủ nhà không cho treo biển, không cho sửa.|Điều 3|Hợp đồng ép|P|03 Hợp đồng
+>Three: short lease, no sign, no renovation allowed.
+Gặp một trong ba, đi xem chỗ khác.|Xem chỗ khác||D
+>Hit one of these, look elsewhere.
+Mặt bằng chọn sai thì sửa gì cũng khó.|Chọn sai khó sửa||B
+>Choose wrong, and everything else is hard to fix.
+Chọn chậm mà đúng, hơn chọn nhanh mà dời.|Chậm mà đúng||V
+>Slow and right beats fast and moving again.
+@63|2
+Anh Lộc một năm chuyển mặt bằng hai lần.|Chuyển hai lần||D
+>Loc moved his shop twice in one year.
+Lần một chủ nhà lấy lại, lần hai đường ngập.|Lấy lại và ngập||C
+>First the landlord took it back, then floods.
+Mỗi lần dời là mất khách, mất tiền sửa sang.|Mất khách mất tiền||TI
+>Each move cost customers and renovation money.
+Thầy hỏi: trước khi ký, anh đã hỏi những gì?|Hỏi gì trước khi ký||N
+>I asked: what did you ask before signing?
+Hỏi thời hạn, hỏi bồi thường, hỏi hàng xóm chỗ đó có ngập không.|Hỏi đủ||H
+>Ask term, compensation, and neighbors about flooding.
+Ghi hết vào hợp đồng, không tin lời hứa.|Ghi hợp đồng||P
+>Put it in writing, not promises.
+Lần ba anh Lộc ký năm năm, ở yên tới giờ.|Ở yên||T
+>Third time he signed five years and stayed.
+Bài học mặt bằng đắt nhất là bài học dời tiệm.|Bài học đắt||V
+>The costliest space lesson is moving shop.
+@65|1
+Năm điều sống còn khi thuê mặt bằng tiệm xe.|5 điều sống còn||O
+>Five survival rules for renting a bike shop space.
+Một: thời hạn đủ dài để thu hồi vốn sửa sang.|Thời hạn dài||P
+>One: long enough to recoup renovation.
+Hai: giá tăng mỗi năm ghi rõ con số.|Giá tăng ghi rõ||TI
+>Two: yearly increase in clear numbers.
+Ba: được treo biển, được làm chỗ sạc an toàn.|Biển và chỗ sạc||S
+>Three: sign allowed, safe charging spot allowed.
+Bốn: chủ nhà lấy lại sớm thì bồi thường bao nhiêu.|Bồi thường||C
+>Four: compensation for early takeback.
+Năm: điện đủ tải cho nhiều xe sạc cùng lúc.|Điện đủ tải||G
+>Five: enough power for many bikes charging.
+Thiếu một điều, thương lượng trước khi ký.|Thương lượng||H
+>Missing one? Negotiate before signing.
+Hợp đồng chắc thì tiệm mới yên mà làm.|Hợp đồng chắc||V
+>A solid lease lets the shop work in peace.
+@88|2
+Tiệm chị Nga bán đắt khách mà tháng nào cũng thiếu tiền.|Đắt khách mà thiếu||D
+>Nga's shop sold well but was short every month.
+Tiền nằm hết ở xe trong kho và tiền góp chưa về.|Tiền nằm đâu||X
+>Money was stuck in stock and unpaid installments.
+Thầy chỉ: bán đắt chưa chắc có tiền mặt.|Bán đắt khác tiền mặt||N
+>I showed: selling well isn't having cash.
+Ghi ngày tiền về của từng khoản góp.|Ngày tiền về||P
+>Log when each installment payout arrives.
+Nhập hàng vừa đủ quay vòng, đừng ôm kho.|Đừng ôm kho||O
+>Buy just enough to turn over.
+Giữ một khoản tiền mặt cố định, không đụng.|Tiền mặt cố định||TI
+>Keep a fixed cash buffer.
+Hai tháng sau, chị Nga hết cảnh chạy vạy.|Hết chạy vạy||T
+>Two months later, no more scrambling.
+Doanh thu nuôi tiếng, tiền mặt nuôi tiệm.|Tiền mặt nuôi tiệm||V
+>Revenue feeds your name, cash feeds your shop.
+@89|4
+Thầy ơi, không dùng tài khoản cá nhân nhận tiền nữa, tiệm làm sao?|Tài khoản cá nhân||K
+>Teacher, we can't use personal accounts for sales anymore?
+Hộ kinh doanh nên mở tài khoản đứng tên hộ kinh doanh.|Tài khoản hộ kinh doanh||P
+>Open an account under the business name.
+Mã QR ở quầy đổi sang tài khoản đó.|Đổi mã QR||G
+>Switch the counter QR to that account.
+Tiền nhà, tiền tiệm tách bạch từ đây.|Tách bạch||TI
+>Family and shop money stay separate.
+Quy định cụ thể và ngày áp dụng, hỏi ngân hàng và cán bộ thuế.|Hỏi cho chắc||H
+>For exact rules and dates, ask your bank and tax officer.
+Đừng nghe mẹo né, dễ thành vi phạm.|Đừng né||C
+>Don't follow dodge tips, they become violations.
+Sổ sách rõ thì đi vay cũng dễ hơn.|Đi vay dễ hơn||Q
+>Clean books make loans easier too.
+Tiền minh bạch là tiệm đi đường dài.|Minh bạch||V
+>Transparent money takes the shop far.
+@96|1
+Không có hóa đơn đầu vào, tiệm xe trả lời thuế sao?|Hóa đơn đầu vào||P
+>No input invoices: how does a shop answer the tax office?
+Câu này đang được rất nhiều chủ tiệm hỏi.|Ai cũng hỏi||H
+>Many shop owners are asking this.
+Cách chắc nhất là từ giờ nhập hàng phải có hóa đơn.|Từ giờ có hóa đơn||X
+>Safest: from now on, buy only with invoices.
+Chọn nhà cung cấp xuất hóa đơn đầy đủ, đúng giá.|Nhà cung cấp đàng hoàng||G
+>Choose suppliers who invoice fully and correctly.
+Hàng cũ chưa có giấy, hỏi kế toán cách xử lý cho đúng.|Hỏi kế toán||N
+>For old stock without papers, ask an accountant.
+Đừng làm giấy giả, rủi ro lớn hơn tiền thuế.|Đừng làm giả||C
+>Never fake papers, the risk dwarfs the tax.
+Hóa đơn đầu vào cũng là bằng chứng hàng thật cho khách.|Bằng chứng hàng thật||XN
+>Invoices also prove genuine goods to customers.
+Hàng có giấy, bán xe mới thật thà.|Hàng có giấy||V
+>Documented stock is honest selling.
+@98|3
+Clip đập búa thử độ bền xe điện có triệu người xem.|Thử độ bền||X
+>A sledgehammer durability test got millions of views.
+Trước khi nhận làm đại lý, tự thử ba điều.|3 điều tự thử||N
+>Before becoming a dealer, test three things yourself.
+Một: chạy thử đường xấu, nghe tiếng kêu khung.|Thử 1|Đường xấu|XN|01 Khung
+>One: ride rough roads, listen to the frame.
+Hai: chở nặng lên dốc, xem pin tụt nhanh không.|Thử 2|Chở nặng|S|02 Pin
+>Two: heavy load uphill, watch the battery.
+Ba: hỏi tiệm đã bán mẫu đó, khách quay lại sửa gì.|Thử 3|Hỏi tiệm cũ|H|03 Sửa chữa
+>Three: ask shops that sell it what comes back for repair.
+Xe bền thì tiệm đỡ bảo hành, khách đỡ phiền.|Đỡ bảo hành||G
+>Durable bikes mean fewer warranty trips.
+Quay lại cảnh thử xe, đăng lên, khách tin hơn.|Quay lại đăng||P
+>Film your tests and post them, customers trust more.
+Bán xe mình đã thử, nói gì cũng chắc.|Đã thử mới bán||V
+>Sell what you've tested, speak with certainty.
+@102|2
+Hàng mới về ngập tiệm anh Duy, mà không ai biết.|Hàng về ngập tiệm||X
+>New stock flooded Duy's shop, but nobody knew.
+Anh chỉ chụp một tấm ảnh, ít người xem.|Một tấm ảnh||C
+>He posted one photo, few saw it.
+Thầy gợi ý: quay clip ngắn mở thùng, dắt xe ra, nói giá thật.|Clip mở thùng||N
+>I suggested: a short unboxing clip with real price.
+Câu đầu nói ngay mẫu gì, hợp cho ai.|Câu đầu rõ||P
+>First line: which model, for whom.
+Mỗi ngày một mẫu, đừng dồn một lần.|Mỗi ngày một mẫu||D
+>One model a day, don't dump all at once.
+Mời khách ghé chạy thử, có quà cho người tới sớm.|Mời chạy thử||K
+>Invite test rides, gifts for early visitors.
+Tuần đó tiệm anh Duy đông hơn hẳn.|Đông hơn||T
+>That week his shop was much busier.
+Hàng về mà không kể, như chưa về.|Phải kể||V
+>Stock that arrives untold might as well not arrive.
+@104|4
+Thầy ơi, bay ngàn cây số gặp nhà máy pin, nhập sỉ có đáng?|Nhập tận nhà máy||K
+>Teacher, someone flew a thousand km to a battery factory. Worth it?
+Đáng khi mình đã bán đủ nhiều, cần giá tốt hơn.|Khi đủ lớn||N
+>Worth it once you sell enough to need better prices.
+Tiệm mới thì nhập qua người làm sỉ, có bảo hành, có đổi trả.|Qua người làm sỉ||P
+>New shops: buy through wholesalers with warranty.
+Nhập thẳng thì tự lo vận chuyển, lỗi, đổi trả.|Tự lo hết||C
+>Buying direct means handling shipping and returns yourself.
+Tính kỹ tiền đi lại, tiền vốn đọng, rủi ro lô lỗi.|Tính kỹ||TI
+>Count travel, tied-up capital, faulty batch risk.
+Đi xem tận nơi là đúng, nhưng đừng ký vì hứng.|Đừng ký vì hứng||O
+>Visiting is right, but don't sign on impulse.
+Bắt đầu lô nhỏ, thử chất lượng, rồi mới lớn.|Lô nhỏ trước||X
+>Start small, test quality, then scale.
+Nhập đúng sức mình, đừng nhập theo clip người khác.|Đúng sức mình||V
+>Buy within your means, not someone's video.
+@105|1
+Hãng lớn tung mẫu mới giá rẻ, tiệm nhỏ đón sóng sao?|Mẫu mới giá rẻ||XN
+>A big brand launches a cheap new model. How do small shops ride the wave?
+Khách sẽ đi hỏi khắp nơi, tiệm nào nói rõ thì được ghé.|Khách đi hỏi||K
+>Customers will ask around, clear shops get visits.
+Tìm hiểu mẫu đó kỹ: pin, quãng đường, bảo hành.|Hiểu mẫu mới||S
+>Learn it well: battery, range, warranty.
+So sánh thật thà với mẫu tiệm mình đang có.|So sánh thật||X
+>Compare honestly with your current models.
+Có mẫu đó thì bán, không có thì tư vấn mẫu tương đương.|Tư vấn tương đương||H
+>Have it? Sell it. Don't? Recommend an equivalent.
+Quay clip giải đáp thắc mắc về mẫu mới, nhiều người tìm.|Clip giải đáp||P
+>Make Q&A clips, many people search for it.
+Sóng của hãng lớn, mình chèo bằng sự rõ ràng.|Chèo bằng rõ ràng||N
+>Ride a big brand's wave with clarity.
+Khách nhớ tiệm giải thích rõ, quay lại mua.|Nhớ tiệm rõ||V
+>Customers remember the clear shop and return.
+@118|1
+Xuất nhập tồn kho nhanh gấp ba cho tiệm xe.|Xuất nhập tồn nhanh||P
+>Stock in-out three times faster for a bike shop.
+Mỗi xe một mã, dán ở khung, ghi trong sổ.|Mỗi xe một mã||X
+>One code per bike, on the frame and in the book.
+Nhập về quét mã hoặc ghi ngay, đừng để cuối ngày.|Ghi ngay||G
+>Log arrivals immediately, not at day's end.
+Bán ra gạch mã liền khi giao xe.|Gạch khi giao||XN
+>Cross off when handing over.
+Dùng phần mềm bán hàng đơn giản trên điện thoại cũng được.|Phần mềm đơn giản||H
+>A simple phone sales app works too.
+Cuối tuần đếm thật, so với sổ.|Đếm thật||O
+>Weekly physical count versus the book.
+Nhanh nhờ thói quen, không nhờ máy móc đắt tiền.|Nhờ thói quen||N
+>Speed comes from habit, not expensive gear.
+Kho rõ thì tiền rõ.|Kho rõ tiền rõ||V
+>Clear stock, clear money.
+@119|2
+Khách đem xe độ tới, nhờ anh Kiệt sửa.|Xe độ tới tiệm||XN
+>A customer brought a modified bike for Kiet to fix.
+Xe đã gắn thêm bình, đổi điều khiển, dây nhợ chằng chịt.|Dây chằng chịt||C
+>Extra batteries, swapped controller, tangled wiring.
+Anh Kiệt định nhận cho có việc.|Định nhận||B
+>He planned to take it for the work.
+Thầy khuyên: xe độ không rõ ai làm, sửa vào là gánh rủi ro.|Gánh rủi ro||N
+>I advised: unknown mods mean you carry the risk.
+Hư thêm hay chập cháy, khách quay ra trách tiệm.|Khách trách tiệm||S
+>If it breaks or shorts, they blame you.
+Nói thật với khách vì sao không nhận, gợi ý đưa về zin.|Nói thật||H
+>Explain honestly, suggest restoring it to stock.
+Từ chối có lý, khách vẫn nể tiệm.|Vẫn nể||T
+>A reasoned refusal still earns respect.
+Nhận việc mình chắc, từ chối việc mình không chắc.|Nhận việc chắc||V
+>Take work you're sure of, decline what you're not.
+@149|4
+Thầy ơi, clip cho khách đoán giá xe sao nhiều người xem vậy?|Đoán giá xe||K
+>Teacher, why do guess-the-price clips get so many views?
+Vì ai cũng tò mò giá, ai cũng muốn đoán trúng.|Ai cũng tò mò||N
+>Everyone's curious and wants to guess right.
+Tiệm làm được: hỏi khách đi đường đoán giá một mẫu.|Hỏi khách đoán||H
+>Shops can do it: ask passersby to guess a model's price.
+Đoán gần nhất có quà nhỏ.|Có quà nhỏ||XN
+>Closest guess wins a small gift.
+Cuối clip nói giá thật, giá niêm yết rõ ràng.|Nói giá thật||TI
+>End with the real, listed price.
+Xin phép người được quay trước khi đăng.|Xin phép||P
+>Ask permission before posting.
+Trò nhỏ mà khách nhớ tên tiệm, nhớ giá.|Nhớ tên nhớ giá||T
+>A small game, they remember name and price.
+Vui mà thật, khách tự tìm tới.|Vui mà thật||V
+>Fun and honest, customers come on their own.

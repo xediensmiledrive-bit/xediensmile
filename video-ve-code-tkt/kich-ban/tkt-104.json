@@ -1,52 +1,53 @@
 {
- "ten": "Đề 104 - Quan hệ với người bán sỉ, giữ chữ tín hai chiều",
+ "ten": "Đề 104 - Bay ngàn cây số gặp nhà máy pin, nhập sỉ có đáng không",
  "nhom": "Chọn hãng và nguồn hàng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "10-chu-dong-ap-phich",
- "khuon": "K3 Ba điều",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
  "nghi": 0.45,
  "giong": "giong/tkt-104",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@minh.banxediensi/video/7617901292165319957",
+   "nen_tang": "TikTok",
+   "view": "54500",
+   "tieu_de": "Bay 1200KM để chốt deal khủng cùng nhà máy pin 60 tỉ #xediencute #kinhdoanhxedien #nhapsixedien #vinfasttsg #tailgsaitha"
+  }
+ ],
  "canh": [
   {
-   "loi": "Làm với người bán sỉ, chữ tín phải hai chiều.",
+   "loi": "Thầy ơi, bay ngàn cây số gặp nhà máy pin, nhập sỉ có đáng?",
    "nen": "sang",
    "hinh": [
     "nguoi",
-    "xe-dien"
+    "cua-hang"
    ],
    "dung": [
     {
-     "vat": "xe-dien",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 0.8,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "trao",
+     "vat": "cua-hang",
      "x": 0.3,
      "y": 0.646,
-     "co": 2.25,
-     "vao": 0.1
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
     },
     {
-     "nguoi": "dung",
-     "x": 0.55,
+     "nguoi": "di",
+     "x": 0.75,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.25,
-     "huong": -1,
-     "toc": true
+     "vao": 0.1,
+     "huong": -1
     }
    ],
-   "loi_en": "With wholesalers, trust runs both ways.",
-   "tieu_de": "Chữ tín",
+   "loi_en": "Teacher, someone flew a thousand km to a battery factory. Worth it?",
+   "tieu_de": "Nhập tận nhà máy",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nam"
+   "giong_doc": "nu"
   },
   {
-   "loi": "Mình giữ ba điều.",
+   "loi": "Đáng khi mình đã bán đủ nhiều, cần giá tốt hơn.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -67,41 +68,12 @@
      "vao": 0.5
     }
    ],
-   "loi_en": "Keep these three on your side.",
-   "tieu_de": "3 điều mình giữ",
+   "loi_en": "Worth it once you sell enough to need better prices.",
+   "tieu_de": "Khi đủ lớn",
    "giong_doc": "nam"
   },
   {
-   "loi": "Một: trả tiền đúng hạn, dù tháng ế.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "One: pay on time, even in slow months.",
-   "tieu_de": "Điều 1",
-   "so": "Trả đúng hạn",
-   "chuong": "01 Trả tiền",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Hai: báo trước khi đổi đơn, đừng hủy phút chót.",
+   "loi": "Tiệm mới thì nhập qua người làm sỉ, có bảo hành, có đổi trả.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -130,14 +102,102 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Two: give notice before changing orders.",
-   "tieu_de": "Điều 2",
-   "so": "Báo trước",
-   "chuong": "02 Đơn hàng",
+   "loi_en": "New shops: buy through wholesalers with warranty.",
+   "tieu_de": "Qua người làm sỉ",
    "giong_doc": "nam"
   },
   {
-   "loi": "Ba: bán đúng giá đề nghị, không phá giá vùng.",
+   "loi": "Nhập thẳng thì tự lo vận chuyển, lỗi, đổi trả.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Buying direct means handling shipping and returns yourself.",
+   "tieu_de": "Tự lo hết",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tính kỹ tiền đi lại, tiền vốn đọng, rủi ro lô lỗi.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Count travel, tied-up capital, faulty batch risk.",
+   "tieu_de": "Tính kỹ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đi xem tận nơi là đúng, nhưng đừng ký vì hứng.",
+   "nen": "ngay",
+   "hinh": [
+    "toa-nha",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Visiting is right, but don't sign on impulse.",
+   "tieu_de": "Đừng ký vì hứng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bắt đầu lô nhỏ, thử chất lượng, rồi mới lớn.",
    "nen": "sang",
    "hinh": [
     "xe-dien",
@@ -166,69 +226,12 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Three: sell at suggested prices, no undercutting.",
-   "tieu_de": "Điều 3",
-   "so": "Không phá giá",
-   "chuong": "03 Giá",
+   "loi_en": "Start small, test quality, then scale.",
+   "tieu_de": "Lô nhỏ trước",
    "giong_doc": "nam"
   },
   {
-   "loi": "Mình giữ chữ tín, khi cần họ ưu tiên mình.",
-   "nen": "sang",
-   "hinh": [
-    "cau-thang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cau-thang",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "leo",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Keep your word, and they'll prioritize you.",
-   "tieu_de": "Được ưu tiên",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Lúc khan hàng, tiệm có tín mới có xe.",
-   "nen": "ngay",
-   "hinh": [
-    "xe-dien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
-    }
-   ],
-   "loi_en": "In shortages, trusted shops get bikes.",
-   "tieu_de": "Khan hàng có xe",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Tín là vốn không mất tiền mua.",
+   "loi": "Nhập đúng sức mình, đừng nhập theo clip người khác.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -257,8 +260,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Trust is capital you can't buy.",
-   "tieu_de": "Tín là vốn",
+   "loi_en": "Buy within your means, not someone's video.",
+   "tieu_de": "Đúng sức mình",
    "giong_doc": "nam"
   },
   {
@@ -296,5 +299,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-90",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@sotay.hkd/video/7677210840793189650",
+   "nen_tang": "TikTok",
+   "view": "1300000",
+   "tieu_de": "Các ngân hàng phải cung cấp số dư tài khoản, giao dịch bất thường cho cơ quan thuế #thue #hokinhdoanh  #kekhaithue #banh"
+  },
+  {
+   "link": "https://www.tiktok.com/@sotay.hkd/video/7692036496592751879",
+   "nen_tang": "TikTok",
+   "view": "682000",
+   "tieu_de": "Phải làm thế nào cho an toàn khi cơ quan thuế hỏi: Không có hoá đơn đầu vào thì lấy hàng ở đâu mà xuất hoá đơn? #thue #k"
+  }
+ ],
  "canh": [
   {
    "loi": "Tiền thuế của tiệm, để riêng ra từ đầu.",
@@ -293,5 +307,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

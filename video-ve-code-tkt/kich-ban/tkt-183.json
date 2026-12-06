@@ -1,0 +1,310 @@
+{
+ "ten": "Đề 183 - Giữ giấy tờ xe khi khách chưa trả đủ, có nên",
+ "nhom": "Trả góp và thanh toán",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-183",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@phuong.phai.phet/video/7699395880126123284",
+   "nen_tang": "TikTok",
+   "view": "40400",
+   "tieu_de": "mới đi bán hàng gặp cao thủ trả giá  #phuongphaiphet"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7653661308226718983",
+   "nen_tang": "TikTok",
+   "view": "37200",
+   "tieu_de": "Nghệ thuật thao túng đỉnh cao #xe #xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Khách chưa trả đủ, tiệm giữ giấy tờ xe có nên không?",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Holding bike papers until fully paid?",
+   "tieu_de": "Giữ giấy tờ xe",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cân nhắc ba điều.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Weigh three things.",
+   "tieu_de": "3 điều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: hỏi rõ quy định, giữ giấy tờ có đúng luật không.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "One: check if holding papers is legal.",
+   "tieu_de": "Điều 1",
+   "so": "Đúng luật?",
+   "chuong": "01 Pháp lý",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: khách cần giấy để đăng ký, giữ lâu dễ va chạm.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Two: customers need papers to register.",
+   "tieu_de": "Điều 2",
+   "so": "Khách cần giấy",
+   "chuong": "02 Khách cần",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: tốt hơn là đừng để nợ, dùng góp qua công ty.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Three: better not to allow debt at all.",
+   "tieu_de": "Điều 3",
+   "so": "Đừng để nợ",
+   "chuong": "03 Cách khác",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nếu lỡ giữ, ghi biên nhận, hai bên ký.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "If you must, issue a signed receipt.",
+   "tieu_de": "Ghi biên nhận",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Trả đủ tiền là giao giấy ngay trong ngày.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Hand papers over the day payment is complete.",
+   "tieu_de": "Giao ngay",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Rõ từ đầu thì không ai khó xử.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Clarity from the start spares awkwardness.",
+   "tieu_de": "Rõ từ đầu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

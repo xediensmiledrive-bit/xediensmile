@@ -1,0 +1,309 @@
+{
+ "ten": "Đề 179 - Khách trả góp chậm, tiệm có liên quan không",
+ "nhom": "Trả góp và thanh toán",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-179",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/_y2g6OA0XKk",
+   "nen_tang": "YouTube Shorts",
+   "view": "2538200",
+   "tieu_de": "Đặc Quyền Trả Góp Sinh Viên Đến 15 Triệu"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Khách góp chậm, tiệm có liên quan không?",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "A customer pays late. Is the shop involved?",
+   "tieu_de": "Khách góp chậm",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba điều cần biết.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Three things to know.",
+   "tieu_de": "3 điều",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: thường công ty tài chính tự thu, tiệm không thu.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "One: usually the lender collects, not the shop.",
+   "tieu_de": "Điều 1",
+   "so": "Công ty thu",
+   "chuong": "01 Ai thu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: đọc hợp đồng hợp tác, có điều khoản tiệm cùng chịu không.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Two: check if your contract shares liability.",
+   "tieu_de": "Điều 2",
+   "so": "Đọc hợp đồng",
+   "chuong": "02 Trách nhiệm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: khách chậm nhiều, công ty có thể xem lại hợp tác với tiệm.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Three: many late payers may affect your partnership.",
+   "tieu_de": "Điều 3",
+   "so": "Xem lại hợp tác",
+   "chuong": "03 Uy tín",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nên tư vấn đúng sức khách ngay từ đầu.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Advise within their means from the start.",
+   "tieu_de": "Tư vấn đúng sức",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đừng đẩy khách góp quá khả năng chỉ để bán được xe.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Don't push beyond their means to make a sale.",
+   "tieu_de": "Đừng đẩy quá sức",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bán đúng người, góp đúng sức, ai cũng yên.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Right buyer, right amount, everyone at peace.",
+   "tieu_de": "Đúng sức",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

@@ -40,6 +40,9 @@ def doc(tep):
         if not ln or ln.startswith("#"): continue
         if ln.startswith("@"):
             so, k = ln[1:].split("|")[:2]; cur = {"so": int(so), "k": int(k), "canh": []}; ds.append(cur); continue
+        if ln.startswith("!"):  # !link|nen_tang|view|ghi chú : căn cứ content thắng
+            p = [x.strip() for x in ln[1:].split("|")] + [""] * 4
+            cur.setdefault("can_cu", []).append({"link": p[0], "nen_tang": p[1], "view": p[2], "ghi_chu": p[3]}); continue
         if ln.startswith(">"): cur["canh"][-1].append("EN:" + ln[1:].strip()); continue
         cur["canh"].append(ln.split("|"))
     return ds
@@ -67,15 +70,20 @@ def tao(d, ten_de, nhom):
     canh.append({"loi": CHOT, "giong_doc": "nam", "nen": "sang", "tieu_de": "Thầy Kỳ Tuấn Xe Điện", "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.", "ket": True, "hinh": ["xe-dien"],
                  "dung": [{"vat": "chim", "x": .15, "y": .2, "co": 1.3, "vao": 0, "khong_nay": True}, vat("xe-dien", .55, co=.95), {"nguoi": "lai-xe", "x": .55, "y": .62, "co": 2.2, "vao": .2}]})
     return {"ten": f"Đề {d['so']} - {ten_de}", "nhom": nhom, "nguon": "Kinh nghiệm mở tiệm (không số liệu)", "kenh": "thay-ky-tuan",
-            "phong_cach": PC[d["k"]][d["so"] % 2 if d["so"] != 31 else 0], "khuon": TEN_K[d["k"]], "nghi": 0.45, "giong": f"giong/tkt-{d['so']}", "canh": canh}
+            "phong_cach": PC[d["k"]][d["so"] % 2 if d["so"] != 31 else 0], "khuon": TEN_K[d["k"]], "nghi": 0.45, "giong": f"giong/tkt-{d['so']}", "can_cu": d.get("can_cu", []), "canh": canh}
 if __name__ == "__main__":
     de = {}
     for ln in open("/mnt/project-files/video-chu-de/thay-ky-tuan-mo-tiem-300-de.csv", encoding="utf-8-sig").read().splitlines()[1:]:
         s, n, t = ln.split(";", 2); de[int(s)] = (t, n)
+    V = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "de-v2.json"), encoding="utf-8"))
+    for k, v in V.items(): de[int(k)] = (v["de"], v["nhom"])
     ra = sys.argv[2]; os.makedirs(ra, exist_ok=True)
     for d in doc(sys.argv[1]):
-        t, n = de[d["so"]]; kb = tao(d, t, n)
+        t, n = de[d["so"]]
+        if not d.get("can_cu"): d["can_cu"] = V[str(d["so"])]["can_cu"]
+        kb = tao(d, t, n); kb["trang_thai_de"] = V[str(d["so"])]["trang_thai"]
         assert 6 <= len(kb["canh"]) <= 14, d["so"]
+        if not kb["can_cu"]: print("THIEU CAN CU", d["so"])
         miss = [c["loi"] for c in kb["canh"] if not c.get("loi_en")]
         if miss: print("THIEU EN", d["so"], len(miss))
         for c in kb["canh"]: assert "—" not in c["loi"] and len(c["loi"].split()) <= 16, (d["so"], c["loi"])

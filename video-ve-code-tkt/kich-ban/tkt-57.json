@@ -1,5 +1,5 @@
 {
- "ten": "Đề 57 - Đối diện tiệm đối thủ, nên mở hay né",
+ "ten": "Đề 57 - Chín điều cần tránh khi chọn mặt bằng tiệm xe",
  "nhom": "Mặt bằng và vị trí",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
@@ -7,9 +7,23 @@
  "khuon": "K3 Ba điều",
  "nghi": 0.45,
  "giong": "giong/tkt-57",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@landaumoquan/video/7662743277380144402",
+   "nen_tang": "TikTok",
+   "view": "595100",
+   "tieu_de": "9 điều cần tránh khi chọn mặt bằng mở quán #congthucmoquan #moneyb #fnb #startupshowup #khoinghiepthanhcong"
+  },
+  {
+   "link": "https://www.tiktok.com/@khoinghiep.garan/video/7625883143035243796",
+   "nen_tang": "TikTok",
+   "view": "392000",
+   "tieu_de": "Nguyên tắc cần biết khi chọn mặt bằng!! 😲 #habanga #moquangaran #kinhdoanhfnb #khoinghiepgaran #garanjimama #viraltiktok"
+  }
+ ],
  "canh": [
   {
-   "loi": "Mở tiệm ngay đối diện đối thủ, liều không?",
+   "loi": "Chín điều cần tránh khi chọn mặt bằng, Thầy rút gọn còn ba.",
    "nen": "ngay",
    "hinh": [
     "toa-nha",
@@ -40,13 +54,13 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Open right across from a rival, risky?",
-   "tieu_de": "Đối diện đối thủ",
+   "loi_en": "Nine things to avoid when choosing a space, I'll boil it to three.",
+   "tieu_de": "Tránh khi chọn mặt bằng",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
    "giong_doc": "nam"
   },
   {
-   "loi": "Xem ba điều rồi hãy quyết.",
+   "loi": "Ba điều này tránh trước tiên.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -67,12 +81,12 @@
      "vao": 0.5
     }
    ],
-   "loi_en": "Check three things before deciding.",
+   "loi_en": "Avoid these three first.",
    "tieu_de": "3 điều",
    "giong_doc": "nam"
   },
   {
-   "loi": "Một: khu đó khách có đủ nuôi hai tiệm không.",
+   "loi": "Một: chỗ xe chạy nhanh, không ai dừng lại được.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -96,137 +110,134 @@
      "huong": -1
     }
    ],
-   "loi_en": "One: are there enough customers for two shops?",
+   "loi_en": "One: fast traffic where no one can stop.",
    "tieu_de": "Điều 1",
-   "so": "Đủ khách?",
-   "chuong": "01 Lượng khách",
+   "so": "Xe chạy nhanh",
+   "chuong": "01 Dòng xe",
    "giong_doc": "nam"
   },
   {
-   "loi": "Hai: mình khác họ ở điểm nào.",
-   "nen": "sang",
+   "loi": "Hai: không có chỗ để xe khách, không có chỗ sửa.",
+   "nen": "dem",
    "hinh": [
-    "xe-dien",
-    "khien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.52,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.15
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.82,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "Two: how are you different from them?",
-   "tieu_de": "Điều 2",
-   "so": "Khác ở đâu",
-   "chuong": "02 Điểm khác",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Hãng khác, dịch vụ sửa tốt hơn, hay giờ mở cửa dài hơn.",
-   "nen": "ngay",
-   "hinh": [
-    "cua-hang",
-    "muc-tieu"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "chi",
-     "x": 0.78,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.25,
-     "huong": -1
-    }
-   ],
-   "loi_en": "Another brand, better repairs, or longer hours.",
-   "tieu_de": "Khác thật",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Ba: mình có chịu được nếu họ giảm giá đấu không.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
+    "sao",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.4,
+     "nguoi": "buon",
+     "x": 0.6,
      "y": 0.646,
-     "co": 2.25,
+     "co": 2.2,
      "vao": 0.0
     },
     {
-     "vat": "vali",
-     "x": 0.72,
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Two: no parking, no repair room.",
+   "tieu_de": "Điều 2",
+   "so": "Không chỗ để xe",
+   "chuong": "02 Chỗ để",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: hợp đồng ngắn, chủ nhà không cho treo biển, không cho sửa.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Three: short lease, no sign, no renovation allowed.",
+   "tieu_de": "Điều 3",
+   "so": "Hợp đồng ép",
+   "chuong": "03 Hợp đồng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Gặp một trong ba, đi xem chỗ khác.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
      "y": 0.646,
      "co": 1.0,
      "vao": 0.2
     }
    ],
-   "loi_en": "Three: can you survive if they start a price war?",
-   "tieu_de": "Điều 3",
-   "so": "Chịu giảm giá?",
-   "chuong": "03 Sức bền",
+   "loi_en": "Hit one of these, look elsewhere.",
+   "tieu_de": "Xem chỗ khác",
    "giong_doc": "nam"
   },
   {
-   "loi": "Đủ ba điều thì mở, khách có chỗ so mà chọn mình.",
-   "nen": "ngay",
+   "loi": "Mặt bằng chọn sai thì sửa gì cũng khó.",
+   "nen": "chieu",
    "hinh": [
-    "cua-hang",
-    "nguoi"
+    "nguoi",
+    "dong-ho"
    ],
    "dung": [
     {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "dung",
-     "x": 0.76,
+     "nguoi": "buon",
+     "x": 0.55,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.2,
-     "huong": -1
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
     }
    ],
-   "loi_en": "If all three hold, open: customers compare and pick you.",
-   "tieu_de": "Đủ thì mở",
+   "loi_en": "Choose wrong, and everything else is hard to fix.",
+   "tieu_de": "Chọn sai khó sửa",
    "giong_doc": "nam"
   },
   {
-   "loi": "Không khác gì họ thì né, đừng đâm đầu.",
+   "loi": "Chọn chậm mà đúng, hơn chọn nhanh mà dời.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -255,8 +266,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "If you're no different, step aside, don't charge in.",
-   "tieu_de": "Không khác thì né",
+   "loi_en": "Slow and right beats fast and moving again.",
+   "tieu_de": "Chậm mà đúng",
    "giong_doc": "nam"
   },
   {
@@ -294,5 +305,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

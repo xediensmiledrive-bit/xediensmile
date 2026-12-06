@@ -7,6 +7,20 @@
  "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-67",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/QlAUeRhSyvo",
+   "nen_tang": "YouTube Shorts",
+   "view": "778928",
+   "tieu_de": "Tự tin lần đầu lái, háo hức mùa tựu trường - Cùng Xe gắn máy điện Honda ICON e:"
+  },
+  {
+   "link": "https://www.tiktok.com/@matbangkinhdoanh178/video/7705597370234309909",
+   "nen_tang": "TikTok",
+   "view": "252800",
+   "tieu_de": "Góc 2MT 2 Phan Văn Trị, Phường 10, Quận Gò Vấp (Phường Gò Vấp) - Diện tích đang thuê đang khai thác : ~5.753m2 - Kết cấu"
+  }
+ ],
  "canh": [
   {
    "loi": "Năm ngoái mưa lớn, nước ngập vào tiệm anh Mười.",
@@ -286,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

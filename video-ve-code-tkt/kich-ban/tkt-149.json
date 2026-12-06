@@ -1,44 +1,23 @@
 {
- "ten": "Đề 149 - Phí giao xe tận nhà, thu hay miễn",
+ "ten": "Đề 149 - Cho khách đoán giá xe, trò nhỏ kéo khách lớn",
  "nhom": "Giá bán và tiền lời",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "01-phim-tu-lieu",
- "khuon": "K1 Thầy giảng",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
  "nghi": 0.45,
  "giong": "giong/tkt-149",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7596680539927498002",
+   "nen_tang": "TikTok",
+   "view": "399200",
+   "tieu_de": "Đoán giá Vinfast Viper nhận tai nghe tại Lâm Fast #vinfasttaysaigon #lamfast #viper #feliz2 #platform @ALO LÂM FAST"
+  }
+ ],
  "canh": [
   {
-   "loi": "Giao xe tận nhà, thu phí hay miễn?",
-   "nen": "ngay",
-   "hinh": [
-    "xe-dien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
-    }
-   ],
-   "loi_en": "Home delivery: charge or free?",
-   "tieu_de": "Phí giao xe",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Gần tiệm thì miễn, coi như chăm khách.",
+   "loi": "Thầy ơi, clip cho khách đoán giá xe sao nhiều người xem vậy?",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -62,103 +41,39 @@
      "huong": -1
     }
    ],
-   "loi_en": "Nearby: free, as customer care.",
-   "tieu_de": "Gần thì miễn",
-   "giong_doc": "nam"
+   "loi_en": "Teacher, why do guess-the-price clips get so many views?",
+   "tieu_de": "Đoán giá xe",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
   },
   {
-   "loi": "Xa thì thu theo cây số, báo trước rõ ràng.",
+   "loi": "Vì ai cũng tò mò giá, ai cũng muốn đoán trúng.",
    "nen": "ngay",
    "hinh": [
-    "toa-nha",
-    "xe-dien"
+    "nguoi",
+    "bong-den"
    ],
    "dung": [
     {
-     "vat": "nha-pho",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.1,
-     "vao": 0.0,
-     "khong_nay": true,
-     "xa": true
-    },
-    {
-     "vat": "xe-dien",
+     "nguoi": "chi",
      "x": 0.3,
-     "y": 0.646,
-     "co": 0.7,
-     "vao": 0.2
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.7,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "Far: charge per kilometer, stated upfront.",
-   "tieu_de": "Xa thì thu",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Có thể gộp phí giao vào giá, ghi miễn phí giao.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.4,
      "y": 0.646,
      "co": 2.25,
      "vao": 0.0
     },
     {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
     }
    ],
-   "loi_en": "Or include it in the price, label it free.",
-   "tieu_de": "Gộp vào giá",
+   "loi_en": "Everyone's curious and wants to guess right.",
+   "tieu_de": "Ai cũng tò mò",
    "giong_doc": "nam"
   },
   {
-   "loi": "Giao xe là dịp hướng dẫn tận nơi, sạc ở đâu, cất ở đâu.",
-   "nen": "dem",
-   "hinh": [
-    "pin",
-    "xe-dien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 0.9,
-     "vao": 0.0,
-     "mau": true
-    },
-    {
-     "vat": "den-duong",
-     "x": 0.15,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.1
-    }
-   ],
-   "loi_en": "Delivery is a chance to teach charging and storage.",
-   "tieu_de": "Hướng dẫn tận nơi",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Người giao lịch sự, đúng giờ, là quảng cáo sống.",
+   "loi": "Tiệm làm được: hỏi khách đi đường đoán giá một mẫu.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -189,12 +104,67 @@
      "toc": true
     }
    ],
-   "loi_en": "Polite, punctual delivery is living advertising.",
-   "tieu_de": "Quảng cáo sống",
+   "loi_en": "Shops can do it: ask passersby to guess a model's price.",
+   "tieu_de": "Hỏi khách đoán",
    "giong_doc": "nam"
   },
   {
-   "loi": "Chụp ảnh khách nhận xe, xin phép đăng.",
+   "loi": "Đoán gần nhất có quà nhỏ.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Closest guess wins a small gift.",
+   "tieu_de": "Có quà nhỏ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cuối clip nói giá thật, giá niêm yết rõ ràng.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "End with the real, listed price.",
+   "tieu_de": "Nói giá thật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xin phép người được quay trước khi đăng.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -223,12 +193,41 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Photo the handover, ask to post it.",
-   "tieu_de": "Ảnh nhận xe",
+   "loi_en": "Ask permission before posting.",
+   "tieu_de": "Xin phép",
    "giong_doc": "nam"
   },
   {
-   "loi": "Thu hay miễn đều được, miễn rõ và chu đáo.",
+   "loi": "Trò nhỏ mà khách nhớ tên tiệm, nhớ giá.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "A small game, they remember name and price.",
+   "tieu_de": "Nhớ tên nhớ giá",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Vui mà thật, khách tự tìm tới.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -257,8 +256,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Either way, be clear and caring.",
-   "tieu_de": "Rõ và chu đáo",
+   "loi_en": "Fun and honest, customers come on their own.",
+   "tieu_de": "Vui mà thật",
    "giong_doc": "nam"
   },
   {
@@ -296,5 +295,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

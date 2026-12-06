@@ -53,40 +53,6 @@ Mình thiếu cái nào, bù cái đó trước khi mở.|Bù chỗ thiếu||P
 >Whatever you lack, fix it before opening.
 Mở tiệm vì hiểu, đừng mở vì ham.|Hiểu rồi mới mở||V
 >Open because you understand, not because you want.
-@34|1
-Xe xăng bị hạn chế, tiệm nhỏ có cơ hội không?|Cơ hội?||N
->Gas bikes are being restricted. A chance for small shops?
-Có, nhưng không phải ai mở cũng ăn.|Không phải ai cũng ăn||G
->Yes, but not everyone who opens will win.
-Người đổi xe sẽ hỏi rất nhiều trước khi mua.|Khách hỏi nhiều||H
->People switching bikes will ask a lot before buying.
-Tiệm nào trả lời rõ, tiệm đó được tin.|Trả lời rõ||T
->The shop that answers clearly earns trust.
-Pin, sạc, bảo hành, chỗ sửa, phải nói được hết.|Pin, sạc, bảo hành||S
->Battery, charging, warranty, repairs: explain them all.
-Tiệm nhỏ lợi ở chỗ gần nhà, quen mặt.|Gần nhà, quen mặt||K
->Small shops win by being close and familiar.
-Cơ hội tới cho người chuẩn bị trước.|Chuẩn bị trước||Q
->Opportunity comes to those who prepare.
-Học sản phẩm cho kỹ, rồi hãy mở cửa.|Học kỹ sản phẩm||XN
->Learn the products well, then open the doors.
-@35|3
-Tiệm ở thị trấn khác tiệm thành phố chỗ nào?|Thị trấn hay thành phố||O
->How does a town shop differ from a city shop?
-Ba chỗ khác này phải biết.|3 chỗ khác||N
->You must know these three differences.
-Một: ở thị trấn, khách mua vì quen người.|Khác 1|Quen người|H|01 Khách
->One: in towns, people buy from someone they know.
-Ở thành phố, khách so giá trên mạng trước.|So giá trên mạng||P
->In cities, customers compare prices online first.
-Hai: thị trấn cần xe bền, đi đường xa.|Khác 2|Xe bền|X|02 Loại xe
->Two: towns need durable bikes for long roads.
-Thành phố chuộng xe gọn, đẹp, dễ dắt.|Gọn, đẹp||XN
->Cities prefer compact, pretty, easy-to-push bikes.
-Ba: thị trấn sửa xe phải nhanh, ít chỗ thay thế.|Khác 3|Sửa nhanh|G|03 Sửa chữa
->Three: town repairs must be fast, few backup options.
-Biết khách mình ở đâu, mới chọn đúng hàng.|Chọn đúng hàng||T
->Know where your customers are, then pick the right stock.
 @36|3
 Hùn vốn với bạn mở tiệm, vui lúc đầu.|Hùn vốn||H
 >Pooling money with a friend is fun at first.
@@ -240,23 +206,6 @@ Mỗi tuần học một chút, một năm thành người rành.|Học mỗi tu
 >Learn a little each week, be an expert in a year.
 Không rành thì học, đừng giả rành.|Đừng giả rành||H
 >If you don't know, learn. Don't pretend.
-@45|1
-Tiệm nên bán xe đạp điện, xe máy điện hay chỉ một loại?|Một hay hai loại||X
->E-bicycles, e-scooters, or just one type?
-Mới mở, vốn ít, chọn một loại cho chắc.|Chọn một loại||N
->New shop, little capital: pick one type to be safe.
-Gần trường học thì xe đạp điện dễ bán.|Gần trường||K
->Near schools, e-bicycles sell easily.
-Khu đi làm xa thì xe máy điện hợp hơn.|Đi làm xa||O
->For long commutes, e-scooters fit better.
-Bán chạy rồi mới thêm loại thứ hai.|Thêm sau||Q
->Once it sells, add the second type.
-Thêm loại là thêm phụ tùng, thêm kiến thức sửa.|Thêm phụ tùng||G
->Another type means more parts, more repair know-how.
-Ít mà rành, khách tin hơn nhiều mà lơ mơ.|Ít mà rành||H
->Few but expert beats many but vague.
-Bán cái khách khu mình cần, đừng bán cái mình thích.|Bán cái khách cần||T
->Sell what your area needs, not what you like.
 @46|3
 Tuổi đã lớn mới mở tiệm, có muộn không?|Có muộn không?||N
 >Opening a shop later in life, is it too late?

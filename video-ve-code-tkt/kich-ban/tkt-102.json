@@ -1,15 +1,111 @@
 {
- "ten": "Đề 102 - Giấy tờ đi kèm mỗi chiếc xe phải đủ những gì",
+ "ten": "Đề 102 - Hàng mới về ngập tiệm, giới thiệu sao cho khách ghé",
  "nhom": "Chọn hãng và nguồn hàng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "02-bang-trang",
- "khuon": "K1 Thầy giảng",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-102",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7686009936202960136",
+   "nen_tang": "TikTok",
+   "view": "157600",
+   "tieu_de": "🚨 Ê KHOAN LƯỚT! DIBAO GOGO CROSS VỀ HÀNG NGẬP SHOP RỒI ĐÂY! 🔥🛵 #XeDienTrangDuan #Dibao #GogoCross #TopXeBanChay #XeDienN"
+  }
+ ],
  "canh": [
   {
-   "loi": "Mỗi chiếc xe giao cho khách phải đủ giấy tờ.",
+   "loi": "Hàng mới về ngập tiệm anh Duy, mà không ai biết.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "New stock flooded Duy's shop, but nobody knew.",
+   "tieu_de": "Hàng về ngập tiệm",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Anh chỉ chụp một tấm ảnh, ít người xem.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "He posted one photo, few saw it.",
+   "tieu_de": "Một tấm ảnh",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy gợi ý: quay clip ngắn mở thùng, dắt xe ra, nói giá thật.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I suggested: a short unboxing clip with real price.",
+   "tieu_de": "Clip mở thùng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Câu đầu nói ngay mẫu gì, hợp cho ai.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -38,44 +134,73 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Every bike delivered needs full papers.",
-   "tieu_de": "Đủ giấy tờ",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "First line: which model, for whom.",
+   "tieu_de": "Câu đầu rõ",
    "giong_doc": "nam"
   },
   {
-   "loi": "Hóa đơn bán hàng có tên tiệm.",
-   "nen": "chieu",
+   "loi": "Mỗi ngày một mẫu, đừng dồn một lần.",
+   "nen": "dem",
    "hinh": [
-    "tien",
-    "nguoi"
+    "cua-hang",
+    "trang"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.4,
+     "vat": "cua-hang",
+     "x": 0.45,
      "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
     },
     {
-     "vat": "vali",
-     "x": 0.72,
+     "vat": "den-duong",
+     "x": 0.86,
      "y": 0.646,
      "co": 1.0,
      "vao": 0.2
     }
    ],
-   "loi_en": "A sales invoice with the shop name.",
-   "tieu_de": "Hóa đơn",
+   "loi_en": "One model a day, don't dump all at once.",
+   "tieu_de": "Mỗi ngày một mẫu",
    "giong_doc": "nam"
   },
   {
-   "loi": "Giấy chứng nhận chất lượng, phiếu xuất xưởng.",
+   "loi": "Mời khách ghé chạy thử, có quà cho người tới sớm.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Invite test rides, gifts for early visitors.",
+   "tieu_de": "Mời chạy thử",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tuần đó tiệm anh Duy đông hơn hẳn.",
    "nen": "ngay",
    "hinh": [
     "cua-hang",
-    "muc-tieu"
+    "nguoi"
    ],
    "dung": [
     {
@@ -87,139 +212,20 @@
      "bien": "TIỆM XE ĐIỆN"
     },
     {
-     "nguoi": "chi",
-     "x": 0.78,
+     "nguoi": "dung",
+     "x": 0.76,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.25,
+     "vao": 0.2,
      "huong": -1
     }
    ],
-   "loi_en": "Quality certificate, factory release slip.",
-   "tieu_de": "Giấy chất lượng",
+   "loi_en": "That week his shop was much busier.",
+   "tieu_de": "Đông hơn",
    "giong_doc": "nam"
   },
   {
-   "loi": "Sổ bảo hành, ghi số khung, số máy.",
-   "nen": "dem",
-   "hinh": [
-    "pin",
-    "xe-dien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 0.9,
-     "vao": 0.0,
-     "mau": true
-    },
-    {
-     "vat": "den-duong",
-     "x": 0.15,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.1
-    }
-   ],
-   "loi_en": "Warranty book with frame and motor numbers.",
-   "tieu_de": "Sổ bảo hành",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Hướng dẫn sử dụng, sạc pin đúng cách.",
-   "nen": "ngay",
-   "hinh": [
-    "xe-dien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
-    }
-   ],
-   "loi_en": "User manual, correct charging guide.",
-   "tieu_de": "Hướng dẫn",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Kiểm đủ trước khi giao, khách khỏi chạy lại.",
-   "nen": "sang",
-   "hinh": [
-    "nguoi",
-    "xe-dien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 0.8,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "trao",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.1
-    },
-    {
-     "nguoi": "dung",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.25,
-     "huong": -1,
-     "toc": true
-    }
-   ],
-   "loi_en": "Check before handover, no return trips.",
-   "tieu_de": "Kiểm trước giao",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Thiếu một tờ, khách đăng ký xe phải chờ.",
-   "nen": "chieu",
-   "hinh": [
-    "nguoi",
-    "dong-ho"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "ghe",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "One missing page and registration waits.",
-   "tieu_de": "Thiếu là chờ",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Giấy tờ đủ là tiệm chu đáo.",
+   "loi": "Hàng về mà không kể, như chưa về.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -248,8 +254,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Complete papers show a caring shop.",
-   "tieu_de": "Chu đáo",
+   "loi_en": "Stock that arrives untold might as well not arrive.",
+   "tieu_de": "Phải kể",
    "giong_doc": "nam"
   },
   {
@@ -287,5 +293,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

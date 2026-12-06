@@ -1,0 +1,297 @@
+{
+ "ten": "Đề 178 - Tiền góp của khách về tài khoản tiệm khi nào",
+ "nhom": "Trả góp và thanh toán",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-178",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/_y2g6OA0XKk",
+   "nen_tang": "YouTube Shorts",
+   "view": "2538200",
+   "tieu_de": "Đặc Quyền Trả Góp Sinh Viên Đến 15 Triệu"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Chị Vy bán xe góp, giao xe rồi mà chưa thấy tiền về.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Vy sold on installments, delivered, no money yet.",
+   "tieu_de": "Chưa thấy tiền",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Chị lo, gọi hỏi mới biết phải đủ giấy mới giải ngân.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "She called and learned payout needs full paperwork.",
+   "tieu_de": "Đủ giấy mới giải ngân",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy nói: hỏi rõ tiền về sau mấy ngày, cần giấy gì.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I say: ask how many days and what papers.",
+   "tieu_de": "Hỏi rõ mấy ngày",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Làm danh sách giấy cần nộp lại sau khi giao xe.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "List papers to submit after delivery.",
+   "tieu_de": "Danh sách giấy",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nộp đủ, đúng hạn, ghi ngày nộp.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Submit fully and on time, log the date.",
+   "tieu_de": "Nộp đúng hạn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tính trước tiền đọng mấy ngày đó vào dòng tiền.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Plan those waiting days into cash flow.",
+   "tieu_de": "Tính vào dòng tiền",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Giờ chị Vy biết trước, không còn hồi hộp.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Now Vy knows ahead, no more anxiety.",
+   "tieu_de": "Biết trước",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Biết đường tiền đi, tiệm mới chủ động.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Know the money's path, stay in control.",
+   "tieu_de": "Chủ động",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

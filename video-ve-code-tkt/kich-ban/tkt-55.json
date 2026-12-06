@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-55",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7582361785622121729",
+   "nen_tang": "TikTok",
+   "view": "406900",
+   "tieu_de": "Ae sửa xe điện đã gặp ca như này chưa - Dương Xe Điện Dạy Nghề #suaxedien #daynghexedien #duongxedien #kinhdoanhxedien #"
+  },
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7581619438210780417",
+   "nen_tang": "TikTok",
+   "view": "405700",
+   "tieu_de": "anh em thợ sửa xe điện mới rất sợ - Dương Xe Điện Dạy Nghề sửa xe #suaxedien #daynghexedien #duongxedien #kinhdoanhxedie"
+  }
+ ],
  "canh": [
   {
    "loi": "Tiệm xe cần hai chỗ khác nhau, đừng để lẫn.",
@@ -295,5 +309,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

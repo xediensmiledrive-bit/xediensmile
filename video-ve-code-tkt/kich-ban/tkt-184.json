@@ -1,0 +1,300 @@
+{
+ "ten": "Đề 184 - Mã giảm giá của ngân hàng, tiệm có nên tham gia",
+ "nhom": "Trả góp và thanh toán",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
+ "nghi": 0.45,
+ "giong": "giong/tkt-184",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7596680539927498002",
+   "nen_tang": "TikTok",
+   "view": "399200",
+   "tieu_de": "Đoán giá Vinfast Viper nhận tai nghe tại Lâm Fast #vinfasttaysaigon #lamfast #viper #feliz2 #platform @ALO LÂM FAST"
+  },
+  {
+   "link": "https://www.tiktok.com/@thanhxedien3t/video/7675699700808387861",
+   "nen_tang": "TikTok",
+   "view": "380300",
+   "tieu_de": "Trả lời @chú đạt"
+  }
+ ],
+ "canh": [
+  {
+   "loi": "Thầy ơi, ngân hàng mời tham gia mã giảm giá, có nên không?",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Teacher, a bank invites us to a discount program.",
+   "tieu_de": "Mã giảm của ngân hàng",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Hỏi rõ ai chịu phần giảm: ngân hàng hay tiệm.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Ask who covers the discount.",
+   "tieu_de": "Ai chịu phần giảm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ngân hàng chịu thì có lợi, khách tới đông hơn.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Bank covers it? Good, more customers.",
+   "tieu_de": "Ngân hàng chịu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiệm chịu thì tính như một khoản quảng cáo.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Shop covers it? Treat it as advertising.",
+   "tieu_de": "Tiệm chịu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xem tiền về tài khoản sau bao lâu.",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang",
+    "trang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Check payout timing.",
+   "tieu_de": "Tiền về bao lâu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thử vài tháng, ghi lại có thêm khách không.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Try a few months, track new customers.",
+   "tieu_de": "Thử vài tháng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Có lợi thì làm tiếp, không thì thôi.",
+   "nen": "sang",
+   "hinh": [
+    "cau-thang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cau-thang",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "leo",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Continue if it pays, else stop.",
+   "tieu_de": "Lợi thì tiếp",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đừng tham gia chỉ vì thấy tiệm khác có.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Don't join just because others did.",
+   "tieu_de": "Đừng theo đuôi",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
+}

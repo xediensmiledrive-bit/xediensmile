@@ -7,6 +7,20 @@
  "khuon": "K4 Hỏi đáp",
  "nghi": 0.45,
  "giong": "giong/tkt-128",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7636031646822698260",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Xử lý lỗi tủ Pin Vinfast nuốt Pin #lamfast #vinfasttaysaigon #feliz2 #evomax #viper @ALO LÂM FAST"
+  }
+ ],
  "canh": [
   {
    "loi": "Thầy ơi, pin dự phòng trong kho cất sao?",
@@ -288,5 +302,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

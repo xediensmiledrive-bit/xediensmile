@@ -1,15 +1,58 @@
 {
- "ten": "Đề 105 - Được giao vùng độc quyền, giữ được bao lâu",
+ "ten": "Đề 105 - Hãng tung mẫu mới giá rẻ, tiệm nhỏ đón sóng sao",
  "nhom": "Chọn hãng và nguồn hàng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "07-mo-hinh-3d",
- "khuon": "K4 Hỏi đáp",
+ "phong_cach": "01-phim-tu-lieu",
+ "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-105",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/9XNROZtPJ80",
+   "nen_tang": "YouTube Shorts",
+   "view": "11520755",
+   "tieu_de": "MỞ BÁN CHÍNH THỨC XE MÁY ĐIỆN Honda UC3"
+  },
+  {
+   "link": "https://www.youtube.com/shorts/og6Tr0qB6rg",
+   "nen_tang": "YouTube Shorts",
+   "view": "23861",
+   "tieu_de": "VinFast ra mắt 3 mẫu xe máy điện mới, đi 262 km/lần sạc, giá từ 22,9 triệu."
+  }
+ ],
  "canh": [
   {
-   "loi": "Thầy ơi, hãng giao con độc quyền một vùng, giữ được lâu không?",
+   "loi": "Hãng lớn tung mẫu mới giá rẻ, tiệm nhỏ đón sóng sao?",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "A big brand launches a cheap new model. How do small shops ride the wave?",
+   "tieu_de": "Mẫu mới giá rẻ",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách sẽ đi hỏi khắp nơi, tiệm nào nói rõ thì được ghé.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -33,39 +76,110 @@
      "huong": -1
     }
    ],
-   "loi_en": "Teacher, I got exclusive territory. How long will it last?",
-   "tieu_de": "Độc quyền vùng",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Giữ được nếu mình bán đạt và phục vụ tốt.",
-   "nen": "ngay",
-   "hinh": [
-    "nguoi",
-    "bong-den"
-   ],
-   "dung": [
-    {
-     "nguoi": "chi",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "As long as you hit sales and serve well.",
-   "tieu_de": "Bán đạt",
+   "loi_en": "Customers will ask around, clear shops get visits.",
+   "tieu_de": "Khách đi hỏi",
    "giong_doc": "nam"
   },
   {
-   "loi": "Hãng nhìn số bán, nhìn khách phàn nàn.",
+   "loi": "Tìm hiểu mẫu đó kỹ: pin, quãng đường, bảo hành.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Learn it well: battery, range, warranty.",
+   "tieu_de": "Hiểu mẫu mới",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "So sánh thật thà với mẫu tiệm mình đang có.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Compare honestly with your current models.",
+   "tieu_de": "So sánh thật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Có mẫu đó thì bán, không có thì tư vấn mẫu tương đương.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Have it? Sell it. Don't? Recommend an equivalent.",
+   "tieu_de": "Tư vấn tương đương",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Quay clip giải đáp thắc mắc về mẫu mới, nhiều người tìm.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -94,131 +208,38 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "The brand watches sales and complaints.",
-   "tieu_de": "Hãng nhìn số",
+   "loi_en": "Make Q&A clips, many people search for it.",
+   "tieu_de": "Clip giải đáp",
    "giong_doc": "nam"
   },
   {
-   "loi": "Khách ở rìa vùng, mình cũng phải lo tới.",
+   "loi": "Sóng của hãng lớn, mình chèo bằng sự rõ ràng.",
    "nen": "ngay",
    "hinh": [
-    "toa-nha",
-    "xe-dien"
+    "nguoi",
+    "bong-den"
    ],
    "dung": [
-    {
-     "vat": "nha-pho",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.1,
-     "vao": 0.0,
-     "khong_nay": true,
-     "xa": true
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 0.7,
-     "vao": 0.2
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.7,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "Serve customers at the edges too.",
-   "tieu_de": "Lo cả rìa",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Nằm yên ăn độc quyền, hãng sẽ mở thêm đại lý.",
-   "nen": "dem",
-   "hinh": [
-    "sao",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.6,
-     "y": 0.646,
-     "co": 2.2,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.25,
-     "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Sit idle and the brand adds dealers.",
-   "tieu_de": "Nằm yên là mất",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Đọc kỹ điều kiện mất quyền trong hợp đồng.",
-   "nen": "ngay",
-   "hinh": [
-    "cua-hang",
-    "muc-tieu"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
     {
      "nguoi": "chi",
-     "x": 0.78,
+     "x": 0.3,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.25,
-     "huong": -1
-    }
-   ],
-   "loi_en": "Read the conditions for losing it.",
-   "tieu_de": "Điều kiện mất quyền",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Độc quyền là cơ hội, không phải cái ghế.",
-   "nen": "sang",
-   "hinh": [
-    "cau-thang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cau-thang",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.0,
      "vao": 0.0
     },
     {
-     "nguoi": "leo",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.0,
-     "vao": 0.2
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
     }
    ],
-   "loi_en": "Exclusivity is a chance, not a throne.",
-   "tieu_de": "Cơ hội không phải ghế",
+   "loi_en": "Ride a big brand's wave with clarity.",
+   "tieu_de": "Chèo bằng rõ ràng",
    "giong_doc": "nam"
   },
   {
-   "loi": "Làm tốt thì vùng của mình, làm dở thì của người.",
+   "loi": "Khách nhớ tiệm giải thích rõ, quay lại mua.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -247,8 +268,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Do well and it's yours; do poorly and it's theirs.",
-   "tieu_de": "Làm tốt giữ vùng",
+   "loi_en": "Customers remember the clear shop and return.",
+   "tieu_de": "Nhớ tiệm rõ",
    "giong_doc": "nam"
   },
   {
@@ -286,5 +307,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

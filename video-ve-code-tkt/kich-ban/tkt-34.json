@@ -1,5 +1,5 @@
 {
- "ten": "Đề 34 - Lệnh hạn chế xe xăng có phải là cơ hội cho tiệm nhỏ?",
+ "ten": "Đề 34 - Bỏ thuế khoán rồi, mở tiệm xe điện phải biết gì về thuế",
  "nhom": "Trước khi mở tiệm",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
@@ -7,36 +7,119 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-34",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@sotay.hkd/video/7677210840793189650",
+   "nen_tang": "TikTok",
+   "view": "1300000",
+   "tieu_de": "Các ngân hàng phải cung cấp số dư tài khoản, giao dịch bất thường cho cơ quan thuế #thue #hokinhdoanh  #kekhaithue #banh"
+  },
+  {
+   "link": "https://www.tiktok.com/@sotay.hkd/video/7679797820592753927",
+   "nen_tang": "TikTok",
+   "view": "323800",
+   "tieu_de": "Ba hành vi bị coi là trốn thuế dù không cố ý #thue #hokinhdoanh #kekhaithue #tintuc"
+  }
+ ],
  "canh": [
   {
-   "loi": "Xe xăng bị hạn chế, tiệm nhỏ có cơ hội không?",
-   "nen": "ngay",
+   "loi": "Bỏ thuế khoán rồi, mở tiệm xe điện phải biết gì về thuế?",
+   "nen": "sang",
    "hinh": [
-    "nguoi",
-    "bong-den"
+    "dien-thoai",
+    "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "chi",
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
      "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Flat tax is gone. What should a new e-bike shop know about tax?",
+   "tieu_de": "Bỏ thuế khoán",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Giờ hộ kinh doanh tự kê khai theo doanh thu thật.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
      "y": 0.646,
      "co": 2.25,
      "vao": 0.0
     },
     {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
     }
    ],
-   "loi_en": "Gas bikes are being restricted. A chance for small shops?",
-   "tieu_de": "Cơ hội?",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Household businesses now declare based on real revenue.",
+   "tieu_de": "Kê khai theo doanh thu",
    "giong_doc": "nam"
   },
   {
-   "loi": "Có, nhưng không phải ai mở cũng ăn.",
+   "loi": "Bán chiếc nào, ghi chiếc đó, có hóa đơn.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Every bike sold gets recorded and invoiced.",
+   "tieu_de": "Bán đâu ghi đó",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhập hàng phải có hóa đơn đầu vào, đừng nhập trôi nổi.",
    "nen": "ngay",
    "hinh": [
     "cua-hang",
@@ -60,12 +143,12 @@
      "huong": -1
     }
    ],
-   "loi_en": "Yes, but not everyone who opens will win.",
-   "tieu_de": "Không phải ai cũng ăn",
+   "loi_en": "Buy only with input invoices, no untraceable stock.",
+   "tieu_de": "Hóa đơn đầu vào",
    "giong_doc": "nam"
   },
   {
-   "loi": "Người đổi xe sẽ hỏi rất nhiều trước khi mua.",
+   "loi": "Mở một tài khoản riêng cho tiệm, đừng trộn tiền nhà.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -96,12 +179,38 @@
      "toc": true
     }
    ],
-   "loi_en": "People switching bikes will ask a lot before buying.",
-   "tieu_de": "Khách hỏi nhiều",
+   "loi_en": "Open a shop-only account, don't mix in family money.",
+   "tieu_de": "Tài khoản riêng",
    "giong_doc": "nam"
   },
   {
-   "loi": "Tiệm nào trả lời rõ, tiệm đó được tin.",
+   "loi": "Mức miễn, mức đóng có thể đổi, hỏi cán bộ thuế nơi mình.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Thresholds may change, ask your local tax office.",
+   "tieu_de": "Hỏi cán bộ thuế",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Có người làm kế toán giúp từ đầu thì đỡ lo về sau.",
    "nen": "ngay",
    "hinh": [
     "cua-hang",
@@ -125,120 +234,42 @@
      "huong": -1
     }
    ],
-   "loi_en": "The shop that answers clearly earns trust.",
-   "tieu_de": "Trả lời rõ",
+   "loi_en": "Get bookkeeping help early, save worries later.",
+   "tieu_de": "Nhờ kế toán",
    "giong_doc": "nam"
   },
   {
-   "loi": "Pin, sạc, bảo hành, chỗ sửa, phải nói được hết.",
-   "nen": "dem",
+   "loi": "Làm đúng từ ngày đầu, tiệm ngủ ngon.",
+   "nen": "ngay",
    "hinh": [
-    "pin",
-    "xe-dien"
+    "nguoi",
+    "tim"
    ],
    "dung": [
     {
-     "vat": "xe-dien",
-     "x": 0.55,
+     "nguoi": "vay",
+     "x": 0.5,
      "y": 0.646,
-     "co": 0.9,
-     "vao": 0.0,
-     "mau": true
+     "co": 2.25,
+     "vao": 0.0
     },
     {
-     "vat": "den-duong",
+     "vat": "cay",
      "x": 0.15,
      "y": 0.646,
      "co": 1.0,
-     "vao": 0.1
-    }
-   ],
-   "loi_en": "Battery, charging, warranty, repairs: explain them all.",
-   "tieu_de": "Pin, sạc, bảo hành",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Tiệm nhỏ lợi ở chỗ gần nhà, quen mặt.",
-   "nen": "sang",
-   "hinh": [
-    "nguoi",
-    "cua-hang"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "di",
-     "x": 0.75,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.1,
-     "huong": -1
-    }
-   ],
-   "loi_en": "Small shops win by being close and familiar.",
-   "tieu_de": "Gần nhà, quen mặt",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Cơ hội tới cho người chuẩn bị trước.",
-   "nen": "sang",
-   "hinh": [
-    "cau-thang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cau-thang",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "leo",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.0,
      "vao": 0.2
-    }
-   ],
-   "loi_en": "Opportunity comes to those who prepare.",
-   "tieu_de": "Chuẩn bị trước",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Học sản phẩm cho kỹ, rồi hãy mở cửa.",
-   "nen": "ngay",
-   "hinh": [
-    "xe-dien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
     },
     {
-     "vat": "xe-dien",
-     "x": 0.7,
+     "vat": "cay",
+     "x": 0.85,
      "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
+     "co": 1.0,
+     "vao": 0.3
     }
    ],
-   "loi_en": "Learn the products well, then open the doors.",
-   "tieu_de": "Học kỹ sản phẩm",
+   "loi_en": "Do it right from day one, sleep well.",
+   "tieu_de": "Đúng từ đầu",
    "giong_doc": "nam"
   },
   {
@@ -276,5 +307,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

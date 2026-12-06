@@ -304,23 +304,6 @@ Khách đến tiệm thì tặng kiểm tra xe miễn phí.|Đến tiệm có qu
 >In-store buyers get a free checkup.
 Một giá mọi nơi, khách khỏi nghi.|Một giá mọi nơi||V
 >One price everywhere, no doubts.
-@149|1
-Giao xe tận nhà, thu phí hay miễn?|Phí giao xe||XN
->Home delivery: charge or free?
-Gần tiệm thì miễn, coi như chăm khách.|Gần thì miễn||K
->Nearby: free, as customer care.
-Xa thì thu theo cây số, báo trước rõ ràng.|Xa thì thu||O
->Far: charge per kilometer, stated upfront.
-Có thể gộp phí giao vào giá, ghi miễn phí giao.|Gộp vào giá||TI
->Or include it in the price, label it free.
-Giao xe là dịp hướng dẫn tận nơi, sạc ở đâu, cất ở đâu.|Hướng dẫn tận nơi||S
->Delivery is a chance to teach charging and storage.
-Người giao lịch sự, đúng giờ, là quảng cáo sống.|Quảng cáo sống||H
->Polite, punctual delivery is living advertising.
-Chụp ảnh khách nhận xe, xin phép đăng.|Ảnh nhận xe||P
->Photo the handover, ask to post it.
-Thu hay miễn đều được, miễn rõ và chu đáo.|Rõ và chu đáo||V
->Either way, be clear and caring.
 @150|4
 Thầy ơi, khi nào nên tăng giá dịch vụ sửa?|Tăng giá dịch vụ||K
 >Teacher, when should I raise repair prices?

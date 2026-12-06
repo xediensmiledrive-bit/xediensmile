@@ -7,6 +7,20 @@
  "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-83",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@nguoicamtien/video/7713943722114714886",
+   "nen_tang": "TikTok",
+   "view": "87300",
+   "tieu_de": "Bán hàng đắt khách, doanh thu tăng mà vẫn thiếu vốn kinh doanh? 🤔 Nhiều chủ shop không thiếu khách, chỉ thiếu dòng tiền "
+  },
+  {
+   "link": "https://www.tiktok.com/@aau_academy/video/7710094711272295686",
+   "nen_tang": "TikTok",
+   "view": "21600",
+   "tieu_de": "4 cấp quản lý trong cửa hàng F&B 👇 Hiểu đúng để không tuyển sai vị trí và dùng sai người L1 Captain: chạy ca, phục vụ, n"
+  }
+ ],
  "canh": [
   {
    "loi": "Anh Sơn nhập đủ thứ phụ kiện cho tiệm trông đầy đặn.",
@@ -285,5 +299,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

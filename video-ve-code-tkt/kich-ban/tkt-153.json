@@ -7,6 +7,20 @@
  "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-153",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/_y2g6OA0XKk",
+   "nen_tang": "YouTube Shorts",
+   "view": "2538200",
+   "tieu_de": "Đặc Quyền Trả Góp Sinh Viên Đến 15 Triệu"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  }
+ ],
  "canh": [
   {
    "loi": "Chị Thu vào tiệm, mua xe cho con đi học.",
@@ -286,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

@@ -1,76 +1,29 @@
 {
- "ten": "Đề 45 - Tiệm xe điện kèm xe đạp, xe máy điện hay chỉ một loại",
+ "ten": "Đề 45 - Bán xe học sinh hay xe người lớn, tiệm mới chọn bên nào",
  "nhom": "Trước khi mở tiệm",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "01-phim-tu-lieu",
- "khuon": "K1 Thầy giảng",
+ "phong_cach": "07-mo-hinh-3d",
+ "khuon": "K4 Hỏi đáp",
  "nghi": 0.45,
  "giong": "giong/tkt-45",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7653759801142332693",
+   "nen_tang": "TikTok",
+   "view": "1300000",
+   "tieu_de": "Xe điện cho học sinh không cần sạc Flazz Max #lamfast #vinfasttaysaigon #xedienchohocsinh #flazzmax #xedapdien @ALO LÂM "
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7654070859681893640",
+   "nen_tang": "TikTok",
+   "view": "130800",
+   "tieu_de": "Nhất quỉ nhì mà thứ 3 học trò xe gì phù hợp cho học sinh???#xeđiệnTrangDuẩn #xehọcsinh #xehot2026 #videovirals #vespađiệ"
+  }
+ ],
  "canh": [
   {
-   "loi": "Tiệm nên bán xe đạp điện, xe máy điện hay chỉ một loại?",
-   "nen": "sang",
-   "hinh": [
-    "xe-dien",
-    "khien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.52,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.15
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.82,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "E-bicycles, e-scooters, or just one type?",
-   "tieu_de": "Một hay hai loại",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Mới mở, vốn ít, chọn một loại cho chắc.",
-   "nen": "ngay",
-   "hinh": [
-    "nguoi",
-    "bong-den"
-   ],
-   "dung": [
-    {
-     "nguoi": "chi",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "New shop, little capital: pick one type to be safe.",
-   "tieu_de": "Chọn một loại",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Gần trường học thì xe đạp điện dễ bán.",
+   "loi": "Thầy ơi, tiệm mới nên bán xe học sinh hay xe người lớn?",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -94,12 +47,41 @@
      "huong": -1
     }
    ],
-   "loi_en": "Near schools, e-bicycles sell easily.",
-   "tieu_de": "Gần trường",
+   "loi_en": "Teacher, should a new shop sell student bikes or adult bikes?",
+   "tieu_de": "Học sinh hay người lớn",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Xe học sinh đang được tìm nhiều, nhất là xe không cần bằng lái.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Student bikes are searched a lot, especially license-free ones.",
+   "tieu_de": "Xe học sinh hot",
    "giong_doc": "nam"
   },
   {
-   "loi": "Khu đi làm xa thì xe máy điện hợp hơn.",
+   "loi": "Gần trường, khu dân cư đông con nhỏ, chọn xe học sinh.",
    "nen": "ngay",
    "hinh": [
     "toa-nha",
@@ -130,68 +112,41 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "For long commutes, e-scooters fit better.",
-   "tieu_de": "Đi làm xa",
+   "loi_en": "Near schools and family areas: student bikes.",
+   "tieu_de": "Gần trường",
    "giong_doc": "nam"
   },
   {
-   "loi": "Bán chạy rồi mới thêm loại thứ hai.",
+   "loi": "Khu công nhân, người đi làm xa, chọn xe người lớn.",
    "nen": "sang",
    "hinh": [
-    "cau-thang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cau-thang",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "leo",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Once it sells, add the second type.",
-   "tieu_de": "Thêm sau",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Thêm loại là thêm phụ tùng, thêm kiến thức sửa.",
-   "nen": "ngay",
-   "hinh": [
-    "cua-hang",
-    "muc-tieu"
+    "nguoi",
+    "cua-hang"
    ],
    "dung": [
     {
      "vat": "cua-hang",
-     "x": 0.4,
+     "x": 0.3,
      "y": 0.646,
-     "co": 1.05,
+     "co": 1.0,
      "vao": 0.0,
      "bien": "TIỆM XE ĐIỆN"
     },
     {
-     "nguoi": "chi",
-     "x": 0.78,
+     "nguoi": "di",
+     "x": 0.75,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.25,
+     "vao": 0.1,
      "huong": -1
     }
    ],
-   "loi_en": "Another type means more parts, more repair know-how.",
-   "tieu_de": "Thêm phụ tùng",
+   "loi_en": "Worker areas, long commutes: adult bikes.",
+   "tieu_de": "Khu đi làm",
    "giong_doc": "nam"
   },
   {
-   "loi": "Ít mà rành, khách tin hơn nhiều mà lơ mơ.",
+   "loi": "Xe học sinh thì phụ huynh quyết, nói chuyện an toàn là chính.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -222,37 +177,95 @@
      "toc": true
     }
    ],
-   "loi_en": "Few but expert beats many but vague.",
-   "tieu_de": "Ít mà rành",
+   "loi_en": "For students, parents decide: talk safety first.",
+   "tieu_de": "Phụ huynh quyết",
    "giong_doc": "nam"
   },
   {
-   "loi": "Bán cái khách khu mình cần, đừng bán cái mình thích.",
-   "nen": "ngay",
+   "loi": "Mùa tựu trường bán mạnh, chuẩn bị hàng trước một tháng.",
+   "nen": "sang",
    "hinh": [
-    "cua-hang",
+    "cau-thang",
     "nguoi"
    ],
    "dung": [
     {
-     "vat": "cua-hang",
-     "x": 0.4,
+     "vat": "cau-thang",
+     "x": 0.5,
      "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
+     "co": 1.0,
+     "vao": 0.0
     },
     {
-     "nguoi": "dung",
-     "x": 0.76,
+     "nguoi": "leo",
+     "x": 0.4,
      "y": 0.646,
-     "co": 2.25,
-     "vao": 0.2,
-     "huong": -1
+     "co": 2.0,
+     "vao": 0.2
     }
    ],
-   "loi_en": "Sell what your area needs, not what you like.",
-   "tieu_de": "Bán cái khách cần",
+   "loi_en": "Back-to-school sells hard, stock a month ahead.",
+   "tieu_de": "Chuẩn bị trước",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hỏi người làm sỉ mẫu nào học sinh khu mình đang chuộng.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Ask a wholesaler which models local students like.",
+   "tieu_de": "Hỏi người làm sỉ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chọn theo khách quanh tiệm, không theo phong trào.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Choose by nearby customers, not trends.",
+   "tieu_de": "Theo khách quanh tiệm",
    "giong_doc": "nam"
   },
   {
@@ -290,5 +303,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

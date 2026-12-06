@@ -1,97 +1,23 @@
 {
- "ten": "Đề 118 - Phụ kiện đi kèm, đừng để thất lạc",
+ "ten": "Đề 118 - Xuất nhập tồn kho nhanh gấp ba cho tiệm xe",
  "nhom": "Nhập hàng và tồn kho",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "04-giay-cat",
- "khuon": "K2 Tình huống",
+ "phong_cach": "02-bang-trang",
+ "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-118",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@lenakolialove/video/7618952195123236116",
+   "nen_tang": "TikTok",
+   "view": "78400",
+   "tieu_de": "Mẹo làm xuất nhập tồn kho nhanh gấp 3 lần mà không phải ai cũng biết #tonkho #khohang"
+  }
+ ],
  "canh": [
   {
-   "loi": "Khách nhận xe về, gọi lại hỏi sao thiếu sạc.",
-   "nen": "dem",
-   "hinh": [
-    "sao",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.6,
-     "y": 0.646,
-     "co": 2.2,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.25,
-     "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "A customer called back: where's the charger?",
-   "tieu_de": "Thiếu sạc",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Tiệm anh Hải để sạc, chìa phụ lẫn lộn trong thùng.",
-   "nen": "dem",
-   "hinh": [
-    "cua-hang",
-    "trang"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.45,
-     "y": 0.646,
-     "co": 1.1,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "vat": "den-duong",
-     "x": 0.86,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Hai's shop kept chargers and spare keys mixed in a box.",
-   "tieu_de": "Lẫn lộn",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Thầy chỉ: mỗi xe một túi phụ kiện, ghi số khung.",
-   "nen": "ngay",
-   "hinh": [
-    "nguoi",
-    "bong-den"
-   ],
-   "dung": [
-    {
-     "nguoi": "chi",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "I showed: one accessory bag per bike, labeled with frame number.",
-   "tieu_de": "Túi riêng",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Sạc, chìa phụ, sổ bảo hành, hướng dẫn, bỏ chung túi.",
+   "loi": "Xuất nhập tồn kho nhanh gấp ba cho tiệm xe.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -120,12 +46,104 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Charger, spare key, warranty, manual, all in one.",
-   "tieu_de": "Bỏ chung túi",
+   "loi_en": "Stock in-out three times faster for a bike shop.",
+   "tieu_de": "Xuất nhập tồn nhanh",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
    "giong_doc": "nam"
   },
   {
-   "loi": "Giao xe thì đọc tên từng món cho khách nghe.",
+   "loi": "Mỗi xe một mã, dán ở khung, ghi trong sổ.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "One code per bike, on the frame and in the book.",
+   "tieu_de": "Mỗi xe một mã",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhập về quét mã hoặc ghi ngay, đừng để cuối ngày.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Log arrivals immediately, not at day's end.",
+   "tieu_de": "Ghi ngay",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bán ra gạch mã liền khi giao xe.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Cross off when handing over.",
+   "tieu_de": "Gạch khi giao",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Dùng phần mềm bán hàng đơn giản trên điện thoại cũng được.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -156,70 +174,74 @@
      "toc": true
     }
    ],
-   "loi_en": "At handover, name each item aloud.",
-   "tieu_de": "Đọc từng món",
+   "loi_en": "A simple phone sales app works too.",
+   "tieu_de": "Phần mềm đơn giản",
    "giong_doc": "nam"
   },
   {
-   "loi": "Khách ký nhận đủ.",
+   "loi": "Cuối tuần đếm thật, so với sổ.",
    "nen": "ngay",
    "hinh": [
-    "cua-hang",
-    "muc-tieu"
+    "toa-nha",
+    "xe-dien"
    ],
    "dung": [
     {
-     "vat": "cua-hang",
-     "x": 0.4,
+     "vat": "nha-pho",
+     "x": 0.5,
      "y": 0.646,
-     "co": 1.05,
+     "co": 1.1,
      "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
+     "khong_nay": true,
+     "xa": true
     },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Weekly physical count versus the book.",
+   "tieu_de": "Đếm thật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nhanh nhờ thói quen, không nhờ máy móc đắt tiền.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
     {
      "nguoi": "chi",
-     "x": 0.78,
+     "x": 0.3,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.25,
-     "huong": -1
-    }
-   ],
-   "loi_en": "The customer signs for everything.",
-   "tieu_de": "Khách ký nhận",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Từ đó tiệm anh Hải không còn ai gọi lại hỏi thiếu.",
-   "nen": "ngay",
-   "hinh": [
-    "cua-hang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
+     "vao": 0.0
     },
     {
-     "nguoi": "dung",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.2,
-     "huong": -1
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
     }
    ],
-   "loi_en": "Since then, no more missing-item calls.",
-   "tieu_de": "Không còn thiếu",
+   "loi_en": "Speed comes from habit, not expensive gear.",
+   "tieu_de": "Nhờ thói quen",
    "giong_doc": "nam"
   },
   {
-   "loi": "Đủ món là tôn trọng khách.",
+   "loi": "Kho rõ thì tiền rõ.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -248,8 +270,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Complete sets show respect.",
-   "tieu_de": "Đủ món",
+   "loi_en": "Clear stock, clear money.",
+   "tieu_de": "Kho rõ tiền rõ",
    "giong_doc": "nam"
   },
   {
@@ -287,5 +309,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

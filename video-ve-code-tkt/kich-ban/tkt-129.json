@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-129",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/QlAUeRhSyvo",
+   "nen_tang": "YouTube Shorts",
+   "view": "778928",
+   "tieu_de": "Tự tin lần đầu lái, háo hức mùa tựu trường - Cùng Xe gắn máy điện Honda ICON e:"
+  },
+  {
+   "link": "https://www.youtube.com/shorts/saqrr2TGIiY",
+   "nen_tang": "YouTube Shorts",
+   "view": "126159",
+   "tieu_de": "BÁN HÀNG XUYÊN TẾT - NHẬN LỘC MÙNG 4 TẾT - GIẢM TỚI 50% - ĐIỆN MÁY MEDIAMART"
+  }
+ ],
  "canh": [
   {
    "loi": "Hàng tồn cuối năm, tính từ tháng mười.",
@@ -284,5 +298,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

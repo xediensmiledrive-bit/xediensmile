@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-109",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@thegioixedien.com.vn/video/7659486357043170581",
+   "nen_tang": "TikTok",
+   "view": "1700000",
+   "tieu_de": "Test Thử Độ Bền Xe Điện Dibao Ls 007 Bằng Búa Tạ #thegioixedien #dibao"
+  },
+  {
+   "link": "https://www.tiktok.com/@lm.fast/video/7660817489273621780",
+   "nen_tang": "TikTok",
+   "view": "1600000",
+   "tieu_de": "Evo Lite xe điện cho học sinh không cần sạc, trả góp 0 đồng #vinfasttaysaigon #lamfast #evolite #xedienchohocsinh #xedap"
+  }
+ ],
  "canh": [
   {
    "loi": "Lô hàng đầu tiên về, đừng vội bày bán.",
@@ -293,5 +307,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

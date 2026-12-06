@@ -1,104 +1,150 @@
 {
- "ten": "Đề 98 - Xe không rõ nguồn gốc, tiệm gánh rủi ro",
+ "ten": "Đề 98 - Test độ bền xe trước khi nhận làm đại lý",
  "nhom": "Chọn hãng và nguồn hàng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "02-bang-trang",
- "khuon": "K1 Thầy giảng",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "khuon": "K3 Ba điều",
  "nghi": 0.45,
  "giong": "giong/tkt-98",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@thegioixedien.com.vn/video/7659486357043170581",
+   "nen_tang": "TikTok",
+   "view": "1700000",
+   "tieu_de": "Test Thử Độ Bền Xe Điện Dibao Ls 007 Bằng Búa Tạ #thegioixedien #dibao"
+  },
+  {
+   "link": "https://www.tiktok.com/@xedientrangduan_nd/video/7663364757725973767",
+   "nen_tang": "TikTok",
+   "view": "101500",
+   "tieu_de": "#xeđiệnTrangDuẩn #videovirals #xehọcsinh #xuhướng cách test độ bền xe #TAILG GX30"
+  }
+ ],
  "canh": [
   {
-   "loi": "Xe không rõ nguồn gốc, tiệm gánh rủi ro.",
-   "nen": "dem",
+   "loi": "Clip đập búa thử độ bền xe điện có triệu người xem.",
+   "nen": "sang",
    "hinh": [
-    "sao",
-    "nguoi"
+    "xe-dien",
+    "khien"
    ],
    "dung": [
     {
-     "nguoi": "buon",
-     "x": 0.6,
+     "vat": "xe-dien",
+     "x": 0.22,
      "y": 0.646,
-     "co": 2.2,
+     "co": 0.68,
      "vao": 0.0
     },
     {
      "vat": "xe-dien",
-     "x": 0.25,
+     "x": 0.52,
      "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
     }
    ],
-   "loi_en": "Bikes of unknown origin put the shop at risk.",
-   "tieu_de": "Không rõ nguồn gốc",
+   "loi_en": "A sledgehammer durability test got millions of views.",
+   "tieu_de": "Thử độ bền",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
    "giong_doc": "nam"
   },
   {
-   "loi": "Khách mua về, đăng ký không được.",
-   "nen": "sang",
+   "loi": "Trước khi nhận làm đại lý, tự thử ba điều.",
+   "nen": "ngay",
    "hinh": [
-    "dien-thoai",
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Before becoming a dealer, test three things yourself.",
+   "tieu_de": "3 điều tự thử",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: chạy thử đường xấu, nghe tiếng kêu khung.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
     "nguoi"
    ],
    "dung": [
     {
-     "vat": "ban",
-     "x": 0.5,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0
-    },
-    {
-     "vat": "laptop",
-     "x": 0.5,
-     "y": 0.56,
-     "co": 0.9,
-     "vao": 0.1
-    },
-    {
-     "nguoi": "go-may",
+     "nguoi": "dung",
      "x": 0.3,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.15
-    }
-   ],
-   "loi_en": "Customers can't register them.",
-   "tieu_de": "Không đăng ký được",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Hỏng hóc không ai bảo hành.",
-   "nen": "chieu",
-   "hinh": [
-    "nguoi",
-    "dong-ho"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
      "vao": 0.0
     },
     {
-     "vat": "ghe",
-     "x": 0.22,
+     "vat": "xe-dien",
+     "x": 0.7,
      "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
     }
    ],
-   "loi_en": "No one warranties the faults.",
-   "tieu_de": "Không bảo hành",
+   "loi_en": "One: ride rough roads, listen to the frame.",
+   "tieu_de": "Thử 1",
+   "so": "Đường xấu",
+   "chuong": "01 Khung",
    "giong_doc": "nam"
   },
   {
-   "loi": "Có chuyện, khách quay về tìm tiệm.",
+   "loi": "Hai: chở nặng lên dốc, xem pin tụt nhanh không.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "Two: heavy load uphill, watch the battery.",
+   "tieu_de": "Thử 2",
+   "so": "Chở nặng",
+   "chuong": "02 Pin",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: hỏi tiệm đã bán mẫu đó, khách quay lại sửa gì.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -129,12 +175,14 @@
      "toc": true
     }
    ],
-   "loi_en": "When trouble comes, customers come back to you.",
-   "tieu_de": "Khách tìm tiệm",
+   "loi_en": "Three: ask shops that sell it what comes back for repair.",
+   "tieu_de": "Thử 3",
+   "so": "Hỏi tiệm cũ",
+   "chuong": "03 Sửa chữa",
    "giong_doc": "nam"
   },
   {
-   "loi": "Mỗi chiếc nhập vào phải có hóa đơn, giấy tờ.",
+   "loi": "Xe bền thì tiệm đỡ bảo hành, khách đỡ phiền.",
    "nen": "ngay",
    "hinh": [
     "cua-hang",
@@ -158,66 +206,46 @@
      "huong": -1
     }
    ],
-   "loi_en": "Every bike needs invoices and papers.",
-   "tieu_de": "Phải có giấy",
+   "loi_en": "Durable bikes mean fewer warranty trips.",
+   "tieu_de": "Đỡ bảo hành",
    "giong_doc": "nam"
   },
   {
-   "loi": "Thiếu giấy, dù rẻ mấy cũng không nhận.",
-   "nen": "ngay",
+   "loi": "Quay lại cảnh thử xe, đăng lên, khách tin hơn.",
+   "nen": "sang",
    "hinh": [
-    "nguoi",
-    "bong-den"
+    "dien-thoai",
+    "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "chi",
-     "x": 0.3,
+     "vat": "ban",
+     "x": 0.5,
      "y": 0.646,
-     "co": 2.25,
+     "co": 1.0,
      "vao": 0.0
     },
     {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "Missing papers? Don't take it, however cheap.",
-   "tieu_de": "Thiếu giấy không nhận",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Một chiếc xe lậu đủ làm hỏng tên tiệm.",
-   "nen": "dem",
-   "hinh": [
-    "cua-hang",
-    "trang"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.45,
-     "y": 0.646,
-     "co": 1.1,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
     },
     {
-     "vat": "den-duong",
-     "x": 0.86,
+     "nguoi": "go-may",
+     "x": 0.3,
      "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
+     "co": 2.25,
+     "vao": 0.15
     }
    ],
-   "loi_en": "One illicit bike can ruin your shop's name.",
-   "tieu_de": "Hỏng tên tiệm",
+   "loi_en": "Film your tests and post them, customers trust more.",
+   "tieu_de": "Quay lại đăng",
    "giong_doc": "nam"
   },
   {
-   "loi": "Bán xe thật, nói lời thật.",
+   "loi": "Bán xe mình đã thử, nói gì cũng chắc.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -246,8 +274,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Sell real bikes, speak true words.",
-   "tieu_de": "Xe thật lời thật",
+   "loi_en": "Sell what you've tested, speak with certainty.",
+   "tieu_de": "Đã thử mới bán",
    "giong_doc": "nam"
   },
   {
@@ -285,5 +313,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

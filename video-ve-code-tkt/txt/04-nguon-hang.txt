@@ -83,23 +83,6 @@ Giấy tờ là trí nhớ của hai bên.|Trí nhớ||X
 >Paper is the memory of both sides.
 Nói có sách, mách có chứng.|Có chứng||V
 >Say it with proof.
-@96|2
-Chị Hoa nhận hàng ký gửi, không phải bỏ vốn.|Hàng ký gửi||X
->Hoa took consignment stock, no capital needed.
-Bán được thì trả tiền, không bán được thì trả hàng.|Bán mới trả||TI
->Pay when sold, return when not.
-Tới lúc trả hàng, nhà cung cấp bắt bồi xe trầy.|Bắt bồi||C
->At return time, the supplier charged for scratches.
-Thầy khuyên: ký gửi cũng phải có biên bản.|Có biên bản||N
->I advise: consignment needs written records too.
-Ghi tình trạng từng chiếc lúc nhận, chụp ảnh.|Chụp ảnh lúc nhận||P
->Note and photograph each bike on arrival.
-Hỏi rõ hạn trả, phí lưu kho nếu có.|Hạn trả||D
->Ask return deadlines and storage fees.
-Xe trưng bày khách sờ, trầy nhẹ là chuyện thường, ghi trước.|Ghi trước||H
->Display bikes get touched, note minor scratches upfront.
-Không bỏ vốn, nhưng vẫn phải bỏ công giữ giấy.|Giữ giấy||V
->No capital, but still keep the paperwork.
 @97|4
 Thầy ơi, có chỗ bán sỉ rẻ hơn hẳn, nhập không?|Rẻ bất thường||K
 >Teacher, a wholesaler is much cheaper. Should I buy?
@@ -117,23 +100,6 @@ Lời thêm chút ít mà mất uy tín thì không đáng.|Không đáng||B
 >A bit more profit isn't worth your reputation.
 Nhập hàng chắc, ngủ ngon hơn lời nhiều.|Hàng chắc||V
 >Solid stock beats bigger profit for peace of mind.
-@98|1
-Xe không rõ nguồn gốc, tiệm gánh rủi ro.|Không rõ nguồn gốc||C
->Bikes of unknown origin put the shop at risk.
-Khách mua về, đăng ký không được.|Không đăng ký được||P
->Customers can't register them.
-Hỏng hóc không ai bảo hành.|Không bảo hành||B
->No one warranties the faults.
-Có chuyện, khách quay về tìm tiệm.|Khách tìm tiệm||H
->When trouble comes, customers come back to you.
-Mỗi chiếc nhập vào phải có hóa đơn, giấy tờ.|Phải có giấy||G
->Every bike needs invoices and papers.
-Thiếu giấy, dù rẻ mấy cũng không nhận.|Thiếu giấy không nhận||N
->Missing papers? Don't take it, however cheap.
-Một chiếc xe lậu đủ làm hỏng tên tiệm.|Hỏng tên tiệm||D
->One illicit bike can ruin your shop's name.
-Bán xe thật, nói lời thật.|Xe thật lời thật||V
->Sell real bikes, speak true words.
 @99|3
 Nhà cung cấp ở xa, bảo hành tính sao?|Nhà cung cấp ở xa||O
 >A distant supplier: how does warranty work?
@@ -185,23 +151,6 @@ Một chuyến đi đỡ được nhiều lô hàng lỗi.|Đỡ lô lỗi||Q
 >One trip can save you from bad batches.
 Thấy tận mắt rồi mới chuyển tiền.|Thấy rồi chuyển||V
 >See it with your eyes before you pay.
-@102|1
-Mỗi chiếc xe giao cho khách phải đủ giấy tờ.|Đủ giấy tờ||P
->Every bike delivered needs full papers.
-Hóa đơn bán hàng có tên tiệm.|Hóa đơn||TI
->A sales invoice with the shop name.
-Giấy chứng nhận chất lượng, phiếu xuất xưởng.|Giấy chất lượng||G
->Quality certificate, factory release slip.
-Sổ bảo hành, ghi số khung, số máy.|Sổ bảo hành||S
->Warranty book with frame and motor numbers.
-Hướng dẫn sử dụng, sạc pin đúng cách.|Hướng dẫn||XN
->User manual, correct charging guide.
-Kiểm đủ trước khi giao, khách khỏi chạy lại.|Kiểm trước giao||H
->Check before handover, no return trips.
-Thiếu một tờ, khách đăng ký xe phải chờ.|Thiếu là chờ||B
->One missing page and registration waits.
-Giấy tờ đủ là tiệm chu đáo.|Chu đáo||V
->Complete papers show a caring shop.
 @103|2
 Gần Tết, nhà cung cấp báo hàng về trễ hai tuần.|Hàng trễ||D
 >Near Tet, the supplier said stock was two weeks late.
@@ -219,40 +168,6 @@ Khách giận vì im lặng, không giận vì nói thật.|Nói thật||H
 >Customers get angry at silence, not at honesty.
 Báo sớm một ngày, giữ được một khách.|Báo sớm||V
 >Warn a day early, keep a customer.
-@104|3
-Làm với người bán sỉ, chữ tín phải hai chiều.|Chữ tín||H
->With wholesalers, trust runs both ways.
-Mình giữ ba điều.|3 điều mình giữ||N
->Keep these three on your side.
-Một: trả tiền đúng hạn, dù tháng ế.|Điều 1|Trả đúng hạn|TI|01 Trả tiền
->One: pay on time, even in slow months.
-Hai: báo trước khi đổi đơn, đừng hủy phút chót.|Điều 2|Báo trước|P|02 Đơn hàng
->Two: give notice before changing orders.
-Ba: bán đúng giá đề nghị, không phá giá vùng.|Điều 3|Không phá giá|X|03 Giá
->Three: sell at suggested prices, no undercutting.
-Mình giữ chữ tín, khi cần họ ưu tiên mình.|Được ưu tiên||Q
->Keep your word, and they'll prioritize you.
-Lúc khan hàng, tiệm có tín mới có xe.|Khan hàng có xe||XN
->In shortages, trusted shops get bikes.
-Tín là vốn không mất tiền mua.|Tín là vốn||V
->Trust is capital you can't buy.
-@105|4
-Thầy ơi, hãng giao con độc quyền một vùng, giữ được lâu không?|Độc quyền vùng||K
->Teacher, I got exclusive territory. How long will it last?
-Giữ được nếu mình bán đạt và phục vụ tốt.|Bán đạt||N
->As long as you hit sales and serve well.
-Hãng nhìn số bán, nhìn khách phàn nàn.|Hãng nhìn số||P
->The brand watches sales and complaints.
-Khách ở rìa vùng, mình cũng phải lo tới.|Lo cả rìa||O
->Serve customers at the edges too.
-Nằm yên ăn độc quyền, hãng sẽ mở thêm đại lý.|Nằm yên là mất||C
->Sit idle and the brand adds dealers.
-Đọc kỹ điều kiện mất quyền trong hợp đồng.|Điều kiện mất quyền||G
->Read the conditions for losing it.
-Độc quyền là cơ hội, không phải cái ghế.|Cơ hội không phải ghế||Q
->Exclusivity is a chance, not a throne.
-Làm tốt thì vùng của mình, làm dở thì của người.|Làm tốt giữ vùng||V
->Do well and it's yours; do poorly and it's theirs.
 @106|1
 Hãng mới vào thị trường mời làm đại lý.|Hãng mới||G
 >A new brand invites you to be a dealer.

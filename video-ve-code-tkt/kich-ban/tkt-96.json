@@ -1,130 +1,23 @@
 {
- "ten": "Đề 96 - Nhận hàng ký gửi, coi chừng chuyện trả lại",
+ "ten": "Đề 96 - Không có hóa đơn đầu vào, tiệm xe trả lời thuế ra sao",
  "nhom": "Chọn hãng và nguồn hàng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "04-giay-cat",
- "khuon": "K2 Tình huống",
+ "phong_cach": "02-bang-trang",
+ "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-96",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@sotay.hkd/video/7692036496592751879",
+   "nen_tang": "TikTok",
+   "view": "682000",
+   "tieu_de": "Phải làm thế nào cho an toàn khi cơ quan thuế hỏi: Không có hoá đơn đầu vào thì lấy hàng ở đâu mà xuất hoá đơn? #thue #k"
+  }
+ ],
  "canh": [
   {
-   "loi": "Chị Hoa nhận hàng ký gửi, không phải bỏ vốn.",
-   "nen": "sang",
-   "hinh": [
-    "xe-dien",
-    "khien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.52,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.15
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.82,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "Hoa took consignment stock, no capital needed.",
-   "tieu_de": "Hàng ký gửi",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Bán được thì trả tiền, không bán được thì trả hàng.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Pay when sold, return when not.",
-   "tieu_de": "Bán mới trả",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Tới lúc trả hàng, nhà cung cấp bắt bồi xe trầy.",
-   "nen": "dem",
-   "hinh": [
-    "sao",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.6,
-     "y": 0.646,
-     "co": 2.2,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.25,
-     "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "At return time, the supplier charged for scratches.",
-   "tieu_de": "Bắt bồi",
-   "giong_doc": "nu"
-  },
-  {
-   "loi": "Thầy khuyên: ký gửi cũng phải có biên bản.",
-   "nen": "ngay",
-   "hinh": [
-    "nguoi",
-    "bong-den"
-   ],
-   "dung": [
-    {
-     "nguoi": "chi",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "I advise: consignment needs written records too.",
-   "tieu_de": "Có biên bản",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Ghi tình trạng từng chiếc lúc nhận, chụp ảnh.",
+   "loi": "Không có hóa đơn đầu vào, tiệm xe trả lời thuế sao?",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -153,40 +46,13 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Note and photograph each bike on arrival.",
-   "tieu_de": "Chụp ảnh lúc nhận",
+   "loi_en": "No input invoices: how does a shop answer the tax office?",
+   "tieu_de": "Hóa đơn đầu vào",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
    "giong_doc": "nam"
   },
   {
-   "loi": "Hỏi rõ hạn trả, phí lưu kho nếu có.",
-   "nen": "dem",
-   "hinh": [
-    "cua-hang",
-    "trang"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.45,
-     "y": 0.646,
-     "co": 1.1,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "vat": "den-duong",
-     "x": 0.86,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Ask return deadlines and storage fees.",
-   "tieu_de": "Hạn trả",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Xe trưng bày khách sờ, trầy nhẹ là chuyện thường, ghi trước.",
+   "loi": "Câu này đang được rất nhiều chủ tiệm hỏi.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -217,12 +83,156 @@
      "toc": true
     }
    ],
-   "loi_en": "Display bikes get touched, note minor scratches upfront.",
-   "tieu_de": "Ghi trước",
+   "loi_en": "Many shop owners are asking this.",
+   "tieu_de": "Ai cũng hỏi",
    "giong_doc": "nam"
   },
   {
-   "loi": "Không bỏ vốn, nhưng vẫn phải bỏ công giữ giấy.",
+   "loi": "Cách chắc nhất là từ giờ nhập hàng phải có hóa đơn.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Safest: from now on, buy only with invoices.",
+   "tieu_de": "Từ giờ có hóa đơn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chọn nhà cung cấp xuất hóa đơn đầy đủ, đúng giá.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "muc-tieu"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "chi",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Choose suppliers who invoice fully and correctly.",
+   "tieu_de": "Nhà cung cấp đàng hoàng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hàng cũ chưa có giấy, hỏi kế toán cách xử lý cho đúng.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "For old stock without papers, ask an accountant.",
+   "tieu_de": "Hỏi kế toán",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đừng làm giấy giả, rủi ro lớn hơn tiền thuế.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Never fake papers, the risk dwarfs the tax.",
+   "tieu_de": "Đừng làm giả",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hóa đơn đầu vào cũng là bằng chứng hàng thật cho khách.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Invoices also prove genuine goods to customers.",
+   "tieu_de": "Bằng chứng hàng thật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hàng có giấy, bán xe mới thật thà.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -251,8 +261,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "No capital, but still keep the paperwork.",
-   "tieu_de": "Giữ giấy",
+   "loi_en": "Documented stock is honest selling.",
+   "tieu_de": "Hàng có giấy",
    "giong_doc": "nam"
   },
   {
@@ -290,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

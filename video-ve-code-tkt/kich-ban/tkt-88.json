@@ -1,15 +1,23 @@
 {
- "ten": "Đề 88 - Cuối tháng đầu tiên, nhìn ba con số này",
+ "ten": "Đề 88 - Bán đắt khách mà vẫn thiếu vốn, tiệm xe kẹt ở đâu",
  "nhom": "Vốn và dòng tiền ban đầu",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "10-chu-dong-ap-phich",
- "khuon": "K3 Ba điều",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-88",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@nguoicamtien/video/7713943722114714886",
+   "nen_tang": "TikTok",
+   "view": "87300",
+   "tieu_de": "Bán hàng đắt khách, doanh thu tăng mà vẫn thiếu vốn kinh doanh? 🤔 Nhiều chủ shop không thiếu khách, chỉ thiếu dòng tiền "
+  }
+ ],
  "canh": [
   {
-   "loi": "Cuối tháng đầu tiên, đừng chỉ đếm tiền.",
+   "loi": "Tiệm chị Nga bán đắt khách mà tháng nào cũng thiếu tiền.",
    "nen": "dem",
    "hinh": [
     "cua-hang",
@@ -32,39 +40,13 @@
      "vao": 0.2
     }
    ],
-   "loi_en": "At the end of month one, don't just count money.",
-   "tieu_de": "Cuối tháng đầu",
+   "loi_en": "Nga's shop sold well but was short every month.",
+   "tieu_de": "Đắt khách mà thiếu",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nam"
+   "giong_doc": "nu"
   },
   {
-   "loi": "Nhìn ba con số này.",
-   "nen": "ngay",
-   "hinh": [
-    "nguoi",
-    "bong-den"
-   ],
-   "dung": [
-    {
-     "nguoi": "chi",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "nhan": "Thầy",
-     "x": 0.3,
-     "y": 0.38,
-     "vao": 0.5
-    }
-   ],
-   "loi_en": "Look at these three numbers.",
-   "tieu_de": "3 con số",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Một: bán được bao nhiêu chiếc, lời mỗi chiếc bao nhiêu.",
+   "loi": "Tiền nằm hết ở xe trong kho và tiền góp chưa về.",
    "nen": "sang",
    "hinh": [
     "xe-dien",
@@ -93,81 +75,38 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "One: bikes sold and profit per bike.",
-   "tieu_de": "Số 1",
-   "so": "Chiếc và lời",
-   "chuong": "01 Bán ra",
-   "giong_doc": "nam"
+   "loi_en": "Money was stuck in stock and unpaid installments.",
+   "tieu_de": "Tiền nằm đâu",
+   "giong_doc": "nu"
   },
   {
-   "loi": "Hai: tổng chi phí tháng, đã đủ trả chưa.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Two: total monthly costs, are they covered?",
-   "tieu_de": "Số 2",
-   "so": "Chi phí",
-   "chuong": "02 Chi phí",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Ba: có bao nhiêu khách hỏi mà chưa mua.",
-   "nen": "sang",
+   "loi": "Thầy chỉ: bán đắt chưa chắc có tiền mặt.",
+   "nen": "ngay",
    "hinh": [
     "nguoi",
-    "xe-dien"
+    "bong-den"
    ],
    "dung": [
     {
-     "vat": "xe-dien",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 0.8,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "trao",
+     "nguoi": "chi",
      "x": 0.3,
      "y": 0.646,
      "co": 2.25,
-     "vao": 0.1
+     "vao": 0.0
     },
     {
-     "nguoi": "dung",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.25,
-     "huong": -1,
-     "toc": true
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
     }
    ],
-   "loi_en": "Three: how many asked but didn't buy.",
-   "tieu_de": "Số 3",
-   "so": "Khách hỏi",
-   "chuong": "03 Khách hỏi",
+   "loi_en": "I showed: selling well isn't having cash.",
+   "tieu_de": "Bán đắt khác tiền mặt",
    "giong_doc": "nam"
   },
   {
-   "loi": "Khách hỏi mà không mua, tìm hiểu vì sao.",
+   "loi": "Ghi ngày tiền về của từng khoản góp.",
    "nen": "sang",
    "hinh": [
     "dien-thoai",
@@ -196,39 +135,104 @@
      "vao": 0.15
     }
    ],
-   "loi_en": "Find out why those people didn't buy.",
-   "tieu_de": "Vì sao chưa mua",
+   "loi_en": "Log when each installment payout arrives.",
+   "tieu_de": "Ngày tiền về",
    "giong_doc": "nam"
   },
   {
-   "loi": "Ba con số này, tháng sau so lại.",
-   "nen": "sang",
+   "loi": "Nhập hàng vừa đủ quay vòng, đừng ôm kho.",
+   "nen": "ngay",
    "hinh": [
-    "cau-thang",
+    "toa-nha",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0.0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.2
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.7,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Buy just enough to turn over.",
+   "tieu_de": "Đừng ôm kho",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Giữ một khoản tiền mặt cố định, không đụng.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
     "nguoi"
    ],
    "dung": [
     {
-     "vat": "cau-thang",
-     "x": 0.5,
+     "nguoi": "dung",
+     "x": 0.4,
      "y": 0.646,
-     "co": 1.0,
+     "co": 2.25,
      "vao": 0.0
     },
     {
-     "nguoi": "leo",
-     "x": 0.4,
+     "vat": "vali",
+     "x": 0.72,
      "y": 0.646,
-     "co": 2.0,
+     "co": 1.0,
      "vao": 0.2
     }
    ],
-   "loi_en": "Compare these three next month.",
-   "tieu_de": "So tháng sau",
+   "loi_en": "Keep a fixed cash buffer.",
+   "tieu_de": "Tiền mặt cố định",
    "giong_doc": "nam"
   },
   {
-   "loi": "Đo được thì mới sửa được.",
+   "loi": "Hai tháng sau, chị Nga hết cảnh chạy vạy.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Two months later, no more scrambling.",
+   "tieu_de": "Hết chạy vạy",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Doanh thu nuôi tiếng, tiền mặt nuôi tiệm.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -257,8 +261,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "What you measure, you can fix.",
-   "tieu_de": "Đo rồi sửa",
+   "loi_en": "Revenue feeds your name, cash feeds your shop.",
+   "tieu_de": "Tiền mặt nuôi tiệm",
    "giong_doc": "nam"
   },
   {
@@ -296,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

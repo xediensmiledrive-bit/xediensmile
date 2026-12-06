@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-125",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@landaumoquan/video/7662743277380144402",
+   "nen_tang": "TikTok",
+   "view": "595100",
+   "tieu_de": "9 điều cần tránh khi chọn mặt bằng mở quán #congthucmoquan #moneyb #fnb #startupshowup #khoinghiepthanhcong"
+  },
+  {
+   "link": "https://www.tiktok.com/@khoinghiep.garan/video/7625883143035243796",
+   "nen_tang": "TikTok",
+   "view": "392000",
+   "tieu_de": "Nguyên tắc cần biết khi chọn mặt bằng!! 😲 #habanga #moquangaran #kinhdoanhfnb #khoinghiepgaran #garanjimama #viraltiktok"
+  }
+ ],
  "canh": [
   {
    "loi": "Khách chốt mua, mà tìm xe trong kho mất nửa tiếng.",
@@ -302,5 +316,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

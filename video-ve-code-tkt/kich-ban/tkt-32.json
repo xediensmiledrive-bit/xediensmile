@@ -7,6 +7,20 @@
  "khuon": "K4 Hỏi đáp",
  "nghi": 0.45,
  "giong": "giong/tkt-32",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/DAkJzUpdyo0",
+   "nen_tang": "YouTube Shorts",
+   "view": "159039",
+   "tieu_de": "TOÀN CẢNH SIÊU SỰ KIỆN KHAI TRƯƠNG CỬA HÀNG XE ĐIỆN MOVE THỨ 299 | MOVE"
+  },
+  {
+   "link": "https://www.tiktok.com/@tiem_tra_moc_cau/video/7666265080501177618",
+   "nen_tang": "TikTok",
+   "view": "134000",
+   "tieu_de": "Dạo này nhiều anh chị hỏi My dùng gì để quản lý nhân sự khi mở quán hoặc muốn nhân rộng thêm chi nhánh, thì đây nha!😆 #i"
+  }
+ ],
  "canh": [
   {
    "loi": "Thầy ơi, đang đi làm, có nên nghỉ mở tiệm?",
@@ -286,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

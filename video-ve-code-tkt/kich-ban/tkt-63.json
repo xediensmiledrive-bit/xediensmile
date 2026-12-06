@@ -1,5 +1,5 @@
 {
- "ten": "Đề 63 - Ánh sáng trong tiệm làm xe đẹp hay xấu đi",
+ "ten": "Đề 63 - Một năm chuyển mặt bằng hai lần, bài học xương máu",
  "nhom": "Mặt bằng và vị trí",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
@@ -7,9 +7,23 @@
  "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-63",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@matchingu.coffeandtea/video/7687129719132720405",
+   "nen_tang": "TikTok",
+   "view": "33700",
+   "tieu_de": "Kiếp nạn 1 năm chuyển mặt bằng 2 lần và bài học xương máu khi đi thuê mặt bằng - Part 1 #matchingu #cafetakeaway #khoing"
+  },
+  {
+   "link": "https://www.tiktok.com/@datkhoinghiep02/video/7633804332390976776",
+   "nen_tang": "TikTok",
+   "view": "70200",
+   "tieu_de": "\"5 Điều Sống Còn Cần Biết Khi Thuê Mặt Bằng Kinh Doanh .\"#creatorsearchinsights #khơinghiep #bunnuoctuong #CapCut #thudu"
+  }
+ ],
  "canh": [
   {
-   "loi": "Tiệm anh Chín toàn đèn vàng mờ, xe nhìn cũ kỹ.",
+   "loi": "Anh Lộc một năm chuyển mặt bằng hai lần.",
    "nen": "dem",
    "hinh": [
     "cua-hang",
@@ -32,13 +46,13 @@
      "vao": 0.2
     }
    ],
-   "loi_en": "Chin's shop had dim yellow lights, bikes looked old.",
-   "tieu_de": "Đèn mờ",
+   "loi_en": "Loc moved his shop twice in one year.",
+   "tieu_de": "Chuyển hai lần",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
    "giong_doc": "nu"
   },
   {
-   "loi": "Khách vào chê xe xỉn màu, ít ai mua.",
+   "loi": "Lần một chủ nhà lấy lại, lần hai đường ngập.",
    "nen": "dem",
    "hinh": [
     "sao",
@@ -60,12 +74,39 @@
      "vao": 0.2
     }
    ],
-   "loi_en": "Customers said the paint looked dull, few bought.",
-   "tieu_de": "Xe xỉn màu",
+   "loi_en": "First the landlord took it back, then floods.",
+   "tieu_de": "Lấy lại và ngập",
    "giong_doc": "nu"
   },
   {
-   "loi": "Thầy ghé, bảo anh thay đèn trắng sáng đều.",
+   "loi": "Mỗi lần dời là mất khách, mất tiền sửa sang.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Each move cost customers and renovation money.",
+   "tieu_de": "Mất khách mất tiền",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy hỏi: trước khi ký, anh đã hỏi những gì?",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -86,75 +127,12 @@
      "vao": 0.5
     }
    ],
-   "loi_en": "I dropped by and told him to use even, bright white light.",
-   "tieu_de": "Đèn trắng sáng",
+   "loi_en": "I asked: what did you ask before signing?",
+   "tieu_de": "Hỏi gì trước khi ký",
    "giong_doc": "nam"
   },
   {
-   "loi": "Thêm đèn rọi từ trên xuống từng mẫu xe đẹp.",
-   "nen": "sang",
-   "hinh": [
-    "xe-dien",
-    "khien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.52,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.15
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.82,
-     "y": 0.646,
-     "co": 0.68,
-     "vao": 0.3
-    }
-   ],
-   "loi_en": "Add spotlights above the best models.",
-   "tieu_de": "Đèn rọi",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Lau xe sạch mỗi sáng, bóng sơn mới ăn đèn.",
-   "nen": "ngay",
-   "hinh": [
-    "cua-hang",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "dung",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.2,
-     "huong": -1
-    }
-   ],
-   "loi_en": "Wipe bikes every morning so the paint shines.",
-   "tieu_de": "Lau xe mỗi sáng",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Đừng để đèn chói vào mắt khách.",
+   "loi": "Hỏi thời hạn, hỏi bồi thường, hỏi hàng xóm chỗ đó có ngập không.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -185,40 +163,75 @@
      "toc": true
     }
    ],
-   "loi_en": "Don't let lights glare into customers' eyes.",
-   "tieu_de": "Đừng chói mắt",
+   "loi_en": "Ask term, compensation, and neighbors about flooding.",
+   "tieu_de": "Hỏi đủ",
    "giong_doc": "nam"
   },
   {
-   "loi": "Tháng sau, khách khen xe đẹp hơn trên mạng.",
-   "nen": "ngay",
+   "loi": "Ghi hết vào hợp đồng, không tin lời hứa.",
+   "nen": "sang",
    "hinh": [
-    "xe-dien",
+    "dien-thoai",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.3,
+     "vat": "ban",
+     "x": 0.5,
      "y": 0.646,
-     "co": 2.25,
+     "co": 1.0,
      "vao": 0.0
     },
     {
-     "vat": "xe-dien",
-     "x": 0.7,
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
      "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
+     "co": 2.25,
+     "vao": 0.15
     }
    ],
-   "loi_en": "Next month, customers said the bikes looked better than online.",
-   "tieu_de": "Đẹp hơn trên mạng",
+   "loi_en": "Put it in writing, not promises.",
+   "tieu_de": "Ghi hợp đồng",
    "giong_doc": "nam"
   },
   {
-   "loi": "Ánh sáng là nửa cái đẹp của chiếc xe.",
+   "loi": "Lần ba anh Lộc ký năm năm, ở yên tới giờ.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Third time he signed five years and stayed.",
+   "tieu_de": "Ở yên",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Bài học mặt bằng đắt nhất là bài học dời tiệm.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -247,8 +260,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Light is half of a bike's beauty.",
-   "tieu_de": "Nửa cái đẹp",
+   "loi_en": "The costliest space lesson is moving shop.",
+   "tieu_de": "Bài học đắt",
    "giong_doc": "nam"
   },
   {
@@ -286,5 +299,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

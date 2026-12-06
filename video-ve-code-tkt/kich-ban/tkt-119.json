@@ -1,50 +1,112 @@
 {
- "ten": "Đề 119 - Xe trưng bày bị trầy, bán sao cho đúng",
+ "ten": "Đề 119 - Xe độ khách mang tới, vì sao tiệm nên từ chối",
  "nhom": "Nhập hàng và tồn kho",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "05-ban-ve-ky-thuat",
- "khuon": "K3 Ba điều",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-119",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@nghiasuaxedien/video/7620034034600693012",
+   "nen_tang": "TikTok",
+   "view": "287500",
+   "tieu_de": "Tại sao mình không nhận xe điện độ#nghiasuaxedien #suaxedienluudong #suaxedientainhahochiminh #nghiasuaxedientainha"
+  },
+  {
+   "link": "https://www.tiktok.com/@nghiasuaxedien/video/7685707290841992468",
+   "nen_tang": "TikTok",
+   "view": "340000",
+   "tieu_de": "Theo mấy bạn xe này xe zin hay là xe độ#binhacquyxedien #nghiasuaxedien #suaxedienluudongtainha"
+  }
+ ],
  "canh": [
   {
-   "loi": "Xe trưng bày bị trầy, bán sao cho đúng?",
-   "nen": "sang",
+   "loi": "Khách đem xe độ tới, nhờ anh Kiệt sửa.",
+   "nen": "ngay",
    "hinh": [
     "xe-dien",
-    "khien"
+    "nguoi"
    ],
    "dung": [
     {
-     "vat": "xe-dien",
-     "x": 0.22,
+     "nguoi": "dung",
+     "x": 0.3,
      "y": 0.646,
-     "co": 0.68,
+     "co": 2.25,
      "vao": 0.0
     },
     {
      "vat": "xe-dien",
-     "x": 0.52,
+     "x": 0.7,
      "y": 0.646,
-     "co": 0.68,
-     "vao": 0.15
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "A customer brought a modified bike for Kiet to fix.",
+   "tieu_de": "Xe độ tới tiệm",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Xe đã gắn thêm bình, đổi điều khiển, dây nhợ chằng chịt.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
     },
     {
      "vat": "xe-dien",
-     "x": 0.82,
+     "x": 0.25,
      "y": 0.646,
-     "co": 0.68,
-     "vao": 0.3
+     "co": 0.75,
+     "vao": 0.2
     }
    ],
-   "loi_en": "A display bike got scratched. How to sell it right?",
-   "tieu_de": "Xe trầy",
-   "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nam"
+   "loi_en": "Extra batteries, swapped controller, tangled wiring.",
+   "tieu_de": "Dây chằng chịt",
+   "giong_doc": "nu"
   },
   {
-   "loi": "Ba điều nên làm.",
+   "loi": "Anh Kiệt định nhận cho có việc.",
+   "nen": "chieu",
+   "hinh": [
+    "nguoi",
+    "dong-ho"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "ghe",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "He planned to take it for the work.",
+   "tieu_de": "Định nhận",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy khuyên: xe độ không rõ ai làm, sửa vào là gánh rủi ro.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -65,12 +127,40 @@
      "vao": 0.5
     }
    ],
-   "loi_en": "Three things to do.",
-   "tieu_de": "3 điều",
+   "loi_en": "I advised: unknown mods mean you carry the risk.",
+   "tieu_de": "Gánh rủi ro",
    "giong_doc": "nam"
   },
   {
-   "loi": "Một: chỉ rõ chỗ trầy cho khách xem.",
+   "loi": "Hư thêm hay chập cháy, khách quay ra trách tiệm.",
+   "nen": "dem",
+   "hinh": [
+    "pin",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.0,
+     "mau": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.1
+    }
+   ],
+   "loi_en": "If it breaks or shorts, they blame you.",
+   "tieu_de": "Khách trách tiệm",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Nói thật với khách vì sao không nhận, gợi ý đưa về zin.",
    "nen": "sang",
    "hinh": [
     "nguoi",
@@ -101,128 +191,41 @@
      "toc": true
     }
    ],
-   "loi_en": "One: point out the scratch clearly.",
-   "tieu_de": "Điều 1",
-   "so": "Chỉ rõ",
-   "chuong": "01 Nói thật",
+   "loi_en": "Explain honestly, suggest restoring it to stock.",
+   "tieu_de": "Nói thật",
    "giong_doc": "nam"
   },
   {
-   "loi": "Hai: giảm giá hợp lý, hoặc dặm sơn lại.",
-   "nen": "chieu",
-   "hinh": [
-    "tien",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "dung",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Two: fair discount, or touch up the paint.",
-   "tieu_de": "Điều 2",
-   "so": "Giảm hoặc dặm",
-   "chuong": "02 Giá",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Ba: bảo hành đầy đủ như xe mới.",
-   "nen": "dem",
-   "hinh": [
-    "pin",
-    "xe-dien"
-   ],
-   "dung": [
-    {
-     "vat": "xe-dien",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 0.9,
-     "vao": 0.0,
-     "mau": true
-    },
-    {
-     "vat": "den-duong",
-     "x": 0.15,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.1
-    }
-   ],
-   "loi_en": "Three: full warranty like a new bike.",
-   "tieu_de": "Điều 3",
-   "so": "Bảo hành đủ",
-   "chuong": "03 Bảo hành",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Giấu chỗ trầy, khách phát hiện là mất lòng tin.",
-   "nen": "dem",
-   "hinh": [
-    "sao",
-    "nguoi"
-   ],
-   "dung": [
-    {
-     "nguoi": "buon",
-     "x": 0.6,
-     "y": 0.646,
-     "co": 2.2,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.25,
-     "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
-    }
-   ],
-   "loi_en": "Hide it, and trust is gone when they find it.",
-   "tieu_de": "Đừng giấu",
-   "giong_doc": "nam"
-  },
-  {
-   "loi": "Nhiều khách thích xe trầy nhẹ mà giá tốt.",
+   "loi": "Từ chối có lý, khách vẫn nể tiệm.",
    "nen": "ngay",
    "hinh": [
-    "xe-dien",
+    "cua-hang",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.3,
+     "vat": "cua-hang",
+     "x": 0.4,
      "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
     },
     {
-     "vat": "xe-dien",
-     "x": 0.7,
+     "nguoi": "dung",
+     "x": 0.76,
      "y": 0.646,
-     "co": 0.85,
+     "co": 2.25,
      "vao": 0.2,
-     "mau": true
+     "huong": -1
     }
    ],
-   "loi_en": "Many like a lightly scratched bike at a good price.",
-   "tieu_de": "Khách thích giá tốt",
+   "loi_en": "A reasoned refusal still earns respect.",
+   "tieu_de": "Vẫn nể",
    "giong_doc": "nam"
   },
   {
-   "loi": "Nói thật, bán được mà giữ được tên.",
+   "loi": "Nhận việc mình chắc, từ chối việc mình không chắc.",
    "nen": "ngay",
    "hinh": [
     "nguoi",
@@ -251,8 +254,8 @@
      "vao": 0.3
     }
    ],
-   "loi_en": "Honesty sells and protects your name.",
-   "tieu_de": "Giữ tên",
+   "loi_en": "Take work you're sure of, decline what you're not.",
+   "tieu_de": "Nhận việc chắc",
    "giong_doc": "nam"
   },
   {
@@ -290,5 +293,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "thay đề mới theo content thắng"
 }

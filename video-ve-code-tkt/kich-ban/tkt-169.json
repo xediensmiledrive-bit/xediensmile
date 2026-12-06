@@ -7,6 +7,20 @@
  "khuon": "K3 Ba điều",
  "nghi": 0.45,
  "giong": "giong/tkt-169",
+ "can_cu": [
+  {
+   "link": "https://www.tiktok.com/@matbangkinhdoanh178/video/7705597370234309909",
+   "nen_tang": "TikTok",
+   "view": "252800",
+   "tieu_de": "Góc 2MT 2 Phan Văn Trị, Phường 10, Quận Gò Vấp (Phường Gò Vấp) - Diện tích đang thuê đang khai thác : ~5.753m2 - Kết cấu"
+  },
+  {
+   "link": "https://www.tiktok.com/@matbangkinhdoanhsaigon/video/7656086679979150599",
+   "nen_tang": "TikTok",
+   "view": "107400",
+   "tieu_de": "#trendingtiktok  Thị trường F&B thật khắc nghiệt. Số 2 Lê Đức Thọ được 1 thương hiệu khá nổi tiếng thuê dài hạn, nhưng g"
+  }
+ ],
  "canh": [
   {
    "loi": "Bán thêm nón, áo mưa, khóa chống trộm, sao cho khéo?",
@@ -287,5 +301,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

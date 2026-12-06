@@ -7,6 +7,20 @@
  "khuon": "K1 Thầy giảng",
  "nghi": 0.45,
  "giong": "giong/tkt-48",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/shorts/DAkJzUpdyo0",
+   "nen_tang": "YouTube Shorts",
+   "view": "159039",
+   "tieu_de": "TOÀN CẢNH SIÊU SỰ KIỆN KHAI TRƯƠNG CỬA HÀNG XE ĐIỆN MOVE THỨ 299 | MOVE"
+  },
+  {
+   "link": "https://www.tiktok.com/@duongxediendaynghe/video/7590904987941702929",
+   "nen_tang": "TikTok",
+   "view": "109800",
+   "tieu_de": "Mở cửa hàng xe điện lần thứ 2 đây là thứ mà em Dương ưu tiên - Dương Xe Điện Dạy Nghề Từ A- Z không dấu nghề #suaxedien "
+  }
+ ],
  "canh": [
   {
    "loi": "Có người mở tiệm chỉ để con cháu có việc làm.",
@@ -286,5 +300,6 @@
     }
    ]
   }
- ]
+ ],
+ "trang_thai_de": "giữ, có chủ đề tương tự đang thắng"
 }

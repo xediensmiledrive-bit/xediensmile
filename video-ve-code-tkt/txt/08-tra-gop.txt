@@ -1,0 +1,340 @@
+@171|4
+Thầy ơi, tiệm nhỏ có làm trả góp cho khách được không?|Tiệm nhỏ làm góp?||K
+>Teacher, can a small shop offer installments?
+Được, qua công ty tài chính, tiệm không phải bỏ vốn.|Qua công ty tài chính||P
+>Yes, through a finance company, no capital needed.
+Hỏi nhà cung cấp, họ thường có sẵn đối tác.|Hỏi nhà cung cấp||H
+>Ask your supplier, they often have partners.
+Tiệm lo hồ sơ, công ty lo duyệt và thu tiền.|Chia việc||G
+>The shop handles paperwork, they approve and collect.
+Có góp thì khách ít tiền vẫn mua được xe tốt.|Ít tiền vẫn mua||XN
+>Installments let customers with less cash buy good bikes.
+Nhưng phải học cách giải thích cho đúng.|Giải thích đúng||N
+>But learn to explain it correctly.
+Làm góp đàng hoàng thì bán thêm được nhiều.|Bán thêm||Q
+>Done right, it brings more sales.
+Góp là giúp khách, đừng biến thành bẫy khách.|Đừng thành bẫy||V
+>Installments help customers, never trap them.
+@172|1
+Nói chuyện trả góp, khách phải hiểu đúng.|Hiểu đúng||H
+>When discussing installments, customers must understand.
+Trả trước bao nhiêu, góp mấy tháng.|Trả trước, mấy tháng||P
+>How much down, how many months.
+Mỗi tháng đóng bao nhiêu, đóng vào ngày nào.|Mỗi tháng bao nhiêu||TI
+>How much monthly, which day.
+Tổng cộng trả hết là bao nhiêu, so với mua đứt.|Tổng cộng||G
+>Total paid versus buying outright.
+Trễ hạn thì bị gì.|Trễ hạn||C
+>What happens if late.
+Viết ra giấy cho khách mang về đọc lại.|Viết ra giấy||XN
+>Write it down for them to reread.
+Khách hiểu đủ mới ký.|Hiểu đủ mới ký||N
+>Sign only once they fully understand.
+Nói rõ hôm nay, khỏi giận nhau mai sau.|Nói rõ hôm nay||V
+>Clear today, no anger tomorrow.
+@173|2
+Hồ sơ góp của anh Khôi bị từ chối, anh ngượng định về.|Bị từ chối||B
+>Khoi's installment application was rejected, he felt embarrassed.
+Nhân viên im lặng, không biết nói gì.|Nhân viên im lặng||C
+>The staff went silent.
+Thầy ra: không sao anh, mình tìm cách khác.|Tìm cách khác||N
+>I said: no problem, let's find another way.
+Gợi ý mẫu xe giá thấp hơn, trả trước ít hơn.|Mẫu giá thấp||X
+>Suggest a cheaper model, smaller down payment.
+Hoặc người nhà đứng tên hồ sơ, nếu được.|Người nhà đứng tên||H
+>Or a family member applies, if allowed.
+Hoặc giữ xe, góp dần tiền cọc vài tuần.|Góp dần tiền cọc||TI
+>Or hold the bike while he saves a few weeks.
+Anh Khôi thấy được tôn trọng, ba tuần sau quay lại mua.|Quay lại mua||XN
+>Khoi felt respected, returned three weeks later.
+Từ chối hồ sơ, đừng từ chối người.|Đừng từ chối người||V
+>Reject the file, not the person.
+@174|3
+Đừng bao giờ hứa với khách là chắc chắn duyệt góp.|Đừng hứa chắc||C
+>Never promise installment approval.
+Vì ba lẽ.|3 lẽ||N
+>For three reasons.
+Một: tiệm không phải người duyệt.|Lẽ 1|Không phải mình duyệt|P|01 Ai duyệt
+>One: the shop doesn't approve.
+Hai: khách chuẩn bị tinh thần mua, bị từ chối thì hụt hẫng.|Lẽ 2|Hụt hẫng|B|02 Cảm xúc
+>Two: rejection after a promise hurts.
+Ba: khách giận tiệm, không giận công ty tài chính.|Lẽ 3|Giận tiệm|H|03 Uy tín
+>Three: they blame the shop, not the lender.
+Nói: mình làm hồ sơ thử, có kết quả em báo liền.|Nói thử trước||G
+>Say: let's apply and I'll tell you the result.
+Có phương án dự phòng trước khi nộp.|Phương án dự phòng||X
+>Have a backup before submitting.
+Hứa vừa đủ, làm hết sức.|Hứa vừa đủ||V
+>Promise just enough, do your best.
+@175|1
+Giải thích lãi góp cho khách, nói thật.|Lãi góp||TI
+>Explain installment interest honestly.
+Đừng chỉ nói mỗi tháng đóng ít thôi.|Đừng chỉ nói ít||C
+>Don't just say the monthly is small.
+Nói tổng số tiền phải trả khi góp xong.|Tổng phải trả||P
+>State the total paid by the end.
+So với mua đứt, chênh bao nhiêu.|Chênh bao nhiêu||G
+>Compare with paying cash.
+Có phí hồ sơ, phí bảo hiểm khoản vay thì nói luôn.|Nói luôn phí||H
+>Mention any fees and loan insurance.
+Khách chọn góp khi hiểu, không phải khi bị che.|Hiểu rồi chọn||N
+>They choose installments informed, not misled.
+Khách biết rõ vẫn góp, vì cần xe ngay.|Cần xe ngay||XN
+>Informed, many still choose it, they need a bike now.
+Nói thật về tiền, khách nhớ ơn lâu.|Nhớ ơn lâu||V
+>Truth about money earns lasting gratitude.
+@176|4
+Thầy ơi, khách hỏi trả trước bao nhiêu, con trả lời sao?|Trả trước bao nhiêu||K
+>Teacher, customers ask about down payment.
+Trả lời theo đúng chính sách công ty tài chính đang áp dụng.|Theo chính sách||P
+>Answer per the finance company's current policy.
+Đừng nói đại cho khách vui.|Đừng nói đại||C
+>Don't guess to please them.
+In sẵn bảng các mức trả trước theo từng mẫu.|Bảng in sẵn||X
+>Print a table of down payments by model.
+Cập nhật khi chính sách đổi.|Cập nhật||G
+>Update when the policy changes.
+Trả trước nhiều thì mỗi tháng nhẹ hơn, nói rõ cho khách chọn.|Nhiều thì nhẹ||TI
+>More down, lighter monthly. Let them choose.
+Không chắc thì gọi hỏi lại, rồi báo khách.|Không chắc thì hỏi||H
+>Unsure? Call to check, then tell them.
+Con số có căn cứ, khách mới tin.|Có căn cứ||V
+>Grounded numbers earn trust.
+@177|1
+Làm việc với công ty tài chính, tiệm cần chuẩn bị gì?|Làm với công ty tài chính||P
+>Working with a finance company: what to prepare?
+Giấy phép kinh doanh, tài khoản ngân hàng của tiệm.|Giấy tờ tiệm||G
+>Business license and shop bank account.
+Một chỗ ngồi riêng cho khách làm hồ sơ.|Chỗ ngồi riêng||T
+>A private spot for paperwork.
+Người trong tiệm được hướng dẫn quy trình.|Người được hướng dẫn||H
+>Staff trained in the process.
+Đọc kỹ hợp đồng hợp tác: hoa hồng, trách nhiệm, chi phí.|Hợp đồng hợp tác||TI
+>Read the partnership terms: commission, liability, costs.
+Giữ thông tin khách cẩn thận, không làm lộ.|Giữ thông tin||S
+>Protect customer data carefully.
+Có số người phụ trách bên công ty để gọi khi cần.|Số người phụ trách||K
+>Keep the company contact handy.
+Chuẩn bị gọn thì hồ sơ nhanh, khách đỡ chờ.|Hồ sơ nhanh||V
+>Prepared well, files move fast, customers wait less.
+@178|2
+Chị Vy bán xe góp, giao xe rồi mà chưa thấy tiền về.|Chưa thấy tiền||D
+>Vy sold on installments, delivered, no money yet.
+Chị lo, gọi hỏi mới biết phải đủ giấy mới giải ngân.|Đủ giấy mới giải ngân||C
+>She called and learned payout needs full paperwork.
+Thầy nói: hỏi rõ tiền về sau mấy ngày, cần giấy gì.|Hỏi rõ mấy ngày||N
+>I say: ask how many days and what papers.
+Làm danh sách giấy cần nộp lại sau khi giao xe.|Danh sách giấy||P
+>List papers to submit after delivery.
+Nộp đủ, đúng hạn, ghi ngày nộp.|Nộp đúng hạn||G
+>Submit fully and on time, log the date.
+Tính trước tiền đọng mấy ngày đó vào dòng tiền.|Tính vào dòng tiền||TI
+>Plan those waiting days into cash flow.
+Giờ chị Vy biết trước, không còn hồi hộp.|Biết trước||T
+>Now Vy knows ahead, no more anxiety.
+Biết đường tiền đi, tiệm mới chủ động.|Chủ động||V
+>Know the money's path, stay in control.
+@179|3
+Khách góp chậm, tiệm có liên quan không?|Khách góp chậm||B
+>A customer pays late. Is the shop involved?
+Ba điều cần biết.|3 điều||N
+>Three things to know.
+Một: thường công ty tài chính tự thu, tiệm không thu.|Điều 1|Công ty thu|P|01 Ai thu
+>One: usually the lender collects, not the shop.
+Hai: đọc hợp đồng hợp tác, có điều khoản tiệm cùng chịu không.|Điều 2|Đọc hợp đồng|G|02 Trách nhiệm
+>Two: check if your contract shares liability.
+Ba: khách chậm nhiều, công ty có thể xem lại hợp tác với tiệm.|Điều 3|Xem lại hợp tác|C|03 Uy tín
+>Three: many late payers may affect your partnership.
+Nên tư vấn đúng sức khách ngay từ đầu.|Tư vấn đúng sức||H
+>Advise within their means from the start.
+Đừng đẩy khách góp quá khả năng chỉ để bán được xe.|Đừng đẩy quá sức||TI
+>Don't push beyond their means to make a sale.
+Bán đúng người, góp đúng sức, ai cũng yên.|Đúng sức||V
+>Right buyer, right amount, everyone at peace.
+@180|4
+Thầy ơi, khách xin nợ lại một phần, cho không?|Cho khách nợ?||K
+>Teacher, a customer wants to owe part. Allow it?
+Thầy khuyên đừng.|Thầy khuyên đừng||N
+>I advise against it.
+Tiệm nhỏ không có người đi đòi nợ.|Không người đòi||C
+>Small shops have no debt collectors.
+Nợ nhiều khách, vốn tiệm teo dần.|Vốn teo dần||TI
+>Many debtors shrink your capital.
+Đòi thì mất lòng, không đòi thì mất tiền.|Mất lòng mất tiền||B
+>Ask and lose goodwill, don't and lose money.
+Thay vào đó, gợi ý trả góp qua công ty tài chính.|Gợi ý góp||P
+>Instead, suggest a proper installment plan.
+Hoặc mẫu xe vừa túi tiền hơn.|Mẫu vừa túi||X
+>Or a more affordable model.
+Tiền bạc rõ ràng, tình khách mới bền.|Tiền rõ tình bền||V
+>Clear money keeps relationships strong.
+@181|1
+Quẹt thẻ, chuyển khoản, tiền mặt, tiệm nên nhận gì?|Nhận kiểu gì||P
+>Card, transfer, cash: what should the shop accept?
+Nhận càng nhiều cách, khách càng tiện.|Càng nhiều càng tiện||H
+>More options, more convenience.
+Chuyển khoản thì có mã QR dán ở quầy.|Mã QR||G
+>Transfers: a QR code at the counter.
+Quẹt thẻ có phí, tính trước vào giá hoặc nói rõ.|Phí quẹt thẻ||TI
+>Card fees: include in price or state clearly.
+Tiền mặt thì có máy soi tiền, đếm trước mặt khách.|Đếm trước mặt||XN
+>Cash: check bills, count in front of them.
+Mỗi cách đều ghi sổ cuối ngày.|Ghi sổ||D
+>Log every method daily.
+Khách trả kiểu nào cũng nhận vui vẻ.|Nhận vui vẻ||T
+>Accept any method cheerfully.
+Tiện cho khách, rõ cho tiệm.|Tiện và rõ||V
+>Convenient for them, clear for you.
+@182|2
+Chiều nay có người chuyển nhầm tiền vào tài khoản tiệm.|Chuyển nhầm||P
+>This afternoon someone sent money to the shop by mistake.
+Anh Tín tính để đó, ai hỏi thì trả.|Để đó||C
+>Tin planned to wait until asked.
+Thầy nói: xử lý ngay trong ngày, cho đàng hoàng.|Xử lý trong ngày||N
+>I say: handle it the same day, properly.
+Gọi ngân hàng xác minh, không tự ý chuyển lại theo lời lạ.|Gọi ngân hàng||G
+>Call the bank to verify, don't trust strangers' requests.
+Ghi lại thời gian, số tiền, nội dung chuyển.|Ghi lại||D
+>Note time, amount, transfer note.
+Làm theo hướng dẫn ngân hàng để hoàn lại.|Theo hướng dẫn||H
+>Follow the bank's process to return it.
+Người chuyển nhầm cảm ơn, còn ghé mua phụ kiện.|Ghé mua||XN
+>The sender thanked him and came to buy accessories.
+Tiền không phải của mình, trả lại cho nhanh.|Trả cho nhanh||V
+>Money that isn't yours, return it fast.
+@183|3
+Khách chưa trả đủ, tiệm giữ giấy tờ xe có nên không?|Giữ giấy tờ xe||P
+>Holding bike papers until fully paid?
+Cân nhắc ba điều.|3 điều||N
+>Weigh three things.
+Một: hỏi rõ quy định, giữ giấy tờ có đúng luật không.|Điều 1|Đúng luật?|G|01 Pháp lý
+>One: check if holding papers is legal.
+Hai: khách cần giấy để đăng ký, giữ lâu dễ va chạm.|Điều 2|Khách cần giấy|C|02 Khách cần
+>Two: customers need papers to register.
+Ba: tốt hơn là đừng để nợ, dùng góp qua công ty.|Điều 3|Đừng để nợ|TI|03 Cách khác
+>Three: better not to allow debt at all.
+Nếu lỡ giữ, ghi biên nhận, hai bên ký.|Ghi biên nhận||H
+>If you must, issue a signed receipt.
+Trả đủ tiền là giao giấy ngay trong ngày.|Giao ngay||XN
+>Hand papers over the day payment is complete.
+Rõ từ đầu thì không ai khó xử.|Rõ từ đầu||V
+>Clarity from the start spares awkwardness.
+@184|4
+Thầy ơi, ngân hàng mời tham gia mã giảm giá, có nên không?|Mã giảm của ngân hàng||K
+>Teacher, a bank invites us to a discount program.
+Hỏi rõ ai chịu phần giảm: ngân hàng hay tiệm.|Ai chịu phần giảm||TI
+>Ask who covers the discount.
+Ngân hàng chịu thì có lợi, khách tới đông hơn.|Ngân hàng chịu||K
+>Bank covers it? Good, more customers.
+Tiệm chịu thì tính như một khoản quảng cáo.|Tiệm chịu||P
+>Shop covers it? Treat it as advertising.
+Xem tiền về tài khoản sau bao lâu.|Tiền về bao lâu||D
+>Check payout timing.
+Thử vài tháng, ghi lại có thêm khách không.|Thử vài tháng||G
+>Try a few months, track new customers.
+Có lợi thì làm tiếp, không thì thôi.|Lợi thì tiếp||Q
+>Continue if it pays, else stop.
+Đừng tham gia chỉ vì thấy tiệm khác có.|Đừng theo đuôi||V
+>Don't join just because others did.
+@185|1
+Học sinh mua xe góp, phụ huynh đứng tên hồ sơ.|Phụ huynh đứng tên||H
+>Students buying on installments: parents apply.
+Mời phụ huynh tới cùng con.|Mời phụ huynh||K
+>Invite the parent to come along.
+Giải thích cho phụ huynh rõ từng khoản.|Giải thích phụ huynh||P
+>Explain each cost to the parent.
+Chọn xe đúng tuổi, đúng quy định cho học sinh.|Đúng quy định||XN
+>Choose a bike that fits age and rules.
+Dặn con cách dùng, dặn phụ huynh cách kiểm tra.|Dặn cả hai||S
+>Teach the child to use, the parent to check.
+Đừng nhận hồ sơ khi phụ huynh chưa biết.|Phụ huynh phải biết||C
+>Never process without parental knowledge.
+Phụ huynh yên tâm thì giới thiệu cả lớp.|Giới thiệu cả lớp||T
+>Reassured parents refer the whole class.
+Bán cho trẻ, phải được lòng người lớn.|Được lòng người lớn||V
+>Selling to kids means winning parents' trust.
+@186|2
+Anh Hậu chạy xe ôm tự do, không có bảng lương.|Không bảng lương||K
+>Hau is a freelance rider with no payslip.
+Anh nghĩ không ai cho góp, định thôi.|Định thôi||B
+>He thought no one would approve him.
+Thầy khuyên: hỏi công ty tài chính có gói cho lao động tự do không.|Gói lao động tự do||N
+>I advised: ask if lenders have freelancer plans.
+Chuẩn bị giấy tờ chứng minh thu nhập khác: sao kê, hợp đồng.|Giấy tờ khác||P
+>Prepare other income proof: statements, contracts.
+Trả trước nhiều hơn thì dễ duyệt hơn.|Trả trước nhiều||TI
+>A bigger down payment helps approval.
+Nói thật với anh: có thể được, có thể không.|Nói thật khả năng||H
+>Tell him honestly: maybe yes, maybe no.
+Hồ sơ anh Hậu được duyệt, anh chạy xe điện mỗi ngày.|Được duyệt||XN
+>Hau got approved and rides electric daily.
+Tìm đường cho khách, đừng đóng cửa trước.|Tìm đường||V
+>Find a path for customers, don't shut the door first.
+@187|3
+Bán xe trả góp, hóa đơn làm sao cho đúng?|Hóa đơn bán góp||P
+>Installment sales: how to invoice correctly?
+Ba điều về hóa đơn.|3 điều||N
+>Three invoice points.
+Một: hóa đơn ghi đúng giá bán xe.|Điều 1|Đúng giá|TI|01 Giá
+>One: invoice the actual selling price.
+Hai: ghi đúng tên người mua theo hồ sơ.|Điều 2|Đúng tên|H|02 Tên
+>Two: buyer's name matches the application.
+Ba: hỏi kế toán cách xuất hóa đơn khi có công ty tài chính.|Điều 3|Hỏi kế toán|G|03 Cách xuất
+>Three: ask your accountant about finance-company sales.
+Giữ bản sao hồ sơ, hóa đơn cùng một chỗ.|Giữ bản sao||D
+>Keep copies together.
+Giấy tờ đúng thì khách đăng ký xe nhanh.|Đăng ký nhanh||XN
+>Correct papers mean fast registration.
+Hóa đơn sạch, tiệm sạch.|Hóa đơn sạch||V
+>Clean invoices, clean shop.
+@188|4
+Thầy ơi, khách ký hợp đồng góp, con có cần đọc cùng không?|Đọc cùng khách||K
+>Teacher, should I read the installment contract with them?
+Cần, nhất là khách lớn tuổi, khách ít đọc giấy tờ.|Cần đọc cùng||N
+>Yes, especially with older or less literate customers.
+Chỉ từng phần: số tiền, kỳ hạn, ngày đóng.|Chỉ từng phần||P
+>Point out amount, term, due date.
+Chỉ phần phạt trễ hạn, phần tất toán sớm.|Phạt và tất toán||C
+>Point out late fees and early payoff.
+Khách hỏi gì không chắc thì gọi công ty hỏi.|Gọi hỏi||H
+>Unsure? Call the lender.
+Không ký thay, không điền thay chỗ khách phải tự điền.|Không ký thay||G
+>Never sign or fill in for them.
+Khách hiểu hợp đồng thì đóng đúng hạn.|Hiểu thì đóng đúng||TI
+>Informed customers pay on time.
+Đọc cùng khách là bảo vệ cả hai.|Bảo vệ cả hai||V
+>Reading together protects both sides.
+@189|1
+Góp không lãi có thật không? Nói cho khách rõ.|Góp không lãi||TI
+>Zero-interest installments: real? Explain clearly.
+Có chương trình thật, do hãng hoặc công ty tài chính bù.|Có thật||G
+>Real programs exist, subsidized by brand or lender.
+Nhưng có thể có phí hồ sơ, phí bảo hiểm.|Có thể có phí||P
+>But there may be processing or insurance fees.
+Có khi giá xe trong chương trình không có quà như mua đứt.|Có khi không quà||X
+>Sometimes no gifts compared to cash purchase.
+Tính tổng số tiền khách bỏ ra, so với mua đứt.|So tổng tiền||H
+>Compare total cost with paying cash.
+Nói hết cho khách tự chọn.|Khách tự chọn||N
+>Tell all, let them choose.
+Đừng quảng cáo không lãi mà giấu phí.|Đừng giấu phí||C
+>Never advertise zero interest while hiding fees.
+Chữ không lãi phải thật như chữ thật thà.|Thật như chữ||V
+>"Zero interest" must be as true as "honest".
+@190|2
+Chú Hai góp xe xong kỳ cuối, ghé tiệm khoe.|Góp xong||K
+>Uncle Hai paid his final installment and visited proudly.
+Nhân viên chỉ gật đầu, không nói gì.|Chỉ gật đầu||C
+>The staff just nodded.
+Thầy ra bắt tay, cảm ơn chú đã tin tiệm.|Cảm ơn chú||N
+>I shook his hand and thanked him for trusting us.
+Tặng chú phiếu bảo dưỡng miễn phí.|Phiếu bảo dưỡng||S
+>Gave him a free maintenance voucher.
+Hỏi thăm xe chạy ra sao, có cần gì không.|Hỏi thăm||H
+>Asked how the bike was doing.
+Chú vui, giới thiệu cháu tới mua xe.|Giới thiệu cháu||XN
+>Happy, he referred his nephew.
+Từ đó tiệm có lịch gọi cảm ơn khách góp xong.|Lịch cảm ơn||P
+>Since then, the shop schedules thank-you calls.
+Cuối hành trình góp là đầu một mối quen mới.|Mối quen mới||V
+>The end of payments starts a new bond.

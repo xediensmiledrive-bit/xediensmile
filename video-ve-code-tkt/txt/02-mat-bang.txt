@@ -100,23 +100,6 @@ Hẹn khách quen tới giờ thưa người.|Hẹn giờ thưa||P
 >Book regulars during quieter times.
 Đông mà dừng được, mới thành khách.|Dừng mới thành khách||V
 >Crowds become customers only if they can stop.
-@57|3
-Mở tiệm ngay đối diện đối thủ, liều không?|Đối diện đối thủ||O
->Open right across from a rival, risky?
-Xem ba điều rồi hãy quyết.|3 điều||N
->Check three things before deciding.
-Một: khu đó khách có đủ nuôi hai tiệm không.|Điều 1|Đủ khách?|K|01 Lượng khách
->One: are there enough customers for two shops?
-Hai: mình khác họ ở điểm nào.|Điều 2|Khác ở đâu|X|02 Điểm khác
->Two: how are you different from them?
-Hãng khác, dịch vụ sửa tốt hơn, hay giờ mở cửa dài hơn.|Khác thật||G
->Another brand, better repairs, or longer hours.
-Ba: mình có chịu được nếu họ giảm giá đấu không.|Điều 3|Chịu giảm giá?|TI|03 Sức bền
->Three: can you survive if they start a price war?
-Đủ ba điều thì mở, khách có chỗ so mà chọn mình.|Đủ thì mở||T
->If all three hold, open: customers compare and pick you.
-Không khác gì họ thì né, đừng đâm đầu.|Không khác thì né||V
->If you're no different, step aside, don't charge in.
 @58|1
 Trước khi ký thuê, ra đứng trước mặt bằng.|Ra đứng xem||O
 >Before signing a lease, stand in front of the space.
@@ -202,23 +185,6 @@ Cuối vòng là bàn tư vấn, có ghế ngồi.|Bàn tư vấn||H
 >Don't cram bikes together, customers hesitate to touch.
 Đi một vòng dễ chịu, khách ở lại lâu hơn.|Ở lại lâu hơn||V
 >An easy loop keeps customers longer.
-@63|2
-Tiệm anh Chín toàn đèn vàng mờ, xe nhìn cũ kỹ.|Đèn mờ||D
->Chin's shop had dim yellow lights, bikes looked old.
-Khách vào chê xe xỉn màu, ít ai mua.|Xe xỉn màu||C
->Customers said the paint looked dull, few bought.
-Thầy ghé, bảo anh thay đèn trắng sáng đều.|Đèn trắng sáng||N
->I dropped by and told him to use even, bright white light.
-Thêm đèn rọi từ trên xuống từng mẫu xe đẹp.|Đèn rọi||X
->Add spotlights above the best models.
-Lau xe sạch mỗi sáng, bóng sơn mới ăn đèn.|Lau xe mỗi sáng||T
->Wipe bikes every morning so the paint shines.
-Đừng để đèn chói vào mắt khách.|Đừng chói mắt||H
->Don't let lights glare into customers' eyes.
-Tháng sau, khách khen xe đẹp hơn trên mạng.|Đẹp hơn trên mạng||XN
->Next month, customers said the bikes looked better than online.
-Ánh sáng là nửa cái đẹp của chiếc xe.|Nửa cái đẹp||V
->Light is half of a bike's beauty.
 @64|4
 Thầy ơi, góc sạc xe trong tiệm đặt chỗ nào?|Góc sạc ở đâu?||K
 >Teacher, where should the charging corner go?
@@ -236,23 +202,6 @@ Khách thấy góc sạc gọn gàng, họ yên tâm mua.|Khách yên tâm||H
 >A neat charging corner reassures customers.
 An toàn trước, bán hàng sau.|An toàn trước||N
 >Safety first, sales second.
-@65|1
-Tiệm nhỏ vẫn trông chuyên nghiệp được.|Nhỏ mà chuyên||T
->A small shop can still look professional.
-Đồng phục đơn giản, áo cùng màu.|Đồng phục||H
->Simple uniforms, same-color shirts.
-Bảng giá in rõ, không viết tay tẩy xóa.|Giá in rõ||X
->Printed price tags, no scribbled corrections.
-Phiếu bảo hành có tên tiệm, có số điện thoại.|Phiếu bảo hành||P
->Warranty cards with the shop name and phone.
-Sàn sạch, xe sạch, bàn tư vấn gọn.|Sạch gọn||G
->Clean floor, clean bikes, tidy desk.
-Nghe máy là chào tên tiệm.|Chào tên tiệm||K
->Answer the phone with the shop's name.
-Chuyên nghiệp không cần tiền nhiều, cần thói quen.|Thói quen||N
->Professionalism needs habits, not money.
-Nhỏ mà chỉn chu, khách nhớ lâu.|Chỉn chu||V
->Small but neat, customers remember.
 @66|3
 Nhà có mặt tiền, mở tiệm tại nhà được không?|Mở tại nhà||O
 >Have a street-front house? Can you open a shop there?
