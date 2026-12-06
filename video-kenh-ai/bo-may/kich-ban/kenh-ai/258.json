@@ -1,0 +1,123 @@
+{
+ "ten": "AI dựng thẳng timeline CapCut",
+ "so_de": 258,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nghe nói AI dựng thẳng timeline CapCut luôn hả anh?",
+   "giong": "nu",
+   "loi_en": "AI builds the CapCut timeline directly?",
+   "tieu_de": "Timeline CapCut",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
+  },
+  {
+   "loi": "Video AI không chỉ xuất clip mà dựng thẳng timeline CapCut có gần một trăm bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An AI-builds-CapCut-timelines video has nearly 170K views.",
+   "tieu_de": "169k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "169k"
+  },
+  {
+   "loi": "Video dùng ChatGPT cộng CapCut tạo video tự động cũng gần một trăm tám mươi nghìn.",
+   "giong": "nam",
+   "loi_en": "A ChatGPT plus CapCut auto video has nearly 180K too.",
+   "tieu_de": "180k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "180k"
+  },
+  {
+   "loi": "Lợi gì so với xuất clip sẵn?",
+   "giong": "nu",
+   "loi_en": "Benefit over finished clips?",
+   "tieu_de": "Lợi gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bạn vẫn sửa tay được từng đoạn. AI làm nháp, người chỉnh gu.",
+   "giong": "nam",
+   "loi_en": "You can still edit each piece. AI drafts, humans refine.",
+   "tieu_de": "Sửa tay được",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Kênh này đi đường khác: vẽ bằng code, xuất thẳng, không qua CapCut.",
+   "giong": "nam",
+   "loi_en": "This channel differs: code-drawn, exported directly.",
+   "tieu_de": "Vẽ code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Nên chọn cách nào?",
+   "giong": "nu",
+   "loi_en": "Which to pick?",
+   "tieu_de": "Chọn cách nào",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ít clip, cần gu: timeline. Nhiều clip, cùng khuôn: dựng bằng code.",
+   "giong": "nam",
+   "loi_en": "Few clips needing taste: timeline. Many on templates: code.",
+   "tieu_de": "Theo số lượng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Ít: timeline",
+    "Nhiều: code"
+   ]
+  },
+  {
+   "loi": "Cần dây chuyền dựng video phù hợp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right video pipeline? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ezhxedVFbrs",
+   "luot_xem": 169304,
+   "tieu_de": "AI không chỉ xuất clip sẵn nữa, nó dựng thẳng timeline CapCut | Toàn bộ quy trình",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=oVSRJeiZhxo",
+   "luot_xem": 179777,
+   "tieu_de": "Dùng AI tạo video tự động bằng ChatGPT + CapCut",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

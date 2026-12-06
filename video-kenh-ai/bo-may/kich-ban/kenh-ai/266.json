@@ -1,0 +1,120 @@
+{
+ "ten": "Làm video Veo 3 miễn phí bằng Gemini: giới hạn thật",
+ "so_de": 266,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm video Veo ba miễn phí qua Gemini được không anh?",
+   "giong": "nu",
+   "loi_en": "Free Veo 3 videos through Gemini?",
+   "tieu_de": "Veo miễn phí",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
+  },
+  {
+   "loi": "Video tạo video Veo ba miễn phí bằng Gemini có hơn tám mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A free Veo 3 via Gemini video has 80K+ views.",
+   "tieu_de": "81k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "81k"
+  },
+  {
+   "loi": "Video giải thích Veo ba trong hai phút có hơn hai trăm ba mươi nghìn. Ai cũng muốn thử.",
+   "giong": "nam",
+   "loi_en": "A two-minute Veo 3 explainer has 230K+. Everyone wants to try.",
+   "tieu_de": "234k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "234k"
+  },
+  {
+   "loi": "Miễn phí thì giới hạn sao?",
+   "giong": "nu",
+   "loi_en": "Free limits?",
+   "tieu_de": "Giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Số lượt rất ít. Bên Flow, tài khoản thường năm mươi tín dụng một ngày, mỗi cảnh mười tín dụng.",
+   "giong": "nam",
+   "loi_en": "Very few. Flow free gives 50 daily credits; 10 per scene.",
+   "tieu_de": "5 cảnh/ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "5"
+  },
+  {
+   "loi": "Tức là khoảng năm cảnh tám giây mỗi ngày. Đủ thử, chưa đủ làm kênh.",
+   "giong": "nam",
+   "loi_en": "About five 8-second scenes a day. Enough to try, not to run a channel.",
+   "tieu_de": "Đủ thử",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Muốn làm đều thì sao?",
+   "giong": "nu",
+   "loi_en": "For regular output?",
+   "tieu_de": "Làm đều",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Gói trả phí, hoặc xen clip vẽ bằng code như kênh này để giảm tín dụng.",
+   "giong": "nam",
+   "loi_en": "Paid plans, or mix in code-drawn clips like this channel.",
+   "tieu_de": "Xen vẽ code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần kế hoạch video AI tiết kiệm, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a cost-smart AI video plan? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=0ZD5WY1hpjU",
+   "luot_xem": 81232,
+   "tieu_de": "Create Veo 3 videos for free with Google Gemini",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=rWLRzQQrZA8",
+   "luot_xem": 234383,
+   "tieu_de": "Hiểu về Google VEO 3. Hướng dẫn tạo video AI trong chưa tới 2 phút",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

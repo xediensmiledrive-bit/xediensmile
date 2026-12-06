@@ -1,0 +1,119 @@
+{
+ "ten": "Agent đầu tiên trong 20 phút: thử thật mất bao lâu",
+ "so_de": 253,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tạo agent AI đầu tiên trong hai mươi phút, thật không anh?",
+   "giong": "nu",
+   "loi_en": "First AI agent in 20 minutes. Really?",
+   "tieu_de": "20 phút",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "20",
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Video tạo agent đầu tiên trong hai mươi phút không cần code có hơn một triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A first-agent-in-20-minutes video has over 1M views.",
+   "tieu_de": "1 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1M"
+  },
+  {
+   "loi": "Dựng một agent chạy được thì hai mươi phút là có thể.",
+   "giong": "nam",
+   "loi_en": "A working agent in 20 minutes is possible.",
+   "tieu_de": "Có thể",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Vậy khó ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where's the catch?",
+   "tieu_de": "Khó ở đâu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cho nó chạy ổn mỗi ngày, xử lý trường hợp lạ, mới mất thời gian.",
+   "giong": "nam",
+   "loi_en": "Making it reliable daily, handling edge cases.",
+   "tieu_de": "Chạy ổn",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Bộ dựng clip này cũng vậy: bản đầu nhanh, phần còn lại là sửa từng lỗi và ghi luật.",
+   "giong": "nam",
+   "loi_en": "This builder too: fast first version, then fixing and rules.",
+   "tieu_de": "Sửa từng lỗi",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Người mới nên làm agent gì?",
+   "giong": "nu",
+   "loi_en": "What agent for beginners?",
+   "tieu_de": "Agent đầu tiên",
+   "hinh": [
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Agent làm một việc nhỏ, mỗi ngày, có kết quả kiểm được. Như tóm email buổi sáng.",
+   "giong": "nam",
+   "loi_en": "One small daily task with checkable output, like morning email summaries.",
+   "tieu_de": "Việc nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần agent chạy ổn cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a reliable company agent? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=rCkYVxOX-dI",
+   "luot_xem": 1082746,
+   "tieu_de": "Tạo AI Agent Đầu Tiên trong 20 Phút (Không Cần Code)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=fOHD4dmUqWQ",
+   "luot_xem": 81948,
+   "tieu_de": "Giải Thích AI Agent Là Gì Như Thể Bạn Mới 5 Tuổi (Cơ Hội Mới 2025)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

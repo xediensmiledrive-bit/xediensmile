@@ -1,0 +1,121 @@
+{
+ "ten": "AI viết bài SEO tiếng Việt và cách soát đạo văn",
+ "so_de": 274,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI viết bài SEO tiếng Việt có bị coi là đạo văn không anh?",
+   "giong": "nu",
+   "loi_en": "Is AI Vietnamese SEO writing plagiarism?",
+   "tieu_de": "Đạo văn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video kiểm đạo văn và phát hiện AI miễn phí có hơn năm mươi lăm nghìn lượt xem. Người viết đang lo.",
+   "giong": "nam",
+   "loi_en": "A free plagiarism and AI detection video has 55K+ views.",
+   "tieu_de": "56k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "56k"
+  },
+  {
+   "loi": "Video bảy cách dùng Gemini cho người mới cũng hơn một trăm nghìn. Ai cũng đang thử viết bằng AI.",
+   "giong": "nam",
+   "loi_en": "A seven-ways-to-use-Gemini video has 100K+. Everyone's trying.",
+   "tieu_de": "110k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "110k"
+  },
+  {
+   "loi": "Vậy viết sao cho an toàn?",
+   "giong": "nu",
+   "loi_en": "Write safely how?",
+   "tieu_de": "An toàn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cho AI dàn ý và nháp, người thêm trải nghiệm thật, số liệu riêng của công ty.",
+   "giong": "nam",
+   "loi_en": "AI outlines and drafts; humans add real experience and company data.",
+   "tieu_de": "Thêm trải nghiệm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bài có thông tin riêng thì không trùng ai. Đó cũng là thứ Google thích.",
+   "giong": "nam",
+   "loi_en": "Unique information avoids duplication. Google likes it too.",
+   "tieu_de": "Thông tin riêng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đo hiệu quả thế nào?",
+   "giong": "nu",
+   "loi_en": "Measure results?",
+   "tieu_de": "Đo",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Theo dõi Search Console từng bài. Bài không lên sau vài tuần thì viết lại.",
+   "giong": "nam",
+   "loi_en": "Track each post in Search Console. Rewrite laggards.",
+   "tieu_de": "Search Console",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần SEO bằng AI đúng cách, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI SEO done right? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "AI viết bài SEO tiếng Việt",
+ "dong_duoi": "và cách soát đạo văn",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=8V66TLdiPNk",
+   "luot_xem": 55976,
+   "tieu_de": "Cách check đạo văn và ai detection miễn phí cực dễ",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=T2NJugIsk_o",
+   "luot_xem": 109577,
+   "tieu_de": "Dành Cho Người Mới Bắt Đầu: 07 Cách Sử Dụng Google Gemini Đơn Giản Nhất, nhưng HIỆU QUẢ nhất!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

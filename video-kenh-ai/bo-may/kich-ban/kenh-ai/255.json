@@ -1,0 +1,123 @@
+{
+ "ten": "Kiểm tra nguồn trước khi tin AI",
+ "so_de": 255,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI trả lời chắc nịch, em có nên tin luôn không anh?",
+   "giong": "nu",
+   "loi_en": "AI sounds confident. Trust it?",
+   "tieu_de": "Tin luôn?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video cẩm nang về mô hình ngôn ngữ cho người không muốn tụt hậu có gần ba trăm tám mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An LLM handbook video has nearly 380K views.",
+   "tieu_de": "380k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "380k"
+  },
+  {
+   "loi": "Mô hình ngôn ngữ đoán chữ tiếp theo. Nghe chắc không có nghĩa là đúng.",
+   "giong": "nam",
+   "loi_en": "LLMs predict the next word. Confident isn't correct.",
+   "tieu_de": "Đoán chữ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Kiểm sao cho nhanh?",
+   "giong": "nu",
+   "loi_en": "Quick check?",
+   "tieu_de": "Kiểm nhanh",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Bắt AI đưa nguồn. Bấm vào ít nhất một link xem có đúng không.",
+   "giong": "nam",
+   "loi_en": "Make AI cite sources. Click at least one.",
+   "tieu_de": "Đưa nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Số liệu, luật, giá thì bắt buộc kiểm. Ý tưởng, văn phong thì nhẹ tay hơn.",
+   "giong": "nam",
+   "loi_en": "Numbers, laws, prices: must check. Ideas and style: lighter.",
+   "tieu_de": "Mức kiểm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Số liệu",
+    "Luật",
+    "Giá"
+   ]
+  },
+  {
+   "loi": "Kênh này kiểm thế nào?",
+   "giong": "nu",
+   "loi_en": "How does this channel check?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mỗi số lượt xem trong clip đều có link và được máy nhà ghi lại.",
+   "giong": "nam",
+   "loi_en": "Every view count has a link logged by the home PC.",
+   "tieu_de": "Có link",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần quy trình kiểm thông tin AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI fact-check process? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ZRpgQ1vLWhI",
+   "luot_xem": 379598,
+   "tieu_de": "Cẩm nang về LLMs dành cho những người không muốn tối cổ về AI | Minh Triết",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

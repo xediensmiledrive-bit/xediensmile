@@ -1,0 +1,124 @@
+{
+ "ten": "Chính sách YouTube về nội dung AI",
+ "so_de": 256,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "YouTube giờ đối xử với video AI thế nào anh?",
+   "giong": "nu",
+   "loi_en": "How does YouTube treat AI videos now?",
+   "tieu_de": "YouTube và AI",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on AI monetization has nearly 70K views.",
+   "tieu_de": "69k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "69k"
+  },
+  {
+   "loi": "Video khác kể Claude Code giúp bật kiếm tiền trong mười lăm ngày có hơn tám mươi nghìn. Vậy là vẫn có người làm được.",
+   "giong": "nam",
+   "loi_en": "Another, monetized in 15 days with Claude Code, has 80K+. Some succeed.",
+   "tieu_de": "86k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "86k"
+  },
+  {
+   "loi": "Luật mới là gì?",
+   "giong": "nu",
+   "loi_en": "What's the new rule?",
+   "tieu_de": "Luật mới",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Từ mười sáu tháng bảy năm hai không hai sáu, nội dung AI lặp khuôn, ít giá trị khó kiếm tiền.",
+   "giong": "nam",
+   "loi_en": "Since July 16, 2026, repetitive low-value AI content struggles to monetize.",
+   "tieu_de": "16/7/2026",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Còn dựng người thật nói chuyện tài chính là vùng rất dễ bị phạt.",
+   "giong": "nam",
+   "loi_en": "Fake real people discussing finance is high-risk.",
+   "tieu_de": "Vùng nguy hiểm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Kênh này tuân thủ sao?",
+   "giong": "nu",
+   "loi_en": "How does this channel comply?",
+   "tieu_de": "Tuân thủ",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Năm khuôn xoay vòng, kịch bản riêng, nhân vật hoạt hình, nói thẳng là AI.",
+   "giong": "nam",
+   "loi_en": "Five rotating templates, unique scripts, cartoons, openly AI.",
+   "tieu_de": "Bốn điều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "5 khuôn",
+    "Kịch bản riêng",
+    "Hoạt hình"
+   ]
+  },
+  {
+   "loi": "Cần kênh YouTube đúng chính sách, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a policy-compliant YouTube channel? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RIuYROuzgNc",
+   "luot_xem": 69493,
+   "tieu_de": "Làm Youtube Bằng AI, Video AI Có BẬT KIẾM TIỀN Được Không? Đây Là Câu Trả Lời Chính Xác",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=1H4J_jrvMMQ",
+   "luot_xem": 86592,
+   "tieu_de": "Claude Code Bật Kiếm Tiền Kênh YouTube Của Tôi Chỉ Trong 15 Ngày",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

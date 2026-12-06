@@ -1,0 +1,118 @@
+{
+ "ten": "Dùng giọng, mặt người thật: cần đồng ý",
+ "so_de": 247,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhân bản giọng người khác có được không anh?",
+   "giong": "nu",
+   "loi_en": "Can I clone someone else's voice?",
+   "tieu_de": "Giọng người thật",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video nhân bản giọng y hệt mình trong năm phút có hơn ba trăm năm mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A clone-your-voice-in-5-minutes video has 350K+ views.",
+   "tieu_de": "350k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "350k"
+  },
+  {
+   "loi": "Giọng của mình thì được. Giọng người khác thì phải có họ đồng ý.",
+   "giong": "nam",
+   "loi_en": "Your own voice, yes. Others need consent.",
+   "tieu_de": "Phải đồng ý",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Giọng nam trong kênh này của ai?",
+   "giong": "nu",
+   "loi_en": "Whose is the male voice here?",
+   "tieu_de": "Giọng nam",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Giọng nhân bản của anh Tuấn, chủ hệ thống, và anh đồng ý dùng.",
+   "giong": "nam",
+   "loi_en": "A clone of Tuấn, the system owner, with consent.",
+   "tieu_de": "Có đồng ý",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Giọng nữ là giọng có sẵn của bộ VieNeu, không nhân bản ai.",
+   "giong": "nam",
+   "loi_en": "The female voice is a VieNeu preset, cloning no one.",
+   "tieu_de": "Giọng có sẵn",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Còn mặt người thật?",
+   "giong": "nu",
+   "loi_en": "Real faces?",
+   "tieu_de": "Mặt thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cũng vậy. Kênh này dùng hình vẽ, không dựng mặt người thật.",
+   "giong": "nam",
+   "loi_en": "Same. This channel uses drawings, no real faces.",
+   "tieu_de": "Hình vẽ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần dùng giọng AI đúng luật, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need lawful AI voice use? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
+   "luot_xem": 350289,
+   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=yqEg0zx0I_k",
+   "luot_xem": 189750,
+   "tieu_de": "Cách Tạo Video KOL AI SIÊU THẬT (Hướng Dẫn Đầy Đủ + Prompt)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

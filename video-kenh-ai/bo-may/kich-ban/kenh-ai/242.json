@@ -1,0 +1,123 @@
+{
+ "ten": "Giữ mật khẩu, khóa API an toàn",
+ "so_de": 242,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Mật khẩu với khóa API để đâu cho an toàn anh?",
+   "giong": "nu",
+   "loi_en": "Where to keep passwords and API keys?",
+   "tieu_de": "Giữ khóa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần ba mươi sáu nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on four API protection layers has nearly 36K views.",
+   "tieu_de": "36k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "36k"
+  },
+  {
+   "loi": "Không để trong code, không dán vào chat, không đẩy lên git.",
+   "giong": "nam",
+   "loi_en": "Not in code, not in chat, not in git.",
+   "tieu_de": "Ba điều cấm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Code",
+    "Chat",
+    "Git"
+   ]
+  },
+  {
+   "loi": "Vậy để ở đâu?",
+   "giong": "nu",
+   "loi_en": "So where?",
+   "tieu_de": "Để đâu",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Biến môi trường trên máy chạy, hoặc trình quản lý mật khẩu.",
+   "giong": "nam",
+   "loi_en": "Environment variables or a password manager.",
+   "tieu_de": "Biến môi trường",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ví dụ token của Claude Code chỉ nằm trong máy chạy, có hạn một năm và có nhắc gia hạn.",
+   "giong": "nam",
+   "loi_en": "E.g., the Claude Code token lives on the machine, lasts a year, with reminders.",
+   "tieu_de": "Hạn một năm",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Chia khóa cho nhân viên sao?",
+   "giong": "nu",
+   "loi_en": "Share keys with staff?",
+   "tieu_de": "Chia khóa",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Mỗi người một khóa riêng, có trần chi tiêu. Ai nghỉ thì thu hồi khóa đó.",
+   "giong": "nam",
+   "loi_en": "One key each, with caps. Revoke when people leave.",
+   "tieu_de": "Mỗi người một khóa",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần rà bảo mật khi dùng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI security check? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=DVVYHlGYIHY",
+   "luot_xem": 33967,
+   "tieu_de": "Store & manage secrets like API keys in Python - Tech Tip Tuesdays",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ylJOHPioZ7s",
+   "luot_xem": 35985,
+   "tieu_de": "Hacker sẽ Phá Nát API của bạn nếu không có 4 Lớp Bảo Mật này!",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

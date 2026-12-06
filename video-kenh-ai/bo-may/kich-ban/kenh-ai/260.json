@@ -1,0 +1,118 @@
+{
+ "ten": "Học cách kỹ sư SpaceX dựng đội AI agent",
+ "so_de": 260,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kỹ sư SpaceX dựng đội AI agent thế nào hả anh?",
+   "giong": "nu",
+   "loi_en": "How does a SpaceX engineer build AI agent teams?",
+   "tieu_de": "Đội agent",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Video tóm năm mươi lăm phút chia sẻ của kỹ sư Lauren Tan về đội AI agent có gần một trăm năm mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A summary of Lauren Tan's 55-minute agent team talk has nearly 150K views.",
+   "tieu_de": "148k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "148k"
+  },
+  {
+   "loi": "Ý chính dễ áp dụng: mỗi agent một việc hẹp, có người điều phối.",
+   "giong": "nam",
+   "loi_en": "Key idea: each agent does one narrow job, with a coordinator.",
+   "tieu_de": "Việc hẹp",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Hệ thống của anh có giống không?",
+   "giong": "nu",
+   "loi_en": "Is yours similar?",
+   "tieu_de": "Giống không",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Có. Một luồng điều phối, mỗi kênh video một luồng riêng.",
+   "giong": "nam",
+   "loi_en": "Yes. One coordinator, one thread per video channel.",
+   "tieu_de": "Luồng riêng",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Các luồng không làm thay việc của nhau, chỉ báo nhau khi phụ thuộc.",
+   "giong": "nam",
+   "loi_en": "Threads don't do each other's work; they message when dependent.",
+   "tieu_de": "Không giẫm chân",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Khó nhất là gì?",
+   "giong": "nu",
+   "loi_en": "Hardest part?",
+   "tieu_de": "Khó nhất",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Chia tài nguyên. Ba luồng cùng xuất video trên một máy phải xếp hàng.",
+   "giong": "nam",
+   "loi_en": "Sharing resources. Three threads exporting on one PC must queue.",
+   "tieu_de": "Xếp hàng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần dựng đội AI agent cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI agent team built? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=awXIOPfptsA",
+   "luot_xem": 148336,
+   "tieu_de": "Học được gì từ 55 phút chia sẻ cách Lauren Tan (kỹ sư tại SpaceX) xây dựng đội AI Agents? | Under30",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

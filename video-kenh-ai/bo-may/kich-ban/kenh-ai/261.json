@@ -1,0 +1,117 @@
+{
+ "ten": "Cho AI đọc tin nhắn Zalo và tóm tắt mỗi tối",
+ "so_de": 261,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Zalo nhiều nhóm quá, AI tóm giúp mỗi tối được không anh?",
+   "giong": "nu",
+   "loi_en": "Too many Zalo groups. Can AI summarize nightly?",
+   "tieu_de": "Tóm Zalo",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video dùng n8n tạo chatbot Zalo cá nhân có hơn một trăm bảy mươi nghìn lượt xem. Người Việt sống trên Zalo.",
+   "giong": "nam",
+   "loi_en": "An n8n personal Zalo chatbot video has 170K+ views. Vietnam lives on Zalo.",
+   "tieu_de": "172k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "172k"
+  },
+  {
+   "loi": "Javis có bộ Zalo riêng: đọc, tìm hội thoại, và tóm tắt theo nhóm.",
+   "giong": "nam",
+   "loi_en": "Javis has a Zalo pack: read, search, summarize by group.",
+   "tieu_de": "Bộ Zalo",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Tóm kiểu gì cho dễ đọc?",
+   "giong": "nu",
+   "loi_en": "Summarize how?",
+   "tieu_de": "Cách tóm",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Mỗi nhóm ba dòng: việc đã chốt, việc cần mình trả lời, việc có hạn chót.",
+   "giong": "nam",
+   "loi_en": "Three lines per group: decided, needs reply, deadlines.",
+   "tieu_de": "Ba dòng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đã chốt",
+    "Cần trả lời",
+    "Hạn chót"
+   ]
+  },
+  {
+   "loi": "Đặt lịch bảy giờ tối, kết quả gửi về một chỗ.",
+   "giong": "nam",
+   "loi_en": "Schedule 7 PM, results in one place.",
+   "tieu_de": "7 giờ tối",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "AI có tự trả lời luôn không?",
+   "giong": "nu",
+   "loi_en": "Does AI reply too?",
+   "tieu_de": "Tự trả lời?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chỉ gửi khi người yêu cầu, và phải đúng nhóm. Tên trùng thì hỏi lại, không đoán.",
+   "giong": "nam",
+   "loi_en": "Only when asked, to the right group. Duplicate names get a question, not a guess.",
+   "tieu_de": "Không đoán",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần AI xử lý Zalo cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI for company Zalo? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=19HaT0YaWA0",
+   "luot_xem": 171790,
+   "tieu_de": "AI Agent - Hướng dẫn dùng N8N tạo chatbot Zalo cá nhân SIÊU CHI TIẾT | Under 30",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "ten": "AI làm việc với Google Sheets của công ty",
+ "so_de": 273,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI làm việc với Google Sheets của công ty được tới đâu anh?",
+   "giong": "nu",
+   "loi_en": "How far can AI go with company Google Sheets?",
+   "tieu_de": "Google Sheets",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video dùng AI trong Google Sheets làm việc thông minh hơn có hơn một trăm hai mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A smarter Google Sheets AI video has 120K+ views.",
+   "tieu_de": "121k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "121k"
+  },
+  {
+   "loi": "Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn sáu mươi lăm nghìn.",
+   "giong": "nam",
+   "loi_en": "A Gemini-Sheets live dashboard video has 65K+ too.",
+   "tieu_de": "65k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "65k"
+  },
+  {
+   "loi": "Việc nào làm được?",
+   "giong": "nu",
+   "loi_en": "Which tasks?",
+   "tieu_de": "Việc nào",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Viết công thức, làm sạch dữ liệu, tóm tắt bảng, vẽ biểu đồ.",
+   "giong": "nam",
+   "loi_en": "Formulas, cleaning, summaries, charts.",
+   "tieu_de": "Bốn việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Công thức",
+    "Làm sạch",
+    "Tóm tắt"
+   ]
+  },
+  {
+   "loi": "Báo cáo tuần thì cho AI đọc bảng, so với tuần trước, viết ba dòng nhận xét.",
+   "giong": "nam",
+   "loi_en": "Weekly reports: AI reads, compares to last week, writes three lines.",
+   "tieu_de": "So tuần trước",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có sợ AI sửa sai dữ liệu?",
+   "giong": "nu",
+   "loi_en": "AI corrupting data?",
+   "tieu_de": "Sửa sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cho AI quyền xem, viết kết quả ra trang mới. Bảng gốc giữ nguyên.",
+   "giong": "nam",
+   "loi_en": "View-only access; output to a new sheet. Originals untouched.",
+   "tieu_de": "Bảng gốc giữ nguyên",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tự động báo cáo từ Sheets, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need Sheets reports automated? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=QiRUQBwA4EA",
+   "luot_xem": 121110,
+   "tieu_de": "Work Smarter with Google Sheets AI (Spreadsheet Gemini AI Tutorial)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_aAqahAEOgk",
+   "luot_xem": 65003,
+   "tieu_de": "Connect Gemini to Google Sheets for Live AI Dashboards",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

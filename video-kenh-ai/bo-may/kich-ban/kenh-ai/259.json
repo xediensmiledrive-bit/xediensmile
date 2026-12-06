@@ -1,0 +1,114 @@
+{
+ "ten": "Dạy con dùng AI an toàn",
+ "so_de": 259,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Con em mới học cấp hai, có nên cho dùng AI không anh?",
+   "giong": "nu",
+   "loi_en": "My kid's in middle school. Use AI?",
+   "tieu_de": "Trẻ dùng AI",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · Bảo mật, chi phí và minh bạch"
+  },
+  {
+   "loi": "Tập Trường Teen tranh luận học sinh dưới mười lăm tuổi có nên dùng ChatGPT có hơn bốn trăm năm mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Trường Teen debate on under-15s using ChatGPT has 450K+ views.",
+   "tieu_de": "452k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "452k"
+  },
+  {
+   "loi": "Phụ huynh đang lo thật. Câu trả lời không phải cấm hẳn, mà dùng có cách.",
+   "giong": "nam",
+   "loi_en": "Parents worry. The answer isn't banning, it's guided use.",
+   "tieu_de": "Dùng có cách",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có cách là sao?",
+   "giong": "nu",
+   "loi_en": "Guided how?",
+   "tieu_de": "Cách dùng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Dùng AI để hỏi lại, giải thích bài, không dùng để chép đáp án.",
+   "giong": "nam",
+   "loi_en": "Use AI to explain, not to copy answers.",
+   "tieu_de": "Hỏi, không chép",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Xem điều kiện độ tuổi của từng ứng dụng, và dùng chung với con lúc đầu.",
+   "giong": "nam",
+   "loi_en": "Check age terms; use it together at first.",
+   "tieu_de": "Dùng chung",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Còn an toàn thông tin?",
+   "giong": "nu",
+   "loi_en": "Privacy?",
+   "tieu_de": "Thông tin",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Dặn con không đưa tên trường, địa chỉ, ảnh cá nhân cho AI.",
+   "giong": "nam",
+   "loi_en": "Teach kids not to share school, address, photos.",
+   "tieu_de": "Không đưa thông tin",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp cần đào tạo AI an toàn, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe-AI training? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Dạy con dùng",
+ "dong_duoi": "AI an toàn",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=NbvKJ0b7ppc",
+   "luot_xem": 451891,
+   "tieu_de": "TRƯỜNG TEEN 2025 Bán kết 1 (Tập 13): Học sinh dưới 15 tuổi không nên sử dụng ChatGPT?",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

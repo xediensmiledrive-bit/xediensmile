@@ -1,0 +1,124 @@
+{
+ "ten": "Gemini trong Google Docs, Gmail: dùng thật",
+ "so_de": 268,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Gemini trong Google Docs với Gmail dùng được việc gì anh?",
+   "giong": "nu",
+   "loi_en": "What can Gemini do in Docs and Gmail?",
+   "tieu_de": "Gemini Workspace",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video AI cho Google Docs, Slides và Gmail có gần một trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An AI for Docs, Slides and Gmail video has nearly 100K views.",
+   "tieu_de": "99k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "99k"
+  },
+  {
+   "loi": "Video hướng dẫn trọn bộ AI trong Google Workspace cũng gần một trăm nghìn.",
+   "giong": "nam",
+   "loi_en": "A full Workspace AI tutorial has nearly 100K too.",
+   "tieu_de": "98k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "98k"
+  },
+  {
+   "loi": "Việc nào tiện nhất?",
+   "giong": "nu",
+   "loi_en": "Most useful?",
+   "tieu_de": "Tiện nhất",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Tóm chuỗi email dài, soạn nháp trả lời, và viết lại văn bản cho gọn.",
+   "giong": "nam",
+   "loi_en": "Summarizing threads, drafting replies, tightening text.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tóm email",
+    "Soạn nháp",
+    "Viết gọn"
+   ]
+  },
+  {
+   "loi": "Lợi lớn là nó nằm sẵn trong chỗ bạn làm việc, không phải chép qua lại.",
+   "giong": "nam",
+   "loi_en": "The big win: it lives where you work. No copy-paste.",
+   "tieu_de": "Nằm sẵn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Văn bản hành chính có dùng được không?",
+   "giong": "nu",
+   "loi_en": "Formal documents?",
+   "tieu_de": "Văn bản",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Soạn nháp được, nhưng thể thức, số hiệu, chữ ký thì người kiểm.",
+   "giong": "nam",
+   "loi_en": "Drafts yes; format, numbering, signatures need a person.",
+   "tieu_de": "Người kiểm",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần đưa AI vào Google Workspace công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI in your Workspace? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=IPWFCJThYzs",
+   "luot_xem": 98636,
+   "tieu_de": "AI for Google Docs, Slides, & Gmail | Workspace | Google I/O 2023",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=igs5bw5P47s",
+   "luot_xem": 97726,
+   "tieu_de": "Ultimate Google Workspace AI Tutorial | Everything You Can Do with Gemini AI! (2026)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

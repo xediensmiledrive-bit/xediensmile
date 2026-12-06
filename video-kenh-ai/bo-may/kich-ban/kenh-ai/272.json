@@ -1,0 +1,118 @@
+{
+ "ten": "Bạn mới dùng 20% tính năng Gemini",
+ "so_de": 272,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Em dùng Gemini hằng ngày, còn tính năng gì em bỏ sót không anh?",
+   "giong": "nu",
+   "loi_en": "I use Gemini daily. What am I missing?",
+   "tieu_de": "20% tính năng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "20%",
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video bạn chỉ mới dùng hai mươi phần trăm tính năng Gemini có hơn một trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A you-only-use-20%-of-Gemini video has 100K+ views.",
+   "tieu_de": "102k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "102k"
+  },
+  {
+   "loi": "Phần nhiều người bỏ sót: đọc file dài, nghiên cứu sâu, và nối với Google Drive.",
+   "giong": "nam",
+   "loi_en": "Commonly missed: long files, deep research, Drive integration.",
+   "tieu_de": "Ba phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "File dài",
+    "Nghiên cứu",
+    "Drive"
+   ]
+  },
+  {
+   "loi": "Nghiên cứu sâu là gì?",
+   "giong": "nu",
+   "loi_en": "Deep research?",
+   "tieu_de": "Nghiên cứu sâu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nó tự tìm nhiều nguồn và viết báo cáo có link. Bạn vẫn phải bấm kiểm vài link.",
+   "giong": "nam",
+   "loi_en": "It searches many sources and writes a linked report. Still check links.",
+   "tieu_de": "Có link",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Muốn dùng mô hình Gemini cho lập trình thì đi qua Antigravity CLI hoặc API, vì Gemini CLI đã bị cắt gói cá nhân.",
+   "giong": "nam",
+   "loi_en": "For Gemini coding, use Antigravity CLI or the API; Gemini CLI lost personal plans.",
+   "tieu_de": "Antigravity",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vậy chọn Gemini khi nào?",
+   "giong": "nu",
+   "loi_en": "When to choose Gemini?",
+   "tieu_de": "Khi nào",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Khi tài liệu nằm trong Google, và cần tóm nhanh.",
+   "giong": "nam",
+   "loi_en": "When documents live in Google and need quick summaries.",
+   "tieu_de": "Tài liệu Google",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Cần tận dụng hết AI trong công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want full use of AI at work? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=9mDGgOLs6_k",
+   "luot_xem": 102471,
+   "tieu_de": "Bạn Chỉ Mới Dùng 20% Tính Năng Của Gemini 3.0. Đây Là 80% Còn Lại! | Học Nhanh Cùng Trí EP 24",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

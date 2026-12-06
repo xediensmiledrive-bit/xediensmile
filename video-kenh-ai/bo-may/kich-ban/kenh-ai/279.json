@@ -1,0 +1,126 @@
+{
+ "ten": "AI điều khiển máy tính ở nhà từ điện thoại",
+ "so_de": 279,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ngồi quán cà phê mà ra lệnh máy ở nhà làm việc được không anh?",
+   "giong": "nu",
+   "loi_en": "Command your home PC from a café?",
+   "tieu_de": "Từ xa",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · AI nối công cụ Việt"
+  },
+  {
+   "loi": "Video dựng nhân viên AI chạy suốt, tự nhắn tin qua Telegram, có hơn bốn mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 24/7 AI employee on Telegram video has 40K+ views.",
+   "tieu_de": "40k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "40k"
+  },
+  {
+   "loi": "Video trợ lý AI trên Telegram bằng n8n cũng hơn năm mươi hai nghìn.",
+   "giong": "nam",
+   "loi_en": "A Telegram n8n assistant video has 52K+ too.",
+   "tieu_de": "53k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "53k"
+  },
+  {
+   "loi": "Anh làm thật chưa?",
+   "giong": "nu",
+   "loi_en": "Do you actually do it?",
+   "tieu_de": "Làm thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Hằng ngày. Kênh này dựng bằng phiên điều khiển từ xa chạy trên máy nhà.",
+   "giong": "nam",
+   "loi_en": "Daily. This channel is built via a remote session on the home PC.",
+   "tieu_de": "Hằng ngày",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Mình ra lệnh, máy nhà đọc giọng, xuất clip, đẩy kết quả lên git.",
+   "giong": "nam",
+   "loi_en": "I command; the PC voices, exports, pushes to git.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đọc giọng",
+    "Xuất clip",
+    "Đẩy git"
+   ]
+  },
+  {
+   "loi": "Có rủi ro gì?",
+   "giong": "nu",
+   "loi_en": "Risks?",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Máy nhà phải bật. Và mỗi lần mở quyền vào thư mục đều cần người đồng ý.",
+   "giong": "nam",
+   "loi_en": "The PC must stay on, and folder access needs consent each time.",
+   "tieu_de": "Người đồng ý",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống làm việc từ xa bằng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need remote AI work setups? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "AI điều khiển máy tính",
+ "dong_duoi": "ở nhà từ điện thoại",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=O8_HOpikO6M",
+   "luot_xem": 40213,
+   "tieu_de": "Hermes Agent: dựng nhân viên AI chạy 24/7, tự nhắn tin cho bạn qua Telegram (từ A đến Z)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_GRPKRF5OP8",
+   "luot_xem": 52534,
+   "tieu_de": "Tạo trợ lý AI trên TELEGRAM với n8n & AI agent: sai AI làm tất cả mọi việc thay bạn (cho non-tech)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
