@@ -104,22 +104,16 @@
  "dong_duoi": "số liệu bằng AI",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=tQ_H_Noyyng",
-   "nen_tang": "YouTube",
-   "luot_xem": 1261399,
-   "tieu_de": "Thiết kế mọi thứ với Canva - Hướng dẫn cho người mới bắt đầu"
+   "link": "https://www.youtube.com/watch?v=j7ZrXo_bwBA",
+   "luot_xem": 85358,
+   "tieu_de": "Làm Video Minh Hoạ Mọi Thứ Với Claude (Motion Graphics)",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=TzhDr1SQBr4",
-   "nen_tang": "YouTube",
-   "luot_xem": 1055595,
-   "tieu_de": "Cách mình TỰ HỌC VẼ từ A đến Z"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=4loBbeUOSzk",
-   "nen_tang": "YouTube",
-   "luot_xem": 768941,
-   "tieu_de": "GIẢI BÀI TẬP MỸ THUẬT 9 SIÊU KHÓ, LÀM GIÁ ĐỠ ĐIỆN THOẠI, TRANH NGỌC TRAI...?? | Beisme"
+   "link": "https://www.youtube.com/watch?v=AtTLckneAQU",
+   "luot_xem": 222558,
+   "tieu_de": "Gemini Now Creates PDFs, Docs, Sheets, Word, Excel, PPTs, Google Slides, Markdown… (Game Changing)",
+   "nen_tang": "YouTube"
   }
  ]
 }

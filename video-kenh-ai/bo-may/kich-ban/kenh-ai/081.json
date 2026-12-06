@@ -108,21 +108,21 @@
  "can_cu": [
   {
    "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
-   "nen_tang": "YouTube",
    "luot_xem": 2116469,
-   "tieu_de": "Claude Code - Full Tutorial for Beginners"
+   "tieu_de": "Claude Code - Full Tutorial for Beginners",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
-   "nen_tang": "YouTube",
-   "luot_xem": 1418873,
-   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned"
+   "link": "https://www.youtube.com/watch?v=09OGSRptb0M",
+   "luot_xem": 162163,
+   "tieu_de": "Hướng dẫn sử dụng Claude Code từ A đến Z dành cho người mới",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
-   "nen_tang": "YouTube",
-   "luot_xem": 720192,
-   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+   "nen_tang": "YouTube"
   }
  ]
 }

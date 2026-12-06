@@ -107,22 +107,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
-   "nen_tang": "YouTube",
-   "luot_xem": 720215,
-   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
-   "nen_tang": "YouTube",
-   "luot_xem": 575409,
-   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
-   "nen_tang": "YouTube",
-   "luot_xem": 466028,
-   "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút"
+   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+   "luot_xem": 247709,
+   "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+   "nen_tang": "YouTube"
   }
  ]
 }

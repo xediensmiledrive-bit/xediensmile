@@ -107,22 +107,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
-   "nen_tang": "YouTube",
-   "luot_xem": 283225,
-   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
-   "nen_tang": "YouTube",
-   "luot_xem": 207881,
-   "tieu_de": "Here's how I use AI for research: my experience with NotebookLM"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=RLhXTIS9vH8",
-   "nen_tang": "YouTube",
-   "luot_xem": 131077,
-   "tieu_de": "Claude Cowork Tutorial (Skills, Projects): Boost Work Productivity 10x"
+   "link": "https://www.youtube.com/watch?v=hPglmtJqv7k",
+   "luot_xem": 121416,
+   "tieu_de": "How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial",
+   "nen_tang": "YouTube"
   }
  ]
 }

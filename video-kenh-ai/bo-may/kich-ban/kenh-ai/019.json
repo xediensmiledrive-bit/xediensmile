@@ -1,5 +1,5 @@
 {
- "ten": "Dựng video podcast từ file ghi âm",
+ "ten": "Thuyết minh phim tự động bằng AI: làm được tới đâu",
  "so_de": 19,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,83 +8,88 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Chỉ có file ghi âm, làm video được không?",
+   "loi": "Video review phần mềm thuyết minh phim tự động có hơn năm triệu lượt xem!",
    "giong": "nu",
-   "loi_en": "Only audio? Can that be a video?",
-   "tieu_de": "Từ ghi âm",
+   "loi_en": "A review of auto film narration software has 5M+ views!",
+   "tieu_de": "5 triệu view",
    "hinh": [
-    "nha"
+    "bieu-do"
    ],
+   "so": "5,1 triệu",
    "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
-   "loi": "Được. Đầu tiên bóc lời thành chữ.",
+   "loi": "Vì ai cũng muốn xem phim nước ngoài bằng tiếng Việt.",
    "giong": "nam",
-   "loi_en": "Yes. First transcribe it.",
-   "tieu_de": "Bóc lời",
-   "hinh": [
-    "chip-ai"
-   ]
-  },
-  {
-   "loi": "Rồi chọn đoạn hay nhất, dài chừng ba mươi giây.",
-   "giong": "nam",
-   "loi_en": "Then pick the best thirty seconds.",
-   "tieu_de": "Đoạn hay",
-   "hinh": [
-    "muc-tieu"
-   ],
-   "so": "30 giây"
-  },
-  {
-   "loi": "Hình thì sao, không có mặt người?",
-   "giong": "nu",
-   "loi_en": "Visuals, with no face on camera?",
-   "tieu_de": "Không mặt",
+   "loi_en": "Everyone wants foreign films in Vietnamese.",
+   "tieu_de": "Nhu cầu thật",
    "hinh": [
     "nguoi"
    ]
   },
   {
-   "loi": "Dùng sóng âm, phụ đề lớn và vài hình minh họa.",
+   "loi": "Quy trình gồm ba bước: bóc lời, dịch, đọc lại bằng giọng AI.",
    "giong": "nam",
-   "loi_en": "Waveform, big captions, a few illustrations.",
-   "tieu_de": "Sóng âm",
+   "loi_en": "Three steps: transcribe, translate, re-voice.",
+   "tieu_de": "Ba bước",
    "hinh": [
-    "bieu-do"
+    "cau-thang"
+   ],
+   "nhan": [
+    "Bóc lời",
+    "Dịch",
+    "Đọc"
    ]
   },
   {
-   "loi": "Phụ đề tiếng Việt kèm tiếng Anh để mở rộng người xem.",
-   "giong": "nam",
-   "loi_en": "Vietnamese plus English captions widen the audience.",
-   "tieu_de": "Hai thứ tiếng",
-   "hinh": [
-    "dia-cau"
-   ]
-  },
-  {
-   "loi": "Âm thanh ồn thì sao?",
+   "loi": "Chất lượng tới đâu?",
    "giong": "nu",
-   "loi_en": "Noisy audio?",
-   "tieu_de": "Ồn",
+   "loi_en": "How good is it?",
+   "tieu_de": "Tới đâu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đủ hiểu nội dung, nhưng cảm xúc diễn viên thì mất nhiều.",
+   "giong": "nam",
+   "loi_en": "Enough to follow, but actors' emotion is lost.",
+   "tieu_de": "Mất cảm xúc",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Lọc ồn rồi chuẩn âm lượng trước khi dựng.",
+   "loi": "Tên riêng và câu đùa là chỗ hay dịch sai nhất.",
    "giong": "nam",
-   "loi_en": "Denoise and normalize before editing.",
-   "tieu_de": "Lọc ồn",
+   "loi_en": "Names and jokes get mistranslated most.",
+   "tieu_de": "Hay sai",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Biến buổi nói chuyện thành clip, nhắn CoreSol.",
+   "loi": "Đăng phim thuyết minh lên kênh có sao không?",
    "giong": "nu",
-   "loi_en": "Turn talks into clips? Message CoreSol.",
+   "loi_en": "Can you post narrated films?",
+   "tieu_de": "Bản quyền?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Phim của người khác thì vi phạm bản quyền. Chỉ dùng cho nội dung mình có quyền.",
+   "giong": "nam",
+   "loi_en": "Others' films infringe copyright. Only use content you own.",
+   "tieu_de": "Phải có quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần thuyết minh video đào tạo cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need training videos narrated? Message CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
@@ -101,26 +106,14 @@
    ]
   }
  ],
- "dong_tren": "Dựng video podcast từ",
- "dong_duoi": "file ghi âm",
+ "dong_tren": "Thuyết minh phim tự động bằng AI",
+ "dong_duoi": "làm được tới đâu",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
-   "nen_tang": "YouTube",
-   "luot_xem": 350289,
-   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=zhRh-9GDn2o",
-   "nen_tang": "YouTube",
-   "luot_xem": 333085,
-   "tieu_de": "POV: Tôi Khổ D*m Ngồi 13 Tiếng Dạy Bạn Edit Video Bằng CapCut (Miễn Phí)"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=UDE5eIT2CQk",
-   "nen_tang": "YouTube",
-   "luot_xem": 290583,
-   "tieu_de": "Cách dùng Claude để tạo video minh họa, AI giờ xịn ghê"
+   "link": "https://www.youtube.com/watch?v=iOP9RGth1hE",
+   "luot_xem": 5161530,
+   "tieu_de": "REVIEW PHẦN MỀM THUYẾT MINH PHIM TỰ ĐỘNG",
+   "nen_tang": "YouTube"
   }
  ]
 }

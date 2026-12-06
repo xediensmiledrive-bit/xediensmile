@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587928,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+   "luot_xem": 69771,
+   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
-   "nen_tang": "YouTube",
-   "luot_xem": 575409,
-   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
-   "nen_tang": "YouTube",
-   "luot_xem": 551607,
-   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
+   "link": "https://www.youtube.com/watch?v=yLXLHnD4fco",
+   "luot_xem": 392733,
+   "tieu_de": "Claude Code: Build Your Full AI Marketing Team (Agents + Claude Skills)",
+   "nen_tang": "YouTube"
   }
  ]
 }

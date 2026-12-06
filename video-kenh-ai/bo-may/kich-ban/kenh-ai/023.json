@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
-   "nen_tang": "YouTube",
-   "luot_xem": 923478,
-   "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)"
-  },
-  {
    "link": "https://www.youtube.com/watch?v=BomoSEdtWBA",
-   "nen_tang": "YouTube",
    "luot_xem": 350289,
-   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút"
+   "tieu_de": "AI Voice Clone – Tạo Giọng Nói Y Hệt Chính Mình Trong 5 Phút",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=HD_kjaLO7_4",
-   "nen_tang": "YouTube",
-   "luot_xem": 188847,
-   "tieu_de": "Free AI Voice Cloning: How to Create a Consistent Voice for AI KOLs - Minimax Audio"
+   "link": "https://www.youtube.com/watch?v=y1g1UeN8C0s",
+   "luot_xem": 118721,
+   "tieu_de": "Minimax - Công cụ tạo giọng AI, Clone giọng nói \"NGON BỔ RẺ\"",
+   "nen_tang": "YouTube"
   }
  ]
 }

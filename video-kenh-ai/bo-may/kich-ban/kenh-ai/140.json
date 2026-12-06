@@ -106,5 +106,18 @@
    ]
   }
  ],
- "can_cu": []
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=5VLIhTDQxfY",
+   "luot_xem": 34841,
+   "tieu_de": "Cách Mình Giao Toàn Bộ Sản Xuất Content Cho Claude AI Agent - Bạn No Code Cũng Làm Được",
+   "nen_tang": "YouTube"
+  }
+ ]
 }

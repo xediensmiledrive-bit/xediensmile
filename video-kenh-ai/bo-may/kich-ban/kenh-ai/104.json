@@ -104,22 +104,16 @@
  "dong_duoi": "cáo doanh thu mỗi sáng",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=kOHee1ukhNA",
-   "nen_tang": "YouTube",
-   "luot_xem": 599172,
-   "tieu_de": "Tự động cập nhật (Update) dữ liệu từ sheet này sang sheet khác"
+   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+   "luot_xem": 247709,
+   "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
-   "nen_tang": "YouTube",
-   "luot_xem": 575409,
-   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
-   "nen_tang": "YouTube",
-   "luot_xem": 551607,
-   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
+   "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
+   "luot_xem": 224234,
+   "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu",
+   "nen_tang": "YouTube"
   }
  ]
 }

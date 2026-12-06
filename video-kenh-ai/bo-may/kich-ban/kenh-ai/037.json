@@ -1,5 +1,5 @@
 {
- "ten": "Tạo hiệu ứng âm thanh bằng AI",
+ "ten": "Làm video câu chuyện hoạt hình bằng AI",
  "so_de": 37,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,83 +8,83 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Tiếng bấm, tiếng vút trong clip lấy ở đâu?",
+   "loi": "Video dạy làm truyện hoạt hình bằng AI hơn hai trăm sáu mươi nghìn lượt xem.",
    "giong": "nu",
-   "loi_en": "Where do clicks and whooshes come from?",
-   "tieu_de": "Hiệu ứng",
+   "loi_en": "A tutorial on AI animated stories has 260K+ views.",
+   "tieu_de": "Hoạt hình AI",
    "hinh": [
-    "sao"
+    "nguoi-non"
    ],
+   "so": "264k",
    "chuong": "Khám Phá AI · Giọng đọc AI"
   },
   {
-   "loi": "Có thể tạo bằng AI chỉ từ một câu mô tả.",
+   "loi": "Vì truyện hoạt hình giữ người xem lâu, nhất là trẻ em.",
    "giong": "nam",
-   "loi_en": "AI can generate them from a description.",
-   "tieu_de": "Từ mô tả",
+   "loi_en": "Animated stories hold attention, especially kids.",
+   "tieu_de": "Giữ người xem",
    "hinh": [
-    "chip-ai"
+    "tim"
    ]
   },
   {
-   "loi": "Ví dụ: tiếng xe điện chạy qua, tiếng cửa cuốn kéo lên.",
+   "loi": "Khó nhất là giữ nhân vật giống nhau qua từng cảnh.",
    "giong": "nam",
-   "loi_en": "E.g., an e-bike passing, a shutter rolling up.",
-   "tieu_de": "Ví dụ",
-   "hinh": [
-    "xe-dien",
-    "cua"
-   ]
-  },
-  {
-   "loi": "Dùng nhiều có hay không?",
-   "giong": "nu",
-   "loi_en": "Is more better?",
-   "tieu_de": "Dùng nhiều?",
-   "hinh": [
-    "bieu-do"
-   ]
-  },
-  {
-   "loi": "Không. Một hai tiếng đúng chỗ là đủ.",
-   "giong": "nam",
-   "loi_en": "No. One or two well-placed is enough.",
-   "tieu_de": "Đúng chỗ",
+   "loi_en": "Hardest part: keeping characters consistent.",
+   "tieu_de": "Đồng nhất",
    "hinh": [
     "muc-tieu"
    ]
   },
   {
-   "loi": "Quá nhiều hiệu ứng làm người xem mệt.",
+   "loi": "Anh giải quyết thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you handle it?",
+   "tieu_de": "Cách làm",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nhân vật vẽ bằng code, nên cảnh nào cũng giống hệt.",
    "giong": "nam",
-   "loi_en": "Too many tire viewers out.",
-   "tieu_de": "Quá nhiều",
+   "loi_en": "Characters are code-drawn, identical in every scene.",
+   "tieu_de": "Vẽ bằng code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "AI lo kịch bản và giọng kể, code lo hình.",
+   "giong": "nam",
+   "loi_en": "AI handles script and voice; code handles visuals.",
+   "tieu_de": "Chia việc",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Có rủi ro gì với kênh trẻ em?",
+   "giong": "nu",
+   "loi_en": "Risks for kids' channels?",
+   "tieu_de": "Rủi ro",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Âm lượng hiệu ứng thì sao?",
-   "giong": "nu",
-   "loi_en": "Effect volume?",
-   "tieu_de": "Âm lượng",
-   "hinh": [
-    "bieu-do"
-   ]
-  },
-  {
-   "loi": "Nhỏ hơn giọng, để lời vẫn rõ nhất.",
+   "loi": "Luật nền tảng chặt hơn, nội dung phải an toàn và ghi rõ AI.",
    "giong": "nam",
-   "loi_en": "Below the voice, keep speech clearest.",
-   "tieu_de": "Dưới giọng",
+   "loi_en": "Stricter rules; content must be safe and labeled AI.",
+   "tieu_de": "Ghi rõ AI",
    "hinh": [
-    "nguoi"
+    "khien"
    ]
   },
   {
-   "loi": "Cần dựng clip chuyên nghiệp cho công ty, tìm CoreSol.",
+   "loi": "Muốn nhân vật hoạt hình cho thương hiệu, nhắn CoreSol.",
    "giong": "nu",
-   "loi_en": "Need pro clips? Find CoreSol.",
+   "loi_en": "Want a brand cartoon? Message CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
@@ -103,22 +103,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=lmnIVkrkEd4",
-   "nen_tang": "YouTube Shorts",
-   "luot_xem": 721787,
-   "tieu_de": "Tiếng vỗ tay / hiệu ứng âm thanh / nhạc âm thanh được tuyển chọn nhiều nhất để làm video"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=My_Dxz5YGwk",
-   "nen_tang": "YouTube",
-   "luot_xem": 627665,
-   "tieu_de": "Tạo nhân vật hoạt hình nói chuyện bằng AI (miễn phí) | Biến ảnh tĩnh thành video sinh động cực dễ"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=ScKAkRMypuQ",
-   "nen_tang": "YouTube",
-   "luot_xem": 425324,
-   "tieu_de": "Tải Nhạc và Hiệu Ứng Âm Thanh Không Bản Quyền"
+   "link": "https://www.youtube.com/watch?v=zbt7v-SKgMo",
+   "luot_xem": 264887,
+   "tieu_de": "Cách Làm Video CÂU CHUYỆN HOẠT HÌNH bằng AI Miễn Phí (có sẵn prompt)",
+   "nen_tang": "YouTube"
   }
  ]
 }

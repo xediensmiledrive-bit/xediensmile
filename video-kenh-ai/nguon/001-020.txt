@@ -63,16 +63,16 @@ A: Với giọng AI, mình cắt đầu cuối mỗi câu, giữ năm phần tr�
 B: Có cần nghe lại không? | Should I still listen back? | Nghe lại | nguoi
 A: Luôn nghe lại vài câu. Máy chỉ đo, chưa biết nghe. | Always. Machines measure, they don't listen. | Nghe lại | tay
 B: Cần quy trình dựng nhanh cho đội, tìm CoreSol. | Need a faster editing workflow? Find CoreSol. | CoreSol | toa-nha
-## 007 | Chuẩn âm lượng -14 LUFS là gì, vì sao clip bạn bị nhỏ
-B: Sao clip mình nghe nhỏ hơn người ta? | Why is my clip quieter than others? | Clip nhỏ | dien-thoai
-A: Vì chưa chuẩn âm lượng. Mức hay dùng là trừ mười bốn LUFS. | It isn't normalized. Common target: minus 14 LUFS. | -14 LUFS | bieu-do | | -14 LUFS
-B: LUFS là gì? | What's LUFS? | LUFS | bong-den
-A: Là độ to mà tai người cảm nhận, không chỉ là đỉnh sóng. | Loudness as ears hear it, not just peaks. | Tai nghe | nguoi
-A: Nền tảng tự giảm clip quá to, nhưng clip nhỏ thì để nguyên. | Platforms turn loud clips down, but leave quiet ones. | Nhỏ thì thiệt | khien
-A: Mình cho máy chuẩn hóa mọi clip trước khi xuất. | I normalize every clip before export. | Tự chuẩn | chip-ai
-B: Có cần kiểm lại không? | Still need to check? | Kiểm lại | khien
-A: Cổng kiểm đo lại sau khi xuất, lệch là báo. | The gate re-measures after export and flags drift. | Cổng kiểm | khien,muc-tieu
-B: Muốn cổng kiểm cho nội dung công ty, nhắn CoreSol. | Want quality gates for your content? Message CoreSol. | CoreSol | toa-nha
+## 007 | Seedance miễn phí: làm video AI kiểu mới có đáng thử
+B: Clip Seedance miễn phí được hơn bốn trăm nghìn lượt xem, anh thử chưa? | A free Seedance video got 400K+ views. Tried it? | Seedance | ten-lua | | 417k view
+A: Đó là mô hình tạo video của ByteDance, đang được nhắc nhiều. | It's ByteDance's video model, widely discussed. | Mô hình mới | chip-ai
+A: Nhưng dây chuyền của mình chưa dùng, mình nói thật trước. | But my pipeline doesn't use it yet, to be upfront. | Chưa dùng | khien
+B: Vậy khi nào nên thử một công cụ video mới? | So when should you try a new video tool? | Khi nào thử | bong-den
+A: Khi nó giải được việc mình đang kẹt, ví dụ cảnh khó quay. | When it fixes a real bottleneck, like hard shots. | Việc đang kẹt | muc-tieu
+A: Thử bằng đúng một kịch bản cũ, so với cách đang làm. | Test with one old script, compare with your current way. | So cách cũ | bieu-do
+B: Miễn phí thì có điểm trừ gì? | Any catch with free? | Điểm trừ | tien
+A: Hạn mức thấp và điều khoản dùng thương mại phải đọc kỹ. | Low limits, and read commercial-use terms. | Đọc điều khoản | khien
+B: Muốn chọn công cụ video cho doanh nghiệp, hỏi CoreSol. | Picking video tools for business? Ask CoreSol. | CoreSol | toa-nha
 ## 008 | Làm thumbnail hàng loạt bằng AI
 B: Ba trăm clip thì làm thumbnail sao kịp? | Thumbnails for 300 clips? How? | 300 thumbnail | bieu-do
 A: Làm một khuôn, rồi để máy thay chữ và màu. | Build one template, let the machine swap text and color. | Một khuôn | muc-tieu
@@ -143,17 +143,16 @@ A: Biểu đồ đếm lên giúp người xem nhớ con số. | Counting-up cha
 B: Kênh này dùng bao nhiêu kiểu hình? | How many styles does this channel use? | Mấy khuôn | cau-thang
 A: Bốn khuôn xoay vòng, để không bị coi là lặp lại. | Four rotating templates, to avoid looking repetitive. | 4 khuôn | | | 4
 B: Muốn video giải thích cho sản phẩm, nhắn CoreSol. | Want an explainer for your product? Message CoreSol. | CoreSol | toa-nha
-## 015 | Kiểm tra clip tự động trước khi đăng: cổng kiểm
-B: Cổng kiểm là gì vậy? | What's a quality gate? | Cổng kiểm | khien
-A: Là bước máy tự soát, sai là không cho đi tiếp. | An auto-check step. Fail, and it stops. | Sai là dừng | khien,cua
-A: Kích thước có đúng không? Có tiếng không? Âm lượng có chuẩn không? | Right size? Has audio? Proper loudness? | Soát gì | | Kích thước;Âm thanh;Âm lượng
-A: Logo có đúng thương hiệu clip nói tới không? | Is the logo right for the clip's brand? | Đúng logo | muc-tieu
-B: Cổng kiểm từng chặn gì thật chưa? | Has it actually blocked anything? | Chặn thật | khien
-A: Rồi. Có lần clip gắn nhầm logo một thương hiệu khác. | Yes, once a clip had another brand's logo. | Nhầm logo | khien
-A: Từ đó, mỗi lần sửa là thêm một bước kiểm. | Since then, every fix adds a check. | Thêm bước kiểm | cau-thang
-B: Người vẫn duyệt chứ? | Do people still review? | Người duyệt | nguoi
-A: Vẫn duyệt. Cổng kiểm chỉ chặn lỗi lặp lại. | Yes. The gate only blocks repeat errors. | Vẫn duyệt | tay
-B: Muốn cổng kiểm cho quy trình công ty, tìm CoreSol. | Want gates in your workflow? Find CoreSol. | CoreSol | toa-nha
+## 015 | Claude Code tự edit video, không cần mở CapCut
+B: Có video dạy Claude Code tự edit video, không cần CapCut, thật không? | Claude Code editing video without CapCut? Real? | Không cần CapCut | chip-ai
+A: Thật. Kênh này cũng dựng theo kiểu đó: code cắt, ghép, chèn chữ. | Yes. This channel works that way: code cuts, joins, adds text. | Code dựng | may
+A: Claude viết lệnh ffmpeg và code vẽ hình, máy chạy theo. | Claude writes ffmpeg commands and drawing code. | ffmpeg | cau-thang
+B: Người không biết code có làm được không? | Can non-coders do it? | Không biết code? | nguoi
+A: Được nếu mô tả rõ: cắt đoạn nào, chữ gì, nhạc ra sao. | Yes, with clear instructions: which cut, what text, what music. | Mô tả rõ | bong-den
+A: Lần đầu mất công, các lần sau chỉ đổi kịch bản. | First time is work, then you just swap scripts. | Lần đầu mất công | dong-ho
+B: Khi nào vẫn nên dùng CapCut? | When is CapCut still better? | Khi nào CapCut | dien-thoai
+A: Clip cần cảm giác tay nghề, chỉnh từng khung theo mắt. | Clips needing a hand-tuned, frame-by-frame feel. | Chỉnh tay | tay
+B: Cần dây chuyền dựng video bằng code, nhắn CoreSol. | Want a code-based editing pipeline? Message CoreSol. | CoreSol | toa-nha
 ## 016 | Chèn logo, intro, outro tự động cho cả loạt
 B: Ba trăm clip chèn logo bằng tay chắc mệt lắm? | Adding logos to 300 clips by hand must hurt? | Chèn logo | tay
 A: Nên mình để máy chèn theo luật từng kênh. | So the machine does it by channel rules. | Theo luật kênh | khien
@@ -184,16 +183,16 @@ A: Giọng đọc và dựng chạy trên máy nhà vài phút là xong. | Voice
 B: Bài dài thì sao? | Long articles? | Bài dài | cau-thang
 A: Cắt thành loạt clip, mỗi clip một ý chính. | Split into a series, one key idea each. | Thành loạt | cau-thang
 B: Muốn biến kho bài viết thành video, nhắn CoreSol. | Turn your articles into videos? Message CoreSol. | CoreSol | toa-nha
-## 019 | Dựng video podcast từ file ghi âm
-B: Chỉ có file ghi âm, làm video được không? | Only audio? Can that be a video? | Từ ghi âm | nha
-A: Được. Đầu tiên bóc lời thành chữ. | Yes. First transcribe it. | Bóc lời | chip-ai
-A: Rồi chọn đoạn hay nhất, dài chừng ba mươi giây. | Then pick the best thirty seconds. | Đoạn hay | muc-tieu | | 30 giây
-B: Hình thì sao, không có mặt người? | Visuals, with no face on camera? | Không mặt | nguoi
-A: Dùng sóng âm, phụ đề lớn và vài hình minh họa. | Waveform, big captions, a few illustrations. | Sóng âm | bieu-do
-A: Phụ đề tiếng Việt kèm tiếng Anh để mở rộng người xem. | Vietnamese plus English captions widen the audience. | Hai thứ tiếng | dia-cau
-B: Âm thanh ồn thì sao? | Noisy audio? | Ồn | khien
-A: Lọc ồn rồi chuẩn âm lượng trước khi dựng. | Denoise and normalize before editing. | Lọc ồn | khien
-B: Biến buổi nói chuyện thành clip, nhắn CoreSol. | Turn talks into clips? Message CoreSol. | CoreSol | toa-nha
+## 019 | Thuyết minh phim tự động bằng AI: làm được tới đâu
+B: Video review phần mềm thuyết minh phim tự động có hơn năm triệu lượt xem! | A review of auto film narration software has 5M+ views! | 5 triệu view | bieu-do | | 5,1 triệu
+A: Vì ai cũng muốn xem phim nước ngoài bằng tiếng Việt. | Everyone wants foreign films in Vietnamese. | Nhu cầu thật | nguoi
+A: Quy trình gồm ba bước: bóc lời, dịch, đọc lại bằng giọng AI. | Three steps: transcribe, translate, re-voice. | Ba bước | cau-thang | Bóc lời;Dịch;Đọc
+B: Chất lượng tới đâu? | How good is it? | Tới đâu | muc-tieu
+A: Đủ hiểu nội dung, nhưng cảm xúc diễn viên thì mất nhiều. | Enough to follow, but actors' emotion is lost. | Mất cảm xúc | khien
+A: Tên riêng và câu đùa là chỗ hay dịch sai nhất. | Names and jokes get mistranslated most. | Hay sai | khien
+B: Đăng phim thuyết minh lên kênh có sao không? | Can you post narrated films? | Bản quyền? | khien
+A: Phim của người khác thì vi phạm bản quyền. Chỉ dùng cho nội dung mình có quyền. | Others' films infringe copyright. Only use content you own. | Phải có quyền | khien
+B: Cần thuyết minh video đào tạo cho công ty, nhắn CoreSol. | Need training videos narrated? Message CoreSol. | CoreSol | toa-nha
 ## 020 | Mình làm 300 clip một chủ đề như thế nào
 B: Ba trăm clip một chủ đề, bắt đầu từ đâu? | 300 clips on one topic. Where to start? | 300 clip | bieu-do | | 300
 A: Từ danh sách đề: mười lăm nhóm, mỗi nhóm hai mươi đề. | A topic list: fifteen groups of twenty. | 15 x 20 | cau-thang | | 15x20

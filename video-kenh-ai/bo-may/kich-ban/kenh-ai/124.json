@@ -109,22 +109,16 @@
  "dong_duoi": "bước nhỏ cho AI",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=kjNyRO1XBUU",
-   "nen_tang": "YouTube",
-   "luot_xem": 7103149,
-   "tieu_de": "NGUYENN | ĐI QUA CƠN GIÔNG CỦA CHÍNH MÌNH | OFFICIAL MV"
+   "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+   "luot_xem": 65323,
+   "tieu_de": "Anthropic’s Guide to AI Prompt Engineering: 6 Steps Anyone Can Master",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=CtJGLqzviq8",
-   "nen_tang": "YouTube",
-   "luot_xem": 4388543,
-   "tieu_de": "AN VŨ | (Full) Khi Ta Lớn | Đặt bàn tay lên trán nghĩ bao điều..."
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=SL3t_Fxerds",
-   "nen_tang": "YouTube",
-   "luot_xem": 4126357,
-   "tieu_de": "TẤT TẦN TẬT về ĐẦU TƯ CƠ BẢN trong hơn 200 phút | Gerard Do | Tiền tài"
+   "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+   "luot_xem": 630148,
+   "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc",
+   "nen_tang": "YouTube"
   }
  ]
 }

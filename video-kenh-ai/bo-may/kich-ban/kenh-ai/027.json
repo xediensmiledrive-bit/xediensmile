@@ -1,5 +1,5 @@
 {
- "ten": "Nhạc nền AI không dính bản quyền",
+ "ten": "Lồng tiếng video trên điện thoại bằng CapCut và giọng AI",
  "so_de": 27,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,82 +8,83 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Nhạc nền lấy ở đâu cho khỏi dính bản quyền?",
+   "loi": "Lồng tiếng ngay trên điện thoại có được không anh?",
    "giong": "nu",
-   "loi_en": "Where to get copyright-safe music?",
-   "tieu_de": "Nhạc nền",
+   "loi_en": "Can you dub right on a phone?",
+   "tieu_de": "Trên điện thoại",
    "hinh": [
-    "tim"
+    "dien-thoai"
    ],
    "chuong": "Khám Phá AI · Giọng đọc AI"
   },
   {
-   "loi": "Dùng kho nhạc miễn phí của chính nền tảng là an toàn nhất.",
+   "loi": "Được. CapCut có sẵn đọc chữ thành giọng và thu âm.",
    "giong": "nam",
-   "loi_en": "The platform's own free library is safest.",
-   "tieu_de": "Kho nền tảng",
+   "loi_en": "Yes. CapCut has text-to-speech and recording built in.",
+   "tieu_de": "CapCut",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Hướng dẫn kiểu này có video gần năm trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A tutorial on this has nearly 500K views.",
+   "tieu_de": "~500k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "499k"
+  },
+  {
+   "loi": "Giọng AI trong CapCut có hay không?",
+   "giong": "nu",
+   "loi_en": "Are CapCut's AI voices good?",
+   "tieu_de": "Hay không",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Đủ dùng cho clip ngắn, nhưng giọng hay bị lặp giữa nhiều kênh.",
+   "giong": "nam",
+   "loi_en": "Fine for shorts, but voices repeat across channels.",
+   "tieu_de": "Dễ trùng",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Nhạc AI tạo ra thì đọc kỹ điều khoản từng công cụ.",
+   "loi": "Muốn khác biệt thì dùng giọng nhân bản của chính mình.",
    "giong": "nam",
-   "loi_en": "With AI music, read each tool's terms.",
-   "tieu_de": "Đọc điều khoản",
+   "loi_en": "To stand out, use your own cloned voice.",
+   "tieu_de": "Giọng riêng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Mẹo cho tiếng rõ?",
+   "giong": "nu",
+   "loi_en": "Tips for clear audio?",
+   "tieu_de": "Mẹo",
    "hinh": [
     "bong-den"
    ]
   },
   {
-   "loi": "Có nên dùng nhạc đang thịnh hành?",
-   "giong": "nu",
-   "loi_en": "What about trending songs?",
-   "tieu_de": "Nhạc hot?",
-   "hinh": [
-    "ten-lua"
-   ]
-  },
-  {
-   "loi": "Clip doanh nghiệp thì tránh, dễ bị tắt tiếng hoặc gỡ.",
+   "loi": "Giảm nhạc nền khi có lời, và chia câu ngắn.",
    "giong": "nam",
-   "loi_en": "Avoid for business clips: muted or removed.",
-   "tieu_de": "Dễ bị gỡ",
-   "hinh": [
-    "khien"
-   ]
-  },
-  {
-   "loi": "Nhạc nhỏ dưới giọng, đừng để át lời.",
-   "giong": "nam",
-   "loi_en": "Keep music low under the voice.",
+   "loi_en": "Duck music under speech, keep lines short.",
    "tieu_de": "Nhạc nhỏ",
    "hinh": [
     "bieu-do"
    ]
   },
   {
-   "loi": "Anh có dùng nhạc trong clip này không?",
+   "loi": "Cần quy trình video nhanh cho shop, tìm CoreSol.",
    "giong": "nu",
-   "loi_en": "Any music in this clip?",
-   "tieu_de": "Clip này",
-   "hinh": [
-    "sao"
-   ]
-  },
-  {
-   "loi": "Không, chỉ giọng đọc, để lời nói rõ ràng.",
-   "giong": "nam",
-   "loi_en": "No, just voice, for clarity.",
-   "tieu_de": "Chỉ giọng",
-   "hinh": [
-    "nguoi"
-   ]
-  },
-  {
-   "loi": "Cần soát rủi ro bản quyền nội dung, hỏi CoreSol.",
-   "giong": "nu",
-   "loi_en": "Copyright risk review? Ask CoreSol.",
+   "loi_en": "Need a fast video workflow? Find CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
@@ -102,22 +103,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=AtqoIf0YgkQ",
-   "nen_tang": "YouTube",
-   "luot_xem": 4466388,
-   "tieu_de": "Xuân Đình Tuyết - 春庭雪 (DJ抖音版 2024) | Nhạc Nền Hot Tiktok Douyin Gây Nghiện Mới Nhất 2024"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=i9rBIgU0Lps",
-   "nen_tang": "YouTube",
-   "luot_xem": 2500986,
-   "tieu_de": "Nhạc Chill Không Lời - Những Bài Hát Tiktok Nghe Khi \"Overthinking\" - Nhạc Lofi Chill Nhẹ Nhàng 2025"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=lkgO5jfKrzI",
-   "nen_tang": "YouTube",
-   "luot_xem": 2416966,
-   "tieu_de": "Những Bản Nhạc Anime Hay Nhất Của Ghibli Studio | Best Anime Songs | Relaxing Soul"
+   "link": "https://www.youtube.com/watch?v=57Sai3h2uaw",
+   "luot_xem": 499330,
+   "tieu_de": "Cách lồng tiếng vào video trên điện thoại bằng phần mềm Capcut |Nguyễn Anh Tùng",
+   "nen_tang": "YouTube"
   }
  ]
 }

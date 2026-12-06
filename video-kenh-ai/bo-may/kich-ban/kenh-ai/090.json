@@ -107,22 +107,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=c6dnCnQYoLI",
-   "nen_tang": "YouTube",
-   "luot_xem": 73046,
-   "tieu_de": "Đồng bộ dữ liệu từ Google Sheet sang Excel"
+   "link": "https://www.youtube.com/watch?v=kOHee1ukhNA",
+   "luot_xem": 599172,
+   "tieu_de": "Tự động cập nhật (Update) dữ liệu từ sheet này sang sheet khác",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=lXo1hm_Uxk4",
-   "nen_tang": "YouTube",
-   "luot_xem": 45624,
-   "tieu_de": "Tự động hóa mọi công việc với Google Apps Script – Hướng dẫn chi tiết từ A–Z"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=aJcfVCLqcKQ",
-   "nen_tang": "YouTube",
-   "luot_xem": 42109,
-   "tieu_de": "Hướng Dẫn AppSheet Mới Nhất 2026 | Tạo App Bằng Google Sheet No-Code Từ A-Z"
+   "link": "https://www.youtube.com/watch?v=hPglmtJqv7k",
+   "luot_xem": 121416,
+   "tieu_de": "How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial",
+   "nen_tang": "YouTube"
   }
  ]
 }

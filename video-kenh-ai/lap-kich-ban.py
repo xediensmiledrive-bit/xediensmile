@@ -24,6 +24,8 @@ def tu_hinh(cau):
     return r or ["sao"]
 CT = os.path.join(GOC, "do-content", "content-thang.json")
 ct = json.load(open(CT, encoding="utf-8")) if os.path.exists(CT) else {}
+TAY = os.path.join(GOC, "do-content", "can-cu-tay.json")
+tay = json.load(open(TAY, encoding="utf-8")) if os.path.exists(TAY) else {}
 loi = []; ra = os.path.join(GOC, "bo-may", "kich-ban", "kenh-ai"); os.makedirs(ra, exist_ok=True); dem = 0
 for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
     clip = None
@@ -38,7 +40,8 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
             if not w: x = t.split(); h = (len(x) + 1) // 2; w = [" ".join(x[:h]), " ".join(x[h:])]
             c["dong_tren"], c["dong_duoi"] = w[0].strip(), w[1].strip(); c["ten_kenh"] = "Khám Phá AI"
         cc = ct.get(str(n))
-        if cc: c["can_cu"] = [{"link": x["link"], "nen_tang": "YouTube Shorts" if (x.get("giay") or 999) <= 180 else "YouTube", "luot_xem": x["view"], "tieu_de": x["tieu_de"]} for x in cc["top"][:3] if x.get("view")]
+        if str(n) in tay: c["can_cu"] = [dict(x, nen_tang="YouTube") for x in tay[str(n)]]
+        elif cc and False: c["can_cu"] = [{"link": x["link"], "nen_tang": "YouTube Shorts" if (x.get("giay") or 999) <= 180 else "YouTube", "luot_xem": x["view"], "tieu_de": x["tieu_de"]} for x in cc["top"][:3] if x.get("view")]
         else: loi.append(f"{n}: chưa có căn cứ content thắng")
         KET = [("Theo dõi Khám Phá AI để xem tiếp nhé.", "Follow Khám Phá AI for more."), ("Mình là Khám Phá AI, hẹn bạn clip sau.", "This is Khám Phá AI. See you next time."),
                ("Khám Phá AI, chuyện thật về AI mỗi ngày.", "Khám Phá AI: real AI stories, daily.")]

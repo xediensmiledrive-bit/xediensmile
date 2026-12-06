@@ -105,22 +105,16 @@
  "dong_duoi": "dạy một lần, dùng mãi",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
-   "nen_tang": "YouTube",
-   "luot_xem": 575409,
-   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
+   "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+   "luot_xem": 142341,
+   "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
-   "nen_tang": "YouTube",
-   "luot_xem": 466028,
-   "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
-   "nen_tang": "YouTube",
-   "luot_xem": 299095,
-   "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)"
+   "link": "https://www.youtube.com/watch?v=reUL6JUe3N4",
+   "luot_xem": 138525,
+   "tieu_de": "Explaining CLAUDE SKILLS - A Step-by-Step Guide for Beginners | Making Friends with AI EP 68",
+   "nen_tang": "YouTube"
   }
  ]
 }

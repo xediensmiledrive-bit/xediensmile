@@ -10,6 +10,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--tu", type=int, default=1); ap.add_argument("--den", type=int, default=300)
 ap.add_argument("--ra", default="Y:/CLAUDE/video-kenh-ai/ra")
 ap.add_argument("--giong-goc", default="Y:/CLAUDE/video-kenh-ai/giong")
+ap.add_argument("--chi-giong", action="store_true", help="chỉ đọc giọng, chưa dựng")
 ap.add_argument("--py-vieneu", default="Y:/CLAUDE/vieneu-nghe-thu/venv/Scripts/python.exe")
 A = ap.parse_args()
 BM = os.path.join(GOC, "bo-may"); os.makedirs(A.ra, exist_ok=True)
@@ -28,6 +29,7 @@ for kb in sorted(glob.glob(os.path.join(BM, "kich-ban", "kenh-ai", "*.json"))):
     try:
         if len(glob.glob(os.path.join(gd, "*.wav"))) != len(k["canh"]):
             subprocess.run([A.py_vieneu, os.path.join(GOC, "doc_giong_kb.py"), kb, gd], check=True)
+        if A.chi_giong: print(f"{n:03d}: đã có giọng"); continue
         subprocess.run(["node", "dung.mjs", kb, "--giong", gd, "--ra", ra], cwd=BM, check=True)
         if not os.path.exists(ra): raise RuntimeError("không thấy tệp ra (có thể bị đổi đuôi -chua-giong/-chua-can-cu)")
         td["xong"].append({"so": n, "giay": round(time.time() - bd), "luc": time.strftime("%H:%M")}); td["loi"].pop(str(n), None)

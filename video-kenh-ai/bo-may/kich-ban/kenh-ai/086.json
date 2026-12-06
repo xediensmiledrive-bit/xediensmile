@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
+   "link": "https://www.youtube.com/watch?v=DUCK708P1E0",
+   "luot_xem": 148155,
+   "tieu_de": "Dùng 1 con VPS nuôi AI Agent, VPN, n8n và vài chục app giá siêu rẻ",
+   "nen_tang": "YouTube"
+  },
+  {
    "link": "https://www.youtube.com/watch?v=V7-pjhT-IMY",
-   "nen_tang": "YouTube Shorts",
    "luot_xem": 530771,
-   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=R2zh6WoSPaU",
-   "nen_tang": "YouTube Shorts",
-   "luot_xem": 248541,
-   "tieu_de": "Guide to using Vibe Hosting service - Deploy your website in just 3 steps | Mat Bao"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=_FErnBwMpj8",
-   "nen_tang": "YouTube",
-   "luot_xem": 162931,
-   "tieu_de": "Cách Triển Khai Ứng Dụng Web Lên VPS – Hướng Dẫn Từng Bước Cho Người Mới Bắt Đầu"
+   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn",
+   "nen_tang": "YouTube"
   }
  ]
 }

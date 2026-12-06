@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=c_-b_isI4vg",
-   "nen_tang": "YouTube",
-   "luot_xem": 1000882,
-   "tieu_de": "Full Stack Airbnb Clone with Next.js 13 App Router: React, Tailwind, Prisma, MongoDB, NextAuth 2023"
+   "link": "https://www.youtube.com/watch?v=bl2m9eXfm_A",
+   "luot_xem": 720083,
+   "tieu_de": "Tự học Lập Trình Python trong 10 phút - Siêu Dễ Hiểu",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587889,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=6sfiAyKy8Jo",
-   "nen_tang": "YouTube",
-   "luot_xem": 501080,
-   "tieu_de": "Next.js Full-Stack School Management App Full Tutorial | Role Based School Dashboard Project"
+   "link": "https://www.youtube.com/watch?v=dfkkBaJnarY",
+   "luot_xem": 67313,
+   "tieu_de": "Cách Tạo & Thiết Kế Website TỰ ĐỘNG 100% bằng AI (Không cần code)",
+   "nen_tang": "YouTube"
   }
  ]
 }

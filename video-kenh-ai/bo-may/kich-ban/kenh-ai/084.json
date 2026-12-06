@@ -109,22 +109,16 @@
  "dong_duoi": "hiểu dự án",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587928,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=XSpYx8IEk6c",
-   "nen_tang": "YouTube",
-   "luot_xem": 466028,
-   "tieu_de": "Hướng dẫn xài Claude AI: từ Cơ Bản đến Nâng Cao trong 21 phút"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=8OYWaTK-wRU",
-   "nen_tang": "YouTube",
-   "luot_xem": 299062,
-   "tieu_de": "Tự Động Hoá Mọi Thứ Với Claude (Không Cần Biết Code)"
+   "link": "https://www.youtube.com/watch?v=3aKVArutiIU",
+   "luot_xem": 511556,
+   "tieu_de": "Learn 80% of Claude Code in 10 Minutes (2026 Tutorial)",
+   "nen_tang": "YouTube"
   }
  ]
 }

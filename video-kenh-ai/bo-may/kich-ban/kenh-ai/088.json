@@ -103,22 +103,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
-   "nen_tang": "YouTube",
-   "luot_xem": 720215,
-   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587928,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=sAIu0VXja7k",
-   "nen_tang": "YouTube",
-   "luot_xem": 551600,
-   "tieu_de": "99% of AI Users Don't Know These 5 Fundamentals"
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
   }
  ]
 }

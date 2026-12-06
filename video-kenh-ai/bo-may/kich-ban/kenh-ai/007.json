@@ -1,5 +1,5 @@
 {
- "ten": "Chuẩn âm lượng -14 LUFS là gì, vì sao clip bạn bị nhỏ",
+ "ten": "Seedance miễn phí: làm video AI kiểu mới có đáng thử",
  "so_de": 7,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,84 +8,83 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Sao clip mình nghe nhỏ hơn người ta?",
+   "loi": "Clip Seedance miễn phí được hơn bốn trăm nghìn lượt xem, anh thử chưa?",
    "giong": "nu",
-   "loi_en": "Why is my clip quieter than others?",
-   "tieu_de": "Clip nhỏ",
+   "loi_en": "A free Seedance video got 400K+ views. Tried it?",
+   "tieu_de": "Seedance",
    "hinh": [
-    "dien-thoai"
+    "ten-lua"
    ],
+   "so": "417k view",
    "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
-   "loi": "Vì chưa chuẩn âm lượng. Mức hay dùng là trừ mười bốn LUFS.",
+   "loi": "Đó là mô hình tạo video của ByteDance, đang được nhắc nhiều.",
    "giong": "nam",
-   "loi_en": "It isn't normalized. Common target: minus 14 LUFS.",
-   "tieu_de": "-14 LUFS",
-   "hinh": [
-    "bieu-do"
-   ],
-   "so": "-14 LUFS"
-  },
-  {
-   "loi": "LUFS là gì?",
-   "giong": "nu",
-   "loi_en": "What's LUFS?",
-   "tieu_de": "LUFS",
-   "hinh": [
-    "bong-den"
-   ]
-  },
-  {
-   "loi": "Là độ to mà tai người cảm nhận, không chỉ là đỉnh sóng.",
-   "giong": "nam",
-   "loi_en": "Loudness as ears hear it, not just peaks.",
-   "tieu_de": "Tai nghe",
-   "hinh": [
-    "nguoi"
-   ]
-  },
-  {
-   "loi": "Nền tảng tự giảm clip quá to, nhưng clip nhỏ thì để nguyên.",
-   "giong": "nam",
-   "loi_en": "Platforms turn loud clips down, but leave quiet ones.",
-   "tieu_de": "Nhỏ thì thiệt",
-   "hinh": [
-    "khien"
-   ]
-  },
-  {
-   "loi": "Mình cho máy chuẩn hóa mọi clip trước khi xuất.",
-   "giong": "nam",
-   "loi_en": "I normalize every clip before export.",
-   "tieu_de": "Tự chuẩn",
+   "loi_en": "It's ByteDance's video model, widely discussed.",
+   "tieu_de": "Mô hình mới",
    "hinh": [
     "chip-ai"
    ]
   },
   {
-   "loi": "Có cần kiểm lại không?",
-   "giong": "nu",
-   "loi_en": "Still need to check?",
-   "tieu_de": "Kiểm lại",
+   "loi": "Nhưng dây chuyền của mình chưa dùng, mình nói thật trước.",
+   "giong": "nam",
+   "loi_en": "But my pipeline doesn't use it yet, to be upfront.",
+   "tieu_de": "Chưa dùng",
    "hinh": [
     "khien"
    ]
   },
   {
-   "loi": "Cổng kiểm đo lại sau khi xuất, lệch là báo.",
-   "giong": "nam",
-   "loi_en": "The gate re-measures after export and flags drift.",
-   "tieu_de": "Cổng kiểm",
+   "loi": "Vậy khi nào nên thử một công cụ video mới?",
+   "giong": "nu",
+   "loi_en": "So when should you try a new video tool?",
+   "tieu_de": "Khi nào thử",
    "hinh": [
-    "khien",
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Khi nó giải được việc mình đang kẹt, ví dụ cảnh khó quay.",
+   "giong": "nam",
+   "loi_en": "When it fixes a real bottleneck, like hard shots.",
+   "tieu_de": "Việc đang kẹt",
+   "hinh": [
     "muc-tieu"
    ]
   },
   {
-   "loi": "Muốn cổng kiểm cho nội dung công ty, nhắn CoreSol.",
+   "loi": "Thử bằng đúng một kịch bản cũ, so với cách đang làm.",
+   "giong": "nam",
+   "loi_en": "Test with one old script, compare with your current way.",
+   "tieu_de": "So cách cũ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Miễn phí thì có điểm trừ gì?",
    "giong": "nu",
-   "loi_en": "Want quality gates for your content? Message CoreSol.",
+   "loi_en": "Any catch with free?",
+   "tieu_de": "Điểm trừ",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Hạn mức thấp và điều khoản dùng thương mại phải đọc kỹ.",
+   "giong": "nam",
+   "loi_en": "Low limits, and read commercial-use terms.",
+   "tieu_de": "Đọc điều khoản",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn chọn công cụ video cho doanh nghiệp, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Picking video tools for business? Ask CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
@@ -104,22 +103,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=5Me5t2wzkfA",
-   "nen_tang": "YouTube",
-   "luot_xem": 24745,
-   "tieu_de": "Waves WLM Loudness Meter plugin demonstration"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=uHTspIxJsPY",
-   "nen_tang": "YouTube",
-   "luot_xem": 15025,
-   "tieu_de": "MixChecker Pro - Double Check your Mix"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=oSLZrTIvgIU",
-   "nen_tang": "YouTube",
-   "luot_xem": 4314,
-   "tieu_de": "Compress It Like An Idiot - Mastering Masterminds"
+   "link": "https://www.youtube.com/watch?v=ZPEGZrLDXtI",
+   "luot_xem": 417079,
+   "tieu_de": "Seedance 2.5 Miễn Phí - Thay Đổi Mạnh Mẽ Cách Làm Video Bằng AI | Hướng Dẫn Cách Sử Dụng Dola AI",
+   "nen_tang": "YouTube"
   }
  ]
 }

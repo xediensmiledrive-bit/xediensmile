@@ -59,16 +59,16 @@ A: Câu hỏi và câu trả lời xen nhau cũng làm tự nhiên hơn. | Alter
 B: Như hai giọng trong clip này? | Like the two voices here? | Như clip này | tim
 A: Đúng vậy. | Exactly. | Đúng | muc-tieu
 B: Muốn nội dung giọng đọc tự nhiên cho công ty, tìm CoreSol. | Want natural voice content? Find CoreSol. | CoreSol | toa-nha
-## 027 | Nhạc nền AI không dính bản quyền
-B: Nhạc nền lấy ở đâu cho khỏi dính bản quyền? | Where to get copyright-safe music? | Nhạc nền | tim
-A: Dùng kho nhạc miễn phí của chính nền tảng là an toàn nhất. | The platform's own free library is safest. | Kho nền tảng | khien
-A: Nhạc AI tạo ra thì đọc kỹ điều khoản từng công cụ. | With AI music, read each tool's terms. | Đọc điều khoản | bong-den
-B: Có nên dùng nhạc đang thịnh hành? | What about trending songs? | Nhạc hot? | ten-lua
-A: Clip doanh nghiệp thì tránh, dễ bị tắt tiếng hoặc gỡ. | Avoid for business clips: muted or removed. | Dễ bị gỡ | khien
-A: Nhạc nhỏ dưới giọng, đừng để át lời. | Keep music low under the voice. | Nhạc nhỏ | bieu-do
-B: Anh có dùng nhạc trong clip này không? | Any music in this clip? | Clip này | sao
-A: Không, chỉ giọng đọc, để lời nói rõ ràng. | No, just voice, for clarity. | Chỉ giọng | nguoi
-B: Cần soát rủi ro bản quyền nội dung, hỏi CoreSol. | Copyright risk review? Ask CoreSol. | CoreSol | toa-nha
+## 027 | Lồng tiếng video trên điện thoại bằng CapCut và giọng AI
+B: Lồng tiếng ngay trên điện thoại có được không anh? | Can you dub right on a phone? | Trên điện thoại | dien-thoai
+A: Được. CapCut có sẵn đọc chữ thành giọng và thu âm. | Yes. CapCut has text-to-speech and recording built in. | CapCut | dien-thoai
+A: Hướng dẫn kiểu này có video gần năm trăm nghìn lượt xem. | A tutorial on this has nearly 500K views. | ~500k view | bieu-do | | 499k
+B: Giọng AI trong CapCut có hay không? | Are CapCut's AI voices good? | Hay không | tim
+A: Đủ dùng cho clip ngắn, nhưng giọng hay bị lặp giữa nhiều kênh. | Fine for shorts, but voices repeat across channels. | Dễ trùng | khien
+A: Muốn khác biệt thì dùng giọng nhân bản của chính mình. | To stand out, use your own cloned voice. | Giọng riêng | nguoi
+B: Mẹo cho tiếng rõ? | Tips for clear audio? | Mẹo | bong-den
+A: Giảm nhạc nền khi có lời, và chia câu ngắn. | Duck music under speech, keep lines short. | Nhạc nhỏ | bieu-do
+B: Cần quy trình video nhanh cho shop, tìm CoreSol. | Need a fast video workflow? Find CoreSol. | CoreSol | toa-nha
 ## 028 | Lồng tiếng clip tiếng Anh sang tiếng Việt
 B: Lồng tiếng clip tiếng Anh sang Việt bằng AI được không? | Can AI dub English clips into Vietnamese? | Lồng tiếng | dia-cau
 A: Được, ba bước: bóc lời, dịch, đọc lại. | Yes: transcribe, translate, re-voice. | Ba bước | cau-thang | Bóc lời;Dịch;Đọc
@@ -161,16 +161,16 @@ A: Nghỉ việc rồi thì có còn dùng không, cũng phải ghi. | And wheth
 B: Kênh này dùng giọng ai? | Whose voice is here? | Kênh này | sao
 A: Giọng của chính chủ kênh và một giọng có sẵn của công cụ. | The owner's own and a built-in tool voice. | Chính chủ | nguoi
 B: Cần soát rủi ro khi dùng AI, hỏi CoreSol. | Need an AI risk review? Ask CoreSol. | CoreSol | toa-nha
-## 037 | Tạo hiệu ứng âm thanh bằng AI
-B: Tiếng bấm, tiếng vút trong clip lấy ở đâu? | Where do clicks and whooshes come from? | Hiệu ứng | sao
-A: Có thể tạo bằng AI chỉ từ một câu mô tả. | AI can generate them from a description. | Từ mô tả | chip-ai
-A: Ví dụ: tiếng xe điện chạy qua, tiếng cửa cuốn kéo lên. | E.g., an e-bike passing, a shutter rolling up. | Ví dụ | xe-dien,cua
-B: Dùng nhiều có hay không? | Is more better? | Dùng nhiều? | bieu-do
-A: Không. Một hai tiếng đúng chỗ là đủ. | No. One or two well-placed is enough. | Đúng chỗ | muc-tieu
-A: Quá nhiều hiệu ứng làm người xem mệt. | Too many tire viewers out. | Quá nhiều | khien
-B: Âm lượng hiệu ứng thì sao? | Effect volume? | Âm lượng | bieu-do
-A: Nhỏ hơn giọng, để lời vẫn rõ nhất. | Below the voice, keep speech clearest. | Dưới giọng | nguoi
-B: Cần dựng clip chuyên nghiệp cho công ty, tìm CoreSol. | Need pro clips? Find CoreSol. | CoreSol | toa-nha
+## 037 | Làm video câu chuyện hoạt hình bằng AI
+B: Video dạy làm truyện hoạt hình bằng AI hơn hai trăm sáu mươi nghìn lượt xem. | A tutorial on AI animated stories has 260K+ views. | Hoạt hình AI | nguoi-non | | 264k
+A: Vì truyện hoạt hình giữ người xem lâu, nhất là trẻ em. | Animated stories hold attention, especially kids. | Giữ người xem | tim
+A: Khó nhất là giữ nhân vật giống nhau qua từng cảnh. | Hardest part: keeping characters consistent. | Đồng nhất | muc-tieu
+B: Anh giải quyết thế nào? | How do you handle it? | Cách làm | bong-den
+A: Nhân vật vẽ bằng code, nên cảnh nào cũng giống hệt. | Characters are code-drawn, identical in every scene. | Vẽ bằng code | chip-ai
+A: AI lo kịch bản và giọng kể, code lo hình. | AI handles script and voice; code handles visuals. | Chia việc | cau-thang
+B: Có rủi ro gì với kênh trẻ em? | Risks for kids' channels? | Rủi ro | khien
+A: Luật nền tảng chặt hơn, nội dung phải an toàn và ghi rõ AI. | Stricter rules; content must be safe and labeled AI. | Ghi rõ AI | khien
+B: Muốn nhân vật hoạt hình cho thương hiệu, nhắn CoreSol. | Want a brand cartoon? Message CoreSol. | CoreSol | toa-nha
 ## 038 | Giọng AI cho tổng đài, chatbot
 B: Tổng đài dùng giọng AI được chưa? | Can call centers use AI voice yet? | Tổng đài | dien-thoai
 A: Được cho việc lặp lại: báo lịch hẹn, xác nhận đơn. | Yes for routine: reminders, order confirmations. | Việc lặp | dong-ho | Lịch hẹn;Xác nhận đơn

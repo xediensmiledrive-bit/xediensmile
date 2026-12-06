@@ -103,22 +103,22 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=UDE5eIT2CQk",
-   "nen_tang": "YouTube",
-   "luot_xem": 290576,
-   "tieu_de": "Cách dùng Claude để tạo video minh họa, AI giờ xịn ghê"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=ezhxedVFbrs",
-   "nen_tang": "YouTube",
-   "luot_xem": 169304,
-   "tieu_de": "AI không chỉ xuất clip sẵn nữa, nó dựng thẳng timeline CapCut | Toàn bộ quy trình"
+   "link": "https://www.youtube.com/watch?v=qkdd0D-dljc",
+   "luot_xem": 60146,
+   "tieu_de": "Stop Editing Videos - 10 Minutes to Setup Claude + Remotion, Fully Automated Videos A-Z",
+   "nen_tang": "YouTube"
   },
   {
    "link": "https://www.youtube.com/watch?v=j7ZrXo_bwBA",
-   "nen_tang": "YouTube",
    "luot_xem": 85358,
-   "tieu_de": "Làm Video Minh Hoạ Mọi Thứ Với Claude (Motion Graphics)"
+   "tieu_de": "Làm Video Minh Hoạ Mọi Thứ Với Claude (Motion Graphics)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=aFMkx6VdrO8",
+   "luot_xem": 57877,
+   "tieu_de": "Claude Opus 5.5 Làm Motion Graphics Quá Điên Rồ!",
+   "nen_tang": "YouTube"
   }
  ]
 }

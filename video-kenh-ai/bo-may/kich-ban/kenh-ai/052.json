@@ -107,22 +107,10 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
-   "nen_tang": "YouTube",
-   "luot_xem": 283225,
-   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu (Trọn bộ + Dễ hiểu) | Làm Bạn Với AI EP9"
-  },
-  {
    "link": "https://www.youtube.com/watch?v=-_uG2s_pJMQ",
-   "nen_tang": "YouTube",
    "luot_xem": 81921,
-   "tieu_de": "CLAUDE SKILLS: Hướng Dẫn Tạo AI Agent Tự Viết 200 Bài & Đăng Lên Facebook, Instagram mỗi tháng"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=CQxJWLU8hVU",
-   "nen_tang": "YouTube",
-   "luot_xem": 74663,
-   "tieu_de": "Siêu tổng hợp: Làm chủ các  A.I TẠO ẢNH chỉ với 30 phút | QUẠHD"
+   "tieu_de": "CLAUDE SKILLS: Hướng Dẫn Tạo AI Agent Tự Viết 200 Bài & Đăng Lên Facebook, Instagram mỗi tháng",
+   "nen_tang": "YouTube"
   }
  ]
 }

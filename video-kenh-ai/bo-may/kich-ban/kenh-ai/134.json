@@ -110,22 +110,16 @@
  "dong_duoi": "trang trong 5 phút",
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=RBQ8BNubJtI",
-   "nen_tang": "YouTube Shorts",
-   "luot_xem": 6322116,
-   "tieu_de": "Coming home from school, the little girl 'CRIES OUT OF HAND' because of the test, when her mother..."
+   "link": "https://www.youtube.com/watch?v=_EBZPuCNWY4",
+   "luot_xem": 68477,
+   "tieu_de": "Anyone can do it: How to use Gemini to ask questions, summarize Google Drive files, and create yo...",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=qgIppW7dVyw",
-   "nen_tang": "YouTube",
-   "luot_xem": 5402876,
-   "tieu_de": "[Review Phim] Cô Bé Mới 5 Tuổi Đã Cơ Trí Toàn Tài | Matilda"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=i4VXKh7SI8o",
-   "nen_tang": "YouTube",
-   "luot_xem": 4511115,
-   "tieu_de": "Khi Bác Hồ Thực Sự Nổi Giận"
+   "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+   "luot_xem": 131132,
+   "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+   "nen_tang": "YouTube"
   }
  ]
 }

@@ -108,21 +108,21 @@
  "can_cu": [
   {
    "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
-   "nen_tang": "YouTube",
    "luot_xem": 1365562,
-   "tieu_de": "n8n Tutorial – Zero to Hero Course"
+   "tieu_de": "n8n Tutorial – Zero to Hero Course",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
-   "nen_tang": "YouTube",
-   "luot_xem": 234438,
-   "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content & đăng bài trong lúc ngủ. Hướng dẫn n8n người mới"
+   "link": "https://www.youtube.com/watch?v=DT0rZ3kFDfc",
+   "luot_xem": 152169,
+   "tieu_de": "N8n A-Z tutorial for beginners, No-code 2025 full guide",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
-   "nen_tang": "YouTube",
-   "luot_xem": 224234,
-   "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu"
+   "link": "https://www.youtube.com/watch?v=fGLn59az8Us",
+   "luot_xem": 32010,
+   "tieu_de": "Cách Cài Đặt n8n Bằng Docker Desktop Trong 5 Phút (Miễn Phí)",
+   "nen_tang": "YouTube"
   }
  ]
 }

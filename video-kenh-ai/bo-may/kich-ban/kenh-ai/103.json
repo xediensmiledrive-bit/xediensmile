@@ -103,22 +103,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
-   "nen_tang": "YouTube",
-   "luot_xem": 77275,
-   "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho..."
+   "link": "https://www.youtube.com/watch?v=O8_HOpikO6M",
+   "luot_xem": 40213,
+   "tieu_de": "Hermes Agent: dựng nhân viên AI chạy 24/7, tự nhắn tin cho bạn qua Telegram (từ A đến Z)",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
-   "nen_tang": "YouTube",
-   "luot_xem": 69771,
-   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=MMaYlOu35_w",
-   "nen_tang": "YouTube",
-   "luot_xem": 60851,
-   "tieu_de": "Tìm hiểu và cài đặt OpenClaw - trợ lý ảo 24/7 thông minh đa chức năng  - Mì Ai"
+   "link": "https://www.youtube.com/watch?v=LfajepQtTrc",
+   "luot_xem": 54670,
+   "tieu_de": "How to Install Hermes Agent: A 24/7 Personal AI Assistant on VPS",
+   "nen_tang": "YouTube"
   }
  ]
 }

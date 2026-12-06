@@ -105,22 +105,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=QBhhyxMrK-A",
-   "nen_tang": "YouTube",
-   "luot_xem": 234378,
-   "tieu_de": "CapCut Video Editing Guide From Basic To Advanced - BEGINNER 2024"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=kOAjpXUP6Xw",
-   "nen_tang": "YouTube",
-   "luot_xem": 77402,
-   "tieu_de": "Quickly fix dubbed CAPCUT with SUPPRESSED VOICE - MIXED VOICE - OVERLAPSED VOICE..."
-  },
-  {
    "link": "https://www.youtube.com/watch?v=O1VNtk0BkH0",
-   "nen_tang": "YouTube Shorts",
    "luot_xem": 51116,
-   "tieu_de": "Cách Tách - Cắt bỏ bớt âm thanh thừa trong Capcut"
+   "tieu_de": "Cách Tách - Cắt bỏ bớt âm thanh thừa trong Capcut",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=dQBJAymy8Yo",
+   "luot_xem": 78693,
+   "tieu_de": "Claude Code: Tạo Skill Edit Video Tự Động, Hướng Dẫn Từ A-Z Hoàn Toàn Miễn Phí",
+   "nen_tang": "YouTube"
   }
  ]
 }

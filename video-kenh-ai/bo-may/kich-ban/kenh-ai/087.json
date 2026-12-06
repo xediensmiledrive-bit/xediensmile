@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=M5xe04_4YrU",
-   "nen_tang": "YouTube",
-   "luot_xem": 979206,
-   "tieu_de": "What is Artificial Intelligence (AI)? Learn AI in 3 Minutes | Make Friends With AI"
+   "link": "https://www.youtube.com/watch?v=V7-pjhT-IMY",
+   "luot_xem": 530771,
+   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
-   "nen_tang": "YouTube",
-   "luot_xem": 923483,
-   "tieu_de": "99% of beginners don't master the AI basics | Introductory AI Course (Full course)"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
-   "nen_tang": "YouTube",
-   "luot_xem": 720215,
-   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+   "link": "https://www.youtube.com/watch?v=04yq-bAf6xw",
+   "luot_xem": 151844,
+   "tieu_de": "Easily get your Vibe code project online | Mat Bao Vibe Hosting",
+   "nen_tang": "YouTube"
   }
  ]
 }

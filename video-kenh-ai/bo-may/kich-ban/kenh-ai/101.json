@@ -108,21 +108,21 @@
  "can_cu": [
   {
    "link": "https://www.youtube.com/watch?v=_0UhEy79EvI",
-   "nen_tang": "YouTube",
    "luot_xem": 221953,
-   "tieu_de": "What is an AI Agent? How to use it? When to use Cloud vs. Local AI? ft. ProArt P16 RTX Spark"
+   "tieu_de": "What is an AI Agent? How to use it? When to use Cloud vs. Local AI? ft. ProArt P16 RTX Spark",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=fOHD4dmUqWQ",
+   "luot_xem": 81948,
+   "tieu_de": "Giải Thích AI Agent Là Gì Như Thể Bạn Mới 5 Tuổi (Cơ Hội Mới 2025)",
+   "nen_tang": "YouTube"
   },
   {
    "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
-   "nen_tang": "YouTube",
-   "luot_xem": 214227,
-   "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
-   "nen_tang": "YouTube",
-   "luot_xem": 77275,
-   "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho..."
+   "luot_xem": 214220,
+   "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+   "nen_tang": "YouTube"
   }
  ]
 }

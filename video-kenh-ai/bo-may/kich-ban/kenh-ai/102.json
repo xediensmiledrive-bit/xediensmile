@@ -107,22 +107,22 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
-   "nen_tang": "YouTube",
-   "luot_xem": 720215,
-   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity"
+   "link": "https://www.youtube.com/watch?v=ToOEOEcmtPM",
+   "luot_xem": 62865,
+   "tieu_de": "Giải thích MCP siêu đơn giản và hướng dẫn kết nối MCP Server",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=09OGSRptb0M",
-   "nen_tang": "YouTube",
-   "luot_xem": 162169,
-   "tieu_de": "Hướng dẫn sử dụng Claude Code từ A đến Z dành cho người mới"
+   "link": "https://www.youtube.com/watch?v=NdPk5Aiaf5M",
+   "luot_xem": 96504,
+   "tieu_de": "Tất tần tật MCP vs API vs CLI. 3 nấc thang sử dụng AI cho người mới.",
+   "nen_tang": "YouTube"
   },
   {
    "link": "https://www.youtube.com/watch?v=vrC9DZFCKr4",
-   "nen_tang": "YouTube",
    "luot_xem": 71496,
-   "tieu_de": "MCP Có Thay Thế API? Giải Thích Dễ Hiểu - Dev Nên Biết"
+   "tieu_de": "MCP Có Thay Thế API? Giải Thích Dễ Hiểu - Dev Nên Biết",
+   "nen_tang": "YouTube"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ten": "Kiểm tra clip tự động trước khi đăng: cổng kiểm",
+ "ten": "Claude Code tự edit video, không cần mở CapCut",
  "so_de": 15,
  "kenh": "kenh-ai",
  "ten_kenh": "Khám Phá AI",
@@ -8,97 +8,82 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Cổng kiểm là gì vậy?",
+   "loi": "Có video dạy Claude Code tự edit video, không cần CapCut, thật không?",
    "giong": "nu",
-   "loi_en": "What's a quality gate?",
-   "tieu_de": "Cổng kiểm",
+   "loi_en": "Claude Code editing video without CapCut? Real?",
+   "tieu_de": "Không cần CapCut",
    "hinh": [
-    "khien"
+    "chip-ai"
    ],
    "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
-   "loi": "Là bước máy tự soát, sai là không cho đi tiếp.",
+   "loi": "Thật. Kênh này cũng dựng theo kiểu đó: code cắt, ghép, chèn chữ.",
    "giong": "nam",
-   "loi_en": "An auto-check step. Fail, and it stops.",
-   "tieu_de": "Sai là dừng",
+   "loi_en": "Yes. This channel works that way: code cuts, joins, adds text.",
+   "tieu_de": "Code dựng",
    "hinh": [
-    "khien",
-    "cua"
+    "may"
    ]
   },
   {
-   "loi": "Kích thước có đúng không? Có tiếng không? Âm lượng có chuẩn không?",
+   "loi": "Claude viết lệnh ffmpeg và code vẽ hình, máy chạy theo.",
    "giong": "nam",
-   "loi_en": "Right size? Has audio? Proper loudness?",
-   "tieu_de": "Soát gì",
-   "hinh": [
-    "muc-tieu"
-   ],
-   "nhan": [
-    "Kích thước",
-    "Âm thanh",
-    "Âm lượng"
-   ]
-  },
-  {
-   "loi": "Logo có đúng thương hiệu clip nói tới không?",
-   "giong": "nam",
-   "loi_en": "Is the logo right for the clip's brand?",
-   "tieu_de": "Đúng logo",
-   "hinh": [
-    "muc-tieu"
-   ]
-  },
-  {
-   "loi": "Cổng kiểm từng chặn gì thật chưa?",
-   "giong": "nu",
-   "loi_en": "Has it actually blocked anything?",
-   "tieu_de": "Chặn thật",
-   "hinh": [
-    "khien"
-   ]
-  },
-  {
-   "loi": "Rồi. Có lần clip gắn nhầm logo một thương hiệu khác.",
-   "giong": "nam",
-   "loi_en": "Yes, once a clip had another brand's logo.",
-   "tieu_de": "Nhầm logo",
-   "hinh": [
-    "khien"
-   ]
-  },
-  {
-   "loi": "Từ đó, mỗi lần sửa là thêm một bước kiểm.",
-   "giong": "nam",
-   "loi_en": "Since then, every fix adds a check.",
-   "tieu_de": "Thêm bước kiểm",
+   "loi_en": "Claude writes ffmpeg commands and drawing code.",
+   "tieu_de": "ffmpeg",
    "hinh": [
     "cau-thang"
    ]
   },
   {
-   "loi": "Người vẫn duyệt chứ?",
+   "loi": "Người không biết code có làm được không?",
    "giong": "nu",
-   "loi_en": "Do people still review?",
-   "tieu_de": "Người duyệt",
+   "loi_en": "Can non-coders do it?",
+   "tieu_de": "Không biết code?",
    "hinh": [
     "nguoi"
    ]
   },
   {
-   "loi": "Vẫn duyệt. Cổng kiểm chỉ chặn lỗi lặp lại.",
+   "loi": "Được nếu mô tả rõ: cắt đoạn nào, chữ gì, nhạc ra sao.",
    "giong": "nam",
-   "loi_en": "Yes. The gate only blocks repeat errors.",
-   "tieu_de": "Vẫn duyệt",
+   "loi_en": "Yes, with clear instructions: which cut, what text, what music.",
+   "tieu_de": "Mô tả rõ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Lần đầu mất công, các lần sau chỉ đổi kịch bản.",
+   "giong": "nam",
+   "loi_en": "First time is work, then you just swap scripts.",
+   "tieu_de": "Lần đầu mất công",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Khi nào vẫn nên dùng CapCut?",
+   "giong": "nu",
+   "loi_en": "When is CapCut still better?",
+   "tieu_de": "Khi nào CapCut",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Clip cần cảm giác tay nghề, chỉnh từng khung theo mắt.",
+   "giong": "nam",
+   "loi_en": "Clips needing a hand-tuned, frame-by-frame feel.",
+   "tieu_de": "Chỉnh tay",
    "hinh": [
     "tay"
    ]
   },
   {
-   "loi": "Muốn cổng kiểm cho quy trình công ty, tìm CoreSol.",
+   "loi": "Cần dây chuyền dựng video bằng code, nhắn CoreSol.",
    "giong": "nu",
-   "loi_en": "Want gates in your workflow? Find CoreSol.",
+   "loi_en": "Want a code-based editing pipeline? Message CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
@@ -117,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=Rm3oqK4ENN8",
-   "nen_tang": "YouTube",
-   "luot_xem": 856314,
-   "tieu_de": "Đi nhận xe mới: 7 bước ko nên bỏ qua để ko cãi nhau trước khi ra khỏi showroom | TIPCAR TV"
+   "link": "https://www.youtube.com/watch?v=ZItuUgVJqCw",
+   "luot_xem": 56770,
+   "tieu_de": "Claude Code: Tạo Skill Tự Edit Video YouTube 30 Phút Không Cần CapCut (Full A-Z)",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=2gEOndrbnno",
-   "nen_tang": "YouTube",
-   "luot_xem": 758799,
-   "tieu_de": "Cách nộp  LỆ PHÍ TRƯỚC BẠ XE online chỉ 5 phút thực hiện"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=5lmPzVKwI3A",
-   "nen_tang": "YouTube",
-   "luot_xem": 531927,
-   "tieu_de": "Instructions for full vehicle registration from January 1, 2025"
+   "link": "https://www.youtube.com/watch?v=hXyhwFDPG5Q",
+   "luot_xem": 75259,
+   "tieu_de": "(FULL COURSE) Hướng dẫn đầy đủ nhất Claude Code Edit Video từ số 0",
+   "nen_tang": "YouTube"
   }
  ]
 }

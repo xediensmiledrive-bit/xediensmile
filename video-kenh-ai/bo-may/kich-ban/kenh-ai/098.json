@@ -102,22 +102,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
-   "nen_tang": "YouTube",
-   "luot_xem": 247726,
-   "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z"
+   "link": "https://www.youtube.com/watch?v=g_M8rsrmUeM",
+   "luot_xem": 272863,
+   "tieu_de": "Instructions on how to make your own ChatGPT, taking knowledge from the file you upload",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=enxD6-tZ2lg",
-   "nen_tang": "YouTube",
-   "luot_xem": 83635,
-   "tieu_de": "Bí Mật Tự Động Hóa Mọi Thứ với AI & Make.com - Hướng Dẫn Sử Dụng MAKE chi tiết, dễ hiểu cho Beginner"
-  },
-  {
-   "link": "https://www.youtube.com/watch?v=20oKJ_oyrsY",
-   "nen_tang": "YouTube",
-   "luot_xem": 77275,
-   "tieu_de": "ChatGPT Agent hands-on experience: Virtual AI assistant that surfs the web, codes by itself... ho..."
+   "link": "https://www.youtube.com/watch?v=IuYNIvXs_qE",
+   "luot_xem": 56789,
+   "tieu_de": "Hướng dẫn dùng OpenAI API tạo chatbot nói tiếng Việt cho người mới học lập trình",
+   "nen_tang": "YouTube"
   }
  ]
 }

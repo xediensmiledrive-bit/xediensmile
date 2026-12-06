@@ -103,22 +103,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=zyApRta3ZNQ",
-   "nen_tang": "YouTube",
-   "luot_xem": 1551344,
-   "tieu_de": "Tất cả các bài truyền thông của các công ty lớn trong 15 phút"
-  },
-  {
    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587928,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
+   "luot_xem": 587889,
+   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
-   "nen_tang": "YouTube",
-   "luot_xem": 575409,
-   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity..."
+   "link": "https://www.youtube.com/watch?v=V7-pjhT-IMY",
+   "luot_xem": 530771,
+   "tieu_de": "Giải Pháp Deploy MVP Siêu Tốc Không Cần Config VPS | Vibe Code Hosting Tenten.vn",
+   "nen_tang": "YouTube"
   }
  ]
 }

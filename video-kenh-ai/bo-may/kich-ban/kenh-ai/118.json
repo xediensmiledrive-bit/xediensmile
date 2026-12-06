@@ -103,22 +103,16 @@
  ],
  "can_cu": [
   {
-   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
-   "nen_tang": "YouTube",
-   "luot_xem": 587939,
-   "tieu_de": "Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ"
-  },
-  {
    "link": "https://www.youtube.com/watch?v=yLXLHnD4fco",
-   "nen_tang": "YouTube",
    "luot_xem": 392733,
-   "tieu_de": "Claude Code: Build Your Full AI Marketing Team (Agents + Claude Skills)"
+   "tieu_de": "Claude Code: Build Your Full AI Marketing Team (Agents + Claude Skills)",
+   "nen_tang": "YouTube"
   },
   {
-   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
-   "nen_tang": "YouTube",
-   "luot_xem": 247726,
-   "tieu_de": "A Beginner's Guide to Building AI Agents to Automate Your Entire Workflow from A to Z"
+   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+   "luot_xem": 69771,
+   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+   "nen_tang": "YouTube"
   }
  ]
 }
