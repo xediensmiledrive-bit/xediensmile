@@ -202,3 +202,40 @@ Node.js v24.19.0
 - 07/12 04:47:45  ✅ tkt-145 xong: 28.0 giây, -15.1 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 90 giây)
 - 07/12 04:48:53  ✅ tkt-146 xong: 29.6 giây, -15.0 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 65 giây)
 - 07/12 04:52:00  ✅ tkt-147 xong: 30.8 giây, -14.7 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 184 giây)
+- 07/12 04:54:00  ✅ tkt-148 xong: 30.0 giây, -15.0 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 117 giây)
+- 07/12 04:55:31  ✅ tkt-149 xong: 29.5 giây, -14.7 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 88 giây)
+- 07/12 04:56:51  ✅ tkt-150 xong: 30.0 giây, -15.1 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 76 giây)
+- 07/12 04:58:40  ✅ tkt-151 xong: 28.7 giây, -14.7 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 106 giây)
+- 07/12 05:00:16  ✅ tkt-152 xong: 24.5 giây, -14.9 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 94 giây)
+- 07/12 05:03:02  ✅ tkt-153 xong: 29.3 giây, -14.6 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 162 giây)
+- 07/12 05:04:28  ❌ tkt-154 lỗi lần 1: dung.mjs mã 1: )
+    at execFileSync (node:child_process:978:15)
+    at ff (file:///Y:/CLAUDE/video-ve-code/dung.mjs:22:22)
+    at file:///Y:/CLAUDE/video-ve-code/dung.mjs:113:1 {
+  status: 3752568763,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 37012,
+  stdout: null,
+  stderr: null
+}
+
+Node.js v24.19.0
+- 07/12 05:04:33  ❌ tkt-155 lỗi lần 1: dung.mjs mã 1: nt on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -4095,
+  code: 'EOF',
+  syscall: 'write'
+}
+
+Node.js v24.19.0
+- 07/12 05:08:19  ✅ tkt-156 xong: 30.7 giây, -14.6 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 180 giây)
+- 07/12 05:09:35  ✅ tkt-157 xong: 28.4 giây, -14.7 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 73 giây)
+- 07/12 05:11:19  ✅ tkt-158 xong: 29.2 giây, -14.5 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 101 giây)
+- 07/12 05:13:04  ✅ tkt-159 xong: 29.2 giây, -14.9 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 103 giây)
+- 07/12 05:16:29  ✅ tkt-160 xong: 33.4 giây, -14.6 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 201 giây)
+- 07/12 05:18:04  ✅ tkt-161 xong: 28.6 giây, -15.2 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 90 giây)
+- 07/12 05:19:39  ✅ tkt-162 xong: 30.7 giây, -15.1 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 91 giây)
+- 07/12 05:21:39  ✅ tkt-163 xong: 27.4 giây, -15.1 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 116 giây)
