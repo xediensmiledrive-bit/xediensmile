@@ -75,3 +75,67 @@ Node.js v24.19.0
 - 07/12 02:18:46  ✅ tkt-76 xong: 28.3 giây, -14.9 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 116 giây)
 - 07/12 02:18:51  ✅ tkt-77 xong: 27.1 giây, -15.1 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 71 giây)
 - 07/12 02:18:53  ✅ tkt-75 xong: 32.6 giây, -14.5 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 208 giây)
+- 07/12 02:22:33  ✅ tkt-79 xong: 27.1 giây, -15.1 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 136 giây)
+- 07/12 02:22:56  ✅ tkt-78 xong: 34.5 giây, -14.5 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 222 giây)
+- 07/12 02:23:36  ✅ tkt-80 xong: 29.2 giây, -14.8 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 113 giây)
+- 07/12 02:24:19  ✅ tkt-81 xong: 29.7 giây, -14.8 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 74 giây)
+- 07/12 02:25:28  ✅ tkt-82 xong: 28.7 giây, -15.0 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 80 giây)
+- 07/12 02:28:06  ✅ tkt-84 xong: 30.1 giây, -15.1 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 116 giây)
+- 07/12 02:28:56  ✅ tkt-83 xong: 32.1 giây, -14.4 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 208 giây)
+- 07/12 02:30:28  ✅ tkt-85 xong: 29.5 giây, -14.9 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 150 giây)
+- 07/12 02:31:04  ✅ tkt-86 xong: 27.4 giây, -14.9 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 108 giây)
+- 07/12 02:34:05  ✅ tkt-87 xong: 30.4 giây, -14.9 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 199 giây)
+- 07/12 02:51:23  ✅ tkt-32 xong (soát lại sau khi dừng máy): 29.3 giây, -15.2 LUFS
+- 07/12 02:51:24  ✅ tkt-35 xong (soát lại sau khi dừng máy): 32.8 giây, -15.0 LUFS
+- 07/12 02:51:25  ✅ tkt-36 xong (soát lại sau khi dừng máy): 28.6 giây, -14.8 LUFS
+- 07/12 02:51:26  ✅ tkt-37 xong (soát lại sau khi dừng máy): 29.1 giây, -15.2 LUFS
+- 07/12 02:51:26  ✅ tkt-39 xong (soát lại sau khi dừng máy): 31.0 giây, -14.7 LUFS
+- 07/12 02:51:27  ✅ tkt-40 xong (soát lại sau khi dừng máy): 28.7 giây, -15.2 LUFS
+- 07/12 02:51:28  ✅ tkt-41 xong (soát lại sau khi dừng máy): 28.7 giây, -15.3 LUFS
+- 07/12 02:51:29  ✅ tkt-42 xong (soát lại sau khi dừng máy): 31.4 giây, -14.9 LUFS
+- 07/12 02:51:30  ✅ tkt-43 xong (soát lại sau khi dừng máy): 29.9 giây, -14.8 LUFS
+- 07/12 02:51:31  ✅ tkt-44 xong (soát lại sau khi dừng máy): 31.2 giây, -15.1 LUFS
+- 07/12 02:51:31  ✅ tkt-45 xong (soát lại sau khi dừng máy): 33.9 giây, -15.0 LUFS
+- 07/12 02:51:32  ✅ tkt-46 xong (soát lại sau khi dừng máy): 28.7 giây, -15.0 LUFS
+- 07/12 02:51:33  ✅ tkt-47 xong (soát lại sau khi dừng máy): 31.0 giây, -15.1 LUFS
+- 07/12 02:51:34  ✅ tkt-48 xong (soát lại sau khi dừng máy): 29.8 giây, -15.0 LUFS
+- 07/12 02:51:35  ✅ tkt-49 xong (soát lại sau khi dừng máy): 28.0 giây, -14.9 LUFS
+- 07/12 02:51:36  ✅ tkt-50 xong (soát lại sau khi dừng máy): 31.5 giây, -14.5 LUFS
+- 07/12 02:51:37  ✅ tkt-51 xong (soát lại sau khi dừng máy): 30.5 giây, -15.2 LUFS
+- 07/12 02:51:37  ✅ tkt-52 xong (soát lại sau khi dừng máy): 32.5 giây, -14.9 LUFS
+- 07/12 02:51:38  ✅ tkt-53 xong (soát lại sau khi dừng máy): 32.0 giây, -14.9 LUFS
+- 07/12 02:51:39  ✅ tkt-54 xong (soát lại sau khi dừng máy): 33.0 giây, -14.6 LUFS
+- 07/12 02:51:40  ✅ tkt-55 xong (soát lại sau khi dừng máy): 29.5 giây, -15.0 LUFS
+- 07/12 02:51:41  ✅ tkt-56 xong (soát lại sau khi dừng máy): 28.2 giây, -14.9 LUFS
+- 07/12 02:51:41  ✅ tkt-57 xong (soát lại sau khi dừng máy): 30.5 giây, -15.3 LUFS
+- 07/12 02:51:42  ✅ tkt-58 xong (soát lại sau khi dừng máy): 26.3 giây, -15.0 LUFS
+- 07/12 02:51:43  ✅ tkt-59 xong (soát lại sau khi dừng máy): 32.6 giây, -14.7 LUFS
+- 07/12 02:51:44  ✅ tkt-60 xong (soát lại sau khi dừng máy): 32.8 giây, -15.0 LUFS
+- 07/12 02:51:45  ✅ tkt-61 xong (soát lại sau khi dừng máy): 28.9 giây, -15.0 LUFS
+- 07/12 02:51:45  ✅ tkt-62 xong (soát lại sau khi dừng máy): 29.5 giây, -15.0 LUFS
+- 07/12 02:51:46  ✅ tkt-63 xong (soát lại sau khi dừng máy): 32.5 giây, -14.6 LUFS
+- 07/12 02:51:47  ✅ tkt-64 xong (soát lại sau khi dừng máy): 29.2 giây, -14.9 LUFS
+- 07/12 02:51:48  ✅ tkt-65 xong (soát lại sau khi dừng máy): 31.3 giây, -15.0 LUFS
+- 07/12 02:51:49  ✅ tkt-66 xong (soát lại sau khi dừng máy): 31.0 giây, -14.9 LUFS
+- 07/12 02:51:49  ✅ tkt-67 xong (soát lại sau khi dừng máy): 30.6 giây, -14.7 LUFS
+- 07/12 02:51:50  ✅ tkt-68 xong (soát lại sau khi dừng máy): 30.8 giây, -14.9 LUFS
+- 07/12 02:51:51  ✅ tkt-69 xong (soát lại sau khi dừng máy): 31.5 giây, -14.8 LUFS
+- 07/12 02:51:52  ✅ tkt-70 xong (soát lại sau khi dừng máy): 28.6 giây, -14.9 LUFS
+- 07/12 02:51:52  ✅ tkt-71 xong (soát lại sau khi dừng máy): 27.2 giây, -15.2 LUFS
+- 07/12 02:51:53  ✅ tkt-72 xong (soát lại sau khi dừng máy): 30.3 giây, -14.7 LUFS
+- 07/12 02:51:54  ✅ tkt-73 xong (soát lại sau khi dừng máy): 28.4 giây, -14.9 LUFS
+- 07/12 02:51:55  ✅ tkt-74 xong (soát lại sau khi dừng máy): 32.2 giây, -15.0 LUFS
+- 07/12 02:51:56  ✅ tkt-75 xong (soát lại sau khi dừng máy): 32.6 giây, -14.5 LUFS
+- 07/12 02:51:57  ✅ tkt-76 xong (soát lại sau khi dừng máy): 28.3 giây, -14.9 LUFS
+- 07/12 02:51:57  ✅ tkt-77 xong (soát lại sau khi dừng máy): 27.1 giây, -15.1 LUFS
+- 07/12 02:51:58  ✅ tkt-78 xong (soát lại sau khi dừng máy): 34.5 giây, -14.5 LUFS
+- 07/12 02:51:59  ✅ tkt-79 xong (soát lại sau khi dừng máy): 27.1 giây, -15.1 LUFS
+- 07/12 02:52:00  ✅ tkt-80 xong (soát lại sau khi dừng máy): 29.2 giây, -14.8 LUFS
+- 07/12 02:52:01  ✅ tkt-81 xong (soát lại sau khi dừng máy): 29.7 giây, -14.8 LUFS
+- 07/12 02:52:01  ✅ tkt-82 xong (soát lại sau khi dừng máy): 28.7 giây, -15.0 LUFS
+- 07/12 02:52:02  ✅ tkt-83 xong (soát lại sau khi dừng máy): 32.1 giây, -14.4 LUFS
+- 07/12 02:52:03  ✅ tkt-84 xong (soát lại sau khi dừng máy): 30.1 giây, -15.1 LUFS
+- 07/12 02:52:04  ✅ tkt-85 xong (soát lại sau khi dừng máy): 29.5 giây, -14.9 LUFS
+- 07/12 02:52:05  ✅ tkt-86 xong (soát lại sau khi dừng máy): 27.4 giây, -14.9 LUFS
+- 07/12 02:52:05  ✅ tkt-87 xong (soát lại sau khi dừng máy): 30.4 giây, -14.9 LUFS
+- 07/12 02:52:06  ✅ tkt-90 xong (soát lại sau khi dừng máy): 28.9 giây, -15.0 LUFS
