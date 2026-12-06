@@ -57,7 +57,7 @@
     phuDe(ctx, chu, p, v, r) {
       if (v <= 0 || r >= 1) return; ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu.toUpperCase(), '800 50px "Be Vietnam Pro"', 800); const h = L.h + 46, y = Math.min(1460, 1530 - h / 2);
       ctx.fillStyle = DEN; ctx.fillRect(0, y - h / 2, W * de.ra(v), h);
-      V.vietChu(ctx, chu.toUpperCase(), 60, y + 2, { font: L.font, dong: L.dong, dongCao: L.lh, mau: KEM, canh: 'left' }); ctx.restore();
+      V.vietPhuDe(ctx, L, 60, y + 2, { mau: KEM, canh: 'left' }); ctx.restore();
     },
     phu(ctx, st) {
       if (!st.c.du_lieu) { const x = 800, y = 1300, k = 1 + Math.sin(st.t * 4) * .04; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.fillStyle = DO; ctx.beginPath(); ctx.arc(0, 0, 56, 0, 7); ctx.fill(); ctx.strokeStyle = KEM; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-22, 0); ctx.lineTo(22, 0); ctx.moveTo(4, -18); ctx.lineTo(22, 0); ctx.lineTo(4, 18); ctx.stroke(); ctx.restore(); }

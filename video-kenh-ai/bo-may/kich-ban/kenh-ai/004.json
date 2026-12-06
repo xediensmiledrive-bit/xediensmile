@@ -1,0 +1,100 @@
+{
+ "ten": "Ghép phụ đề chạy theo lời tự động bằng Whisper",
+ "so_de": 4,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Phụ đề chạy đúng từng chữ làm thế nào?",
+   "giong": "nu",
+   "loi_en": "How do subtitles follow each word?",
+   "tieu_de": "Phụ đề",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Whisper nghe file giọng và ghi lại từng chữ kèm thời gian.",
+   "giong": "nam",
+   "loi_en": "Whisper listens and timestamps every word.",
+   "tieu_de": "Whisper",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Chữ",
+    "Thời gian"
+   ]
+  },
+  {
+   "loi": "Có mốc thời gian rồi thì máy hiện chữ đúng lúc.",
+   "giong": "nam",
+   "loi_en": "With timestamps, text appears on cue.",
+   "tieu_de": "Đúng lúc",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Tiếng Việt có dấu có bị sai không?",
+   "giong": "nu",
+   "loi_en": "Does it mess up Vietnamese tones?",
+   "tieu_de": "Sai dấu?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có sai, nhất là tên riêng và số.",
+   "giong": "nam",
+   "loi_en": "Yes, especially names and numbers.",
+   "tieu_de": "Tên riêng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Nếu đã có kịch bản, mình lấy chữ từ kịch bản, chỉ lấy thời gian từ Whisper.",
+   "giong": "nam",
+   "loi_en": "With a script, I keep its text and only Whisper's timing.",
+   "tieu_de": "Mẹo",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan": [
+    "Chữ: kịch bản",
+    "Giờ: Whisper"
+   ]
+  },
+  {
+   "loi": "Còn lỗi phụ đề lệch giọng?",
+   "giong": "nu",
+   "loi_en": "And subtitles drifting off the voice?",
+   "tieu_de": "Lệch giọng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Đọc mỗi câu một file thì không lệch được.",
+   "giong": "nam",
+   "loi_en": "One file per line means no drift.",
+   "tieu_de": "Mỗi câu một file",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Muốn tự động khâu phụ đề cho đội mình, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Automate subtitles for your team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

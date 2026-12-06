@@ -2,21 +2,25 @@
  "ten": "Một đêm ra 20 clip: dây chuyền dựng video tự động của mình",
  "so_de": 1,
  "kenh": "kenh-ai",
- "nguon": "hệ thống thật trên máy nhà, số liệu bàn giao 06/12/2026",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "09-giao-dien-ung-dung",
- "nghi": 0.45,
+ "nghi": 0.4,
  "canh": [
   {
-   "loi": "Một đêm, máy nhà mình dựng khoảng hai mươi clip mỗi giờ.",
-   "chuong": "01 Dây chuyền",
-   "tieu_de": "Một đêm",
-   "so": "20 clip/giờ",
+   "loi": "Nghe nói máy nhà anh dựng hai mươi clip mỗi giờ?",
+   "giong": "nu",
+   "loi_en": "They say your home PC makes twenty clips an hour?",
+   "tieu_de": "20 clip/giờ",
    "hinh": [
     "dong-ho"
-   ]
+   ],
+   "so": "20/giờ",
+   "chuong": "Dựng video bằng AI"
   },
   {
-   "loi": "Không ai ngồi cắt ghép. Chỉ có một dây chuyền.",
+   "loi": "Đúng, và không ai ngồi cắt ghép cả.",
+   "giong": "nam",
+   "loi_en": "True, and nobody sits there editing.",
    "tieu_de": "Không cắt tay",
    "hinh": [
     "nguoi",
@@ -24,8 +28,18 @@
    ]
   },
   {
-   "loi": "Bước một: AI viết kịch bản từ một danh sách đề.",
-   "chuong": "02 Bốn bước",
+   "loi": "Vậy dây chuyền gồm những bước nào?",
+   "giong": "nu",
+   "loi_en": "So what are the steps?",
+   "tieu_de": "Bốn bước",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Một, AI viết kịch bản từ danh sách đề.",
+   "giong": "nam",
+   "loi_en": "One, AI writes scripts from a topic list.",
    "tieu_de": "Bước 1",
    "hinh": [
     "chip-ai"
@@ -36,18 +50,22 @@
    ]
   },
   {
-   "loi": "Bước hai: VieNeu đọc giọng tiếng Việt ngay trên máy nhà.",
+   "loi": "Hai, VieNeu đọc giọng Việt ngay trên máy nhà.",
+   "giong": "nam",
+   "loi_en": "Two, VieNeu voices it right on my PC.",
    "tieu_de": "Bước 2",
    "hinh": [
     "nha"
    ],
    "nhan": [
     "VieNeu",
-    "Không tốn phí"
+    "Máy nhà"
    ]
   },
   {
-   "loi": "Bước ba: code vẽ hình, ghép phụ đề, chuẩn âm lượng.",
+   "loi": "Ba, code vẽ hình, ghép phụ đề, chuẩn âm lượng.",
+   "giong": "nam",
+   "loi_en": "Three, code draws, adds subtitles, levels audio.",
    "tieu_de": "Bước 3",
    "hinh": [
     "bieu-do"
@@ -59,7 +77,9 @@
    ]
   },
   {
-   "loi": "Bước bốn: cổng kiểm soát từng clip trước khi lưu.",
+   "loi": "Bốn, cổng kiểm soát từng clip trước khi lưu.",
+   "giong": "nam",
+   "loi_en": "Four, a gate checks every clip before saving.",
    "tieu_de": "Bước 4",
    "hinh": [
     "khien"
@@ -69,8 +89,9 @@
    ]
   },
   {
-   "loi": "Sai logo, thiếu tiếng, tràn chữ là bị chặn lại.",
-   "chuong": "03 Cổng kiểm",
+   "loi": "Cổng kiểm chặn những lỗi gì?",
+   "giong": "nu",
+   "loi_en": "What does the gate block?",
    "tieu_de": "Bị chặn",
    "hinh": [
     "khien",
@@ -83,26 +104,29 @@
    ]
   },
   {
-   "loi": "Hôm nay một kênh đã xong 177 trên 200 clip.",
-   "chuong": "04 Số thật",
-   "tieu_de": "Smile Motor",
-   "so": "177/200",
+   "loi": "Hôm nay một kênh xong 177 trên 200 clip, vài clip bị chặn phải sửa.",
+   "giong": "nam",
+   "loi_en": "Today one channel hit 177 of 200, a few got blocked.",
+   "tieu_de": "Số thật",
    "hinh": [
     "bieu-do"
-   ]
+   ],
+   "so": "177/200"
   },
   {
-   "loi": "Vài clip bị cổng chặn, mình phải sửa rồi chạy lại.",
-   "tieu_de": "Lỗi thật",
+   "loi": "Máy làm hết, người còn làm gì?",
+   "giong": "nu",
+   "loi_en": "If machines do it all, what's left for people?",
+   "tieu_de": "Người làm gì",
    "hinh": [
-    "tay",
-    "dong-ho"
+    "bong-den"
    ]
   },
   {
-   "loi": "Máy không nghĩ thay mình. Nó làm phần lặp lại.",
-   "chuong": "05 Bài học",
-   "tieu_de": "Nghĩ: người",
+   "loi": "Người nghĩ đề và duyệt. Máy làm phần lặp lại.",
+   "giong": "nam",
+   "loi_en": "People pick topics and approve. Machines repeat.",
+   "tieu_de": "Người nghĩ",
    "hinh": [
     "bong-den",
     "chip-ai"
@@ -113,18 +137,13 @@
    ]
   },
   {
-   "loi": "Doanh nghiệp muốn dây chuyền như vậy, tìm CoreSol.",
+   "loi": "Doanh nghiệp muốn dây chuyền như vậy thì tìm CoreSol nhé.",
+   "giong": "nu",
+   "loi_en": "Want this for your business? Find CoreSol.",
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha",
     "ten-lua"
-   ]
-  },
-  {
-   "loi": "Theo dõi kênh, mai mình mở từng khâu cho xem.",
-   "tieu_de": "Theo dõi",
-   "hinh": [
-    "tim"
    ]
   }
  ]

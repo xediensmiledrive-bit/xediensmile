@@ -1,0 +1,109 @@
+{
+ "ten": "Google Flow và Veo: tốn bao nhiêu tín dụng một clip",
+ "so_de": 3,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm clip bằng Google Flow tốn bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "How much does a Google Flow clip cost?",
+   "tieu_de": "Google Flow",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Mình dùng Veo 3.1 Lite: mười tín dụng một cảnh tám giây.",
+   "giong": "nam",
+   "loi_en": "With Veo 3.1 Lite: ten credits per 8-second scene.",
+   "tieu_de": "10 tín dụng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "nhan": [
+    "Veo 3.1 Lite",
+    "8 giây"
+   ],
+   "so": "10/cảnh"
+  },
+  {
+   "loi": "Một clip chín cảnh hết khoảng một trăm tín dụng.",
+   "giong": "nam",
+   "loi_en": "A nine-scene clip takes about a hundred.",
+   "tieu_de": "~100/clip",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "~100"
+  },
+  {
+   "loi": "Gói Pro được bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "And the Pro plan gives?",
+   "tieu_de": "Gói Pro",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Tài khoản của mình được 1.050 tín dụng mỗi tháng.",
+   "giong": "nam",
+   "loi_en": "My account gets 1,050 credits a month.",
+   "tieu_de": "1.050/tháng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "1.050"
+  },
+  {
+   "loi": "Tức là chỉ khoảng mười clip một tháng.",
+   "giong": "nam",
+   "loi_en": "That's only about ten clips a month.",
+   "tieu_de": "~10 clip",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Vậy hết tín dụng thì sao?",
+   "giong": "nu",
+   "loi_en": "What happens when credits run out?",
+   "tieu_de": "Hết tín dụng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Dừng, chờ tháng sau. Nên Flow chỉ dùng cho kênh cần hình thật.",
+   "giong": "nam",
+   "loi_en": "Stop and wait. So Flow is only for channels needing real footage.",
+   "tieu_de": "Chọn đúng việc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Clip giải thích thì mình vẽ bằng code, gần như không tốn.",
+   "giong": "nam",
+   "loi_en": "Explainers are drawn by code, almost free.",
+   "tieu_de": "Vẽ code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Tính chi phí AI cho doanh nghiệp, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI costs worked out? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha",
+    "tien"
+   ]
+  }
+ ]
+}

@@ -74,7 +74,7 @@
       const L = V.xepPhuDe(ctx, chu, '700 52px "Be Vietnam Pro"', 800); const w = L.w + 90, h = L.h + 40, y = Math.min(1460, 1530 - h / 2) + (1 - de.ra(v)) * 20;
       ctx.fillStyle = 'rgba(10,14,35,.78)'; V.boTron(ctx, p.x - w / 2, y - h / 2, w, h, 24); ctx.fill();
       ctx.fillStyle = '#ffc94a'; V.boTron(ctx, p.x - w / 2, y - h / 2, 12, h, 6); ctx.fill();
-      V.vietChu(ctx, chu, p.x + 6, y + 2, { font: L.font, dong: L.dong, dongCao: L.lh, mau: '#fff' }); ctx.restore();
+      V.vietPhuDe(ctx, L, p.x + 6, y + 2, { mau: '#fff' }); ctx.restore();
     },
   };
 })();

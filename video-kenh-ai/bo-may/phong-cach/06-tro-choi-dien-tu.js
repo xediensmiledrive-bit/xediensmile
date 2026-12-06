@@ -71,7 +71,7 @@
       if (v <= 0) return; const L = V.xepPhuDe(ctx, chu, VT(60), 760); const x = 60, w = 840, h = Math.max(150, L.h + 60), y = Math.min(1390, 1540 - h);
       ctx.fillStyle = '#0c0820'; ctx.fillRect(x, y, w, h); ctx.strokeStyle = '#fff'; ctx.lineWidth = 6; ctx.strokeRect(x + 8, y + 8, w - 16, h - 16);
       const n = Array.from(chu).length, hien = Math.round(n * kep(doan(st.lt, 0, .9))); let dem = 0; const dong = L.dong.map(d => { const a = Array.from(d); const lay = Math.max(0, Math.min(a.length, hien - dem)); dem += a.length + 1; return a.slice(0, lay).join(''); });
-      V.vietChu(ctx, chu, x + 36, y + h / 2, { font: L.font, dong, dongCao: L.lh, mau: '#fff', canh: 'left' });
+      V.vietPhuDe(ctx, L, x + 36, y + h / 2, { dong, mau: '#fff', canh: 'left' });
       if (Math.floor(st.t * 3) % 2) { ctx.fillStyle = '#ffcf3f'; ctx.beginPath(); ctx.moveTo(x + w - 50, y + h - 42); ctx.lineTo(x + w - 26, y + h - 42); ctx.lineTo(x + w - 38, y + h - 28); ctx.fill(); }
     },
     phu(ctx, st) {

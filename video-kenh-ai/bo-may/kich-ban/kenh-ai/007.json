@@ -1,0 +1,94 @@
+{
+ "ten": "Chuẩn âm lượng -14 LUFS là gì, vì sao clip bạn bị nhỏ",
+ "so_de": 7,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao clip mình nghe nhỏ hơn người ta?",
+   "giong": "nu",
+   "loi_en": "Why is my clip quieter than others?",
+   "tieu_de": "Clip nhỏ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Vì chưa chuẩn âm lượng. Mức hay dùng là trừ mười bốn LUFS.",
+   "giong": "nam",
+   "loi_en": "It isn't normalized. Common target: minus 14 LUFS.",
+   "tieu_de": "-14 LUFS",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "-14 LUFS"
+  },
+  {
+   "loi": "LUFS là gì?",
+   "giong": "nu",
+   "loi_en": "What's LUFS?",
+   "tieu_de": "LUFS",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Là độ to mà tai người cảm nhận, không chỉ là đỉnh sóng.",
+   "giong": "nam",
+   "loi_en": "Loudness as ears hear it, not just peaks.",
+   "tieu_de": "Tai nghe",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Nền tảng tự giảm clip quá to, nhưng clip nhỏ thì để nguyên.",
+   "giong": "nam",
+   "loi_en": "Platforms turn loud clips down, but leave quiet ones.",
+   "tieu_de": "Nhỏ thì thiệt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mình cho máy chuẩn hóa mọi clip trước khi xuất.",
+   "giong": "nam",
+   "loi_en": "I normalize every clip before export.",
+   "tieu_de": "Tự chuẩn",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Có cần kiểm lại không?",
+   "giong": "nu",
+   "loi_en": "Still need to check?",
+   "tieu_de": "Kiểm lại",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm đo lại sau khi xuất, lệch là báo.",
+   "giong": "nam",
+   "loi_en": "The gate re-measures after export and flags drift.",
+   "tieu_de": "Cổng kiểm",
+   "hinh": [
+    "khien",
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Muốn cổng kiểm cho nội dung công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want quality gates for your content? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "ten": "B-roll AI hay B-roll quay thật, khi nào dùng gì",
+ "so_de": 13,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "B-roll nên dùng AI hay quay thật?",
+   "giong": "nu",
+   "loi_en": "B-roll: AI or real footage?",
+   "tieu_de": "B-roll",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Bán sản phẩm thật thì quay thật.",
+   "giong": "nam",
+   "loi_en": "Selling a real product? Shoot it for real.",
+   "tieu_de": "Sản phẩm: quay thật",
+   "hinh": [
+    "cua-hang"
+   ]
+  },
+  {
+   "loi": "Khách cần thấy đúng món họ sẽ nhận.",
+   "giong": "nam",
+   "loi_en": "Customers must see what they'll get.",
+   "tieu_de": "Đúng món",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Còn khi nào dùng AI?",
+   "giong": "nu",
+   "loi_en": "When does AI fit?",
+   "tieu_de": "Khi nào AI",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cảnh minh họa ý tưởng, khó quay hoặc quá tốn để quay.",
+   "giong": "nam",
+   "loi_en": "Concept shots that are hard or costly to film.",
+   "tieu_de": "Cảnh khó quay",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Mình đang soạn năm mươi cảnh quay thật cho đội dựng.",
+   "giong": "nam",
+   "loi_en": "I'm drafting fifty real shots for the editing team.",
+   "tieu_de": "50 cảnh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "50"
+  },
+  {
+   "loi": "Trộn cả hai được không?",
+   "giong": "nu",
+   "loi_en": "Can you mix them?",
+   "tieu_de": "Trộn",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Được, nhưng đừng để AI giả làm sản phẩm thật.",
+   "giong": "nam",
+   "loi_en": "Yes, but never let AI fake the real product.",
+   "tieu_de": "Đừng giả",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần kịch bản B-roll cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a B-roll plan? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

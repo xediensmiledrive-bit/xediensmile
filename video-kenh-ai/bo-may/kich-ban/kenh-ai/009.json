@@ -1,0 +1,98 @@
+{
+ "ten": "Một kịch bản, năm hook, năm video",
+ "so_de": 9,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một kịch bản làm được năm video?",
+   "giong": "nu",
+   "loi_en": "One script, five videos?",
+   "tieu_de": "5 hook",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Giữ phần thân, chỉ đổi câu mở đầu.",
+   "giong": "nam",
+   "loi_en": "Keep the body, change only the opener.",
+   "tieu_de": "Đổi câu đầu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ba giây đầu quyết định người xem có ở lại.",
+   "giong": "nam",
+   "loi_en": "The first three seconds decide if viewers stay.",
+   "tieu_de": "3 giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "3 giây"
+  },
+  {
+   "loi": "Hook kiểu gì?",
+   "giong": "nu",
+   "loi_en": "What kinds of hooks?",
+   "tieu_de": "Kiểu hook",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan": [
+    "Câu hỏi",
+    "Con số",
+    "Lỗi sai"
+   ]
+  },
+  {
+   "loi": "Một câu hỏi, một con số thật, hoặc một lỗi mình từng mắc.",
+   "giong": "nam",
+   "loi_en": "A question, a real number, or a mistake I made.",
+   "tieu_de": "Ba kiểu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Mỗi bản đăng cách nhau vài ngày, rồi so lượt xem.",
+   "giong": "nam",
+   "loi_en": "Post them days apart, then compare views.",
+   "tieu_de": "So sánh",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có bị coi là trùng lặp không?",
+   "giong": "nu",
+   "loi_en": "Won't it count as duplicate?",
+   "tieu_de": "Trùng lặp?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đổi cả khuôn hình và câu mở, đừng đăng y hệt.",
+   "giong": "nam",
+   "loi_en": "Change visuals and opener, never post identical.",
+   "tieu_de": "Đừng y hệt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn thử hook cho sản phẩm của bạn, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Test hooks for your product? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

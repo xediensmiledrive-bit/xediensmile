@@ -1,0 +1,96 @@
+{
+ "ten": "CapCut kết hợp AI: quy trình nhanh nhất",
+ "so_de": 11,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dùng CapCut thì AI giúp được khúc nào?",
+   "giong": "nu",
+   "loi_en": "Where does AI help with CapCut?",
+   "tieu_de": "CapCut",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "AI viết kịch bản và chia cảnh trước khi mở CapCut.",
+   "giong": "nam",
+   "loi_en": "AI writes and splits scenes before you open it.",
+   "tieu_de": "Trước khi dựng",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Giọng đọc làm sẵn từng câu, kéo vào là khớp.",
+   "giong": "nam",
+   "loi_en": "Voice lines ready per sentence, just drop in.",
+   "tieu_de": "Giọng sẵn",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Phụ đề thì sao?",
+   "giong": "nu",
+   "loi_en": "Subtitles?",
+   "tieu_de": "Phụ đề",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "CapCut có tự tạo phụ đề, nhưng phải soát lại dấu.",
+   "giong": "nam",
+   "loi_en": "CapCut auto-captions, but check the accents.",
+   "tieu_de": "Soát dấu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Làm vài clip thì CapCut nhanh. Làm hàng trăm thì nên dựng bằng code.",
+   "giong": "nam",
+   "loi_en": "For a few clips, CapCut. For hundreds, code.",
+   "tieu_de": "Vài clip hay trăm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Vài clip: CapCut",
+    "Trăm clip: code"
+   ]
+  },
+  {
+   "loi": "Vậy chọn sao?",
+   "giong": "nu",
+   "loi_en": "So how to choose?",
+   "tieu_de": "Chọn sao",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Đếm số clip mỗi tuần rồi chọn công cụ.",
+   "giong": "nam",
+   "loi_en": "Count weekly clips, then pick the tool.",
+   "tieu_de": "Đếm trước",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp cần chọn công cụ AI, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Choosing AI tools for business? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

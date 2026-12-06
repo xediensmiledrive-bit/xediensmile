@@ -120,7 +120,18 @@
     if (!kq) { for (let px = px0; px >= Math.floor(px0 * coToiThieu) && !kq; px -= 2) { const r = thu(px, toiDaDong); if (r.w <= rong) kq = { ...r, px }; } }
     if (!kq) { const r = thu(px0, toiDaDong); const px = Math.floor(px0 * rong / r.w); kq = { ...thu(px, toiDaDong), px }; }
     ctx.restore(); const lh = Math.round(kq.px * 1.22);
-    return { font: kq.f, dong: kq.dong, lh, w: kq.w, h: lh * kq.dong.length, px: kq.px };
+    const L = { font: kq.f, dong: kq.dong, lh, w: kq.w, h: lh * kq.dong.length, px: kq.px, hVi: lh * kq.dong.length };
+    // Bản 1.4: phụ đề song ngữ. Khung đặt VVC._loiEn = c.loi_en trước khi gọi phuDe.
+    const en = window.VVC && window.VVC._loiEn;
+    if (en) { const pe = Math.max(26, Math.round(px0 * .72)), fe = font.replace(/\b(700|800|900|600)\b/, '500').replace(/\d+px/, pe + 'px');
+      ctx.save(); ctx.font = fe; const de2 = ngatDong(ctx, en, rong).slice(0, 2); const we = Math.max(...de2.map(d => ctx.measureText(d).width)); ctx.restore();
+      const lhe = Math.round(pe * 1.2), gap = Math.round(px0 * .28); L.en = { dong: de2, font: fe, lh: lhe, gap }; L.w = Math.max(L.w, Math.min(we, rong)); L.h += gap + lhe * de2.length; }
+    return L;
+  }
+  // Vẽ khối phụ đề (Việt + Anh nếu có) căn giữa theo y. k như vietChu; k.dong thay dòng Việt (gõ chữ dần).
+  function vietPhuDe(ctx, L, x, y, k = {}) {
+    const top = y - L.h / 2; vietChu(ctx, '', x, top + L.hVi / 2, { ...k, font: L.font, dong: k.dong || L.dong, dongCao: L.lh });
+    if (L.en) { ctx.save(); ctx.globalAlpha *= k.doMoEn ?? .78; vietChu(ctx, '', x, top + L.hVi + L.en.gap + L.en.lh * L.en.dong.length / 2, { ...k, font: L.en.font, dong: L.en.dong, dongCao: L.en.lh, mau: k.mauEn || k.mau }); ctx.restore(); }
   }
   // Chữ hiện dần theo ký tự (gõ máy / viết tay)
   function catChu(chu, p) { const a = Array.from(chu); return a.slice(0, Math.round(a.length * kep(p))).join(''); }
@@ -233,6 +244,6 @@
     await Promise.all(FONT.map(async ([ten, tep, nang]) => { const f = new FontFace(ten, `url(${goc}/${tep})`, { weight: nang }); await f.load(); document.fonts.add(f); }));
   }
 
-  window.VVC = { W, H, AN_TOAN, kep, lerp, de, doan, ngauNhien, bam, HINH, veHinh, veHinhDan, ngatDong, vietChu, xepPhuDe, catChu, boTron, vanGiay, hatPhim, lapThoiGian, canhTai, boCuc, duongVN, DIA_DANH, viTriBanDo, taoBut, veDaoCu, veNguoi, bauKhi, napFont, soAmTiet };
+  window.VVC = { W, H, AN_TOAN, kep, lerp, de, doan, ngauNhien, bam, HINH, veHinh, veHinhDan, ngatDong, vietChu, xepPhuDe, vietPhuDe, catChu, boTron, vanGiay, hatPhim, lapThoiGian, canhTai, boCuc, duongVN, DIA_DANH, viTriBanDo, taoBut, veDaoCu, veNguoi, bauKhi, napFont, soAmTiet };
   window.PC = window.PC || {};
 })();

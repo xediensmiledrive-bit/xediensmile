@@ -95,7 +95,7 @@
       if (st.dangCat) { ctx.restore(); st.dangCat = false; }
       ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu, '700 50px "Be Vietnam Pro"', 800); const w = L.w + 90, h = L.h + 34, y = Math.min(1460, 1530 - h / 2);
       ctx.fillStyle = '#1e2235'; V.boTron(ctx, p.x - w / 2, y - h / 2, w, h, Math.min(44, h / 2)); ctx.fill();
-      V.vietChu(ctx, chu, p.x, y + 2, { font: L.font, dong: L.dong, dongCao: L.lh, mau: '#fff' }); ctx.restore();
+      V.vietPhuDe(ctx, L, p.x, y + 2, { mau: '#fff' }); ctx.restore();
     },
     phu(ctx, st) {
       if (st.dangCat) { ctx.restore(); st.dangCat = false; }

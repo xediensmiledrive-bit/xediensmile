@@ -1,0 +1,93 @@
+{
+ "ten": "Dựng video podcast từ file ghi âm",
+ "so_de": 19,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chỉ có file ghi âm, làm video được không?",
+   "giong": "nu",
+   "loi_en": "Only audio? Can that be a video?",
+   "tieu_de": "Từ ghi âm",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Được. Đầu tiên bóc lời thành chữ.",
+   "giong": "nam",
+   "loi_en": "Yes. First transcribe it.",
+   "tieu_de": "Bóc lời",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Rồi chọn đoạn hay nhất, dài chừng ba mươi giây.",
+   "giong": "nam",
+   "loi_en": "Then pick the best thirty seconds.",
+   "tieu_de": "Đoạn hay",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "30 giây"
+  },
+  {
+   "loi": "Hình thì sao, không có mặt người?",
+   "giong": "nu",
+   "loi_en": "Visuals, with no face on camera?",
+   "tieu_de": "Không mặt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Dùng sóng âm, phụ đề lớn và vài hình minh họa.",
+   "giong": "nam",
+   "loi_en": "Waveform, big captions, a few illustrations.",
+   "tieu_de": "Sóng âm",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Phụ đề tiếng Việt kèm tiếng Anh để mở rộng người xem.",
+   "giong": "nam",
+   "loi_en": "Vietnamese plus English captions widen the audience.",
+   "tieu_de": "Hai thứ tiếng",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Âm thanh ồn thì sao?",
+   "giong": "nu",
+   "loi_en": "Noisy audio?",
+   "tieu_de": "Ồn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lọc ồn rồi chuẩn âm lượng trước khi dựng.",
+   "giong": "nam",
+   "loi_en": "Denoise and normalize before editing.",
+   "tieu_de": "Lọc ồn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Biến buổi nói chuyện thành clip, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Turn talks into clips? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

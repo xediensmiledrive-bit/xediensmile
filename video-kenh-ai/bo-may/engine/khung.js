@@ -51,7 +51,7 @@
 
     if (c.loi && S.phuDe && kb.phu_de !== false) {
       const pv = V.doan(st.lt, 0, .25), pr = V.doan(.22 - st.conLai, 0, .22);
-      S.phuDe(ctx, c.loi, bc.phuDe, pv, pr, st);
+      V._loiEn = kb.phu_de_en === false ? null : (c.loi_en || null); S.phuDe(ctx, c.loi, bc.phuDe, pv, pr, st); V._loiEn = null;
     }
     if ((c.bau_khi || []).includes('mua')) S.bauKhi ? S.bauKhi(ctx, 'mua', st) : V.bauKhi(ctx, 'mua', st.t);
     if (S.phu) S.phu(ctx, st);

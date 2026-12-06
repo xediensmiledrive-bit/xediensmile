@@ -81,7 +81,7 @@
     phuDe(ctx, chu, p, v, r) {
       if (v <= 0 || r >= 1) return; ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu, '800 50px "Be Vietnam Pro"', 800); const w = L.w + 90, h = L.h + 36, y = Math.min(1480, 1520 - h / 2) + (1 - de.nay(v)) * 30;
       ctx.fillStyle = '#b9b0a4'; V.boTron(ctx, p.x - w / 2, y - h / 2 + 12, w, h, 22); ctx.fill(); ctx.fillStyle = '#fffaf2'; V.boTron(ctx, p.x - w / 2, y - h / 2, w, h, 22); ctx.fill();
-      V.vietChu(ctx, chu, p.x, y + 2, { font: L.font, dong: L.dong, dongCao: L.lh, mau: '#33302c' }); ctx.restore();
+      V.vietPhuDe(ctx, L, p.x, y + 2, { mau: '#33302c' }); ctx.restore();
     },
     phu(ctx) { // làm tối bốn góc cho cảm giác ống kính mô hình
       const g = ctx.createRadialGradient(W / 2, 1150, 400, W / 2, 1150, 1300); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(20,20,40,.35)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);

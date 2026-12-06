@@ -1,0 +1,109 @@
+{
+ "ten": "Dựng clip dọc từ một câu lệnh, làm thật cho xem",
+ "so_de": 2,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chỉ một câu lệnh mà ra được clip dọc sao?",
+   "giong": "nu",
+   "loi_en": "One prompt to a vertical clip? Really?",
+   "tieu_de": "Một câu lệnh",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Được, nếu phía sau có sẵn một bộ máy.",
+   "giong": "nam",
+   "loi_en": "Yes, if there's an engine behind it.",
+   "tieu_de": "Có bộ máy",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Câu lệnh của mình chỉ nói đề, kênh và khuôn.",
+   "giong": "nam",
+   "loi_en": "My prompt only states topic, channel, template.",
+   "tieu_de": "Câu lệnh",
+   "hinh": [
+    "nguoi"
+   ],
+   "nhan": [
+    "Đề",
+    "Kênh",
+    "Khuôn"
+   ]
+  },
+  {
+   "loi": "AI viết mười câu ngắn, mỗi câu là một cảnh.",
+   "giong": "nam",
+   "loi_en": "AI writes ten short lines, one per scene.",
+   "tieu_de": "10 cảnh",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Hình lấy ở đâu ra?",
+   "giong": "nu",
+   "loi_en": "Where do the visuals come from?",
+   "tieu_de": "Hình ở đâu",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Vẽ bằng code, nên không tốn tiền tạo ảnh.",
+   "giong": "nam",
+   "loi_en": "Drawn by code, so no image credits spent.",
+   "tieu_de": "Vẽ bằng code",
+   "hinh": [
+    "chip-ai",
+    "tien"
+   ]
+  },
+  {
+   "loi": "Giọng đọc chạy trên máy nhà, khớp từng cảnh.",
+   "giong": "nam",
+   "loi_en": "Voice runs locally, synced per scene.",
+   "tieu_de": "Khớp giọng",
+   "hinh": [
+    "nha",
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Phần nào vẫn phải làm tay?",
+   "giong": "nu",
+   "loi_en": "What's still manual?",
+   "tieu_de": "Còn làm tay",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Đọc lại kịch bản và xem tờ soát trước khi xuất.",
+   "giong": "nam",
+   "loi_en": "Reading the script and checking proofs.",
+   "tieu_de": "Soát tay",
+   "hinh": [
+    "tay",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn dựng bộ máy này cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want this engine for your company? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

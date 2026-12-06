@@ -1,0 +1,93 @@
+{
+ "ten": "Chèn logo, intro, outro tự động cho cả loạt",
+ "so_de": 16,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba trăm clip chèn logo bằng tay chắc mệt lắm?",
+   "giong": "nu",
+   "loi_en": "Adding logos to 300 clips by hand must hurt?",
+   "tieu_de": "Chèn logo",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Nên mình để máy chèn theo luật từng kênh.",
+   "giong": "nam",
+   "loi_en": "So the machine does it by channel rules.",
+   "tieu_de": "Theo luật kênh",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Logo chỉ ở góc phải, đúng thương hiệu clip nói tới.",
+   "giong": "nam",
+   "loi_en": "Logo top-right only, matching the clip's brand.",
+   "tieu_de": "Góc phải",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Intro, outro thì sao?",
+   "giong": "nu",
+   "loi_en": "Intros and outros?",
+   "tieu_de": "Intro outro",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Một tệp kết cho mỗi kênh, máy ghép vào cuối.",
+   "giong": "nam",
+   "loi_en": "One outro per channel, appended by the machine.",
+   "tieu_de": "Kết theo kênh",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Lỡ chèn nhầm kênh thì sao?",
+   "giong": "nu",
+   "loi_en": "What if it's the wrong channel?",
+   "tieu_de": "Nhầm kênh",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm chặn lại, không cho xuất.",
+   "giong": "nam",
+   "loi_en": "The gate blocks the export.",
+   "tieu_de": "Chặn",
+   "hinh": [
+    "khien",
+    "cua"
+   ]
+  },
+  {
+   "loi": "Kênh này thì không gắn logo thương hiệu khác.",
+   "giong": "nam",
+   "loi_en": "This channel carries no other brand's logo.",
+   "tieu_de": "Không gắn bừa",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn tự động hóa khâu thương hiệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Automate branding? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

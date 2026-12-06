@@ -1,0 +1,93 @@
+{
+ "ten": "Làm video giải thích bằng chữ và số động",
+ "so_de": 14,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Clip giải thích không cần quay có hay không?",
+   "giong": "nu",
+   "loi_en": "Can no-filming explainers be good?",
+   "tieu_de": "Không cần quay",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Được, nếu chữ và số chuyển động đúng nhịp lời đọc.",
+   "giong": "nam",
+   "loi_en": "Yes, if text and numbers move with the voice.",
+   "tieu_de": "Đúng nhịp",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Mỗi câu một ý, mỗi cảnh một con số.",
+   "giong": "nam",
+   "loi_en": "One idea per line, one number per scene.",
+   "tieu_de": "Một ý một cảnh",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Số liệu lấy ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where do numbers come from?",
+   "tieu_de": "Số ở đâu",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Chỉ lấy từ nguồn thật. Không có nguồn thì bỏ số.",
+   "giong": "nam",
+   "loi_en": "Only real sources. No source, no number.",
+   "tieu_de": "Không bịa số",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Biểu đồ đếm lên giúp người xem nhớ con số.",
+   "giong": "nam",
+   "loi_en": "Counting-up charts help viewers remember.",
+   "tieu_de": "Đếm lên",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Kênh này dùng bao nhiêu kiểu hình?",
+   "giong": "nu",
+   "loi_en": "How many styles does this channel use?",
+   "tieu_de": "Mấy khuôn",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Bốn khuôn xoay vòng, để không bị coi là lặp lại.",
+   "giong": "nam",
+   "loi_en": "Four rotating templates, to avoid looking repetitive.",
+   "tieu_de": "4 khuôn",
+   "hinh": [
+    "sao"
+   ],
+   "so": "4"
+  },
+  {
+   "loi": "Muốn video giải thích cho sản phẩm, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want an explainer for your product? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "ten": "Remotion: dựng video bằng code, người không rành cũng làm được",
+ "so_de": 5,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Remotion là gì vậy anh?",
+   "giong": "nu",
+   "loi_en": "What's Remotion?",
+   "tieu_de": "Remotion",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Là thư viện dựng video bằng React, mỗi khung là một trang web.",
+   "giong": "nam",
+   "loi_en": "A React library where each frame is a web page.",
+   "tieu_de": "React",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Không biết code thì dùng được không?",
+   "giong": "nu",
+   "loi_en": "Can non-coders use it?",
+   "tieu_de": "Không biết code?",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Được, nếu để AI viết code và mình chỉ mô tả.",
+   "giong": "nam",
+   "loi_en": "Yes, let AI write code while you describe.",
+   "tieu_de": "Để AI viết",
+   "hinh": [
+    "chip-ai",
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Mình dùng cách tương tự: vẽ canvas rồi chụp từng khung.",
+   "giong": "nam",
+   "loi_en": "I do something similar: draw canvas, capture frames.",
+   "tieu_de": "Cách của mình",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Ưu điểm là dựng lại y hệt, đổi chữ là ra bản mới.",
+   "giong": "nam",
+   "loi_en": "Plus: exact re-renders, change text for a new cut.",
+   "tieu_de": "Dựng lại y hệt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Nhược điểm thì sao?",
+   "giong": "nu",
+   "loi_en": "Downsides?",
+   "tieu_de": "Nhược điểm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lúc đầu mất công làm khuôn, về sau mới nhàn.",
+   "giong": "nam",
+   "loi_en": "Templates take effort up front, then it's easy.",
+   "tieu_de": "Công đầu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần khuôn video riêng cho thương hiệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need branded video templates? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

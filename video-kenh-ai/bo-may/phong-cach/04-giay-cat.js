@@ -34,7 +34,7 @@
       ctx.save(); ctx.translate(x, y); ctx.rotate(k.xoay || 0); ctx.scale(k.co || 1, k.co || 1);
       bong(ctx, () => { ctx.fillStyle = k.nen || '#f7eedb'; V.boTron(ctx, -w / 2, -h / 2, w, h, 8); ctx.fill(); }, 5, 7, .3);
       ctx.setLineDash([7, 6]); ctx.strokeStyle = 'rgba(90,60,40,.45)'; ctx.lineWidth = 2.2; V.boTron(ctx, -w / 2 + 8, -h / 2 + 8, w - 16, h - 16, 5); ctx.stroke(); ctx.setLineDash([]);
-      V.vietChu(ctx, chu, 0, 3, { font: L.font, dong: L.dong, dongCao: L.lh, mau: k.mau || '#3a2418' }); ctx.restore(); return h; }
+      V.vietPhuDe(ctx, L, 0, 3, { mau: k.mau || '#3a2418' }); ctx.restore(); return h; }
     ctx.save(); ctx.font = k.font; let w = ctx.measureText(chu).width + k.dem * 2; const h = k.cao; if (k.toiDa && w > k.toiDa) { const px = parseInt(/(\d+)px/.exec(k.font)[1]); ctx.font = k.font.replace(/\d+px/, Math.floor(px * (k.toiDa - k.dem * 2) / (w - k.dem * 2)) + 'px'); w = k.toiDa; }
     ctx.translate(x, y); ctx.rotate(k.xoay || 0); ctx.scale(k.co || 1, k.co || 1);
     bong(ctx, () => { ctx.fillStyle = k.nen || '#f7eedb'; V.boTron(ctx, -w / 2, -h / 2, w, h, 8); ctx.fill(); }, 5, 7, .3);

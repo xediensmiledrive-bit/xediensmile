@@ -1,0 +1,92 @@
+{
+ "ten": "Từ bài viết thành video trong 5 phút",
+ "so_de": 18,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có bài viết sẵn, làm video nhanh được không?",
+   "giong": "nu",
+   "loi_en": "Got an article. Can it become a video fast?",
+   "tieu_de": "Bài thành clip",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Được. AI rút bài thành mười câu ngắn.",
+   "giong": "nam",
+   "loi_en": "Yes. AI boils it down to ten short lines.",
+   "tieu_de": "10 câu",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mỗi câu chọn một hình và một con số nếu có.",
+   "giong": "nam",
+   "loi_en": "Each line gets a visual and a number if any.",
+   "tieu_de": "Hình và số",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Số trong bài có tin được không?",
+   "giong": "nu",
+   "loi_en": "Can you trust the article's numbers?",
+   "tieu_de": "Tin số?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mình giữ đường dẫn nguồn trong kịch bản để soát.",
+   "giong": "nam",
+   "loi_en": "I keep the source link in the script to verify.",
+   "tieu_de": "Giữ nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Giọng đọc và dựng chạy trên máy nhà vài phút là xong.",
+   "giong": "nam",
+   "loi_en": "Voice and render run locally in minutes.",
+   "tieu_de": "Vài phút",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Bài dài thì sao?",
+   "giong": "nu",
+   "loi_en": "Long articles?",
+   "tieu_de": "Bài dài",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cắt thành loạt clip, mỗi clip một ý chính.",
+   "giong": "nam",
+   "loi_en": "Split into a series, one key idea each.",
+   "tieu_de": "Thành loạt",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Muốn biến kho bài viết thành video, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Turn your articles into videos? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

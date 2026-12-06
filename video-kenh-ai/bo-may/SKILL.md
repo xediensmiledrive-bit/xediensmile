@@ -5,7 +5,7 @@ description: Dựng video dọc 9:16 vẽ hoàn toàn bằng code (canvas HTML +
 
 # Video vẽ bằng code: 10 phong cách
 
-**Phiên bản 1.3 (07/12/2026 00h10).** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
+**Phiên bản 1.4 (07/12/2026 00h15).** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
 
 Dùng khi cần clip dọc giải thích, kể chuyện, số liệu mà KHÔNG cần quay hay tạo ảnh AI: kênh CoreSol, Kênh AI, Smile (kể chuyện thương hiệu, số liệu), hoanhi. Mọi hình, chữ, biểu đồ, bản đồ, chuyển cảnh đều là code nên dựng lại y hệt mỗi lần, đổi phong cách chỉ đổi 1 chữ.
 
@@ -31,7 +31,7 @@ Kênh nên xoay 4-5 phong cách (luật YouTube 16/7/2026: khuôn lặp không k
 ```json
 { "ten": "...", "nguon": "https://...", "kenh": "smile|coresol|kenh-ai|hoanhi",
   "phong_cach": "04-giay-cat", "giong": "giong/<ten>", "nghi": 0.45,
-  "canh": [ { "loi": "câu đọc = phụ đề", "chuong": "01 Tên chương", "nen": "ngay|sang|chieu|dem",
+  "canh": [ { "loi": "câu đọc = phụ đề", "loi_en": "English subtitle line (tùy chọn, không đọc)", "chuong": "01 Tên chương", "nen": "ngay|sang|chieu|dem",
               "tieu_de": "...", "hinh": ["cua-hang","xe-dien"], "so": "2016",
               "nhan": ["JVC","DK Bike"], "du_lieu": [1,2,6], "bieu_do": "cot",
               "ban_do": [{"ten":"TP.HCM","noi":"tp-hcm","so":4}] } ] }
@@ -60,6 +60,7 @@ Cần: Node 18+, `npm i playwright` (hoặc Playwright có sẵn), ffmpeg/ffprob
 - `balamat`: clip nói về Chân Thật Balamat mới dùng logo + kết Balamat.
 - `hoanhi`: chỉ logo hoanhi, có Balamat là chặn. `coresol`, `kenh-ai`: chặn logo Balamat/hoanhi.
 - `thay-ky-tuan`: dựng bằng bộ máy này để đăng xen kẽ với clip Google Flow (anh nhắn 23:55 06/12). Máy chặn mọi logo góc, mọi đoạn kết, và chặn kịch bản thiếu câu chốt "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà".
+- `coresol`, `kenh-ai`: phụ đề song ngữ bắt buộc (anh dặn 07/12). Cảnh có `loi` mà thiếu `loi_en` thì máy in CẢNH BÁO.
 - `--nhap` chỉ để xem thử, KHÔNG đăng bản nháp.
 
 ## Cổng kiểm trước khi gửi anh

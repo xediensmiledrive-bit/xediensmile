@@ -64,7 +64,7 @@
     phuDe(ctx, chu, p, v, r, st) {
       if (v <= 0 || r >= 1) return; ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu, '700 italic 52px "Playfair Display"', 800); const y = Math.min(1440, 1500 - L.h / 2);
       ctx.fillStyle = MUC; ctx.fillRect(80, y - L.h / 2 - 34, 800, 2);
-      V.vietChu(ctx, chu, 80, y, { font: L.font, dong: L.dong, dongCao: L.lh, mau: MUC, canh: 'left' }); ctx.restore();
+      V.vietPhuDe(ctx, L, 80, y, { mau: MUC, canh: 'left' }); ctx.restore();
       if (st.kb.nguon) V.vietChu(ctx, 'Nguồn: ' + st.kb.nguon.replace(/^https?:\/\//, '').split('/')[0], 80, y + L.h / 2 + 34, { font: SANS(22), mau: PHU, canh: 'left' });
     },
   };

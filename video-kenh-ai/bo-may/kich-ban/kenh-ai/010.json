@@ -1,0 +1,97 @@
+{
+ "ten": "Dựng clip ngang và dọc từ cùng một nguồn",
+ "so_de": 10,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm cả clip ngang lẫn dọc có tốn gấp đôi công?",
+   "giong": "nu",
+   "loi_en": "Does horizontal plus vertical double the work?",
+   "tieu_de": "Ngang và dọc",
+   "hinh": [
+    "dien-thoai",
+    "may"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Không, nếu bố cục tính theo tỉ lệ chứ không cố định.",
+   "giong": "nam",
+   "loi_en": "Not if layout uses ratios, not fixed pixels.",
+   "tieu_de": "Theo tỉ lệ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Một kịch bản, máy xuất hai khổ: chín mười sáu và mười sáu chín.",
+   "giong": "nam",
+   "loi_en": "One script, two outputs: 9:16 and 16:9.",
+   "tieu_de": "2 khổ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "9:16",
+    "16:9"
+   ]
+  },
+  {
+   "loi": "Chữ có bị tràn không?",
+   "giong": "nu",
+   "loi_en": "Does text overflow?",
+   "tieu_de": "Tràn chữ?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có, nên khổ ngang chữ nằm một bên, hình một bên.",
+   "giong": "nam",
+   "loi_en": "Yes, so landscape puts text on one side, image on the other.",
+   "tieu_de": "Chia đôi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Clip ngang có đoạn kết riêng cho YouTube.",
+   "giong": "nam",
+   "loi_en": "Landscape gets its own YouTube ending.",
+   "tieu_de": "Kết riêng",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm có soát cả hai khổ không?",
+   "giong": "nu",
+   "loi_en": "Does the gate check both?",
+   "tieu_de": "Soát hai khổ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có, kiểm kích thước và nhìn khung cuối từng bản.",
+   "giong": "nam",
+   "loi_en": "Yes, it checks size and the last frame of each.",
+   "tieu_de": "Khung cuối",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần nội dung đa nền tảng cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need multi-platform content? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

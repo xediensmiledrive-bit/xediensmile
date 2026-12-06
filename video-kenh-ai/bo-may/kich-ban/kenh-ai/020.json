@@ -1,0 +1,105 @@
+{
+ "ten": "Mình làm 300 clip một chủ đề như thế nào",
+ "so_de": 20,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba trăm clip một chủ đề, bắt đầu từ đâu?",
+   "giong": "nu",
+   "loi_en": "300 clips on one topic. Where to start?",
+   "tieu_de": "300 clip",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "300",
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Từ danh sách đề: mười lăm nhóm, mỗi nhóm hai mươi đề.",
+   "giong": "nam",
+   "loi_en": "A topic list: fifteen groups of twenty.",
+   "tieu_de": "15 x 20",
+   "hinh": [
+    "cau-thang"
+   ],
+   "so": "15x20"
+  },
+  {
+   "loi": "Ai viết kịch bản?",
+   "giong": "nu",
+   "loi_en": "Who writes scripts?",
+   "tieu_de": "Ai viết",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "AI viết theo mẫu, mình đặt luật: không bịa số.",
+   "giong": "nam",
+   "loi_en": "AI writes from a template. My rule: no made-up numbers.",
+   "tieu_de": "Không bịa số",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mỗi clip là một cuộc trò chuyện hai giọng.",
+   "giong": "nam",
+   "loi_en": "Each clip is a two-voice conversation.",
+   "tieu_de": "Hai giọng",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ]
+  },
+  {
+   "loi": "Dựng hết mất bao lâu?",
+   "giong": "nu",
+   "loi_en": "How long to render all?",
+   "tieu_de": "Bao lâu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Máy nhà chạy qua đêm, sáng ra xem kết quả.",
+   "giong": "nam",
+   "loi_en": "The home PC runs overnight. Check in the morning.",
+   "tieu_de": "Qua đêm",
+   "hinh": [
+    "trang",
+    "may"
+   ]
+  },
+  {
+   "loi": "Có đăng hết một lần không?",
+   "giong": "nu",
+   "loi_en": "Post them all at once?",
+   "tieu_de": "Đăng ồ ạt?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Duyệt rồi mới đăng, rải đều mỗi ngày.",
+   "giong": "nam",
+   "loi_en": "No. Review first, then post a few daily.",
+   "tieu_de": "Rải đều",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần dây chuyền nội dung cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a content pipeline? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "ten": "Cắt khoảng lặng tự động cho clip nói",
+ "so_de": 6,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Clip nói hay bị lặng dài, cắt sao cho nhanh?",
+   "giong": "nu",
+   "loi_en": "Talking clips have long pauses. Quick fix?",
+   "tieu_de": "Khoảng lặng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Máy đo âm lượng, chỗ nào im quá nửa giây thì cắt.",
+   "giong": "nam",
+   "loi_en": "The machine cuts silences over half a second.",
+   "tieu_de": "Nửa giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "0,5 giây"
+  },
+  {
+   "loi": "ffmpeg có sẵn bộ lọc dò im lặng, không tốn tiền.",
+   "giong": "nam",
+   "loi_en": "ffmpeg has a free silence detector.",
+   "tieu_de": "ffmpeg",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cắt hết thì có bị gấp quá không?",
+   "giong": "nu",
+   "loi_en": "Doesn't cutting everything feel rushed?",
+   "tieu_de": "Gấp quá?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có. Mình giữ lại một chút đệm để còn hơi thở.",
+   "giong": "nam",
+   "loi_en": "Yes. I keep a little padding for breath.",
+   "tieu_de": "Giữ đệm",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Với giọng AI, mình cắt đầu cuối mỗi câu, giữ năm phần trăm giây.",
+   "giong": "nam",
+   "loi_en": "With AI voice, I trim each line, keeping 0.05s.",
+   "tieu_de": "0,05 giây",
+   "hinh": [
+    "dong-ho",
+    "nguoi"
+   ],
+   "so": "0,05s"
+  },
+  {
+   "loi": "Có cần nghe lại không?",
+   "giong": "nu",
+   "loi_en": "Should I still listen back?",
+   "tieu_de": "Nghe lại",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Luôn nghe lại vài câu. Máy chỉ đo, chưa biết nghe.",
+   "giong": "nam",
+   "loi_en": "Always. Machines measure, they don't listen.",
+   "tieu_de": "Nghe lại",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần quy trình dựng nhanh cho đội, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a faster editing workflow? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

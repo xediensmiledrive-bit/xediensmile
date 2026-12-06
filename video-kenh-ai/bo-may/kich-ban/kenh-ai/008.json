@@ -1,0 +1,92 @@
+{
+ "ten": "Làm thumbnail hàng loạt bằng AI",
+ "so_de": 8,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba trăm clip thì làm thumbnail sao kịp?",
+   "giong": "nu",
+   "loi_en": "Thumbnails for 300 clips? How?",
+   "tieu_de": "300 thumbnail",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Làm một khuôn, rồi để máy thay chữ và màu.",
+   "giong": "nam",
+   "loi_en": "Build one template, let the machine swap text and color.",
+   "tieu_de": "Một khuôn",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Chữ to, ít chữ, đọc được trên màn hình điện thoại.",
+   "giong": "nam",
+   "loi_en": "Big text, few words, readable on a phone.",
+   "tieu_de": "Chữ to",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Có dùng AI tạo ảnh không?",
+   "giong": "nu",
+   "loi_en": "Do you use AI images?",
+   "tieu_de": "Ảnh AI?",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có khi cần nền, nhưng chữ thì vẽ bằng code cho đúng dấu.",
+   "giong": "nam",
+   "loi_en": "Sometimes for backgrounds, but text is coded for correct accents.",
+   "tieu_de": "Chữ: code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "AI tạo ảnh hay viết sai dấu tiếng Việt.",
+   "giong": "nam",
+   "loi_en": "AI images often garble Vietnamese accents.",
+   "tieu_de": "Sai dấu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Xoay vòng nhiều mẫu có cần không?",
+   "giong": "nu",
+   "loi_en": "Should I rotate designs?",
+   "tieu_de": "Xoay mẫu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Nên. Vài mẫu xoay vòng để kênh không bị lặp khuôn.",
+   "giong": "nam",
+   "loi_en": "Yes, rotate a few so the channel isn't repetitive.",
+   "tieu_de": "Không lặp",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần bộ nhận diện cho kênh doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need channel branding for a business? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

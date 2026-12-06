@@ -1,0 +1,107 @@
+{
+ "ten": "Kiểm tra clip tự động trước khi đăng: cổng kiểm",
+ "so_de": 15,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cổng kiểm là gì vậy?",
+   "giong": "nu",
+   "loi_en": "What's a quality gate?",
+   "tieu_de": "Cổng kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Là bước máy tự soát, sai là không cho đi tiếp.",
+   "giong": "nam",
+   "loi_en": "An auto-check step. Fail, and it stops.",
+   "tieu_de": "Sai là dừng",
+   "hinh": [
+    "khien",
+    "cua"
+   ]
+  },
+  {
+   "loi": "Kích thước có đúng không? Có tiếng không? Âm lượng có chuẩn không?",
+   "giong": "nam",
+   "loi_en": "Right size? Has audio? Proper loudness?",
+   "tieu_de": "Soát gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Kích thước",
+    "Âm thanh",
+    "Âm lượng"
+   ]
+  },
+  {
+   "loi": "Logo có đúng thương hiệu clip nói tới không?",
+   "giong": "nam",
+   "loi_en": "Is the logo right for the clip's brand?",
+   "tieu_de": "Đúng logo",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm từng chặn gì thật chưa?",
+   "giong": "nu",
+   "loi_en": "Has it actually blocked anything?",
+   "tieu_de": "Chặn thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rồi. Có lần clip gắn nhầm logo một thương hiệu khác.",
+   "giong": "nam",
+   "loi_en": "Yes, once a clip had another brand's logo.",
+   "tieu_de": "Nhầm logo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Từ đó, mỗi lần sửa là thêm một bước kiểm.",
+   "giong": "nam",
+   "loi_en": "Since then, every fix adds a check.",
+   "tieu_de": "Thêm bước kiểm",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Người vẫn duyệt chứ?",
+   "giong": "nu",
+   "loi_en": "Do people still review?",
+   "tieu_de": "Người duyệt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Vẫn duyệt. Cổng kiểm chỉ chặn lỗi lặp lại.",
+   "giong": "nam",
+   "loi_en": "Yes. The gate only blocks repeat errors.",
+   "tieu_de": "Vẫn duyệt",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Muốn cổng kiểm cho quy trình công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want gates in your workflow? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

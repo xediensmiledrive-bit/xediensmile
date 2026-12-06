@@ -34,6 +34,7 @@ if (kenh.can_ket && !ket) loi.push(`Kênh ${kb.kenh} phải chèn đoạn kết 
 if (kenh.cam_moi_logo && logo) loi.push(`Kênh ${kb.kenh}: không được gắn logo góc (luật kênh).`);
 if (kenh.cam_moi_ket && ket) loi.push(`Kênh ${kb.kenh}: không được chèn đoạn kết thương hiệu (luật kênh).`);
 if (kenh.cau_chot && !JSON.stringify(kb).normalize('NFC').includes(kenh.cau_chot.normalize('NFC'))) loi.push(`Kênh ${kb.kenh}: kịch bản thiếu câu chốt "${kenh.cau_chot}".`);
+if (kenh.can_loi_en) { const thieu = kb.canh.map((c, i) => c.loi && !c.loi_en ? i + 1 : 0).filter(Boolean); if (thieu.length) console.warn(`CẢNH BÁO kênh ${kb.kenh}: phụ đề song ngữ bắt buộc, cảnh thiếu loi_en: ${thieu.join(', ')}`); }
 const choPhep = kb.cho_balamat === true; // chỉ khi anh dặn đúng lượt đó
 if (kenh.cam_ket && ket && ket !== true && new RegExp(kenh.cam_ket, 'i').test(ket) && !choPhep) loi.push(`Kênh ${kb.kenh}: đoạn kết "${path.basename(ket)}" sai thương hiệu (luật logo theo nội dung, anh chỉnh 06/12).`);
 if (kenh.cam_logo && logo && logo !== true && new RegExp(kenh.cam_logo, 'i').test(logo) && !choPhep) loi.push(`Kênh ${kb.kenh}: logo "${path.basename(logo)}" sai thương hiệu (luật logo theo nội dung, anh chỉnh 06/12).`);

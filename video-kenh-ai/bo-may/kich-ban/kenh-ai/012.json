@@ -1,0 +1,92 @@
+{
+ "ten": "Nhân vật AI giữ mặt giống nhau qua nhiều cảnh",
+ "so_de": 12,
+ "kenh": "kenh-ai",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao nhân vật AI mỗi cảnh một mặt?",
+   "giong": "nu",
+   "loi_en": "Why does the AI character change faces?",
+   "tieu_de": "Mỗi cảnh một mặt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Dựng video bằng AI"
+  },
+  {
+   "loi": "Vì mỗi lần tạo là một lần bốc thăm mới.",
+   "giong": "nam",
+   "loi_en": "Each generation is a fresh roll of dice.",
+   "tieu_de": "Bốc thăm",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Cách giữ mặt: luôn đưa cùng một ảnh tham chiếu.",
+   "giong": "nam",
+   "loi_en": "Fix: always pass the same reference image.",
+   "tieu_de": "Ảnh tham chiếu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Viết mô tả nhân vật cố định, dán y nguyên mọi cảnh.",
+   "giong": "nam",
+   "loi_en": "Keep a fixed character sheet, pasted every scene.",
+   "tieu_de": "Mô tả cố định",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Còn trang phục?",
+   "giong": "nu",
+   "loi_en": "And the outfit?",
+   "tieu_de": "Trang phục",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Ghi luôn trang phục và màu vào mô tả đó.",
+   "giong": "nam",
+   "loi_en": "Put outfit and colors in that sheet too.",
+   "tieu_de": "Ghi màu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có cách nào chắc chắn hơn?",
+   "giong": "nu",
+   "loi_en": "Anything more reliable?",
+   "tieu_de": "Chắc hơn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhân vật hoạt hình vẽ bằng code thì luôn giống hệt.",
+   "giong": "nam",
+   "loi_en": "A code-drawn cartoon is always identical.",
+   "tieu_de": "Vẽ bằng code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Muốn có nhân vật riêng cho thương hiệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want a brand character? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  }
+ ]
+}

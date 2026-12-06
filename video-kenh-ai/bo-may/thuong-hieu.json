@@ -29,14 +29,16 @@
   "cam_ket": "balamat|hoan-hi|hoanhi",
   "cam_logo": "balamat|hoan-hi|hoanhi",
   "co_logo": 150,
-  "le_logo": 48
+  "le_logo": 48,
+  "can_loi_en": true
  },
  "kenh-ai": {
   "can_logo": false,
   "cam_ket": "balamat|hoan-hi|hoanhi",
   "cam_logo": "balamat|hoan-hi|hoanhi",
   "co_logo": 150,
-  "le_logo": 48
+  "le_logo": 48,
+  "can_loi_en": true
  },
  "thay-ky-tuan": {
   "can_logo": false,

@@ -65,7 +65,7 @@
       ds2.forEach(({ d, i, X, Y, lx, ly }) => { const q = doan(p, .2 + i * .2, .4 + i * .2); if (q <= 0) return; ctx.fillStyle = '#a3322a'; ctx.beginPath(); ctx.arc(X, Y, 10, 0, 7); ctx.fill();
         V.vietChu(ctx, d.ten, lx - 60, ly, { font: 'italic 400 44px "Playfair Display"', mau: '#3d2a18', canh: 'left' }); });
     },
-    phuDe(ctx, chu, p, v, r) { if (v > 0 && r < 1) { ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu, '600 52px "Be Vietnam Pro"', 820); V.vietChu(ctx, chu, (W - 80) / 2, Math.min(1460, 1530 - L.h / 2), { font: L.font, dong: L.dong, dongCao: L.lh, mau: '#fffaf0', bong: 'rgba(0,0,0,.6)', bongX: 0, bongY: 3 }); ctx.restore(); } },
+    phuDe(ctx, chu, p, v, r) { if (v > 0 && r < 1) { ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu, '600 52px "Be Vietnam Pro"', 820); V.vietPhuDe(ctx, L, (W - 80) / 2, Math.min(1460, 1530 - L.h / 2), { mau: '#fffaf0', bong: 'rgba(0,0,0,.6)', bongX: 0, bongY: 3 }); ctx.restore(); } },
     phu(ctx, st) {
       const g = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1150); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(10,5,0,.55)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = 'rgba(255,170,90,.06)'; ctx.fillRect(0, 0, W, H); V.hatPhim(ctx, st.t, .06);

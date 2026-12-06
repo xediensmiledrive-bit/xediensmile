@@ -67,7 +67,7 @@
       if (v <= 0 || r >= 1) return; const L = V.xepPhuDe(ctx, chu, F(42, 700), 690); const w = 840, h = Math.max(120, L.h + 80), x = 60, y = Math.min(1400, 1540 - h) + (1 - de.ra(v)) * 160 + de.vao(r) * 160;
       ctx.save(); ctx.globalAlpha = v * (1 - r); the(ctx, x, y, w, h, 34); ctx.fillStyle = TIM; V.boTron(ctx, x + 24, y + 24, 72, 72, 20); ctx.fill(); V.vietChu(ctx, (st.kb.ten || 'A').replace(/^Hành trình /, '')[0], x + 60, y + 61, { font: F(36, 800), mau: '#fff' });
       V.vietChu(ctx, 'Thông báo · bây giờ', x + 118, y + 38, { font: F(22, 500), mau: PHU, canh: 'left' });
-      V.vietChu(ctx, chu, x + 118, y + 62 + L.h / 2, { font: L.font, dong: L.dong, dongCao: L.lh, mau: MUC, canh: 'left' }); ctx.restore();
+      V.vietPhuDe(ctx, L, x + 118, y + 62 + L.h / 2, { mau: MUC, canh: 'left' }); ctx.restore();
     },
     phu(ctx, st) { // con trỏ bấm
       const t = st.tro; if (!t) return; const q = de.ra(kep(t.v)); const x = t.x, y = t.y;

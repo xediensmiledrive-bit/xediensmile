@@ -70,7 +70,7 @@
       ctx.fillStyle = '#10232b'; ctx.fillRect(x, y - h / 2, w, h); ctx.strokeStyle = NET; ctx.lineWidth = 2; ctx.strokeRect(x, y - h / 2, w, h); ctx.beginPath(); ctx.moveTo(x + 130, y - h / 2); ctx.lineTo(x + 130, y + h / 2); ctx.stroke();
       V.vietChu(ctx, 'GHI CHÚ', x + 65, y, { font: MONO(22), mau: XANH });
       const n = Array.from(chu).length, hien = Math.round(n * kep(v * 1.6)); let dem = 0; const dong = L.dong.map(d => { const a = Array.from(d); const lay = Math.max(0, Math.min(a.length, hien - dem)); dem += a.length + 1; return a.slice(0, lay).join(''); });
-      V.vietChu(ctx, chu, x + 150, y, { font: L.font, dong, dongCao: L.lh, mau: NET, canh: 'left' }); ctx.restore();
+      V.vietPhuDe(ctx, L, x + 150, y, { dong, mau: NET, canh: 'left' }); ctx.restore();
     },
     phu(ctx, st) {
       const x = 640, y = 1470, so = String(st.i + 1).padStart(2, '0') + '/' + String(st.kb.canh.length).padStart(2, '0');
