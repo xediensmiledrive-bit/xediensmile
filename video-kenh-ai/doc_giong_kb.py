@@ -2,6 +2,9 @@
 # Dùng: <venv vieneu-nghe-thu>\python.exe doc_giong_kb.py <kich-ban.json> <thư mục ra> [--giong nam|nu] [--chi-cau N]
 # Mỗi câu "loi" -> 01.wav, 02.wav... đúng thứ tự cảnh, cắt lặng đầu cuối giữ 0,05 giây.
 # Cảnh có "giong": "nam"|"nu" thì đọc đúng giọng đó (đối đáp 2 giọng); không có thì dùng --giong.
+# Chế độ lô (nạp máy 1 lần, nhanh hơn ~25 giây mỗi đề):
+#   doc_giong_kb.py <thư mục kịch bản> <thư mục giọng gốc> --tu 1 --den 140
+#   Đề đã có giọng khớp lời (doc.json) thì bỏ qua.
 # Số và ký hiệu được đổi sang chữ để đọc đúng; phụ đề trên hình vẫn giữ chữ gốc.
 import sys, os, re, json, time, argparse
 import numpy as np, soundfile as sf
@@ -10,6 +13,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("kich_ban"); ap.add_argument("ra")
 ap.add_argument("--giong", default="nam", help="nam|nu: giọng mặc định cho cảnh không có trường giong")
 ap.add_argument("--chi-cau", type=int, default=0, help="chỉ đọc N câu đầu (nghe thử)")
+ap.add_argument("--tu", type=int, default=None, help="chế độ lô: kich_ban là thư mục kịch bản, ra là thư mục giọng gốc")
+ap.add_argument("--den", type=int, default=999)
 A = ap.parse_args()
 
 # ---------- đổi số sang chữ ----------
@@ -111,27 +116,60 @@ def chuan_am_luong(a):
     return a * (0.97 / p) if p > 0.97 else a
 
 # ---------- chạy ----------
-kb = json.load(open(A.kich_ban, encoding="utf-8"))
-mac_dinh = "nu" if A.giong.lower() in ("nu", "nữ") else "nam"
-CANH = [(c["loi"], ("nu" if str(c.get("giong", mac_dinh)).lower() in ("nu", "nữ") else "nam")) for c in kb["canh"]]
-if A.chi_cau: CANH = CANH[:A.chi_cau]
-os.makedirs(A.ra, exist_ok=True)
 import vieneu
 t0 = time.time()
 tts = vieneu.Vieneu()
 SR = getattr(tts, "sample_rate", None) or 48000
-GIONG = {}
-for loai in sorted(set(l for _, l in CANH)):
-    GIONG[loai] = nap_giong(tts, loai)
-print("nap xong %.1fs, sr %d, giong: %s" % (time.time() - t0, SR, {k: v[0] for k, v in GIONG.items()}), flush=True)
-nhat_ky = []
-for i, (c, loai) in enumerate(CANH, 1):
-    ten, V, kw = GIONG[loai]
-    d = chuan_hoa(c); t = time.time()
-    a = chuan_am_luong(cat_lang(np.asarray(tts.infer(d, voice=V, **kw), dtype=np.float32), SR))
-    sf.write(os.path.join(A.ra, "%02d.wav" % i), a, SR)
-    nhat_ky.append({"so": i, "giong": ten, "goc": c, "doc": d, "giay": round(len(a) / SR, 2)})
-    print("%02d [%s] %.1fs dai %.2fs | %s" % (i, loai, time.time() - t, len(a) / SR, d), flush=True)
-json.dump({"giong": {k: v[0] for k, v in GIONG.items()}, "cau": nhat_ky},
-          open(os.path.join(A.ra, "doc.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+GIONG = {}  # nạp 1 lần, dùng cho mọi kịch bản
+
+def canh_cua(kb):
+    mac_dinh = "nu" if A.giong.lower() in ("nu", "nữ") else "nam"
+    return [(c["loi"], ("nu" if str(c.get("giong", mac_dinh)).lower() in ("nu", "nữ") else "nam")) for c in kb["canh"]]
+
+def da_doc_dung(kb, ra):
+    """Đã đủ tệp giọng và lời trong doc.json khớp lời kịch bản thì bỏ qua."""
+    p = os.path.join(ra, "doc.json")
+    if not os.path.exists(p): return False
+    try: cu = [c["goc"] for c in json.load(open(p, encoding="utf-8"))["cau"]]
+    except Exception: return False
+    return cu == [c for c, _ in canh_cua(kb)] and all(os.path.exists(os.path.join(ra, "%02d.wav" % i)) for i in range(1, len(cu) + 1))
+
+def doc_mot(kich_ban, ra, chi_cau=0):
+    kb = json.load(open(kich_ban, encoding="utf-8"))
+    CANH = canh_cua(kb)
+    if chi_cau: CANH = CANH[:chi_cau]
+    os.makedirs(ra, exist_ok=True)
+    for loai in sorted(set(l for _, l in CANH)):
+        if loai not in GIONG:
+            GIONG[loai] = nap_giong(tts, loai)
+            print("nap giong %s: %s (%.1fs)" % (loai, GIONG[loai][0], time.time() - t0), flush=True)
+    t1 = time.time(); nhat_ky = []
+    for i, (c, loai) in enumerate(CANH, 1):
+        ten, V, kw = GIONG[loai]
+        d = chuan_hoa(c); t = time.time()
+        a = chuan_am_luong(cat_lang(np.asarray(tts.infer(d, voice=V, **kw), dtype=np.float32), SR))
+        sf.write(os.path.join(ra, "%02d.wav" % i), a, SR)
+        nhat_ky.append({"so": i, "giong": ten, "goc": c, "doc": d, "giay": round(len(a) / SR, 2)})
+        print("%02d [%s] %.1fs dai %.2fs | %s" % (i, loai, time.time() - t, len(a) / SR, d), flush=True)
+    json.dump({"giong": {k: GIONG[k][0] for k in sorted(set(l for _, l in CANH))}, "cau": nhat_ky},
+              open(os.path.join(ra, "doc.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return time.time() - t1
+
+if A.tu is None:  # 1 kịch bản
+    doc_mot(A.kich_ban, A.ra, A.chi_cau)
+else:  # lô: kich_ban = thư mục kịch bản, ra = thư mục giọng gốc (mỗi đề 1 thư mục NNN)
+    import glob
+    xong = 0; tong = 0.0
+    for kb_p in sorted(glob.glob(os.path.join(A.kich_ban, "*.json"))):
+        try: n = int(os.path.basename(kb_p)[:3])
+        except ValueError: continue
+        if not A.tu <= n <= A.den: continue
+        ra = os.path.join(A.ra, "%03d" % n)
+        kb = json.load(open(kb_p, encoding="utf-8"))
+        if da_doc_dung(kb, ra): print("%03d: da co giong, bo qua" % n, flush=True); continue
+        try:
+            g = doc_mot(kb_p, ra); xong += 1; tong += g
+            print("%03d: XONG %.0fs | lo %d de, tb %.0fs/de" % (n, g, xong, tong / xong), flush=True)
+        except Exception as e:
+            print("%03d: LOI %r" % (n, e), flush=True)
 print("TONG %.1fs" % (time.time() - t0), flush=True)
