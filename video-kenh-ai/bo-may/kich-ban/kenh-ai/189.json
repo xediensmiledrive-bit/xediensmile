@@ -1,0 +1,114 @@
+{
+ "ten": "Cổng kiểm chặn clip sai logo",
+ "so_de": 189,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cổng kiểm logo hoạt động thế nào anh?",
+   "giong": "nu",
+   "loi_en": "How does the logo gate work?",
+   "tieu_de": "Cổng logo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem, và bài học lớn là kiểm.",
+   "giong": "nam",
+   "loi_en": "The 1.4M-view 1,000-hour video's big lesson: checks.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Mỗi kênh khai trong một file: được dùng logo nào, cấm logo nào.",
+   "giong": "nam",
+   "loi_en": "One file per channel: allowed and blocked logos.",
+   "tieu_de": "File thương hiệu",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Ví dụ kênh này?",
+   "giong": "nu",
+   "loi_en": "This channel?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI chặn logo của các thương hiệu khác. Clip nói về Smile không gắn logo đối tác.",
+   "giong": "nam",
+   "loi_en": "Khám Phá AI blocks other brands' logos. Smile clips carry no partner logos.",
+   "tieu_de": "Chặn logo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Logo chọn theo nội dung clip, không gắn đại một logo cho mọi clip.",
+   "giong": "nam",
+   "loi_en": "Logos follow content, never one for all.",
+   "tieu_de": "Theo nội dung",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Lỡ sai thì sao?",
+   "giong": "nu",
+   "loi_en": "If it's wrong?",
+   "tieu_de": "Lỡ sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bộ dựng dừng, không xuất file. Thà thiếu clip còn hơn sai thương hiệu.",
+   "giong": "nam",
+   "loi_en": "The builder stops. Better no clip than a wrong brand.",
+   "tieu_de": "Dừng xuất",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần cổng kiểm thương hiệu cho nội dung AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need brand checks for AI content? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Cổng kiểm chặn",
+ "dong_duoi": "clip sai logo",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

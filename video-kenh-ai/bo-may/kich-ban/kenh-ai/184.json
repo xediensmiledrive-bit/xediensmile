@@ -1,0 +1,125 @@
+{
+ "ten": "AI đang làm những việc gì ở công ty xe điện",
+ "so_de": 184,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ở công ty xe điện của anh, AI làm những việc gì?",
+   "giong": "nu",
+   "loi_en": "What does AI do at your EV company?",
+   "tieu_de": "Công ty xe điện",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video kể cho đội AI agent vận hành cả công ty có hơn năm mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A video on AI agents running a company has 50K+ views.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Ở Smile, AI làm bốn việc chính.",
+   "giong": "nam",
+   "loi_en": "At Smile, AI does four main jobs.",
+   "tieu_de": "Bốn việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Clip",
+    "Web",
+    "Giá"
+   ]
+  },
+  {
+   "loi": "Kể từng việc đi anh.",
+   "giong": "nu",
+   "loi_en": "One by one.",
+   "tieu_de": "Từng việc",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Dựng clip cho các kênh xe điện, và soát web, số liệu Search Console.",
+   "giong": "nam",
+   "loi_en": "Building EV channel clips, and checking web and Search Console data.",
+   "tieu_de": "Clip và web",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Cập nhật giá đối thủ lên trang Cost, và soát câu trả lời của chatbot.",
+   "giong": "nam",
+   "loi_en": "Updating competitor prices, and checking chatbot answers.",
+   "tieu_de": "Giá và chatbot",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Có việc nào AI không được làm?",
+   "giong": "nu",
+   "loi_en": "Anything AI can't do?",
+   "tieu_de": "Không được làm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mọi đề xuất lớn chờ anh Tuấn duyệt trước. AI không tự triển khai.",
+   "giong": "nam",
+   "loi_en": "Big proposals wait for Tuấn's approval. AI doesn't self-deploy.",
+   "tieu_de": "Chờ duyệt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Muốn đưa AI vào doanh nghiệp đúng cách, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Bring AI into your business right? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "AI đang làm những việc gì",
+ "dong_duoi": "ở công ty xe điện",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=5VLIhTDQxfY",
+   "luot_xem": 34841,
+   "tieu_de": "Cách Mình Giao Toàn Bộ Sản Xuất Content Cho Claude AI Agent - Bạn No Code Cũng Làm Được",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

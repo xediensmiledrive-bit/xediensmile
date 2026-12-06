@@ -1,0 +1,112 @@
+{
+ "ten": "Mất điện, AI dừng: bài học dự phòng",
+ "so_de": 183,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Máy nhà mất kết nối thì việc AI ra sao anh?",
+   "giong": "nu",
+   "loi_en": "Home PC drops offline. Then what?",
+   "tieu_de": "Mất kết nối",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video nuôi cả hệ thống trên một VPS có gần một trăm năm mươi nghìn lượt xem. Người ta cần chỗ chạy ổn định.",
+   "giong": "nam",
+   "loi_en": "A one-VPS setup video has nearly 150K views. People need stability.",
+   "tieu_de": "148k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "148k"
+  },
+  {
+   "loi": "Mình gặp rồi. Máy nhà mất kết nối, việc ghi luật phải chờ tới khi máy lên.",
+   "giong": "nam",
+   "loi_en": "It happened. The PC dropped, rule updates waited.",
+   "tieu_de": "Phải chờ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Vậy dự phòng thế nào?",
+   "giong": "nu",
+   "loi_en": "Backup plan?",
+   "tieu_de": "Dự phòng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Việc nào chạy được trên mây thì dời lên mây, như viết kịch bản.",
+   "giong": "nam",
+   "loi_en": "Anything cloud-capable moves to the cloud, like scripting.",
+   "tieu_de": "Dời lên mây",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Mọi thứ chuyển qua git, máy nào lên trước thì kéo về chạy tiếp.",
+   "giong": "nam",
+   "loi_en": "Everything flows via git; whichever machine is up continues.",
+   "tieu_de": "Qua git",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Còn việc dở dang?",
+   "giong": "nu",
+   "loi_en": "Unfinished work?",
+   "tieu_de": "Dở dang",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Bộ chạy hàng loạt bỏ qua clip đã xong, chạy lại là tiếp đúng chỗ.",
+   "giong": "nam",
+   "loi_en": "The batch runner skips finished clips and resumes.",
+   "tieu_de": "Chạy tiếp",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI có dự phòng, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need resilient AI systems? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=DUCK708P1E0",
+   "luot_xem": 148155,
+   "tieu_de": "Dùng 1 con VPS nuôi AI Agent, VPN, n8n và vài chục app giá siêu rẻ",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

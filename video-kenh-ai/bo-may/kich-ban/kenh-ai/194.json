@@ -1,0 +1,125 @@
+{
+ "ten": "Sắp xếp thư mục để AI không lạc",
+ "so_de": 194,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Thư mục lộn xộn thì AI có bị lạc không anh?",
+   "giong": "nu",
+   "loi_en": "Messy folders confuse AI?",
+   "tieu_de": "Thư mục",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video học tám mươi phần trăm Claude Code trong mười phút có hơn năm trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Learn 80% of Claude Code in 10 minutes has 500K+ views.",
+   "tieu_de": "511k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "511k"
+  },
+  {
+   "loi": "Bài học đầu tiên của nhiều người: AI giỏi tới đâu cũng cần nhà gọn.",
+   "giong": "nam",
+   "loi_en": "Lesson one: even great AI needs a tidy house.",
+   "tieu_de": "Nhà gọn",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Anh xếp thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you organize?",
+   "tieu_de": "Cách xếp",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Mỗi kênh một thư mục riêng. Kênh này nằm riêng, không chung với kênh khác.",
+   "giong": "nam",
+   "loi_en": "One folder per channel. This one stands alone.",
+   "tieu_de": "Mỗi kênh một nơi",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Trong đó chia rõ: nguồn kịch bản, bộ máy, giọng, clip ra.",
+   "giong": "nam",
+   "loi_en": "Inside: script sources, engine, voices, output.",
+   "tieu_de": "Bốn ngăn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Nguồn",
+    "Bộ máy",
+    "Giọng"
+   ]
+  },
+  {
+   "loi": "Có file nào bắt buộc không?",
+   "giong": "nu",
+   "loi_en": "Any required files?",
+   "tieu_de": "File bắt buộc",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "File luật và file bàn giao. Phiên AI nào vào cũng đọc trước khi làm.",
+   "giong": "nam",
+   "loi_en": "Rules and handoff files, read first by every session.",
+   "tieu_de": "Đọc trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần sắp xếp dữ liệu để dùng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need data organized for AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Sắp xếp thư mục",
+ "dong_duoi": "để AI không lạc",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=3aKVArutiIU",
+   "luot_xem": 511556,
+   "tieu_de": "Learn 80% of Claude Code in 10 Minutes (2026 Tutorial)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

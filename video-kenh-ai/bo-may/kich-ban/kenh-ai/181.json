@@ -1,0 +1,129 @@
+{
+ "ten": "Mình chạy 10 kênh video bằng AI như thế nào",
+ "so_de": 181,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Anh chạy cả chục kênh video, một người làm sao nổi?",
+   "giong": "nu",
+   "loi_en": "Ten video channels, one person. How?",
+   "tieu_de": "10 kênh",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video làm YouTube bằng Claude Code kiếm tiền không lộ mặt có hơn năm trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A faceless YouTube with Claude Code video has 500K+ views.",
+   "tieu_de": "537k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "537k"
+  },
+  {
+   "loi": "Ai cũng muốn biết. Bí quyết không phải công cụ, mà là dây chuyền.",
+   "giong": "nam",
+   "loi_en": "Everyone asks. The secret is the pipeline, not the tool.",
+   "tieu_de": "Dây chuyền",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Dây chuyền gồm gì?",
+   "giong": "nu",
+   "loi_en": "What's in it?",
+   "tieu_de": "Gồm gì",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Đề, kịch bản, giọng, hình, cổng kiểm. Mỗi khâu một file luật.",
+   "giong": "nam",
+   "loi_en": "Topic, script, voice, visuals, checks. One rule file each.",
+   "tieu_de": "Năm khâu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đề",
+    "Kịch bản",
+    "Giọng"
+   ]
+  },
+  {
+   "loi": "Mỗi kênh có khuôn riêng, thương hiệu riêng, không dùng chung logo.",
+   "giong": "nam",
+   "loi_en": "Each channel has its own templates and brand.",
+   "tieu_de": "Khuôn riêng",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Anh còn làm gì bằng tay?",
+   "giong": "nu",
+   "loi_en": "What's still manual?",
+   "tieu_de": "Còn bằng tay",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Duyệt clip mẫu, chốt luật mới, và quyết định đăng.",
+   "giong": "nam",
+   "loi_en": "Approving samples, setting rules, deciding what to post.",
+   "tieu_de": "Người duyệt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần dây chuyền nội dung nhiều kênh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a multi-channel content pipeline? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hpJuB3llhbk",
+   "luot_xem": 537153,
+   "tieu_de": "Claude Code + YouTube = $39,700/Tháng (Không Cần Lộ Mặt)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=f80O5U06_js",
+   "luot_xem": 189060,
+   "tieu_de": "Quy Trình Làm YouTube AI Kiếm Tiền Bằng Claude 2026 Từ A-Z | Full Course",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Kf_ZCXkOlXY",
+   "luot_xem": 130509,
+   "tieu_de": "Cách làm VIDEO AI VEO 3.1 TỰ ĐỘNG đồng nhất nhân vật KIẾM TIỀN ĐA KÊNH từ A-Z mới nhất năm 2026",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

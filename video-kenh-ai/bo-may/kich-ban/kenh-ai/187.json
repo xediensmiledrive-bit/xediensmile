@@ -1,0 +1,120 @@
+{
+ "ten": "Từ một clip mẫu đến 900 clip: kế hoạch thật",
+ "so_de": 187,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nghe nói anh định dựng chín trăm clip một lượt hả?",
+   "giong": "nu",
+   "loi_en": "You plan 900 clips in one go?",
+   "tieu_de": "900 clip",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video Claude Code giúp bật kiếm tiền kênh YouTube trong mười lăm ngày có hơn tám mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude Code monetized-in-15-days video has 80K+ views.",
+   "tieu_de": "86k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "86k"
+  },
+  {
+   "loi": "Ba kênh, mỗi kênh ba trăm clip. Mỗi kênh dựng một clip mẫu trước.",
+   "giong": "nam",
+   "loi_en": "Three channels, 300 clips each. One sample first.",
+   "tieu_de": "3 x 300",
+   "hinh": [
+    "cau-thang"
+   ],
+   "so": "900"
+  },
+  {
+   "loi": "Clip mẫu để làm gì?",
+   "giong": "nu",
+   "loi_en": "Why a sample?",
+   "tieu_de": "Clip mẫu",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Để anh Tuấn duyệt giọng, phụ đề, khuôn. Sai một chỗ thì sửa một lần.",
+   "giong": "nam",
+   "loi_en": "So Tuấn approves voice, subtitles, template. Fix once.",
+   "tieu_de": "Sửa một lần",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Clip gửi duyệt phải hoàn chỉnh, có giọng và phụ đề, không gửi bản nháp.",
+   "giong": "nam",
+   "loi_en": "Review clips must be finished, never drafts.",
+   "tieu_de": "Hoàn chỉnh",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Máy chạy nổi không?",
+   "giong": "nu",
+   "loi_en": "Can the PC handle it?",
+   "tieu_de": "Chạy nổi?",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Khoảng mười bảy clip một giờ một luồng, nên chạy nhiều đêm và có điểm dừng.",
+   "giong": "nam",
+   "loi_en": "About 17 clips an hour per lane, over several nights.",
+   "tieu_de": "17 clip/giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "17"
+  },
+  {
+   "loi": "Cần sản xuất nội dung số lượng lớn, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need content at scale? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=1H4J_jrvMMQ",
+   "luot_xem": 86592,
+   "tieu_de": "Claude Code Bật Kiếm Tiền Kênh YouTube Của Tôi Chỉ Trong 15 Ngày",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=GXZJN2AHJLw",
+   "luot_xem": 77573,
+   "tieu_de": "Claude Code + YouTube = 4,5 Triệu View Sau 1 Video (Claude Edit)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

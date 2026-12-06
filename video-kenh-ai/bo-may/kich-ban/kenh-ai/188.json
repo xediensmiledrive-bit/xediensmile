@@ -1,0 +1,123 @@
+{
+ "ten": "Luật mình đặt cho AI sau mỗi lần sai",
+ "so_de": 188,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI làm sai thì anh xử lý sao?",
+   "giong": "nu",
+   "loi_en": "When AI errs, what do you do?",
+   "tieu_de": "AI sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
+  },
+  {
+   "loi": "Video giải thích Claude Skills có hơn một trăm bốn mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude Skills explainer has 140K+ views.",
+   "tieu_de": "142k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "142k"
+  },
+  {
+   "loi": "Mình có luật ba bước. Mỗi lần sửa, phải làm đủ ba bước ngay lượt đó.",
+   "giong": "nam",
+   "loi_en": "A three-step rule, done in the same turn.",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Ghi luật",
+    "Sửa skill",
+    "Thêm cổng kiểm"
+   ]
+  },
+  {
+   "loi": "Ba bước là gì?",
+   "giong": "nu",
+   "loi_en": "Which three?",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Ghi luật vào file, cập nhật skill, thêm bước kiểm tự động vào dây chuyền.",
+   "giong": "nam",
+   "loi_en": "Write the rule, update the skill, add an automatic check.",
+   "tieu_de": "Đủ ba bước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Thiếu một bước là coi như chưa sửa.",
+   "giong": "nam",
+   "loi_en": "Missing one step means not fixed.",
+   "tieu_de": "Chưa sửa",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Sao phải nhiều vậy?",
+   "giong": "nu",
+   "loi_en": "Why so much?",
+   "tieu_de": "Sao nhiều",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Vì AI quên. Luật chỉ nói thì quên, cổng kiểm thì chặn thật.",
+   "giong": "nam",
+   "loi_en": "AI forgets. Spoken rules fade; checks actually block.",
+   "tieu_de": "Cổng chặn thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần AI làm đúng luật công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI that follows your rules? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+   "luot_xem": 142341,
+   "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
