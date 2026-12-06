@@ -1,0 +1,103 @@
+{
+ "ten": "Cho AI đóng vai chuyên gia có hiệu quả không",
+ "so_de": 130,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Bảo AI đóng vai chuyên gia có giỏi hơn không?",
+   "giong": "nu",
+   "loi_en": "Does role-playing an expert help?",
+   "tieu_de": "Đóng vai",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Có giúp định giọng, nhưng không làm AI biết thêm.",
+   "giong": "nam",
+   "loi_en": "It sets tone but doesn't add knowledge.",
+   "tieu_de": "Chỉ định giọng",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Hiệu quả hơn là đưa dữ liệu và tiêu chí của chuyên gia.",
+   "giong": "nam",
+   "loi_en": "Better: give data and expert criteria.",
+   "tieu_de": "Đưa tiêu chí",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ví dụ?",
+   "giong": "nu",
+   "loi_en": "Example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Thay vì đóng vai kế toán, đưa bảng số và hỏi ba chỉ số cần xem.",
+   "giong": "nam",
+   "loi_en": "Instead of \"be an accountant\", give the sheet and ask three metrics.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "AI sẽ trả lời bám vào số thật của bạn.",
+   "giong": "nam",
+   "loi_en": "Answers stay grounded in your numbers.",
+   "tieu_de": "Bám số thật",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Vậy đóng vai vô dụng?",
+   "giong": "nu",
+   "loi_en": "So role-play is useless?",
+   "tieu_de": "Vô dụng?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không, hợp khi luyện phỏng vấn hay luyện bán hàng.",
+   "giong": "nam",
+   "loi_en": "No, great for interview or sales practice.",
+   "tieu_de": "Hợp luyện tập",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần cố vấn có số thật, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need data-driven advisors? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

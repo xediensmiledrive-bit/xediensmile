@@ -1,0 +1,103 @@
+{
+ "ten": "Prompt tiếng Việt hay tiếng Anh",
+ "so_de": 129,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Hỏi AI bằng tiếng Việt có kém hơn tiếng Anh?",
+   "giong": "nu",
+   "loi_en": "Is Vietnamese worse than English for prompting?",
+   "tieu_de": "Việt hay Anh",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Mô hình lớn hiện giờ hiểu tiếng Việt khá tốt.",
+   "giong": "nam",
+   "loi_en": "Big models now handle Vietnamese well.",
+   "tieu_de": "Hiểu tốt",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Việc cho khách Việt thì cứ viết tiếng Việt cho tự nhiên.",
+   "giong": "nam",
+   "loi_en": "For Vietnamese audiences, write in Vietnamese.",
+   "tieu_de": "Khách Việt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Khi nào nên dùng tiếng Anh?",
+   "giong": "nu",
+   "loi_en": "When to use English?",
+   "tieu_de": "Khi nào Anh",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Thuật ngữ kỹ thuật, code, hoặc nguồn chỉ có tiếng Anh.",
+   "giong": "nam",
+   "loi_en": "Technical terms, code, or English-only sources.",
+   "tieu_de": "Kỹ thuật",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Trộn được: ý bằng tiếng Việt, từ chuyên môn để tiếng Anh.",
+   "giong": "nam",
+   "loi_en": "Mix: ideas in Vietnamese, jargon in English.",
+   "tieu_de": "Trộn",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Kênh này dùng gì?",
+   "giong": "nu",
+   "loi_en": "And this channel?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Kịch bản tiếng Việt, phụ đề thêm tiếng Anh.",
+   "giong": "nam",
+   "loi_en": "Vietnamese scripts with English subtitles.",
+   "tieu_de": "Song ngữ",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cần AI cho đội đa ngôn ngữ, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI for a multilingual team? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

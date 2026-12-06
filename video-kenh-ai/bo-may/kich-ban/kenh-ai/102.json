@@ -1,0 +1,108 @@
+{
+ "ten": "MCP: cắm AI vào mọi phần mềm",
+ "so_de": 102,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "MCP là gì mà dân AI hay nhắc?",
+   "giong": "nu",
+   "loi_en": "What's MCP?",
+   "tieu_de": "MCP",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Là chuẩn cắm để AI nói chuyện với phần mềm khác.",
+   "giong": "nam",
+   "loi_en": "A plug standard letting AI talk to other software.",
+   "tieu_de": "Chuẩn cắm",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Giống ổ cắm điện: phần mềm nào có MCP là AI dùng được.",
+   "giong": "nam",
+   "loi_en": "Like a socket: any software with MCP is usable.",
+   "tieu_de": "Như ổ cắm",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Ví dụ cắm vào đâu?",
+   "giong": "nu",
+   "loi_en": "Plug into what?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Lịch",
+    "Email",
+    "Bán hàng"
+   ]
+  },
+  {
+   "loi": "Lịch, email, phần mềm bán hàng, quảng cáo.",
+   "giong": "nam",
+   "loi_en": "Calendar, email, sales, ads.",
+   "tieu_de": "Cắm vào",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Trợ lý Javis của mình đọc số liệu qua các MCP đó.",
+   "giong": "nam",
+   "loi_en": "My Javis assistant reads data through those MCPs.",
+   "tieu_de": "Javis",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Không có MCP thì sao?",
+   "giong": "nu",
+   "loi_en": "No MCP available?",
+   "tieu_de": "Không có MCP",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có thể tự viết một cái nhỏ cho phần mềm nội bộ.",
+   "giong": "nam",
+   "loi_en": "You can write a small one for internal software.",
+   "tieu_de": "Tự viết",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần nối AI với phần mềm công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Connect AI to your software? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

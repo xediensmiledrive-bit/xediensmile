@@ -1,0 +1,104 @@
+{
+ "ten": "Bắt AI tự kiểm tra lại câu trả lời",
+ "so_de": 123,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm sao bớt bị AI trả lời sai?",
+   "giong": "nu",
+   "loi_en": "How to reduce wrong AI answers?",
+   "tieu_de": "Bớt sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Bảo nó kiểm lại: liệt kê chỗ có thể sai trong câu trả lời.",
+   "giong": "nam",
+   "loi_en": "Ask it to list where its answer might be wrong.",
+   "tieu_de": "Tự kiểm",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Hỏi nguồn cho từng con số quan trọng.",
+   "giong": "nam",
+   "loi_en": "Ask for a source for each key number.",
+   "tieu_de": "Hỏi nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Nó có thừa nhận sai không?",
+   "giong": "nu",
+   "loi_en": "Will it admit errors?",
+   "tieu_de": "Thừa nhận?",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Thường có, khi được hỏi thẳng.",
+   "giong": "nam",
+   "loi_en": "Usually, when asked directly.",
+   "tieu_de": "Hỏi thẳng",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Việc quan trọng thì nhờ một AI khác soát chéo.",
+   "giong": "nam",
+   "loi_en": "For important work, have another AI cross-check.",
+   "tieu_de": "Soát chéo",
+   "hinh": [
+    "chip-ai",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rồi vẫn phải tự kiểm?",
+   "giong": "nu",
+   "loi_en": "Still check myself?",
+   "tieu_de": "Tự kiểm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Đúng. Số liệu, giá, luật thì người phải xác nhận.",
+   "giong": "nam",
+   "loi_en": "Yes. Numbers, prices, laws need human confirmation.",
+   "tieu_de": "Người xác nhận",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần quy trình dùng AI an toàn, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need safe AI processes? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

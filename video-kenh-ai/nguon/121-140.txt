@@ -1,0 +1,202 @@
+## 121 | Prompt tốt bắt đầu từ việc bạn biết mình muốn gì
+B: Sao em hỏi AI mà kết quả cứ chung chung? | Why are my AI answers so generic? | Chung chung | khien
+A: Vì câu hỏi chung chung. AI không đọc được ý trong đầu. | Generic questions. AI can't read minds. | Câu hỏi mơ hồ | bong-den
+A: Trước khi gõ, trả lời ba câu: cho ai, để làm gì, ra dạng gì. | Before typing: for whom, for what, in what form. | Ba câu | cau-thang | Cho ai;Làm gì;Dạng gì
+B: Ví dụ cụ thể đi anh. | A concrete example? | Ví dụ | sao
+A: Thay vì viết bài về xe điện, nói rõ: bài cho người đi làm ở Sài Gòn. | Not "an article on e-bikes" but "for Saigon commuters". | Cụ thể | xe-dien
+A: Dài ba trăm chữ, có bảng so chi phí xăng và điện. | 300 words, with a fuel-vs-power cost table. | Rõ dạng | bieu-do
+B: Vậy prompt dài là tốt? | So longer prompts are better? | Dài là tốt? | khien
+A: Rõ mới tốt, không phải dài. | Clear is better, not long. | Rõ chứ không dài | muc-tieu
+B: Cần đào tạo đội dùng AI, nhắn CoreSol. | Need AI training for your team? Message CoreSol. | CoreSol | toa-nha
+## 122 | Đưa ví dụ cho AI thay vì giải thích dài
+B: Giải thích mãi mà AI vẫn viết không đúng giọng? | Explaining endlessly, still wrong tone? | Sai giọng | khien
+A: Đưa một ví dụ mẫu, AI bắt chước nhanh hơn đọc mô tả. | Give an example; AI copies faster than it follows descriptions. | Đưa ví dụ | muc-tieu
+A: Một bài cũ bạn thích, dán vào, bảo viết theo kiểu đó. | Paste a piece you like; ask for that style. | Bài mẫu | ghim
+B: Đưa bao nhiêu ví dụ? | How many examples? | Bao nhiêu | bieu-do
+A: Hai ba cái khác nhau, để AI hiểu điểm chung. | Two or three varied ones, so it finds the pattern. | Hai ba cái | cau-thang
+A: Ví dụ xấu cũng có ích: nói rõ đừng viết thế này. | Bad examples help too: "don't write like this". | Ví dụ xấu | khien
+B: Kịch bản kênh này có làm vậy không? | Do this channel's scripts work that way? | Kênh này | sao
+A: Có, mẫu kịch bản đầu được viết kỹ, các bài sau theo mẫu. | Yes, the first script was crafted; others follow it. | Theo mẫu | chip-ai
+B: Cần mẫu nội dung cho đội, tìm CoreSol. | Need content templates? Find CoreSol. | CoreSol | toa-nha
+## 123 | Bắt AI tự kiểm tra lại câu trả lời
+B: Làm sao bớt bị AI trả lời sai? | How to reduce wrong AI answers? | Bớt sai | khien
+A: Bảo nó kiểm lại: liệt kê chỗ có thể sai trong câu trả lời. | Ask it to list where its answer might be wrong. | Tự kiểm | chip-ai
+A: Hỏi nguồn cho từng con số quan trọng. | Ask for a source for each key number. | Hỏi nguồn | ghim
+B: Nó có thừa nhận sai không? | Will it admit errors? | Thừa nhận? | bong-den
+A: Thường có, khi được hỏi thẳng. | Usually, when asked directly. | Hỏi thẳng | tim
+A: Việc quan trọng thì nhờ một AI khác soát chéo. | For important work, have another AI cross-check. | Soát chéo | chip-ai,khien
+B: Rồi vẫn phải tự kiểm? | Still check myself? | Tự kiểm | tay
+A: Đúng. Số liệu, giá, luật thì người phải xác nhận. | Yes. Numbers, prices, laws need human confirmation. | Người xác nhận | nguoi
+B: Cần quy trình dùng AI an toàn, nhắn CoreSol. | Need safe AI processes? Message CoreSol. | CoreSol | toa-nha
+## 124 | Chia việc lớn thành bước nhỏ cho AI
+B: Giao AI việc lớn, nó làm nửa chừng rồi rối? | Big task, AI gets lost halfway? | Việc lớn | khien
+A: Chia thành bước nhỏ, mỗi bước có kết quả kiểm được. | Split into steps, each with a checkable result. | Bước nhỏ | cau-thang
+A: Ví dụ: dàn ý trước, duyệt, rồi mới viết từng phần. | E.g., outline, approve, then write each part. | Ví dụ | ghim | Dàn ý;Duyệt;Viết
+B: Thế có chậm hơn không? | Isn't that slower? | Chậm hơn? | dong-ho
+A: Chậm lúc đầu, nhưng ít phải làm lại. | Slower at first, less rework. | Ít làm lại | muc-tieu
+A: Ba trăm clip kênh này cũng làm theo bước: đề, kịch bản, giọng, dựng. | These 300 clips follow steps too: topic, script, voice, render. | Kênh này | bieu-do
+B: Bước nào hay sai nhất? | Which step fails most? | Hay sai | khien
+A: Bước đầu. Đề sai thì mọi bước sau sai theo. | The first. A wrong brief breaks everything after. | Bước đầu | bong-den
+B: Cần chia việc cho AI ở công ty, tìm CoreSol. | Need AI task design? Find CoreSol. | CoreSol | toa-nha
+## 125 | Viết luật một lần cho AI tuân theo mãi
+B: Mỗi lần lại dặn AI cùng một điều, mệt quá. | Repeating the same rules every time. Tiring. | Dặn hoài | khien
+A: Ghi luật vào tệp mà AI đọc trước mỗi lần làm. | Write rules in a file AI reads every time. | Tệp luật | ghim
+A: Mỗi luật một dòng, có lý do và cách áp dụng. | One rule per line, with reason and how to apply. | Luật + lý do | bong-den
+B: Ví dụ luật của anh? | Example rules of yours? | Ví dụ | sao
+A: Không dùng gạch dài. Không bịa số. Logo theo đúng thương hiệu. | No em dashes. No invented numbers. Brand-correct logos. | Luật thật | khien | Không gạch dài;Không bịa số;Đúng logo
+A: Mỗi lần mình chỉnh, AI ghi luật mới và thêm bước kiểm. | Each correction adds a rule and a check. | Thêm luật | cau-thang
+B: Luật nhiều quá thì sao? | Too many rules? | Quá nhiều | bieu-do
+A: Định kỳ gộp lại, bỏ luật đã lỗi thời. | Merge and prune outdated ones. | Gộp lại | dong-ho
+B: Cần quy chuẩn AI cho công ty, nhắn CoreSol. | Need AI standards? Message CoreSol. | CoreSol | toa-nha
+## 126 | AI nói sai mà tự tin: cách nhận ra
+B: AI nói sai mà giọng chắc nịch, nhận ra sao? | AI is confidently wrong. How to spot it? | Sai mà tự tin | khien
+A: Dấu hiệu một: con số quá tròn, không có nguồn. | Sign one: suspiciously round numbers, no source. | Số tròn | bieu-do
+A: Dấu hiệu hai: tên người, tên luật nghe lạ. | Sign two: unfamiliar names or laws. | Tên lạ | nguoi
+A: Dấu hiệu ba: chuyện rất mới mà AI vẫn trả lời chắc. | Sign three: confident on very recent events. | Chuyện mới | dong-ho
+B: Gặp vậy làm gì? | Then what? | Làm gì | bong-den
+A: Hỏi lại nguồn, rồi tự mở nguồn đó xem. | Ask for sources, then open them yourself. | Mở nguồn | ghim
+A: Không mở được nguồn thì coi như chưa đúng. | If you can't open it, treat it as unverified. | Coi như chưa đúng | khien
+B: Kênh này có bịa số không? | Does this channel invent numbers? | Kênh này | sao
+A: Không. Số nào cũng lấy từ hệ thống thật. | No. Every number is from the real system. | Số thật | muc-tieu
+B: Cần kiểm soát rủi ro AI, tìm CoreSol. | Need AI risk control? Find CoreSol. | CoreSol | toa-nha
+## 127 | Hỏi AI nghiên cứu thị trường cho đúng
+B: Nhờ AI nghiên cứu thị trường có tin được không? | Can AI market research be trusted? | Nghiên cứu thị trường | bieu-do
+A: Được để mở hướng, chưa đủ để ra quyết định. | Good for direction, not enough for decisions. | Mở hướng | bong-den
+A: Bảo AI tìm trên web và ghi nguồn từng ý. | Have it search the web and cite each point. | Ghi nguồn | dia-cau
+B: Hỏi sao cho trúng? | How to ask well? | Hỏi trúng | muc-tieu
+A: Nói rõ khu vực, nhóm khách, và khoảng thời gian. | Specify region, customer segment, timeframe. | Ba điều | cau-thang | Khu vực;Khách;Thời gian
+A: Hỏi cả điều ngược lại: vì sao khách không mua. | Also ask the opposite: why customers don't buy. | Hỏi ngược | khien
+B: Rồi kiểm lại thế nào? | Then verify how? | Kiểm | tay
+A: Hỏi chuyện với vài khách thật. Không gì thay được. | Talk to a few real customers. Nothing replaces that. | Khách thật | nguoi
+B: Cần nghiên cứu thị trường có số thật, nhắn CoreSol. | Need grounded market research? Message CoreSol. | CoreSol | toa-nha
+## 128 | Dùng AI phản biện kế hoạch của mình
+B: Có kế hoạch rồi, AI giúp được gì? | Got a plan. How can AI help? | Phản biện | bong-den
+A: Bảo nó đóng vai người phản đối, tìm chỗ yếu. | Have it play the critic and find weak spots. | Đóng vai phản đối | khien
+A: Hỏi: kế hoạch này thất bại thì vì sao? | Ask: if this fails, why? | Vì sao thất bại | cau-thang
+B: AI có hay khen không? | Does AI tend to flatter? | Hay khen? | tim
+A: Có, nên phải bảo rõ: đừng khen, chỉ tìm lỗi. | Yes, so say: no praise, only flaws. | Đừng khen | khien
+A: Rồi xếp các rủi ro theo mức nghiêm trọng. | Then rank risks by severity. | Xếp rủi ro | bieu-do
+B: Quyết định cuối thì sao? | Final decision? | Quyết cuối | muc-tieu
+A: Vẫn của người. AI chỉ giúp nhìn đủ mặt. | Still human. AI just shows all sides. | Người quyết | nguoi
+B: Cần phản biện chiến lược công ty, tìm CoreSol. | Need a strategy stress-test? Find CoreSol. | CoreSol | toa-nha
+## 129 | Prompt tiếng Việt hay tiếng Anh
+B: Hỏi AI bằng tiếng Việt có kém hơn tiếng Anh? | Is Vietnamese worse than English for prompting? | Việt hay Anh | dia-cau
+A: Mô hình lớn hiện giờ hiểu tiếng Việt khá tốt. | Big models now handle Vietnamese well. | Hiểu tốt | chip-ai
+A: Việc cho khách Việt thì cứ viết tiếng Việt cho tự nhiên. | For Vietnamese audiences, write in Vietnamese. | Khách Việt | nguoi
+B: Khi nào nên dùng tiếng Anh? | When to use English? | Khi nào Anh | bong-den
+A: Thuật ngữ kỹ thuật, code, hoặc nguồn chỉ có tiếng Anh. | Technical terms, code, or English-only sources. | Kỹ thuật | chip-ai
+A: Trộn được: ý bằng tiếng Việt, từ chuyên môn để tiếng Anh. | Mix: ideas in Vietnamese, jargon in English. | Trộn | muc-tieu
+B: Kênh này dùng gì? | And this channel? | Kênh này | sao
+A: Kịch bản tiếng Việt, phụ đề thêm tiếng Anh. | Vietnamese scripts with English subtitles. | Song ngữ | dia-cau
+B: Cần AI cho đội đa ngôn ngữ, nhắn CoreSol. | Need AI for a multilingual team? Message CoreSol. | CoreSol | toa-nha
+## 130 | Cho AI đóng vai chuyên gia có hiệu quả không
+B: Bảo AI đóng vai chuyên gia có giỏi hơn không? | Does role-playing an expert help? | Đóng vai | nguoi
+A: Có giúp định giọng, nhưng không làm AI biết thêm. | It sets tone but doesn't add knowledge. | Chỉ định giọng | bong-den
+A: Hiệu quả hơn là đưa dữ liệu và tiêu chí của chuyên gia. | Better: give data and expert criteria. | Đưa tiêu chí | muc-tieu
+B: Ví dụ? | Example? | Ví dụ | sao
+A: Thay vì đóng vai kế toán, đưa bảng số và hỏi ba chỉ số cần xem. | Instead of "be an accountant", give the sheet and ask three metrics. | Ví dụ | bieu-do
+A: AI sẽ trả lời bám vào số thật của bạn. | Answers stay grounded in your numbers. | Bám số thật | tien
+B: Vậy đóng vai vô dụng? | So role-play is useless? | Vô dụng? | khien
+A: Không, hợp khi luyện phỏng vấn hay luyện bán hàng. | No, great for interview or sales practice. | Hợp luyện tập | tim
+B: Cần cố vấn có số thật, tìm CoreSol. | Need data-driven advisors? Find CoreSol. | CoreSol | toa-nha
+## 131 | Mẫu prompt viết kịch bản video
+B: Anh có mẫu prompt viết kịch bản không? | Got a script-writing prompt template? | Mẫu prompt | ghim
+A: Có. Phần một: kênh, khách xem, giọng nói. | Yes. Part one: channel, audience, voice. | Phần 1 | nguoi
+A: Phần hai: đề và một điều người xem học được. | Part two: topic and one takeaway. | Phần 2 | bong-den
+A: Phần ba: luật, mỗi câu dưới mười lăm chữ, không bịa số. | Part three: rules, under fifteen words, no fake numbers. | Phần 3 | khien
+B: Có cần mẫu kịch bản kèm theo? | Include a sample script? | Kèm mẫu | sao
+A: Nên, một kịch bản tốt làm mẫu là AI bắt nhịp ngay. | Yes, one good sample sets the rhythm. | Kèm mẫu | muc-tieu
+B: Câu kết thì sao? | And the ending? | Câu kết | ten-lua
+A: Ghi rõ câu kêu gọi muốn người xem làm gì. | State the exact call to action. | Kêu gọi | ten-lua
+B: Cần kịch bản video cho thương hiệu, nhắn CoreSol. | Need brand video scripts? Message CoreSol. | CoreSol | toa-nha
+## 132 | Mẫu prompt viết bài bán hàng
+B: Prompt viết bài bán hàng gồm gì? | What's in a sales copy prompt? | Bài bán hàng | tien
+A: Sản phẩm, khách mục tiêu, nỗi lo của khách. | Product, target customer, their worries. | Ba thứ | cau-thang | Sản phẩm;Khách;Nỗi lo
+A: Thông tin thật: giá, bảo hành, địa chỉ, cách liên hệ. | Real facts: price, warranty, address, contact. | Thông tin thật | ghim
+B: Có nên để AI tự nghĩ ưu điểm? | Let AI invent selling points? | Tự nghĩ? | khien
+A: Không. Đưa ưu điểm thật, AI chỉ viết cho hay. | No. Give real ones; AI just phrases them. | Ưu điểm thật | khien
+A: Dặn không hứa điều mình không làm được. | Forbid promises you can't keep. | Không hứa suông | khien
+B: Viết xong thì sao? | After writing? | Sau khi viết | tay
+A: Đọc to lên. Câu nào không dám nói với khách thì bỏ. | Read aloud. Cut anything you wouldn't say to a customer. | Đọc to | nguoi
+B: Cần nội dung bán hàng cho công ty, tìm CoreSol. | Need sales copy? Find CoreSol. | CoreSol | toa-nha
+## 133 | Mẫu prompt phân tích số liệu
+B: Nhờ AI phân tích số liệu hỏi sao? | How to ask AI to analyze data? | Phân tích số | bieu-do
+A: Đưa bảng số, nói rõ cột nào là gì, đơn vị gì. | Give the sheet, explain columns and units. | Giải thích cột | ghim
+A: Hỏi theo công thức: số thật, so kỳ trước, nguyên nhân, đề xuất. | Ask: actual numbers, vs last period, cause, recommendation. | Bốn phần | cau-thang | Số;So kỳ trước;Nguyên nhân
+B: AI tính có đúng không? | Is AI's math right? | Tính đúng? | khien
+A: Bảo nó dùng code để tính, đừng nhẩm. | Have it compute with code, not mentally. | Dùng code | chip-ai
+A: Kết quả lạ thì đối chiếu lại bảng gốc. | Odd results get checked against the source. | Đối chiếu | tay
+B: Có nên lưu kết quả lại? | Save results? | Lưu lại | nha
+A: Nên, số kỳ đã chốt lưu lại để lần sau khỏi tính lại. | Yes, cache closed periods to avoid recomputing. | Lưu số | dong-ho
+B: Cần phân tích số liệu kinh doanh, nhắn CoreSol. | Need business analytics? Message CoreSol. | CoreSol | toa-nha
+## 134 | Đọc tài liệu 100 trang trong 5 phút
+B: Tài liệu một trăm trang, AI tóm được không? | 100-page document. Can AI summarize? | 100 trang | bieu-do | | 100
+A: Được. Hỏi ba câu: ý chính, điều mới, điều cần làm. | Yes. Ask: main points, what's new, what to do. | Ba câu | cau-thang | Ý chính;Điều mới;Việc cần làm
+A: Bảo AI ghi số trang cho mỗi ý để mở ra kiểm. | Ask for page numbers to verify. | Ghi số trang | ghim
+B: Có bỏ sót không? | Will it miss things? | Bỏ sót? | khien
+A: Có thể. Hỏi thêm về phần mình quan tâm nhất. | Possibly. Ask more about what matters to you. | Hỏi thêm | bong-den
+A: Hợp đồng hay luật thì vẫn đọc kỹ phần quan trọng. | Contracts and laws: read key parts yourself. | Đọc kỹ | khien
+B: Tài liệu mật thì sao? | Confidential docs? | Tài liệu mật | khien
+A: Dùng AI chạy trong máy hoặc gói có cam kết dữ liệu. | Use local AI or plans with data commitments. | Giữ dữ liệu | nha
+B: Cần AI đọc tài liệu cho công ty, tìm CoreSol. | Need AI document review? Find CoreSol. | CoreSol | toa-nha
+## 135 | AI giúp học một kỹ năng mới trong một tuần
+B: Học kỹ năng mới với AI trong một tuần được không? | Learn a new skill with AI in a week? | Một tuần | dong-ho | | 7
+A: Được phần cơ bản, nếu học bằng làm. | The basics, if you learn by doing. | Học bằng làm | tay
+A: Nhờ AI lập lộ trình bảy ngày, mỗi ngày một bài tập. | AI makes a seven-day plan, one exercise daily. | Lộ trình | cau-thang
+B: AI làm thầy được không? | Can AI be the teacher? | AI làm thầy | chip-ai
+A: Được để giải thích và chấm bài. | Yes, for explanations and feedback. | Giải thích | bong-den
+A: Bảo AI hỏi mình, đừng chỉ đọc câu trả lời. | Have AI quiz you, don't just read answers. | Để AI hỏi | nguoi
+B: Hết tuần thì sao? | After the week? | Hết tuần | muc-tieu
+A: Làm một sản phẩm nhỏ thật để chứng minh đã biết. | Build something small to prove it. | Làm thật | ten-lua
+B: Cần đào tạo AI cho nhân viên, nhắn CoreSol. | Need AI training for staff? Message CoreSol. | CoreSol | toa-nha
+## 136 | Ra quyết định cùng AI, đừng giao hết
+B: Có nên để AI quyết định thay mình? | Should AI make decisions for me? | AI quyết? | khien
+A: Không. Để AI liệt kê lựa chọn và hậu quả. | No. Have it list options and consequences. | Liệt kê | cau-thang
+A: Việc không quay lại được thì người phải quyết. | Irreversible choices are human. | Không quay lại | khien
+B: Việc nhỏ thì sao? | Small things? | Việc nhỏ | sao
+A: Việc nhỏ, sửa được, cứ giao AI làm rồi báo. | Small, reversible: let AI do it and report. | Giao AI | chip-ai
+A: Mình chia ranh giới đó rõ ràng trong luật. | I draw that line clearly in the rules. | Ranh giới | khien
+B: Ví dụ ranh giới của anh? | Your boundary example? | Ví dụ | ghim
+A: Tối nay AI chỉ được dựng clip, không được đăng. | Tonight AI may build clips, not post. | Chỉ dựng | muc-tieu
+B: Cần phân quyền AI trong công ty, tìm CoreSol. | Need AI governance? Find CoreSol. | CoreSol | toa-nha
+## 137 | Mười câu lệnh mình dùng mỗi ngày
+B: Anh hay ra lệnh cho AI kiểu gì mỗi ngày? | What do you tell AI daily? | Lệnh mỗi ngày | dong-ho
+A: Đọc bàn giao hôm qua rồi làm tiếp. | Read yesterday's handoff and continue. | Đọc bàn giao | ghim
+A: Soát tiến độ các kênh, báo số thật. | Check channel progress, real numbers. | Soát tiến độ | bieu-do
+A: Ghi luật mới, cập nhật skill, thêm bước kiểm. | Log a new rule, update the skill, add a check. | Ghi luật | khien
+A: Việc nặng thì giao trợ lý ở máy nhà. | Heavy jobs go to the home assistant. | Giao máy nhà | nha
+B: Có câu nào hay dùng nhất? | The most used one? | Hay dùng nhất | sao
+A: Làm đủ rồi báo, đừng hứa sẽ làm. | Finish and report, don't promise. | Làm rồi báo | muc-tieu
+B: Sao lại cấm hứa? | Why ban promises? | Cấm hứa | khien
+A: Vì AI hứa xong là quên, việc không ai làm. | Because AI promises then forgets. | Hứa là quên | khien
+B: Cần thói quen làm việc với AI cho đội, nhắn CoreSol. | Need AI work habits for your team? Message CoreSol. | CoreSol | toa-nha
+## 138 | Đưa file, ảnh, video cho AI đọc
+B: AI đọc được những loại tệp nào? | What files can AI read? | Loại tệp | ghim
+A: Chữ, bảng tính, PDF, ảnh, và nhiều công cụ đọc được cả video. | Text, sheets, PDFs, images, many handle video too. | Đọc được | cau-thang | PDF;Ảnh;Video
+A: Ảnh chụp màn hình lỗi là cách hỏi nhanh nhất. | Error screenshots are the fastest way to ask. | Chụp màn hình | dien-thoai
+B: Video dài thì sao? | Long videos? | Video dài | dong-ho
+A: Cắt đoạn cần hỏi, hoặc đưa bản bóc lời. | Clip the relevant part or give a transcript. | Cắt đoạn | tay
+A: Anh chủ kênh hay gửi video mẫu để AI phân tích cách dựng. | The channel owner sends sample videos for AI to analyze. | Chuyện thật | sao
+B: Tệp riêng tư có sao không? | Private files? | Riêng tư | khien
+A: Đọc điều khoản dữ liệu, tệp nhạy cảm thì dùng máy riêng. | Read data terms; sensitive files stay local. | Máy riêng | nha
+B: Cần AI xử lý tài liệu công ty, tìm CoreSol. | Need AI document processing? Find CoreSol. | CoreSol | toa-nha
+## 139 | Khi nào nên mở cuộc trò chuyện mới
+B: Chat với AI lâu thì nó trả lời kém đi? | Long chats make AI worse? | Chat lâu | dong-ho
+A: Có thể. Cuộc trò chuyện dài thì ý đầu dễ bị lãng. | Possibly. Early points fade in long chats. | Bị lãng | khien
+A: Đổi việc khác hẳn thì mở cuộc mới. | Switching topics? Start fresh. | Đổi việc | cua
+B: Mở mới thì mất hết ngữ cảnh? | Doesn't that lose context? | Mất ngữ cảnh | khien
+A: Nên mình bảo AI viết bàn giao trước khi đóng. | So I ask AI for a handoff note first. | Viết bàn giao | ghim
+A: Cuộc mới chỉ cần đọc bàn giao là làm tiếp được. | The new chat reads it and continues. | Đọc bàn giao | cau-thang
+B: Bàn giao gồm gì? | What's in a handoff? | Gồm gì | bong-den | Đang chạy;Đã xong;Chờ
+A: Việc đang chạy, việc đã xong, việc chờ người quyết. | In progress, done, awaiting decisions. | Ba mục | bieu-do
+B: Cần quy trình bàn giao cho đội, nhắn CoreSol. | Need handoff processes? Message CoreSol. | CoreSol | toa-nha
+## 140 | Tư duy quản lý AI như quản lý nhân viên
+B: Quản lý AI có giống quản lý người không? | Is managing AI like managing people? | Quản lý AI | nguoi,chip-ai
+A: Giống nhiều: giao rõ, kiểm kết quả, sửa quy trình. | Very: clear briefs, check results, fix processes. | Giống | cau-thang | Giao rõ;Kiểm;Sửa quy trình
+A: Khác ở chỗ AI không tự nhớ bài học nếu không ghi lại. | Different: AI won't remember lessons unless written. | Phải ghi | ghim
+B: Có cần chấm điểm AI không? | Should you evaluate AI? | Chấm điểm | bieu-do
+A: Nên. Đếm lỗi mỗi tuần, xem có giảm không. | Yes. Count weekly errors; see if they drop. | Đếm lỗi | bieu-do
+A: Lỗi lặp lại là lỗi quy trình, không phải lỗi máy. | Repeat errors are process errors, not machine errors. | Lỗi quy trình | khien
+B: Người quản lý cần kỹ năng gì? | What skills does a manager need? | Kỹ năng | bong-den
+A: Biết mình muốn gì, và nói ra được rõ ràng. | Knowing what you want and saying it clearly. | Nói rõ | muc-tieu
+B: Cần đưa AI vào vận hành công ty, tìm CoreSol. | Need AI in your operations? Find CoreSol. | CoreSol | toa-nha

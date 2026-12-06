@@ -1,0 +1,104 @@
+{
+ "ten": "Cổng kiểm: chặn AI làm sai trước khi ra ngoài",
+ "so_de": 112,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao phải có cổng kiểm khi đã có AI giỏi?",
+   "giong": "nu",
+   "loi_en": "Why gates when AI is smart?",
+   "tieu_de": "Cổng kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Vì AI giỏi vẫn sai, và sai lặp lại hàng trăm lần.",
+   "giong": "nam",
+   "loi_en": "Smart AI still errs, and repeats it hundreds of times.",
+   "tieu_de": "Sai lặp lại",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm là đoạn code chặn lỗi đã biết.",
+   "giong": "nam",
+   "loi_en": "A gate is code blocking known errors.",
+   "tieu_de": "Chặn lỗi biết",
+   "hinh": [
+    "khien",
+    "cua"
+   ]
+  },
+  {
+   "loi": "Ví dụ chặn gì?",
+   "giong": "nu",
+   "loi_en": "Example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Clip của thương hiệu này mà gắn logo thương hiệu khác.",
+   "giong": "nam",
+   "loi_en": "A clip carrying another brand's logo.",
+   "tieu_de": "Sai logo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Mỗi lần anh chủ sửa một lỗi, mình thêm một bước kiểm.",
+   "giong": "nam",
+   "loi_en": "Each time the boss fixes an error, I add a check.",
+   "tieu_de": "Thêm bước",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cổng kiểm có thay người duyệt?",
+   "giong": "nu",
+   "loi_en": "Does it replace review?",
+   "tieu_de": "Thay người?",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Không. Nó lo lỗi cũ, người lo lỗi mới.",
+   "giong": "nam",
+   "loi_en": "No. It handles old errors; people catch new ones.",
+   "tieu_de": "Chia việc",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần cổng kiểm cho quy trình, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need quality gates? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

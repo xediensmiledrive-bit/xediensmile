@@ -1,0 +1,108 @@
+{
+ "ten": "Agent AI là gì, khác chatbot chỗ nào",
+ "so_de": 101,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Agent AI khác chatbot chỗ nào?",
+   "giong": "nu",
+   "loi_en": "How is an AI agent different from a chatbot?",
+   "tieu_de": "Agent hay chatbot",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Chatbot trả lời. Agent tự làm việc.",
+   "giong": "nam",
+   "loi_en": "A chatbot answers. An agent does the work.",
+   "tieu_de": "Trả lời vs làm",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Agent có công cụ: đọc tệp, mở web, gửi tin, chạy lệnh.",
+   "giong": "nam",
+   "loi_en": "Agents have tools: files, web, messages, commands.",
+   "tieu_de": "Có công cụ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tệp",
+    "Web",
+    "Tin nhắn"
+   ]
+  },
+  {
+   "loi": "Nó tự quyết định luôn sao?",
+   "giong": "nu",
+   "loi_en": "It decides on its own?",
+   "tieu_de": "Tự quyết?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nó tự chọn bước, nhưng trong giới hạn mình cho phép.",
+   "giong": "nam",
+   "loi_en": "It picks steps, within limits you set.",
+   "tieu_de": "Trong giới hạn",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ví dụ: soát web mỗi tuần rồi gửi báo cáo lỗi.",
+   "giong": "nam",
+   "loi_en": "E.g., audit the site weekly and report issues.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Có khi nào làm sai không?",
+   "giong": "nu",
+   "loi_en": "Does it make mistakes?",
+   "tieu_de": "Làm sai?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có, nên việc ra ngoài như gửi tiền, đăng bài phải có cổng kiểm.",
+   "giong": "nam",
+   "loi_en": "Yes, so outward actions need gates.",
+   "tieu_de": "Cổng kiểm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần agent làm việc cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need agents for your business? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

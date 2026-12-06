@@ -1,0 +1,104 @@
+{
+ "ten": "Hệ thống Javis: trợ lý AI đổi được bộ não",
+ "so_de": 120,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Javis là gì vậy anh?",
+   "giong": "nu",
+   "loi_en": "What's Javis?",
+   "tieu_de": "Javis",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Là trợ lý AI riêng của mình, đổi được bộ não.",
+   "giong": "nam",
+   "loi_en": "My own AI assistant with a swappable brain.",
+   "tieu_de": "Đổi bộ não",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Mười một lựa chọn: Claude, ChatGPT, Gemini, Grok, DeepSeek và nhiều nữa.",
+   "giong": "nam",
+   "loi_en": "Eleven options: Claude, ChatGPT, Gemini, Grok, DeepSeek and more.",
+   "tieu_de": "11 bộ não",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "11"
+  },
+  {
+   "loi": "Đổi não thì có mất khả năng không?",
+   "giong": "nu",
+   "loi_en": "Does switching lose abilities?",
+   "tieu_de": "Mất khả năng?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Bộ công cụ giống nhau cho mọi bộ não.",
+   "giong": "nam",
+   "loi_en": "No. Same toolkit for every brain.",
+   "tieu_de": "Cùng công cụ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Đọc số liệu, xếp việc, nhắc lịch, gửi Zalo, đều làm được.",
+   "giong": "nam",
+   "loi_en": "Data, tasks, reminders, Zalo: all work.",
+   "tieu_de": "Làm được",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Vì sao cần đổi não?",
+   "giong": "nu",
+   "loi_en": "Why switch brains?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hãng nào đổi giá hay cắt gói, mình chuyển ngay không mất gì.",
+   "giong": "nam",
+   "loi_en": "If a vendor changes pricing, switch without loss.",
+   "tieu_de": "Không phụ thuộc",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Muốn trợ lý như Javis cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want a Javis-like assistant? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

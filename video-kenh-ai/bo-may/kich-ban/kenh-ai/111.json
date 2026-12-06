@@ -1,0 +1,108 @@
+{
+ "ten": "AI làm việc ban đêm, sáng ra báo kết quả",
+ "so_de": 111,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đi ngủ mà AI vẫn làm việc thật à?",
+   "giong": "nu",
+   "loi_en": "AI really works while you sleep?",
+   "tieu_de": "Ban đêm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Thật. Tối nay ba luồng đang dựng ba kênh video.",
+   "giong": "nam",
+   "loi_en": "Yes. Tonight three threads build three channels.",
+   "tieu_de": "Tối nay",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Việc nặng chạy trên máy nhà, không cần người ngồi canh.",
+   "giong": "nam",
+   "loi_en": "Heavy work runs at home, unattended.",
+   "tieu_de": "Không canh",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Sáng ra xem thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you check in the morning?",
+   "tieu_de": "Sáng ra",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "Một báo cáo: bao nhiêu xong, lỗi ở đâu, mẫu để xem.",
+   "giong": "nam",
+   "loi_en": "One report: done count, errors, samples.",
+   "tieu_de": "Một báo cáo",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Số xong",
+    "Lỗi",
+    "Mẫu"
+   ]
+  },
+  {
+   "loi": "Có giới hạn hạn mức, chạm mức là tự dừng.",
+   "giong": "nam",
+   "loi_en": "There's a usage cap; it stops at the limit.",
+   "tieu_de": "Hạn mức",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có sợ máy làm bậy cả đêm?",
+   "giong": "nu",
+   "loi_en": "Afraid it misbehaves all night?",
+   "tieu_de": "Làm bậy?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nên chỉ cho dựng, không cho đăng, sáng người duyệt.",
+   "giong": "nam",
+   "loi_en": "Build only, no posting. Review in the morning.",
+   "tieu_de": "Chỉ dựng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần AI làm ca đêm cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI night shifts? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

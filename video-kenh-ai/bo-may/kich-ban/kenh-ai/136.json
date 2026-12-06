@@ -1,0 +1,103 @@
+{
+ "ten": "Ra quyết định cùng AI, đừng giao hết",
+ "so_de": 136,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có nên để AI quyết định thay mình?",
+   "giong": "nu",
+   "loi_en": "Should AI make decisions for me?",
+   "tieu_de": "AI quyết?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Không. Để AI liệt kê lựa chọn và hậu quả.",
+   "giong": "nam",
+   "loi_en": "No. Have it list options and consequences.",
+   "tieu_de": "Liệt kê",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Việc không quay lại được thì người phải quyết.",
+   "giong": "nam",
+   "loi_en": "Irreversible choices are human.",
+   "tieu_de": "Không quay lại",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Việc nhỏ thì sao?",
+   "giong": "nu",
+   "loi_en": "Small things?",
+   "tieu_de": "Việc nhỏ",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Việc nhỏ, sửa được, cứ giao AI làm rồi báo.",
+   "giong": "nam",
+   "loi_en": "Small, reversible: let AI do it and report.",
+   "tieu_de": "Giao AI",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Mình chia ranh giới đó rõ ràng trong luật.",
+   "giong": "nam",
+   "loi_en": "I draw that line clearly in the rules.",
+   "tieu_de": "Ranh giới",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ví dụ ranh giới của anh?",
+   "giong": "nu",
+   "loi_en": "Your boundary example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Tối nay AI chỉ được dựng clip, không được đăng.",
+   "giong": "nam",
+   "loi_en": "Tonight AI may build clips, not post.",
+   "tieu_de": "Chỉ dựng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần phân quyền AI trong công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI governance? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

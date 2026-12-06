@@ -1,0 +1,108 @@
+{
+ "ten": "Chia việc lớn thành bước nhỏ cho AI",
+ "so_de": 124,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Giao AI việc lớn, nó làm nửa chừng rồi rối?",
+   "giong": "nu",
+   "loi_en": "Big task, AI gets lost halfway?",
+   "tieu_de": "Việc lớn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Chia thành bước nhỏ, mỗi bước có kết quả kiểm được.",
+   "giong": "nam",
+   "loi_en": "Split into steps, each with a checkable result.",
+   "tieu_de": "Bước nhỏ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ví dụ: dàn ý trước, duyệt, rồi mới viết từng phần.",
+   "giong": "nam",
+   "loi_en": "E.g., outline, approve, then write each part.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "ghim"
+   ],
+   "nhan": [
+    "Dàn ý",
+    "Duyệt",
+    "Viết"
+   ]
+  },
+  {
+   "loi": "Thế có chậm hơn không?",
+   "giong": "nu",
+   "loi_en": "Isn't that slower?",
+   "tieu_de": "Chậm hơn?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Chậm lúc đầu, nhưng ít phải làm lại.",
+   "giong": "nam",
+   "loi_en": "Slower at first, less rework.",
+   "tieu_de": "Ít làm lại",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Ba trăm clip kênh này cũng làm theo bước: đề, kịch bản, giọng, dựng.",
+   "giong": "nam",
+   "loi_en": "These 300 clips follow steps too: topic, script, voice, render.",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Bước nào hay sai nhất?",
+   "giong": "nu",
+   "loi_en": "Which step fails most?",
+   "tieu_de": "Hay sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bước đầu. Đề sai thì mọi bước sau sai theo.",
+   "giong": "nam",
+   "loi_en": "The first. A wrong brief breaks everything after.",
+   "tieu_de": "Bước đầu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cần chia việc cho AI ở công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI task design? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

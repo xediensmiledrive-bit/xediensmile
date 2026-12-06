@@ -1,0 +1,112 @@
+{
+ "ten": "AI nói sai mà tự tin: cách nhận ra",
+ "so_de": 126,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI nói sai mà giọng chắc nịch, nhận ra sao?",
+   "giong": "nu",
+   "loi_en": "AI is confidently wrong. How to spot it?",
+   "tieu_de": "Sai mà tự tin",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Dấu hiệu một: con số quá tròn, không có nguồn.",
+   "giong": "nam",
+   "loi_en": "Sign one: suspiciously round numbers, no source.",
+   "tieu_de": "Số tròn",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Dấu hiệu hai: tên người, tên luật nghe lạ.",
+   "giong": "nam",
+   "loi_en": "Sign two: unfamiliar names or laws.",
+   "tieu_de": "Tên lạ",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Dấu hiệu ba: chuyện rất mới mà AI vẫn trả lời chắc.",
+   "giong": "nam",
+   "loi_en": "Sign three: confident on very recent events.",
+   "tieu_de": "Chuyện mới",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Gặp vậy làm gì?",
+   "giong": "nu",
+   "loi_en": "Then what?",
+   "tieu_de": "Làm gì",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Hỏi lại nguồn, rồi tự mở nguồn đó xem.",
+   "giong": "nam",
+   "loi_en": "Ask for sources, then open them yourself.",
+   "tieu_de": "Mở nguồn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Không mở được nguồn thì coi như chưa đúng.",
+   "giong": "nam",
+   "loi_en": "If you can't open it, treat it as unverified.",
+   "tieu_de": "Coi như chưa đúng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Kênh này có bịa số không?",
+   "giong": "nu",
+   "loi_en": "Does this channel invent numbers?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không. Số nào cũng lấy từ hệ thống thật.",
+   "giong": "nam",
+   "loi_en": "No. Every number is from the real system.",
+   "tieu_de": "Số thật",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần kiểm soát rủi ro AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI risk control? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

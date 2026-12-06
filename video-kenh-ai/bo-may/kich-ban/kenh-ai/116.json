@@ -1,0 +1,108 @@
+{
+ "ten": "Tự động hóa Zalo bằng AI",
+ "so_de": 116,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Zalo có tự động bằng AI được không?",
+   "giong": "nu",
+   "loi_en": "Can Zalo be automated with AI?",
+   "tieu_de": "Zalo",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Được: đọc tin, tìm cuộc trò chuyện, gửi tin, gửi ảnh.",
+   "giong": "nam",
+   "loi_en": "Yes: read, search, send text and images.",
+   "tieu_de": "Làm được",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đọc",
+    "Tìm",
+    "Gửi"
+   ]
+  },
+  {
+   "loi": "Trợ lý Javis của mình có bộ công cụ Zalo riêng.",
+   "giong": "nam",
+   "loi_en": "My Javis has a Zalo toolkit.",
+   "tieu_de": "Javis",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Gửi nhầm người thì sao?",
+   "giong": "nu",
+   "loi_en": "Sent to the wrong person?",
+   "tieu_de": "Nhầm người",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Trùng tên là hỏi lại, không bao giờ đoán.",
+   "giong": "nam",
+   "loi_en": "Duplicate names mean asking again, never guessing.",
+   "tieu_de": "Không đoán",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chỉ gửi khi chủ yêu cầu rõ.",
+   "giong": "nam",
+   "loi_en": "Only send on explicit request.",
+   "tieu_de": "Khi được yêu cầu",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Dùng cho bán hàng được không?",
+   "giong": "nu",
+   "loi_en": "Good for sales?",
+   "tieu_de": "Bán hàng",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Hợp chăm khách cũ: nhắc bảo dưỡng, báo hàng mới.",
+   "giong": "nam",
+   "loi_en": "Great for retention: service reminders, new arrivals.",
+   "tieu_de": "Chăm khách",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần tự động Zalo cho shop, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need Zalo automation? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

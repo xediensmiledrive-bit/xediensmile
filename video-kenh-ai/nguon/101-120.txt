@@ -1,0 +1,200 @@
+## 101 | Agent AI là gì, khác chatbot chỗ nào
+B: Agent AI khác chatbot chỗ nào? | How is an AI agent different from a chatbot? | Agent hay chatbot | chip-ai
+A: Chatbot trả lời. Agent tự làm việc. | A chatbot answers. An agent does the work. | Trả lời vs làm | bong-den
+A: Agent có công cụ: đọc tệp, mở web, gửi tin, chạy lệnh. | Agents have tools: files, web, messages, commands. | Có công cụ | cau-thang | Tệp;Web;Tin nhắn
+B: Nó tự quyết định luôn sao? | It decides on its own? | Tự quyết? | khien
+A: Nó tự chọn bước, nhưng trong giới hạn mình cho phép. | It picks steps, within limits you set. | Trong giới hạn | khien
+A: Ví dụ: soát web mỗi tuần rồi gửi báo cáo lỗi. | E.g., audit the site weekly and report issues. | Ví dụ | dia-cau
+B: Có khi nào làm sai không? | Does it make mistakes? | Làm sai? | khien
+A: Có, nên việc ra ngoài như gửi tiền, đăng bài phải có cổng kiểm. | Yes, so outward actions need gates. | Cổng kiểm | khien
+B: Cần agent làm việc cho công ty, nhắn CoreSol. | Need agents for your business? Message CoreSol. | CoreSol | toa-nha
+## 102 | MCP: cắm AI vào mọi phần mềm
+B: MCP là gì mà dân AI hay nhắc? | What's MCP? | MCP | chip-ai
+A: Là chuẩn cắm để AI nói chuyện với phần mềm khác. | A plug standard letting AI talk to other software. | Chuẩn cắm | ghim
+A: Giống ổ cắm điện: phần mềm nào có MCP là AI dùng được. | Like a socket: any software with MCP is usable. | Như ổ cắm | pin
+B: Ví dụ cắm vào đâu? | Plug into what? | Ví dụ | cau-thang | Lịch;Email;Bán hàng
+A: Lịch, email, phần mềm bán hàng, quảng cáo. | Calendar, email, sales, ads. | Cắm vào | dien-thoai
+A: Trợ lý Javis của mình đọc số liệu qua các MCP đó. | My Javis assistant reads data through those MCPs. | Javis | chip-ai
+B: Không có MCP thì sao? | No MCP available? | Không có MCP | khien
+A: Có thể tự viết một cái nhỏ cho phần mềm nội bộ. | You can write a small one for internal software. | Tự viết | chip-ai
+B: Cần nối AI với phần mềm công ty, tìm CoreSol. | Connect AI to your software? Find CoreSol. | CoreSol | toa-nha
+## 103 | Trợ lý AI chạy 24/7 trên máy nhà
+B: Trợ lý AI chạy suốt ngày đêm ở nhà làm gì? | What does a 24/7 home AI assistant do? | 24/7 | may | | 24/7
+A: Nhận việc qua chat, làm việc nền, báo kết quả về. | Takes tasks via chat, works in background, reports back. | Làm việc nền | dien-thoai
+A: Javis của mình chạy trên máy nhà, có ca canh mỗi phút. | My Javis runs at home with a watchdog every minute. | Ca canh | dong-ho
+B: Sao không chạy trên mây? | Why not the cloud? | Sao không mây | dia-cau
+A: Máy nhà có sẵn giọng đọc, dữ liệu, và không tốn tiền thuê. | Home has the voice engine, data, and no rental fees. | Lợi máy nhà | nha
+A: Có thêm một bản trên VPS cho việc cần luôn sống. | Plus a VPS copy for always-on jobs. | Thêm VPS | dia-cau
+B: Mất điện thì sao? | Power outage? | Mất điện | pin
+A: Việc dừng, máy lên lại thì chạy tiếp. Hôm nay vừa bị. | Jobs pause and resume. It happened today. | Chuyện thật | khien
+B: Cần trợ lý AI cho công ty, nhắn CoreSol. | Need an AI assistant? Message CoreSol. | CoreSol | toa-nha
+## 104 | Quy trình tự động báo cáo doanh thu mỗi sáng
+B: Sáng mở mắt có báo cáo doanh thu, làm được không? | Revenue report every morning automatically? | Báo cáo sáng | mat-troi
+A: Được, nếu phần mềm bán hàng có cửa cho AI đọc. | Yes, if your sales software lets AI read it. | Có cửa đọc | cua
+A: Mỗi sáng máy kéo số hôm qua, so với tuần trước. | Each morning it pulls yesterday and compares. | So tuần trước | bieu-do
+B: Báo cáo gửi qua đâu? | Delivered where? | Gửi đâu | dien-thoai
+A: Telegram hoặc Zalo, ngắn gọn, đọc trên điện thoại. | Telegram or Zalo, short, phone-friendly. | Telegram, Zalo | dien-thoai
+A: Số bất thường thì máy đánh dấu để mình hỏi thêm. | Odd numbers get flagged for follow-up. | Đánh dấu | khien
+B: Không có nguồn số thì sao? | No data source? | Không có nguồn | khien
+A: Máy báo thẳng là chưa nối, không bịa số. | It says it's not connected. No made-up numbers. | Không bịa số | khien
+B: Cần báo cáo tự động cho công ty, tìm CoreSol. | Need automated reports? Find CoreSol. | CoreSol | toa-nha
+## 105 | n8n cho người mới
+B: n8n là gì? | What's n8n? | n8n | chip-ai
+A: Là công cụ nối các bước tự động bằng cách kéo thả. | A drag-and-drop automation workflow tool. | Kéo thả | tay
+A: Ví dụ: có đơn mới, ghi vào bảng, gửi tin báo. | E.g., new order, log to sheet, send alert. | Ví dụ | cau-thang | Đơn mới;Ghi bảng;Báo tin
+B: Có cần biết code không? | Need coding? | Cần code? | nguoi
+A: Việc đơn giản thì không. Việc phức tạp thì nên biết chút. | Simple jobs no; complex ones, a little. | Tùy việc | bong-den
+A: Tự cài trên máy chủ riêng thì dữ liệu nằm ở nhà mình. | Self-hosting keeps data with you. | Tự cài | nha
+B: So với tự viết code? | Versus custom code? | So code | chip-ai
+A: n8n nhanh để thử. Chạy lớn thì code dễ kiểm soát hơn. | n8n for quick tests; code for scale and control. | Thử vs lớn | bieu-do
+B: Cần quy trình tự động cho công ty, nhắn CoreSol. | Need workflow automation? Message CoreSol. | CoreSol | toa-nha
+## 106 | Giao việc cho AI qua Telegram
+B: Nhắn Telegram mà AI làm việc được sao? | Text Telegram and AI gets to work? | Telegram | dien-thoai
+A: Được. Tin nhắn đi vào trợ lý, trợ lý chọn công cụ làm. | Yes. Messages reach the assistant, which picks tools. | Nhắn là làm | chip-ai
+A: Đang ở ngoài vẫn giao việc cho máy ở nhà. | Delegate to your home PC while out. | Ở ngoài | xe-dien
+B: Việc gì hợp giao qua chat? | What tasks suit chat? | Việc gì | cau-thang | Tra số;Nhắc lịch;Soạn tin
+A: Tra số liệu, đặt nhắc, soạn tin, xếp việc nền. | Look up numbers, set reminders, draft, queue jobs. | Hợp giao | bong-den
+A: Việc nặng thì máy báo đã xếp hàng, xong tự gửi kết quả. | Heavy jobs get queued; results sent when done. | Xếp hàng | dong-ho
+B: Người lạ nhắn vào thì sao? | Strangers messaging? | Người lạ | khien
+A: Chỉ nhận lệnh từ tài khoản chủ, còn lại bỏ qua. | Only obey the owner's account. | Chỉ chủ | khien
+B: Cần trợ lý giao việc qua chat, tìm CoreSol. | Need a chat-based assistant? Find CoreSol. | CoreSol | toa-nha
+## 107 | AI tự đọc email và tạo việc
+B: Hộp thư đầy, AI đọc giùm được không? | Inbox overflowing. Can AI read it? | Đọc email | dien-thoai
+A: Được. AI phân loại: cần trả lời, cần làm, đọc cho biết. | Yes: needs reply, needs action, FYI. | Phân loại | cau-thang | Trả lời;Việc cần làm;Đọc biết
+A: Thư cần làm thì tạo thành việc, có hạn chót. | Action emails become tasks with deadlines. | Tạo việc | dong-ho
+B: AI có tự trả lời luôn không? | Does it auto-reply? | Tự trả lời? | khien
+A: Mình cho soạn nháp, người bấm gửi. | It drafts; a person sends. | Soạn nháp | tay
+A: Thư dính tới tiền hay hợp đồng thì luôn để người xem. | Money or contract emails always go to a human. | Người xem | nguoi
+B: Có lo lộ thông tin không? | Data leak worries? | Lộ thông tin | khien
+A: Chỉ cấp quyền đọc, không cấp quyền xóa. | Grant read access, not delete. | Quyền tối thiểu | khien
+B: Cần xử lý email tự động, nhắn CoreSol. | Need email automation? Message CoreSol. | CoreSol | toa-nha
+## 108 | AI điều khiển trình duyệt để làm việc lặp lại
+B: AI tự bấm trình duyệt được không? | Can AI click around a browser? | Điều khiển trình duyệt | dia-cau
+A: Được. Nó mở trang, điền ô, bấm nút như người. | Yes. It opens pages, fills fields, clicks like a person. | Như người | tay
+A: Hợp cho web không có cửa cho máy đọc. | Great for sites without an API. | Không có API | cua
+B: Ví dụ việc gì? | Example tasks? | Ví dụ | cau-thang
+A: Lấy số liệu từ trang quản trị, cập nhật giá đối thủ. | Pulling admin stats, updating competitor prices. | Ví dụ thật | bieu-do
+A: Mình lấy số Search Console qua trình duyệt vì công cụ khác không đọc được. | I get Search Console data via browser since other tools can't. | Chuyện thật | dia-cau
+B: Có chậm không? | Slow? | Chậm? | dong-ho
+A: Chậm hơn gọi API, và giao diện đổi là phải sửa. | Slower than APIs and breaks when UIs change. | Dễ vỡ | khien
+B: Cần tự động việc trên web, tìm CoreSol. | Need web task automation? Find CoreSol. | CoreSol | toa-nha
+## 109 | Lịch chạy tự động: nhắc, báo cáo, kiểm tra
+B: Việc định kỳ giao cho AI thế nào? | How to give AI recurring tasks? | Việc định kỳ | dong-ho
+A: Ba loại: nhắc việc, báo cáo, và kiểm tra. | Three kinds: reminders, reports, checks. | Ba loại | cau-thang | Nhắc;Báo cáo;Kiểm tra
+A: Mỗi việc có giờ chạy và nơi gửi kết quả. | Each has a time and a destination. | Giờ + nơi gửi | ghim
+B: Có gì hay sai? | Common mistakes? | Hay sai | khien
+A: Đặt lịch khi nguồn số chưa nối, rồi chạy hỏng mỗi ngày. | Scheduling before data is connected, failing daily. | Chưa nối | khien
+A: Trước khi đặt, kiểm tra đủ điều kiện để nó chạy được. | Before scheduling, verify prerequisites. | Kiểm trước | muc-tieu
+B: Lỗi thì ai biết? | Who learns of failures? | Báo lỗi | dien-thoai
+A: Phải có kênh báo, không thì hỏng mà không ai hay. | Need a channel to report, or failures go unseen. | Kênh báo | dien-thoai
+B: Cần lịch tự động cho công ty, nhắn CoreSol. | Need scheduled automation? Message CoreSol. | CoreSol | toa-nha
+## 110 | Một agent cho mỗi việc hay một agent làm hết
+B: Nên một agent làm hết hay mỗi việc một agent? | One agent for all, or one per task? | Một hay nhiều | chip-ai
+A: Mỗi vai trò lặp lại thì một agent riêng. | One agent per recurring role. | Mỗi vai một agent | nguoi
+A: Agent riêng có luật riêng, dễ kiểm hơn. | Separate agents have their own rules, easier to audit. | Dễ kiểm | khien
+B: Nhiều agent có rối không? | Doesn't that get messy? | Rối? | khien
+A: Có, nếu không có người điều phối và tệp bàn giao. | Yes, without a coordinator and handoff files. | Cần điều phối | cau-thang
+A: Video kênh này do một luồng điều phối chia việc cho các luồng con. | This channel's videos come from one coordinator splitting work. | Chuyện thật | bieu-do
+B: Bắt đầu từ đâu? | Where to start? | Bắt đầu | ten-lua
+A: Một agent làm một việc thật tốt, rồi mới thêm. | One agent doing one job well, then add more. | Bắt đầu nhỏ | muc-tieu
+B: Cần đội agent cho công ty, tìm CoreSol. | Need an agent team? Find CoreSol. | CoreSol | toa-nha
+## 111 | AI làm việc ban đêm, sáng ra báo kết quả
+B: Đi ngủ mà AI vẫn làm việc thật à? | AI really works while you sleep? | Ban đêm | trang
+A: Thật. Tối nay ba luồng đang dựng ba kênh video. | Yes. Tonight three threads build three channels. | Tối nay | may
+A: Việc nặng chạy trên máy nhà, không cần người ngồi canh. | Heavy work runs at home, unattended. | Không canh | nha
+B: Sáng ra xem thế nào? | How do you check in the morning? | Sáng ra | mat-troi
+A: Một báo cáo: bao nhiêu xong, lỗi ở đâu, mẫu để xem. | One report: done count, errors, samples. | Một báo cáo | bieu-do | Số xong;Lỗi;Mẫu
+A: Có giới hạn hạn mức, chạm mức là tự dừng. | There's a usage cap; it stops at the limit. | Hạn mức | khien
+B: Có sợ máy làm bậy cả đêm? | Afraid it misbehaves all night? | Làm bậy? | khien
+A: Nên chỉ cho dựng, không cho đăng, sáng người duyệt. | Build only, no posting. Review in the morning. | Chỉ dựng | khien
+B: Cần AI làm ca đêm cho công ty, nhắn CoreSol. | Need AI night shifts? Message CoreSol. | CoreSol | toa-nha
+## 112 | Cổng kiểm: chặn AI làm sai trước khi ra ngoài
+B: Sao phải có cổng kiểm khi đã có AI giỏi? | Why gates when AI is smart? | Cổng kiểm | khien
+A: Vì AI giỏi vẫn sai, và sai lặp lại hàng trăm lần. | Smart AI still errs, and repeats it hundreds of times. | Sai lặp lại | bieu-do
+A: Cổng kiểm là đoạn code chặn lỗi đã biết. | A gate is code blocking known errors. | Chặn lỗi biết | khien,cua
+B: Ví dụ chặn gì? | Example? | Ví dụ | cau-thang
+A: Clip của thương hiệu này mà gắn logo thương hiệu khác. | A clip carrying another brand's logo. | Sai logo | khien
+A: Mỗi lần anh chủ sửa một lỗi, mình thêm một bước kiểm. | Each time the boss fixes an error, I add a check. | Thêm bước | cau-thang
+B: Cổng kiểm có thay người duyệt? | Does it replace review? | Thay người? | nguoi
+A: Không. Nó lo lỗi cũ, người lo lỗi mới. | No. It handles old errors; people catch new ones. | Chia việc | tay
+B: Cần cổng kiểm cho quy trình, tìm CoreSol. | Need quality gates? Find CoreSol. | CoreSol | toa-nha
+## 113 | Bộ nhớ cho AI: để AI nhớ luật của bạn
+B: Sao mỗi lần chat AI lại quên luật? | Why does AI forget my rules each chat? | AI quên | khien
+A: Vì mỗi cuộc trò chuyện bắt đầu trắng trơn. | Each conversation starts blank. | Bắt đầu trắng | trang
+A: Phải có bộ nhớ: tệp ghi luật, AI đọc trước khi làm. | Give it memory: a rules file read first. | Tệp luật | ghim
+B: Ghi gì vào đó? | What goes in? | Ghi gì | bong-den | Bạn là ai;Thích gì;Luật cấm
+A: Bạn là ai, thích nhận báo cáo thế nào, luật không được phá. | Who you are, report style, rules not to break. | Ba thứ | nguoi
+A: Javis của mình ghi mỗi điều nhớ thành một tệp nhỏ. | My Javis stores each memory as a small file. | Mỗi điều một tệp | chip-ai
+B: Nhớ sai thì sao? | Wrong memories? | Nhớ sai | khien
+A: Định kỳ dọn: gộp trùng, xóa điều cũ. | Clean periodically: merge, delete stale. | Dọn định kỳ | dong-ho
+B: Cần AI nhớ luật công ty, nhắn CoreSol. | Need AI that remembers your rules? Message CoreSol. | CoreSol | toa-nha
+## 114 | Skill cho AI: dạy một lần, dùng mãi
+B: Skill cho AI là gì? | What's an AI skill? | Skill | bong-den
+A: Là tệp hướng dẫn cách làm một việc, AI đọc khi cần. | An instruction file for a task, read when needed. | Tệp hướng dẫn | ghim
+A: Bộ máy dựng video này cũng có skill riêng. | This video engine has its own skill. | Ví dụ | chip-ai
+B: Khác bộ nhớ chỗ nào? | How's it different from memory? | Khác bộ nhớ | khien
+A: Bộ nhớ là về bạn. Skill là cách làm việc. | Memory is about you. Skills are how-to. | Bạn vs cách làm | nguoi,cau-thang
+A: Skill có mục bài học, lỗi nào gặp thì ghi vào. | Skills have a lessons section for new mistakes. | Bài học | bong-den
+B: Skill có cần cập nhật không? | Do skills need updates? | Cập nhật | dong-ho
+A: Có, ngay lúc dùng mà thấy chỗ sai. | Yes, right when a flaw shows up. | Sửa khi dùng | tay
+B: Cần đóng gói kinh nghiệm công ty cho AI, tìm CoreSol. | Package your know-how for AI? Find CoreSol. | CoreSol | toa-nha
+## 115 | Khi agent bị kẹt, đọc nhật ký thế nào
+B: Agent chạy mãi không xong, làm sao biết kẹt ở đâu? | Agent never finishes. Where's it stuck? | Agent kẹt | khien
+A: Mở nhật ký: bước cuối nó làm là gì. | Open the log: what was its last step? | Bước cuối | ghim
+A: Hay kẹt nhất là chờ người bấm cho phép. | Most common: waiting for someone to click allow. | Chờ cho phép | tay
+B: Có chuyện thật không? | A real example? | Chuyện thật | sao
+A: Có lần hai mươi bảy kịch bản kẹt vì chờ người bấm Allow. | Once, 27 scripts stalled waiting for an Allow click. | 27 kẹt | | | 27
+A: Cách sửa: cho phép trước, hoặc báo về điện thoại khi kẹt. | Fix: pre-approve, or alert the phone when stuck. | Báo khi kẹt | dien-thoai
+B: Còn kẹt vì vòng lặp? | Stuck in loops? | Vòng lặp | khien
+A: Đặt giới hạn số lần thử, quá là dừng và báo. | Cap retries; stop and alert when exceeded. | Giới hạn thử | khien
+B: Cần hệ thống agent đáng tin, nhắn CoreSol. | Need reliable agents? Message CoreSol. | CoreSol | toa-nha
+## 116 | Tự động hóa Zalo bằng AI
+B: Zalo có tự động bằng AI được không? | Can Zalo be automated with AI? | Zalo | dien-thoai
+A: Được: đọc tin, tìm cuộc trò chuyện, gửi tin, gửi ảnh. | Yes: read, search, send text and images. | Làm được | cau-thang | Đọc;Tìm;Gửi
+A: Trợ lý Javis của mình có bộ công cụ Zalo riêng. | My Javis has a Zalo toolkit. | Javis | chip-ai
+B: Gửi nhầm người thì sao? | Sent to the wrong person? | Nhầm người | khien
+A: Trùng tên là hỏi lại, không bao giờ đoán. | Duplicate names mean asking again, never guessing. | Không đoán | khien
+A: Chỉ gửi khi chủ yêu cầu rõ. | Only send on explicit request. | Khi được yêu cầu | nguoi
+B: Dùng cho bán hàng được không? | Good for sales? | Bán hàng | tien
+A: Hợp chăm khách cũ: nhắc bảo dưỡng, báo hàng mới. | Great for retention: service reminders, new arrivals. | Chăm khách | tim
+B: Cần tự động Zalo cho shop, tìm CoreSol. | Need Zalo automation? Find CoreSol. | CoreSol | toa-nha
+## 117 | AI tự soát web mỗi tuần
+B: Web có cần soát hàng tuần không? | Does a site need weekly checks? | Soát web | dia-cau
+A: Nên. Link hỏng, trang chậm, lỗi điện thoại xuất hiện âm thầm. | Yes. Broken links, slowness, mobile bugs creep in. | Lỗi âm thầm | khien
+A: Agent soát mỗi tuần, gửi danh sách lỗi mới. | An agent audits weekly and sends new issues. | Mỗi tuần | dong-ho
+B: Soát những gì? | What's checked? | Soát gì | cau-thang | Link;Tốc độ;Điện thoại
+A: Link, tốc độ, hiển thị điện thoại, ổ khóa HTTPS. | Links, speed, mobile display, HTTPS. | Bốn mục | muc-tieu
+A: Hôm nay mình vừa soát web hoanhi và lập danh sách tối ưu. | Today I audited a site and listed fixes. | Chuyện thật | bieu-do
+B: Agent có tự sửa không? | Does it fix things? | Tự sửa? | chip-ai
+A: Chỉ báo. Sửa thì người duyệt trước. | Report only. Fixes get approved first. | Chỉ báo | khien
+B: Cần soát web định kỳ, nhắn CoreSol. | Need regular site audits? Message CoreSol. | CoreSol | toa-nha
+## 118 | Đội 5 agent làm marketing
+B: Năm agent làm marketing chia việc sao? | Five marketing agents: how to split? | Đội 5 agent | nguoi | | 5
+A: Một viết nội dung, một dựng hình. | One writes, one makes visuals. | Viết + dựng | chip-ai
+A: Một lên lịch đăng, một đọc số liệu. | One schedules, one reads analytics. | Đăng + số | bieu-do
+A: Và một soát chất lượng trước khi ra ngoài. | And one reviews before anything goes out. | Soát | khien
+B: Ai chỉ huy cả đội? | Who leads? | Ai chỉ huy | muc-tieu
+A: Người. Agent đề xuất, người chọn hướng. | A person. Agents propose; humans steer. | Người chỉ huy | nguoi
+B: Có tốn nhiều không? | Expensive? | Tốn? | tien
+A: Tùy khối lượng. Đo chi phí tuần đầu rồi mới mở rộng. | Depends on volume. Measure week one first. | Đo trước | bieu-do
+B: Cần đội marketing AI, tìm CoreSol. | Need an AI marketing team? Find CoreSol. | CoreSol | toa-nha
+## 119 | Chi phí chạy agent mỗi tháng
+B: Chạy agent mỗi tháng tốn bao nhiêu? | Monthly cost of running agents? | Chi phí | tien
+A: Ba khoản: tiền mô hình AI, máy chạy, và công cụ trả phí. | Three: model fees, machines, paid tools. | Ba khoản | cau-thang | Mô hình;Máy;Công cụ
+A: Khoản mô hình lớn nhất, tính theo lượng chữ xử lý. | Model fees are biggest, per text processed. | Theo lượng chữ | bieu-do
+B: Có cách giảm không? | Ways to cut it? | Giảm | khien
+A: Việc nhẹ dùng mô hình rẻ, việc khó mới dùng mô hình mạnh. | Cheap models for easy jobs, strong ones for hard. | Chọn mô hình | muc-tieu
+A: Dựng hình, đọc giọng chạy máy nhà thì không tốn lượt. | Rendering and voice at home cost no tokens. | Máy nhà | nha
+B: Có nên đặt trần chi tiêu? | Set a spending cap? | Đặt trần | khien
+A: Nên. Tối nay mình đặt trần, chạm mức là dừng. | Yes. Tonight I set one; hit it and stop. | Đặt trần | khien
+B: Cần tính chi phí AI cho công ty, nhắn CoreSol. | Need AI costs planned? Message CoreSol. | CoreSol | toa-nha
+## 120 | Hệ thống Javis: trợ lý AI đổi được bộ não
+B: Javis là gì vậy anh? | What's Javis? | Javis | chip-ai
+A: Là trợ lý AI riêng của mình, đổi được bộ não. | My own AI assistant with a swappable brain. | Đổi bộ não | bong-den
+A: Mười một lựa chọn: Claude, ChatGPT, Gemini, Grok, DeepSeek và nhiều nữa. | Eleven options: Claude, ChatGPT, Gemini, Grok, DeepSeek and more. | 11 bộ não | | | 11
+B: Đổi não thì có mất khả năng không? | Does switching lose abilities? | Mất khả năng? | khien
+A: Không. Bộ công cụ giống nhau cho mọi bộ não. | No. Same toolkit for every brain. | Cùng công cụ | cau-thang
+A: Đọc số liệu, xếp việc, nhắc lịch, gửi Zalo, đều làm được. | Data, tasks, reminders, Zalo: all work. | Làm được | dien-thoai
+B: Vì sao cần đổi não? | Why switch brains? | Vì sao | muc-tieu
+A: Hãng nào đổi giá hay cắt gói, mình chuyển ngay không mất gì. | If a vendor changes pricing, switch without loss. | Không phụ thuộc | khien
+B: Muốn trợ lý như Javis cho công ty, tìm CoreSol. | Want a Javis-like assistant? Find CoreSol. | CoreSol | toa-nha

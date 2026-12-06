@@ -1,0 +1,108 @@
+{
+ "ten": "Mẫu prompt viết bài bán hàng",
+ "so_de": 132,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Prompt viết bài bán hàng gồm gì?",
+   "giong": "nu",
+   "loi_en": "What's in a sales copy prompt?",
+   "tieu_de": "Bài bán hàng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Sản phẩm, khách mục tiêu, nỗi lo của khách.",
+   "giong": "nam",
+   "loi_en": "Product, target customer, their worries.",
+   "tieu_de": "Ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Sản phẩm",
+    "Khách",
+    "Nỗi lo"
+   ]
+  },
+  {
+   "loi": "Thông tin thật: giá, bảo hành, địa chỉ, cách liên hệ.",
+   "giong": "nam",
+   "loi_en": "Real facts: price, warranty, address, contact.",
+   "tieu_de": "Thông tin thật",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Có nên để AI tự nghĩ ưu điểm?",
+   "giong": "nu",
+   "loi_en": "Let AI invent selling points?",
+   "tieu_de": "Tự nghĩ?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Đưa ưu điểm thật, AI chỉ viết cho hay.",
+   "giong": "nam",
+   "loi_en": "No. Give real ones; AI just phrases them.",
+   "tieu_de": "Ưu điểm thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Dặn không hứa điều mình không làm được.",
+   "giong": "nam",
+   "loi_en": "Forbid promises you can't keep.",
+   "tieu_de": "Không hứa suông",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Viết xong thì sao?",
+   "giong": "nu",
+   "loi_en": "After writing?",
+   "tieu_de": "Sau khi viết",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Đọc to lên. Câu nào không dám nói với khách thì bỏ.",
+   "giong": "nam",
+   "loi_en": "Read aloud. Cut anything you wouldn't say to a customer.",
+   "tieu_de": "Đọc to",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần nội dung bán hàng cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need sales copy? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

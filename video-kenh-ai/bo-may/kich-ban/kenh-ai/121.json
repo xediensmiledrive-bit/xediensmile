@@ -1,0 +1,108 @@
+{
+ "ten": "Prompt tốt bắt đầu từ việc bạn biết mình muốn gì",
+ "so_de": 121,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao em hỏi AI mà kết quả cứ chung chung?",
+   "giong": "nu",
+   "loi_en": "Why are my AI answers so generic?",
+   "tieu_de": "Chung chung",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Vì câu hỏi chung chung. AI không đọc được ý trong đầu.",
+   "giong": "nam",
+   "loi_en": "Generic questions. AI can't read minds.",
+   "tieu_de": "Câu hỏi mơ hồ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Trước khi gõ, trả lời ba câu: cho ai, để làm gì, ra dạng gì.",
+   "giong": "nam",
+   "loi_en": "Before typing: for whom, for what, in what form.",
+   "tieu_de": "Ba câu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Cho ai",
+    "Làm gì",
+    "Dạng gì"
+   ]
+  },
+  {
+   "loi": "Ví dụ cụ thể đi anh.",
+   "giong": "nu",
+   "loi_en": "A concrete example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Thay vì viết bài về xe điện, nói rõ: bài cho người đi làm ở Sài Gòn.",
+   "giong": "nam",
+   "loi_en": "Not \"an article on e-bikes\" but \"for Saigon commuters\".",
+   "tieu_de": "Cụ thể",
+   "hinh": [
+    "xe-dien"
+   ]
+  },
+  {
+   "loi": "Dài ba trăm chữ, có bảng so chi phí xăng và điện.",
+   "giong": "nam",
+   "loi_en": "300 words, with a fuel-vs-power cost table.",
+   "tieu_de": "Rõ dạng",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Vậy prompt dài là tốt?",
+   "giong": "nu",
+   "loi_en": "So longer prompts are better?",
+   "tieu_de": "Dài là tốt?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rõ mới tốt, không phải dài.",
+   "giong": "nam",
+   "loi_en": "Clear is better, not long.",
+   "tieu_de": "Rõ chứ không dài",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo đội dùng AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI training for your team? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "Khi nào nên mở cuộc trò chuyện mới",
+ "so_de": 139,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chat với AI lâu thì nó trả lời kém đi?",
+   "giong": "nu",
+   "loi_en": "Long chats make AI worse?",
+   "tieu_de": "Chat lâu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Có thể. Cuộc trò chuyện dài thì ý đầu dễ bị lãng.",
+   "giong": "nam",
+   "loi_en": "Possibly. Early points fade in long chats.",
+   "tieu_de": "Bị lãng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đổi việc khác hẳn thì mở cuộc mới.",
+   "giong": "nam",
+   "loi_en": "Switching topics? Start fresh.",
+   "tieu_de": "Đổi việc",
+   "hinh": [
+    "cua"
+   ]
+  },
+  {
+   "loi": "Mở mới thì mất hết ngữ cảnh?",
+   "giong": "nu",
+   "loi_en": "Doesn't that lose context?",
+   "tieu_de": "Mất ngữ cảnh",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nên mình bảo AI viết bàn giao trước khi đóng.",
+   "giong": "nam",
+   "loi_en": "So I ask AI for a handoff note first.",
+   "tieu_de": "Viết bàn giao",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Cuộc mới chỉ cần đọc bàn giao là làm tiếp được.",
+   "giong": "nam",
+   "loi_en": "The new chat reads it and continues.",
+   "tieu_de": "Đọc bàn giao",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Bàn giao gồm gì?",
+   "giong": "nu",
+   "loi_en": "What's in a handoff?",
+   "tieu_de": "Gồm gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan": [
+    "Đang chạy",
+    "Đã xong",
+    "Chờ"
+   ]
+  },
+  {
+   "loi": "Việc đang chạy, việc đã xong, việc chờ người quyết.",
+   "giong": "nam",
+   "loi_en": "In progress, done, awaiting decisions.",
+   "tieu_de": "Ba mục",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần quy trình bàn giao cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need handoff processes? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

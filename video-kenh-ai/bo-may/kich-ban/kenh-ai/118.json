@@ -1,0 +1,104 @@
+{
+ "ten": "Đội 5 agent làm marketing",
+ "so_de": 118,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Năm agent làm marketing chia việc sao?",
+   "giong": "nu",
+   "loi_en": "Five marketing agents: how to split?",
+   "tieu_de": "Đội 5 agent",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "5",
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Một viết nội dung, một dựng hình.",
+   "giong": "nam",
+   "loi_en": "One writes, one makes visuals.",
+   "tieu_de": "Viết + dựng",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Một lên lịch đăng, một đọc số liệu.",
+   "giong": "nam",
+   "loi_en": "One schedules, one reads analytics.",
+   "tieu_de": "Đăng + số",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Và một soát chất lượng trước khi ra ngoài.",
+   "giong": "nam",
+   "loi_en": "And one reviews before anything goes out.",
+   "tieu_de": "Soát",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Ai chỉ huy cả đội?",
+   "giong": "nu",
+   "loi_en": "Who leads?",
+   "tieu_de": "Ai chỉ huy",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Người. Agent đề xuất, người chọn hướng.",
+   "giong": "nam",
+   "loi_en": "A person. Agents propose; humans steer.",
+   "tieu_de": "Người chỉ huy",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Có tốn nhiều không?",
+   "giong": "nu",
+   "loi_en": "Expensive?",
+   "tieu_de": "Tốn?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Tùy khối lượng. Đo chi phí tuần đầu rồi mới mở rộng.",
+   "giong": "nam",
+   "loi_en": "Depends on volume. Measure week one first.",
+   "tieu_de": "Đo trước",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần đội marketing AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI marketing team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "n8n cho người mới",
+ "so_de": 105,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "n8n là gì?",
+   "giong": "nu",
+   "loi_en": "What's n8n?",
+   "tieu_de": "n8n",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Là công cụ nối các bước tự động bằng cách kéo thả.",
+   "giong": "nam",
+   "loi_en": "A drag-and-drop automation workflow tool.",
+   "tieu_de": "Kéo thả",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Ví dụ: có đơn mới, ghi vào bảng, gửi tin báo.",
+   "giong": "nam",
+   "loi_en": "E.g., new order, log to sheet, send alert.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đơn mới",
+    "Ghi bảng",
+    "Báo tin"
+   ]
+  },
+  {
+   "loi": "Có cần biết code không?",
+   "giong": "nu",
+   "loi_en": "Need coding?",
+   "tieu_de": "Cần code?",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Việc đơn giản thì không. Việc phức tạp thì nên biết chút.",
+   "giong": "nam",
+   "loi_en": "Simple jobs no; complex ones, a little.",
+   "tieu_de": "Tùy việc",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Tự cài trên máy chủ riêng thì dữ liệu nằm ở nhà mình.",
+   "giong": "nam",
+   "loi_en": "Self-hosting keeps data with you.",
+   "tieu_de": "Tự cài",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "So với tự viết code?",
+   "giong": "nu",
+   "loi_en": "Versus custom code?",
+   "tieu_de": "So code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "n8n nhanh để thử. Chạy lớn thì code dễ kiểm soát hơn.",
+   "giong": "nam",
+   "loi_en": "n8n for quick tests; code for scale and control.",
+   "tieu_de": "Thử vs lớn",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần quy trình tự động cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need workflow automation? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

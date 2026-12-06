@@ -1,0 +1,108 @@
+{
+ "ten": "Mẫu prompt phân tích số liệu",
+ "so_de": 133,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhờ AI phân tích số liệu hỏi sao?",
+   "giong": "nu",
+   "loi_en": "How to ask AI to analyze data?",
+   "tieu_de": "Phân tích số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Đưa bảng số, nói rõ cột nào là gì, đơn vị gì.",
+   "giong": "nam",
+   "loi_en": "Give the sheet, explain columns and units.",
+   "tieu_de": "Giải thích cột",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Hỏi theo công thức: số thật, so kỳ trước, nguyên nhân, đề xuất.",
+   "giong": "nam",
+   "loi_en": "Ask: actual numbers, vs last period, cause, recommendation.",
+   "tieu_de": "Bốn phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Số",
+    "So kỳ trước",
+    "Nguyên nhân"
+   ]
+  },
+  {
+   "loi": "AI tính có đúng không?",
+   "giong": "nu",
+   "loi_en": "Is AI's math right?",
+   "tieu_de": "Tính đúng?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bảo nó dùng code để tính, đừng nhẩm.",
+   "giong": "nam",
+   "loi_en": "Have it compute with code, not mentally.",
+   "tieu_de": "Dùng code",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Kết quả lạ thì đối chiếu lại bảng gốc.",
+   "giong": "nam",
+   "loi_en": "Odd results get checked against the source.",
+   "tieu_de": "Đối chiếu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có nên lưu kết quả lại?",
+   "giong": "nu",
+   "loi_en": "Save results?",
+   "tieu_de": "Lưu lại",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Nên, số kỳ đã chốt lưu lại để lần sau khỏi tính lại.",
+   "giong": "nam",
+   "loi_en": "Yes, cache closed periods to avoid recomputing.",
+   "tieu_de": "Lưu số",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần phân tích số liệu kinh doanh, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need business analytics? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

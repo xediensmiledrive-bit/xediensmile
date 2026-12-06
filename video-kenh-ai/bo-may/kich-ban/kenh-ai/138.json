@@ -1,0 +1,108 @@
+{
+ "ten": "Đưa file, ảnh, video cho AI đọc",
+ "so_de": 138,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI đọc được những loại tệp nào?",
+   "giong": "nu",
+   "loi_en": "What files can AI read?",
+   "tieu_de": "Loại tệp",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Chữ, bảng tính, PDF, ảnh, và nhiều công cụ đọc được cả video.",
+   "giong": "nam",
+   "loi_en": "Text, sheets, PDFs, images, many handle video too.",
+   "tieu_de": "Đọc được",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "PDF",
+    "Ảnh",
+    "Video"
+   ]
+  },
+  {
+   "loi": "Ảnh chụp màn hình lỗi là cách hỏi nhanh nhất.",
+   "giong": "nam",
+   "loi_en": "Error screenshots are the fastest way to ask.",
+   "tieu_de": "Chụp màn hình",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Video dài thì sao?",
+   "giong": "nu",
+   "loi_en": "Long videos?",
+   "tieu_de": "Video dài",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cắt đoạn cần hỏi, hoặc đưa bản bóc lời.",
+   "giong": "nam",
+   "loi_en": "Clip the relevant part or give a transcript.",
+   "tieu_de": "Cắt đoạn",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Anh chủ kênh hay gửi video mẫu để AI phân tích cách dựng.",
+   "giong": "nam",
+   "loi_en": "The channel owner sends sample videos for AI to analyze.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Tệp riêng tư có sao không?",
+   "giong": "nu",
+   "loi_en": "Private files?",
+   "tieu_de": "Riêng tư",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đọc điều khoản dữ liệu, tệp nhạy cảm thì dùng máy riêng.",
+   "giong": "nam",
+   "loi_en": "Read data terms; sensitive files stay local.",
+   "tieu_de": "Máy riêng",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Cần AI xử lý tài liệu công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI document processing? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

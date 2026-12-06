@@ -1,0 +1,104 @@
+{
+ "ten": "Trợ lý AI chạy 24/7 trên máy nhà",
+ "so_de": 103,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Trợ lý AI chạy suốt ngày đêm ở nhà làm gì?",
+   "giong": "nu",
+   "loi_en": "What does a 24/7 home AI assistant do?",
+   "tieu_de": "24/7",
+   "hinh": [
+    "may"
+   ],
+   "so": "24/7",
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Nhận việc qua chat, làm việc nền, báo kết quả về.",
+   "giong": "nam",
+   "loi_en": "Takes tasks via chat, works in background, reports back.",
+   "tieu_de": "Làm việc nền",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Javis của mình chạy trên máy nhà, có ca canh mỗi phút.",
+   "giong": "nam",
+   "loi_en": "My Javis runs at home with a watchdog every minute.",
+   "tieu_de": "Ca canh",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Sao không chạy trên mây?",
+   "giong": "nu",
+   "loi_en": "Why not the cloud?",
+   "tieu_de": "Sao không mây",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Máy nhà có sẵn giọng đọc, dữ liệu, và không tốn tiền thuê.",
+   "giong": "nam",
+   "loi_en": "Home has the voice engine, data, and no rental fees.",
+   "tieu_de": "Lợi máy nhà",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Có thêm một bản trên VPS cho việc cần luôn sống.",
+   "giong": "nam",
+   "loi_en": "Plus a VPS copy for always-on jobs.",
+   "tieu_de": "Thêm VPS",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Mất điện thì sao?",
+   "giong": "nu",
+   "loi_en": "Power outage?",
+   "tieu_de": "Mất điện",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Việc dừng, máy lên lại thì chạy tiếp. Hôm nay vừa bị.",
+   "giong": "nam",
+   "loi_en": "Jobs pause and resume. It happened today.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần trợ lý AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI assistant? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

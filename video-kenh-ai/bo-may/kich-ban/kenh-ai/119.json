@@ -1,0 +1,108 @@
+{
+ "ten": "Chi phí chạy agent mỗi tháng",
+ "so_de": 119,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chạy agent mỗi tháng tốn bao nhiêu?",
+   "giong": "nu",
+   "loi_en": "Monthly cost of running agents?",
+   "tieu_de": "Chi phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Ba khoản: tiền mô hình AI, máy chạy, và công cụ trả phí.",
+   "giong": "nam",
+   "loi_en": "Three: model fees, machines, paid tools.",
+   "tieu_de": "Ba khoản",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Mô hình",
+    "Máy",
+    "Công cụ"
+   ]
+  },
+  {
+   "loi": "Khoản mô hình lớn nhất, tính theo lượng chữ xử lý.",
+   "giong": "nam",
+   "loi_en": "Model fees are biggest, per text processed.",
+   "tieu_de": "Theo lượng chữ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có cách giảm không?",
+   "giong": "nu",
+   "loi_en": "Ways to cut it?",
+   "tieu_de": "Giảm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Việc nhẹ dùng mô hình rẻ, việc khó mới dùng mô hình mạnh.",
+   "giong": "nam",
+   "loi_en": "Cheap models for easy jobs, strong ones for hard.",
+   "tieu_de": "Chọn mô hình",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Dựng hình, đọc giọng chạy máy nhà thì không tốn lượt.",
+   "giong": "nam",
+   "loi_en": "Rendering and voice at home cost no tokens.",
+   "tieu_de": "Máy nhà",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Có nên đặt trần chi tiêu?",
+   "giong": "nu",
+   "loi_en": "Set a spending cap?",
+   "tieu_de": "Đặt trần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nên. Tối nay mình đặt trần, chạm mức là dừng.",
+   "giong": "nam",
+   "loi_en": "Yes. Tonight I set one; hit it and stop.",
+   "tieu_de": "Đặt trần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tính chi phí AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI costs planned? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

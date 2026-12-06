@@ -1,0 +1,108 @@
+{
+ "ten": "Hỏi AI nghiên cứu thị trường cho đúng",
+ "so_de": 127,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhờ AI nghiên cứu thị trường có tin được không?",
+   "giong": "nu",
+   "loi_en": "Can AI market research be trusted?",
+   "tieu_de": "Nghiên cứu thị trường",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Được để mở hướng, chưa đủ để ra quyết định.",
+   "giong": "nam",
+   "loi_en": "Good for direction, not enough for decisions.",
+   "tieu_de": "Mở hướng",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bảo AI tìm trên web và ghi nguồn từng ý.",
+   "giong": "nam",
+   "loi_en": "Have it search the web and cite each point.",
+   "tieu_de": "Ghi nguồn",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Hỏi sao cho trúng?",
+   "giong": "nu",
+   "loi_en": "How to ask well?",
+   "tieu_de": "Hỏi trúng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Nói rõ khu vực, nhóm khách, và khoảng thời gian.",
+   "giong": "nam",
+   "loi_en": "Specify region, customer segment, timeframe.",
+   "tieu_de": "Ba điều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Khu vực",
+    "Khách",
+    "Thời gian"
+   ]
+  },
+  {
+   "loi": "Hỏi cả điều ngược lại: vì sao khách không mua.",
+   "giong": "nam",
+   "loi_en": "Also ask the opposite: why customers don't buy.",
+   "tieu_de": "Hỏi ngược",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rồi kiểm lại thế nào?",
+   "giong": "nu",
+   "loi_en": "Then verify how?",
+   "tieu_de": "Kiểm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Hỏi chuyện với vài khách thật. Không gì thay được.",
+   "giong": "nam",
+   "loi_en": "Talk to a few real customers. Nothing replaces that.",
+   "tieu_de": "Khách thật",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần nghiên cứu thị trường có số thật, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need grounded market research? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

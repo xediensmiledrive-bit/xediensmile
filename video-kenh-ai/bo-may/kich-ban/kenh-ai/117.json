@@ -1,0 +1,108 @@
+{
+ "ten": "AI tự soát web mỗi tuần",
+ "so_de": 117,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Web có cần soát hàng tuần không?",
+   "giong": "nu",
+   "loi_en": "Does a site need weekly checks?",
+   "tieu_de": "Soát web",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Nên. Link hỏng, trang chậm, lỗi điện thoại xuất hiện âm thầm.",
+   "giong": "nam",
+   "loi_en": "Yes. Broken links, slowness, mobile bugs creep in.",
+   "tieu_de": "Lỗi âm thầm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Agent soát mỗi tuần, gửi danh sách lỗi mới.",
+   "giong": "nam",
+   "loi_en": "An agent audits weekly and sends new issues.",
+   "tieu_de": "Mỗi tuần",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Soát những gì?",
+   "giong": "nu",
+   "loi_en": "What's checked?",
+   "tieu_de": "Soát gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Link",
+    "Tốc độ",
+    "Điện thoại"
+   ]
+  },
+  {
+   "loi": "Link, tốc độ, hiển thị điện thoại, ổ khóa HTTPS.",
+   "giong": "nam",
+   "loi_en": "Links, speed, mobile display, HTTPS.",
+   "tieu_de": "Bốn mục",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hôm nay mình vừa soát web hoanhi và lập danh sách tối ưu.",
+   "giong": "nam",
+   "loi_en": "Today I audited a site and listed fixes.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Agent có tự sửa không?",
+   "giong": "nu",
+   "loi_en": "Does it fix things?",
+   "tieu_de": "Tự sửa?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chỉ báo. Sửa thì người duyệt trước.",
+   "giong": "nam",
+   "loi_en": "Report only. Fixes get approved first.",
+   "tieu_de": "Chỉ báo",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần soát web định kỳ, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need regular site audits? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

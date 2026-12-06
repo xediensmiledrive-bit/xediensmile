@@ -1,0 +1,104 @@
+{
+ "ten": "Skill cho AI: dạy một lần, dùng mãi",
+ "so_de": 114,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Skill cho AI là gì?",
+   "giong": "nu",
+   "loi_en": "What's an AI skill?",
+   "tieu_de": "Skill",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Là tệp hướng dẫn cách làm một việc, AI đọc khi cần.",
+   "giong": "nam",
+   "loi_en": "An instruction file for a task, read when needed.",
+   "tieu_de": "Tệp hướng dẫn",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Bộ máy dựng video này cũng có skill riêng.",
+   "giong": "nam",
+   "loi_en": "This video engine has its own skill.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Khác bộ nhớ chỗ nào?",
+   "giong": "nu",
+   "loi_en": "How's it different from memory?",
+   "tieu_de": "Khác bộ nhớ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bộ nhớ là về bạn. Skill là cách làm việc.",
+   "giong": "nam",
+   "loi_en": "Memory is about you. Skills are how-to.",
+   "tieu_de": "Bạn vs cách làm",
+   "hinh": [
+    "nguoi",
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Skill có mục bài học, lỗi nào gặp thì ghi vào.",
+   "giong": "nam",
+   "loi_en": "Skills have a lessons section for new mistakes.",
+   "tieu_de": "Bài học",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Skill có cần cập nhật không?",
+   "giong": "nu",
+   "loi_en": "Do skills need updates?",
+   "tieu_de": "Cập nhật",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có, ngay lúc dùng mà thấy chỗ sai.",
+   "giong": "nam",
+   "loi_en": "Yes, right when a flaw shows up.",
+   "tieu_de": "Sửa khi dùng",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần đóng gói kinh nghiệm công ty cho AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Package your know-how for AI? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "ten": "AI giúp học một kỹ năng mới trong một tuần",
+ "so_de": 135,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Học kỹ năng mới với AI trong một tuần được không?",
+   "giong": "nu",
+   "loi_en": "Learn a new skill with AI in a week?",
+   "tieu_de": "Một tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "7",
+   "chuong": "Khám Phá AI · Prompt và tư duy dùng AI"
+  },
+  {
+   "loi": "Được phần cơ bản, nếu học bằng làm.",
+   "giong": "nam",
+   "loi_en": "The basics, if you learn by doing.",
+   "tieu_de": "Học bằng làm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Nhờ AI lập lộ trình bảy ngày, mỗi ngày một bài tập.",
+   "giong": "nam",
+   "loi_en": "AI makes a seven-day plan, one exercise daily.",
+   "tieu_de": "Lộ trình",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "AI làm thầy được không?",
+   "giong": "nu",
+   "loi_en": "Can AI be the teacher?",
+   "tieu_de": "AI làm thầy",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Được để giải thích và chấm bài.",
+   "giong": "nam",
+   "loi_en": "Yes, for explanations and feedback.",
+   "tieu_de": "Giải thích",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bảo AI hỏi mình, đừng chỉ đọc câu trả lời.",
+   "giong": "nam",
+   "loi_en": "Have AI quiz you, don't just read answers.",
+   "tieu_de": "Để AI hỏi",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Hết tuần thì sao?",
+   "giong": "nu",
+   "loi_en": "After the week?",
+   "tieu_de": "Hết tuần",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Làm một sản phẩm nhỏ thật để chứng minh đã biết.",
+   "giong": "nam",
+   "loi_en": "Build something small to prove it.",
+   "tieu_de": "Làm thật",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo AI cho nhân viên, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI training for staff? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "ten": "Giao việc cho AI qua Telegram",
+ "so_de": 106,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhắn Telegram mà AI làm việc được sao?",
+   "giong": "nu",
+   "loi_en": "Text Telegram and AI gets to work?",
+   "tieu_de": "Telegram",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Được. Tin nhắn đi vào trợ lý, trợ lý chọn công cụ làm.",
+   "giong": "nam",
+   "loi_en": "Yes. Messages reach the assistant, which picks tools.",
+   "tieu_de": "Nhắn là làm",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Đang ở ngoài vẫn giao việc cho máy ở nhà.",
+   "giong": "nam",
+   "loi_en": "Delegate to your home PC while out.",
+   "tieu_de": "Ở ngoài",
+   "hinh": [
+    "xe-dien"
+   ]
+  },
+  {
+   "loi": "Việc gì hợp giao qua chat?",
+   "giong": "nu",
+   "loi_en": "What tasks suit chat?",
+   "tieu_de": "Việc gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tra số",
+    "Nhắc lịch",
+    "Soạn tin"
+   ]
+  },
+  {
+   "loi": "Tra số liệu, đặt nhắc, soạn tin, xếp việc nền.",
+   "giong": "nam",
+   "loi_en": "Look up numbers, set reminders, draft, queue jobs.",
+   "tieu_de": "Hợp giao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Việc nặng thì máy báo đã xếp hàng, xong tự gửi kết quả.",
+   "giong": "nam",
+   "loi_en": "Heavy jobs get queued; results sent when done.",
+   "tieu_de": "Xếp hàng",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Người lạ nhắn vào thì sao?",
+   "giong": "nu",
+   "loi_en": "Strangers messaging?",
+   "tieu_de": "Người lạ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chỉ nhận lệnh từ tài khoản chủ, còn lại bỏ qua.",
+   "giong": "nam",
+   "loi_en": "Only obey the owner's account.",
+   "tieu_de": "Chỉ chủ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần trợ lý giao việc qua chat, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a chat-based assistant? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

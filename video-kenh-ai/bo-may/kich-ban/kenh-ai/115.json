@@ -1,0 +1,105 @@
+{
+ "ten": "Khi agent bị kẹt, đọc nhật ký thế nào",
+ "so_de": 115,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Agent chạy mãi không xong, làm sao biết kẹt ở đâu?",
+   "giong": "nu",
+   "loi_en": "Agent never finishes. Where's it stuck?",
+   "tieu_de": "Agent kẹt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Mở nhật ký: bước cuối nó làm là gì.",
+   "giong": "nam",
+   "loi_en": "Open the log: what was its last step?",
+   "tieu_de": "Bước cuối",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Hay kẹt nhất là chờ người bấm cho phép.",
+   "giong": "nam",
+   "loi_en": "Most common: waiting for someone to click allow.",
+   "tieu_de": "Chờ cho phép",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Có chuyện thật không?",
+   "giong": "nu",
+   "loi_en": "A real example?",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có lần hai mươi bảy kịch bản kẹt vì chờ người bấm Allow.",
+   "giong": "nam",
+   "loi_en": "Once, 27 scripts stalled waiting for an Allow click.",
+   "tieu_de": "27 kẹt",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ],
+   "so": "27"
+  },
+  {
+   "loi": "Cách sửa: cho phép trước, hoặc báo về điện thoại khi kẹt.",
+   "giong": "nam",
+   "loi_en": "Fix: pre-approve, or alert the phone when stuck.",
+   "tieu_de": "Báo khi kẹt",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Còn kẹt vì vòng lặp?",
+   "giong": "nu",
+   "loi_en": "Stuck in loops?",
+   "tieu_de": "Vòng lặp",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đặt giới hạn số lần thử, quá là dừng và báo.",
+   "giong": "nam",
+   "loi_en": "Cap retries; stop and alert when exceeded.",
+   "tieu_de": "Giới hạn thử",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống agent đáng tin, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need reliable agents? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

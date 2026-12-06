@@ -1,0 +1,108 @@
+{
+ "ten": "Lịch chạy tự động: nhắc, báo cáo, kiểm tra",
+ "so_de": 109,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Việc định kỳ giao cho AI thế nào?",
+   "giong": "nu",
+   "loi_en": "How to give AI recurring tasks?",
+   "tieu_de": "Việc định kỳ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Ba loại: nhắc việc, báo cáo, và kiểm tra.",
+   "giong": "nam",
+   "loi_en": "Three kinds: reminders, reports, checks.",
+   "tieu_de": "Ba loại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Nhắc",
+    "Báo cáo",
+    "Kiểm tra"
+   ]
+  },
+  {
+   "loi": "Mỗi việc có giờ chạy và nơi gửi kết quả.",
+   "giong": "nam",
+   "loi_en": "Each has a time and a destination.",
+   "tieu_de": "Giờ + nơi gửi",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Có gì hay sai?",
+   "giong": "nu",
+   "loi_en": "Common mistakes?",
+   "tieu_de": "Hay sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Đặt lịch khi nguồn số chưa nối, rồi chạy hỏng mỗi ngày.",
+   "giong": "nam",
+   "loi_en": "Scheduling before data is connected, failing daily.",
+   "tieu_de": "Chưa nối",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Trước khi đặt, kiểm tra đủ điều kiện để nó chạy được.",
+   "giong": "nam",
+   "loi_en": "Before scheduling, verify prerequisites.",
+   "tieu_de": "Kiểm trước",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Lỗi thì ai biết?",
+   "giong": "nu",
+   "loi_en": "Who learns of failures?",
+   "tieu_de": "Báo lỗi",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Phải có kênh báo, không thì hỏng mà không ai hay.",
+   "giong": "nam",
+   "loi_en": "Need a channel to report, or failures go unseen.",
+   "tieu_de": "Kênh báo",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Cần lịch tự động cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need scheduled automation? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

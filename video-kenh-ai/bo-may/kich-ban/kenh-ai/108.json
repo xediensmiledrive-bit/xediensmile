@@ -1,0 +1,103 @@
+{
+ "ten": "AI điều khiển trình duyệt để làm việc lặp lại",
+ "so_de": 108,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI tự bấm trình duyệt được không?",
+   "giong": "nu",
+   "loi_en": "Can AI click around a browser?",
+   "tieu_de": "Điều khiển trình duyệt",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Được. Nó mở trang, điền ô, bấm nút như người.",
+   "giong": "nam",
+   "loi_en": "Yes. It opens pages, fills fields, clicks like a person.",
+   "tieu_de": "Như người",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Hợp cho web không có cửa cho máy đọc.",
+   "giong": "nam",
+   "loi_en": "Great for sites without an API.",
+   "tieu_de": "Không có API",
+   "hinh": [
+    "cua"
+   ]
+  },
+  {
+   "loi": "Ví dụ việc gì?",
+   "giong": "nu",
+   "loi_en": "Example tasks?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Lấy số liệu từ trang quản trị, cập nhật giá đối thủ.",
+   "giong": "nam",
+   "loi_en": "Pulling admin stats, updating competitor prices.",
+   "tieu_de": "Ví dụ thật",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Mình lấy số Search Console qua trình duyệt vì công cụ khác không đọc được.",
+   "giong": "nam",
+   "loi_en": "I get Search Console data via browser since other tools can't.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Có chậm không?",
+   "giong": "nu",
+   "loi_en": "Slow?",
+   "tieu_de": "Chậm?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Chậm hơn gọi API, và giao diện đổi là phải sửa.",
+   "giong": "nam",
+   "loi_en": "Slower than APIs and breaks when UIs change.",
+   "tieu_de": "Dễ vỡ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tự động việc trên web, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need web task automation? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}
