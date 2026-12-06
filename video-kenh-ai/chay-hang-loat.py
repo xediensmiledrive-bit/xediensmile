@@ -18,6 +18,8 @@ ap.add_argument("--chi-dung", action="store_true",
 ap.add_argument("--cho-ffmpeg", action="store_true",
                 help="trước mỗi clip chờ tới khi máy không còn ffmpeg của luồng khác (luật máy nhà: không chạy 2 ffmpeg cùng lúc)")
 ap.add_argument("--lap", action="store_true", help="quét lại tới khi dựng đủ (chờ giọng đọc xong dần)")
+ap.add_argument("--so-le", action="store_true",
+                help="chạy so le với lô đọc giọng: lô giọng còn chạy hoặc RAM trống < 3 GB thì chờ (quét 60 giây)")
 ap.add_argument("--theo-tai", action="store_true",
                 help="tự chọn theo tải máy trước mỗi clip: RAM trống >= 6 GB và tổng ffmpeg <= 2 thì dựng song song; "
                      "RAM trống < 4 GB thì chờ máy hết ffmpeg; ở giữa thì giữ chế độ đang dùng")
@@ -49,6 +51,24 @@ def ram_trong_gb():
 def so_ffmpeg():
     out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq ffmpeg.exe", "/NH"], capture_output=True, text=True).stdout.lower()
     return out.count("ffmpeg.exe")
+
+def dang_doc_giong():
+    out = subprocess.run(["powershell", "-NoProfile", "-Command",
+                          "@(Get-CimInstance Win32_Process -Filter \"Name='python.exe'\" | ?{$_.CommandLine -match 'doc_giong_kb'}).Count"],
+                         capture_output=True, text=True).stdout.strip()
+    try: return int(out or 0) > 0
+    except ValueError: return False
+
+def cho_so_le():
+    """Kênh AI mỗi lúc chỉ 1 việc nặng: chờ lô đọc giọng xong; RAM trống dưới 3 GB thì chờ (quét 60 giây)."""
+    dau = time.time(); bao = ""
+    while True:
+        if dang_doc_giong(): ly_do = "đang đọc giọng"
+        elif ram_trong_gb() < 3: ly_do = "RAM trống dưới 3 GB"
+        else: break
+        if ly_do != bao: print(f"  tạm chờ: {ly_do}", flush=True); bao = ly_do
+        time.sleep(60)
+    if bao: print("  hết chờ sau %.0f phút" % ((time.time() - dau) / 60), flush=True)
 
 CHE_DO = {"song_song": False}
 def theo_tai():
@@ -85,6 +105,7 @@ def mot_luot():
             if not A.chi_dung and len(glob.glob(os.path.join(gd, "*.wav"))) != len(k["canh"]):
                 subprocess.run([A.py_vieneu, os.path.join(GOC, "doc_giong_kb.py"), kb, gd], check=True)
             if A.chi_giong: print(f"{n:03d}: đã có giọng"); continue
+            if A.so_le: cho_so_le()
             if A.theo_tai: theo_tai()
             elif A.cho_ffmpeg: cho_ffmpeg()
             subprocess.run(["node", "dung.mjs", kb, "--giong", gd, "--ra", ra], cwd=BM, check=True)

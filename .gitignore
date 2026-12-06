@@ -1,0 +1,7 @@
+
+# Kênh Khám Phá AI: tệp nặng trên máy nhà, không đưa vào git
+video-kenh-ai/bo-may/node_modules/
+video-kenh-ai/bo-may/ra/
+video-kenh-ai/bo-may/package.json
+video-kenh-ai/bo-may/package-lock.json
+/de.csv
