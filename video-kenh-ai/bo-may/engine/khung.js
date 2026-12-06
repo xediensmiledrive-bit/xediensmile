@@ -52,11 +52,12 @@
     (coDung ? [] : c.hinh || []).forEach((ten, i) => { const h = bc.hinh[i]; if (h) S.hinh(ctx, ten, h.x, h.y, h.s, vao(MOC.hinh + i * MOC.buocHinh), st, i); });
     if (c.so && S.so) S.so(ctx, c.so, bc.so, vao(MOC.so), st);
     if (!coDung && !c.du_lieu && c.nhan && S.nhan) c.nhan.forEach((n, j) => { const v = bc.nhan[j]; if (v) S.nhan(ctx, n, v.x, v.y, vao(MOC.nhan + j * MOC.buocNhan), st, j); });
+    if (S.rieng) S.rieng(ctx, c, st, vao);
     ctx.restore();
 
     if (c.loi && S.phuDe && kb.phu_de !== false) {
       const pv = V.doan(st.lt, 0, .25), pr = V.doan(.22 - st.conLai, 0, .22);
-      V._loiEn = kb.phu_de_en === false ? null : (c.loi_en || null); S.phuDe(ctx, c.loi, bc.phuDe, pv, pr, st); V._loiEn = null;
+      V._loiEn = kb.phu_de_en === false ? null : (c.loi_en || null); V._nhanManh = c.nhan_manh || null; V._mauNhan = S.mauNhan || null; S.phuDe(ctx, c.loi, bc.phuDe, pv, pr, st); V._loiEn = null; V._nhanManh = null;
     }
     if ((c.bau_khi || []).includes('mua')) S.bauKhi ? S.bauKhi(ctx, 'mua', st) : V.bauKhi(ctx, 'mua', st.t);
     if (S.phu) S.phu(ctx, st);

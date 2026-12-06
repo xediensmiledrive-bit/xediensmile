@@ -20,7 +20,7 @@
   function moc(kb, s, canh, giay) { const c = kb.canh[Math.min(s.tu + (canh || 0), kb.canh.length - 1)]; return c.bd - s.bd + (giay || 0); }
 
   function viTri(kb, s, e, tS) {
-    let x = e.x ?? .5, y = e.y ?? .7, tu = null, huong = e.huong, co = e.co, dangDi = false;
+    let xoay = e.xoay ?? 0, x = e.x ?? .5, y = e.y ?? .7, tu = null, huong = e.huong, co = e.co, dangDi = false;
     if (e.kf && e.kf.length) {
       const k = e.kf.map(([c, g, o]) => ({ t: moc(kb, s, c, g), ...o }));
       let a = k[0], b = k[0];
@@ -28,12 +28,12 @@
       if (tS < k[0].t) { a = b = k[0]; }
       const q = b === a ? 1 : kep((tS - a.t) / Math.max(.01, b.t - a.t)), qe = e.deu ? q : de.vaoRa(q);
       const ax = a.x ?? x, ay = a.y ?? y, bx = b.x ?? ax, by = b.y ?? ay;
-      x = lerp(ax, bx, qe); y = lerp(ay, by, qe); co = lerp(a.co ?? co ?? 1, b.co ?? a.co ?? co ?? 1, qe);
+      x = lerp(ax, bx, qe); y = lerp(ay, by, qe); xoay = lerp(a.xoay ?? e.xoay ?? 0, b.xoay ?? a.xoay ?? e.xoay ?? 0, qe); co = lerp(a.co ?? co ?? 1, b.co ?? a.co ?? co ?? 1, qe);
       dangDi = b !== a && q > 0 && q < 1 && (Math.abs(bx - ax) + Math.abs(by - ay)) > .005;
       tu = dangDi ? (a.tu_the_di || 'di') : (q >= 1 ? b.tu_the : a.tu_the) || null;
       if (dangDi && a.huong == null) huong = bx < ax ? -1 : 1; else huong = (q >= 1 ? b.huong : a.huong) ?? huong;
     }
-    return { x, y, tu, huong, co, dangDi };
+    return { x, y, tu, huong, co, dangDi, xoay };
   }
 
   // ---------- chú thích tay ----------
@@ -137,7 +137,7 @@
       if (e.ve) veChuThich(ctx, e, v, st, M, ax, j);
       else {
         const p = viTri(kb, s, e, tS); if (e.vet && e.kf) veVet(ctx, kb, s, e, tS, M, ax);
-        const e2 = { ...e, co: p.co ?? e.co }; if (p.huong != null) e2.huong = p.huong;
+        const e2 = { ...e, co: p.co ?? e.co, xoay: p.xoay }; if (p.huong != null) e2.huong = p.huong;
         if (e.nguoi && p.tu) e2.nguoi = p.tu; if (p.dangDi) e2.pha = st.t * 9;
         if (e.nhay) { const q = Math.sin(st.t * (e.nhay_toc || 3) + j) * e.nhay; p.y -= Math.abs(q) * .004; }
         S.dung(ctx, e2, p.x * W, p.y * H, v, st, 40 + j);

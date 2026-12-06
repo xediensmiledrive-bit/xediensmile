@@ -129,8 +129,18 @@
     return L;
   }
   // Vẽ khối phụ đề (Việt + Anh nếu có) căn giữa theo y. k như vietChu; k.dong thay dòng Việt (gõ chữ dần).
+  // Tô màu từ khóa (c.nhan_manh) trong một dòng: vẽ từng đoạn
+  function vietDongNhan(ctx, d, x, y, k, tu, mauNhan) {
+    ctx.save(); ctx.font = k.font; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; const W0 = ctx.measureText(d).width; let x0 = (k.canh || 'center') === 'center' ? x - W0 / 2 : k.canh === 'right' ? x - W0 : x;
+    const thap = d.toLowerCase(); const doan2 = []; let i = 0;
+    while (i < d.length) { let hit = null; for (const w of tu) { const j = thap.indexOf(w.toLowerCase(), i); if (j >= 0 && (!hit || j < hit[0])) hit = [j, w.length]; } if (!hit) { doan2.push([d.slice(i), 0]); break; } if (hit[0] > i) doan2.push([d.slice(i, hit[0]), 0]); doan2.push([d.slice(hit[0], hit[0] + hit[1]), 1]); i = hit[0] + hit[1]; }
+    for (const [s, nh] of doan2) { if (k.bong) { ctx.fillStyle = k.bong; ctx.fillText(s, x0 + (k.bongX ?? 6), y + (k.bongY ?? 6)); } if (k.vien) { ctx.strokeStyle = k.vien; ctx.lineWidth = k.doVien || 8; ctx.lineJoin = 'round'; ctx.strokeText(s, x0, y); } ctx.fillStyle = nh ? mauNhan : (k.mau || '#fff'); ctx.fillText(s, x0, y); x0 += ctx.measureText(s).width; }
+    ctx.restore();
+  }
   function vietPhuDe(ctx, L, x, y, k = {}) {
-    const top = y - L.h / 2; vietChu(ctx, '', x, top + L.hVi / 2, { ...k, font: L.font, dong: k.dong || L.dong, dongCao: L.lh });
+    const top = y - L.h / 2, tu = (window.VVC._nhanManh || []).filter(Boolean);
+    if (tu.length) { const dong = k.dong || L.dong, y0 = top + L.lh / 2; dong.forEach((d, i) => vietDongNhan(ctx, d, x, y0 + i * L.lh, { ...k, font: L.font }, tu, k.mauNhan || window.VVC._mauNhan || '#ffcc33')); }
+    else vietChu(ctx, '', x, top + L.hVi / 2, { ...k, font: L.font, dong: k.dong || L.dong, dongCao: L.lh });
     if (L.en) { ctx.save(); ctx.globalAlpha *= k.doMoEn ?? .78; vietChu(ctx, '', x, top + L.hVi + L.en.gap + L.en.lh * L.en.dong.length / 2, { ...k, font: L.en.font, dong: L.en.dong, dongCao: L.en.lh, mau: k.mauEn || k.mau }); ctx.restore(); }
   }
   // Chữ hiện dần theo ký tự (gõ máy / viết tay)
@@ -221,10 +231,10 @@
   // Vẽ một phần tử sân khấu: đạo cụ (tên trong DAO_CU), nhân vật, hoặc hình biểu tượng
   function veDaoCu(ctx, ten, x, y, co, t, k, mau, p = 1, veDan = false) {
     const dc = window.VVC.DAO_CU[ten]; if (!dc) return false; const [w, h] = dc.kt;
-    ctx.save(); ctx.translate(x, y); ctx.scale(co * (k.huong || 1), co); ctx.translate(-w / 2, -h); dc.ve(taoBut(ctx, mau, p, veDan), t, k); ctx.restore(); return true;
+    ctx.save(); ctx.translate(x, y); ctx.scale(co * (k.huong || 1), co); ctx.translate(-w / 2, -h); dc.ve(window.VVC.taoBut(ctx, mau, p, veDan), t, k); ctx.restore(); return true;
   }
   function veNguoi(ctx, x, y, co, tu, t, k, mau, p = 1, veDan = false) {
-    ctx.save(); ctx.translate(x, y); ctx.scale(co * (k.huong || 1), co); const r = window.VVC.nhanVat(taoBut(ctx, mau, p, veDan), tu, t, k); ctx.restore(); return r;
+    ctx.save(); ctx.translate(x, y); ctx.scale(co * (k.huong || 1), co); const r = window.VVC.nhanVat(window.VVC.taoBut(ctx, mau, p, veDan), tu, t, k); ctx.restore(); return r;
   }
   // Bầu không khí dùng chung
   function bauKhi(ctx, loai, t, mau = 'rgba(255,255,255,.5)') {

@@ -22,6 +22,8 @@ def tu_hinh(cau):
         if re.search(k, s) and h not in r: r.append(h)
         if len(r) == 2: break
     return r or ["sao"]
+CT = os.path.join(GOC, "do-content", "content-thang.json")
+ct = json.load(open(CT, encoding="utf-8")) if os.path.exists(CT) else {}
 loi = []; ra = os.path.join(GOC, "bo-may", "kich-ban", "kenh-ai"); os.makedirs(ra, exist_ok=True); dem = 0
 for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
     clip = None
@@ -31,6 +33,9 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
         n = int(c["so_de"]); nhom = de.get(str(n), {}).get("nhom", "")
         if not 6 <= len(c["canh"]) <= 14: loi.append(f"{n}: {len(c['canh'])} cảnh")
         c["canh"][0]["chuong"] = "Khám Phá AI · " + nhom
+        cc = ct.get(str(n))
+        if cc: c["can_cu"] = [{"link": x["link"], "nen_tang": "YouTube Shorts" if (x.get("giay") or 999) <= 180 else "YouTube", "luot_xem": x["view"], "tieu_de": x["tieu_de"]} for x in cc["top"][:3] if x.get("view")]
+        else: loi.append(f"{n}: chưa có căn cứ content thắng")
         KET = [("Theo dõi Khám Phá AI để xem tiếp nhé.", "Follow Khám Phá AI for more."), ("Mình là Khám Phá AI, hẹn bạn clip sau.", "This is Khám Phá AI. See you next time."),
                ("Khám Phá AI, chuyện thật về AI mỗi ngày.", "Khám Phá AI: real AI stories, daily.")]
         v, e = KET[n % 3]; c["canh"].append({"loi": v, "loi_en": e, "giong": "nam" if c["canh"][-1]["giong"] == "nu" else "nu", "tieu_de": "Khám Phá AI", "hinh": ["chip-ai", "tim"]})

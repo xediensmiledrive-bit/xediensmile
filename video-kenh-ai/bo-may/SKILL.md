@@ -5,7 +5,7 @@ description: Dựng video dọc 9:16 vẽ hoàn toàn bằng code (canvas HTML +
 
 # Video vẽ bằng code: 10 phong cách
 
-**Phiên bản 1.5 (07/12/2026 00h20).** Sửa đè chữ: số của khuôn 02 không đè phụ đề; tựa đề dài khuôn 08 không đè nhãn chương, số khuôn 08 không đè đường kẻ phụ đề; khuôn 10 nút mũi tên tự né phụ đề, con dấu có nền và không bị hình đè. Clip không giọng tự gắn đuôi -chua-giong. **Bản 1.4:** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
+**Phiên bản 1.6 (07/12/2026 00h25).** Khuôn 10: nhãn xếp cột phải, tự thu chữ, không đè hình/nút/phụ đề; khuôn 02 nhãn không sát phụ đề; trường `nhan_manh` tô màu từ khóa trong phụ đề (mọi khuôn); kiểm can_cu. **Bản 1.5:** Sửa đè chữ: số của khuôn 02 không đè phụ đề; tựa đề dài khuôn 08 không đè nhãn chương, số khuôn 08 không đè đường kẻ phụ đề; khuôn 10 nút mũi tên tự né phụ đề, con dấu có nền và không bị hình đè. Clip không giọng tự gắn đuôi -chua-giong. **Bản 1.4:** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
 
 Dùng khi cần clip dọc giải thích, kể chuyện, số liệu mà KHÔNG cần quay hay tạo ảnh AI: kênh CoreSol, Kênh AI, Smile (kể chuyện thương hiệu, số liệu), hoanhi. Mọi hình, chữ, biểu đồ, bản đồ, chuyển cảnh đều là code nên dựng lại y hệt mỗi lần, đổi phong cách chỉ đổi 1 chữ.
 
@@ -31,7 +31,7 @@ Kênh nên xoay 4-5 phong cách (luật YouTube 16/7/2026: khuôn lặp không k
 ```json
 { "ten": "...", "nguon": "https://...", "kenh": "smile|coresol|kenh-ai|hoanhi",
   "phong_cach": "04-giay-cat", "giong": "giong/<ten>", "nghi": 0.45,
-  "canh": [ { "loi": "câu đọc = phụ đề", "loi_en": "English subtitle line (tùy chọn, không đọc)", "chuong": "01 Tên chương", "nen": "ngay|sang|chieu|dem",
+  "canh": [ { "loi": "câu đọc = phụ đề", "loi_en": "English subtitle line (tùy chọn, không đọc)", "nhan_manh": ["từ tô vàng trong phụ đề"], "chuong": "01 Tên chương", "nen": "ngay|sang|chieu|dem",
               "tieu_de": "...", "hinh": ["cua-hang","xe-dien"], "so": "2016",
               "nhan": ["JVC","DK Bike"], "du_lieu": [1,2,6], "bieu_do": "cot",
               "ban_do": [{"ten":"TP.HCM","noi":"tp-hcm","so":4}] } ] }
@@ -71,6 +71,7 @@ Trường tùy chọn `san_khau` ở đầu kịch bản, kịch bản cũ khôn
 - `--nhap` chỉ để xem thử, KHÔNG đăng bản nháp.
 
 ## Cổng kiểm trước khi gửi anh
+0b. Kịch bản phải dựa trên content thắng dò từ Reels/TikTok/X/IG/Shorts (anh chỉnh 07/12 0h15): trường `"can_cu": [{"link", "nen_tang", "luot_xem"}]`. Kênh coresol, kenh-ai, thay-ky-tuan thiếu can_cu thì máy gắn đuôi `-chua-can-cu.mp4` và cảnh báo không xuất bản thật.
 0. Chỉ gửi anh clip HOÀN CHỈNH: có giọng, phụ đề Việt (+ Anh với CoreSol/Kênh AI), đúng khuôn (anh chỉnh 07/12 0h05). Xuất không có giọng thì máy tự đổi tên `-chua-giong.mp4` và in "BẢN NÀY CHƯA CÓ GIỌNG, KHÔNG GỬI ANH": tệp đó chỉ để mình soát.
 1. Chạy `--soat`, nhìn đủ 12 khung: chữ không tràn, không đè, đúng dấu tiếng Việt, không có dấu gạch dài.
 2. Sau khi xuất: ffprobe 1080x1920, có tiếng; đo loudness khoảng -14 LUFS; xem khung cuối là đoạn kết đúng kênh.

@@ -38,7 +38,7 @@
     },
     ten: 'Bảng trắng và nét vẽ tay', thoiGianVao: 1.1, tuChuyen: true,
     boCuc(c, bc) { const cx = BANG.x + BANG.w / 2; bc.cx = cx; bc.tieuDe = { x: cx, y: 380 }; bc.chuong = { x: 40, y: 140 }; bc.phuDe = { x: cx, y: 1440 };
-      bc.hinh.forEach(h => { h.x = cx + (h.x - (W - 140 + 60) / 2) * .92; h.s *= .9; }); if (bc.so) bc.so.x = cx; bc.nhan.forEach(n => n.x = cx + (n.x - (W - 80) / 2) * .9); bc.vung = { x: 110, y: 520, w: 720, h: 700 }; if (c.dung && bc.so) bc.so.y = c.tieu_de ? 540 : 400; if (bc.so) bc.so.y = Math.min(bc.so.y, c.hinh && c.hinh.length ? 1110 : 960); return bc; },
+      bc.hinh.forEach(h => { h.x = cx + (h.x - (W - 140 + 60) / 2) * .92; h.s *= .9; }); if (bc.so) bc.so.x = cx; bc.nhan.forEach(n => n.x = cx + (n.x - (W - 80) / 2) * .9); bc.vung = { x: 110, y: 520, w: 720, h: 700 }; if (c.dung && bc.so) bc.so.y = c.tieu_de ? 540 : 400; if (bc.so) bc.so.y = Math.min(bc.so.y, c.hinh && c.hinh.length ? 1110 : 960); bc.nhan.forEach(n => { n.y = Math.min(n.y, bc.so ? 1225 : 1190); }); return bc; },
     nen(ctx, st) {
       ctx.fillStyle = '#e4ded4'; ctx.fillRect(0, 0, W, H);
       ctx.save(); ctx.shadowColor = 'rgba(60,50,40,.25)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
