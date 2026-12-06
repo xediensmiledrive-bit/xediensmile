@@ -1,0 +1,53 @@
+{
+ "_ghi_chu": "Logo chỉ góc phải trên. Logo và đoạn kết theo THƯƠNG HIỆU CLIP NÓI TỚI, không gắn Balamat/hoanhi mọi clip (anh chỉnh 23:49 06/12/2026). Clip về Xe Điện Smile: không Balamat. Balamat chỉ khi clip nói về Balamat hoặc anh dặn đúng lượt (cờ cho_balamat). Hoanhi: chỉ logo hoanhi. Thầy Kỳ Tuấn: dựng thêm bằng bộ máy vẽ code, đăng xen kẽ với clip Flow (anh nhắn 23:55 06/12); giữ luật kênh: không logo góc, không đoạn kết, không Balamat, có câu chốt.",
+ "smile": {
+  "can_logo": false,
+  "cam_ket": "balamat",
+  "cam_logo": "balamat",
+  "co_logo": 140,
+  "le_logo": 48,
+  "logo_tren": 70
+ },
+ "balamat": {
+  "can_logo": false,
+  "logo_tron": true,
+  "co_logo": 140,
+  "le_logo": 48,
+  "logo_tren": 70,
+  "logo": "Y:/CLAUDE/video-logo-sen-2026-10-23/chan-that-balamat/chan-that-balamat-anh-dai-dien-1080.png",
+  "ket": "Y:/CLAUDE/video-logo-sen-2026-10-23/chan-that-balamat/chan-that-balamat-gan-cuoi-clip-2s-9x16.mp4"
+ },
+ "hoanhi": {
+  "can_logo": true,
+  "cam_ket": "balamat",
+  "cam_logo": "balamat",
+  "co_logo": 150,
+  "le_logo": 48
+ },
+ "coresol": {
+  "can_logo": false,
+  "cam_ket": "balamat|hoan-hi|hoanhi",
+  "cam_logo": "balamat|hoan-hi|hoanhi",
+  "co_logo": 150,
+  "le_logo": 48,
+  "can_loi_en": true
+ },
+ "kenh-ai": {
+  "can_logo": false,
+  "cam_ket": "balamat|hoan-hi|hoanhi",
+  "cam_logo": "balamat|hoan-hi|hoanhi",
+  "co_logo": 150,
+  "le_logo": 48,
+  "can_loi_en": true
+ },
+ "thay-ky-tuan": {
+  "can_logo": false,
+  "cam_moi_logo": true,
+  "cam_moi_ket": true,
+  "cau_chot": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà",
+  "_vi_sao": "Luật kênh anh chốt 06/12. Anh cho dựng bằng phong cách vẽ code xen kẽ Flow lúc 23:55 06/12."
+ },
+ "khac": {
+  "can_logo": false
+ }
+}

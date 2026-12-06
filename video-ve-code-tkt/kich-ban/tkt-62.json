@@ -1,0 +1,299 @@
+{
+ "ten": "Đề 62 - Sắp xếp xe trong tiệm cho khách dễ đi một vòng",
+ "nhom": "Mặt bằng và vị trí",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "02-bang-trang",
+ "khuon": "K1 Thầy giảng",
+ "nghi": 0.45,
+ "giong": "giong/tkt-62",
+ "canh": [
+  {
+   "loi": "Khách vào tiệm, đi một vòng là quyết mua hay không.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "di",
+     "x": 0.75,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Customers walk one loop, then decide to buy or not.",
+   "tieu_de": "Đi một vòng",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xếp xe theo đường đi, từ rẻ tới đắt hay ngược lại.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Arrange bikes along the path, cheap to pricey or reverse.",
+   "tieu_de": "Theo đường đi",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe bán chạy đặt chỗ dễ thấy nhất.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "Put best-sellers where they're easiest to see.",
+   "tieu_de": "Xe bán chạy",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Chừa lối đủ rộng để khách dắt thử.",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.0,
+     "bien": "TIỆM XE ĐIỆN"
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.2,
+     "huong": -1
+    }
+   ],
+   "loi_en": "Leave aisles wide enough to wheel bikes out.",
+   "tieu_de": "Lối dắt thử",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mỗi xe có bảng giá, bảng thông số ngắn.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Each bike gets a price tag and short specs.",
+   "tieu_de": "Bảng giá",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Cuối vòng là bàn tư vấn, có ghế ngồi.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "End the loop at a desk with chairs.",
+   "tieu_de": "Bàn tư vấn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đừng chất xe sát nhau, khách ngại chạm vào.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Don't cram bikes together, customers hesitate to touch.",
+   "tieu_de": "Đừng chất chật",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Đi một vòng dễ chịu, khách ở lại lâu hơn.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "An easy loop keeps customers longer.",
+   "tieu_de": "Ở lại lâu hơn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

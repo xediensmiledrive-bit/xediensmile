@@ -1,0 +1,340 @@
+@51|1
+Mặt bằng gần trường học, nghe là thấy đông khách.|Gần trường học||O
+>A spot near a school sounds busy already.
+Lợi: học sinh cần xe đạp điện, phụ huynh ghé hỏi.|Cái lợi||K
+>Pro: students need e-bikes, parents drop by to ask.
+Hại: khách đông giờ tan trường, còn lại vắng.|Cái hại||D
+>Con: busy at school hours, quiet the rest.
+Hại nữa: kẹt xe giờ đưa đón, khách khó dừng.|Khó dừng xe||C
+>Another con: rush-hour jams, hard for customers to stop.
+Học sinh hay hỏi giá rồi về hỏi ba mẹ.|Hỏi rồi về||H
+>Students ask prices, then go home to ask parents.
+Nên có tờ giá nhỏ cho các em mang về.|Tờ giá mang về||P
+>Keep small price sheets for them to take home.
+Mùa tựu trường bán mạnh, mùa hè phải tính hàng khác.|Mùa tựu trường||Q
+>Back-to-school sells well, summer needs other stock.
+Gần trường tốt, nếu mình chịu theo nhịp của trường.|Theo nhịp trường||G
+>Near a school is good if you follow its rhythm.
+@52|4
+Thầy ơi, tiệm xe nên chọn mặt tiền rộng hay sâu?|Rộng hay sâu?||K
+>Teacher, should a bike shop have a wide or deep front?
+Rộng ngang thì xe trưng bày khách chạy ngang thấy liền.|Rộng là thấy||O
+>A wide front lets passing riders see the bikes.
+Sâu thì chứa được nhiều, có chỗ sửa phía sau.|Sâu là chứa||G
+>Deep holds more, with room for repairs at the back.
+Tiệm xe sống nhờ mắt khách, nên ưu tiên rộng.|Ưu tiên rộng||N
+>A bike shop lives on customers' eyes, so go wide.
+Mặt tiền ít nhất phải xếp được vài chiếc ngang hàng.|Xe xếp ngang||X
+>The front should fit a few bikes side by side.
+Nếu chỉ có mặt bằng sâu, đưa xe đẹp nhất ra cửa.|Xe đẹp ra cửa||XN
+>If it's deep only, put your best bike at the door.
+Phía sau làm chỗ sạc, chỗ sửa, chỗ kho.|Phía sau||S
+>The back is for charging, repairs, storage.
+Khách thấy được thì mới vào được.|Thấy mới vào||V
+>Customers can only come in if they can see you.
+@53|3
+Thuê mặt bằng mở tiệm, đọc kỹ hợp đồng.|Hợp đồng thuê||P
+>Renting a space? Read the lease carefully.
+Phải có ba điều khoản này.|3 điều khoản||N
+>It must have these three clauses.
+Một: thời hạn thuê đủ dài, giá tăng mỗi năm ghi rõ.|Điều 1|Thời hạn và giá|TI|01 Thời hạn
+>One: a long enough term, yearly increases written clearly.
+Mở tiệm tốn công gây dựng, thuê ngắn là mất trắng.|Thuê ngắn mất trắng||C
+>Building a shop takes effort, a short lease wipes it out.
+Hai: được treo biển hiệu, được sửa trong tiệm.|Điều 2|Biển và sửa|T|02 Quyền dùng
+>Two: the right to hang a sign and renovate inside.
+Ba: lấy lại mặt bằng trước hạn thì bồi thường sao.|Điều 3|Bồi thường|B|03 Lấy lại sớm
+>Three: compensation if the landlord takes it back early.
+Ba điều này có trên giấy, mình mới yên tâm làm.|Yên tâm làm||G
+>With these three on paper, you can work in peace.
+Hợp đồng kỹ là bảo hiểm cho công sức của mình.|Bảo hiểm công sức||V
+>A careful lease insures your hard work.
+@54|2
+Chị Hai thấy mặt bằng trong hẻm, giá rẻ một nửa.|Rẻ trong hẻm||O
+>Hai found a space in an alley at half the price.
+Chị mừng, thuê liền, nhập đầy xe.|Thuê liền||X
+>She was happy, rented it, filled it with bikes.
+Tháng đầu gần như không ai biết tiệm ở đâu.|Không ai biết||D
+>First month, almost nobody knew where the shop was.
+Thầy hỏi: tiền tiết kiệm mặt bằng, chị đã dành cho quảng cáo chưa?|Tiền quảng cáo?||N
+>I asked: did you put the rent savings into advertising?
+Tiệm trong hẻm phải tự kéo khách bằng mạng và bảng chỉ đường.|Tự kéo khách||P
+>An alley shop must pull customers via the web and signs.
+Bảng chỉ đường đặt ở đầu hẻm, chụp xe đăng mỗi ngày.|Bảng đầu hẻm||G
+>A sign at the alley mouth, post bikes daily.
+Hẻm xe hơi vào được, xe khách dắt vô dễ thì càng tốt.|Hẻm dễ vào||K
+>Even better if the alley is wide and easy to enter.
+Rẻ mà không ai tới thì không phải rẻ.|Rẻ thật chưa||V
+>Cheap with no customers is not cheap.
+@55|1
+Tiệm xe cần hai chỗ khác nhau, đừng để lẫn.|Hai chỗ riêng||G
+>A bike shop needs two separate areas, don't mix them.
+Chỗ trưng bày xe mới, sạch, sáng, gọn.|Trưng bày||X
+>A display area for new bikes: clean, bright, tidy.
+Chỗ để xe khách gửi sửa, có ghi tên, ghi số.|Xe gửi sửa||P
+>A repair drop-off area, labeled with names and numbers.
+Để lẫn thì khách mua tưởng xe mới là xe cũ.|Để lẫn dễ hiểu lầm||C
+>Mixed up, buyers may mistake a new bike for a used one.
+Xe gửi sửa để lâu, phải phủ bạt, khóa cẩn thận.|Phủ bạt, khóa||D
+>Repair bikes left long must be covered and locked.
+Làm phiếu nhận xe, khách giữ một nửa.|Phiếu nhận xe||H
+>Write a drop-off ticket, the customer keeps half.
+Chỗ nào ra chỗ đó, khách nhìn là tin.|Ngăn nắp là tin||T
+>Everything in its place, and customers trust you.
+Tiệm gọn là tiệm biết làm ăn.|Gọn là biết làm ăn||V
+>A tidy shop is a shop that knows business.
+@56|4
+Thầy ơi, tiệm gần chợ đông mà khó đậu xe, sao đây?|Gần chợ khó đậu||K
+>Teacher, a shop near the market is busy but hard to park.
+Đông người là lợi, nhưng khách phải dừng được.|Phải dừng được||N
+>Crowds are good, but customers must be able to stop.
+Chừa trước tiệm một khoảng để khách tấp vô.|Chừa chỗ tấp||T
+>Leave a space in front for customers to pull in.
+Có người phụ dắt xe khách vào giờ đông.|Người dắt xe||H
+>Have a helper move customers' bikes at peak hours.
+Giờ chợ đông nhất thì đừng xếp xe ra lấn lề.|Đừng lấn lề||C
+>At peak market hours, don't block the sidewalk.
+Giờ vắng mới mời khách chạy thử.|Chạy thử giờ vắng||XN
+>Invite test rides during quiet hours.
+Hẹn khách quen tới giờ thưa người.|Hẹn giờ thưa||P
+>Book regulars during quieter times.
+Đông mà dừng được, mới thành khách.|Dừng mới thành khách||V
+>Crowds become customers only if they can stop.
+@57|3
+Mở tiệm ngay đối diện đối thủ, liều không?|Đối diện đối thủ||O
+>Open right across from a rival, risky?
+Xem ba điều rồi hãy quyết.|3 điều||N
+>Check three things before deciding.
+Một: khu đó khách có đủ nuôi hai tiệm không.|Điều 1|Đủ khách?|K|01 Lượng khách
+>One: are there enough customers for two shops?
+Hai: mình khác họ ở điểm nào.|Điều 2|Khác ở đâu|X|02 Điểm khác
+>Two: how are you different from them?
+Hãng khác, dịch vụ sửa tốt hơn, hay giờ mở cửa dài hơn.|Khác thật||G
+>Another brand, better repairs, or longer hours.
+Ba: mình có chịu được nếu họ giảm giá đấu không.|Điều 3|Chịu giảm giá?|TI|03 Sức bền
+>Three: can you survive if they start a price war?
+Đủ ba điều thì mở, khách có chỗ so mà chọn mình.|Đủ thì mở||T
+>If all three hold, open: customers compare and pick you.
+Không khác gì họ thì né, đừng đâm đầu.|Không khác thì né||V
+>If you're no different, step aside, don't charge in.
+@58|1
+Trước khi ký thuê, ra đứng trước mặt bằng.|Ra đứng xem||O
+>Before signing a lease, stand in front of the space.
+Đứng giờ sáng, giờ trưa, giờ tối.|Sáng trưa tối||D
+>Stand there morning, noon, and evening.
+Đếm người chạy xe qua, đếm người dừng lại.|Đếm người||K
+>Count riders passing, count those who stop.
+Người qua lại đi chơi hay đi làm.|Đi chơi hay đi làm||XN
+>Are passersby going out or going to work?
+Đường một chiều thì để ý chiều nào đông.|Chiều nào đông||N
+>On a one-way street, notice which direction is busy.
+Hỏi hàng quán xung quanh, họ biết rõ nhất.|Hỏi hàng xóm||H
+>Ask the shops around, they know best.
+Ghi ra giấy, so với các mặt bằng khác.|Ghi ra so||P
+>Write it down, compare with other spaces.
+Vài buổi đứng xem đỡ vài năm hối hận.|Đỡ hối hận||V
+>A few hours of watching saves years of regret.
+@59|2
+Anh Tám thấy mặt bằng đẹp, tiệm cũ vừa dọn đi.|Tiệm cũ dọn đi||D
+>Tam found a nice space, the old shop just moved out.
+Anh ký liền, không hỏi vì sao họ đi.|Ký liền||P
+>He signed right away, without asking why they left.
+Hóa ra chủ nhà tăng giá liên tục, đường hay ngập.|Hóa ra||C
+>Turns out the landlord kept raising rent, and it floods.
+Thầy nói: mặt bằng bỏ đi, phải hỏi cho ra lẽ.|Hỏi cho ra lẽ||N
+>I say: when a space is abandoned, find out why.
+Hỏi hàng xóm, hỏi người thuê cũ nếu gặp được.|Hỏi người cũ||H
+>Ask neighbors, ask the old tenant if you can.
+Tiệm cũ đi vì kém, mình giỏi hơn thì vẫn làm được.|Kém hay do chỗ||G
+>If they left from poor business, you can do better.
+Đi vì chỗ đó có vấn đề, thì mình cũng dính.|Chỗ có vấn đề||B
+>If the place itself is the problem, it'll hit you too.
+Hỏi một câu, đỡ mất một năm.|Hỏi một câu||V
+>One question saves a year.
+@60|4
+Thầy ơi, đường trước mặt bằng sắp làm lại, có nên thuê?|Đường sắp làm||K
+>Teacher, the road outside is about to be rebuilt. Rent it?
+Hỏi phường xem làm bao lâu, rào chắn tới đâu.|Hỏi bao lâu||P
+>Ask the ward office how long, and how far the barriers go.
+Làm đường có khi vài tháng, khách khó vào.|Vài tháng khó vào||C
+>Roadworks can last months, hard for customers to get in.
+Nếu thuê, xin chủ nhà giảm giá những tháng làm đường.|Xin giảm giá||TI
+>If you rent, ask for lower rent during the works.
+Làm xong đường đẹp, mặt bằng lên giá, mình đã giữ chỗ.|Giữ chỗ trước||Q
+>Once rebuilt, rents rise, and you already hold the spot.
+Trong lúc làm đường, bán qua mạng, giao tận nhà.|Bán online||XN
+>During works, sell online, deliver to homes.
+Tính trước thì làm đường cũng là cơ hội.|Cũng là cơ hội||N
+>Planned ahead, roadworks become an opportunity.
+Đừng sợ, cũng đừng liều, hỏi kỹ rồi hãy ký.|Hỏi kỹ rồi ký||V
+>Don't fear, don't gamble, ask well then sign.
+@61|3
+Biển hiệu tiệm xe, khách chạy ngang đọc kịp không?|Biển hiệu||T
+>Your shop sign: can riders read it while passing?
+Ba điều để biển hiệu làm việc.|3 điều||N
+>Three things make a sign work.
+Một: chữ to, ít chữ, đọc trong vài giây.|Điều 1|Chữ to ít chữ|K|01 Chữ
+>One: big letters, few words, readable in seconds.
+Hai: nói rõ bán gì, xe điện, sửa xe.|Điều 2|Bán gì|X|02 Bán gì
+>Two: say clearly what you sell, e-bikes, repairs.
+Đừng chỉ ghi tên tiệm, khách không đoán được.|Đừng chỉ ghi tên||C
+>Don't write only the name, customers can't guess.
+Ba: buổi tối có đèn, nhìn từ xa thấy.|Điều 3|Có đèn|D|03 Đèn
+>Three: lit at night, visible from afar.
+Thêm số điện thoại, chữ vừa đủ đọc.|Số điện thoại||P
+>Add a phone number, just readable.
+Biển hiệu tốt là người bán hàng không nghỉ.|Bán hàng không nghỉ||V
+>A good sign is a salesman who never rests.
+@62|1
+Khách vào tiệm, đi một vòng là quyết mua hay không.|Đi một vòng||K
+>Customers walk one loop, then decide to buy or not.
+Xếp xe theo đường đi, từ rẻ tới đắt hay ngược lại.|Theo đường đi||X
+>Arrange bikes along the path, cheap to pricey or reverse.
+Xe bán chạy đặt chỗ dễ thấy nhất.|Xe bán chạy||XN
+>Put best-sellers where they're easiest to see.
+Chừa lối đủ rộng để khách dắt thử.|Lối dắt thử||T
+>Leave aisles wide enough to wheel bikes out.
+Mỗi xe có bảng giá, bảng thông số ngắn.|Bảng giá||P
+>Each bike gets a price tag and short specs.
+Cuối vòng là bàn tư vấn, có ghế ngồi.|Bàn tư vấn||H
+>End the loop at a desk with chairs.
+Đừng chất xe sát nhau, khách ngại chạm vào.|Đừng chất chật||C
+>Don't cram bikes together, customers hesitate to touch.
+Đi một vòng dễ chịu, khách ở lại lâu hơn.|Ở lại lâu hơn||V
+>An easy loop keeps customers longer.
+@63|2
+Tiệm anh Chín toàn đèn vàng mờ, xe nhìn cũ kỹ.|Đèn mờ||D
+>Chin's shop had dim yellow lights, bikes looked old.
+Khách vào chê xe xỉn màu, ít ai mua.|Xe xỉn màu||C
+>Customers said the paint looked dull, few bought.
+Thầy ghé, bảo anh thay đèn trắng sáng đều.|Đèn trắng sáng||N
+>I dropped by and told him to use even, bright white light.
+Thêm đèn rọi từ trên xuống từng mẫu xe đẹp.|Đèn rọi||X
+>Add spotlights above the best models.
+Lau xe sạch mỗi sáng, bóng sơn mới ăn đèn.|Lau xe mỗi sáng||T
+>Wipe bikes every morning so the paint shines.
+Đừng để đèn chói vào mắt khách.|Đừng chói mắt||H
+>Don't let lights glare into customers' eyes.
+Tháng sau, khách khen xe đẹp hơn trên mạng.|Đẹp hơn trên mạng||XN
+>Next month, customers said the bikes looked better than online.
+Ánh sáng là nửa cái đẹp của chiếc xe.|Nửa cái đẹp||V
+>Light is half of a bike's beauty.
+@64|4
+Thầy ơi, góc sạc xe trong tiệm đặt chỗ nào?|Góc sạc ở đâu?||K
+>Teacher, where should the charging corner go?
+Đặt chỗ thoáng, xa lối ra vào chính.|Chỗ thoáng||S
+>Somewhere airy, away from the main entrance.
+Xa chỗ để giấy, vải, thùng carton.|Xa đồ dễ cháy||C
+>Away from paper, cloth, cardboard boxes.
+Ổ điện chắc chắn, có cầu dao riêng.|Cầu dao riêng||G
+>Solid sockets and a dedicated breaker.
+Có bình chữa cháy treo ngay gần đó.|Bình chữa cháy||T
+>Keep a fire extinguisher right nearby.
+Đóng cửa ban đêm thì đừng để xe đang sạc.|Đêm không sạc||D
+>Don't leave bikes charging overnight when closed.
+Khách thấy góc sạc gọn gàng, họ yên tâm mua.|Khách yên tâm||H
+>A neat charging corner reassures customers.
+An toàn trước, bán hàng sau.|An toàn trước||N
+>Safety first, sales second.
+@65|1
+Tiệm nhỏ vẫn trông chuyên nghiệp được.|Nhỏ mà chuyên||T
+>A small shop can still look professional.
+Đồng phục đơn giản, áo cùng màu.|Đồng phục||H
+>Simple uniforms, same-color shirts.
+Bảng giá in rõ, không viết tay tẩy xóa.|Giá in rõ||X
+>Printed price tags, no scribbled corrections.
+Phiếu bảo hành có tên tiệm, có số điện thoại.|Phiếu bảo hành||P
+>Warranty cards with the shop name and phone.
+Sàn sạch, xe sạch, bàn tư vấn gọn.|Sạch gọn||G
+>Clean floor, clean bikes, tidy desk.
+Nghe máy là chào tên tiệm.|Chào tên tiệm||K
+>Answer the phone with the shop's name.
+Chuyên nghiệp không cần tiền nhiều, cần thói quen.|Thói quen||N
+>Professionalism needs habits, not money.
+Nhỏ mà chỉn chu, khách nhớ lâu.|Chỉn chu||V
+>Small but neat, customers remember.
+@66|3
+Nhà có mặt tiền, mở tiệm tại nhà được không?|Mở tại nhà||O
+>Have a street-front house? Can you open a shop there?
+Được, nhưng tính ba chuyện.|3 chuyện||N
+>Yes, but think through three things.
+Một: chỗ sinh hoạt gia đình với tiệm phải tách.|Chuyện 1|Tách nhà và tiệm|T|01 Tách biệt
+>One: separate family living space from the shop.
+Hai: sạc xe trong nhà, an toàn phải đặt lên đầu.|Chuyện 2|An toàn sạc|S|02 An toàn
+>Two: charging at home, safety comes first.
+Ba: giờ mở cửa rõ, đừng để khách gọi cửa lúc ăn cơm.|Chuyện 3|Giờ mở cửa|D|03 Giờ giấc
+>Three: clear hours, no customers knocking at dinner.
+Lợi là không tốn tiền thuê, tiền đó nhập thêm hàng.|Không tốn thuê||TI
+>Bonus: no rent, that money buys more stock.
+Cả nhà đồng ý thì mới mở.|Cả nhà đồng ý||H
+>Open only if the whole family agrees.
+Tiệm tại nhà, phải có nề nếp như tiệm thật.|Nề nếp||V
+>A home shop needs the discipline of a real one.
+@67|2
+Năm ngoái mưa lớn, nước ngập vào tiệm anh Mười.|Nước ngập||D
+>Last year heavy rain flooded Muoi's shop.
+Mấy chiếc xe để dưới đất ngấm nước, pin hỏng.|Pin hỏng||C
+>Several bikes on the floor got soaked, batteries ruined.
+Thầy nói: tiệm xe điện ở chỗ hay ngập phải tính trước.|Tính trước||N
+>I say: an e-bike shop in a flood zone must plan ahead.
+Kê kệ cao, có chỗ dời xe lên khi có tin mưa lớn.|Kê cao||O
+>Raise shelves, have a high spot for bikes when rain is forecast.
+Ổ điện, cầu dao đặt cao khỏi mặt nước.|Ổ điện cao||S
+>Mount sockets and breakers above water level.
+Xe đã ngấm nước thì không bán như xe mới.|Không bán như mới||X
+>A soaked bike is never sold as new.
+Năm nay anh Mười dời xe kịp, không mất chiếc nào.|Không mất chiếc nào||T
+>This year Muoi moved bikes in time, lost none.
+Mưa không chừa ai, chỉ chừa người chuẩn bị.|Chuẩn bị||V
+>Rain spares no one, except the prepared.
+@68|4
+Thầy ơi, có cần kho riêng không, hay để hết trong tiệm?|Kho riêng?||K
+>Teacher, do I need a separate warehouse?
+Mới mở, ít xe, để trong tiệm là đủ.|Mới mở thì chưa||T
+>Newly opened, few bikes, the shop is enough.
+Khi xe chất kín lối đi, là lúc tính kho.|Chất kín lối||C
+>When bikes block the aisles, think about storage.
+Kho gần tiệm, khô ráo, có khóa chắc.|Kho gần, khô||O
+>Storage near the shop, dry, with good locks.
+Ghi sổ xe nào ở kho, xe nào ở tiệm.|Ghi sổ||P
+>Log which bikes are in storage, which in the shop.
+Pin để kho lâu phải sạc định kỳ.|Sạc định kỳ||S
+>Batteries in storage need periodic charging.
+Đừng thuê kho to quá sớm, tiền thuê ăn lời.|Đừng thuê sớm||TI
+>Don't rent big storage too early, rent eats profit.
+Kho theo hàng, đừng để hàng theo kho.|Kho theo hàng||N
+>Storage follows stock, not the other way around.
+@69|2
+Chủ nhà lấy lại mặt bằng, chị Út phải dời tiệm.|Phải dời tiệm||D
+>The landlord took back the space, Ut had to move.
+Chị sợ mất hết khách quen mấy năm nay.|Sợ mất khách||C
+>She feared losing years of regular customers.
+Thầy chỉ: báo khách trước, ít nhất một tháng.|Báo trước||N
+>I showed her: tell customers at least a month ahead.
+Nhắn tin từng khách quen, đăng địa chỉ mới lên mạng.|Nhắn từng khách||P
+>Message each regular, post the new address online.
+Dán bảng ở tiệm cũ, có bản đồ chỉ đường.|Bảng ở tiệm cũ||G
+>Put a sign with a map at the old shop.
+Tuần đầu ở chỗ mới, kiểm tra xe miễn phí cho khách cũ.|Quà khách cũ||XN
+>First week at the new spot, free bike checks for regulars.
+Khách quen theo chị qua chỗ mới, còn dẫn thêm người.|Khách theo qua||K
+>Regulars followed her and brought others.
+Khách theo người, không theo địa chỉ.|Khách theo người||V
+>Customers follow people, not addresses.
+@70|1
+Tiệm đầu chạy ổn, muốn mở chi nhánh hai.|Chi nhánh hai||O
+>First shop is doing well, time for a second branch?
+Gần quá thì hai tiệm giành khách của nhau.|Gần quá||C
+>Too close and the two shops steal each other's customers.
+Xa quá thì mình chạy qua lại không kịp.|Xa quá||XN
+>Too far and you can't manage both.
+Vừa là khách hai khu khác nhau, mà mình đi trong buổi.|Vừa phải||G
+>Right distance: different customer areas, reachable in a morning.
+Chi nhánh hai cần người đứng tin được.|Người tin được||H
+>Branch two needs a trustworthy keeper.
+Chung một nguồn hàng, một sổ sách, một giá.|Chung một giá||P
+>Same supplier, same books, same prices.
+Tiệm một phải tự chạy được khi mình vắng.|Tiệm một tự chạy||T
+>Shop one must run itself when you're away.
+Mở rộng khi đã vững, đừng mở để chạy theo.|Vững rồi mới rộng||Q
+>Expand when solid, not to chase others.

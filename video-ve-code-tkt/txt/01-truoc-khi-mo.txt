@@ -1,0 +1,344 @@
+@31|3
+Muốn mở tiệm xe điện? Khoan đã.|Mở tiệm xe điện?||T
+>Want to open an e-bike shop? Wait a moment.
+Tự hỏi mình ba câu này trước.|3 câu hỏi||N
+>Ask yourself these three questions first.
+Câu một: mình có chịu đứng tiệm mỗi ngày?|Câu 1|Đứng tiệm mỗi ngày?|T|01 Người đứng tiệm
+>One: will you stand in the shop every day?
+Tiệm sống nhờ người đứng tiệm, không nhờ bảng hiệu.|Người đứng tiệm||H
+>A shop lives on its keeper, not its sign.
+Câu hai: tiền mình chịu được mấy tháng vắng khách?|Câu 2|Mấy tháng vắng khách?|B|02 Tiền giữ tiệm
+>Two: how many slow months can your cash survive?
+Mấy tháng đầu ít khách là chuyện thường.|Chuyện thường||D
+>Few customers in the first months is normal.
+Câu ba: hàng lấy ở đâu, có chính hãng không?|Câu 3|Chính hãng?|X|03 Nguồn hàng
+>Three: where do you source, is it genuine?
+Nguồn hàng sai, tiệm mất uy tín rất nhanh.|Mất uy tín||C
+>Bad sourcing ruins a shop's name fast.
+Trả lời được cả ba, mới tính tới mặt bằng.|Rồi mới tới mặt bằng||G|04 Chốt lại
+>Answer all three, then think about the location.
+Nguồn hàng, cứ hỏi người làm sỉ lâu năm.|Hỏi người làm sỉ||XN
+>For sourcing, ask a long-time wholesaler.
+@32|4
+Thầy ơi, đang đi làm, có nên nghỉ mở tiệm?|Nghỉ việc mở tiệm?||K
+>Teacher, I have a job. Should I quit to open a shop?
+Thầy hỏi lại: lương tháng này ai trả?|Ai trả lương?||N
+>Let me ask back: who pays your salary this month?
+Mở tiệm rồi, tháng nào ế là mình tự gánh.|Tự gánh||B
+>Once you open, every slow month is on you.
+Đừng nghỉ vội, thử bán thêm buổi tối trước.|Thử trước||P
+>Don't quit yet, try selling in the evenings first.
+Có khách quen, có người hỏi mua, mới tính tiếp.|Có khách quen||H
+>When regulars and buyers show up, then go further.
+Để dành đủ tiền sống nửa năm rồi hãy nghỉ.|Tiền sống dự phòng||TI
+>Save enough to live for six months, then quit.
+Nghỉ việc là quyết định, không phải cơn giận.|Bình tĩnh||V
+>Quitting is a decision, not a fit of anger.
+Chuẩn bị kỹ thì ra riêng mới vững.|Chuẩn bị kỹ||G
+>Prepare well and going solo will be solid.
+@33|2
+Thấy tiệm bên kia đông khách, anh Ba mở theo.|Mở theo||K
+>Seeing the shop across the street busy, Ba opened one too.
+Cũng xe đó, cũng giá đó, cũng mặt tiền đó.|Giống hệt||X
+>Same bikes, same prices, same frontage.
+Ba tháng sau, khách vẫn qua tiệm cũ.|Khách vẫn đi||C
+>Three months later, customers still went to the old shop.
+Vì khách tin người bán, không tin cái tiệm.|Khách tin người||H
+>Because customers trust the seller, not the shop.
+Thầy nói: thấy người ta bán được, hỏi vì sao.|Hỏi vì sao||N
+>I say: when others sell well, ask why.
+Họ có khách quen, có thợ giỏi, có nguồn hàng tốt.|Cái gốc||G
+>They have regulars, good mechanics, good suppliers.
+Mình thiếu cái nào, bù cái đó trước khi mở.|Bù chỗ thiếu||P
+>Whatever you lack, fix it before opening.
+Mở tiệm vì hiểu, đừng mở vì ham.|Hiểu rồi mới mở||V
+>Open because you understand, not because you want.
+@34|1
+Xe xăng bị hạn chế, tiệm nhỏ có cơ hội không?|Cơ hội?||N
+>Gas bikes are being restricted. A chance for small shops?
+Có, nhưng không phải ai mở cũng ăn.|Không phải ai cũng ăn||G
+>Yes, but not everyone who opens will win.
+Người đổi xe sẽ hỏi rất nhiều trước khi mua.|Khách hỏi nhiều||H
+>People switching bikes will ask a lot before buying.
+Tiệm nào trả lời rõ, tiệm đó được tin.|Trả lời rõ||T
+>The shop that answers clearly earns trust.
+Pin, sạc, bảo hành, chỗ sửa, phải nói được hết.|Pin, sạc, bảo hành||S
+>Battery, charging, warranty, repairs: explain them all.
+Tiệm nhỏ lợi ở chỗ gần nhà, quen mặt.|Gần nhà, quen mặt||K
+>Small shops win by being close and familiar.
+Cơ hội tới cho người chuẩn bị trước.|Chuẩn bị trước||Q
+>Opportunity comes to those who prepare.
+Học sản phẩm cho kỹ, rồi hãy mở cửa.|Học kỹ sản phẩm||XN
+>Learn the products well, then open the doors.
+@35|3
+Tiệm ở thị trấn khác tiệm thành phố chỗ nào?|Thị trấn hay thành phố||O
+>How does a town shop differ from a city shop?
+Ba chỗ khác này phải biết.|3 chỗ khác||N
+>You must know these three differences.
+Một: ở thị trấn, khách mua vì quen người.|Khác 1|Quen người|H|01 Khách
+>One: in towns, people buy from someone they know.
+Ở thành phố, khách so giá trên mạng trước.|So giá trên mạng||P
+>In cities, customers compare prices online first.
+Hai: thị trấn cần xe bền, đi đường xa.|Khác 2|Xe bền|X|02 Loại xe
+>Two: towns need durable bikes for long roads.
+Thành phố chuộng xe gọn, đẹp, dễ dắt.|Gọn, đẹp||XN
+>Cities prefer compact, pretty, easy-to-push bikes.
+Ba: thị trấn sửa xe phải nhanh, ít chỗ thay thế.|Khác 3|Sửa nhanh|G|03 Sửa chữa
+>Three: town repairs must be fast, few backup options.
+Biết khách mình ở đâu, mới chọn đúng hàng.|Chọn đúng hàng||T
+>Know where your customers are, then pick the right stock.
+@36|3
+Hùn vốn với bạn mở tiệm, vui lúc đầu.|Hùn vốn||H
+>Pooling money with a friend is fun at first.
+Nói rõ ba chuyện này trước, kẻo mất bạn.|3 chuyện||N
+>Settle these three things first, or lose a friend.
+Một: ai bỏ bao nhiêu, ghi ra giấy.|Chuyện 1|Ghi ra giấy|P|01 Tiền góp
+>One: who puts in how much, write it down.
+Hai: ai đứng tiệm, ai lo nhập hàng.|Chuyện 2|Chia việc|T|02 Chia việc
+>Two: who keeps the shop, who handles stock.
+Người đứng tiệm nhiều thì chia lời sao cho công bằng.|Công bằng||TI
+>Whoever works more, share profit fairly.
+Ba: muốn rút vốn thì báo trước bao lâu.|Chuyện 3|Rút vốn|B|03 Rút vốn
+>Three: how much notice to pull money out.
+Nói trước thì mất lòng trước, được lòng sau.|Mất lòng trước||V
+>Hard words first, good feelings after.
+Giấy tờ rõ ràng, tình bạn mới bền.|Bạn bền||G
+>Clear papers keep a friendship lasting.
+@37|1
+Vợ chồng cùng đứng tiệm, dễ mà khó.|Vợ chồng đứng tiệm||H
+>A couple running a shop: easy and hard.
+Dễ vì tin nhau, khó vì hay lấn việc nhau.|Lấn việc||C
+>Easy because of trust, hard because roles overlap.
+Thầy khuyên: chia việc rõ từ ngày đầu.|Chia việc rõ||N
+>My advice: split the work clearly from day one.
+Một người lo bán và khách, một người lo hàng và sổ.|Bán và sổ||P
+>One handles sales and customers, one handles stock and books.
+Chuyện tiền bạc ghi sổ chung, tối nào cũng xem.|Sổ chung||TI
+>Keep one shared money book, check it every night.
+Trước mặt khách, không cãi nhau.|Không cãi trước khách||T
+>Never argue in front of customers.
+Đóng cửa rồi hãy bàn, bàn xong thì thôi.|Đóng cửa mới bàn||D
+>Talk after closing, and once it's settled, let it go.
+Tiệm êm thì nhà êm, nhà êm thì tiệm lời.|Tiệm êm nhà êm||V
+>Peaceful shop, peaceful home, profitable shop.
+@38|4
+Thầy ơi, có nên đi làm thuê tiệm xe trước không?|Làm thuê trước?||K
+>Teacher, should I work at a bike shop first?
+Nên, nếu mình chưa từng bán xe bao giờ.|Nên làm||N
+>Yes, if you have never sold bikes before.
+Một năm đó học được cách nói chuyện với khách.|Học nói chuyện||H
+>That year teaches you how to talk with customers.
+Học được xe nào hay hỏng, xe nào bán chạy.|Xe nào chạy||X
+>You learn which bikes break, which ones sell.
+Học được cách nhập hàng, cách giữ khách quen.|Nhập hàng||O
+>You learn buying stock and keeping regulars.
+Làm thuê là đi học mà được trả lương.|Đi học có lương||TI
+>Working for others is school that pays you.
+Học cho thật, đừng mang khách người ta đi.|Làm cho thật||V
+>Learn honestly, don't take their customers.
+Rồi tự mở, mình đỡ trả học phí bằng vốn.|Đỡ học phí||G
+>Then open your own and pay less tuition with your capital.
+@39|2
+Anh Tư muốn mở tiệm, mà không biết bán hay sửa.|Bán hay sửa?||K
+>Tu wants to open a shop but can't choose selling or repairing.
+Bán xe cần vốn lớn, sửa xe cần tay nghề.|Vốn hay tay nghề||N
+>Selling needs capital, repairing needs skill.
+Anh Tư giỏi tay nghề, vốn còn mỏng.|Giỏi tay nghề||P
+>Tu is skilled, but his capital is thin.
+Thầy khuyên mở sửa trước, bán vài mẫu kèm.|Sửa trước||G
+>I advise: start with repairs, sell a few models too.
+Khách đến sửa, quen rồi, sau này mua xe ở mình.|Khách quen mua xe||H
+>Repair customers become regulars, then buy bikes here.
+Có tiền rồi mới nhập thêm xe trưng bày.|Nhập dần||X
+>With more money, add more bikes on display.
+Đi từ cái mình mạnh, đừng đi từ cái mình thích.|Từ cái mạnh||Q
+>Start from your strength, not from your wish.
+Vững một chân rồi mới bước chân kia.|Vững từng bước||V
+>Stand firm on one foot before stepping with the other.
+@40|3
+Khu mình đã đủ khách để mở tiệm chưa?|Đủ khách chưa?||O
+>Does your area have enough customers for a shop?
+Ba dấu hiệu cho thấy chưa đủ.|3 dấu hiệu||N
+>Three signs it doesn't yet.
+Một: đi một vòng, ít người chạy xe điện.|Dấu hiệu 1|Ít xe điện|K|01 Đường phố
+>One: drive around, few people ride e-bikes.
+Hai: đã có hai, ba tiệm mà tiệm nào cũng vắng.|Dấu hiệu 2|Tiệm nào cũng vắng|D|02 Đối thủ
+>Two: two or three shops already, all quiet.
+Ba: trường học, chợ, chỗ đông người ở xa.|Dấu hiệu 3|Xa chỗ đông|O|03 Vị trí
+>Three: schools, markets, busy places are far away.
+Thấy cả ba, đừng vội ký thuê.|Đừng vội ký||B
+>See all three? Don't rush to sign a lease.
+Tìm chỗ khác, hoặc bán online trước để thử.|Thử online||P
+>Find another spot, or sell online first to test.
+Đếm khách bằng mắt, đừng đếm bằng mong.|Đếm bằng mắt||G
+>Count customers with your eyes, not your hopes.
+@41|3
+Đi khảo sát tiệm đối thủ, đừng chỉ nhìn giá.|Khảo sát đối thủ||K
+>Visiting a rival shop? Don't just look at prices.
+Nhìn ba thứ này.|3 thứ||N
+>Look at these three things.
+Một: khách vào tiệm được chào ra sao.|Thứ 1|Cách chào khách|H|01 Đón khách
+>One: how customers are greeted on arrival.
+Hai: xe trưng bày có sạch, có dán giá không.|Thứ 2|Xe và giá|X|02 Trưng bày
+>Two: are display bikes clean and price-tagged?
+Ba: giờ nào tiệm đông, giờ nào vắng.|Thứ 3|Giờ đông|D|03 Giờ khách
+>Three: which hours are busy, which are quiet.
+Ghi lại hết vào một cuốn sổ nhỏ.|Ghi sổ||P
+>Write everything in a small notebook.
+Họ làm tốt cái gì, mình học. Họ hở chỗ nào, mình lấp.|Học và lấp||G
+>Learn what they do well, fill the gaps they leave.
+Khảo sát kỹ, mở tiệm đỡ đoán mò.|Đỡ đoán mò||V
+>Survey carefully, guess less when you open.
+@42|1
+Kế hoạch mở tiệm không cần dày, một tờ giấy là đủ.|Một tờ giấy||P
+>A shop plan doesn't need to be thick, one page is enough.
+Dòng đầu: bán cho ai, ở đâu.|Bán cho ai||O
+>Line one: who you sell to, and where.
+Dòng hai: bán loại xe gì, lấy hàng ở đâu.|Bán xe gì||X
+>Line two: which bikes, and where you source them.
+Dòng ba: cần bao nhiêu vốn, giữ bao nhiêu dự phòng.|Vốn và dự phòng||TI
+>Line three: capital needed, and how much reserve.
+Dòng bốn: ai đứng tiệm, mấy giờ mở cửa.|Ai đứng tiệm||T
+>Line four: who keeps the shop, what hours.
+Dòng năm: mỗi tháng bán bao nhiêu chiếc thì hòa vốn.|Hòa vốn||Q
+>Line five: how many bikes a month to break even.
+Viết xong, đưa người làm nghề lâu năm đọc thử.|Nhờ người đọc||H
+>Then let an experienced person read it.
+Một tờ giấy rõ ràng hơn mười ý tưởng trong đầu.|Rõ ràng||N
+>One clear page beats ten ideas in your head.
+@43|2
+Chị Năm mê xe, quyết mở tiệm cho thỏa đam mê.|Đam mê xe||XN
+>Nam loves bikes and opened a shop for her passion.
+Ngày đầu chị chọn toàn mẫu chị thích.|Mẫu mình thích||X
+>On day one she stocked only models she liked.
+Khách vào hỏi mẫu khác, tiệm lại không có.|Không có hàng||C
+>Customers asked for other models she didn't have.
+Thầy khuyên: đam mê là để hiểu xe, không phải để chọn hàng.|Đam mê để hiểu||N
+>I advise: passion is for knowing bikes, not choosing stock.
+Chọn hàng theo khách hỏi, theo túi tiền khách.|Theo khách||H
+>Choose stock by what customers ask and can afford.
+Đam mê giúp chị tư vấn có hồn, khách thích nghe.|Tư vấn có hồn||T
+>Passion makes her advice lively, customers enjoy it.
+Giờ tiệm chị bán đúng thứ khách cần.|Đúng thứ khách cần||K
+>Now her shop sells exactly what customers need.
+Thương xe, mà thương khách hơn.|Thương khách||V
+>Love the bikes, but love the customers more.
+@44|4
+Thầy ơi, con không rành kỹ thuật, mở tiệm được không?|Không rành kỹ thuật||K
+>Teacher, I'm not technical. Can I open a shop?
+Được, nhiều người mở tiệm đâu phải thợ.|Được||N
+>Yes, many shop owners aren't mechanics.
+Nhưng phải hiểu xe đủ để nói đúng với khách.|Hiểu đủ để nói||XN
+>But know the bikes well enough to tell customers right.
+Pin loại gì, đi được bao xa, sạc bao lâu.|Pin và sạc||S
+>What battery, how far it goes, how long to charge.
+Phần sửa chữa thì thuê thợ hoặc liên kết tiệm sửa.|Liên kết thợ||G
+>For repairs, hire a mechanic or partner with a repair shop.
+Nhập hàng chỗ có bảo hành rõ, lỗi thì đổi.|Bảo hành rõ||X
+>Buy from suppliers with clear warranties and exchanges.
+Mỗi tuần học một chút, một năm thành người rành.|Học mỗi tuần||Q
+>Learn a little each week, be an expert in a year.
+Không rành thì học, đừng giả rành.|Đừng giả rành||H
+>If you don't know, learn. Don't pretend.
+@45|1
+Tiệm nên bán xe đạp điện, xe máy điện hay chỉ một loại?|Một hay hai loại||X
+>E-bicycles, e-scooters, or just one type?
+Mới mở, vốn ít, chọn một loại cho chắc.|Chọn một loại||N
+>New shop, little capital: pick one type to be safe.
+Gần trường học thì xe đạp điện dễ bán.|Gần trường||K
+>Near schools, e-bicycles sell easily.
+Khu đi làm xa thì xe máy điện hợp hơn.|Đi làm xa||O
+>For long commutes, e-scooters fit better.
+Bán chạy rồi mới thêm loại thứ hai.|Thêm sau||Q
+>Once it sells, add the second type.
+Thêm loại là thêm phụ tùng, thêm kiến thức sửa.|Thêm phụ tùng||G
+>Another type means more parts, more repair know-how.
+Ít mà rành, khách tin hơn nhiều mà lơ mơ.|Ít mà rành||H
+>Few but expert beats many but vague.
+Bán cái khách khu mình cần, đừng bán cái mình thích.|Bán cái khách cần||T
+>Sell what your area needs, not what you like.
+@46|3
+Tuổi đã lớn mới mở tiệm, có muộn không?|Có muộn không?||N
+>Opening a shop later in life, is it too late?
+Không muộn, vì mình có ba lợi thế.|3 lợi thế||G
+>Not too late, you have three advantages.
+Một: quen biết nhiều, giới thiệu khách nhanh.|Lợi thế 1|Quen biết|H|01 Mối quen
+>One: many contacts, referrals come fast.
+Hai: nói chuyện chậm rãi, khách lớn tuổi tin.|Lợi thế 2|Khách tin|T|02 Uy tín
+>Two: calm talk earns older customers' trust.
+Ba: đã trải qua nhiều, ít liều lĩnh.|Lợi thế 3|Ít liều|TI|03 Cẩn thận
+>Three: experience makes you less reckless.
+Cái cần bù là mạng xã hội, nhờ con cháu giúp.|Nhờ con cháu||P
+>What to make up for is social media, ask the kids.
+Tuổi lớn đi chậm, mà đi chắc.|Đi chậm mà chắc||V
+>Older means slower, but steadier.
+Tuổi nào mở tiệm cũng được, miễn mở cho đàng hoàng.|Đàng hoàng||K
+>Any age can open a shop, as long as it's done right.
+@47|2
+Tiệm anh Sáu khai trương linh đình.|Khai trương||T
+>Sau's shop opened with a big celebration.
+Qua tuần đầu, khách thưa dần, có ngày không ai vào.|Khách thưa dần||D
+>After week one, customers thinned out, some days none.
+Anh Sáu buồn, tính giảm giá cho đông.|Muốn giảm giá||C
+>Sau was sad and wanted to cut prices.
+Thầy nói: ba tháng đầu vắng là chuyện thường.|Chuyện thường||N
+>I said: slow first three months are normal.
+Lúc vắng là lúc làm quen hàng xóm, chụp xe đăng mạng.|Làm quen, đăng mạng||P
+>Slow time is for meeting neighbors and posting bikes online.
+Mỗi khách vào, chăm thật kỹ, xin số điện thoại.|Chăm từng khách||H
+>Treat every visitor well, ask for their number.
+Tháng thứ tư, khách cũ bắt đầu dẫn người quen tới.|Khách dẫn khách||K
+>By month four, old customers started bringing friends.
+Chuẩn bị tinh thần trước, vắng khách không hoảng.|Không hoảng||V
+>Prepare your mind, and slow days won't scare you.
+@48|1
+Có người mở tiệm chỉ để con cháu có việc làm.|Mở cho con cháu||H
+>Some open a shop just to give the kids a job.
+Thầy hỏi: con cháu có thích bán xe không?|Có thích không?||N
+>I ask: do the kids even like selling bikes?
+Không thích thì đứng tiệm uể oải, khách thấy liền.|Uể oải||C
+>If not, they'll work half-heartedly, customers notice.
+Tiệm là việc kinh doanh, không phải chỗ gửi người.|Không phải chỗ gửi||G
+>A shop is a business, not a place to park people.
+Muốn giao cho con, cho con đi học nghề trước.|Học nghề trước||Q
+>To hand it to a child, let them learn the trade first.
+Cho con tự chọn, tự chịu, mới có trách nhiệm.|Tự chọn tự chịu||P
+>Let them choose and own it, that builds responsibility.
+Đứa nào thích thì tiệm mới sống lâu.|Thích mới sống lâu||T
+>Only a child who loves it keeps the shop alive.
+Thương con thì dạy nghề, đừng chỉ giao tiệm.|Dạy nghề||V
+>Love your child: teach the trade, don't just hand over a shop.
+@49|4
+Thầy ơi, cả nhà góp tiền mở tiệm, ai đứng?|Ai đứng tiệm?||K
+>Teacher, the whole family invested. Who runs the shop?
+Chốt trước một người, đứng mỗi ngày.|Một người chính||N
+>Pick one person to stand there every day.
+Khách quen là quen một gương mặt.|Quen gương mặt||H
+>Regulars get used to one face.
+Ai cũng đứng một chút thì không ai chịu trách nhiệm.|Không ai chịu||C
+>If everyone stands a bit, nobody is responsible.
+Người đứng chính được quyền quyết giá trong khung.|Quyền quyết||TI
+>The main keeper decides prices within a range.
+Người khác phụ vào giờ đông hoặc ngày nghỉ.|Người phụ||T
+>Others help at busy hours or days off.
+Viết lịch đứng tiệm dán trong tiệm.|Lịch đứng tiệm||P
+>Write a shop schedule and post it inside.
+Một người chịu trách nhiệm, cả nhà đỡ cãi.|Đỡ cãi||V
+>One person responsible, less family fighting.
+@50|2
+Chú Bảy mở tiệm ở quê, quen cả xóm.|Mở tiệm ở quê||O
+>Bay opened a shop in his hometown, knowing everyone.
+Ngày đầu bà con tới mua, ai cũng xin bớt.|Xin bớt||H
+>On day one, neighbors came, all asking for discounts.
+Nể nên bớt, cuối tháng tính ra không lời.|Không lời||C
+>Out of courtesy he gave them, no profit by month's end.
+Thầy khuyên: quen thì tặng quà, đừng bớt giá.|Tặng quà, giữ giá||N
+>I advise: give gifts to friends, don't cut prices.
+Tặng nón, tặng áo mưa, kiểm tra xe miễn phí.|Quà tặng||XN
+>Give a helmet, a raincoat, a free bike check.
+Giá niêm yết rõ, ai cũng như ai.|Niêm yết giá||X
+>Clear listed prices, the same for everyone.
+Mối quen là để giới thiệu khách, không phải để lỗ.|Mối quen giới thiệu||K
+>Connections are for referrals, not for losses.
+Giữ giá mà giữ tình, tiệm ở quê mới bền.|Giữ giá giữ tình||V
+>Keep prices and keep friendships, then a village shop lasts.

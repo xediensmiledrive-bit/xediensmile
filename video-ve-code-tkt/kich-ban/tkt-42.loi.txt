@@ -1,0 +1,9 @@
+01. Kế hoạch mở tiệm không cần dày, một tờ giấy là đủ.
+02. Dòng đầu: bán cho ai, ở đâu.
+03. Dòng hai: bán loại xe gì, lấy hàng ở đâu.
+04. Dòng ba: cần bao nhiêu vốn, giữ bao nhiêu dự phòng.
+05. Dòng bốn: ai đứng tiệm, mấy giờ mở cửa.
+06. Dòng năm: mỗi tháng bán bao nhiêu chiếc thì hòa vốn.
+07. Viết xong, đưa người làm nghề lâu năm đọc thử.
+08. Một tờ giấy rõ ràng hơn mười ý tưởng trong đầu.
+09. Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.
