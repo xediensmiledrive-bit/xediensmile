@@ -1,0 +1,122 @@
+{
+ "ten": "Lập kế hoạch tuần với AI",
+ "so_de": 147,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đầu tuần nhiều việc quá, không biết làm gì trước.",
+   "giong": "nu",
+   "loi_en": "Too much on Monday. What first?",
+   "tieu_de": "Đầu tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Liệt kê hết việc cho AI, kèm hạn chót và mức quan trọng.",
+   "giong": "nam",
+   "loi_en": "List everything for AI with deadlines and priority.",
+   "tieu_de": "Liệt kê",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "AI xếp theo ba nhóm: làm ngay, lên lịch, giao người khác.",
+   "giong": "nam",
+   "loi_en": "AI sorts into: do now, schedule, delegate.",
+   "tieu_de": "Ba nhóm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Làm ngay",
+    "Lên lịch",
+    "Giao"
+   ]
+  },
+  {
+   "loi": "Có xếp vào lịch luôn không?",
+   "giong": "nu",
+   "loi_en": "Into the calendar too?",
+   "tieu_de": "Vào lịch",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có, chừa khoảng trống cho việc phát sinh.",
+   "giong": "nam",
+   "loi_en": "Yes, with buffer time for surprises.",
+   "tieu_de": "Chừa trống",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Cuối tuần hỏi AI: việc nào trễ, vì sao.",
+   "giong": "nam",
+   "loi_en": "End of week, ask AI what slipped and why.",
+   "tieu_de": "Xem lại",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Kế hoạch đổi giữa tuần thì sao?",
+   "giong": "nu",
+   "loi_en": "Mid-week changes?",
+   "tieu_de": "Đổi giữa tuần",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhắn AI một câu, nó xếp lại phần còn lại.",
+   "giong": "nam",
+   "loi_en": "One message, and it reshuffles the rest.",
+   "tieu_de": "Xếp lại",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cần quy trình kế hoạch cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need team planning workflows? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=6NCpKA0w5xM",
+   "luot_xem": 720144,
+   "tieu_de": "Master 90% of Claude AI in Under 15 Minutes to Boost Your Work Productivity",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "luot_xem": 575397,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

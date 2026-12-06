@@ -1,0 +1,122 @@
+{
+ "ten": "Dịch tài liệu giữ đúng định dạng",
+ "so_de": 146,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dịch tài liệu bằng AI xong mất hết bảng, mất định dạng.",
+   "giong": "nu",
+   "loi_en": "AI translation wrecks tables and formatting.",
+   "tieu_de": "Mất định dạng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Đừng dán chữ vào khung chat. Đưa nguyên tệp.",
+   "giong": "nam",
+   "loi_en": "Don't paste text. Upload the file.",
+   "tieu_de": "Đưa nguyên tệp",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Nhiều công cụ giờ xuất lại được Word, Excel, PDF.",
+   "giong": "nam",
+   "loi_en": "Many tools now export Word, Excel, PDF again.",
+   "tieu_de": "Xuất lại tệp",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Word",
+    "Excel",
+    "PDF"
+   ]
+  },
+  {
+   "loi": "Thuật ngữ ngành thì sao?",
+   "giong": "nu",
+   "loi_en": "Industry jargon?",
+   "tieu_de": "Thuật ngữ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Đưa trước bảng thuật ngữ, AI dịch thống nhất cả tài liệu.",
+   "giong": "nam",
+   "loi_en": "Give a glossary first for consistency.",
+   "tieu_de": "Bảng thuật ngữ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Đọc lại phần số liệu và tên riêng, chỗ hay sai nhất.",
+   "giong": "nam",
+   "loi_en": "Recheck numbers and names, the usual errors.",
+   "tieu_de": "Soát số",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Tài liệu gửi đối tác nước ngoài thì sao?",
+   "giong": "nu",
+   "loi_en": "Docs for foreign partners?",
+   "tieu_de": "Gửi đối tác",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Nhờ người giỏi ngoại ngữ đọc lại lần cuối.",
+   "giong": "nam",
+   "loi_en": "Have a fluent person do a final read.",
+   "tieu_de": "Người đọc lại",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần dịch tài liệu cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need document translation? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=LpGpwhORWr0",
+   "luot_xem": 852938,
+   "tieu_de": "Claude works with you on slides, spreadsheets, and contract redlines",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=AtTLckneAQU",
+   "luot_xem": 222558,
+   "tieu_de": "Gemini Now Creates PDFs, Docs, Sheets, Word, Excel, PPTs, Google Slides, Markdown… (Game Changing)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

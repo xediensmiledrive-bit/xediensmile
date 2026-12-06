@@ -1,0 +1,131 @@
+{
+ "ten": "Làm slide thuyết trình bằng AI",
+ "so_de": 144,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Video tự động tạo slide có gần bốn trăm nghìn lượt xem, làm được thật không?",
+   "giong": "nu",
+   "loi_en": "An auto-slides video has nearly 400K views. Real?",
+   "tieu_de": "Slide tự động",
+   "hinh": [
+    "may"
+   ],
+   "so": "387k",
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Được bản nháp nhanh. Bản đẹp vẫn cần người chỉnh.",
+   "giong": "nam",
+   "loi_en": "A fast draft, yes. Polish still needs a human.",
+   "tieu_de": "Bản nháp",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Đưa dàn ý và số liệu thật, AI chia slide và gợi ý hình.",
+   "giong": "nam",
+   "loi_en": "Give an outline and real data; AI splits slides.",
+   "tieu_de": "Dàn ý + số",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Công cụ nào hay dùng?",
+   "giong": "nu",
+   "loi_en": "Which tools?",
+   "tieu_de": "Công cụ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "NotebookLM",
+    "Gemini",
+    "Canva"
+   ]
+  },
+  {
+   "loi": "NotebookLM, Gemini rồi Canva để làm đẹp là cách nhiều người dùng.",
+   "giong": "nam",
+   "loi_en": "NotebookLM, Gemini, then Canva is a common combo.",
+   "tieu_de": "Bộ ba",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Mỗi slide một ý, chữ ít, số to.",
+   "giong": "nam",
+   "loi_en": "One idea per slide, few words, big numbers.",
+   "tieu_de": "Một ý",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Số liệu AI tự điền thì sao?",
+   "giong": "nu",
+   "loi_en": "AI-filled numbers?",
+   "tieu_de": "Số tự điền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Xóa hết. Chỉ giữ số từ báo cáo thật.",
+   "giong": "nam",
+   "loi_en": "Delete them. Keep only real report numbers.",
+   "tieu_de": "Chỉ số thật",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần bộ slide chuẩn cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need company slide decks? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Làm slide thuyết",
+ "dong_duoi": "trình bằng AI",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ys5lMpoEqww",
+   "luot_xem": 387196,
+   "tieu_de": "Tự Động Hóa TẠO MỚI Slide Thuyết Trình (step by step) | Generate Slides With AI | Làm Bạn Với AI EP4",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=TLuUaSvm9Tk",
+   "luot_xem": 188959,
+   "tieu_de": "How to create PowerPoint presentation slides using ChatGPT easily! Detailed instructions.",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ZSceozT5Vck",
+   "luot_xem": 125662,
+   "tieu_de": "Quy Trình Tạo Slide “Dùng Được” Với NotebookLM, Gemini & Canva (+ Hướng Dẫn) | Làm Bạn Với AI EP 65",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

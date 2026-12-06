@@ -1,0 +1,129 @@
+{
+ "ten": "Biến file Excel lộn xộn thành bảng sạch",
+ "so_de": 143,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "File Excel ghép từ nhiều người, lộn xộn hết, cứu sao?",
+   "giong": "nu",
+   "loi_en": "Messy Excel merged from many people. Fix?",
+   "tieu_de": "Excel lộn xộn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video dạy gom dữ liệu bằng Power Query có hơn bốn trăm nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Power Query merging tutorial has 400K+ views.",
+   "tieu_de": "425k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "425k"
+  },
+  {
+   "loi": "Nghĩa là ai cũng khổ vì bảng bẩn. AI giúp được nhiều.",
+   "giong": "nam",
+   "loi_en": "Everyone suffers from dirty data. AI helps a lot.",
+   "tieu_de": "Ai cũng khổ",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "AI làm sạch thế nào?",
+   "giong": "nu",
+   "loi_en": "How does AI clean it?",
+   "tieu_de": "Làm sạch",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chuẩn tên cột, gộp dòng trùng, sửa định dạng ngày và số.",
+   "giong": "nam",
+   "loi_en": "Standardize columns, merge duplicates, fix dates and numbers.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Tên cột",
+    "Dòng trùng",
+    "Ngày tháng"
+   ]
+  },
+  {
+   "loi": "Bảo AI viết công thức hoặc code, đừng để nó sửa tay từng ô.",
+   "giong": "nam",
+   "loi_en": "Have AI write formulas or code, not edit cells by hand.",
+   "tieu_de": "Viết công thức",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Lỡ AI làm mất dữ liệu?",
+   "giong": "nu",
+   "loi_en": "What if AI loses data?",
+   "tieu_de": "Mất dữ liệu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Luôn làm trên bản sao, so tổng số dòng trước và sau.",
+   "giong": "nam",
+   "loi_en": "Work on a copy; compare row counts.",
+   "tieu_de": "So số dòng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần chuẩn hóa dữ liệu công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your data cleaned up? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=SYcgtSWx7Ws",
+   "luot_xem": 425140,
+   "tieu_de": "Copy dữ liệu tự động từ nhiều file vào 1 file sử dụng Power Query trong Excel",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=kOHee1ukhNA",
+   "luot_xem": 599172,
+   "tieu_de": "Tự động cập nhật (Update) dữ liệu từ sheet này sang sheet khác",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=rO9gzqd0rzM",
+   "luot_xem": 91168,
+   "tieu_de": "Cách căn chỉnh cột và dòng tự động vừa với nội dung Excel",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

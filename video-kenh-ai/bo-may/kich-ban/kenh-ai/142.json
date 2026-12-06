@@ -1,0 +1,122 @@
+{
+ "ten": "Tóm tắt cuộc họp tự động",
+ "so_de": 142,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Họp xong không ai nhớ ai làm gì, anh có cách không?",
+   "giong": "nu",
+   "loi_en": "After meetings nobody remembers who does what.",
+   "tieu_de": "Sau cuộc họp",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Ghi âm cuộc họp, AI bóc lời và tóm ba phần.",
+   "giong": "nam",
+   "loi_en": "Record it; AI transcribes and summarizes in three parts.",
+   "tieu_de": "Ba phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đã chốt",
+    "Ai làm gì",
+    "Hạn chót"
+   ]
+  },
+  {
+   "loi": "NotebookLM hay Gemini đều tóm tắt tài liệu khá tốt.",
+   "giong": "nam",
+   "loi_en": "NotebookLM or Gemini summarize documents well.",
+   "tieu_de": "NotebookLM",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Gửi biên bản cho mọi người luôn?",
+   "giong": "nu",
+   "loi_en": "Send minutes to everyone?",
+   "tieu_de": "Gửi biên bản",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Người chủ trì đọc lại năm phút rồi mới gửi.",
+   "giong": "nam",
+   "loi_en": "The chair reviews for five minutes first.",
+   "tieu_de": "Đọc lại",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Việc được giao thì đưa thẳng vào bảng việc, có hạn chót.",
+   "giong": "nam",
+   "loi_en": "Action items go straight into the task board.",
+   "tieu_de": "Vào bảng việc",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Ghi âm có cần xin phép không?",
+   "giong": "nu",
+   "loi_en": "Need consent to record?",
+   "tieu_de": "Xin phép",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có, báo mọi người trước khi bật ghi âm.",
+   "giong": "nam",
+   "loi_en": "Yes, tell everyone before recording.",
+   "tieu_de": "Báo trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tự động hóa văn phòng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need office automation? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=UrU3JQvpP60",
+   "luot_xem": 131132,
+   "tieu_de": "Tips for using NotebookLM, Gemini & AI Studio effectively: when to use which tool, how to write p...",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_EBZPuCNWY4",
+   "luot_xem": 68477,
+   "tieu_de": "Anyone can do it: How to use Gemini to ask questions, summarize Google Drive files, and create yo...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

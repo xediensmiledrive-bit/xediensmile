@@ -1,0 +1,114 @@
+{
+ "ten": "Tạo form nhập dữ liệu tự động trong Excel nhờ AI",
+ "so_de": 154,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Video tạo form nhập dữ liệu trong Excel gần bảy trăm nghìn lượt xem!",
+   "giong": "nu",
+   "loi_en": "An Excel data-entry form video has nearly 700K views!",
+   "tieu_de": "687k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "687k",
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Vì nhập tay vào bảng lớn rất dễ sai dòng, sai cột.",
+   "giong": "nam",
+   "loi_en": "Typing into big sheets causes row and column errors.",
+   "tieu_de": "Dễ sai",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Một form nhỏ, mỗi lần nhập là một dòng mới, đúng chỗ.",
+   "giong": "nam",
+   "loi_en": "A small form adds each entry as a new row, correctly placed.",
+   "tieu_de": "Form nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "AI giúp phần nào?",
+   "giong": "nu",
+   "loi_en": "Where does AI help?",
+   "tieu_de": "AI giúp gì",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Viết đoạn mã cho form, và kiểm dữ liệu trước khi ghi.",
+   "giong": "nam",
+   "loi_en": "Writes the form code and validates before saving.",
+   "tieu_de": "Viết mã",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ví dụ: số điện thoại phải đủ số, ngày phải đúng dạng.",
+   "giong": "nam",
+   "loi_en": "E.g., phone numbers complete, dates valid.",
+   "tieu_de": "Kiểm dữ liệu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Dùng chung nhiều người được không?",
+   "giong": "nu",
+   "loi_en": "Shared use?",
+   "tieu_de": "Dùng chung",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Nhiều người thì nên chuyển sang Google Sheets hoặc app nội bộ.",
+   "giong": "nam",
+   "loi_en": "For many users, move to Google Sheets or an internal app.",
+   "tieu_de": "Chuyển lên mạng",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cần app nhập liệu cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a data-entry app? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Tạo form nhập dữ liệu tự",
+ "dong_duoi": "động trong Excel nhờ AI",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=v6cVD_NbFcQ",
+   "luot_xem": 687865,
+   "tieu_de": "Cách tạo form nhập dữ liệu tự động trong Excel",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

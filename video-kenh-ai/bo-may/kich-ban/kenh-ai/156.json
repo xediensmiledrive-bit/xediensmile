@@ -1,0 +1,124 @@
+{
+ "ten": "AI trong Google Docs, Sheets",
+ "so_de": 156,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Gemini giờ tạo được cả Docs, Sheets, slide, video hướng dẫn hơn hai trăm nghìn lượt xem.",
+   "giong": "nu",
+   "loi_en": "Gemini now makes Docs, Sheets, slides; 200K+ views.",
+   "tieu_de": "Gemini Workspace",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "222k",
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Trong Docs: viết nháp, tóm tắt, đổi giọng văn.",
+   "giong": "nam",
+   "loi_en": "In Docs: draft, summarize, change tone.",
+   "tieu_de": "Trong Docs",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Trong Sheets: viết công thức, phân loại, tóm tắt bảng.",
+   "giong": "nam",
+   "loi_en": "In Sheets: formulas, categorizing, summaries.",
+   "tieu_de": "Trong Sheets",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có cần trả thêm tiền không?",
+   "giong": "nu",
+   "loi_en": "Extra cost?",
+   "tieu_de": "Trả thêm?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Tùy gói Workspace, xem trang giá mới nhất của Google.",
+   "giong": "nam",
+   "loi_en": "Depends on your plan; check Google's latest pricing.",
+   "tieu_de": "Tùy gói",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Claude cũng có bản cho Google Workspace.",
+   "giong": "nam",
+   "loi_en": "Claude has a Google Workspace version too.",
+   "tieu_de": "Claude",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Dùng cho công ty có an toàn không?",
+   "giong": "nu",
+   "loi_en": "Safe for business?",
+   "tieu_de": "An toàn?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Gói doanh nghiệp có cam kết dữ liệu, đọc kỹ trước khi bật.",
+   "giong": "nam",
+   "loi_en": "Business plans have data terms; read before enabling.",
+   "tieu_de": "Đọc cam kết",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần đưa AI vào Workspace công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Bring AI into your Workspace? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hPglmtJqv7k",
+   "luot_xem": 121416,
+   "tieu_de": "How to Use Gemini in Google Sheets | Complete Gemini in Sheets Tutorial",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=QiRUQBwA4EA",
+   "luot_xem": 121110,
+   "tieu_de": "Work Smarter with Google Sheets AI (Spreadsheet Gemini AI Tutorial)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=igs5bw5P47s",
+   "luot_xem": 97726,
+   "tieu_de": "Ultimate Google Workspace AI Tutorial | Everything You Can Do with Gemini AI! (2026)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

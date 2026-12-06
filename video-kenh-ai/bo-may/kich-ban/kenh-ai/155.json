@@ -1,0 +1,112 @@
+{
+ "ten": "Chuẩn bị phỏng vấn cùng AI",
+ "so_de": 155,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sắp phỏng vấn, AI giúp được gì?",
+   "giong": "nu",
+   "loi_en": "Interview coming. How can AI help?",
+   "tieu_de": "Phỏng vấn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Đưa mô tả công việc, AI đoán câu hỏi hay gặp.",
+   "giong": "nam",
+   "loi_en": "Give the job description; AI predicts likely questions.",
+   "tieu_de": "Đoán câu hỏi",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Rồi cho AI đóng vai người phỏng vấn, hỏi từng câu.",
+   "giong": "nam",
+   "loi_en": "Then AI role-plays the interviewer.",
+   "tieu_de": "Đóng vai",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Luyện tiếng Anh được không?",
+   "giong": "nu",
+   "loi_en": "English practice too?",
+   "tieu_de": "Tiếng Anh",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Được, luyện phản xạ nói với ChatGPT có video hơn một trăm ba mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Yes; a ChatGPT speaking-practice video has 130K+ views.",
+   "tieu_de": "133k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "133k"
+  },
+  {
+   "loi": "Bảo AI chấm câu trả lời: rõ chưa, có ví dụ thật chưa.",
+   "giong": "nam",
+   "loi_en": "Ask AI to grade clarity and real examples.",
+   "tieu_de": "Chấm điểm",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Có nên học thuộc câu AI viết?",
+   "giong": "nu",
+   "loi_en": "Memorize AI's answers?",
+   "tieu_de": "Học thuộc?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không. Dùng chuyện thật của mình, AI chỉ giúp nói gọn.",
+   "giong": "nam",
+   "loi_en": "No. Use your real stories; AI just tightens them.",
+   "tieu_de": "Chuyện thật",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo kỹ năng cho nhân viên, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need staff skills training? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=xRTlQhXDKtQ",
+   "luot_xem": 133596,
+   "tieu_de": "Practice Effective English Reflexes with ChatGPT (Step-by-Step Instructions + Sample Prompts) | M...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

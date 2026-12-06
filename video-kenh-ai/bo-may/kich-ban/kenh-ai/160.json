@@ -1,0 +1,108 @@
+{
+ "ten": "Một ngày làm việc của mình với AI",
+ "so_de": 160,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Một ngày làm việc với AI của anh trông thế nào?",
+   "giong": "nu",
+   "loi_en": "What's your AI workday like?",
+   "tieu_de": "Một ngày",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Sáng: đọc bàn giao đêm qua, xem máy đã làm được gì.",
+   "giong": "nam",
+   "loi_en": "Morning: read last night's handoff.",
+   "tieu_de": "Sáng",
+   "hinh": [
+    "mat-troi"
+   ]
+  },
+  {
+   "loi": "Trưa: giao việc mới qua chat, việc nặng cho máy nhà.",
+   "giong": "nam",
+   "loi_en": "Midday: new tasks via chat; heavy work to the home PC.",
+   "tieu_de": "Trưa",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Chiều: duyệt clip, duyệt bài, sửa luật khi AI làm sai.",
+   "giong": "nam",
+   "loi_en": "Afternoon: review clips and posts, fix rules.",
+   "tieu_de": "Chiều",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Tối: đặt việc chạy đêm, có trần hạn mức.",
+   "giong": "nam",
+   "loi_en": "Evening: queue overnight jobs with a cap.",
+   "tieu_de": "Tối",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Vậy anh còn làm việc gì bằng tay?",
+   "giong": "nu",
+   "loi_en": "What do you still do by hand?",
+   "tieu_de": "Làm tay",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Quyết định, nói chuyện với khách, và chọn hướng đi.",
+   "giong": "nam",
+   "loi_en": "Decisions, customers, and direction.",
+   "tieu_de": "Người quyết",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Muốn một ngày như vậy ở công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want workdays like this? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "luot_xem": 575397,
+   "tieu_de": "How I use AI to learn and work (2026): Gemini, Claude, Excel, Antigravity...",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=_QR-aFLa_mI",
+   "luot_xem": 131543,
+   "tieu_de": "How I Use AI (2026): When to use Gemini vs. Claude, how to use MCP, making slides, and motion gra...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
