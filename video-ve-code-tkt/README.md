@@ -1,6 +1,6 @@
 # Kênh Thầy Kỳ Tuấn Xe Điện - loạt Mở tiệm (vẽ code)
 
-Chỉ DỰNG, KHÔNG ĐĂNG. Bộ máy: Y:\CLAUDE\video-ve-code (cần bản 1.4 trở lên: có trường `loi_en`, cổng kênh `thay-ky-tuan` bắt buộc câu chốt). Nếu máy nhà còn bản cũ, chép bản 1.4 từ nhánh này: thư mục `bo-may-1.4/`.
+Chỉ DỰNG, KHÔNG ĐĂNG. Bộ máy: Y:\CLAUDE\video-ve-code (cần bản 1.5 trở lên: có trường `loi_en`, cổng kênh `thay-ky-tuan` bắt buộc câu chốt). Nếu máy nhà còn bản cũ, chép bản 1.4 từ nhánh này: thư mục `bo-may/`.
 
 ## Mỗi đề
 - `kich-ban/tkt-<so>.json`: kịch bản, phong cách đã chọn sẵn (4 khuôn xoay: 02-bang-trang, 04-giay-cat, 07-mo-hinh-3d, 10-chu-dong-ap-phich).

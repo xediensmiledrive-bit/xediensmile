@@ -1,0 +1,293 @@
+{
+ "ten": "Đề 72 - Đừng dồn hết vốn vào xe trưng bày",
+ "nhom": "Vốn và dòng tiền ban đầu",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "04-giay-cat",
+ "khuon": "K2 Tình huống",
+ "nghi": 0.45,
+ "giong": "giong/tkt-72",
+ "canh": [
+  {
+   "loi": "Anh Hùng dồn gần hết vốn nhập xe trưng bày.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Hung put almost all his capital into display bikes.",
+   "tieu_de": "Dồn vốn vào xe",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Tiệm đầy xe đẹp, mà tiền mặt còn chút xíu.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "The shop was full of nice bikes, but cash was tiny.",
+   "tieu_de": "Tiền mặt ít",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Khách hỏi phụ tùng, tiệm không có tiền nhập.",
+   "nen": "dem",
+   "hinh": [
+    "sao",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "buon",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.25,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Customers asked for parts, no money to buy them.",
+   "tieu_de": "Không tiền nhập",
+   "giong_doc": "nu"
+  },
+  {
+   "loi": "Thầy khuyên: trưng vừa đủ mẫu, mỗi mẫu một hai chiếc.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "I advise: display enough models, one or two each.",
+   "tieu_de": "Vừa đủ mẫu",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Khách thích mẫu nào, mình đặt thêm mẫu đó.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "Order more of whatever customers like.",
+   "tieu_de": "Đặt theo khách",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiền còn lại giữ cho phụ tùng và dự phòng.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Keep the rest for parts and reserve.",
+   "tieu_de": "Giữ tiền mặt",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tiệm ít xe hơn, mà quay vòng nhanh hơn.",
+   "nen": "sang",
+   "hinh": [
+    "cau-thang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cau-thang",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "leo",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Fewer bikes, but faster turnover.",
+   "tieu_de": "Quay vòng nhanh",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Xe đứng im là tiền đứng im.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "A bike standing still is money standing still.",
+   "tieu_de": "Xe im tiền im",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

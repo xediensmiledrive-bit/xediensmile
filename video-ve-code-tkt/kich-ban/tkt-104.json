@@ -1,0 +1,300 @@
+{
+ "ten": "Đề 104 - Quan hệ với người bán sỉ, giữ chữ tín hai chiều",
+ "nhom": "Chọn hãng và nguồn hàng",
+ "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
+ "kenh": "thay-ky-tuan",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "khuon": "K3 Ba điều",
+ "nghi": 0.45,
+ "giong": "giong/tkt-104",
+ "canh": [
+  {
+   "loi": "Làm với người bán sỉ, chữ tín phải hai chiều.",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.76,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "trao",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.25,
+     "huong": -1,
+     "toc": true
+    }
+   ],
+   "loi_en": "With wholesalers, trust runs both ways.",
+   "tieu_de": "Chữ tín",
+   "chuong": "Thầy Kỳ Tuấn Xe Điện",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mình giữ ba điều.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "dung": [
+    {
+     "nguoi": "chi",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "nhan": "Thầy",
+     "x": 0.3,
+     "y": 0.38,
+     "vao": 0.5
+    }
+   ],
+   "loi_en": "Keep these three on your side.",
+   "tieu_de": "3 điều mình giữ",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Một: trả tiền đúng hạn, dù tháng ế.",
+   "nen": "chieu",
+   "hinh": [
+    "tien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "vali",
+     "x": 0.72,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "One: pay on time, even in slow months.",
+   "tieu_de": "Điều 1",
+   "so": "Trả đúng hạn",
+   "chuong": "01 Trả tiền",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Hai: báo trước khi đổi đơn, đừng hủy phút chót.",
+   "nen": "sang",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "ban",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "vat": "laptop",
+     "x": 0.5,
+     "y": 0.56,
+     "co": 0.9,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "go-may",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.15
+    }
+   ],
+   "loi_en": "Two: give notice before changing orders.",
+   "tieu_de": "Điều 2",
+   "so": "Báo trước",
+   "chuong": "02 Đơn hàng",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Ba: bán đúng giá đề nghị, không phá giá vùng.",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien",
+    "khien"
+   ],
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.52,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.82,
+     "y": 0.646,
+     "co": 0.68,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Three: sell at suggested prices, no undercutting.",
+   "tieu_de": "Điều 3",
+   "so": "Không phá giá",
+   "chuong": "03 Giá",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Mình giữ chữ tín, khi cần họ ưu tiên mình.",
+   "nen": "sang",
+   "hinh": [
+    "cau-thang",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "vat": "cau-thang",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "leo",
+     "x": 0.4,
+     "y": 0.646,
+     "co": 2.0,
+     "vao": 0.2
+    }
+   ],
+   "loi_en": "Keep your word, and they'll prioritize you.",
+   "tieu_de": "Được ưu tiên",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Lúc khan hàng, tiệm có tín mới có xe.",
+   "nen": "ngay",
+   "hinh": [
+    "xe-dien",
+    "nguoi"
+   ],
+   "dung": [
+    {
+     "nguoi": "dung",
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.7,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.2,
+     "mau": true
+    }
+   ],
+   "loi_en": "In shortages, trusted shops get bikes.",
+   "tieu_de": "Khan hàng có xe",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Tín là vốn không mất tiền mua.",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ],
+   "dung": [
+    {
+     "nguoi": "vay",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 2.25,
+     "vao": 0.0
+    },
+    {
+     "vat": "cay",
+     "x": 0.15,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.2
+    },
+    {
+     "vat": "cay",
+     "x": 0.85,
+     "y": 0.646,
+     "co": 1.0,
+     "vao": 0.3
+    }
+   ],
+   "loi_en": "Trust is capital you can't buy.",
+   "tieu_de": "Tín là vốn",
+   "giong_doc": "nam"
+  },
+  {
+   "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
+   "giong_doc": "nam",
+   "nen": "sang",
+   "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
+   "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
+   "ket": true,
+   "hinh": [
+    "xe-dien"
+   ],
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "co": 1.3,
+     "vao": 0,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "x": 0.55,
+     "y": 0.646,
+     "co": 0.95,
+     "vao": 0.0
+    },
+    {
+     "nguoi": "lai-xe",
+     "x": 0.55,
+     "y": 0.62,
+     "co": 2.2,
+     "vao": 0.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+@91|3
+Làm đại lý chính hãng, được gì và mất gì?|Đại lý chính hãng||G
+>Becoming an official dealer: gains and losses?
+Nói ba cái được trước.|3 cái được||N
+>First, three gains.
+Một: hàng thật, giấy tờ đủ, khách yên tâm.|Được 1|Hàng thật|X|01 Uy tín
+>One: genuine goods, full papers, peace of mind.
+Hai: có bảo hành của hãng, lỗi có người lo.|Được 2|Bảo hành hãng|S|02 Bảo hành
+>Two: manufacturer warranty, someone handles defects.
+Ba: được hãng hỗ trợ trưng bày, quảng cáo.|Được 3|Hỗ trợ|T|03 Hỗ trợ
+>Three: brand support for display and ads.
+Cái mất: phải theo giá hãng, có chỉ tiêu bán.|Cái mất||C
+>The cost: follow brand pricing and sales targets.
+Đọc kỹ điều kiện, thấy vừa sức thì ký.|Vừa sức thì ký||P
+>Read the terms, sign if you can handle them.
+Đi với hãng lớn, mình đi xa hơn.|Đi xa hơn||V
+>Walk with a strong brand, and you go further.
+@92|4
+Thầy ơi, nên nhập nhiều hãng hay tập trung một hãng?|Một hay nhiều hãng||K
+>Teacher, many brands or focus on one?
+Mới mở thì tập trung một, hai hãng.|Một hai hãng||N
+>When new, focus on one or two.
+Rành sản phẩm, rành phụ tùng, sửa nhanh.|Rành mới sửa nhanh||G
+>Know the product and parts, repair fast.
+Nhiều hãng quá, vốn bị chia mỏng.|Vốn chia mỏng||TI
+>Too many brands thins your capital.
+Khi đã vững, thêm hãng để khách có chọn lựa.|Thêm khi vững||Q
+>Once solid, add brands for choice.
+Chọn hãng nào có phụ tùng dễ kiếm ở khu mình.|Phụ tùng dễ kiếm||X
+>Pick brands with parts easy to find locally.
+Hỏi người làm sỉ lâu năm, hãng nào ít lỗi.|Hỏi người làm sỉ||H
+>Ask a long-time wholesaler which brands have fewer faults.
+Chọn ít mà chắc, hơn nhiều mà lỏng.|Ít mà chắc||V
+>Few and solid beats many and loose.
+@93|3
+Trước khi ký với nhà cung cấp, hỏi đủ năm câu.|5 câu hỏi||P
+>Before signing with a supplier, ask five questions.
+Giá nhập, hạn thanh toán, có cần cọc không.|Giá và cọc|1 2 3|TI|01 Tiền
+>Cost price, payment terms, deposit or not.
+Bảo hành ai lo, lỗi đổi trong bao lâu.|Bảo hành|Câu 4|S|02 Bảo hành
+>Who handles warranty, how long for exchanges.
+Hàng giao mất mấy ngày, mùa cao điểm ra sao.|Giao hàng|Câu 5|O|03 Giao hàng
+>Delivery time, and in peak season?
+Hỏi xong, ghi lại câu trả lời.|Ghi lại||G
+>Write down every answer.
+Nhà cung cấp trả lời rõ, là nhà làm ăn đàng hoàng.|Trả lời rõ||H
+>A clear answer means an honest supplier.
+Trả lời vòng vo, cẩn thận.|Vòng vo cẩn thận||C
+>Vague answers, be careful.
+Hỏi kỹ một lần, làm ăn lâu dài.|Hỏi kỹ||V
+>Ask well once, work together long.
+@94|2
+Anh Long ký hợp đồng đại lý, không đọc phần chỉ tiêu.|Không đọc kỹ||P
+>Long signed a dealer contract without reading the targets.
+Cuối quý không đạt, mất chiết khấu cả quý.|Mất chiết khấu||C
+>Missed the quarter target, lost the whole discount.
+Anh phải bán dồn, giảm giá để đạt số.|Bán dồn||TI
+>He had to push sales with discounts.
+Thầy nói: đọc kỹ phần chỉ tiêu trước khi ký.|Đọc chỉ tiêu||N
+>I say: read the targets before signing.
+Chỉ tiêu tính theo tháng hay quý, không đạt thì sao.|Không đạt thì sao||G
+>Monthly or quarterly, and what if you miss?
+So với sức bán thật của tiệm mình.|So sức bán||X
+>Compare with your shop's real sales.
+Quá sức thì xin giảm chỉ tiêu, đừng ngại.|Xin giảm||H
+>Too much? Ask to lower it, don't be shy.
+Ký cái mình làm được, đừng ký cái mình mong.|Ký vừa sức||V
+>Sign what you can do, not what you hope.
+@95|1
+Nhà cung cấp hứa hỗ trợ đủ thứ, nghe sướng tai.|Hứa hỗ trợ||H
+>Suppliers promise all kinds of support.
+Hỗ trợ quảng cáo, hỗ trợ trưng bày, đổi hàng lỗi.|Đủ thứ||T
+>Ads, display, defect exchanges.
+Hứa miệng thì người đổi là hết.|Hứa miệng||C
+>Verbal promises vanish when staff change.
+Đòi ghi giấy, có chữ ký, có đóng dấu.|Ghi giấy||P
+>Ask for it in writing, signed and stamped.
+Ghi rõ hỗ trợ bao nhiêu, khi nào, điều kiện gì.|Ghi rõ||G
+>Write how much, when, under what conditions.
+Ai làm ăn thật thì không ngại ghi.|Không ngại ghi||N
+>Honest partners don't mind writing it.
+Giấy tờ là trí nhớ của hai bên.|Trí nhớ||X
+>Paper is the memory of both sides.
+Nói có sách, mách có chứng.|Có chứng||V
+>Say it with proof.
+@96|2
+Chị Hoa nhận hàng ký gửi, không phải bỏ vốn.|Hàng ký gửi||X
+>Hoa took consignment stock, no capital needed.
+Bán được thì trả tiền, không bán được thì trả hàng.|Bán mới trả||TI
+>Pay when sold, return when not.
+Tới lúc trả hàng, nhà cung cấp bắt bồi xe trầy.|Bắt bồi||C
+>At return time, the supplier charged for scratches.
+Thầy khuyên: ký gửi cũng phải có biên bản.|Có biên bản||N
+>I advise: consignment needs written records too.
+Ghi tình trạng từng chiếc lúc nhận, chụp ảnh.|Chụp ảnh lúc nhận||P
+>Note and photograph each bike on arrival.
+Hỏi rõ hạn trả, phí lưu kho nếu có.|Hạn trả||D
+>Ask return deadlines and storage fees.
+Xe trưng bày khách sờ, trầy nhẹ là chuyện thường, ghi trước.|Ghi trước||H
+>Display bikes get touched, note minor scratches upfront.
+Không bỏ vốn, nhưng vẫn phải bỏ công giữ giấy.|Giữ giấy||V
+>No capital, but still keep the paperwork.
+@97|4
+Thầy ơi, có chỗ bán sỉ rẻ hơn hẳn, nhập không?|Rẻ bất thường||K
+>Teacher, a wholesaler is much cheaper. Should I buy?
+Rẻ bất thường thì hỏi vì sao.|Hỏi vì sao||N
+>Unusually cheap? Ask why.
+Có khi hàng cũ, hàng trưng bày, hàng thiếu giấy.|Có thể là||C
+>Could be old, display, or undocumented stock.
+Có khi pin đời cũ, sạc không chuẩn.|Pin đời cũ||S
+>Could be old batteries, non-standard chargers.
+Xem tận nơi, kiểm giấy tờ từng chiếc.|Xem tận nơi||O
+>See it in person, check every bike's papers.
+Hỏi bảo hành ai lo, ghi giấy.|Bảo hành ai lo||P
+>Ask who handles warranty, get it in writing.
+Lời thêm chút ít mà mất uy tín thì không đáng.|Không đáng||B
+>A bit more profit isn't worth your reputation.
+Nhập hàng chắc, ngủ ngon hơn lời nhiều.|Hàng chắc||V
+>Solid stock beats bigger profit for peace of mind.
+@98|1
+Xe không rõ nguồn gốc, tiệm gánh rủi ro.|Không rõ nguồn gốc||C
+>Bikes of unknown origin put the shop at risk.
+Khách mua về, đăng ký không được.|Không đăng ký được||P
+>Customers can't register them.
+Hỏng hóc không ai bảo hành.|Không bảo hành||B
+>No one warranties the faults.
+Có chuyện, khách quay về tìm tiệm.|Khách tìm tiệm||H
+>When trouble comes, customers come back to you.
+Mỗi chiếc nhập vào phải có hóa đơn, giấy tờ.|Phải có giấy||G
+>Every bike needs invoices and papers.
+Thiếu giấy, dù rẻ mấy cũng không nhận.|Thiếu giấy không nhận||N
+>Missing papers? Don't take it, however cheap.
+Một chiếc xe lậu đủ làm hỏng tên tiệm.|Hỏng tên tiệm||D
+>One illicit bike can ruin your shop's name.
+Bán xe thật, nói lời thật.|Xe thật lời thật||V
+>Sell real bikes, speak true words.
+@99|3
+Nhà cung cấp ở xa, bảo hành tính sao?|Nhà cung cấp ở xa||O
+>A distant supplier: how does warranty work?
+Thỏa thuận ba điều trước.|3 điều||N
+>Agree on three things first.
+Một: lỗi nhỏ tiệm tự sửa, hãng gửi linh kiện.|Điều 1|Lỗi nhỏ|G|01 Lỗi nhỏ
+>One: the shop fixes small faults, the brand sends parts.
+Hai: lỗi lớn gửi về, ai trả phí vận chuyển.|Điều 2|Phí gửi|TI|02 Lỗi lớn
+>Two: major faults shipped back, who pays shipping?
+Ba: thời gian xử lý tối đa bao nhiêu ngày.|Điều 3|Mấy ngày|D|03 Thời gian
+>Three: maximum days to resolve.
+Trong lúc chờ, có xe cho khách mượn đi tạm không.|Xe mượn tạm||XN
+>While waiting, is there a loaner bike?
+Ghi hết vào hợp đồng.|Ghi hợp đồng||P
+>Put it all in the contract.
+Khách không cần biết hãng ở đâu, chỉ cần tiệm lo.|Tiệm lo||V
+>Customers don't care where the brand is, only that you handle it.
+@100|2
+Anh Bình muốn đổi nhà cung cấp vì giá tốt hơn.|Đổi nhà cung cấp||TI
+>Binh wanted to switch suppliers for better prices.
+Anh ngưng nhập chỗ cũ ngay, chờ hàng chỗ mới.|Ngưng ngay||C
+>He stopped ordering from the old one immediately.
+Hàng mới về trễ, tiệm trống kệ cả tháng.|Trống kệ||D
+>New stock came late, shelves were empty a month.
+Thầy nói: đổi nhà cung cấp phải gối đầu.|Gối đầu||N
+>I say: switching suppliers needs overlap.
+Nhập thử chỗ mới một lô nhỏ trước.|Lô nhỏ thử||X
+>Try a small batch from the new one first.
+Chỗ cũ vẫn giữ, giảm dần, đừng cắt đột ngột.|Giảm dần||G
+>Keep the old one, taper off, don't cut abruptly.
+Phụ tùng hãng cũ vẫn phải giữ cho khách đã mua.|Giữ phụ tùng cũ||S
+>Keep old-brand parts for past customers.
+Đổi mà không đứt, khách không thấy khác.|Không đứt||V
+>Switch without a gap, customers won't notice.
+@101|4
+Thầy ơi, sắp nhập lô lớn, có cần đi xem kho không?|Xem kho?||K
+>Teacher, before a big order, should I visit the warehouse?
+Nên, lô lớn là tiền lớn.|Lô lớn tiền lớn||TI
+>Yes, a big batch is big money.
+Xem kho có khô ráo, xe có xếp gọn không.|Khô ráo gọn||O
+>Check it's dry and bikes are stacked neatly.
+Xem xe mới hay xe tồn lâu, ngày sản xuất.|Ngày sản xuất||X
+>New stock or old? Check production dates.
+Xem họ kiểm hàng trước khi giao ra sao.|Kiểm hàng||G
+>See how they inspect before shipping.
+Nói chuyện với người làm kho, họ nói thật nhất.|Hỏi người kho||H
+>Talk to warehouse staff, they're most honest.
+Một chuyến đi đỡ được nhiều lô hàng lỗi.|Đỡ lô lỗi||Q
+>One trip can save you from bad batches.
+Thấy tận mắt rồi mới chuyển tiền.|Thấy rồi chuyển||V
+>See it with your eyes before you pay.
+@102|1
+Mỗi chiếc xe giao cho khách phải đủ giấy tờ.|Đủ giấy tờ||P
+>Every bike delivered needs full papers.
+Hóa đơn bán hàng có tên tiệm.|Hóa đơn||TI
+>A sales invoice with the shop name.
+Giấy chứng nhận chất lượng, phiếu xuất xưởng.|Giấy chất lượng||G
+>Quality certificate, factory release slip.
+Sổ bảo hành, ghi số khung, số máy.|Sổ bảo hành||S
+>Warranty book with frame and motor numbers.
+Hướng dẫn sử dụng, sạc pin đúng cách.|Hướng dẫn||XN
+>User manual, correct charging guide.
+Kiểm đủ trước khi giao, khách khỏi chạy lại.|Kiểm trước giao||H
+>Check before handover, no return trips.
+Thiếu một tờ, khách đăng ký xe phải chờ.|Thiếu là chờ||B
+>One missing page and registration waits.
+Giấy tờ đủ là tiệm chu đáo.|Chu đáo||V
+>Complete papers show a caring shop.
+@103|2
+Gần Tết, nhà cung cấp báo hàng về trễ hai tuần.|Hàng trễ||D
+>Near Tet, the supplier said stock was two weeks late.
+Khách đã cọc mà tiệm không có xe giao.|Khách đã cọc||C
+>Customers had paid deposits, no bikes to deliver.
+Thầy chỉ: gọi báo khách ngay, nói thật.|Báo khách ngay||N
+>I showed: call customers now, tell the truth.
+Cho khách chọn chờ, đổi mẫu khác hay hoàn cọc.|Cho khách chọn||H
+>Let them wait, switch models, or get a refund.
+Ai chờ thì tặng thêm chút quà.|Quà người chờ||XN
+>Give a small gift to those who wait.
+Năm sau, nhập dự trữ trước mùa một tháng.|Nhập trước mùa||X
+>Next year, stock up a month before the season.
+Khách giận vì im lặng, không giận vì nói thật.|Nói thật||H
+>Customers get angry at silence, not at honesty.
+Báo sớm một ngày, giữ được một khách.|Báo sớm||V
+>Warn a day early, keep a customer.
+@104|3
+Làm với người bán sỉ, chữ tín phải hai chiều.|Chữ tín||H
+>With wholesalers, trust runs both ways.
+Mình giữ ba điều.|3 điều mình giữ||N
+>Keep these three on your side.
+Một: trả tiền đúng hạn, dù tháng ế.|Điều 1|Trả đúng hạn|TI|01 Trả tiền
+>One: pay on time, even in slow months.
+Hai: báo trước khi đổi đơn, đừng hủy phút chót.|Điều 2|Báo trước|P|02 Đơn hàng
+>Two: give notice before changing orders.
+Ba: bán đúng giá đề nghị, không phá giá vùng.|Điều 3|Không phá giá|X|03 Giá
+>Three: sell at suggested prices, no undercutting.
+Mình giữ chữ tín, khi cần họ ưu tiên mình.|Được ưu tiên||Q
+>Keep your word, and they'll prioritize you.
+Lúc khan hàng, tiệm có tín mới có xe.|Khan hàng có xe||XN
+>In shortages, trusted shops get bikes.
+Tín là vốn không mất tiền mua.|Tín là vốn||V
+>Trust is capital you can't buy.
+@105|4
+Thầy ơi, hãng giao con độc quyền một vùng, giữ được lâu không?|Độc quyền vùng||K
+>Teacher, I got exclusive territory. How long will it last?
+Giữ được nếu mình bán đạt và phục vụ tốt.|Bán đạt||N
+>As long as you hit sales and serve well.
+Hãng nhìn số bán, nhìn khách phàn nàn.|Hãng nhìn số||P
+>The brand watches sales and complaints.
+Khách ở rìa vùng, mình cũng phải lo tới.|Lo cả rìa||O
+>Serve customers at the edges too.
+Nằm yên ăn độc quyền, hãng sẽ mở thêm đại lý.|Nằm yên là mất||C
+>Sit idle and the brand adds dealers.
+Đọc kỹ điều kiện mất quyền trong hợp đồng.|Điều kiện mất quyền||G
+>Read the conditions for losing it.
+Độc quyền là cơ hội, không phải cái ghế.|Cơ hội không phải ghế||Q
+>Exclusivity is a chance, not a throne.
+Làm tốt thì vùng của mình, làm dở thì của người.|Làm tốt giữ vùng||V
+>Do well and it's yours; do poorly and it's theirs.
+@106|1
+Hãng mới vào thị trường mời làm đại lý.|Hãng mới||G
+>A new brand invites you to be a dealer.
+Điều kiện tốt, chiết khấu cao, nghe hấp dẫn.|Hấp dẫn||TI
+>Good terms, high margins, sounds attractive.
+Nhưng khách chưa biết hãng, bán sẽ chậm.|Khách chưa biết||B
+>But customers don't know it, sales will be slow.
+Hỏi phụ tùng có sẵn chưa, bảo hành ở đâu.|Phụ tùng ở đâu||S
+>Ask if parts are available, where warranty is.
+Nhận vài mẫu bán thử, đừng nhận cả lô.|Bán thử||X
+>Take a few models to test, not a whole batch.
+Hãng đi lâu dài hay chỉ thử thị trường.|Đi lâu dài?||P
+>Is the brand staying, or just testing?
+Đi trước một bước thì lợi, đi trước mười bước thì liều.|Một bước thôi||Q
+>One step ahead is smart, ten steps is reckless.
+Thử nhỏ, thắng thì mở rộng.|Thử nhỏ||V
+>Test small, expand if it wins.
+@107|2
+Nhà cung cấp ép anh Đạt nhập kèm mẫu ế.|Ép nhập kèm||X
+>The supplier pushed Dat to take slow models too.
+Muốn có mẫu bán chạy, phải lấy thêm mẫu không ai mua.|Lấy kèm||C
+>To get the best-seller, take the unwanted ones too.
+Thầy khuyên: từ chối khéo, đưa ra con số.|Từ chối khéo||N
+>I advised: decline politely, show numbers.
+Cho họ xem sổ, mẫu đó ở khu mình bán được mấy chiếc.|Cho xem sổ||P
+>Show them your records for that model.
+Đề nghị nhận ít, kèm điều kiện đổi trả nếu ế.|Nhận ít kèm đổi||G
+>Offer to take a few, with return terms if unsold.
+Hoặc xin họ hỗ trợ giá để xả mẫu đó.|Xin hỗ trợ giá||TI
+>Or ask for price support to clear them.
+Nhà cung cấp cũng cần đại lý sống được.|Hai bên cùng sống||H
+>Suppliers need dealers who survive too.
+Từ chối có lý, không mất lòng.|Có lý không mất lòng||V
+>A reasoned no doesn't offend.
+@108|3
+Hãng sắp ra đời mới, xe đời cũ trong tiệm tính sao?|Đời mới sắp ra||X
+>A new model is coming. What about old ones in stock?
+Làm ba việc.|3 việc||N
+>Do three things.
+Một: hỏi hãng ngày ra mắt, có hỗ trợ xả hàng cũ không.|Việc 1|Hỏi hãng|P|01 Hỏi hãng
+>One: ask the launch date and clearance support.
+Hai: ngưng nhập đời cũ từ sớm.|Việc 2|Ngưng nhập|B|02 Ngưng nhập
+>Two: stop ordering the old model early.
+Ba: nói thật với khách, đời cũ giá tốt hơn.|Việc 3|Nói thật|H|03 Nói thật
+>Three: be honest, the old model is cheaper.
+Nhiều khách cần xe tốt giá mềm, không cần đời mới nhất.|Giá mềm||TI
+>Many want a good bike at a soft price.
+Bán thật thà, khách vẫn mua vui vẻ.|Mua vui vẻ||XN
+>Sell honestly, they still buy happily.
+Giấu đời mới là bán một lần, mất khách cả đời.|Đừng giấu||V
+>Hide the new model, sell once, lose them forever.
+@109|1
+Lô hàng đầu tiên về, đừng vội bày bán.|Lô đầu tiên||X
+>Your first batch arrives, don't rush to display.
+Chạy thử từng chiếc một.|Chạy thử từng chiếc||XN
+>Test-ride every single bike.
+Thắng, đèn, còi, đồng hồ pin, sạc vào có báo không.|Kiểm đủ||S
+>Brakes, lights, horn, battery gauge, charging.
+Xe nào lỗi, ghi lại, báo nhà cung cấp ngay.|Ghi lỗi||P
+>Log faults and tell the supplier right away.
+Tự chạy thử là tự học xe.|Tự học xe||N
+>Test riding is learning the bike yourself.
+Khách hỏi gì, mình trả lời được liền.|Trả lời liền||H
+>Whatever they ask, you can answer.
+Xe giao cho khách đầu tiên phải hoàn hảo.|Khách đầu hoàn hảo||T
+>Your first customer's bike must be perfect.
+Khách đầu vui, khách sau mới tới.|Khách đầu vui||V
+>Happy first customers bring the next ones.
+@110|4
+Thầy ơi, chính sách đổi trả của nhà cung cấp hỏi gì?|Đổi trả||K
+>Teacher, what to ask about supplier returns?
+Xe lỗi đổi trong mấy ngày, ai chịu phí gửi.|Mấy ngày đổi||D
+>How many days to exchange, who pays shipping.
+Lỗi thế nào mới được đổi, lỗi nào chỉ sửa.|Đổi hay sửa||G
+>Which faults get exchanges, which only repairs.
+Pin lỗi có đổi pin mới không.|Pin lỗi||S
+>Do faulty batteries get replaced?
+Hàng tồn lâu không bán được, có được trả không.|Trả hàng tồn||X
+>Can unsold old stock be returned?
+Hỏi xong, đòi ghi vào hợp đồng.|Ghi hợp đồng||P
+>Then get it in the contract.
+Đổi trả rõ thì mình dám hứa với khách.|Dám hứa với khách||H
+>Clear returns let you promise customers.
+Nhà cung cấp chắc lưng thì tiệm chắc lời.|Chắc lưng||V
+>A reliable supplier backs a confident shop.

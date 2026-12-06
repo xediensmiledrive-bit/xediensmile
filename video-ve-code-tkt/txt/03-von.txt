@@ -1,0 +1,340 @@
+@71|3
+Vốn mở tiệm, chia làm mấy phần cho khỏi hụt?|Chia vốn||TI
+>How should you split your startup capital?
+Chia ít nhất ba phần.|3 phần||N
+>Split it into at least three parts.
+Một: tiền mặt bằng, sửa sang, biển hiệu.|Phần 1|Mặt bằng|T|01 Chỗ bán
+>One: rent, renovation, signage.
+Hai: tiền nhập lô hàng đầu.|Phần 2|Hàng đầu|X|02 Hàng
+>Two: money for the first batch of stock.
+Ba: tiền dự phòng, không được đụng tới.|Phần 3|Dự phòng|B|03 Dự phòng
+>Three: a reserve you don't touch.
+Nhiều người dồn hết vào phần một, phần hai.|Dồn hết||C
+>Many pour everything into parts one and two.
+Tới tháng thứ hai hết tiền, tiệm đứng hình.|Hết tiền||D
+>By month two the money's gone, the shop freezes.
+Chia trước thì tiêu có chừng, tiệm thở được.|Tiệm thở được||V
+>Split it first, spend with limits, the shop can breathe.
+@72|2
+Anh Hùng dồn gần hết vốn nhập xe trưng bày.|Dồn vốn vào xe||X
+>Hung put almost all his capital into display bikes.
+Tiệm đầy xe đẹp, mà tiền mặt còn chút xíu.|Tiền mặt ít||TI
+>The shop was full of nice bikes, but cash was tiny.
+Khách hỏi phụ tùng, tiệm không có tiền nhập.|Không tiền nhập||C
+>Customers asked for parts, no money to buy them.
+Thầy khuyên: trưng vừa đủ mẫu, mỗi mẫu một hai chiếc.|Vừa đủ mẫu||N
+>I advise: display enough models, one or two each.
+Khách thích mẫu nào, mình đặt thêm mẫu đó.|Đặt theo khách||H
+>Order more of whatever customers like.
+Tiền còn lại giữ cho phụ tùng và dự phòng.|Giữ tiền mặt||P
+>Keep the rest for parts and reserve.
+Tiệm ít xe hơn, mà quay vòng nhanh hơn.|Quay vòng nhanh||Q
+>Fewer bikes, but faster turnover.
+Xe đứng im là tiền đứng im.|Xe im tiền im||V
+>A bike standing still is money standing still.
+@73|1
+Tiền dự phòng ba tháng đầu, đừng bỏ qua.|Dự phòng 3 tháng||TI
+>Three months of reserve, don't skip it.
+Ba tháng đầu, tiền thuê, điện, lương vẫn phải trả.|Vẫn phải trả||D
+>For three months, rent, power, wages still come due.
+Mà khách thì chưa đông.|Khách chưa đông||B
+>And customers aren't many yet.
+Không có dự phòng, mình phải bán lỗ cho có tiền.|Bán lỗ||C
+>Without reserve, you sell at a loss for cash.
+Bán lỗ một lần, khách quen giá đó mãi.|Quen giá lỗ||H
+>Sell cheap once, customers expect it forever.
+Để riêng một tài khoản, chỉ dùng khi thật cần.|Tài khoản riêng||P
+>Keep a separate account, only for real needs.
+Có dự phòng, mình bình tĩnh mà giữ giá.|Bình tĩnh giữ giá||G
+>With a reserve, you calmly hold your prices.
+Dự phòng là cái phao cho tiệm mới.|Cái phao||V
+>A reserve is a life buoy for a new shop.
+@74|4
+Thầy ơi, vay ngân hàng mở tiệm có nên không?|Vay ngân hàng?||K
+>Teacher, should I take a bank loan to open?
+Vay được, nhưng tính lãi trước khi tính lời.|Tính lãi trước||N
+>You can, but count interest before profit.
+Mỗi tháng trả gốc và lãi bao nhiêu, ghi ra.|Trả mỗi tháng||P
+>Write down monthly principal and interest.
+Tháng ế nhất có trả nổi không?|Tháng ế nhất||B
+>Can you pay it in your worst month?
+Đừng vay hết, vay một phần, phần kia là vốn mình.|Vay một phần||TI
+>Don't borrow it all, part loan, part your own.
+Vay để nhập hàng bán nhanh, đừng vay để sửa tiệm đẹp.|Vay cho hàng||X
+>Borrow for fast-selling stock, not for decor.
+Kỳ trả nợ đừng trễ, giữ uy tín với ngân hàng.|Đừng trễ hạn||G
+>Never pay late, keep your credit good.
+Vay vừa sức thì nợ là đòn bẩy, quá sức là gánh nặng.|Vừa sức||V
+>Borrow within reach: leverage. Beyond it: a burden.
+@75|2
+Chị Lan mượn tiền anh trai mở tiệm, không giấy tờ.|Mượn không giấy||H
+>Lan borrowed from her brother with no paperwork.
+Hai năm sau, anh nhớ một số, chị nhớ một số.|Nhớ khác nhau||C
+>Two years later, they remembered different amounts.
+Hai anh em giận nhau cả năm.|Giận nhau||B
+>The siblings were angry for a year.
+Thầy nói: mượn người thân càng phải ghi giấy rõ.|Ghi giấy rõ||N
+>I say: borrowing from family needs clearer papers.
+Ghi số tiền, ngày mượn, khi nào trả, có lãi không.|Ghi đủ||P
+>Write the amount, date, due date, any interest.
+Trả từng đợt thì ghi từng đợt, hai bên cùng ký.|Cùng ký||G
+>Log each repayment, both sides sign.
+Giấy tờ không phải vì không tin, mà để giữ tình.|Giữ tình||V
+>Papers aren't distrust, they protect the bond.
+Rõ ràng tiền bạc, anh em mới thuận hòa.|Thuận hòa||T
+>Clear money keeps siblings at peace.
+@76|1
+Nhà cung cấp đòi tiền cọc, nhiều người quên tính vô vốn.|Tiền cọc||TI
+>Suppliers want a deposit, many forget to count it.
+Cọc để làm đại lý, cọc để giữ hàng.|Cọc gì||X
+>Deposits for dealership, deposits to hold stock.
+Tiền cọc nằm đó, mình không xài được.|Không xài được||B
+>Deposit money sits there, you can't use it.
+Hỏi rõ cọc bao nhiêu, khi nào được hoàn.|Khi nào hoàn||P
+>Ask how much, and when it's refunded.
+Ghi trong hợp đồng, đừng chỉ hứa miệng.|Ghi hợp đồng||G
+>Put it in the contract, not just a promise.
+Tính cọc vô vốn ngay từ đầu, đừng để bất ngờ.|Tính từ đầu||N
+>Count it in your capital from the start.
+Vốn thật là vốn mình xài được.|Vốn xài được||T
+>Real capital is money you can actually use.
+Tính đủ thì tiệm không hụt hơi.|Không hụt hơi||V
+>Count it all and the shop won't run short.
+@77|3
+Khai trương, ai cũng tính tiền xe, tiền mặt bằng.|Khai trương||T
+>At launch, everyone counts bikes and rent.
+Mà quên ba chi phí ẩn này.|3 chi phí ẩn||N
+>But forgets these three hidden costs.
+Một: giấy phép, con dấu, phí đăng ký.|Chi phí 1|Giấy tờ|P|01 Giấy tờ
+>One: permits, seals, registration fees.
+Hai: dụng cụ sửa, kệ, máy tính tiền.|Chi phí 2|Dụng cụ|G|02 Dụng cụ
+>Two: repair tools, shelves, a cash register.
+Ba: quà tặng, in ấn, quảng cáo ngày đầu.|Chi phí 3|Quà và in ấn|XN|03 Quảng bá
+>Three: gifts, printing, launch-day ads.
+Cộng lại không nhỏ đâu.|Không nhỏ||TI
+>Added up, it's not small.
+Lập danh sách, cộng thêm một khoản lặt vặt.|Thêm khoản lặt vặt||H
+>Make a list, add a buffer for odds and ends.
+Tính hết từ đầu, khai trương mới vui.|Vui khai trương||V
+>Count it all, and launch day stays happy.
+@78|2
+Tháng đó tiệm anh Phúc bán được nhiều xe nhất xóm.|Bán nhiều nhất||X
+>That month Phuc's shop sold the most bikes around.
+Cuối tháng tính lại, tiền lời gần như không còn.|Không còn lời||C
+>At month's end, almost no profit was left.
+Vì anh giảm giá mạnh, tặng quà nhiều, trả góp không lãi.|Giảm nhiều||TI
+>He discounted heavily, gave gifts, zero-interest installments.
+Thầy nói: doanh thu cao chưa chắc là có lời.|Doanh thu khác lời||N
+>I say: high revenue doesn't mean profit.
+Tính từng chiếc: giá bán trừ giá vốn, trừ quà, trừ phí.|Tính từng chiếc||P
+>Count each bike: price minus cost, gifts, fees.
+Bán ít mà lời đều còn hơn bán nhiều mà lỗ.|Ít mà lời||G
+>Selling less with profit beats selling more at a loss.
+Tháng sau anh Phúc bán ít hơn, mà lời gấp mấy lần.|Lời hơn||T
+>Next month Phuc sold less, but earned far more.
+Nhìn lời, đừng chỉ nhìn doanh thu.|Nhìn lời||V
+>Watch profit, not just revenue.
+@79|1
+Mỗi tối trước khi đóng cửa, dò lại tiền trong két.|Dò két mỗi tối||D
+>Every night before closing, count the cash drawer.
+Tiền đầu ngày cộng tiền bán, trừ tiền chi.|Cộng trừ||P
+>Opening cash plus sales, minus expenses.
+Khớp thì yên tâm ngủ.|Khớp là yên||V
+>If it matches, sleep in peace.
+Lệch thì tìm ngay trong tối, đừng để mai.|Lệch tìm ngay||C
+>If not, find it tonight, not tomorrow.
+Để lâu, quên mất ai lấy, ai thối.|Để lâu là quên||B
+>Wait too long and you forget who took what.
+Ghi một dòng vào sổ mỗi tối.|Một dòng mỗi tối||G
+>Write one line in the book every night.
+Nhân viên biết chủ dò két mỗi tối, tự khắc cẩn thận.|Ai cũng cẩn thận||H
+>When staff know you check nightly, they're careful.
+Thói quen nhỏ, giữ được tiền lớn.|Thói quen nhỏ||T
+>A small habit protects big money.
+@80|4
+Thầy ơi, tiệm mới cần sổ sách phức tạp không?|Sổ sách tiệm mới||K
+>Teacher, does a new shop need complex books?
+Không, một sổ thu chi đơn giản là đủ.|Sổ đơn giản||N
+>No, a simple income and expense book is enough.
+Cột thu: bán xe, phụ tùng, sửa chữa.|Cột thu||X
+>Income column: bikes, parts, repairs.
+Cột chi: nhập hàng, mặt bằng, điện, lương.|Cột chi||TI
+>Expense column: stock, rent, power, wages.
+Ghi ngay trong ngày, đừng để dồn.|Ghi trong ngày||P
+>Write it the same day, don't let it pile up.
+Cuối tháng cộng lại, biết lời lỗ.|Cuối tháng cộng||G
+>At month's end, total it, know profit or loss.
+Ghi sổ giấy hay ứng dụng đều được, miễn đều tay.|Miễn đều tay||H
+>Paper or app is fine, as long as you're consistent.
+Sổ rõ thì đầu óc rõ.|Sổ rõ đầu rõ||V
+>Clear books, clear mind.
+@81|3
+Tiệm có lời rồi, khi nào được rút ra xài?|Rút tiền lời||TI
+>The shop is profitable. When can you take money out?
+Trả lời ba câu trước đã.|3 câu||N
+>Answer three questions first.
+Một: tiền dự phòng đã đủ lại chưa.|Câu 1|Dự phòng đủ?|B|01 Dự phòng
+>One: is the reserve full again?
+Hai: tiền nhập lô tiếp theo đã để riêng chưa.|Câu 2|Tiền lô sau?|X|02 Lô sau
+>Two: is the next batch money set aside?
+Ba: nợ nhà cung cấp, nợ người thân đã trả đúng hạn chưa.|Câu 3|Nợ trả chưa?|P|03 Nợ
+>Three: are suppliers and family repaid on time?
+Đủ cả ba, rút một phần, chừa phần cho tiệm lớn lên.|Rút một phần||G
+>All three yes: take part, leave some to grow.
+Trả lương cho mình cố định, đừng rút tùy hứng.|Lương cố định||T
+>Pay yourself a fixed salary, don't withdraw on a whim.
+Tiền tiệm là tiền tiệm, tiền nhà là tiền nhà.|Tách tiền||V
+>Shop money is shop money, home money is home money.
+@82|1
+Bán xong lô hàng, tiền về, mừng lắm.|Tiền về||TI
+>A batch sells out, money comes in, great.
+Nhưng trong đó có tiền nhập lô tiếp theo.|Tiền lô sau||X
+>But part of it is money for the next batch.
+Xài lỡ phần này, tới lúc nhập hàng thì hụt.|Xài lỡ là hụt||C
+>Spend it and you'll be short when restocking.
+Bán một chiếc, để riêng ngay tiền vốn chiếc đó.|Để riêng tiền vốn||P
+>Sell one bike, set aside its cost immediately.
+Phần lời mới là tiền mình tính tiếp.|Phần lời||G
+>Only the profit is yours to plan with.
+Tiệm nào không đứt hàng, tiệm đó giữ được khách.|Không đứt hàng||K
+>A shop that never runs out keeps its customers.
+Tiền hàng xoay vòng, đừng để nó rơi ra ngoài.|Tiền xoay vòng||Q
+>Keep stock money cycling, don't let it leak.
+Tiền vốn là hạt giống, đừng ăn hạt giống.|Đừng ăn hạt giống||V
+>Capital is seed, don't eat the seed.
+@83|2
+Anh Sơn nhập đủ thứ phụ kiện cho tiệm trông đầy đặn.|Phụ kiện đầy||X
+>Son stocked lots of accessories to look full.
+Nón, găng, đèn, bao tay, đủ màu đủ cỡ.|Đủ màu đủ cỡ||T
+>Helmets, gloves, lights, all colors and sizes.
+Một năm sau, nửa số đó vẫn nằm trên kệ.|Nằm trên kệ||D
+>A year later, half of it was still on the shelf.
+Thầy chỉ: tiền đọng ở phụ kiện, ít ai để ý.|Tiền đọng||N
+>I showed him: money gets stuck in accessories.
+Nhập ít mỗi loại, xem bán chạy rồi mới nhập thêm.|Nhập ít thử||P
+>Buy a few of each, restock what sells.
+Món nào ba tháng không bán, giảm giá cho đi.|Ba tháng giảm||TI
+>Anything unsold for three months, mark it down.
+Kệ gọn hơn, tiền mặt dư hơn.|Kệ gọn tiền dư||G
+>Tidier shelves, more cash on hand.
+Món nhỏ cộng lại thành tiền lớn.|Món nhỏ tiền lớn||V
+>Small items add up to big money.
+@84|4
+Thầy ơi, khai trương giảm giá bao nhiêu là vừa?|Giảm bao nhiêu?||K
+>Teacher, how much should launch discounts be?
+Giảm vừa đủ cho khách thấy, mà mình vẫn có lời.|Vẫn có lời||N
+>Enough to notice, while you still profit.
+Tính giá vốn trước, rồi mới tính phần giảm.|Tính giá vốn||P
+>Count cost first, then the discount.
+Thay vì giảm giá, tặng quà có giá trị.|Tặng quà||XN
+>Instead of discounts, give valuable gifts.
+Nón bảo hiểm, áo mưa, bảo dưỡng miễn phí.|Quà thiết thực||H
+>A helmet, a raincoat, free maintenance.
+Ghi rõ hạn chót, hết hạn là về giá cũ.|Có hạn chót||D
+>Set a clear end date, then back to normal.
+Giảm quá tay, khách nghĩ giá thường của mình là đắt.|Quá tay||C
+>Too much, and your normal price looks expensive.
+Khai trương vui, mà túi tiền vẫn khỏe.|Túi khỏe||V
+>A happy launch with a healthy wallet.
+@85|1
+Tháng đầu có chút tiền quảng cáo, tiêu sao cho khéo?|Tiền quảng cáo||P
+>A small ad budget in month one, how to spend it?
+Đừng chạy quảng cáo rộng khắp thành phố.|Đừng rải rộng||O
+>Don't run ads across the whole city.
+Nhắm khách quanh tiệm, vài cây số đổ lại.|Nhắm quanh tiệm||K
+>Target people within a few kilometers.
+Video ngắn quay xe thật, giá thật.|Video xe thật||XN
+>Short videos of real bikes, real prices.
+Mỗi bài thử một chút tiền, xem bài nào có người hỏi.|Thử từng bài||TI
+>Test each post with a little money.
+Bài nào có người gọi, dồn tiền cho bài đó.|Dồn bài tốt||Q
+>Put more money on posts that bring calls.
+Ghi lại khách tới từ đâu, để tháng sau tính tiếp.|Khách từ đâu||H
+>Note where customers came from for next month.
+Tiền ít thì tiêu chỗ khách mình đang đứng.|Tiêu đúng chỗ||V
+>Little money goes where your customers are.
+@86|3
+Khách chuyển khoản ngày càng nhiều.|Chuyển khoản||P
+>More and more customers pay by bank transfer.
+Đối soát mỗi ngày, nhớ ba điều.|3 điều||N
+>Reconcile daily, remember three things.
+Một: thấy tiền vào tài khoản mới giao xe.|Điều 1|Tiền vào mới giao|XN|01 Giao xe
+>One: hand over the bike only after money arrives.
+Ảnh chụp màn hình có thể giả, phải xem tài khoản.|Ảnh có thể giả||C
+>Screenshots can be fake, check your account.
+Hai: ghi nội dung chuyển khoản theo tên khách, tên xe.|Điều 2|Ghi nội dung|H|02 Nội dung
+>Two: label transfers with customer and bike names.
+Ba: cuối ngày khớp sổ với sao kê.|Điều 3|Khớp sao kê|D|03 Cuối ngày
+>Three: match the book to the statement daily.
+Lệch một khoản, tìm ngay hôm đó.|Lệch tìm ngay||B
+>If one is off, find it that day.
+Tiền số cũng phải đếm như tiền mặt.|Đếm tiền số||V
+>Digital money needs counting like cash.
+@87|2
+Chú Tư bán xe nhiều năm, không biết chiếc nào lời bao nhiêu.|Không biết lời||X
+>Tu sold bikes for years without knowing each profit.
+Chú chỉ biết cuối năm còn tiền hay không.|Cuối năm mới biết||D
+>He only knew at year's end if money was left.
+Thầy khuyên ghi từng chiếc bán ra.|Ghi từng chiếc||N
+>I advised logging every bike sold.
+Mẫu xe, giá nhập, giá bán, quà tặng, phí giao.|Ghi đủ cột||P
+>Model, cost, price, gifts, delivery fee.
+Ba tháng sau, chú thấy mẫu bán chạy lại lời mỏng nhất.|Lời mỏng||C
+>Three months later, the best-seller had the thinnest margin.
+Còn mẫu ít người hỏi lại lời dày.|Lời dày||TI
+>The less-asked model had a fat margin.
+Chú sắp xe, tư vấn lại, lời tăng rõ.|Lời tăng||Q
+>He rearranged and re-pitched, profits rose.
+Biết từng chiếc, mới biết cả tiệm.|Biết từng chiếc||V
+>Know each bike to know the whole shop.
+@88|3
+Cuối tháng đầu tiên, đừng chỉ đếm tiền.|Cuối tháng đầu||D
+>At the end of month one, don't just count money.
+Nhìn ba con số này.|3 con số||N
+>Look at these three numbers.
+Một: bán được bao nhiêu chiếc, lời mỗi chiếc bao nhiêu.|Số 1|Chiếc và lời|X|01 Bán ra
+>One: bikes sold and profit per bike.
+Hai: tổng chi phí tháng, đã đủ trả chưa.|Số 2|Chi phí|TI|02 Chi phí
+>Two: total monthly costs, are they covered?
+Ba: có bao nhiêu khách hỏi mà chưa mua.|Số 3|Khách hỏi|H|03 Khách hỏi
+>Three: how many asked but didn't buy.
+Khách hỏi mà không mua, tìm hiểu vì sao.|Vì sao chưa mua||P
+>Find out why those people didn't buy.
+Ba con số này, tháng sau so lại.|So tháng sau||Q
+>Compare these three next month.
+Đo được thì mới sửa được.|Đo rồi sửa||V
+>What you measure, you can fix.
+@89|4
+Thầy ơi, tiệm lỗ hai tháng liền, con phải làm gì?|Lỗ hai tháng||K
+>Teacher, my shop lost money two months straight.
+Bình tĩnh, đừng giảm giá vội.|Đừng giảm vội||N
+>Stay calm, don't cut prices yet.
+Mở sổ ra, xem lỗ vì bán ít hay vì chi nhiều.|Bán ít hay chi nhiều||P
+>Open the books: low sales or high costs?
+Chi nhiều thì cắt khoản không cần.|Cắt chi||TI
+>High costs: cut what isn't needed.
+Bán ít thì hỏi khách, xem họ cần gì mà mình chưa có.|Hỏi khách||H
+>Low sales: ask customers what you lack.
+Xả bớt hàng tồn lâu để có tiền mặt.|Xả hàng tồn||X
+>Clear old stock to get cash.
+Đặt mốc ba tháng, sửa không được thì tính lại.|Mốc ba tháng||D
+>Set a three-month mark, rethink if it doesn't improve.
+Lỗ không đáng sợ bằng lỗ mà không biết vì sao.|Biết vì sao||V
+>Losing isn't as scary as not knowing why.
+@90|1
+Tiền thuế của tiệm, để riêng ra từ đầu.|Tiền thuế||TI
+>Set tax money aside from day one.
+Bán được tiền, trong đó có phần của thuế.|Phần của thuế||P
+>Part of every sale belongs to taxes.
+Xài lố, tới kỳ đóng thuế lại phải đi vay.|Tới kỳ đi vay||C
+>Overspend and you'll borrow at tax time.
+Mỗi lần bán, trích ra một phần để riêng.|Trích mỗi lần||X
+>On each sale, set a portion aside.
+Hỏi người làm kế toán, mình thuộc diện đóng thế nào.|Hỏi kế toán||H
+>Ask an accountant how your shop is taxed.
+Giữ hóa đơn nhập hàng đầy đủ.|Giữ hóa đơn||G
+>Keep all purchase invoices.
+Đóng thuế đủ, tiệm ngủ ngon, khách cũng tin.|Ngủ ngon||D
+>Pay taxes fully, sleep well, customers trust you.
+Làm ăn đàng hoàng thì đi đường dài.|Đi đường dài||V
+>Honest business goes the long way.
