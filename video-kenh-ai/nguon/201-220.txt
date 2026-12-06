@@ -1,6 +1,6 @@
 ## 201 | Nghề mới nhờ AI: người vận hành AI
 B: Nghe nói có nghề mới là người vận hành AI, làm gì vậy anh? | There's a new job: AI operator. What is it? | Người vận hành AI | nguoi
-A: Video cho đội AI agent vận hành công ty có hơn năm mươi nghìn lượt xem. Đằng sau luôn có người vận hành. | An AI-run company video has 50K+ views. Someone always operates it. | 54k view | bieu-do | | 54k
+A: Video cho đội AI agent vận hành công ty có hơn 50 nghìn lượt xem. Đằng sau luôn có người vận hành. | An AI-run company video has 50K+ views. Someone always operates it. | 54k view | bieu-do | | 54k
 A: Người vận hành không viết từng chữ. Họ dựng dây chuyền, đặt luật, soát kết quả. | Operators don't write every word. They build pipelines, set rules, check. | Ba việc | cau-thang | Dây chuyền;Luật;Soát
 B: Cần biết code không? | Need coding? | Cần code? | chip-ai
 A: Biết đọc code càng tốt, nhưng quan trọng hơn là hiểu việc của doanh nghiệp. | Reading code helps, but knowing the business matters more. | Hiểu việc | toa-nha
@@ -10,7 +10,7 @@ A: Nhận một quy trình thật, tự động một khâu, ghi lại kết qu�
 B: Doanh nghiệp cần người vận hành AI, nhắn CoreSol. | Need an AI operator? Message CoreSol. | CoreSol | toa-nha
 ## 202 | Làm dịch vụ dựng video AI cho doanh nghiệp
 B: Làm dịch vụ dựng video AI cho doanh nghiệp có được không anh? | Can you sell AI video services to businesses? | Dịch vụ video | may
-A: Video quy trình làm YouTube AI bằng Claude từ A tới Z có gần một trăm chín mươi nghìn lượt xem. | A full Claude YouTube workflow course has nearly 190K views. | 189k view | bieu-do | | 189k
+A: Video quy trình làm YouTube AI bằng Claude từ A tới Z có gần 190 nghìn lượt xem. | A full Claude YouTube workflow course has nearly 190K views. | 189k view | bieu-do | | 189k
 A: Doanh nghiệp không cần một clip. Họ cần đều đặn, đúng thương hiệu. | Businesses need consistency and on-brand clips, not one clip. | Đều đặn | dong-ho
 B: Vậy bán cái gì? | Sell what? | Bán gì | tien
 A: Bán dây chuyền: khuôn riêng, giọng riêng, cổng kiểm logo, số clip mỗi tuần. | Sell the pipeline: templates, voices, logo checks, weekly volume. | Dây chuyền | cau-thang
@@ -20,7 +20,7 @@ A: Giữ thương hiệu và số liệu đúng. Clip sai logo là mất khách.
 B: Cần dựng video AI cho doanh nghiệp, tìm CoreSol. | Need AI videos for your business? Find CoreSol. | CoreSol | toa-nha
 ## 203 | Làm web bằng AI cho khách, báo giá sao
 B: Làm web bằng AI cho khách thì báo giá thế nào anh? | Building sites with AI: how to quote? | Báo giá web | dia-cau
-A: Video tạo website tự động trăm phần trăm bằng AI có gần bảy mươi nghìn lượt xem. | A 100% AI website builder video has nearly 70K views. | 67k view | bieu-do | | 67k
+A: Video tạo website tự động 100% bằng AI có gần 70 nghìn lượt xem. | A 100% AI website builder video has nearly 70K views. | 67k view | bieu-do | | 67k
 A: Khách thấy AI làm nhanh, nên đừng báo giá theo giờ ngồi máy. | Clients see AI is fast. Don't quote by hours. | Không theo giờ | dong-ho
 B: Vậy theo gì? | By what? | Theo gì | tien
 A: Theo kết quả: số trang, tính năng, có đo được khách vào từ Google không. | By outcome: pages, features, measurable Google traffic. | Theo kết quả | muc-tieu
@@ -30,17 +30,17 @@ A: Quên kiểm trên điện thoại, và quên bật HTTPS. Hai lỗi khách t
 B: Cần web bằng AI cho doanh nghiệp, nhắn CoreSol. | Need an AI-built website? Message CoreSol. | CoreSol | toa-nha
 ## 204 | Kiếm tiền từ kênh AI faceless: thực tế
 B: Kênh AI không lộ mặt kiếm tiền thật không anh? | Faceless AI channels: real money? | Không lộ mặt | tien
-A: Video Claude Code cộng YouTube, ba mươi chín nghìn đô một tháng không lộ mặt, có hơn năm trăm nghìn lượt xem. | A $39,700/month faceless video has 500K+ views. | 537k view | bieu-do | | 537k
+A: Video Claude Code cộng YouTube, 39 nghìn đô một tháng không lộ mặt, có hơn 500 nghìn lượt xem. | A $39,700/month faceless video has 500K+ views. | 537k view | bieu-do | | 537k
 A: Con số đó là của người khác. Mình không hứa bạn sẽ có như vậy. | That's someone else's number. No promises. | Không hứa | khien
 B: Vậy thực tế là gì? | So what's real? | Thực tế | trang
-A: Từ mười sáu tháng bảy năm hai không hai sáu, video AI lặp khuôn khó bật kiếm tiền. | Since July 16, 2026, repetitive AI videos struggle to monetize. | Luật 16/7 | khien
+A: Từ 16 tháng 7 năm 2026, video AI lặp khuôn khó bật kiếm tiền. | Since July 16, 2026, repetitive AI videos struggle to monetize. | Luật 16/7 | khien
 A: Nên mình dùng video để kéo khách về việc kinh doanh thật, không trông vào quảng cáo. | So I use video to drive real business, not ad revenue. | Kéo khách | muc-tieu
 B: Có nên bắt đầu không? | Worth starting? | Nên bắt đầu? | ten-lua
 A: Có, nếu bạn có thứ để bán. Không thì kênh chỉ là chi phí. | Yes, if you have something to sell. Otherwise it's a cost. | Có thứ để bán | cua-hang
 B: Cần kênh video kéo khách cho doanh nghiệp, tìm CoreSol. | Need a channel that brings customers? Find CoreSol. | CoreSol | toa-nha
 ## 205 | Bán khóa học AI có còn ăn
 B: Giờ bán khóa học AI còn ai mua không anh? | Do AI courses still sell? | Khóa học AI | trang
-A: Video làm chủ Claude từ A tới Z có hơn hai trăm sáu mươi nghìn lượt xem, miễn phí. | A free Claude A-to-Z video has 260K+ views. | 267k view | bieu-do | | 267k
+A: Video làm chủ Claude từ A tới Z có hơn 260 nghìn lượt xem, miễn phí. | A free Claude A-to-Z video has 260K+ views. | 267k view | bieu-do | | 267k
 A: Kiến thức cơ bản đã miễn phí đầy mạng. Bán lại thì khó. | Basics are free everywhere. Reselling is hard. | Đầy mạng | dia-cau
 B: Vậy người ta trả tiền cho gì? | What do people pay for? | Trả cho gì | tien
 A: Cho việc áp vào ngành của họ, và cho người đi kèm sửa lỗi. | Applying it to their industry, with someone fixing errors. | Áp vào ngành | toa-nha
@@ -50,7 +50,7 @@ A: Bán đồng hành: dựng cùng, chạy thử, bàn giao. Giá trị nằm �
 B: Cần đồng hành đưa AI vào doanh nghiệp, nhắn CoreSol. | Need a partner to bring in AI? Message CoreSol. | CoreSol | toa-nha
 ## 206 | Freelancer dùng AI làm gấp ba khối lượng
 B: Freelancer dùng AI có làm được gấp ba không anh? | Can freelancers triple output with AI? | Gấp ba | ten-lua
-A: Video một tiếng nâng cấp CapCut để làm freelancer dựng video có hơn năm trăm sáu mươi nghìn lượt xem. | A one-hour CapCut freelancer course has 560K+ views. | 561k view | bieu-do | | 561k
+A: Video một tiếng nâng cấp CapCut để làm freelancer dựng video có hơn 560 nghìn lượt xem. | A one-hour CapCut freelancer course has 560K+ views. | 561k view | bieu-do | | 561k
 A: Nhiều người muốn sống bằng nghề dựng. AI cắt phần lặp lại, không cắt phần gu. | Many want editing careers. AI cuts repetition, not taste. | Giữ gu | sao
 B: Phần lặp lại là gì? | Repetitive parts? | Phần lặp | dong-ho
 A: Phụ đề, cắt khoảng lặng, đọc giọng, xuất nhiều cỡ khung. | Subtitles, silence cutting, voiceover, multiple formats. | Bốn việc | cau-thang | Phụ đề;Cắt lặng;Giọng;Cỡ khung
@@ -60,7 +60,7 @@ A: Làm nhanh mà không soát thì lỗi cũng nhân ba. | Fast without checks 
 B: Cần quy trình dựng video có AI, tìm CoreSol. | Need an AI editing workflow? Find CoreSol. | CoreSol | toa-nha
 ## 207 | Kỹ năng nào AI chưa thay được
 B: Kỹ năng nào AI chưa thay được hả anh? | Which skills can't AI replace yet? | Chưa thay được | nguoi
-A: Video tự học để khó bị thay thế, kể cả bởi AI, có hơn hai trăm bốn mươi nghìn lượt xem. | A video on becoming irreplaceable has 240K+ views. | 245k view | bieu-do | | 245k
+A: Video tự học để khó bị thay thế, kể cả bởi AI, có hơn 240 nghìn lượt xem. | A video on becoming irreplaceable has 240K+ views. | 245k view | bieu-do | | 245k
 A: Từ hệ thống của mình, có ba thứ AI vẫn cần người. | From my system, three things still need people. | Ba thứ | cau-thang | Chốt luật;Hiểu khách;Chịu trách nhiệm
 B: Chốt luật là sao? | Setting rules? | Chốt luật | trang
 A: Quyết định thương hiệu, giá, cái gì được đăng. AI chỉ làm theo luật đã chốt. | Deciding brand, price, what gets posted. AI follows. | Người quyết | khien
@@ -70,7 +70,7 @@ A: Học dùng AI làm phần lặp, và giữ phần quyết định cho mình.
 B: Cần đào tạo đội ngũ làm việc cùng AI, nhắn CoreSol. | Need your team trained to work with AI? Message CoreSol. | CoreSol | toa-nha
 ## 208 | Sinh viên học AI gì để dễ xin việc
 B: Sinh viên nên học AI gì để dễ xin việc anh? | What AI should students learn for jobs? | Sinh viên | nguoi-non
-A: Video học AI trong ba phút có gần một triệu lượt xem. Ai cũng bắt đầu từ cơ bản. | A learn-AI-in-3-minutes video has nearly 1M views. | 979k view | bieu-do | | 979k
+A: Video học AI trong ba phút có gần 1 triệu lượt xem. Ai cũng bắt đầu từ cơ bản. | A learn-AI-in-3-minutes video has nearly 1M views. | 979k view | bieu-do | | 979k
 A: Nhà tuyển dụng không cần bạn biết tên công cụ. Họ cần bạn làm xong việc nhanh hơn. | Employers want faster results, not tool names. | Làm xong việc | muc-tieu
 B: Cụ thể học gì? | Learn what exactly? | Học gì | cau-thang
 A: Viết yêu cầu rõ, kiểm kết quả, và tự động hóa một việc nhỏ. | Clear prompts, checking output, automating one small task. | Ba kỹ năng | cau-thang | Yêu cầu rõ;Kiểm;Tự động
@@ -80,7 +80,7 @@ A: Kể một dự án thật: trước làm mất bao lâu, sau còn bao lâu. 
 B: Doanh nghiệp cần đào tạo nhân sự trẻ dùng AI, tìm CoreSol. | Need young staff trained in AI? Find CoreSol. | CoreSol | toa-nha
 ## 209 | Chủ doanh nghiệp tự học AI hay thuê người
 B: Chủ doanh nghiệp nên tự học AI hay thuê người làm anh? | Should owners learn AI or hire? | Học hay thuê | toa-nha
-A: Video cho đội AI agent vận hành cả công ty có hơn năm mươi nghìn lượt xem. Chủ nào cũng muốn vậy. | An AI-run company video has 50K+ views. Every owner wants that. | 54k view | bieu-do | | 54k
+A: Video cho đội AI agent vận hành cả công ty có hơn 50 nghìn lượt xem. Chủ nào cũng muốn vậy. | An AI-run company video has 50K+ views. Every owner wants that. | 54k view | bieu-do | | 54k
 A: Mình nghĩ là cả hai. Chủ phải hiểu đủ để ra luật, người khác dựng chi tiết. | Both. Owners learn enough to set rules; others build details. | Cả hai | cau-thang
 B: Chủ cần hiểu tới đâu? | How much should owners know? | Hiểu tới đâu | bong-den
 A: Biết AI làm tốt gì, hay sai gì, và tốn bao nhiêu. | What AI does well, where it fails, what it costs. | Ba điều | cau-thang | Làm tốt;Hay sai;Chi phí
@@ -90,7 +90,7 @@ A: Người dựng được việc thật trong xưởng của bạn, không ch�
 B: Cần người đồng hành AI cho chủ doanh nghiệp, nhắn CoreSol. | Need an AI partner for owners? Message CoreSol. | CoreSol | toa-nha
 ## 210 | Xây portfolio bằng dự án AI thật
 B: Muốn nhận việc AI thì portfolio để gì vào anh? | What goes in an AI portfolio? | Portfolio | trang
-A: Video học Claude Code từ số không tới dựng dự án có gần sáu trăm nghìn lượt xem. | A zero-to-projects Claude Code course has nearly 600K views. | 588k view | bieu-do | | 588k
+A: Video học Claude Code từ số không tới dựng dự án có gần 600 nghìn lượt xem. | A zero-to-projects Claude Code course has nearly 600K views. | 588k view | bieu-do | | 588k
 A: Ai cũng học được. Khác biệt nằm ở dự án thật có số liệu. | Anyone can learn. Real projects with data stand out. | Có số liệu | bieu-do
 B: Dự án thật là gì? | Real projects like? | Dự án thật | tay
 A: Một dây chuyền chạy được, có trước và sau. Ví dụ bộ dựng clip này. | A working pipeline with before and after, like this builder. | Có trước sau | cau-thang
@@ -100,7 +100,7 @@ A: Tự động việc của chính bạn hoặc người quen. Việc thật nh
 B: Cần dự án AI thật cho doanh nghiệp, tìm CoreSol. | Need a real AI project done? Find CoreSol. | CoreSol | toa-nha
 ## 211 | Định giá dịch vụ tự động hóa
 B: Làm dịch vụ tự động hóa thì tính giá sao anh? | How to price automation services? | Định giá | tien
-A: Video tự động hóa mọi thứ bằng Make có hơn tám mươi nghìn lượt xem. Người bán dịch vụ này ngày càng nhiều. | A Make automation video has 80K+ views. More sellers every day. | 84k view | bieu-do | | 84k
+A: Video tự động hóa mọi thứ bằng Make có hơn 80 nghìn lượt xem. Người bán dịch vụ này ngày càng nhiều. | A Make automation video has 80K+ views. More sellers every day. | 84k view | bieu-do | | 84k
 A: Đừng tính theo số bước. Tính theo số giờ khách được tiết kiệm. | Don't price by steps. Price by hours saved. | Giờ tiết kiệm | dong-ho
 B: Đo giờ tiết kiệm sao? | Measure hours saved? | Đo sao | bieu-do
 A: Ngồi với khách, bấm giờ việc đó làm tay một lần, nhân với số lần mỗi tháng. | Time the manual task once, multiply by monthly frequency. | Bấm giờ | tay
@@ -110,7 +110,7 @@ A: Cho xem con số giờ tiết kiệm. Nếu không đủ lớn, có khi việ
 B: Cần tính bài toán tự động hóa, nhắn CoreSol. | Need automation ROI worked out? Message CoreSol. | CoreSol | toa-nha
 ## 212 | Tìm khách đầu tiên cho dịch vụ AI
 B: Làm dịch vụ AI, khách đầu tiên tìm ở đâu anh? | Where's the first client for AI services? | Khách đầu tiên | nguoi
-A: Video giao toàn bộ sản xuất nội dung cho Claude có hơn ba mươi nghìn lượt xem. Người ta học qua ví dụ thật. | A hand-all-content-to-Claude video has 30K+ views. People learn from real cases. | 35k view | bieu-do | | 35k
+A: Video giao toàn bộ sản xuất nội dung cho Claude có hơn 30 nghìn lượt xem. Người ta học qua ví dụ thật. | A hand-all-content-to-Claude video has 30K+ views. People learn from real cases. | 35k view | bieu-do | | 35k
 A: Khách đầu tiên thường là người đã thấy bạn làm thật cho chính mình. | First clients usually saw you do it for yourself. | Thấy bạn làm | tay
 B: Vậy phải khoe hệ thống của mình? | So show your own system? | Khoe hệ thống | dien-thoai
 A: Đúng. Kênh này chính là ví dụ: dựng bằng hệ thống mà mình bán. | Yes. This channel is built with the system I sell. | Kênh là ví dụ | chip-ai
@@ -120,18 +120,18 @@ A: Làm thử một khâu nhỏ thì được, nhưng phải đo kết quả đ�
 B: Cần dịch vụ AI có bằng chứng, tìm CoreSol. | Need AI services with proof? Find CoreSol. | CoreSol | toa-nha
 ## 213 | Làm affiliate công cụ AI
 B: Làm affiliate công cụ AI có ổn không anh? | Is AI tool affiliate marketing worth it? | Affiliate | tien
-A: Video làm video AI Veo ba chấm một để làm affiliate ngành sức khỏe có hơn một trăm nghìn lượt xem. | A Veo 3.1 health-affiliate video has 100K+ views. | 107k view | bieu-do | | 107k
+A: Video làm video AI Veo 3 để làm affiliate ngành sức khỏe có hơn 100 nghìn lượt xem. | A Veo 3.1 health-affiliate video has 100K+ views. | 107k view | bieu-do | | 107k
 A: Nhiều người làm, nên giới thiệu suông thì khó nổi. | Many do it, so plain promos struggle. | Khó nổi | khien
 B: Vậy làm sao nổi bật? | How to stand out? | Nổi bật | sao
 A: Cho xem bạn dùng nó trên việc thật, kèm cả cái dở. | Show real use, including flaws. | Kể cả cái dở | trang
-A: Như kênh này nói thẳng: Flow tốn gần một trăm tín dụng một clip. | Like here: Flow costs about 100 credits a clip. | Nói thẳng chi phí | tien | | 100
+A: Như kênh này nói thẳng: Flow tốn gần 100 tín dụng một clip. | Like here: Flow costs about 100 credits a clip. | Nói thẳng chi phí | tien | | 100
 B: Có cần ghi là link affiliate không? | Must I disclose affiliate links? | Ghi rõ? | khien
 A: Nên ghi rõ. Người xem tin bạn lâu hơn khi bạn minh bạch. | Yes. Transparency earns lasting trust. | Minh bạch | tim
 B: Cần kế hoạch nội dung kéo khách, nhắn CoreSol. | Need a content plan that converts? Message CoreSol. | CoreSol | toa-nha
 ## 214 | Lỗi khi nhận dự án AI đầu tiên
 B: Nhận dự án AI đầu tiên hay sai ở đâu anh? | Common first AI project mistakes? | Dự án đầu | khien
-A: Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem, đầy bài học về lỗi. | The 1.4M-view 1,000-hour video is full of mistake lessons. | 1,4 triệu view | bieu-do | | 1.4M
-A: Lỗi đầu tiên là hứa tự động trăm phần trăm. | First mistake: promising 100% automation. | Hứa 100% | bong-den
+A: Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem, đầy bài học về lỗi. | The 1.4M-view 1,000-hour video is full of mistake lessons. | 1,4 triệu view | bieu-do | | 1.4M
+A: Lỗi đầu tiên là hứa tự động 100%. | First mistake: promising 100% automation. | Hứa 100% | bong-den
 B: Lỗi thứ hai? | Second? | Lỗi hai | trang
 A: Chạy hàng loạt trước khi khách duyệt một bản mẫu. Sai là sai cả loạt. | Batching before sample approval. One error spreads. | Chưa duyệt mẫu | cau-thang
 A: Lỗi thứ ba là không ghi lại luật khách chỉnh, lần sau AI lặp lại lỗi cũ. | Third: not recording client corrections; AI repeats them. | Không ghi luật | trang
@@ -140,7 +140,7 @@ A: Hứa vừa sức, làm mẫu trước, và mỗi lần khách sửa thì ghi
 B: Cần triển khai AI không vấp lỗi, tìm CoreSol. | Need AI rolled out right? Find CoreSol. | CoreSol | toa-nha
 ## 215 | Hợp đồng dịch vụ AI cần ghi gì
 B: Làm hợp đồng dịch vụ AI thì cần ghi những gì anh? | What goes in an AI service contract? | Hợp đồng | trang
-A: Video Claude làm slide, bảng tính và sửa hợp đồng có hơn tám trăm năm mươi nghìn lượt xem. | A Claude slides, sheets and contract redlines video has 850K+ views. | 852k view | bieu-do | | 852k
+A: Video Claude làm slide, bảng tính và sửa hợp đồng có hơn 850 nghìn lượt xem. | A Claude slides, sheets and contract redlines video has 850K+ views. | 852k view | bieu-do | | 852k
 A: AI giúp soạn nháp nhanh, nhưng các điều khoản chính phải tự hiểu. | AI drafts fast, but you must understand key clauses. | Tự hiểu | bong-den
 B: Điều khoản nào quan trọng? | Which clauses matter? | Điều khoản | khien
 A: Phạm vi việc, ai duyệt bản mẫu, và dữ liệu khách để ở đâu. | Scope, who approves samples, where client data lives. | Ba điều | cau-thang | Phạm vi;Người duyệt;Dữ liệu
@@ -150,7 +150,7 @@ A: Ghi trách nhiệm soát và sửa, và thời gian sửa. Đừng để mơ 
 B: Văn bản quan trọng nên có luật sư xem. Cần quy trình AI rõ ràng, nhắn CoreSol. | Have a lawyer review. Need clear AI processes? Message CoreSol. | CoreSol | toa-nha
 ## 216 | Từ nhân viên văn phòng thành người làm AI
 B: Nhân viên văn phòng có chuyển sang làm AI được không anh? | Can office workers move into AI? | Chuyển nghề | nguoi
-A: Video tự động hóa tám mươi phần trăm việc bằng Claude Cowork có hơn ba trăm bảy mươi nghìn lượt xem. | An 80%-automated-work video has 370K+ views. | 377k view | bieu-do | | 377k
+A: Video tự động hóa 80% việc bằng Claude Cowork có hơn 370 nghìn lượt xem. | An 80%-automated-work video has 370K+ views. | 377k view | bieu-do | | 377k
 A: Dân văn phòng có lợi thế: hiểu rõ việc lặp lại nằm ở đâu. | Office workers know where repetition lives. | Lợi thế | muc-tieu
 B: Bắt đầu từ đâu? | Where to start? | Bắt đầu | cau-thang
 A: Từ chính việc của mình: báo cáo tuần, email khách, bảng Excel. | Your own work: weekly reports, emails, Excel. | Việc của mình | bieu-do | Báo cáo;Email;Excel
@@ -160,8 +160,8 @@ A: Không cần. Học ngay trên việc đang làm là nhanh nhất. | No. Lear
 B: Cần đào tạo nhân viên dùng AI, tìm CoreSol. | Need staff trained in AI? Find CoreSol. | CoreSol | toa-nha
 ## 217 | Thu nhập kênh YouTube AI sau luật mới
 B: Luật YouTube mới ảnh hưởng thu nhập kênh AI thế nào anh? | How do new YouTube rules affect AI channel income? | Luật mới | khien
-A: Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem. Ai cũng lo. | A video on AI monetization has nearly 70K views. Everyone worries. | 69k view | bieu-do | | 69k
-A: Từ mười sáu tháng bảy năm hai không hai sáu, video AI lặp khuôn khó kiếm tiền. | Since July 16, 2026, repetitive AI videos struggle to monetize. | 16/7/2026 | trang
+A: Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Ai cũng lo. | A video on AI monetization has nearly 70K views. Everyone worries. | 69k view | bieu-do | | 69k
+A: Từ 16 tháng 7 năm 2026, video AI lặp khuôn khó kiếm tiền. | Since July 16, 2026, repetitive AI videos struggle to monetize. | 16/7/2026 | trang
 B: Vậy kênh này đối phó sao? | How does this channel cope? | Đối phó | chip-ai
 A: Xoay năm khuôn hình, kịch bản riêng, có số liệu thật trong từng clip. | Five rotating templates, unique scripts, real data. | 5 khuôn | cau-thang | | 5
 A: Và không dựng người thật nói chuyện tài chính, tránh vi phạm. | No fake real people talking finance. | Không giả người | khien
@@ -170,7 +170,7 @@ A: Không. Coi kênh là cửa kéo khách, quảng cáo chỉ là thêm. | No. 
 B: Cần kênh video đúng luật nền tảng, nhắn CoreSol. | Need a policy-compliant channel? Message CoreSol. | CoreSol | toa-nha
 ## 218 | Làm cố vấn AI cho doanh nghiệp nhỏ
 B: Doanh nghiệp nhỏ có cần cố vấn AI không anh? | Do small businesses need AI advisors? | Cố vấn AI | toa-nha
-A: Video cho đội AI agent vận hành công ty có hơn năm mươi nghìn lượt xem. Doanh nghiệp nhỏ muốn nhưng không biết bắt đầu. | The AI-run company video has 50K+ views. SMEs want it but don't know how. | 54k view | bieu-do | | 54k
+A: Video cho đội AI agent vận hành công ty có hơn 50 nghìn lượt xem. Doanh nghiệp nhỏ muốn nhưng không biết bắt đầu. | The AI-run company video has 50K+ views. SMEs want it but don't know how. | 54k view | bieu-do | | 54k
 A: Cố vấn tốt không bán công cụ. Họ tìm việc nào đáng tự động trước. | Good advisors don't sell tools. They find what to automate first. | Tìm việc đáng | muc-tieu
 B: Tìm bằng cách nào? | How? | Cách tìm | tay
 A: Liệt kê việc lặp lại, bấm giờ, xếp theo giờ tiết kiệm và rủi ro. | List repetitive tasks, time them, rank by savings and risk. | Xếp hạng | cau-thang | Liệt kê;Bấm giờ;Xếp hạng
@@ -180,7 +180,7 @@ A: Bắt đầu một việc nhỏ, có kết quả rồi mới mở rộng. | S
 B: Cần cố vấn AI cho doanh nghiệp nhỏ, tìm CoreSol. | Need an AI advisor for your SME? Find CoreSol. | CoreSol | toa-nha
 ## 219 | AI cho người bán hàng online
 B: Người bán hàng online dùng AI được những gì anh? | What can online sellers do with AI? | Bán online | cua-hang
-A: Video làm video affiliate bằng AI không cần kỹ năng có hơn ba mươi sáu nghìn lượt xem. | A no-skills AI affiliate video has 36K+ views. | 36k view | bieu-do | | 36k
+A: Video làm video affiliate bằng AI không cần kỹ năng có hơn 36 nghìn lượt xem. | A no-skills AI affiliate video has 36K+ views. | 36k view | bieu-do | | 36k
 A: Ba việc AI làm tốt nhất cho người bán: video, mô tả sản phẩm, trả lời tin nhắn. | AI's top three for sellers: videos, descriptions, replies. | Ba việc | cau-thang | Video;Mô tả;Tin nhắn
 B: Trả lời tin nhắn có sợ sai giá không? | Wrong prices in replies? | Sai giá? | khien
 A: Có. Nên giá phải lấy từ bảng giá, không để AI tự nhớ. | Yes. Prices come from the price list, not AI memory. | Lấy bảng giá | bieu-do
@@ -190,7 +190,7 @@ A: Mỗi sản phẩm vài clip ngắn, xoay khuôn, đừng đăng một mẫu 
 B: Cần AI cho cửa hàng online, nhắn CoreSol. | Need AI for your online store? Message CoreSol. | CoreSol | toa-nha
 ## 220 | Lộ trình 90 ngày học AI để làm nghề
 B: Muốn làm nghề với AI trong ba tháng thì học sao anh? | Learn AI for a career in 90 days? | 90 ngày | cau-thang
-A: Video làm chủ Claude từ A tới Z cho người mới có hơn hai trăm sáu mươi nghìn lượt xem. | A beginner Claude A-to-Z video has 260K+ views. | 267k view | bieu-do | | 267k
+A: Video làm chủ Claude từ A tới Z cho người mới có hơn 260 nghìn lượt xem. | A beginner Claude A-to-Z video has 260K+ views. | 267k view | bieu-do | | 267k
 A: Tháng một: dùng AI cho việc của mình mỗi ngày, ghi lại cái gì chạy được. | Month one: use AI daily on your work; log what works. | Tháng 1 | dong-ho | | 1
 B: Tháng hai? | Month two? | Tháng 2 | dong-ho | | 2
 A: Tự động một quy trình hoàn chỉnh, có luật, có bước kiểm. | Automate a full workflow with rules and checks. | Quy trình đủ | khien

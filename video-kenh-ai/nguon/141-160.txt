@@ -20,7 +20,7 @@ A: Có, báo mọi người trước khi bật ghi âm. | Yes, tell everyone bef
 B: Cần tự động hóa văn phòng, tìm CoreSol. | Need office automation? Find CoreSol. | CoreSol | toa-nha
 ## 143 | Biến file Excel lộn xộn thành bảng sạch
 B: File Excel ghép từ nhiều người, lộn xộn hết, cứu sao? | Messy Excel merged from many people. Fix? | Excel lộn xộn | bieu-do
-A: Video dạy gom dữ liệu bằng Power Query có hơn bốn trăm nghìn lượt xem. | A Power Query merging tutorial has 400K+ views. | 425k view | bieu-do | | 425k
+A: Video dạy gom dữ liệu bằng Power Query có hơn 400 nghìn lượt xem. | A Power Query merging tutorial has 400K+ views. | 425k view | bieu-do | | 425k
 A: Nghĩa là ai cũng khổ vì bảng bẩn. AI giúp được nhiều. | Everyone suffers from dirty data. AI helps a lot. | Ai cũng khổ | nguoi
 B: AI làm sạch thế nào? | How does AI clean it? | Làm sạch | chip-ai
 A: Chuẩn tên cột, gộp dòng trùng, sửa định dạng ngày và số. | Standardize columns, merge duplicates, fix dates and numbers. | Ba việc | cau-thang | Tên cột;Dòng trùng;Ngày tháng
@@ -29,7 +29,7 @@ B: Lỡ AI làm mất dữ liệu? | What if AI loses data? | Mất dữ liệu 
 A: Luôn làm trên bản sao, so tổng số dòng trước và sau. | Work on a copy; compare row counts. | So số dòng | khien
 B: Cần chuẩn hóa dữ liệu công ty, nhắn CoreSol. | Need your data cleaned up? Message CoreSol. | CoreSol | toa-nha
 ## 144 | Làm slide thuyết trình bằng AI
-B: Video tự động tạo slide có gần bốn trăm nghìn lượt xem, làm được thật không? | An auto-slides video has nearly 400K views. Real? | Slide tự động | may | | 387k
+B: Video tự động tạo slide có gần 400 nghìn lượt xem, làm được thật không? | An auto-slides video has nearly 400K views. Real? | Slide tự động | may | | 387k
 A: Được bản nháp nhanh. Bản đẹp vẫn cần người chỉnh. | A fast draft, yes. Polish still needs a human. | Bản nháp | dong-ho
 A: Đưa dàn ý và số liệu thật, AI chia slide và gợi ý hình. | Give an outline and real data; AI splits slides. | Dàn ý + số | bieu-do
 B: Công cụ nào hay dùng? | Which tools? | Công cụ | chip-ai | NotebookLM;Gemini;Canva
@@ -39,7 +39,7 @@ B: Số liệu AI tự điền thì sao? | AI-filled numbers? | Số tự điề
 A: Xóa hết. Chỉ giữ số từ báo cáo thật. | Delete them. Keep only real report numbers. | Chỉ số thật | khien
 B: Cần bộ slide chuẩn cho công ty, tìm CoreSol. | Need company slide decks? Find CoreSol. | CoreSol | toa-nha
 ## 145 | Viết hợp đồng mẫu và soát rủi ro
-B: Claude có tính năng soát hợp đồng, video giới thiệu hơn tám trăm nghìn lượt xem. | Claude's contract redlining demo has 850K+ views. | Soát hợp đồng | ghim | | 852k
+B: Claude có tính năng soát hợp đồng, video giới thiệu hơn 800 nghìn lượt xem. | Claude's contract redlining demo has 850K+ views. | Soát hợp đồng | ghim | | 852k
 A: AI đọc nhanh và đánh dấu điều khoản lạ, điều khoản thiếu. | AI quickly flags odd or missing clauses. | Đánh dấu | chip-ai
 A: Ví dụ: phạt chậm thanh toán, bảo hành, chấm dứt hợp đồng. | E.g., late fees, warranty, termination. | Điều khoản | cau-thang | Phạt;Bảo hành;Chấm dứt
 B: Vậy khỏi cần luật sư? | So no lawyer needed? | Khỏi luật sư? | khien
@@ -70,7 +70,7 @@ A: Nhắn AI một câu, nó xếp lại phần còn lại. | One message, and i
 B: Cần quy trình kế hoạch cho đội, nhắn CoreSol. | Need team planning workflows? Message CoreSol. | CoreSol | toa-nha
 ## 148 | Viết báo cáo tháng từ số liệu thô
 B: Cuối tháng ngồi viết báo cáo mất cả ngày. | Monthly reports take a whole day. | Báo cáo tháng | bieu-do
-A: Gemini giờ làm việc trực tiếp trong Google Sheets, video hướng dẫn hơn một trăm nghìn lượt xem. | Gemini now works inside Google Sheets; tutorials have 100K+ views. | Gemini trong Sheets | chip-ai | | 121k
+A: Gemini giờ làm việc trực tiếp trong Google Sheets, video hướng dẫn hơn 100 nghìn lượt xem. | Gemini now works inside Google Sheets; tutorials have 100K+ views. | Gemini trong Sheets | chip-ai | | 121k
 A: Đưa bảng số, AI tính so tháng trước và viết nhận xét. | Give the sheet; AI compares to last month and comments. | So tháng trước | bieu-do
 B: Báo cáo nên có gì? | What goes in a report? | Nên có gì | cau-thang | Số thật;So kỳ trước;Nguyên nhân
 A: Số thật, so kỳ trước, nguyên nhân, và việc nên làm. | Real numbers, comparison, causes, next actions. | Bốn phần | muc-tieu
@@ -81,12 +81,12 @@ B: Cần báo cáo tự động cho công ty, tìm CoreSol. | Need automated rep
 ## 149 | Tạo biểu mẫu khảo sát và phân tích kết quả
 B: Làm khảo sát khách hàng bằng AI được không? | Can AI build customer surveys? | Khảo sát | bieu-do
 A: Được. AI soạn câu hỏi ngắn, không dẫn dắt. | Yes. AI drafts short, unbiased questions. | Câu hỏi | bong-den
-A: Video dạy tạo form nhập liệu tự động trong Excel có gần bảy trăm nghìn lượt xem. | An Excel auto data-entry form tutorial has nearly 700K views. | 687k view | bieu-do | | 687k
+A: Video dạy tạo form nhập liệu tự động trong Excel có gần 700 nghìn lượt xem. | An Excel auto data-entry form tutorial has nearly 700K views. | 687k view | bieu-do | | 687k
 B: Thu xong thì phân tích sao? | Then analysis? | Phân tích | chip-ai
 A: Đưa bảng kết quả, AI gom ý kiến thành nhóm và đếm. | Give results; AI groups comments and counts. | Gom nhóm | cau-thang
 A: Câu trả lời tự do mới là chỗ AI giúp nhiều nhất. | Open-ended answers are where AI helps most. | Câu tự do | muc-tieu
 B: Bao nhiêu câu hỏi là vừa? | How many questions? | Bao nhiêu | dong-ho
-A: Dưới mười câu, làm trong hai phút. | Under ten, done in two minutes. | Dưới 10 câu | dong-ho
+A: Dưới 10 câu, làm trong hai phút. | Under ten, done in two minutes. | Dưới 10 câu | dong-ho
 B: Cần khảo sát khách cho công ty, nhắn CoreSol. | Need customer surveys? Message CoreSol. | CoreSol | toa-nha
 ## 150 | Quản lý lịch hẹn bằng AI
 B: Lịch hẹn khách hay bị trùng, quên, anh làm sao? | Appointments clash or get forgotten. Fix? | Lịch hẹn | dong-ho
@@ -100,7 +100,7 @@ A: AI kiểm giờ trống trước khi nhận, trùng là đề nghị giờ kh
 B: Cần quản lý lịch hẹn tự động, tìm CoreSol. | Need automated scheduling? Find CoreSol. | CoreSol | toa-nha
 ## 151 | NotebookLM, Gemini, AI Studio: dùng cái nào khi nào
 B: Ba công cụ của Google, em không biết dùng cái nào. | Three Google tools. Which one when? | Ba công cụ | chip-ai
-A: Video so sánh ba cái này có hơn một trăm ba mươi nghìn lượt xem, vì ai cũng rối. | A comparison video has 130K+ views; everyone's confused. | 131k view | bieu-do | | 131k
+A: Video so sánh ba cái này có hơn 130 nghìn lượt xem, vì ai cũng rối. | A comparison video has 130K+ views; everyone's confused. | 131k view | bieu-do | | 131k
 A: NotebookLM: hỏi đáp trên chính tài liệu của bạn. | NotebookLM: Q&A over your own documents. | NotebookLM | ghim
 A: Gemini: trợ lý chung, làm việc trong Gmail, Docs, Sheets. | Gemini: general assistant inside Gmail, Docs, Sheets. | Gemini | dien-thoai
 A: AI Studio: chỗ thử mô hình, cho người muốn làm sản phẩm. | AI Studio: model playground for builders. | AI Studio | cau-thang
@@ -123,12 +123,12 @@ A: Viết quy trình một lần, AI giúp soạn từ lời kể của người
 A: Ghi âm họ kể cách làm, AI chuyển thành các bước rõ ràng. | Record them; AI turns it into clear steps. | Thành các bước | cau-thang
 B: Quy trình nên dài bao nhiêu? | How long should an SOP be? | Dài bao nhiêu | ghim
 A: Một trang mỗi việc, có ảnh màn hình chỗ dễ sai. | One page per task, screenshots where errors happen. | Một trang | muc-tieu
-A: Video dạy dùng Claude Cowork tự động tám mươi phần trăm công việc có gần bốn trăm nghìn lượt xem. | A Claude Cowork 80% automation guide has nearly 400K views. | 376k view | bieu-do | | 376k
+A: Video dạy dùng Claude Cowork tự động 80% công việc có gần 400 nghìn lượt xem. | A Claude Cowork 80% automation guide has nearly 400K views. | 376k view | bieu-do | | 376k
 B: Quy trình rồi thì AI làm thay luôn được không? | With SOPs, can AI just do it? | AI làm thay | chip-ai
 A: Việc lặp lại thì có. Quy trình rõ là bước đầu để tự động. | Repetitive ones, yes. Clear SOPs come first. | Bước đầu | ten-lua
 B: Cần chuẩn hóa quy trình công ty, tìm CoreSol. | Need SOPs standardized? Find CoreSol. | CoreSol | toa-nha
 ## 154 | Tạo form nhập dữ liệu tự động trong Excel nhờ AI
-B: Video tạo form nhập dữ liệu trong Excel gần bảy trăm nghìn lượt xem! | An Excel data-entry form video has nearly 700K views! | 687k view | bieu-do | | 687k
+B: Video tạo form nhập dữ liệu trong Excel gần 700 nghìn lượt xem! | An Excel data-entry form video has nearly 700K views! | 687k view | bieu-do | | 687k
 A: Vì nhập tay vào bảng lớn rất dễ sai dòng, sai cột. | Typing into big sheets causes row and column errors. | Dễ sai | khien
 A: Một form nhỏ, mỗi lần nhập là một dòng mới, đúng chỗ. | A small form adds each entry as a new row, correctly placed. | Form nhỏ | muc-tieu
 B: AI giúp phần nào? | Where does AI help? | AI giúp gì | chip-ai
@@ -142,13 +142,13 @@ B: Sắp phỏng vấn, AI giúp được gì? | Interview coming. How can AI he
 A: Đưa mô tả công việc, AI đoán câu hỏi hay gặp. | Give the job description; AI predicts likely questions. | Đoán câu hỏi | bong-den
 A: Rồi cho AI đóng vai người phỏng vấn, hỏi từng câu. | Then AI role-plays the interviewer. | Đóng vai | chip-ai
 B: Luyện tiếng Anh được không? | English practice too? | Tiếng Anh | dia-cau
-A: Được, luyện phản xạ nói với ChatGPT có video hơn một trăm ba mươi nghìn lượt xem. | Yes; a ChatGPT speaking-practice video has 130K+ views. | 133k view | bieu-do | | 133k
+A: Được, luyện phản xạ nói với ChatGPT có video hơn 130 nghìn lượt xem. | Yes; a ChatGPT speaking-practice video has 130K+ views. | 133k view | bieu-do | | 133k
 A: Bảo AI chấm câu trả lời: rõ chưa, có ví dụ thật chưa. | Ask AI to grade clarity and real examples. | Chấm điểm | muc-tieu
 B: Có nên học thuộc câu AI viết? | Memorize AI's answers? | Học thuộc? | khien
 A: Không. Dùng chuyện thật của mình, AI chỉ giúp nói gọn. | No. Use your real stories; AI just tightens them. | Chuyện thật | tim
 B: Cần đào tạo kỹ năng cho nhân viên, tìm CoreSol. | Need staff skills training? Find CoreSol. | CoreSol | toa-nha
 ## 156 | AI trong Google Docs, Sheets
-B: Gemini giờ tạo được cả Docs, Sheets, slide, video hướng dẫn hơn hai trăm nghìn lượt xem. | Gemini now makes Docs, Sheets, slides; 200K+ views. | Gemini Workspace | chip-ai | | 222k
+B: Gemini giờ tạo được cả Docs, Sheets, slide, video hướng dẫn hơn 200 nghìn lượt xem. | Gemini now makes Docs, Sheets, slides; 200K+ views. | Gemini Workspace | chip-ai | | 222k
 A: Trong Docs: viết nháp, tóm tắt, đổi giọng văn. | In Docs: draft, summarize, change tone. | Trong Docs | ghim
 A: Trong Sheets: viết công thức, phân loại, tóm tắt bảng. | In Sheets: formulas, categorizing, summaries. | Trong Sheets | bieu-do
 B: Có cần trả thêm tiền không? | Extra cost? | Trả thêm? | tien
@@ -170,7 +170,7 @@ B: Cần hệ thống quản lý tri thức, tìm CoreSol. | Need a knowledge sy
 ## 158 | Tạo sơ đồ, biểu đồ bằng câu lệnh
 B: Vẽ sơ đồ quy trình bằng một câu lệnh được không? | Draw a process diagram from one prompt? | Sơ đồ | cau-thang
 A: Được. AI viết mã sơ đồ, máy vẽ ra hình. | Yes. AI writes diagram code; it renders. | Mã sơ đồ | chip-ai
-A: Claude làm cả motion graphics, video hướng dẫn hơn tám mươi nghìn lượt xem. | Claude even does motion graphics; 80K+ views. | 85k view | bieu-do | | 85k
+A: Claude làm cả motion graphics, video hướng dẫn hơn 80 nghìn lượt xem. | Claude even does motion graphics; 80K+ views. | 85k view | bieu-do | | 85k
 B: Biểu đồ số liệu thì sao? | Data charts? | Biểu đồ | bieu-do
 A: Đưa bảng số thật, AI chọn kiểu biểu đồ và vẽ bằng code. | Give real data; AI picks the chart and codes it. | Từ số thật | muc-tieu
 A: Kênh này cũng vẽ mọi hình bằng code như vậy. | This channel draws everything with code too. | Kênh này | sao
@@ -179,7 +179,7 @@ A: Dễ, chỉ cần nói: thêm bước này, đổi màu kia. | Easy: add this
 B: Cần sơ đồ quy trình cho công ty, nhắn CoreSol. | Need process diagrams? Message CoreSol. | CoreSol | toa-nha
 ## 159 | Trả lời Zalo khách nhanh mà vẫn đúng giọng
 B: Khách nhắn Zalo cả trăm tin, trả lời không xuể. | Hundreds of Zalo messages. Can't keep up. | Zalo khách | dien-thoai
-A: Video dạy làm chatbot Zalo cá nhân bằng n8n có hơn một trăm bảy mươi nghìn lượt xem. | A Zalo chatbot with n8n tutorial has 170K+ views. | 171k view | bieu-do | | 171k
+A: Video dạy làm chatbot Zalo cá nhân bằng n8n có hơn 170 nghìn lượt xem. | A Zalo chatbot with n8n tutorial has 170K+ views. | 171k view | bieu-do | | 171k
 A: AI soạn sẵn câu trả lời theo giọng cửa hàng, người bấm gửi. | AI drafts in your shop's voice; a person sends. | Soạn sẵn | chip-ai
 B: Giọng cửa hàng là sao? | Shop voice? | Giọng cửa hàng | nguoi
 A: Cách xưng hô, độ dài câu, câu chào câu cảm ơn quen thuộc. | Forms of address, sentence length, usual greetings. | Xưng hô | tim

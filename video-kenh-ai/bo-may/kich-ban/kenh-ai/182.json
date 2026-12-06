@@ -18,7 +18,7 @@
    "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
   },
   {
-   "loi": "Video dùng một VPS nuôi agent, n8n và vài chục app có gần một trăm năm mươi nghìn lượt xem.",
+   "loi": "Video dùng một VPS nuôi agent, n8n và vài chục app có gần 150 nghìn lượt xem.",
    "giong": "nam",
    "loi_en": "A video on one VPS running agents and n8n has nearly 150K views.",
    "tieu_de": "148k view",
@@ -50,7 +50,7 @@
    ]
   },
   {
-   "loi": "Đọc giọng bằng VieNeu và xuất video. Máy nhà dùng chip i5 hai mươi luồng.",
+   "loi": "Đọc giọng bằng VieNeu và xuất video. Máy nhà dùng chip i5 20 luồng.",
    "giong": "nam",
    "loi_en": "VieNeu voicing and video export, on a 20-thread i5.",
    "tieu_de": "20 luồng",

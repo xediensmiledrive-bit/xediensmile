@@ -1,0 +1,124 @@
+{
+ "ten": "Cùng làm một agent từ đầu đến cuối",
+ "so_de": 292,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm một agent từ đầu tới cuối gồm những bước nào anh?",
+   "giong": "nu",
+   "loi_en": "Building an agent end to end: the steps?",
+   "tieu_de": "Từ đầu đến cuối",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A beginner agent programming process video has 530K+ views.",
+   "tieu_de": "539k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "539k"
+  },
+  {
+   "loi": "Video hướng dẫn chi tiết dựng agent tự động mọi việc hơn 210 nghìn.",
+   "giong": "nam",
+   "loi_en": "A detailed automate-everything agent guide has 210K+.",
+   "tieu_de": "214k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "214k"
+  },
+  {
+   "loi": "Bước một là gì?",
+   "giong": "nu",
+   "loi_en": "Step one?",
+   "tieu_de": "Bước 1",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Viết rõ việc nó làm và không được làm. Như agent soát trả lời của bot bán xe.",
+   "giong": "nam",
+   "loi_en": "Define what it does and doesn't. Like our car-bot answer checker.",
+   "tieu_de": "Việc và cấm",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Rồi nối dữ liệu, viết bộ câu thử, chạy thử, đặt lịch và nơi báo kết quả.",
+   "giong": "nam",
+   "loi_en": "Then connect data, write tests, trial run, schedule, report channel.",
+   "tieu_de": "Năm bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Dữ liệu",
+    "Câu thử",
+    "Chạy thử"
+   ]
+  },
+  {
+   "loi": "Bước nào hay bị bỏ?",
+   "giong": "nu",
+   "loi_en": "Most skipped?",
+   "tieu_de": "Hay bỏ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Bộ câu thử. Không có câu thử thì không biết agent sai lúc nào.",
+   "giong": "nam",
+   "loi_en": "Tests. Without them, you can't tell when it fails.",
+   "tieu_de": "Câu thử",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần dựng agent cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an agent built? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=PTXkJbkGtUw",
+   "luot_xem": 539254,
+   "tieu_de": "AI Agent Programming Process For Beginners | Basic AI Automation",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=HfG0_yYTcGI",
+   "luot_xem": 214220,
+   "tieu_de": "AI Agent: A detailed guide for beginners | Build an AI Agent that automates everything on n8n",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

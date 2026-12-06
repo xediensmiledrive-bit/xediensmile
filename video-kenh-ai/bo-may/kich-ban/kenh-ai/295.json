@@ -1,0 +1,118 @@
+{
+ "ten": "Claude có gì mới tháng này: cái nào đáng dùng",
+ "so_de": 295,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Claude ra nhiều tính năng quá, cái nào đáng dùng anh?",
+   "giong": "nu",
+   "loi_en": "So many Claude features. Which are worth it?",
+   "tieu_de": "Claude mới",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Công cụ mới tuần này"
+  },
+  {
+   "loi": "Video mọi thứ mới của Claude trong tháng có hơn 1 triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude monthly news video has over 1M views.",
+   "tieu_de": "1 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1M"
+  },
+  {
+   "loi": "Mình chỉ giữ cái nào giảm việc tay ngay trong tuần.",
+   "giong": "nam",
+   "loi_en": "I keep only what cuts manual work this week.",
+   "tieu_de": "Giảm việc tay",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Anh giữ cái gì?",
+   "giong": "nu",
+   "loi_en": "What did you keep?",
+   "tieu_de": "Giữ gì",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Skill để lưu quy trình, MCP để nối công cụ, và điều khiển từ xa để chạy máy nhà.",
+   "giong": "nam",
+   "loi_en": "Skills for workflows, MCP for tools, remote control for the home PC.",
+   "tieu_de": "Ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Skill",
+    "MCP",
+    "Từ xa"
+   ]
+  },
+  {
+   "loi": "Ba thứ đó chạy cả dây chuyền 300 clip của kênh này.",
+   "giong": "nam",
+   "loi_en": "Those three run this channel's 300-clip pipeline.",
+   "tieu_de": "300 clip",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "300"
+  },
+  {
+   "loi": "Còn tính năng bỏ qua?",
+   "giong": "nu",
+   "loi_en": "Skipped features?",
+   "tieu_de": "Bỏ qua",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cái nào đẹp mà không ra việc thật. Thử 30 phút, không ích thì bỏ.",
+   "giong": "nam",
+   "loi_en": "Pretty but unproductive. Thirty-minute trial, drop if useless.",
+   "tieu_de": "30 phút",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần cập nhật AI đúng việc cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need the right AI updates for your work? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+   "luot_xem": 1022073,
+   "tieu_de": "Everything new in Claude this month",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

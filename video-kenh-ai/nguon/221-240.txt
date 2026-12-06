@@ -1,6 +1,6 @@
 ## 221 | AI bịa số liệu: lần mình suýt đăng sai
 B: AI có bịa số liệu không anh? | Does AI make up numbers? | Bịa số | khien
-A: Video một bạn thử bốn chatbot và rút bài học có gần chín mươi nghìn lượt xem. Bài học lớn là kiểm lại. | A four-chatbot test video has nearly 90K views. Big lesson: verify. | 88k view | bieu-do | | 88k
+A: Video một bạn thử bốn chatbot và rút bài học có gần 90 nghìn lượt xem. Bài học lớn là kiểm lại. | A four-chatbot test video has nearly 90K views. Big lesson: verify. | 88k view | bieu-do | | 88k
 A: Có. Khi thiếu dữ liệu, AI hay điền một con số nghe rất hợp lý. | Yes. Missing data, AI fills in plausible numbers. | Nghe hợp lý | bong-den
 B: Anh chặn thế nào? | How do you stop it? | Cách chặn | tay
 A: Luật của kênh: số liệu chỉ lấy từ hệ thống thật hoặc bàn giao, không đoán. | Channel rule: numbers come only from real systems or handoffs. | Không đoán | trang
@@ -10,7 +10,7 @@ A: Đúng. Máy nhà dò và ghi lại, mình chỉ dùng số đã ghi. | Yes. 
 B: Cần AI dùng số liệu đúng, nhắn CoreSol. | Need AI with accurate data? Message CoreSol. | CoreSol | toa-nha
 ## 222 | Tự động đăng nhầm kênh, xử lý thế nào
 B: Tự động đăng mà nhầm kênh thì sao anh? | Auto-post to the wrong channel. Now what? | Đăng nhầm | dien-thoai
-A: Video agent tạo nội dung và đăng bài trong lúc ngủ có hơn hai trăm ba mươi nghìn lượt xem. | An agent-posts-while-you-sleep video has 230K+ views. | 234k view | bieu-do | | 234k
+A: Video agent tạo nội dung và đăng bài trong lúc ngủ có hơn 230 nghìn lượt xem. | An agent-posts-while-you-sleep video has 230K+ views. | 234k view | bieu-do | | 234k
 A: Đăng tự động nghe sướng, nhưng đăng nhầm là việc không rút lại được hoàn toàn. | Auto-posting sounds great, but mistakes can't be fully undone. | Không rút lại | khien
 B: Vậy anh làm sao? | So what do you do? | Anh làm sao | tay
 A: Kênh này chỉ dựng, chưa tự đăng. Người quyết định đăng. | This channel only builds. A person decides posting. | Chỉ dựng | nguoi
@@ -20,7 +20,7 @@ A: Gỡ ngay, ghi lại vì sao nhầm, và thêm một bước kiểm cho lần
 B: Cần đăng đa kênh an toàn, tìm CoreSol. | Need safe multi-channel posting? Find CoreSol. | CoreSol | toa-nha
 ## 223 | AI xóa file: luôn sao lưu trước
 B: AI có lỡ xóa file của anh bao giờ chưa? | Has AI ever deleted your files? | Xóa file | trang
-A: Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem. Ai dùng lâu cũng sợ lệnh xóa. | The 1.4M-view 1,000-hour video: long-time users fear delete commands. | 1,4 triệu view | bieu-do | | 1.4M
+A: Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem. Ai dùng lâu cũng sợ lệnh xóa. | The 1.4M-view 1,000-hour video: long-time users fear delete commands. | 1,4 triệu view | bieu-do | | 1.4M
 A: Mình có luật: trước khi xóa hay ghi đè, phải nhìn file đó trước. | My rule: look at a file before deleting or overwriting. | Nhìn trước | khien
 B: Còn gì nữa? | What else? | Còn gì | cau-thang
 A: Việc quan trọng đẩy lên git. Máy hỏng hay xóa nhầm vẫn kéo lại được. | Important work goes to git; recoverable after mistakes. | Đẩy lên git | dia-cau
@@ -30,7 +30,7 @@ A: Phải hỏi người trước. Việc không quay lại được thì AI kh�
 B: Cần quy trình AI an toàn dữ liệu, nhắn CoreSol. | Need data-safe AI processes? Message CoreSol. | CoreSol | toa-nha
 ## 224 | Prompt mơ hồ, kết quả tệ
 B: Em hỏi AI mà kết quả cứ tệ, sao vậy anh? | My AI results are bad. Why? | Kết quả tệ | bong-den
-A: Video tư duy viết prompt cho người mới có hơn hai trăm tám mươi nghìn lượt xem. Ai cũng gặp. | A beginner prompt-thinking video has 280K+ views. Everyone struggles. | 283k view | bieu-do | | 283k
+A: Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem. Ai cũng gặp. | A beginner prompt-thinking video has 280K+ views. Everyone struggles. | 283k view | bieu-do | | 283k
 A: Thường là vì yêu cầu thiếu bối cảnh: cho ai, để làm gì, dài bao nhiêu. | Usually missing context: for whom, why, how long. | Thiếu bối cảnh | cau-thang | Cho ai;Làm gì;Dài bao nhiêu
 B: Ví dụ cho dễ hiểu đi anh. | Give an example. | Ví dụ | tay
 A: Viết kịch bản video là mơ hồ. Mười cảnh, hai giọng đối đáp, có số thật là rõ. | "Write a video script" is vague. Ten scenes, two voices, real numbers is clear. | Mơ hồ và rõ | trang
@@ -40,17 +40,17 @@ A: Không. Cần đúng ý, không cần dài. Ý nào lặp lại thì ghi thà
 B: Cần đội ngũ viết yêu cầu AI giỏi, tìm CoreSol. | Need a team that prompts well? Find CoreSol. | CoreSol | toa-nha
 ## 225 | Đốt hết tín dụng trong một đêm
 B: Có khi nào AI đốt hết tín dụng một đêm không anh? | Can AI burn all credits overnight? | Đốt tín dụng | tien
-A: Video vì sao nhanh hết lượt chat Claude có gần bảy mươi nghìn lượt xem. Ai cũng từng hết lượt giữa chừng. | A running-out-of-Claude video has nearly 70K views. | 67k view | bieu-do | | 67k
-A: Video Flow là chỗ dễ cháy nhất: một clip chín cảnh gần một trăm tín dụng. | Flow burns fastest: nine scenes, about 100 credits. | 100/clip | tien | | 100
+A: Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Ai cũng từng hết lượt giữa chừng. | A running-out-of-Claude video has nearly 70K views. | 67k view | bieu-do | | 67k
+A: Video Flow là chỗ dễ cháy nhất: một clip chín cảnh gần 100 tín dụng. | Flow burns fastest: nine scenes, about 100 credits. | 100/clip | tien | | 100
 B: Vậy anh giới hạn thế nào? | How do you cap it? | Giới hạn | khien
-A: Tính trước: gói Pro một nghìn không trăm năm mươi tín dụng là khoảng mười clip một tháng. | Plan ahead: 1,050 Pro credits is about ten clips a month. | 10 clip/tháng | bieu-do | | 10
+A: Tính trước: gói Pro 1.050 tín dụng là khoảng 10 clip một tháng. | Plan ahead: 1,050 Pro credits is about ten clips a month. | 10 clip/tháng | bieu-do | | 10
 A: Việc số lượng lớn thì dùng clip vẽ code chạy máy nhà, không tốn tín dụng. | Bulk work uses code-drawn clips on the home PC, no credits. | Vẽ code | chip-ai
 B: Còn hạn mức mô hình? | Model quotas? | Hạn mức | dong-ho
-A: Có trần chín mươi tám phần trăm. Chạm là dừng, ghi lại làm tới đâu. | A 98% ceiling. Hit it, stop, log progress. | Trần 98% | khien | | 98%
+A: Có trần 98%. Chạm là dừng, ghi lại làm tới đâu. | A 98% ceiling. Hit it, stop, log progress. | Trần 98% | khien | | 98%
 B: Cần kiểm soát chi phí AI, nhắn CoreSol. | Need AI cost control? Message CoreSol. | CoreSol | toa-nha
 ## 226 | AI làm đúng lệnh nhưng sai ý
 B: AI làm đúng lệnh mà vẫn sai ý em, sao vậy anh? | AI follows orders but misses the point. Why? | Đúng lệnh sai ý | bong-den
-A: Hướng dẫn viết prompt sáu bước của Anthropic có hơn sáu mươi lăm nghìn lượt xem. | Anthropic's six-step prompting guide video has 65K+ views. | 65k view | bieu-do | | 65k
+A: Hướng dẫn viết prompt sáu bước của Anthropic có hơn 65 nghìn lượt xem. | Anthropic's six-step prompting guide video has 65K+ views. | 65k view | bieu-do | | 65k
 A: Vì nó làm đúng chữ, không đúng mục đích. Bạn phải nói mục đích. | It follows words, not goals. State the goal. | Nói mục đích | muc-tieu
 B: Anh gặp chuyện gì chưa? | Happened to you? | Anh gặp | trang
 A: Có lúc luật bảo mọi clip gắn một logo, AI gắn cả vào clip không liên quan. | A rule said one logo for all; AI put it on unrelated clips. | Gắn sai | sao
@@ -60,7 +60,7 @@ A: Nói vì sao có luật. AI hiểu lý do thì xử lý trường hợp lạ 
 B: Cần AI hiểu đúng ý công ty, tìm CoreSol. | Need AI that gets your intent? Find CoreSol. | CoreSol | toa-nha
 ## 227 | Lỗi phụ đề lệch giọng
 B: Phụ đề chạy lệch giọng đọc thì sửa sao anh? | Subtitles out of sync. Fix? | Lệch phụ đề | trang
-A: Video tạo phụ đề chạy theo từng chữ trên CapCut có gần chín mươi nghìn lượt xem. | A word-by-word CapCut subtitles video has nearly 90K views. | 88k view | bieu-do | | 88k
+A: Video tạo phụ đề chạy theo từng chữ trên CapCut có gần 90 nghìn lượt xem. | A word-by-word CapCut subtitles video has nearly 90K views. | 88k view | bieu-do | | 88k
 A: Phụ đề lệch làm người xem bỏ đi rất nhanh. | Off-sync subtitles drive viewers away. | Người xem bỏ | nguoi
 B: Bộ dựng của anh làm sao? | How does your builder handle it? | Bộ dựng | chip-ai
 A: Mỗi cảnh một file giọng riêng. Cảnh dài đúng bằng giọng, phụ đề theo cảnh. | One voice file per scene. Scene length equals voice length. | Mỗi cảnh một file | dong-ho
@@ -70,7 +70,7 @@ A: Dòng tiếng Anh nằm dưới dòng Việt, cùng cảnh, nên không lệc
 B: Cần dây chuyền video chuẩn phụ đề, nhắn CoreSol. | Need a subtitle-accurate video pipeline? Message CoreSol. | CoreSol | toa-nha
 ## 228 | Clip bị nền tảng gỡ vì bản quyền nhạc
 B: Clip bị gỡ vì nhạc bản quyền thì làm sao anh? | Clip removed for music copyright. Now? | Bản quyền nhạc | khien
-A: Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem. Bản quyền là một lý do bị chặn. | A monetization video has nearly 70K views; copyright is one blocker. | 69k view | bieu-do | | 69k
+A: Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Bản quyền là một lý do bị chặn. | A monetization video has nearly 70K views; copyright is one blocker. | 69k view | bieu-do | | 69k
 A: Cách chắc nhất là không dùng nhạc mình không có quyền. | Safest: don't use music you lack rights to. | Không dùng | khien
 B: Vậy clip của kênh dùng nhạc gì? | What music does this channel use? | Nhạc gì | tim
 A: Clip vẽ code chủ yếu là giọng đối đáp. Âm thanh do máy tạo, không lấy nhạc người khác. | Code clips are mostly dialogue; sounds are generated, not borrowed. | Âm do máy tạo | chip-ai
@@ -80,9 +80,9 @@ A: Ghi lại lý do, thêm cổng kiểm nguồn âm thanh trước khi xuất. 
 B: Cần nội dung AI an toàn bản quyền, tìm CoreSol. | Need copyright-safe AI content? Find CoreSol. | CoreSol | toa-nha
 ## 229 | Tài khoản bị khóa vì đăng quá nhiều
 B: Đăng quá nhiều có bị khóa tài khoản không anh? | Can posting too much get you banned? | Bị khóa | khien
-A: Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem. Nhiều người hỏi vì sợ bị phạt. | A monetization video has nearly 70K views; many fear penalties. | 69k view | bieu-do | | 69k
+A: Video hỏi video AI có bật kiếm tiền được không có gần 70 nghìn lượt xem. Nhiều người hỏi vì sợ bị phạt. | A monetization video has nearly 70K views; many fear penalties. | 69k view | bieu-do | | 69k
 A: Nền tảng ghét nội dung lặp lại hàng loạt. Đăng dồn dập càng dễ bị để ý. | Platforms dislike repetitive bulk content. Bursts get noticed. | Lặp hàng loạt | bong-den
-B: Kênh này dựng ba trăm clip, có sợ không? | 300 clips here. Worried? | 300 clip | ten-lua | | 300
+B: Kênh này dựng 300 clip, có sợ không? | 300 clips here. Worried? | 300 clip | ten-lua | | 300
 A: Dựng một lượt, nhưng đăng rải theo lịch. Và xoay năm khuôn khác nhau. | Built at once, posted on a schedule, five rotating templates. | Đăng rải | dong-ho
 A: Mỗi clip một đề riêng, có căn cứ riêng, không chép một mẫu. | Each clip has its own topic and evidence. | Đề riêng | trang
 B: Còn chuyện chia sẻ tài khoản? | Shared accounts? | Chia tài khoản | nguoi
@@ -90,7 +90,7 @@ A: Đọc kỹ điều khoản gói bạn dùng. Chạy nền suốt ngày có t
 B: Cần lịch đăng an toàn cho nhiều kênh, nhắn CoreSol. | Need a safe posting schedule? Message CoreSol. | CoreSol | toa-nha
 ## 230 | AI quên luật giữa chừng
 B: Dặn AI rồi mà làm một lúc nó quên, sao vậy anh? | AI forgets instructions mid-task. Why? | Quên luật | bong-den
-A: Video giải thích Claude Skills có hơn một trăm bốn mươi nghìn lượt xem. Skill sinh ra để chống quên. | A Claude Skills explainer has 140K+ views. Skills fight forgetting. | 142k view | bieu-do | | 142k
+A: Video giải thích Claude Skills có hơn 140 nghìn lượt xem. Skill sinh ra để chống quên. | A Claude Skills explainer has 140K+ views. Skills fight forgetting. | 142k view | bieu-do | | 142k
 A: Phiên làm việc dài thì phần đầu bị tóm gọn, luật dặn miệng dễ rơi mất. | Long sessions get summarized; spoken rules slip. | Bị tóm gọn | trang
 B: Vậy giữ luật ở đâu? | Where to keep rules? | Giữ ở đâu | ghim
 A: Trong file. File luật chung, file skill, và ghi chú theo chủ đề. | In files: shared rules, skills, topic notes. | Ba chỗ | cau-thang | Luật chung;Skill;Ghi chú
@@ -100,7 +100,7 @@ A: Thì cổng kiểm chặn. Luật quan trọng phải có bước kiểm tự
 B: Cần AI giữ đúng luật công ty, tìm CoreSol. | Need AI that keeps your rules? Find CoreSol. | CoreSol | toa-nha
 ## 231 | Cài đặt chạy trên máy này, hỏng trên máy kia
 B: Chạy được trên máy này mà sang máy kia hỏng, sao vậy anh? | Works on one machine, breaks on another. Why? | Máy này máy kia | may
-A: Video đưa web lên mạng không cần cấu hình VPS có hơn năm trăm nghìn lượt xem. Ai cũng sợ cài đặt. | A no-config deploy video has 500K+ views. Setup scares everyone. | 530k view | bieu-do | | 530k
+A: Video đưa web lên mạng không cần cấu hình VPS có hơn 500 nghìn lượt xem. Ai cũng sợ cài đặt. | A no-config deploy video has 500K+ views. Setup scares everyone. | 530k view | bieu-do | | 530k
 A: Mình gặp hoài: máy nhà chạy Windows, máy trên mây chạy Linux. | Constantly: home is Windows, cloud is Linux. | Hai hệ điều hành | chip-ai
 B: Khác nhau ở đâu? | Where's the difference? | Khác ở đâu | bong-den
 A: Đường dẫn file, công cụ cài sẵn, và mạng. Máy mây còn bị chặn YouTube. | File paths, installed tools, network. The cloud even blocks YouTube. | Ba chỗ | cau-thang | Đường dẫn;Công cụ;Mạng
@@ -110,7 +110,7 @@ A: Ghi rõ lệnh chạy cho từng máy, và thử một clip trước khi ch�
 B: Cần hệ thống AI chạy ổn định, nhắn CoreSol. | Need stable AI systems? Message CoreSol. | CoreSol | toa-nha
 ## 232 | Lộ khóa API lên mạng
 B: Lỡ để lộ khóa API lên mạng thì sao anh? | Leaked an API key online. Now what? | Lộ khóa API | khien
-A: Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần ba mươi sáu nghìn lượt xem. | A video on hackers breaking unprotected APIs has nearly 36K views. | 36k view | bieu-do | | 36k
+A: Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. | A video on hackers breaking unprotected APIs has nearly 36K views. | 36k view | bieu-do | | 36k
 A: Khóa lộ là người khác dùng tiền của bạn. Phải thu hồi ngay. | A leaked key spends your money. Revoke it now. | Thu hồi ngay | tien
 B: Hay lộ ở đâu? | Where do leaks happen? | Lộ ở đâu | dia-cau
 A: Đẩy file chứa khóa lên git, hoặc dán khóa vào ảnh chụp màn hình. | Committing key files to git, or screenshots. | Hai chỗ | cau-thang | Git;Ảnh chụp
@@ -120,17 +120,17 @@ A: Đặt trần chi tiêu cho mỗi khóa, lỡ lộ cũng không mất quá nh
 B: Cần rà bảo mật hệ thống AI, tìm CoreSol. | Need an AI security review? Find CoreSol. | CoreSol | toa-nha
 ## 233 | Tin AI quá mức trong việc quan trọng
 B: Có nên giao hết việc quan trọng cho AI không anh? | Hand all important work to AI? | Tin quá mức | khien
-A: Video Elon Musk cảnh báo về AI có hơn sáu trăm ba mươi nghìn lượt xem. Người ta vừa mê vừa sợ. | An Elon Musk AI warning video has 630K+ views. Fascination and fear. | 638k view | bieu-do | | 638k
+A: Video Elon Musk cảnh báo về AI có hơn 630 nghìn lượt xem. Người ta vừa mê vừa sợ. | An Elon Musk AI warning video has 630K+ views. Fascination and fear. | 638k view | bieu-do | | 638k
 A: Mình không sợ, nhưng chia rõ: việc lặp thì giao, việc một chiều thì người duyệt. | No fear, just clear lines: repetitive tasks go to AI, irreversible ones get review. | Chia rõ | cau-thang
 B: Việc một chiều là gì? | Irreversible tasks? | Việc một chiều | trang
 A: Đăng bài, gửi tin cho khách, đổi giá, xóa dữ liệu. | Posting, messaging customers, changing prices, deleting data. | Bốn việc | cau-thang | Đăng;Gửi khách;Đổi giá;Xóa
-A: Kênh này cũng vậy: AI dựng ba trăm clip, nhưng không tự đăng cái nào. | This channel too: AI builds 300 clips, posts none alone. | Không tự đăng | khien
+A: Kênh này cũng vậy: AI dựng 300 clip, nhưng không tự đăng cái nào. | This channel too: AI builds 300 clips, posts none alone. | Không tự đăng | khien
 B: Có chậm không? | Is that slow? | Chậm? | dong-ho
 A: Chậm vài phút duyệt, đổi lại không có lỗi không sửa được. | A few minutes' review prevents unfixable errors. | Vài phút duyệt | muc-tieu
 B: Cần phân việc giữa người và AI, nhắn CoreSol. | Need human-AI task split? Message CoreSol. | CoreSol | toa-nha
 ## 234 | Tự động hóa việc chưa cần tự động
 B: Có việc nào không nên tự động hóa không anh? | Any task not worth automating? | Chưa cần tự động | bong-den
-A: Video giải thích tự động hóa không cần code có hơn một trăm ba mươi nghìn lượt xem. Ai cũng hào hứng. | A no-code automation explainer has 130K+ views. Everyone's excited. | 137k view | bieu-do | | 137k
+A: Video giải thích tự động hóa không cần code có hơn 130 nghìn lượt xem. Ai cũng hào hứng. | A no-code automation explainer has 130K+ views. Everyone's excited. | 137k view | bieu-do | | 137k
 A: Việc làm một lần mỗi tháng, mất năm phút, thì tự động còn tốn hơn làm tay. | A five-minute monthly task costs more to automate. | Tốn hơn | dong-ho
 B: Vậy chọn sao? | How to choose? | Chọn sao | muc-tieu
 A: Bấm giờ, nhân số lần. Tiết kiệm ít hơn công dựng và bảo trì thì bỏ. | Time it, multiply. If savings beat building and upkeep, do it. | Tính công | tien
@@ -140,7 +140,7 @@ A: Làm tay vài lần cho rõ, rồi mới tự động. Tự động thứ mơ
 B: Cần chọn đúng việc để tự động, tìm CoreSol. | Need the right tasks automated? Find CoreSol. | CoreSol | toa-nha
 ## 235 | Quên kiểm tra trên điện thoại
 B: Làm xong web đẹp trên máy tính mà điện thoại vỡ hết, anh gặp chưa? | Site looks great on desktop, broken on phones. Seen that? | Quên điện thoại | dien-thoai
-A: Video thiết kế website tự động bằng AI có gần bảy mươi nghìn lượt xem. Làm nhanh thì dễ quên kiểm. | An AI website design video has nearly 70K views. Speed skips checks. | 67k view | bieu-do | | 67k
+A: Video thiết kế website tự động bằng AI có gần 70 nghìn lượt xem. Làm nhanh thì dễ quên kiểm. | An AI website design video has nearly 70K views. Speed skips checks. | 67k view | bieu-do | | 67k
 A: Phần lớn khách xem bằng điện thoại. Không kiểm là mất khách. | Most visitors use phones. Unchecked means lost customers. | Phần lớn điện thoại | nguoi
 B: Kiểm thế nào nhanh? | Quick check? | Kiểm nhanh | tay
 A: Cho máy chụp trang ở khung điện thoại trước khi giao. | Have the machine screenshot phone views before delivery. | Chụp khung đt | dien-thoai
@@ -149,9 +149,9 @@ B: Anh từng bị nút che chữ à? | Buttons covered text? | Nút che chữ |
 A: Có. Một khuôn để mũi tên đè lên phụ đề. Sửa xong mới chạy loạt. | Yes. One template's arrow covered subtitles. Fixed before batching. | Sửa trước | muc-tieu
 B: Cần web và video chuẩn điện thoại, nhắn CoreSol. | Need mobile-ready web and video? Message CoreSol. | CoreSol | toa-nha
 ## 236 | Một lỗi nhỏ nhân 300 clip
-B: Một lỗi nhỏ trong khuôn mà chạy ba trăm clip thì sao anh? | A small template bug times 300 clips? | Nhân 300 | ten-lua | | 300
-A: Video làm video Veo tự động kiếm tiền đa kênh có hơn một trăm ba mươi nghìn lượt xem. Ai cũng muốn chạy số lượng. | An automated multi-channel Veo video has 130K+ views. Everyone wants volume. | 130k view | bieu-do | | 130k
-A: Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là ba trăm clip phải dựng lại. | Volume magnifies errors. One second's bug means 300 rebuilds. | Dựng lại | dong-ho
+B: Một lỗi nhỏ trong khuôn mà chạy 300 clip thì sao anh? | A small template bug times 300 clips? | Nhân 300 | ten-lua | | 300
+A: Video làm video Veo tự động kiếm tiền đa kênh có hơn 130 nghìn lượt xem. Ai cũng muốn chạy số lượng. | An automated multi-channel Veo video has 130K+ views. Everyone wants volume. | 130k view | bieu-do | | 130k
+A: Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là 300 clip phải dựng lại. | Volume magnifies errors. One second's bug means 300 rebuilds. | Dựng lại | dong-ho
 B: Anh từng gặp chưa? | Happened to you? | Gặp chưa | trang
 A: Có. Khuôn thẻ tư duy từng không hiện tiêu đề. May phát hiện ở clip mẫu. | Yes. A template hid titles. Caught on the sample. | Phát hiện sớm | bong-den
 A: Vì vậy luôn dựng clip mẫu cho từng khuôn trước khi chạy cả loạt. | So every template gets a sample before batching. | Mẫu từng khuôn | cau-thang
@@ -160,27 +160,27 @@ A: Bộ chạy dừng khi có file dừng. Sửa khuôn, xóa clip lỗi, chạy
 B: Cần sản xuất số lượng lớn không lỗi, tìm CoreSol. | Need error-free volume production? Find CoreSol. | CoreSol | toa-nha
 ## 237 | AI trả lời khách sai giá
 B: Chatbot báo sai giá cho khách thì xử lý sao anh? | Chatbot quotes wrong prices. Fix? | Sai giá | tien
-A: Video dựng chatbot Zalo bằng n8n có hơn một trăm bảy mươi nghìn lượt xem. Bot bán hàng đang rất hot. | An n8n Zalo chatbot video has 170K+ views. Sales bots are hot. | 172k view | bieu-do | | 172k
+A: Video dựng chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Bot bán hàng đang rất hot. | An n8n Zalo chatbot video has 170K+ views. Sales bots are hot. | 172k view | bieu-do | | 172k
 A: Bot nhớ giá cũ, hoặc tự làm tròn. Khách chụp lại là thành cam kết. | Bots remember old prices or round. Screenshots become commitments. | Thành cam kết | khien
 B: Chặn thế nào? | How to prevent? | Chặn sao | tay
 A: Cổng tiền: mọi con số tiền trong câu trả lời phải khớp bảng giá hiện tại. | A money gate: every price must match the current list. | Cổng tiền | khien
-A: Thêm hai mươi câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy. | Plus 20 trap questions on every update. One fail blocks release. | 20 câu bẫy | muc-tieu | | 20
+A: Thêm 20 câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy. | Plus 20 trap questions on every update. One fail blocks release. | 20 câu bẫy | muc-tieu | | 20
 B: Lỡ báo sai rồi? | Already wrong? | Lỡ sai | dong-ho
 A: Người liên hệ khách ngay, xin lỗi rõ ràng, rồi thêm câu đó vào bộ bẫy. | A person contacts the customer, apologizes, adds a trap question. | Thêm câu bẫy | nguoi
 B: Cần chatbot không sai giá, nhắn CoreSol. | Need a chatbot that never misquotes? Message CoreSol. | CoreSol | toa-nha
 ## 238 | Hệ thống phụ thuộc một tài khoản
 B: Cả hệ thống dựa vào một tài khoản AI có nguy hiểm không anh? | One AI account powering everything. Risky? | Một tài khoản | khien
-A: Video chỉ cách khỏi trả hai mươi đô cho Claude Code có hơn sáu mươi sáu nghìn lượt xem. Ai cũng tìm đường khác. | A skip-the-$20 Claude Code video has 66K+ views. People seek alternatives. | 66k view | bieu-do | | 66k
+A: Video chỉ cách khỏi trả 20 đô cho Claude Code có hơn 66 nghìn lượt xem. Ai cũng tìm đường khác. | A skip-the-$20 Claude Code video has 66K+ views. People seek alternatives. | 66k view | bieu-do | | 66k
 A: Nguy hiểm. Tài khoản bị giới hạn hay đổi điều khoản là cả hệ thống dừng. | Risky. Limits or term changes stop everything. | Cả hệ dừng | pin
 B: Anh phòng thế nào? | How do you guard? | Phòng sao | tay
-A: Javis đổi được mười một bộ não. Một hãng có chuyện thì chuyển hãng khác. | Javis swaps eleven brains. One vendor fails, switch. | 11 bộ não | chip-ai | | 11
+A: Javis đổi được 11 bộ não. Một hãng có chuyện thì chuyển hãng khác. | Javis swaps eleven brains. One vendor fails, switch. | 11 bộ não | chip-ai | | 11
 A: Video Flow có thêm hai tài khoản miễn phí dự phòng cho gói Pro. | Flow has two free backup accounts beside Pro. | Dự phòng | cau-thang
 B: Còn chạy nền suốt ngày? | 24/7 background runs? | Chạy nền | dong-ho
 A: Gói cá nhân tính cho dùng cá nhân. Chạy nền liên tục nên cân nhắc khóa API riêng. | Personal plans are for personal use. Consider API keys for 24/7 runs. | Khóa API riêng | khien
 B: Cần hệ thống AI không phụ thuộc một nơi, tìm CoreSol. | Need AI without single points of failure? Find CoreSol. | CoreSol | toa-nha
 ## 239 | Không ghi nhật ký, không biết lỗi ở đâu
 B: Hệ thống chạy lỗi mà không biết lỗi ở đâu thì sao anh? | System fails, no idea where. Now? | Không nhật ký | trang
-A: Video quy trình lập trình AI agent cho người mới có hơn năm trăm ba mươi nghìn lượt xem. | A beginner AI agent programming video has 530K+ views. | 539k view | bieu-do | | 539k
+A: Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem. | A beginner AI agent programming video has 530K+ views. | 539k view | bieu-do | | 539k
 A: Agent chạy nhiều bước. Không ghi lại từng bước thì lỗi như mò kim. | Agents run many steps. Without logs, bugs are needles in haystacks. | Mò kim | bong-den
 B: Ghi gì vào nhật ký? | Log what? | Ghi gì | cau-thang
 A: Đang làm clip nào, xong bao nhiêu, lỗi gì, lúc mấy giờ. | Which clip, how many done, errors, timestamps. | Bốn thứ | cau-thang | Clip nào;Bao nhiêu;Lỗi gì;Mấy giờ
@@ -190,7 +190,7 @@ A: Không cần. Có lỗi thì mở ra, tìm dòng cuối trước khi hỏng. 
 B: Cần hệ thống AI dễ theo dõi, nhắn CoreSol. | Need traceable AI systems? Message CoreSol. | CoreSol | toa-nha
 ## 240 | Mười bài học khi làm với AI
 B: Làm với AI nhiều vậy, anh rút ra bài học gì? | After all this AI work, what lessons? | Bài học | bong-den
-A: Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem. Người ta thích nghe bài học thật. | The 1.4M-view 1,000-hour video: people want real lessons. | 1,4 triệu view | bieu-do | | 1.4M
+A: Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem. Người ta thích nghe bài học thật. | The 1.4M-view 1,000-hour video: people want real lessons. | 1,4 triệu view | bieu-do | | 1.4M
 A: Một: mẫu trước, loạt sau. Hai: số liệu phải có nguồn. Ba: sửa là ghi luật. | One: sample first. Two: sourced numbers. Three: every fix is a rule. | Bài 1 đến 3 | cau-thang | Mẫu trước;Có nguồn;Ghi luật
 B: Tiếp đi anh. | Go on. | Tiếp | tay
 A: Bốn: luật quan trọng phải có cổng kiểm. Năm: không phụ thuộc một hãng. Sáu: việc một chiều người duyệt. | Four: key rules need checks. Five: no vendor lock-in. Six: humans approve irreversible tasks. | Bài 4 đến 6 | khien

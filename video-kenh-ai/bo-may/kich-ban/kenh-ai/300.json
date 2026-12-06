@@ -1,0 +1,124 @@
+{
+ "ten": "Claude làm slide, bảng tính, hợp đồng: thử trên việc thật",
+ "so_de": 300,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Claude làm slide, bảng tính, sửa hợp đồng được thật không anh?",
+   "giong": "nu",
+   "loi_en": "Can Claude really do slides, sheets, contracts?",
+   "tieu_de": "Việc văn phòng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video Claude làm slide, bảng tính và sửa hợp đồng có hơn 850 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A Claude slides, sheets, contract redlines video has 850K+ views.",
+   "tieu_de": "852k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "852k"
+  },
+  {
+   "loi": "Video Claude cho Google Workspace cũng hơn 380 nghìn.",
+   "giong": "nam",
+   "loi_en": "A Claude for Google Workspace video has 380K+ too.",
+   "tieu_de": "384k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "384k"
+  },
+  {
+   "loi": "Việc nào làm tốt nhất?",
+   "giong": "nu",
+   "loi_en": "Best at what?",
+   "tieu_de": "Tốt nhất",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Nháp slide từ ghi chú, dọn bảng tính, và đánh dấu điều khoản rủi ro trong hợp đồng.",
+   "giong": "nam",
+   "loi_en": "Drafting slides, cleaning sheets, flagging risky clauses.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Slide",
+    "Bảng tính",
+    "Hợp đồng"
+   ]
+  },
+  {
+   "loi": "Hợp đồng thì AI chỉ đánh dấu chỗ cần xem. Người có chuyên môn quyết định.",
+   "giong": "nam",
+   "loi_en": "For contracts, AI flags; experts decide.",
+   "tieu_de": "Người quyết",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Thử trên việc thật thế nào?",
+   "giong": "nu",
+   "loi_en": "Test on real work how?",
+   "tieu_de": "Thử thật",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Lấy đúng file tuần này, bấm giờ làm tay và làm với AI, so số phút.",
+   "giong": "nam",
+   "loi_en": "Use this week's file, time manual versus AI, compare minutes.",
+   "tieu_de": "So số phút",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Cần đưa AI vào việc văn phòng, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI in your office work? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=LpGpwhORWr0",
+   "luot_xem": 852938,
+   "tieu_de": "Claude works with you on slides, spreadsheets, and contract redlines",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=idJQMJwHtyM",
+   "luot_xem": 384343,
+   "tieu_de": "Claude for Google Workspace™",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

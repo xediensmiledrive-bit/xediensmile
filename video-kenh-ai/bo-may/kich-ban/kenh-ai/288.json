@@ -1,0 +1,117 @@
+{
+ "ten": "Claude Code cho người mới: hơn 2 triệu view học gì",
+ "so_de": 288,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Người mới học Claude Code nên bắt đầu đâu anh?",
+   "giong": "nu",
+   "loi_en": "Where should beginners start with Claude Code?",
+   "tieu_de": "Claude Code",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Video hướng dẫn Claude Code đầy đủ cho người mới có hơn 2,1 triệu lượt xem.",
+   "giong": "nam",
+   "loi_en": "A full beginner Claude Code tutorial has over 2.1M views.",
+   "tieu_de": "2,1 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "2.1M"
+  },
+  {
+   "loi": "Ba thứ người mới cần biết đầu tiên: thư mục làm việc, file hướng dẫn, và cho phép lệnh.",
+   "giong": "nam",
+   "loi_en": "Beginners need: a working folder, an instructions file, command permissions.",
+   "tieu_de": "Ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Thư mục",
+    "File hướng dẫn",
+    "Quyền"
+   ]
+  },
+  {
+   "loi": "File hướng dẫn là gì?",
+   "giong": "nu",
+   "loi_en": "Instructions file?",
+   "tieu_de": "File hướng dẫn",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Một file ghi luật của dự án. Phiên nào mở ra cũng đọc trước.",
+   "giong": "nam",
+   "loi_en": "A project rules file every session reads first.",
+   "tieu_de": "Đọc trước",
+   "hinh": [
+    "ghim"
+   ]
+  },
+  {
+   "loi": "Bộ máy của kênh này có file như vậy, ghi cả số phiên bản khi nâng cấp.",
+   "giong": "nam",
+   "loi_en": "This channel's engine has one, with version numbers.",
+   "tieu_de": "Có phiên bản",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Có nên cho nó toàn quyền?",
+   "giong": "nu",
+   "loi_en": "Give it full permissions?",
+   "tieu_de": "Toàn quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Lúc đầu thì không. Hỏi trước lệnh xóa, đẩy code, và gì gửi ra ngoài.",
+   "giong": "nam",
+   "loi_en": "Not at first. Ask before deletes, pushes, external sends.",
+   "tieu_de": "Hỏi trước",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần đưa Claude Code vào đội kỹ thuật, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need Claude Code in your tech team? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+   "luot_xem": 2116469,
+   "tieu_de": "Claude Code - Full Tutorial for Beginners",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Nghe nói anh định dựng chín trăm clip một lượt hả?",
+   "loi": "Nghe nói anh định dựng 900 clip một lượt hả?",
    "giong": "nu",
    "loi_en": "You plan 900 clips in one go?",
    "tieu_de": "900 clip",
@@ -18,7 +18,7 @@
    "chuong": "Khám Phá AI · Hậu trường hệ thống thật"
   },
   {
-   "loi": "Video Claude Code giúp bật kiếm tiền kênh YouTube trong mười lăm ngày có hơn tám mươi nghìn lượt xem.",
+   "loi": "Video Claude Code giúp bật kiếm tiền kênh YouTube trong 15 ngày có hơn 80 nghìn lượt xem.",
    "giong": "nam",
    "loi_en": "A Claude Code monetized-in-15-days video has 80K+ views.",
    "tieu_de": "86k view",
@@ -28,7 +28,7 @@
    "so": "86k"
   },
   {
-   "loi": "Ba kênh, mỗi kênh ba trăm clip. Mỗi kênh dựng một clip mẫu trước.",
+   "loi": "Ba kênh, mỗi kênh 300 clip. Mỗi kênh dựng một clip mẫu trước.",
    "giong": "nam",
    "loi_en": "Three channels, 300 clips each. One sample first.",
    "tieu_de": "3 x 300",
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "loi": "Khoảng mười bảy clip một giờ một luồng, nên chạy nhiều đêm và có điểm dừng.",
+   "loi": "Khoảng 17 clip một giờ một luồng, nên chạy nhiều đêm và có điểm dừng.",
    "giong": "nam",
    "loi_en": "About 17 clips an hour per lane, over several nights.",
    "tieu_de": "17 clip/giờ",

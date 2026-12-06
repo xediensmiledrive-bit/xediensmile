@@ -8,7 +8,7 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Làm video Veo ba miễn phí qua Gemini được không anh?",
+   "loi": "Làm video Veo 3 miễn phí qua Gemini được không anh?",
    "giong": "nu",
    "loi_en": "Free Veo 3 videos through Gemini?",
    "tieu_de": "Veo miễn phí",
@@ -18,7 +18,7 @@
    "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
-   "loi": "Video tạo video Veo ba miễn phí bằng Gemini có hơn tám mươi nghìn lượt xem.",
+   "loi": "Video tạo video Veo 3 miễn phí bằng Gemini có hơn 80 nghìn lượt xem.",
    "giong": "nam",
    "loi_en": "A free Veo 3 via Gemini video has 80K+ views.",
    "tieu_de": "81k view",
@@ -28,7 +28,7 @@
    "so": "81k"
   },
   {
-   "loi": "Video giải thích Veo ba trong hai phút có hơn hai trăm ba mươi nghìn. Ai cũng muốn thử.",
+   "loi": "Video giải thích Veo 3 trong hai phút có hơn 230 nghìn. Ai cũng muốn thử.",
    "giong": "nam",
    "loi_en": "A two-minute Veo 3 explainer has 230K+. Everyone wants to try.",
    "tieu_de": "234k view",
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "loi": "Số lượt rất ít. Bên Flow, tài khoản thường năm mươi tín dụng một ngày, mỗi cảnh mười tín dụng.",
+   "loi": "Số lượt rất ít. Bên Flow, tài khoản thường 50 tín dụng một ngày, mỗi cảnh 10 tín dụng.",
    "giong": "nam",
    "loi_en": "Very few. Flow free gives 50 daily credits; 10 per scene.",
    "tieu_de": "5 cảnh/ngày",

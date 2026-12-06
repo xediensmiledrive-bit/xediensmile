@@ -1,0 +1,118 @@
+{
+ "ten": "Python 10 phút: đủ để nhờ AI viết code chưa",
+ "so_de": 283,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Học Python 10 phút có đủ để nhờ AI viết code không anh?",
+   "giong": "nu",
+   "loi_en": "Is 10 minutes of Python enough to work with AI code?",
+   "tieu_de": "Python 10 phút",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "10",
+   "chuong": "Khám Phá AI · Lập trình với AI"
+  },
+  {
+   "loi": "Video tự học Python trong 10 phút có hơn 720 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A learn-Python-in-10-minutes video has 720K+ views.",
+   "tieu_de": "720k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "720k"
+  },
+  {
+   "loi": "Đủ để đọc hiểu đại khái. Và đọc hiểu là kỹ năng quan trọng nhất khi AI viết code.",
+   "giong": "nam",
+   "loi_en": "Enough to roughly read. Reading matters most when AI writes code.",
+   "tieu_de": "Đọc hiểu",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Sao đọc quan trọng hơn viết?",
+   "giong": "nu",
+   "loi_en": "Why reading over writing?",
+   "tieu_de": "Đọc hơn viết",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Vì bạn phải biết AI định làm gì trước khi cho chạy, nhất là lệnh xóa.",
+   "giong": "nam",
+   "loi_en": "You must know what AI will do before running, especially deletes.",
+   "tieu_de": "Biết trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Bộ máy của kênh này cũng do AI viết, người đọc và duyệt từng thay đổi lớn.",
+   "giong": "nam",
+   "loi_en": "This channel's engine was AI-written; people review big changes.",
+   "tieu_de": "Người duyệt",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Học tiếp gì sau 10 phút?",
+   "giong": "nu",
+   "loi_en": "What next?",
+   "tieu_de": "Học tiếp",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Biến, vòng lặp, đọc ghi file. Ba thứ đó gặp trong hầu hết code AI viết.",
+   "giong": "nam",
+   "loi_en": "Variables, loops, file I/O. They appear in most AI code.",
+   "tieu_de": "Ba thứ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Biến",
+    "Vòng lặp",
+    "File"
+   ]
+  },
+  {
+   "loi": "Cần đội ngũ làm việc cùng AI viết code, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a team that codes with AI? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=bl2m9eXfm_A",
+   "luot_xem": 720083,
+   "tieu_de": "Tự học Lập Trình Python trong 10 phút - Siêu Dễ Hiểu",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

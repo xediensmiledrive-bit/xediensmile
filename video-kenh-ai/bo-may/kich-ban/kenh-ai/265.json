@@ -8,7 +8,7 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Trợ lý AI chỉ bốn mươi dòng code, thật không anh?",
+   "loi": "Trợ lý AI chỉ 40 dòng code, thật không anh?",
    "giong": "nu",
    "loi_en": "An AI assistant in 40 lines of code?",
    "tieu_de": "40 dòng",
@@ -19,7 +19,7 @@
    "chuong": "Khám Phá AI · Lập trình với AI"
   },
   {
-   "loi": "Video lập trình trợ lý ảo bằng Python bốn mươi dòng có hơn một trăm sáu mươi nghìn lượt xem.",
+   "loi": "Video lập trình trợ lý ảo bằng Python 40 dòng có hơn 160 nghìn lượt xem.",
    "giong": "nam",
    "loi_en": "A 40-line Python assistant video has 160K+ views.",
    "tieu_de": "166k view",
@@ -29,7 +29,7 @@
    "so": "166k"
   },
   {
-   "loi": "Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần năm mươi bảy nghìn.",
+   "loi": "Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần 57 nghìn.",
    "giong": "nam",
    "loi_en": "An OpenAI API Vietnamese chatbot video has nearly 57K too.",
    "tieu_de": "57k view",
@@ -48,7 +48,7 @@
    ]
   },
   {
-   "loi": "Bản chạy được thì có. Bốn mươi dòng gọi API, nhận câu trả lời, in ra.",
+   "loi": "Bản chạy được thì có. 40 dòng gọi API, nhận câu trả lời, in ra.",
    "giong": "nam",
    "loi_en": "A working version, yes. Call the API, get a reply, print.",
    "tieu_de": "Bản đầu",

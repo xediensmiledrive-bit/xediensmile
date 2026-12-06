@@ -1,0 +1,113 @@
+{
+ "ten": "Thử thách 30 clip trong 30 ngày bằng AI",
+ "so_de": 286,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "30 ngày 30 clip bằng AI có khó không anh?",
+   "giong": "nu",
+   "loi_en": "30 AI clips in 30 days. Hard?",
+   "tieu_de": "30 clip 30 ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "30",
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video làm 100 video mỗi ngày với công cụ AI có gần 400 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A 100-videos-a-day AI tool video has nearly 400K views.",
+   "tieu_de": "396k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "396k"
+  },
+  {
+   "loi": "Ra số lượng thì dễ. Khó là clip nào cũng có ý riêng, không lặp.",
+   "giong": "nam",
+   "loi_en": "Volume is easy. Unique value per clip is hard.",
+   "tieu_de": "Có ý riêng",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Vậy bắt đầu sao?",
+   "giong": "nu",
+   "loi_en": "How to start?",
+   "tieu_de": "Bắt đầu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Ngày đầu lập 30 đề, mỗi đề có một video thắng làm căn cứ.",
+   "giong": "nam",
+   "loi_en": "Day one: thirty topics, each backed by a winning video.",
+   "tieu_de": "30 đề có căn cứ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Chọn hai, ba khuôn hình và xoay vòng. Kênh này xoay năm khuôn.",
+   "giong": "nam",
+   "loi_en": "Pick two or three templates and rotate. This channel rotates five.",
+   "tieu_de": "Xoay khuôn",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Mỗi ngày mất bao lâu?",
+   "giong": "nu",
+   "loi_en": "Daily time?",
+   "tieu_de": "Mỗi ngày",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Dựng một lần cả loạt thì mỗi ngày chỉ cần duyệt và đăng.",
+   "giong": "nam",
+   "loi_en": "Batch-build once, then just review and post daily.",
+   "tieu_de": "Dựng một lần",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần lịch nội dung AI cho thương hiệu, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI content calendar? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-6Mh-CMwcfM",
+   "luot_xem": 395771,
+   "tieu_de": "Cách tạo video bằng AI: Làm 100 video/ngày quá dễ khi có công cụ AI này",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

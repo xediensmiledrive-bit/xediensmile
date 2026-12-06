@@ -8,7 +8,7 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Một lỗi nhỏ trong khuôn mà chạy ba trăm clip thì sao anh?",
+   "loi": "Một lỗi nhỏ trong khuôn mà chạy 300 clip thì sao anh?",
    "giong": "nu",
    "loi_en": "A small template bug times 300 clips?",
    "tieu_de": "Nhân 300",
@@ -19,7 +19,7 @@
    "chuong": "Khám Phá AI · Lỗi và bài học"
   },
   {
-   "loi": "Video làm video Veo tự động kiếm tiền đa kênh có hơn một trăm ba mươi nghìn lượt xem. Ai cũng muốn chạy số lượng.",
+   "loi": "Video làm video Veo tự động kiếm tiền đa kênh có hơn 130 nghìn lượt xem. Ai cũng muốn chạy số lượng.",
    "giong": "nam",
    "loi_en": "An automated multi-channel Veo video has 130K+ views. Everyone wants volume.",
    "tieu_de": "130k view",
@@ -29,7 +29,7 @@
    "so": "130k"
   },
   {
-   "loi": "Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là ba trăm clip phải dựng lại.",
+   "loi": "Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là 300 clip phải dựng lại.",
    "giong": "nam",
    "loi_en": "Volume magnifies errors. One second's bug means 300 rebuilds.",
    "tieu_de": "Dựng lại",

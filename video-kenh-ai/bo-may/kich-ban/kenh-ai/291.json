@@ -1,0 +1,120 @@
+{
+ "ten": "Đội quân AI agent n8n làm việc mỗi ngày",
+ "so_de": 291,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Dựng sáu agent tự làm 200 việc mỗi ngày, có thật không anh?",
+   "giong": "nu",
+   "loi_en": "Six agents doing 200 tasks daily. Real?",
+   "tieu_de": "Đội 6 agent",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "6",
+   "chuong": "Khám Phá AI · Agent và quy trình tự động"
+  },
+  {
+   "loi": "Video dựng đội sáu AI agent bằng n8n trong 30 phút có gần 70 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A six-agent n8n team in 30 minutes video has nearly 70K views.",
+   "tieu_de": "70k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "70k"
+  },
+  {
+   "loi": "Khóa n8n từ số không có hơn 1,3 triệu lượt xem. Công cụ này đang rất được quan tâm.",
+   "giong": "nam",
+   "loi_en": "A zero-to-hero n8n course has over 1.3M views. Huge interest.",
+   "tieu_de": "1,3 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.3M"
+  },
+  {
+   "loi": "Sáu agent làm gì?",
+   "giong": "nu",
+   "loi_en": "What do six agents do?",
+   "tieu_de": "Làm gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Mỗi con một việc hẹp: đọc tin, phân loại, viết nháp, đăng, báo cáo.",
+   "giong": "nam",
+   "loi_en": "Each one narrow job: read, sort, draft, post, report.",
+   "tieu_de": "Việc hẹp",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Hệ thống của mình cũng chia vậy: mỗi kênh video một luồng, có một điều phối.",
+   "giong": "nam",
+   "loi_en": "Mine splits the same: one thread per channel, one coordinator.",
+   "tieu_de": "Một điều phối",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "200 việc có kiểm hết không?",
+   "giong": "nu",
+   "loi_en": "Are 200 tasks checked?",
+   "tieu_de": "Kiểm hết?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Không kiểm tay từng việc. Có cổng kiểm tự động và nhật ký để tra khi lỗi.",
+   "giong": "nam",
+   "loi_en": "Not by hand. Automatic checks and logs for tracing.",
+   "tieu_de": "Cổng và nhật ký",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Cần đội agent cho doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an agent team? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+   "luot_xem": 69771,
+   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút - Tự Động 200+ Tasks Mỗi Ngày (n8n Tutorial + Template)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
+   "luot_xem": 1365562,
+   "tieu_de": "n8n Tutorial – Zero to Hero Course",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

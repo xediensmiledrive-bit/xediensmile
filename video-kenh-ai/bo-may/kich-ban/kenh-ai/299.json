@@ -1,0 +1,121 @@
+{
+ "ten": "Học tiếng Anh với AI hiệu quả hơn",
+ "so_de": 299,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Học tiếng Anh với AI có hiệu quả không anh?",
+   "giong": "nu",
+   "loi_en": "Is learning English with AI effective?",
+   "tieu_de": "Tiếng Anh",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · AI cho công việc văn phòng"
+  },
+  {
+   "loi": "Video học ngoại ngữ hiệu quả hơn với Claude có hơn 280 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A learn-languages-with-Claude video has 280K+ views.",
+   "tieu_de": "286k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "286k"
+  },
+  {
+   "loi": "Video luyện phản xạ tiếng Anh với ChatGPT cũng hơn 130 nghìn.",
+   "giong": "nam",
+   "loi_en": "An English reflexes with ChatGPT video has 130K+ too.",
+   "tieu_de": "134k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "134k"
+  },
+  {
+   "loi": "Học kiểu gì?",
+   "giong": "nu",
+   "loi_en": "How?",
+   "tieu_de": "Cách học",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cho AI đóng vai khách hàng nước ngoài, bạn trả lời, nó sửa lỗi sau mỗi câu.",
+   "giong": "nam",
+   "loi_en": "AI plays a foreign customer; you reply; it corrects each line.",
+   "tieu_de": "Đóng vai",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Học từ vựng theo ngành của bạn, ví dụ xe điện, thay vì sách chung chung.",
+   "giong": "nam",
+   "loi_en": "Learn your industry's vocabulary, like EVs, not generic books.",
+   "tieu_de": "Theo ngành",
+   "hinh": [
+    "xe-dien"
+   ]
+  },
+  {
+   "loi": "Kênh này có tiếng Anh không?",
+   "giong": "nu",
+   "loi_en": "Does this channel use English?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Có. Mỗi câu có phụ đề tiếng Anh ngay dưới tiếng Việt, xem là học luôn.",
+   "giong": "nam",
+   "loi_en": "Yes. English subtitles sit under every Vietnamese line.",
+   "tieu_de": "Phụ đề Anh",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Cần đào tạo tiếng Anh ngành bằng AI cho đội, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need industry English training with AI? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Học tiếng Anh với",
+ "dong_duoi": "AI hiệu quả hơn",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=GaAoU_Br71M",
+   "luot_xem": 286379,
+   "tieu_de": "How to Learn Languages More Effectively with Claude (3 Easy Methods)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=xRTlQhXDKtQ",
+   "luot_xem": 133596,
+   "tieu_de": "Practice Effective English Reflexes with ChatGPT (Step-by-Step Instructions + Sample Prompts) | M...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

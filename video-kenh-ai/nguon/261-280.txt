@@ -1,6 +1,6 @@
 ## 261 | Cho AI đọc tin nhắn Zalo và tóm tắt mỗi tối
 B: Zalo nhiều nhóm quá, AI tóm giúp mỗi tối được không anh? | Too many Zalo groups. Can AI summarize nightly? | Tóm Zalo | dien-thoai
-A: Video dùng n8n tạo chatbot Zalo cá nhân có hơn một trăm bảy mươi nghìn lượt xem. Người Việt sống trên Zalo. | An n8n personal Zalo chatbot video has 170K+ views. Vietnam lives on Zalo. | 172k view | bieu-do | | 172k
+A: Video dùng n8n tạo chatbot Zalo cá nhân có hơn 170 nghìn lượt xem. Người Việt sống trên Zalo. | An n8n personal Zalo chatbot video has 170K+ views. Vietnam lives on Zalo. | 172k view | bieu-do | | 172k
 A: Javis có bộ Zalo riêng: đọc, tìm hội thoại, và tóm tắt theo nhóm. | Javis has a Zalo pack: read, search, summarize by group. | Bộ Zalo | chip-ai
 B: Tóm kiểu gì cho dễ đọc? | Summarize how? | Cách tóm | trang
 A: Mỗi nhóm ba dòng: việc đã chốt, việc cần mình trả lời, việc có hạn chót. | Three lines per group: decided, needs reply, deadlines. | Ba dòng | cau-thang | Đã chốt;Cần trả lời;Hạn chót
@@ -10,8 +10,8 @@ A: Chỉ gửi khi người yêu cầu, và phải đúng nhóm. Tên trùng th�
 B: Cần AI xử lý Zalo cho công ty, nhắn CoreSol. | Need AI for company Zalo? Message CoreSol. | CoreSol | toa-nha
 ## 262 | AI trả lời khách Zalo tự động
 B: Cho AI trả lời khách trên Zalo tự động có ổn không anh? | Auto-replying customers on Zalo with AI. OK? | Zalo tự động | dien-thoai
-A: Video chatbot Zalo trợ lý ảo tự trả lời theo kịch bản có gần hai mươi bảy nghìn lượt xem. | A scripted Zalo auto-reply bot video has nearly 27K views. | 27k view | bieu-do | | 27k
-A: Video tạo bot Zalo miễn phí nối n8n cũng hơn hai mươi lăm nghìn. Nhu cầu đều đặn. | A free Zalo bot with n8n video has 25K+ too. Steady demand. | 25k view | bieu-do | | 25k
+A: Video chatbot Zalo trợ lý ảo tự trả lời theo kịch bản có gần 27 nghìn lượt xem. | A scripted Zalo auto-reply bot video has nearly 27K views. | 27k view | bieu-do | | 27k
+A: Video tạo bot Zalo miễn phí nối n8n cũng hơn 25 nghìn. Nhu cầu đều đặn. | A free Zalo bot with n8n video has 25K+ too. Steady demand. | 25k view | bieu-do | | 25k
 B: Câu nào nên cho AI trả lời? | Which questions should AI answer? | Câu nào | trang
 A: Giờ mở cửa, địa chỉ, tình trạng đơn, câu hỏi lặp lại. | Hours, address, order status, repeat questions. | Câu lặp lại | cau-thang | Giờ mở;Địa chỉ;Đơn hàng
 A: Câu có giá, khuyến mãi, bảo hành thì chuyển người, hoặc qua cổng tiền. | Prices, promos, warranties go to a person or the money gate. | Chuyển người | nguoi
@@ -20,7 +20,7 @@ A: Khách chỉ khó chịu khi máy trả lời sai hoặc vòng vo. Nhanh và 
 B: Cần chatbot Zalo cho doanh nghiệp, tìm CoreSol. | Need a Zalo chatbot? Find CoreSol. | CoreSol | toa-nha
 ## 263 | Nối AI với phần mềm bán hàng Việt qua MCP
 B: MCP là gì mà nối được AI với phần mềm bán hàng anh? | What is MCP and how does it connect sales software? | MCP | chip-ai
-A: Video giải thích MCP, API và CLI cho người mới có gần một trăm nghìn lượt xem. | An MCP vs API vs CLI explainer has nearly 100K views. | 97k view | bieu-do | | 97k
+A: Video giải thích MCP, API và CLI cho người mới có gần 100 nghìn lượt xem. | An MCP vs API vs CLI explainer has nearly 100K views. | 97k view | bieu-do | | 97k
 A: MCP như ổ cắm chung. Phần mềm nào có ổ cắm thì AI cắm vào đọc được số. | MCP is a universal socket. Plug in, AI reads the numbers. | Ổ cắm chung | pin
 B: Javis dùng MCP để làm gì? | What does Javis use MCP for? | Javis | chip-ai
 A: Đọc doanh thu, quảng cáo, lịch hẹn từ nơi bạn đã nối, rồi báo cáo bằng số thật. | Reading sales, ads, appointments, then reporting real numbers. | Số thật | bieu-do
@@ -30,7 +30,7 @@ A: Chưa nhiều. Có thì cắm, chưa có thì tự dựng một MCP nhỏ đ�
 B: Cần nối AI với phần mềm công ty, nhắn CoreSol. | Need AI connected to your software? Message CoreSol. | CoreSol | toa-nha
 ## 264 | Video affiliate Shopee bằng AI chỉ với điện thoại
 B: Làm video affiliate Shopee bằng AI chỉ với điện thoại được không anh? | Shopee affiliate videos with AI on just a phone? | Affiliate Shopee | dien-thoai
-A: Video làm video affiliate cho Facebook, X, Shopee chỉ bằng điện thoại có hơn hai trăm năm mươi nghìn lượt xem. | A phone-only affiliate video tutorial has 250K+ views. | 250k view | bieu-do | | 250k
+A: Video làm video affiliate cho Facebook, X, Shopee chỉ bằng điện thoại có hơn 250 nghìn lượt xem. | A phone-only affiliate video tutorial has 250K+ views. | 250k view | bieu-do | | 250k
 A: Được. Điện thoại đủ để viết kịch bản, tạo giọng, ghép phụ đề. | Yes. Phones handle scripts, voice, subtitles. | Đủ dùng | muc-tieu
 B: Vậy khó ở đâu? | Where's the hard part? | Khó ở đâu | khien
 A: Làm nhiều mà không lặp. Nền tảng ghét video giống nhau hàng loạt. | Volume without repetition. Platforms hate clones. | Không lặp | sao
@@ -39,39 +39,39 @@ B: Có cần quay sản phẩm thật? | Film real products? | Quay thật | tay
 A: Nên có vài cảnh thật. Người xem tin hình thật hơn hình dựng hoàn toàn. | A few real shots help. Real footage earns trust. | Cảnh thật | nguoi
 B: Cần dây chuyền video bán hàng, tìm CoreSol. | Need a sales video pipeline? Find CoreSol. | CoreSol | toa-nha
 ## 265 | Trợ lý AI 40 dòng Python: tự làm được không
-B: Trợ lý AI chỉ bốn mươi dòng code, thật không anh? | An AI assistant in 40 lines of code? | 40 dòng | chip-ai | | 40
-A: Video lập trình trợ lý ảo bằng Python bốn mươi dòng có hơn một trăm sáu mươi nghìn lượt xem. | A 40-line Python assistant video has 160K+ views. | 166k view | bieu-do | | 166k
-A: Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần năm mươi bảy nghìn. | An OpenAI API Vietnamese chatbot video has nearly 57K too. | 57k view | bieu-do | | 57k
+B: Trợ lý AI chỉ 40 dòng code, thật không anh? | An AI assistant in 40 lines of code? | 40 dòng | chip-ai | | 40
+A: Video lập trình trợ lý ảo bằng Python 40 dòng có hơn 160 nghìn lượt xem. | A 40-line Python assistant video has 160K+ views. | 166k view | bieu-do | | 166k
+A: Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần 57 nghìn. | An OpenAI API Vietnamese chatbot video has nearly 57K too. | 57k view | bieu-do | | 57k
 B: Vậy ai cũng làm được? | So anyone can? | Ai cũng làm | nguoi
-A: Bản chạy được thì có. Bốn mươi dòng gọi API, nhận câu trả lời, in ra. | A working version, yes. Call the API, get a reply, print. | Bản đầu | tay
+A: Bản chạy được thì có. 40 dòng gọi API, nhận câu trả lời, in ra. | A working version, yes. Call the API, get a reply, print. | Bản đầu | tay
 A: Thứ làm nó hữu ích là phần sau: nhớ ngữ cảnh, dùng công cụ, giới hạn chi phí. | What makes it useful: memory, tools, cost limits. | Phần sau | cau-thang | Nhớ;Công cụ;Chi phí
 B: Có nên tự viết không? | Should I build it? | Tự viết? | bong-den
 A: Nên viết một lần để hiểu. Dùng hằng ngày thì chọn khung có sẵn như Javis. | Build once to learn. For daily use, pick a framework. | Viết để hiểu | muc-tieu
 B: Cần trợ lý AI riêng cho công ty, nhắn CoreSol. | Need a custom company assistant? Message CoreSol. | CoreSol | toa-nha
 ## 266 | Làm video Veo 3 miễn phí bằng Gemini: giới hạn thật
-B: Làm video Veo ba miễn phí qua Gemini được không anh? | Free Veo 3 videos through Gemini? | Veo miễn phí | may
-A: Video tạo video Veo ba miễn phí bằng Gemini có hơn tám mươi nghìn lượt xem. | A free Veo 3 via Gemini video has 80K+ views. | 81k view | bieu-do | | 81k
-A: Video giải thích Veo ba trong hai phút có hơn hai trăm ba mươi nghìn. Ai cũng muốn thử. | A two-minute Veo 3 explainer has 230K+. Everyone wants to try. | 234k view | bieu-do | | 234k
+B: Làm video Veo 3 miễn phí qua Gemini được không anh? | Free Veo 3 videos through Gemini? | Veo miễn phí | may
+A: Video tạo video Veo 3 miễn phí bằng Gemini có hơn 80 nghìn lượt xem. | A free Veo 3 via Gemini video has 80K+ views. | 81k view | bieu-do | | 81k
+A: Video giải thích Veo 3 trong hai phút có hơn 230 nghìn. Ai cũng muốn thử. | A two-minute Veo 3 explainer has 230K+. Everyone wants to try. | 234k view | bieu-do | | 234k
 B: Miễn phí thì giới hạn sao? | Free limits? | Giới hạn | khien
-A: Số lượt rất ít. Bên Flow, tài khoản thường năm mươi tín dụng một ngày, mỗi cảnh mười tín dụng. | Very few. Flow free gives 50 daily credits; 10 per scene. | 5 cảnh/ngày | dong-ho | | 5
+A: Số lượt rất ít. Bên Flow, tài khoản thường 50 tín dụng một ngày, mỗi cảnh 10 tín dụng. | Very few. Flow free gives 50 daily credits; 10 per scene. | 5 cảnh/ngày | dong-ho | | 5
 A: Tức là khoảng năm cảnh tám giây mỗi ngày. Đủ thử, chưa đủ làm kênh. | About five 8-second scenes a day. Enough to try, not to run a channel. | Đủ thử | muc-tieu
 B: Muốn làm đều thì sao? | For regular output? | Làm đều | tien
 A: Gói trả phí, hoặc xen clip vẽ bằng code như kênh này để giảm tín dụng. | Paid plans, or mix in code-drawn clips like this channel. | Xen vẽ code | chip-ai
 B: Cần kế hoạch video AI tiết kiệm, tìm CoreSol. | Need a cost-smart AI video plan? Find CoreSol. | CoreSol | toa-nha
 ## 267 | Video Veo 3.1 từ 8 giây lên hơn 1 phút
 B: Veo mỗi lần chỉ ra tám giây, làm clip dài sao anh? | Veo makes 8 seconds. How to go longer? | 8 giây | dong-ho | | 8
-A: Video làm video Veo ba chấm một từ tám giây lên hơn một phút có hơn một trăm nghìn lượt xem. | An 8-seconds-to-1-minute Veo 3.1 video has 100K+ views. | 102k view | bieu-do | | 102k
-A: Video làm clip AI dài một đến mười phút đồng nhất nhân vật có gần một trăm chín mươi nghìn. | A 1-to-10-minute consistent character video has nearly 190K. | 190k view | bieu-do | | 190k
+A: Video làm video Veo 3 từ tám giây lên hơn một phút có hơn 100 nghìn lượt xem. | An 8-seconds-to-1-minute Veo 3.1 video has 100K+ views. | 102k view | bieu-do | | 102k
+A: Video làm clip AI dài một đến 10 phút đồng nhất nhân vật có gần 190 nghìn. | A 1-to-10-minute consistent character video has nearly 190K. | 190k view | bieu-do | | 190k
 B: Cách ghép là gì? | How to stitch? | Cách ghép | cau-thang
 A: Chia kịch bản thành nhiều cảnh tám giây, giữ mô tả nhân vật giống hệt nhau. | Split into 8-second scenes with identical character descriptions. | Giữ nhân vật | nguoi
-A: Bên mình một clip Flow chín cảnh, tức hơn một phút, tốn gần một trăm tín dụng. | Our Flow clip is nine scenes, over a minute, about 100 credits. | 9 cảnh | tien | | 9
+A: Bên mình một clip Flow chín cảnh, tức hơn một phút, tốn gần 100 tín dụng. | Our Flow clip is nine scenes, over a minute, about 100 credits. | 9 cảnh | tien | | 9
 B: Khó nhất là gì? | Hardest part? | Khó nhất | khien
 A: Nhân vật đổi mặt giữa các cảnh. Mô tả càng cụ thể, càng ít lệch. | Faces drift between scenes. Specific descriptions reduce it. | Mô tả cụ thể | bong-den
 B: Cần video AI dài cho doanh nghiệp, nhắn CoreSol. | Need long AI videos? Message CoreSol. | CoreSol | toa-nha
 ## 268 | Gemini trong Google Docs, Gmail: dùng thật
 B: Gemini trong Google Docs với Gmail dùng được việc gì anh? | What can Gemini do in Docs and Gmail? | Gemini Workspace | trang
-A: Video AI cho Google Docs, Slides và Gmail có gần một trăm nghìn lượt xem. | An AI for Docs, Slides and Gmail video has nearly 100K views. | 99k view | bieu-do | | 99k
-A: Video hướng dẫn trọn bộ AI trong Google Workspace cũng gần một trăm nghìn. | A full Workspace AI tutorial has nearly 100K too. | 98k view | bieu-do | | 98k
+A: Video AI cho Google Docs, Slides và Gmail có gần 100 nghìn lượt xem. | An AI for Docs, Slides and Gmail video has nearly 100K views. | 99k view | bieu-do | | 99k
+A: Video hướng dẫn trọn bộ AI trong Google Workspace cũng gần 100 nghìn. | A full Workspace AI tutorial has nearly 100K too. | 98k view | bieu-do | | 98k
 B: Việc nào tiện nhất? | Most useful? | Tiện nhất | muc-tieu
 A: Tóm chuỗi email dài, soạn nháp trả lời, và viết lại văn bản cho gọn. | Summarizing threads, drafting replies, tightening text. | Ba việc | cau-thang | Tóm email;Soạn nháp;Viết gọn
 A: Lợi lớn là nó nằm sẵn trong chỗ bạn làm việc, không phải chép qua lại. | The big win: it lives where you work. No copy-paste. | Nằm sẵn | ghim
@@ -79,18 +79,18 @@ B: Văn bản hành chính có dùng được không? | Formal documents? | Văn
 A: Soạn nháp được, nhưng thể thức, số hiệu, chữ ký thì người kiểm. | Drafts yes; format, numbering, signatures need a person. | Người kiểm | nguoi
 B: Cần đưa AI vào Google Workspace công ty, tìm CoreSol. | Need AI in your Workspace? Find CoreSol. | CoreSol | toa-nha
 ## 269 | Website tự chấm điểm bằng AI trong 10 phút
-B: Dựng web tự chấm điểm bằng AI trong mười phút, có thật không anh? | An AI self-grading website in 10 minutes? | Web chấm điểm | dia-cau
-A: Video dựng website tự chấm điểm bằng AI trong mười phút có gần bốn mươi bảy nghìn lượt xem. | A 10-minute AI grading website video has nearly 47K views. | 47k view | bieu-do | | 47k
+B: Dựng web tự chấm điểm bằng AI trong 10 phút, có thật không anh? | An AI self-grading website in 10 minutes? | Web chấm điểm | dia-cau
+A: Video dựng website tự chấm điểm bằng AI trong 10 phút có gần 47 nghìn lượt xem. | A 10-minute AI grading website video has nearly 47K views. | 47k view | bieu-do | | 47k
 A: Bản đầu thì có. AI viết giao diện, câu hỏi, và phần chấm. | A first version, yes. AI writes UI, questions, grading. | Bản đầu | tay
 B: Doanh nghiệp dùng vào việc gì? | Business uses? | Dùng gì | toa-nha
 A: Kiểm tra nhân viên mới về sản phẩm, quy trình, bảng giá. | Testing new staff on products, processes, prices. | Kiểm tra nhân viên | nguoi
-A: Giống hai mươi câu bẫy mình dùng thử chatbot, nhưng cho người. | Like my 20 chatbot trap questions, but for people. | Như câu bẫy | muc-tieu
+A: Giống 20 câu bẫy mình dùng thử chatbot, nhưng cho người. | Like my 20 chatbot trap questions, but for people. | Như câu bẫy | muc-tieu
 B: Cần lưu ý gì? | Watch out for? | Lưu ý | khien
 A: Đáp án phải do người duyệt. AI chấm theo đáp án sai thì cả bài sai. | Answers need human approval. Wrong keys ruin everything. | Người duyệt đáp án | khien
 B: Cần web đào tạo nội bộ bằng AI, nhắn CoreSol. | Need an AI training site? Message CoreSol. | CoreSol | toa-nha
 ## 270 | Chatbot Messenger cho shop Việt bằng AI
 B: Shop bán trên Facebook có nên dùng chatbot AI không anh? | Should Facebook shops use AI chatbots? | Chatbot Messenger | dien-thoai
-A: Video hướng dẫn chatbot AI trong một phần mềm bán hàng Việt có gần một triệu lượt xem. | A Vietnamese sales software chatbot tutorial has nearly 1M views. | 990k view | bieu-do | | 990k
+A: Video hướng dẫn chatbot AI trong một phần mềm bán hàng Việt có gần 1 triệu lượt xem. | A Vietnamese sales software chatbot tutorial has nearly 1M views. | 990k view | bieu-do | | 990k
 A: Chủ shop rất cần, vì tin nhắn đến cả đêm. | Shop owners need it; messages arrive all night. | Tin cả đêm | trang
 B: Bot làm được gì? | What can it do? | Làm được gì | chip-ai
 A: Chào khách, hỏi nhu cầu, gửi ảnh và giá đúng bảng, ghi số điện thoại. | Greet, ask needs, send photos and listed prices, collect phones. | Bốn việc | cau-thang | Chào;Hỏi nhu cầu;Gửi giá;Ghi số
@@ -100,7 +100,7 @@ A: Bot nhận ra và chuyển người ngay. Đừng để bot cãi khách. | Th
 B: Cần chatbot cho shop, tìm CoreSol. | Need a shop chatbot? Find CoreSol. | CoreSol | toa-nha
 ## 271 | Cảnh giác lừa đảo CapCut Pro bản lậu
 B: Có người rủ cài CapCut Pro miễn phí, có sao không anh? | Someone offers free CapCut Pro. Risky? | CapCut Pro lậu | khien
-A: Phóng sự bị chiếm đoạt iPhone vì cài CapCut Pro có gần hai trăm nghìn lượt xem. | A report on iPhones hijacked via CapCut Pro has nearly 200K views. | 199k view | bieu-do | | 199k
+A: Phóng sự bị chiếm đoạt iPhone vì cài CapCut Pro có gần 200 nghìn lượt xem. | A report on iPhones hijacked via CapCut Pro has nearly 200K views. | 199k view | bieu-do | | 199k
 A: Kẻ gian dụ đăng nhập tài khoản lạ để mở khóa Pro, rồi khóa luôn máy bạn. | Scammers lure you into a foreign account, then lock your phone. | Khóa máy | dien-thoai
 B: Dấu hiệu nhận biết? | Warning signs? | Dấu hiệu | bong-den
 A: Bảo bạn đăng nhập tài khoản của họ, hoặc cài từ link ngoài cửa hàng ứng dụng. | Asking you to log into their account or install outside the store. | Hai dấu hiệu | cau-thang | Tài khoản lạ;Link ngoài
@@ -110,7 +110,7 @@ A: Liên hệ hãng ngay, đổi mật khẩu, báo ngân hàng nếu có liên 
 B: Cần đào tạo nhân viên an toàn số, nhắn CoreSol. | Need digital safety training? Message CoreSol. | CoreSol | toa-nha
 ## 272 | Bạn mới dùng 20% tính năng Gemini
 B: Em dùng Gemini hằng ngày, còn tính năng gì em bỏ sót không anh? | I use Gemini daily. What am I missing? | 20% tính năng | chip-ai | | 20%
-A: Video bạn chỉ mới dùng hai mươi phần trăm tính năng Gemini có hơn một trăm nghìn lượt xem. | A you-only-use-20%-of-Gemini video has 100K+ views. | 102k view | bieu-do | | 102k
+A: Video bạn chỉ mới dùng 20% tính năng Gemini có hơn 100 nghìn lượt xem. | A you-only-use-20%-of-Gemini video has 100K+ views. | 102k view | bieu-do | | 102k
 A: Phần nhiều người bỏ sót: đọc file dài, nghiên cứu sâu, và nối với Google Drive. | Commonly missed: long files, deep research, Drive integration. | Ba phần | cau-thang | File dài;Nghiên cứu;Drive
 B: Nghiên cứu sâu là gì? | Deep research? | Nghiên cứu sâu | bong-den
 A: Nó tự tìm nhiều nguồn và viết báo cáo có link. Bạn vẫn phải bấm kiểm vài link. | It searches many sources and writes a linked report. Still check links. | Có link | ghim
@@ -120,8 +120,8 @@ A: Khi tài liệu nằm trong Google, và cần tóm nhanh. | When documents li
 B: Cần tận dụng hết AI trong công ty, tìm CoreSol. | Want full use of AI at work? Find CoreSol. | CoreSol | toa-nha
 ## 273 | AI làm việc với Google Sheets của công ty
 B: AI làm việc với Google Sheets của công ty được tới đâu anh? | How far can AI go with company Google Sheets? | Google Sheets | bieu-do
-A: Video dùng AI trong Google Sheets làm việc thông minh hơn có hơn một trăm hai mươi nghìn lượt xem. | A smarter Google Sheets AI video has 120K+ views. | 121k view | bieu-do | | 121k
-A: Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn sáu mươi lăm nghìn. | A Gemini-Sheets live dashboard video has 65K+ too. | 65k view | bieu-do | | 65k
+A: Video dùng AI trong Google Sheets làm việc thông minh hơn có hơn 120 nghìn lượt xem. | A smarter Google Sheets AI video has 120K+ views. | 121k view | bieu-do | | 121k
+A: Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn 65 nghìn. | A Gemini-Sheets live dashboard video has 65K+ too. | 65k view | bieu-do | | 65k
 B: Việc nào làm được? | Which tasks? | Việc nào | cau-thang
 A: Viết công thức, làm sạch dữ liệu, tóm tắt bảng, vẽ biểu đồ. | Formulas, cleaning, summaries, charts. | Bốn việc | cau-thang | Công thức;Làm sạch;Tóm tắt;Biểu đồ
 A: Báo cáo tuần thì cho AI đọc bảng, so với tuần trước, viết ba dòng nhận xét. | Weekly reports: AI reads, compares to last week, writes three lines. | So tuần trước | dong-ho
@@ -130,8 +130,8 @@ A: Cho AI quyền xem, viết kết quả ra trang mới. Bảng gốc giữ ngu
 B: Cần tự động báo cáo từ Sheets, nhắn CoreSol. | Need Sheets reports automated? Message CoreSol. | CoreSol | toa-nha
 ## 274 | AI viết bài SEO tiếng Việt và cách soát đạo văn
 B: AI viết bài SEO tiếng Việt có bị coi là đạo văn không anh? | Is AI Vietnamese SEO writing plagiarism? | Đạo văn | trang
-A: Video kiểm đạo văn và phát hiện AI miễn phí có hơn năm mươi lăm nghìn lượt xem. Người viết đang lo. | A free plagiarism and AI detection video has 55K+ views. | 56k view | bieu-do | | 56k
-A: Video bảy cách dùng Gemini cho người mới cũng hơn một trăm nghìn. Ai cũng đang thử viết bằng AI. | A seven-ways-to-use-Gemini video has 100K+. Everyone's trying. | 110k view | bieu-do | | 110k
+A: Video kiểm đạo văn và phát hiện AI miễn phí có hơn 55 nghìn lượt xem. Người viết đang lo. | A free plagiarism and AI detection video has 55K+ views. | 56k view | bieu-do | | 56k
+A: Video bảy cách dùng Gemini cho người mới cũng hơn 100 nghìn. Ai cũng đang thử viết bằng AI. | A seven-ways-to-use-Gemini video has 100K+. Everyone's trying. | 110k view | bieu-do | | 110k
 B: Vậy viết sao cho an toàn? | Write safely how? | An toàn | khien
 A: Cho AI dàn ý và nháp, người thêm trải nghiệm thật, số liệu riêng của công ty. | AI outlines and drafts; humans add real experience and company data. | Thêm trải nghiệm | nguoi
 A: Bài có thông tin riêng thì không trùng ai. Đó cũng là thứ Google thích. | Unique information avoids duplication. Google likes it too. | Thông tin riêng | muc-tieu
@@ -140,7 +140,7 @@ A: Theo dõi Search Console từng bài. Bài không lên sau vài tuần thì v
 B: Cần SEO bằng AI đúng cách, tìm CoreSol. | Need AI SEO done right? Find CoreSol. | CoreSol | toa-nha
 ## 275 | Tạo nhân vật hoạt hình nói chuyện từ ảnh tĩnh
 B: Biến ảnh tĩnh thành nhân vật hoạt hình biết nói, làm sao anh? | Turn a still image into a talking cartoon? | Ảnh biết nói | nguoi
-A: Video tạo nhân vật hoạt hình nói chuyện bằng AI miễn phí có hơn sáu trăm hai mươi nghìn lượt xem. | A free talking cartoon character video has 620K+ views. | 628k view | bieu-do | | 628k
+A: Video tạo nhân vật hoạt hình nói chuyện bằng AI miễn phí có hơn 620 nghìn lượt xem. | A free talking cartoon character video has 620K+ views. | 628k view | bieu-do | | 628k
 A: Cách chung: ảnh nhân vật, file giọng, công cụ khớp khẩu hình. | Recipe: a character image, a voice file, a lip-sync tool. | Ba thứ | cau-thang | Ảnh;Giọng;Khớp miệng
 B: Giọng lấy ở đâu? | Voice from where? | Giọng | chip-ai
 A: Như kênh này: VieNeu đọc tiếng Việt trên máy nhà, hai giọng nam nữ. | Like here: VieNeu reads Vietnamese at home, male and female. | VieNeu | nha
@@ -150,8 +150,8 @@ A: Không, trừ khi có đồng ý. Tự vẽ nhân vật là chắc nhất. | 
 B: Cần nhân vật hoạt hình cho thương hiệu, nhắn CoreSol. | Need a brand cartoon character? Message CoreSol. | CoreSol | toa-nha
 ## 276 | ChatGPT, Gemini hay Claude: chọn theo việc
 B: Thấy người bỏ ChatGPT sang Gemini, người sang Claude, em nên theo ai anh? | Some switch to Gemini, some to Claude. Who to follow? | Theo ai | chip-ai
-A: Video vì sao nhiều người bỏ ChatGPT sang Gemini có hơn hai trăm tám mươi nghìn lượt xem. | A leaving-ChatGPT-for-Gemini video has 280K+ views. | 285k view | bieu-do | | 285k
-A: Video thử cả ba để bạn khỏi thử có hơn hai trăm mười nghìn. | A tested-all-three video has 210K+. | 218k view | bieu-do | | 218k
+A: Video vì sao nhiều người bỏ ChatGPT sang Gemini có hơn 280 nghìn lượt xem. | A leaving-ChatGPT-for-Gemini video has 280K+ views. | 285k view | bieu-do | | 285k
+A: Video thử cả ba để bạn khỏi thử có hơn 210 nghìn. | A tested-all-three video has 210K+. | 218k view | bieu-do | | 218k
 B: Vậy chọn sao? | How to choose? | Chọn sao | muc-tieu
 A: Đừng theo người. Theo việc của bạn và thử cùng một đề. | Don't follow people. Follow your tasks and test the same prompt. | Theo việc | tay
 A: Mình dùng Claude Code cho dây chuyền, Gemini cho tài liệu Google, ChatGPT cho ảnh. | Claude Code for pipelines, Gemini for Google docs, ChatGPT for images. | Mỗi việc một AI | cau-thang | Claude;Gemini;ChatGPT
@@ -160,8 +160,8 @@ A: Bản miễn phí đủ cho nhiều việc. Chỉ trả cho cái bạn dùng 
 B: Cần chọn AI cho từng việc, tìm CoreSol. | Need AI matched to tasks? Find CoreSol. | CoreSol | toa-nha
 ## 277 | AI quản lý lịch hẹn qua Zalo
 B: Khách đặt lịch qua Zalo lộn xộn quá, AI giúp được không anh? | Zalo bookings are chaos. Can AI help? | Lịch hẹn Zalo | dong-ho
-A: Video chatbot Zalo bằng n8n có hơn một trăm bảy mươi nghìn lượt xem. Đặt lịch là việc hay làm nhất. | An n8n Zalo chatbot video has 170K+ views. Booking is top use. | 172k view | bieu-do | | 172k
-A: Video hẹn giờ cho AI tự chạy việc cũng hơn hai mươi nghìn. | A schedule-AI-tasks video has 20K+ too. | 23k view | bieu-do | | 23k
+A: Video chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Đặt lịch là việc hay làm nhất. | An n8n Zalo chatbot video has 170K+ views. Booking is top use. | 172k view | bieu-do | | 172k
+A: Video hẹn giờ cho AI tự chạy việc cũng hơn 20 nghìn. | A schedule-AI-tasks video has 20K+ too. | 23k view | bieu-do | | 23k
 B: Quy trình thế nào? | The flow? | Quy trình | cau-thang
 A: Khách nhắn, AI hỏi ngày giờ, kiểm lịch trống, ghi vào lịch, nhắc trước một ngày. | Customer messages, AI asks time, checks slots, books, reminds a day ahead. | Bốn bước | cau-thang | Hỏi giờ;Kiểm lịch;Ghi lịch;Nhắc
 A: Javis có lịch nhắc sẵn, nhưng chỉ tạo khi lịch và kênh báo đã nối đủ. | Javis has reminders, created only when calendar and channels are connected. | Nối đủ mới tạo | khien
@@ -170,8 +170,8 @@ A: AI đề xuất giờ khác, không tự dời lịch khách đã chốt. | A
 B: Cần đặt lịch tự động qua Zalo, nhắn CoreSol. | Need Zalo booking automated? Message CoreSol. | CoreSol | toa-nha
 ## 278 | Tự dựng MCP cho phần mềm nội bộ
 B: Phần mềm nội bộ của công ty có nối AI được không anh? | Can in-house software connect to AI? | Phần mềm nội bộ | toa-nha
-A: Video hỏi MCP có thay API không, giải thích dễ hiểu, có hơn bảy mươi nghìn lượt xem. | An MCP-vs-API explainer has 70K+ views. | 71k view | bieu-do | | 71k
-A: Video giải thích MCP và cách nối máy chủ MCP cũng hơn sáu mươi nghìn. | An MCP server setup video has 60K+ too. | 63k view | bieu-do | | 63k
+A: Video hỏi MCP có thay API không, giải thích dễ hiểu, có hơn 70 nghìn lượt xem. | An MCP-vs-API explainer has 70K+ views. | 71k view | bieu-do | | 71k
+A: Video giải thích MCP và cách nối máy chủ MCP cũng hơn 60 nghìn. | An MCP server setup video has 60K+ too. | 63k view | bieu-do | | 63k
 B: Tự dựng có khó không? | Hard to build? | Khó không | chip-ai
 A: Nếu phần mềm có API, một MCP nhỏ chỉ là lớp bọc vài chức năng đọc. | With an API, a small MCP just wraps a few read functions. | Lớp bọc | cau-thang
 A: Bắt đầu bằng quyền chỉ đọc: doanh thu, tồn kho, đơn hàng. | Start read-only: sales, inventory, orders. | Chỉ đọc trước | khien | Doanh thu;Tồn kho;Đơn hàng
@@ -180,8 +180,8 @@ A: Khi đọc đã chạy ổn, và việc ghi có người duyệt hoặc có c
 B: Cần nối AI với phần mềm nội bộ, tìm CoreSol. | Need AI connected in-house? Find CoreSol. | CoreSol | toa-nha
 ## 279 | AI điều khiển máy tính ở nhà từ điện thoại
 B: Ngồi quán cà phê mà ra lệnh máy ở nhà làm việc được không anh? | Command your home PC from a café? | Từ xa | dien-thoai
-A: Video dựng nhân viên AI chạy suốt, tự nhắn tin qua Telegram, có hơn bốn mươi nghìn lượt xem. | A 24/7 AI employee on Telegram video has 40K+ views. | 40k view | bieu-do | | 40k
-A: Video trợ lý AI trên Telegram bằng n8n cũng hơn năm mươi hai nghìn. | A Telegram n8n assistant video has 52K+ too. | 53k view | bieu-do | | 53k
+A: Video dựng nhân viên AI chạy suốt, tự nhắn tin qua Telegram, có hơn 40 nghìn lượt xem. | A 24/7 AI employee on Telegram video has 40K+ views. | 40k view | bieu-do | | 40k
+A: Video trợ lý AI trên Telegram bằng n8n cũng hơn 52 nghìn. | A Telegram n8n assistant video has 52K+ too. | 53k view | bieu-do | | 53k
 B: Anh làm thật chưa? | Do you actually do it? | Làm thật | nguoi
 A: Hằng ngày. Kênh này dựng bằng phiên điều khiển từ xa chạy trên máy nhà. | Daily. This channel is built via a remote session on the home PC. | Hằng ngày | nha
 A: Mình ra lệnh, máy nhà đọc giọng, xuất clip, đẩy kết quả lên git. | I command; the PC voices, exports, pushes to git. | Ba việc | cau-thang | Đọc giọng;Xuất clip;Đẩy git
@@ -190,8 +190,8 @@ A: Máy nhà phải bật. Và mỗi lần mở quyền vào thư mục đều c
 B: Cần hệ thống làm việc từ xa bằng AI, nhắn CoreSol. | Need remote AI work setups? Message CoreSol. | CoreSol | toa-nha
 ## 280 | Bộ công cụ AI cho doanh nghiệp Việt 2027
 B: Năm tới doanh nghiệp Việt nên có bộ công cụ AI gì anh? | What AI toolkit should Vietnamese firms have next year? | Bộ công cụ 2027 | toa-nha
-A: Video kể cách dùng AI để học và làm năm hai không hai sáu có hơn năm trăm bảy mươi nghìn lượt xem. | A how-I-use-AI-in-2026 video has 570K+ views. | 575k view | bieu-do | | 575k
-A: Video khi nào dùng Gemini, khi nào dùng Claude, dùng MCP thế nào, hơn một trăm ba mươi nghìn. | A Gemini vs Claude and MCP video has 130K+. | 132k view | bieu-do | | 132k
+A: Video kể cách dùng AI để học và làm năm hai không hai sáu có hơn 570 nghìn lượt xem. | A how-I-use-AI-in-2026 video has 570K+ views. | 575k view | bieu-do | | 575k
+A: Video khi nào dùng Gemini, khi nào dùng Claude, dùng MCP thế nào, hơn 130 nghìn. | A Gemini vs Claude and MCP video has 130K+. | 132k view | bieu-do | | 132k
 B: Vậy bộ đó gồm gì? | So what's in it? | Gồm gì | cau-thang
 A: Một trợ lý chung, một chatbot khách hàng, và một dây chuyền nội dung. | A general assistant, a customer chatbot, a content pipeline. | Ba món | cau-thang | Trợ lý;Chatbot;Nội dung
 A: Cộng với MCP nối phần mềm bán hàng để AI đọc số thật. | Plus MCP to sales software so AI reads real numbers. | MCP | chip-ai

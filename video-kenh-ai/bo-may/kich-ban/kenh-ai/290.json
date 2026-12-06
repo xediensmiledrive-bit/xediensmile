@@ -1,0 +1,124 @@
+{
+ "ten": "Chia sẻ cách viết prompt 5 tầng",
+ "so_de": 290,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Prompt viết kịch bản chạm cảm xúc thì làm sao anh?",
+   "giong": "nu",
+   "loi_en": "How to prompt for emotional scripts?",
+   "tieu_de": "Prompt 5 tầng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video năm tầng viết prompt giúp ChatGPT viết kịch bản chạm cảm xúc có hơn 630 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A five-layer prompting for emotional scripts video has 630K+ views.",
+   "tieu_de": "630k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "630k"
+  },
+  {
+   "loi": "Cách của mình cho kịch bản kênh này cũng có tầng.",
+   "giong": "nam",
+   "loi_en": "My scripts for this channel are layered too.",
+   "tieu_de": "Có tầng",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Gồm những tầng nào?",
+   "giong": "nu",
+   "loi_en": "Which layers?",
+   "tieu_de": "Các tầng",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Đề có căn cứ, người xem là ai, hai giọng hỏi đáp, số liệu thật, câu chốt.",
+   "giong": "nam",
+   "loi_en": "Proven topic, audience, two-voice Q&A, real data, call to action.",
+   "tieu_de": "Năm tầng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Căn cứ",
+    "Người xem",
+    "Hỏi đáp"
+   ]
+  },
+  {
+   "loi": "Tầng quan trọng nhất là căn cứ. Đề không có video thắng thì thay đề.",
+   "giong": "nam",
+   "loi_en": "The key layer is evidence. No winning video, new topic.",
+   "tieu_de": "Căn cứ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Vậy prompt có dài không?",
+   "giong": "nu",
+   "loi_en": "Long prompts?",
+   "tieu_de": "Dài không",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Luật để trong skill, prompt mỗi lần chỉ cần tên đề. Video khóa viết prompt cũng gần 90 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "Rules live in the skill; each prompt is just a topic. A prompting course has nearly 90K views.",
+   "tieu_de": "88k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "88k"
+  },
+  {
+   "loi": "Cần quy trình viết kịch bản bằng AI, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI scripting workflow? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=PS_cHuXPKWc",
+   "luot_xem": 630148,
+   "tieu_de": "5 tầng viết prompt AI chuẩn – giúp ChatGPT viết kịch bản hay, chạm cảm xúc",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=IP_sg5rcALY",
+   "luot_xem": 87902,
+   "tieu_de": "x10 Prompt Quality | Prompt Writing Course For Beginners (From Basic To Advanced)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

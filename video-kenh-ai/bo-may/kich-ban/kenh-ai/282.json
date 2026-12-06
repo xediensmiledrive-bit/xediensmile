@@ -1,0 +1,119 @@
+{
+ "ten": "Việc lặp lại người xem hay gửi: chuyển dữ liệu giữa các sheet",
+ "so_de": 282,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Việc lặp lại nào người ta hay muốn tự động nhất anh?",
+   "giong": "nu",
+   "loi_en": "Which repetitive task do people most want automated?",
+   "tieu_de": "Việc lặp nhất",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video tự động cập nhật dữ liệu từ sheet này sang sheet khác có gần 600 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An auto-update-between-sheets video has nearly 600K views.",
+   "tieu_de": "599k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "599k"
+  },
+  {
+   "loi": "Video gom dữ liệu nhiều file vào một bằng Power Query hơn 420 nghìn. Chép dán là nỗi khổ chung.",
+   "giong": "nam",
+   "loi_en": "A Power Query merge video has 420K+. Copy-paste pain is universal.",
+   "tieu_de": "425k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "425k"
+  },
+  {
+   "loi": "AI giúp thế nào?",
+   "giong": "nu",
+   "loi_en": "How does AI help?",
+   "tieu_de": "AI giúp",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Bạn mô tả bảng nguồn và bảng đích, AI viết công thức hoặc đoạn code nối hai bên.",
+   "giong": "nam",
+   "loi_en": "Describe source and target; AI writes formulas or code to link them.",
+   "tieu_de": "Viết công thức",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Chạy một lần trên bản sao, so số dòng, rồi mới dùng thật.",
+   "giong": "nam",
+   "loi_en": "Test on a copy, compare row counts, then go live.",
+   "tieu_de": "So số dòng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhiều file mỗi ngày thì sao?",
+   "giong": "nu",
+   "loi_en": "Many files daily?",
+   "tieu_de": "Nhiều file",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Đặt lịch chạy mỗi sáng, có lỗi thì báo về, không âm thầm bỏ qua.",
+   "giong": "nam",
+   "loi_en": "Schedule mornings; report errors, never fail silently.",
+   "tieu_de": "Báo lỗi",
+   "hinh": [
+    "dien-thoai"
+   ]
+  },
+  {
+   "loi": "Cần tự động hóa dữ liệu công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need data workflows automated? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=kOHee1ukhNA",
+   "luot_xem": 599172,
+   "tieu_de": "Tự động cập nhật (Update) dữ liệu từ sheet này sang sheet khác",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=SYcgtSWx7Ws",
+   "luot_xem": 425140,
+   "tieu_de": "Copy dữ liệu tự động từ nhiều file vào 1 file sử dụng Power Query trong Excel",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

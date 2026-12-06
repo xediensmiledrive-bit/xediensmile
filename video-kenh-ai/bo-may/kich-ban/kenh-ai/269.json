@@ -8,7 +8,7 @@
  "nghi": 0.4,
  "canh": [
   {
-   "loi": "Dựng web tự chấm điểm bằng AI trong mười phút, có thật không anh?",
+   "loi": "Dựng web tự chấm điểm bằng AI trong 10 phút, có thật không anh?",
    "giong": "nu",
    "loi_en": "An AI self-grading website in 10 minutes?",
    "tieu_de": "Web chấm điểm",
@@ -18,7 +18,7 @@
    "chuong": "Khám Phá AI · Lập trình với AI"
   },
   {
-   "loi": "Video dựng website tự chấm điểm bằng AI trong mười phút có gần bốn mươi bảy nghìn lượt xem.",
+   "loi": "Video dựng website tự chấm điểm bằng AI trong 10 phút có gần 47 nghìn lượt xem.",
    "giong": "nam",
    "loi_en": "A 10-minute AI grading website video has nearly 47K views.",
    "tieu_de": "47k view",
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "loi": "Giống hai mươi câu bẫy mình dùng thử chatbot, nhưng cho người.",
+   "loi": "Giống 20 câu bẫy mình dùng thử chatbot, nhưng cho người.",
    "giong": "nam",
    "loi_en": "Like my 20 chatbot trap questions, but for people.",
    "tieu_de": "Như câu bẫy",

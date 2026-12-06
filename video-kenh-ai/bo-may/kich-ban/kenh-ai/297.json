@@ -1,0 +1,124 @@
+{
+ "ten": "Mẫu quy trình n8n đầu tiên cho người mới",
+ "so_de": 297,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Người mới học n8n nên làm quy trình nào đầu tiên anh?",
+   "giong": "nu",
+   "loi_en": "First n8n workflow for beginners?",
+   "tieu_de": "n8n đầu tiên",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · Thử thách cộng đồng"
+  },
+  {
+   "loi": "Video hướng dẫn n8n dựng AI agent và tự động hóa có hơn 220 nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "An n8n AI agent and automation guide has 220K+ views.",
+   "tieu_de": "224k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "224k"
+  },
+  {
+   "loi": "Khóa n8n từ A tới Z không cần code cũng hơn 150 nghìn.",
+   "giong": "nam",
+   "loi_en": "An A-to-Z no-code n8n course has 150K+.",
+   "tieu_de": "152k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "152k"
+  },
+  {
+   "loi": "Vậy làm gì trước?",
+   "giong": "nu",
+   "loi_en": "So what first?",
+   "tieu_de": "Làm gì trước",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Một quy trình ba bước: có email mới, AI tóm ba dòng, gửi về Telegram.",
+   "giong": "nam",
+   "loi_en": "Three steps: new email, AI summarizes, send to Telegram.",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Email",
+    "Tóm",
+    "Telegram"
+   ]
+  },
+  {
+   "loi": "Nhỏ, chạy mỗi ngày, thấy kết quả ngay. Đó là mẫu tốt để học.",
+   "giong": "nam",
+   "loi_en": "Small, daily, instant results. A great learning template.",
+   "tieu_de": "Thấy ngay",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Chạy n8n ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where to run n8n?",
+   "tieu_de": "Chạy ở đâu",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Máy mình hoặc một VPS rẻ. Việc chạy suốt thì VPS ổn định hơn.",
+   "giong": "nam",
+   "loi_en": "Your PC or a cheap VPS. For 24/7, VPS is steadier.",
+   "tieu_de": "VPS",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cần quy trình tự động đầu tiên cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need your first automation? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=4ectBM4myrM",
+   "luot_xem": 224234,
+   "tieu_de": "Hướng dẫn n8n: Xây dựng AI Agent và AI Automation 2025 | Cách Sử Dụng N8N Cho Người Mới Bắt Đầu",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=DT0rZ3kFDfc",
+   "luot_xem": 152169,
+   "tieu_de": "N8n A-Z tutorial for beginners, No-code 2025 full guide",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
