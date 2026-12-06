@@ -139,3 +139,6 @@ Node.js v24.19.0
 - 07/12 02:52:05  ✅ tkt-86 xong (soát lại sau khi dừng máy): 27.4 giây, -14.9 LUFS
 - 07/12 02:52:05  ✅ tkt-87 xong (soát lại sau khi dừng máy): 30.4 giây, -14.9 LUFS
 - 07/12 02:52:06  ✅ tkt-90 xong (soát lại sau khi dừng máy): 28.9 giây, -15.0 LUFS
+- 07/12 02:52:13  ⚙️ Đổi cấu hình theo điều phối (máy nhà đầy RAM): dây chuyền còn 1 luồng (1 dựng + 1 đọc giọng VieNeu). Đã dừng 3 luồng cũ; 2 tiến trình dựng đề 88, 89 bị treo sau khi máy chính dừng nên đã tắt, 2 đề này dựng lại. Clip lỗi do thiếu bộ nhớ (nếu có) tự vào lại hàng đợi. Không xóa tệp nào.
+- 07/12 02:52:16  --- Bắt đầu (pid 38072)
+- 07/12 02:52:17  Kéo về: 300 kịch bản (0 tệp mới/đổi)
