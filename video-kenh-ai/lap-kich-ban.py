@@ -27,7 +27,10 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
         if not c: return
         n = int(c["so_de"]); nhom = de.get(str(n), {}).get("nhom", "")
         if not 6 <= len(c["canh"]) <= 14: loi.append(f"{n}: {len(c['canh'])} cảnh")
-        c["canh"][0]["chuong"] = nhom
+        c["canh"][0]["chuong"] = "Khám Phá AI · " + nhom
+        KET = [("Theo dõi Khám Phá AI để xem tiếp nhé.", "Follow Khám Phá AI for more."), ("Mình là Khám Phá AI, hẹn bạn clip sau.", "This is Khám Phá AI. See you next time."),
+               ("Khám Phá AI, chuyện thật về AI mỗi ngày.", "Khám Phá AI: real AI stories, daily.")]
+        v, e = KET[n % 3]; c["canh"].append({"loi": v, "loi_en": e, "giong": "nam" if c["canh"][-1]["giong"] == "nu" else "nu", "tieu_de": "Khám Phá AI", "hinh": ["chip-ai", "tim"]})
         json.dump(c, open(os.path.join(ra, f"{n:03d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1); dem += 1
     for dong in open(tep, encoding="utf-8"):
         dong = dong.strip()
@@ -36,7 +39,7 @@ for tep in sorted(glob.glob(os.path.join(GOC, "nguon", "*.txt"))):
         if dong.startswith("##"):
             xong(clip); p = [x.strip() for x in dong[2:].split("|")]; n = int(p[0])
             k = KHUON[(n - 1) % 4] if len(p) < 3 or not p[2] else next(x for x in KHUON if x.startswith(p[2]))
-            clip = {"ten": p[1], "so_de": n, "kenh": "kenh-ai", "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+            clip = {"ten": p[1], "so_de": n, "kenh": "kenh-ai", "ten_kenh": "Khám Phá AI", "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
                     "phong_cach": k, "nghi": 0.4, "canh": []}; continue
         m = re.match(r"([AB]):\s*(.*)", dong)
         if not m: loi.append("dòng lạ: " + dong[:50]); continue

@@ -1,0 +1,112 @@
+{
+ "ten": "Giọng AI đọc truyện, đọc tin, đọc quảng cáo khác nhau thế nào",
+ "so_de": 30,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Đọc truyện, đọc tin, đọc quảng cáo khác nhau ra sao?",
+   "giong": "nu",
+   "loi_en": "How do story, news, and ad reads differ?",
+   "tieu_de": "Ba kiểu đọc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Đọc truyện chậm, có lên xuống, có khoảng nghỉ.",
+   "giong": "nam",
+   "loi_en": "Stories: slow, varied, with pauses.",
+   "tieu_de": "Truyện: chậm",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Đọc tin đều, rõ, không cảm xúc nhiều.",
+   "giong": "nam",
+   "loi_en": "News: steady, clear, neutral.",
+   "tieu_de": "Tin: đều",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Quảng cáo nhanh, câu ngắn, nhấn vào lợi ích.",
+   "giong": "nam",
+   "loi_en": "Ads: fast, short, benefit-focused.",
+   "tieu_de": "Quảng cáo: nhanh",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Với AI thì chỉnh bằng cách nào?",
+   "giong": "nu",
+   "loi_en": "How do you tune that with AI?",
+   "tieu_de": "Chỉnh sao",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Chủ yếu bằng cách viết câu, không phải chỉnh máy.",
+   "giong": "nam",
+   "loi_en": "Mostly through writing, not settings.",
+   "tieu_de": "Viết câu",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Chấm, phẩy và độ dài câu quyết định nhịp.",
+   "giong": "nam",
+   "loi_en": "Punctuation and length set the rhythm.",
+   "tieu_de": "Dấu câu",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Kênh này thuộc kiểu nào?",
+   "giong": "nu",
+   "loi_en": "Which style is this channel?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Trò chuyện: hỏi ngắn, đáp gọn.",
+   "giong": "nam",
+   "loi_en": "Conversation: short questions, tight answers.",
+   "tieu_de": "Trò chuyện",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần kịch bản quảng cáo cho sản phẩm, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need ad scripts? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

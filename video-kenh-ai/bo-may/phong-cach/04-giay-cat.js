@@ -54,6 +54,7 @@
 
   window.PC['04-giay-cat'] = {
     quayNen: true,
+    mauChuThich: { but: '#c8452f', phu: '#fff4dc', nen: '#f7eedb', vien: '#3a2418', chu: '700 {}px Lora', heChu: .85, khoi: 'rgba(250,240,225,1)' },
     dung(ctx, e, x, y, v, st, j) {
       if (e.nhan) { if (v > 0) { ctx.save(); ctx.globalAlpha *= kep(v * 2); nhanGiay(ctx, e.nhan, x, y + Math.sin(st.t * 2 + j) * 4 - (1 - de.ra(v)) * 40, { font: `700 ${e.co_chu || 38}px Lora`, dem: 24, cao: (e.co_chu || 38) * 1.8, xoay: e.xoay ?? (j % 2 ? .04 : -.04), co: de.nay(v), toiDa: 860 }); ctx.restore(); } return; }
       if (e.chu) { this.so(ctx, e.chu, { x, y }, v, st); return; }

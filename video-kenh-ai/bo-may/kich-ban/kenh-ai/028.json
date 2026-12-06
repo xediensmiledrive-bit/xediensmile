@@ -1,0 +1,108 @@
+{
+ "ten": "Lồng tiếng clip tiếng Anh sang tiếng Việt",
+ "so_de": 28,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Lồng tiếng clip tiếng Anh sang Việt bằng AI được không?",
+   "giong": "nu",
+   "loi_en": "Can AI dub English clips into Vietnamese?",
+   "tieu_de": "Lồng tiếng",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Được, ba bước: bóc lời, dịch, đọc lại.",
+   "giong": "nam",
+   "loi_en": "Yes: transcribe, translate, re-voice.",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Bóc lời",
+    "Dịch",
+    "Đọc"
+   ]
+  },
+  {
+   "loi": "Bản dịch phải rút ngắn, vì tiếng Việt thường dài hơn.",
+   "giong": "nam",
+   "loi_en": "Shorten translations; Vietnamese runs longer.",
+   "tieu_de": "Rút ngắn",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Có cần xin phép chủ clip không?",
+   "giong": "nu",
+   "loi_en": "Need permission from the owner?",
+   "tieu_de": "Xin phép",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần. Dùng nội dung người khác phải có quyền.",
+   "giong": "nam",
+   "loi_en": "Yes. You need rights to others' content.",
+   "tieu_de": "Có quyền",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hợp nhất là lồng tiếng chính clip của mình.",
+   "giong": "nam",
+   "loi_en": "Best use: dubbing your own clips.",
+   "tieu_de": "Clip của mình",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Rồi ngược lại, Việt sang Anh?",
+   "giong": "nu",
+   "loi_en": "And Vietnamese to English?",
+   "tieu_de": "Việt sang Anh",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Kênh này làm phụ đề Anh, để người nước ngoài cũng hiểu.",
+   "giong": "nam",
+   "loi_en": "This channel adds English subtitles for foreign viewers.",
+   "tieu_de": "Phụ đề Anh",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Cần nội dung song ngữ cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need bilingual content? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

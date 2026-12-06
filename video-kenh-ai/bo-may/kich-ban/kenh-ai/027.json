@@ -1,0 +1,103 @@
+{
+ "ten": "Nhạc nền AI không dính bản quyền",
+ "so_de": 27,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhạc nền lấy ở đâu cho khỏi dính bản quyền?",
+   "giong": "nu",
+   "loi_en": "Where to get copyright-safe music?",
+   "tieu_de": "Nhạc nền",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Dùng kho nhạc miễn phí của chính nền tảng là an toàn nhất.",
+   "giong": "nam",
+   "loi_en": "The platform's own free library is safest.",
+   "tieu_de": "Kho nền tảng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhạc AI tạo ra thì đọc kỹ điều khoản từng công cụ.",
+   "giong": "nam",
+   "loi_en": "With AI music, read each tool's terms.",
+   "tieu_de": "Đọc điều khoản",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có nên dùng nhạc đang thịnh hành?",
+   "giong": "nu",
+   "loi_en": "What about trending songs?",
+   "tieu_de": "Nhạc hot?",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Clip doanh nghiệp thì tránh, dễ bị tắt tiếng hoặc gỡ.",
+   "giong": "nam",
+   "loi_en": "Avoid for business clips: muted or removed.",
+   "tieu_de": "Dễ bị gỡ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nhạc nhỏ dưới giọng, đừng để át lời.",
+   "giong": "nam",
+   "loi_en": "Keep music low under the voice.",
+   "tieu_de": "Nhạc nhỏ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Anh có dùng nhạc trong clip này không?",
+   "giong": "nu",
+   "loi_en": "Any music in this clip?",
+   "tieu_de": "Clip này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không, chỉ giọng đọc, để lời nói rõ ràng.",
+   "giong": "nam",
+   "loi_en": "No, just voice, for clarity.",
+   "tieu_de": "Chỉ giọng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần soát rủi ro bản quyền nội dung, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Copyright risk review? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "ten": "Làm sạch file ghi âm bị ồn bằng AI",
+ "so_de": 33,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "File ghi âm ồn quá, cứu được không?",
+   "giong": "nu",
+   "loi_en": "Very noisy recording. Fixable?",
+   "tieu_de": "File ồn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Phần lớn được. AI tách giọng nói khỏi tiếng nền.",
+   "giong": "nam",
+   "loi_en": "Mostly. AI separates speech from noise.",
+   "tieu_de": "Tách giọng",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Quạt, xe, tiếng gió thì lọc khá sạch.",
+   "giong": "nam",
+   "loi_en": "Fans, traffic, wind clean up well.",
+   "tieu_de": "Lọc được",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Quạt",
+    "Xe",
+    "Gió"
+   ]
+  },
+  {
+   "loi": "Có gì không lọc được?",
+   "giong": "nu",
+   "loi_en": "What can't be fixed?",
+   "tieu_de": "Không lọc được",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hai người nói chồng lên nhau, hoặc tiếng vang phòng lớn.",
+   "giong": "nam",
+   "loi_en": "Overlapping speakers, big-room echo.",
+   "tieu_de": "Khó lọc",
+   "hinh": [
+    "nguoi",
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Lọc mạnh quá thì giọng nghe như robot.",
+   "giong": "nam",
+   "loi_en": "Over-filtering sounds robotic.",
+   "tieu_de": "Đừng quá tay",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vậy mẹo là gì?",
+   "giong": "nu",
+   "loi_en": "Best tip?",
+   "tieu_de": "Mẹo",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Ghi cho sạch từ đầu vẫn rẻ nhất.",
+   "giong": "nam",
+   "loi_en": "Record clean from the start: cheapest fix.",
+   "tieu_de": "Ghi sạch",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Cần quy trình âm thanh cho đội, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an audio workflow? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

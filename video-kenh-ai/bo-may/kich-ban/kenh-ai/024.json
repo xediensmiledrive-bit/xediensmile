@@ -1,0 +1,104 @@
+{
+ "ten": "Chọn giọng Bắc, Trung, Nam cho từng kênh",
+ "so_de": 24,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kênh nên dùng giọng miền nào?",
+   "giong": "nu",
+   "loi_en": "Which regional accent should a channel use?",
+   "tieu_de": "Giọng miền nào",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Theo khách của kênh đó, không theo sở thích mình.",
+   "giong": "nam",
+   "loi_en": "Follow the audience, not your taste.",
+   "tieu_de": "Theo khách",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Bán hàng ở miền Nam thì giọng Nam nghe gần gũi hơn.",
+   "giong": "nam",
+   "loi_en": "Selling in the South? A Southern voice feels closer.",
+   "tieu_de": "Gần gũi",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Một kênh dùng hai giọng được không?",
+   "giong": "nu",
+   "loi_en": "Can one channel use two voices?",
+   "tieu_de": "Hai giọng",
+   "hinh": [
+    "nguoi-non",
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Được, như kênh này: một nam một nữ đối đáp.",
+   "giong": "nam",
+   "loi_en": "Yes, like here: male and female in dialogue.",
+   "tieu_de": "Đối đáp",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Nhưng mỗi kênh nên giữ cố định cặp giọng đó.",
+   "giong": "nam",
+   "loi_en": "But keep the same pair per channel.",
+   "tieu_de": "Giữ cố định",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vì sao phải cố định?",
+   "giong": "nu",
+   "loi_en": "Why fixed?",
+   "tieu_de": "Vì sao",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Người xem nhận ra kênh qua giọng, như nhận ra người quen.",
+   "giong": "nam",
+   "loi_en": "Viewers recognize you by voice, like a friend.",
+   "tieu_de": "Nhận ra",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần chọn giọng cho thương hiệu, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a brand voice? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

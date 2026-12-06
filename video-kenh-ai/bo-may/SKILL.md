@@ -5,7 +5,7 @@ description: Dựng video dọc 9:16 vẽ hoàn toàn bằng code (canvas HTML +
 
 # Video vẽ bằng code: 10 phong cách
 
-**Phiên bản 1.4 (07/12/2026 00h15).** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
+**Phiên bản 1.5 (07/12/2026 00h20).** Sửa đè chữ: số của khuôn 02 không đè phụ đề; tựa đề dài khuôn 08 không đè nhãn chương, số khuôn 08 không đè đường kẻ phụ đề; khuôn 10 nút mũi tên tự né phụ đề, con dấu có nền và không bị hình đè. Clip không giọng tự gắn đuôi -chua-giong. **Bản 1.4:** Phụ đề song ngữ: trường `loi_en` mỗi cảnh hiện dòng tiếng Anh nhỏ hơn, nhạt hơn ngay dưới dòng Việt ở cả 10 khuôn (giọng chỉ đọc `loi`; `"phu_de_en": false` để tắt). **Bản 1.3:** Phụ đề chữ to 50-52px, câu dài tự xuống 2-3 dòng cân nhau thay vì co nhỏ (`VVC.xepPhuDe`); hình to hơn và hạ xuống giữa khung; khuôn 03 có quầng sáng và đường nối giữa các thẻ, hình tròn trang trí không còn đè tựa đề. Bản 1.2: mở kênh Thầy Kỳ Tuấn. Kịch bản cũ chạy y nguyên, không đổi trường. Dùng được cho các luồng dựng. Có: 10 phong cách, nhân vật có tư thế, đạo cụ, sân khấu `dung`, máy quay `may_quay`, bầu khí `bau_khi`, cổng thương hiệu logo theo nội dung. Đang nâng (bản 2.0): sân khấu giữ suốt chương, khung khóa nhân vật đi lại, ghi chú tay, nét vẽ tuần tự theo độ dài thật. Bản mới sẽ lưu đè vào đây kèm số phiên bản.
 
 Dùng khi cần clip dọc giải thích, kể chuyện, số liệu mà KHÔNG cần quay hay tạo ảnh AI: kênh CoreSol, Kênh AI, Smile (kể chuyện thương hiệu, số liệu), hoanhi. Mọi hình, chữ, biểu đồ, bản đồ, chuyển cảnh đều là code nên dựng lại y hệt mỗi lần, đổi phong cách chỉ đổi 1 chữ.
 
@@ -54,6 +54,13 @@ node dung.mjs kich-ban/x.json --pc 02-bang-trang              # xuất ra/02-ban
 ```
 Cần: Node 18+, `npm i playwright` (hoặc Playwright có sẵn), ffmpeg/ffprobe trong PATH, phông trong `fonts/`. Khoảng 2,5 phút cho clip 35 giây trên 4 lõi.
 
+## Sân khấu theo chương (bản 2.0 thử, chạy được từ 1.5)
+Trường tùy chọn `san_khau` ở đầu kịch bản, kịch bản cũ không cần đổi. Xem mẫu `kich-ban/ve-xe-dien-smile-v2.json` và chú thích đầu `engine/san-khau.js`.
+- `{ "tu": 0, "den": 2, "dung": [...], "kf_quay": [[canh, giay, {"zoom", "tam"}]] }`: phần tử giữ suốt cảnh 0 tới 2, không mờ/xóa giữa chừng, máy quay chạy liền mạch.
+- Mỗi phần tử: `canh` + `vao` (giây từ đầu cảnh đó), `ra: [canh, giay]` để rút sớm, `kf` khung khóa (người đang đi tự đổi tư thế "di", quay mặt theo hướng đi), `vet: true` để lại vệt chấm.
+- Chú thích tay `ve`: mui-ten, duong, khoanh, gach, tich, chu-tay, lich, bong-nghi, khoi, tia-sang. Mỗi khuôn có bảng màu `mauChuThich`; bảng trắng tự vẽ tay theo nét.
+- Cảnh có `ban_do` trong sân khấu thì thêm `"giu_ban_do": true`.
+
 ## Luật thương hiệu (cổng tự chặn, `thuong-hieu.json`)
 - Logo chỉ góc phải trên. Logo và đoạn kết đi theo THƯƠNG HIỆU CLIP NÓI TỚI, không gắn Balamat/hoanhi mọi clip (anh chỉnh 23:49 06/12/2026).
 - Clip về Xe Điện Smile (`kenh: smile`): KHÔNG logo, KHÔNG đoạn kết Balamat. Có logo thì chỉ logo Xe Điện Smile. Gắn Balamat là máy chặn, trừ khi kịch bản có `"cho_balamat": true` vì anh dặn đúng lượt đó.
@@ -64,6 +71,7 @@ Cần: Node 18+, `npm i playwright` (hoặc Playwright có sẵn), ffmpeg/ffprob
 - `--nhap` chỉ để xem thử, KHÔNG đăng bản nháp.
 
 ## Cổng kiểm trước khi gửi anh
+0. Chỉ gửi anh clip HOÀN CHỈNH: có giọng, phụ đề Việt (+ Anh với CoreSol/Kênh AI), đúng khuôn (anh chỉnh 07/12 0h05). Xuất không có giọng thì máy tự đổi tên `-chua-giong.mp4` và in "BẢN NÀY CHƯA CÓ GIỌNG, KHÔNG GỬI ANH": tệp đó chỉ để mình soát.
 1. Chạy `--soat`, nhìn đủ 12 khung: chữ không tràn, không đè, đúng dấu tiếng Việt, không có dấu gạch dài.
 2. Sau khi xuất: ffprobe 1080x1920, có tiếng; đo loudness khoảng -14 LUFS; xem khung cuối là đoạn kết đúng kênh.
 3. Nghe lại ít nhất 2 câu giọng VieNeu (máy chỉ đo độ dài, chưa nghe).

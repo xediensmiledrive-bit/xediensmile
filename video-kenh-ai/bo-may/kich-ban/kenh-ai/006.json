@@ -2,6 +2,7 @@
  "ten": "Cắt khoảng lặng tự động cho clip nói",
  "so_de": 6,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
@@ -14,7 +15,7 @@
    "hinh": [
     "dong-ho"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Máy đo âm lượng, chỗ nào im quá nửa giây thì cắt.",
@@ -89,6 +90,16 @@
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

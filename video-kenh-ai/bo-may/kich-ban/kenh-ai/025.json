@@ -1,0 +1,108 @@
+{
+ "ten": "Sửa AI đọc sai dấu, sai tên riêng",
+ "so_de": 25,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI đọc sai tên thương hiệu thì làm sao?",
+   "giong": "nu",
+   "loi_en": "AI mispronounces brand names. Fix?",
+   "tieu_de": "Đọc sai tên",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Viết lại theo cách đọc, chỉ dùng cho phần giọng.",
+   "giong": "nam",
+   "loi_en": "Respell it phonetically, for the voice only.",
+   "tieu_de": "Viết theo cách đọc",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Phụ đề vẫn giữ chữ gốc cho đúng chính tả.",
+   "giong": "nam",
+   "loi_en": "Subtitles keep the original spelling.",
+   "tieu_de": "Giữ chữ gốc",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Còn số thì sao?",
+   "giong": "nu",
+   "loi_en": "And numbers?",
+   "tieu_de": "Số",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Đổi số ra chữ trước khi đọc. Một trăm bảy mươi bảy, không để máy tự đoán.",
+   "giong": "nam",
+   "loi_en": "Spell numbers out first. Don't let it guess.",
+   "tieu_de": "Số ra chữ",
+   "hinh": [
+    "bieu-do",
+    "chip-ai"
+   ],
+   "nhan": [
+    "177",
+    "một trăm bảy mươi bảy"
+   ]
+  },
+  {
+   "loi": "Mình gom các từ hay sai vào một bảng, máy tự thay.",
+   "giong": "nam",
+   "loi_en": "I keep a list of tricky words; the machine swaps them.",
+   "tieu_de": "Bảng từ",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có cần nghe lại không?",
+   "giong": "nu",
+   "loi_en": "Still listen back?",
+   "tieu_de": "Nghe lại",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Có, nghe ít nhất hai câu mỗi clip.",
+   "giong": "nam",
+   "loi_en": "Yes, at least two lines per clip.",
+   "tieu_de": "Hai câu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cần chuẩn hóa nội dung giọng đọc, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need voice content standardized? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

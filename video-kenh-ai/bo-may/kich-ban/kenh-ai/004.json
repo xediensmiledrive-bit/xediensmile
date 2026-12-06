@@ -2,6 +2,7 @@
  "ten": "Ghép phụ đề chạy theo lời tự động bằng Whisper",
  "so_de": 4,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
@@ -14,7 +15,7 @@
    "hinh": [
     "dien-thoai"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Whisper nghe file giọng và ghi lại từng chữ kèm thời gian.",
@@ -94,6 +95,16 @@
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

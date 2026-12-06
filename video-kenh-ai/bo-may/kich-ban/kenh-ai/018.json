@@ -2,6 +2,7 @@
  "ten": "Từ bài viết thành video trong 5 phút",
  "so_de": 18,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
@@ -14,7 +15,7 @@
    "hinh": [
     "dia-cau"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Được. AI rút bài thành mười câu ngắn.",
@@ -86,6 +87,16 @@
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

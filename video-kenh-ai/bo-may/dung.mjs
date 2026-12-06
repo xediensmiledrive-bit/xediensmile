@@ -16,7 +16,7 @@ if (!a[0] || a[0].startsWith('--')) { console.error('Dùng: node dung.mjs <kich-
 const kb = JSON.parse(fs.readFileSync(a[0], 'utf8'));
 if (tham('pc')) kb.phong_cach = tham('pc');
 const FPS = +tham('fps', kb.fps || 30);
-const RA = path.resolve(tham('ra', path.join(GOC, 'ra', `${kb.phong_cach}.mp4`)));
+let RA = path.resolve(tham('ra', path.join(GOC, 'ra', `${kb.phong_cach}.mp4`)));
 fs.mkdirSync(path.dirname(RA), { recursive: true });
 const TAM = fs.mkdtempSync(path.join(path.dirname(RA), '.tam-'));
 const ff = (...x) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...x], { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -61,6 +61,10 @@ if (giong && fs.existsSync(giong) && fs.statSync(giong).isDirectory()) {
   const tg = so.reduce((x, y) => x + y, 0); let t = MO;
   kb.canh.forEach((c, i) => { c.bat_dau = t; c.ket_thuc = t + (tong - MO) * so[i] / tg; t = c.ket_thuc; });
 } else if (giong && giong !== true && !fs.existsSync(giong)) { console.error('Không thấy giọng ' + giong); process.exit(4); }
+
+// Luật 07/12 0h05: chỉ gửi anh clip HOÀN CHỈNH (giọng + phụ đề Việt/Anh + đúng khuôn). Không giọng thì đổi tên và cảnh báo.
+const CHUA_GIONG = !(giong && giong !== true) && /\.mp4$/i.test(RA);
+if (CHUA_GIONG) { if (!/-chua-giong\.mp4$/i.test(RA)) RA = RA.replace(/\.mp4$/i, '-chua-giong.mp4'); console.warn('\n!!! BẢN NÀY CHƯA CÓ GIỌNG, KHÔNG GỬI ANH. Tệp ra: ' + path.basename(RA) + '\n'); }
 
 // ---------- vẽ khung ----------
 const trinh = await chromium.launch({ args: ['--allow-file-access-from-files', '--disable-web-security'] });
@@ -113,3 +117,4 @@ if (ket && ket !== true && !tham('khong-ket')) {
 fs.rmSync(TAM, { recursive: true });
 fs.writeFileSync(RA.replace(/\.mp4$/, '.thoi-gian.json'), JSON.stringify(tt.canh, null, 1));
 console.log('Xong:', RA, `(${doDai(RA).toFixed(1)} giây)`);
+if (CHUA_GIONG) console.warn('!!! BẢN NÀY CHƯA CÓ GIỌNG, KHÔNG GỬI ANH.');

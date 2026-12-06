@@ -1,0 +1,104 @@
+{
+ "ten": "Ghép giọng AI khớp khẩu hình",
+ "so_de": 32,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ghép giọng AI cho khớp miệng nhân vật được không?",
+   "giong": "nu",
+   "loi_en": "Can AI voice match lip movement?",
+   "tieu_de": "Khớp miệng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Có công cụ làm được, gọi là lip sync.",
+   "giong": "nam",
+   "loi_en": "Yes, tools called lip sync.",
+   "tieu_de": "Lip sync",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Nhưng làm từ mặt người thật thì phải có sự đồng ý.",
+   "giong": "nam",
+   "loi_en": "But with real faces, you need consent.",
+   "tieu_de": "Cần đồng ý",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Kênh này có làm không?",
+   "giong": "nu",
+   "loi_en": "Does this channel do it?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Không. Mình dùng hình vẽ, không dựng người thật nói.",
+   "giong": "nam",
+   "loi_en": "No. Drawings only, no real faces talking.",
+   "tieu_de": "Không dựng người",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vừa an toàn, vừa tránh luật nền tảng về nội dung giả.",
+   "giong": "nam",
+   "loi_en": "Safer, and avoids synthetic-media rules.",
+   "tieu_de": "An toàn",
+   "hinh": [
+    "khien",
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Khi nào nên dùng lip sync?",
+   "giong": "nu",
+   "loi_en": "When to use lip sync?",
+   "tieu_de": "Khi nào",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Nhân vật hoạt hình riêng của thương hiệu, có ghi rõ là AI.",
+   "giong": "nam",
+   "loi_en": "Your own brand cartoon, clearly labeled AI.",
+   "tieu_de": "Ghi rõ AI",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Muốn nhân vật hoạt hình cho thương hiệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want a brand cartoon? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

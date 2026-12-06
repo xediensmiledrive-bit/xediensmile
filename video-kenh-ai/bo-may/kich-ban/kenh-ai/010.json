@@ -2,6 +2,7 @@
  "ten": "Dựng clip ngang và dọc từ cùng một nguồn",
  "so_de": 10,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "10-chu-dong-ap-phich",
  "nghi": 0.4,
@@ -15,7 +16,7 @@
     "dien-thoai",
     "may"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Không, nếu bố cục tính theo tỉ lệ chứ không cố định.",
@@ -91,6 +92,16 @@
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

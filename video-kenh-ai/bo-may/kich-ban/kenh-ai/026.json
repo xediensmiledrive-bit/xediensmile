@@ -1,0 +1,105 @@
+{
+ "ten": "Giọng AI nghe tự nhiên hơn nhờ ngắt câu",
+ "so_de": 26,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Sao giọng AI nghe như đọc bài?",
+   "giong": "nu",
+   "loi_en": "Why does AI voice sound like reading?",
+   "tieu_de": "Như đọc bài",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Vì câu quá dài, máy không biết chỗ nghỉ.",
+   "giong": "nam",
+   "loi_en": "Lines are too long; it can't find pauses.",
+   "tieu_de": "Câu quá dài",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chia mỗi câu dưới mười lăm chữ, đọc riêng từng câu.",
+   "giong": "nam",
+   "loi_en": "Keep lines under fifteen words, voice each separately.",
+   "tieu_de": "Dưới 15 chữ",
+   "hinh": [
+    "sao"
+   ],
+   "so": "<15 chữ"
+  },
+  {
+   "loi": "Rồi ghép lại có bị rời rạc không?",
+   "giong": "nu",
+   "loi_en": "Doesn't stitching feel choppy?",
+   "tieu_de": "Rời rạc?",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Chèn khoảng nghỉ đều giữa các câu, chừng nửa giây.",
+   "giong": "nam",
+   "loi_en": "Add even pauses, around half a second.",
+   "tieu_de": "Nghỉ đều",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Câu hỏi và câu trả lời xen nhau cũng làm tự nhiên hơn.",
+   "giong": "nam",
+   "loi_en": "Alternating questions and answers helps too.",
+   "tieu_de": "Hỏi đáp",
+   "hinh": [
+    "nguoi",
+    "tim"
+   ]
+  },
+  {
+   "loi": "Như hai giọng trong clip này?",
+   "giong": "nu",
+   "loi_en": "Like the two voices here?",
+   "tieu_de": "Như clip này",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Đúng vậy.",
+   "giong": "nam",
+   "loi_en": "Exactly.",
+   "tieu_de": "Đúng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Muốn nội dung giọng đọc tự nhiên cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want natural voice content? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

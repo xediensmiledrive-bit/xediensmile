@@ -1,0 +1,103 @@
+{
+ "ten": "ElevenLabs tiếng Việt: hay và dở chỗ nào",
+ "so_de": 22,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "ElevenLabs đọc tiếng Việt có hay không?",
+   "giong": "nu",
+   "loi_en": "Is ElevenLabs good at Vietnamese?",
+   "tieu_de": "ElevenLabs",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Ngữ điệu mượt, cảm xúc tốt, dùng ngay trên web.",
+   "giong": "nam",
+   "loi_en": "Smooth intonation, good emotion, right in the browser.",
+   "tieu_de": "Hay",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Còn dở chỗ nào?",
+   "giong": "nu",
+   "loi_en": "And the downsides?",
+   "tieu_de": "Dở",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Trả tiền theo ký tự, làm hàng trăm clip là tốn.",
+   "giong": "nam",
+   "loi_en": "Paid per character, costly at hundreds of clips.",
+   "tieu_de": "Theo ký tự",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Thỉnh thoảng giọng Việt vẫn lơ lớ, nhất là thanh hỏi ngã.",
+   "giong": "nam",
+   "loi_en": "Vietnamese can still sound off, especially some tones.",
+   "tieu_de": "Lơ lớ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vậy anh chọn cái nào?",
+   "giong": "nu",
+   "loi_en": "So which do you pick?",
+   "tieu_de": "Chọn gì",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Clip hàng loạt dùng VieNeu trên máy nhà cho rẻ.",
+   "giong": "nam",
+   "loi_en": "Bulk clips use local VieNeu to save money.",
+   "tieu_de": "Hàng loạt: VieNeu",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Clip quảng cáo quan trọng mới cân nhắc bản trả phí.",
+   "giong": "nam",
+   "loi_en": "Paid tools only for key ads.",
+   "tieu_de": "Quảng cáo: trả phí",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cần chọn công cụ giọng cho đội, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Choosing voice tools for your team? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

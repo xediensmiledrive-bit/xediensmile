@@ -1,0 +1,119 @@
+{
+ "ten": "VieNeu: giọng đọc tiếng Việt chạy trên máy nhà",
+ "so_de": 21,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Giọng trong kênh này là AI hả anh?",
+   "giong": "nu",
+   "loi_en": "Is the voice in this channel AI?",
+   "tieu_de": "Giọng AI?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Đúng, VieNeu, chạy ngay trên máy tính ở nhà.",
+   "giong": "nam",
+   "loi_en": "Yes, VieNeu, running on my home PC.",
+   "tieu_de": "VieNeu",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Không gửi chữ lên mạng, không trả tiền theo lượt.",
+   "giong": "nam",
+   "loi_en": "No text sent online, no per-use fees.",
+   "tieu_de": "Không phí lượt",
+   "hinh": [
+    "tien",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Máy có cần card đồ họa mạnh không?",
+   "giong": "nu",
+   "loi_en": "Does it need a strong GPU?",
+   "tieu_de": "Cần GPU?",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Máy mình đang chạy bằng CPU, câu mười giây đọc mất chừng bốn giây.",
+   "giong": "nam",
+   "loi_en": "Mine runs on CPU: a 10-second line takes about 4.",
+   "tieu_de": "Chạy CPU",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "~4 giây"
+  },
+  {
+   "loi": "Có sẵn nhiều giọng không?",
+   "giong": "nu",
+   "loi_en": "Many voices available?",
+   "tieu_de": "Nhiều giọng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Có giọng Bắc, Trung, Nam, và nhân bản được giọng mình.",
+   "giong": "nam",
+   "loi_en": "North, Central, South, plus your own clone.",
+   "tieu_de": "Ba miền",
+   "hinh": [
+    "dia-cau"
+   ],
+   "nhan": [
+    "Bắc",
+    "Trung",
+    "Nam"
+   ]
+  },
+  {
+   "loi": "Điểm yếu là gì?",
+   "giong": "nu",
+   "loi_en": "Weak points?",
+   "tieu_de": "Điểm yếu",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hay đọc sai số và chữ tiếng Anh, phải đổi sang chữ trước.",
+   "giong": "nam",
+   "loi_en": "It misreads numbers and English, so spell them out first.",
+   "tieu_de": "Đổi số ra chữ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Muốn giọng đọc riêng cho doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Want a custom business voice? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

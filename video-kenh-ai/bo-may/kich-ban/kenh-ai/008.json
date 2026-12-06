@@ -2,6 +2,7 @@
  "ten": "Làm thumbnail hàng loạt bằng AI",
  "so_de": 8,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "05-ban-ve-ky-thuat",
  "nghi": 0.4,
@@ -14,7 +15,7 @@
    "hinh": [
     "bieu-do"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Làm một khuôn, rồi để máy thay chữ và màu.",
@@ -86,6 +87,16 @@
    "tieu_de": "CoreSol",
    "hinh": [
     "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

@@ -1,0 +1,106 @@
+{
+ "ten": "Chi phí giọng AI cho 300 clip",
+ "so_de": 34,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Ba trăm clip giọng AI hết bao nhiêu tiền?",
+   "giong": "nu",
+   "loi_en": "Voice for 300 clips: how much?",
+   "tieu_de": "300 clip",
+   "hinh": [
+    "tien"
+   ],
+   "so": "300",
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Với mình gần như bằng không, vì chạy trên máy nhà.",
+   "giong": "nam",
+   "loi_en": "Nearly zero for me: it runs at home.",
+   "tieu_de": "Gần bằng 0",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Chỉ tốn điện và thời gian máy chạy.",
+   "giong": "nam",
+   "loi_en": "Just electricity and machine time.",
+   "tieu_de": "Điện + giờ máy",
+   "hinh": [
+    "pin",
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Dùng dịch vụ trả phí thì sao?",
+   "giong": "nu",
+   "loi_en": "And with paid services?",
+   "tieu_de": "Trả phí",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Họ tính theo ký tự, nhân ba trăm clip là thành khoản lớn.",
+   "giong": "nam",
+   "loi_en": "They charge per character; times 300 it adds up.",
+   "tieu_de": "Theo ký tự",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Trước khi chọn, nhân thử: số chữ một clip nhân số clip.",
+   "giong": "nam",
+   "loi_en": "Before choosing, multiply: words per clip by clip count.",
+   "tieu_de": "Nhân thử",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Có gì phải đánh đổi không?",
+   "giong": "nu",
+   "loi_en": "Any trade-off?",
+   "tieu_de": "Đánh đổi",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Máy nhà phải bật, mất điện là dừng.",
+   "giong": "nam",
+   "loi_en": "The PC must stay on; outages stop it.",
+   "tieu_de": "Mất điện",
+   "hinh": [
+    "pin",
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần tính chi phí AI trước khi làm lớn, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Cost out AI before scaling? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

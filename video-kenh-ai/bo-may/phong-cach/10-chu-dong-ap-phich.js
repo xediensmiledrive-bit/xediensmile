@@ -16,7 +16,7 @@
 
   window.PC['10-chu-dong-ap-phich'] = {
     ten: 'Chữ động và áp phích', thoiGianVao: .45,
-    boCuc(c, bc) { bc.tieuDe = { x: 470, y: 640 }; bc.hinh.forEach((h, i) => { h.s *= .55; h.y = 1150; h.x = 250 + i * 240; }); if (bc.so) bc.so.y = c.tieu_de ? 1000 : c.du_lieu ? 430 : 700; bc.nhan.forEach((n, j) => { n.y = 1060 + j * 100; n.x = 620 + j * 30; }); return bc; },
+    boCuc(c, bc) { bc.tieuDe = { x: 470, y: 640 }; const hs = c.so && c.tieu_de; bc.hinh.forEach((h, i) => { h.s *= hs ? .38 : .55; h.y = hs ? 1135 : 1150; h.x = 250 + i * 240; }); if (bc.so) bc.so.y = c.tieu_de ? (bc.hinh.length ? 940 : 1000) : c.du_lieu ? 430 : 700; bc.nhan.forEach((n, j) => { n.y = 1060 + j * 100; n.x = 620 + j * 30; }); return bc; },
     nen(ctx, st) {
       ctx.fillStyle = KEM; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = 'rgba(21,21,21,.16)'; for (let y = 0; y < H; y += 26) for (let x = (y / 26 % 2) * 13; x < W; x += 26) { const r = 1 + 5 * kep((x + y) / (W + H)); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
@@ -37,7 +37,7 @@
       if (v <= 0) return;
       if (!st.c.tieu_de) { chuDap(ctx, chia(chu, chu.length > 8 ? 2 : 1), p.x, p.y, 300, v, DEN, st.i % 4 === 3 ? DO : VANG); return; }
       const k = 1 + (1 - de.ra(v)) * 2; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(.06); ctx.scale(k, k); ctx.globalAlpha *= kep(v * 3);
-      ctx.font = AN(110); const w = Math.min(ctx.measureText(chu).width + 70, 860); ctx.strokeStyle = DO; ctx.lineWidth = 10; ctx.strokeRect(-w / 2, -80, w, 160);
+      ctx.font = AN(110); const w = Math.min(ctx.measureText(chu).width + 70, 860); ctx.fillStyle = KEM; ctx.fillRect(-w / 2, -80, w, 160); ctx.strokeStyle = DO; ctx.lineWidth = 10; ctx.strokeRect(-w / 2, -80, w, 160);
       V.vietChu(ctx, chu, 0, 4, { font: AN(110), mau: DO, vua: w - 50 }); ctx.restore();
     },
     nhan(ctx, chu, x, y, v, st, j) { if (v <= 0) return; ctx.save(); ctx.translate(x + (1 - de.ra(v)) * 600, y); ctx.rotate(-.06); ctx.font = AN(60); const w = ctx.measureText(chu.toUpperCase()).width + 50; ctx.fillStyle = DEN; ctx.fillRect(-w / 2, -44, w, 88); ctx.fillStyle = j % 2 ? VANG : KEM; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(chu.toUpperCase(), 0, 3); ctx.restore(); },
@@ -54,13 +54,13 @@
         ctx.fillStyle = VANG; ctx.beginPath(); ctx.arc(X, Y, 18 * q, 0, 7); ctx.fill(); ctx.strokeStyle = DEN; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(X + 18, Y); ctx.lineTo(lx - 150, ly); ctx.stroke();
         ctx.save(); ctx.translate(lx, ly); ctx.rotate(-.05); ctx.scale(q, q); ctx.fillStyle = DEN; ctx.fillRect(-150, -46, 300, 92); V.vietChu(ctx, (d.ten + (d.so ? ' ×' + d.so : '')).toUpperCase(), 0, 3, { font: AN(50), mau: KEM, vua: 270 }); ctx.restore(); });
     },
-    phuDe(ctx, chu, p, v, r) {
-      if (v <= 0 || r >= 1) return; ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu.toUpperCase(), '800 50px "Be Vietnam Pro"', 800); const h = L.h + 46, y = Math.min(1460, 1530 - h / 2);
+    phuDe(ctx, chu, p, v, r, st) {
+      if (v <= 0 || r >= 1) return; ctx.save(); ctx.globalAlpha = v * (1 - r); const L = V.xepPhuDe(ctx, chu.toUpperCase(), '800 50px "Be Vietnam Pro"', 800); const h = L.h + 46, y = Math.min(1460, 1530 - h / 2); st.phuDeTren = y - h / 2;
       ctx.fillStyle = DEN; ctx.fillRect(0, y - h / 2, W * de.ra(v), h);
       V.vietPhuDe(ctx, L, 60, y + 2, { mau: KEM, canh: 'left' }); ctx.restore();
     },
     phu(ctx, st) {
-      if (!st.c.du_lieu) { const x = 800, y = 1300, k = 1 + Math.sin(st.t * 4) * .04; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.fillStyle = DO; ctx.beginPath(); ctx.arc(0, 0, 56, 0, 7); ctx.fill(); ctx.strokeStyle = KEM; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-22, 0); ctx.lineTo(22, 0); ctx.moveTo(4, -18); ctx.lineTo(22, 0); ctx.lineTo(4, 18); ctx.stroke(); ctx.restore(); }
+      if (!st.c.du_lieu) { const x = 820, y = Math.min(1300, (st.phuDeTren || 1400) - 75), k = 1 + Math.sin(st.t * 4) * .04; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.fillStyle = DO; ctx.beginPath(); ctx.arc(0, 0, 56, 0, 7); ctx.fill(); ctx.strokeStyle = KEM; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-22, 0); ctx.lineTo(22, 0); ctx.moveTo(4, -18); ctx.lineTo(22, 0); ctx.lineTo(4, 18); ctx.stroke(); ctx.restore(); }
       ctx.drawImage(V.vanGiay('rgba(20,20,20,0.07)', 77, 12000), 0, 0);
     },
   };

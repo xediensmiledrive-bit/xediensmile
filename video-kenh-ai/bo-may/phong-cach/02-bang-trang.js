@@ -25,6 +25,8 @@
   const mauBT = v => MAU_BT[v] || MAU_BT.khoi;
 
   window.PC['02-bang-trang'] = {
+    anhXa: (x, y) => [BANG.x + 20 + x * W * .78, 190 + y * H * .84],
+    mauChuThich: { but: '#e5484d', phu: '#2f6fe0', nen: '#ffffff', vien: '#22283a', chu: '{}px "Patrick Hand"', he: .9 },
     dung(ctx, e, x0, y0, v, st, j) {
       if (v <= 0) return; const x = BANG.x + 20 + x0 * .78, y = 190 + y0 * .84; e = { ...e, co: (e.co || (e.nguoi ? 2.2 : 1)) * .86 };
       if (e.nhan) { const m = BUT[(j + 1) % 4]; V.vietChu(ctx, V.catChu(e.nhan, v * 1.3), x, y, { font: `${e.co_chu ? e.co_chu * 1.3 : 50}px "Patrick Hand"`, mau: m, vua: 400 }); if (v > .7) { ctx.save(); ctx.font = '50px "Patrick Hand"'; const w = Math.min(ctx.measureText(e.nhan).width, 400) / 2; ctx.restore(); gach(ctx, x - w, y + 32, x + w, y + 30, doan(v, .7, 1), m, 4); } if (v < 1) st.tay = { x: x - 60 + 120 * v, y }; return; }
@@ -36,7 +38,7 @@
     },
     ten: 'Bảng trắng và nét vẽ tay', thoiGianVao: 1.1, tuChuyen: true,
     boCuc(c, bc) { const cx = BANG.x + BANG.w / 2; bc.cx = cx; bc.tieuDe = { x: cx, y: 380 }; bc.chuong = { x: 40, y: 140 }; bc.phuDe = { x: cx, y: 1440 };
-      bc.hinh.forEach(h => { h.x = cx + (h.x - (W - 140 + 60) / 2) * .92; h.s *= .9; }); if (bc.so) bc.so.x = cx; bc.nhan.forEach(n => n.x = cx + (n.x - (W - 80) / 2) * .9); bc.vung = { x: 110, y: 520, w: 720, h: 700 }; if (c.dung && bc.so) bc.so.y = c.tieu_de ? 540 : 400; return bc; },
+      bc.hinh.forEach(h => { h.x = cx + (h.x - (W - 140 + 60) / 2) * .92; h.s *= .9; }); if (bc.so) bc.so.x = cx; bc.nhan.forEach(n => n.x = cx + (n.x - (W - 80) / 2) * .9); bc.vung = { x: 110, y: 520, w: 720, h: 700 }; if (c.dung && bc.so) bc.so.y = c.tieu_de ? 540 : 400; if (bc.so) bc.so.y = Math.min(bc.so.y, c.hinh && c.hinh.length ? 1110 : 960); return bc; },
     nen(ctx, st) {
       ctx.fillStyle = '#e4ded4'; ctx.fillRect(0, 0, W, H);
       ctx.save(); ctx.shadowColor = 'rgba(60,50,40,.25)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
@@ -66,7 +68,7 @@
     },
     so(ctx, chu, p, v, st) {
       if (v <= 0) return; V.vietChu(ctx, V.catChu(chu, v * 1.3), p.x, p.y, { font: '150px "Patrick Hand"', mau: BUT[1], vua: 700 });
-      const q = doan(v, .55, 1); if (q > 0) { ctx.save(); ctx.font = '150px "Patrick Hand"'; const rx = Math.min(390, ctx.measureText(chu).width / 2 + 80); ctx.strokeStyle = BUT[1]; ctx.lineWidth = 6; ctx.setLineDash([2800 * q, 4000]); ctx.beginPath(); ctx.ellipse(p.x, p.y + 6, rx, 110, -.04, -1.6, 5); ctx.stroke(); ctx.restore(); }
+      const q = doan(v, .55, 1); if (q > 0) { ctx.save(); ctx.font = '150px "Patrick Hand"'; const rx = Math.min(390, ctx.measureText(chu).width / 2 + 80); ctx.strokeStyle = BUT[1]; ctx.lineWidth = 6; ctx.setLineDash([2800 * q, 4000]); ctx.beginPath(); ctx.ellipse(p.x, p.y + 6, rx, 100, -.04, -1.6, 5); ctx.stroke(); ctx.restore(); }
       if (v < 1) st.tay = { x: p.x - 200 + 400 * v, y: p.y + 20 };
     },
     nhan(ctx, chu, x, y, v, st, j) {
@@ -104,7 +106,7 @@
       if (ch) { const [so, ...ten] = ch.chuong.split(' '); ctx.fillStyle = '#f5c84c'; V.boTron(ctx, 48, 120, 64, 52, 10); ctx.fill(); ctx.strokeStyle = '#22283a'; ctx.lineWidth = 3; ctx.stroke();
         V.vietChu(ctx, so, 80, 147, { font: '800 30px "Be Vietnam Pro"', mau: '#22283a' }); V.vietChu(ctx, ten.join(' ').toUpperCase(), 130, 147, { font: '700 26px "Be Vietnam Pro"', mau: '#3b4150', canh: 'left' }); }
       // miếng lau quét qua cuối cảnh
-      const q = st.sau ? doan(.45 - st.conLai, 0, .45) : 0;
+      const q = st.sau && !st.giuaSan ? doan(.45 - st.conLai, 0, .45) : 0;
       if (q > 0) { const x = BANG.x + (BANG.w + 160) * de.vaoRa(q) - 80; ctx.save(); V.boTron(ctx, BANG.x, BANG.y, BANG.w, BANG.h, 18); ctx.clip(); ctx.fillStyle = '#fbfcfd'; ctx.fillRect(BANG.x, BANG.y, x - BANG.x, BANG.h); ctx.restore(); lau(ctx, x, BANG.y + BANG.h * .5 + Math.sin(q * 20) * 300); }
       else if (st.tay) tay(ctx, st.tay.x, st.tay.y, st.t);
     },

@@ -1,0 +1,108 @@
+{
+ "ten": "Bóc lời từ video bằng AI, độ chính xác thật",
+ "so_de": 29,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI bóc lời tiếng Việt có chính xác không?",
+   "giong": "nu",
+   "loi_en": "Is AI transcription accurate in Vietnamese?",
+   "tieu_de": "Bóc lời",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Giọng rõ, phòng yên thì khá tốt.",
+   "giong": "nam",
+   "loi_en": "Clear voice, quiet room: pretty good.",
+   "tieu_de": "Khá tốt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Sai nhiều nhất ở tên riêng, số và từ chuyên ngành.",
+   "giong": "nam",
+   "loi_en": "Most errors: names, numbers, jargon.",
+   "tieu_de": "Hay sai",
+   "hinh": [
+    "khien"
+   ],
+   "nhan": [
+    "Tên",
+    "Số",
+    "Thuật ngữ"
+   ]
+  },
+  {
+   "loi": "Có cách nào đỡ sai hơn không?",
+   "giong": "nu",
+   "loi_en": "Ways to reduce errors?",
+   "tieu_de": "Đỡ sai",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Đưa trước danh sách tên riêng cho AI tham khảo.",
+   "giong": "nam",
+   "loi_en": "Give AI a list of names first.",
+   "tieu_de": "Danh sách tên",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Đọc lại bản bóc trước khi dùng làm phụ đề.",
+   "giong": "nam",
+   "loi_en": "Proofread before using as subtitles.",
+   "tieu_de": "Đọc lại",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Giọng vùng miền thì sao?",
+   "giong": "nu",
+   "loi_en": "Regional accents?",
+   "tieu_de": "Vùng miền",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Giọng địa phương nặng thì sai nhiều hơn, phải soát kỹ.",
+   "giong": "nam",
+   "loi_en": "Strong accents mean more errors; check carefully.",
+   "tieu_de": "Soát kỹ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần bóc lời cuộc họp cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Transcribing meetings? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

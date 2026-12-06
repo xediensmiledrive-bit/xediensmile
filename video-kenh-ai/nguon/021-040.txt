@@ -1,0 +1,203 @@
+## 021 | VieNeu: giọng đọc tiếng Việt chạy trên máy nhà
+B: Giọng trong kênh này là AI hả anh? | Is the voice in this channel AI? | Giọng AI? | chip-ai
+A: Đúng, VieNeu, chạy ngay trên máy tính ở nhà. | Yes, VieNeu, running on my home PC. | VieNeu | nha
+A: Không gửi chữ lên mạng, không trả tiền theo lượt. | No text sent online, no per-use fees. | Không phí lượt | tien,khien
+B: Máy có cần card đồ họa mạnh không? | Does it need a strong GPU? | Cần GPU? | may
+A: Máy mình đang chạy bằng CPU, câu mười giây đọc mất chừng bốn giây. | Mine runs on CPU: a 10-second line takes about 4. | Chạy CPU | dong-ho | | ~4 giây
+B: Có sẵn nhiều giọng không? | Many voices available? | Nhiều giọng | nguoi
+A: Có giọng Bắc, Trung, Nam, và nhân bản được giọng mình. | North, Central, South, plus your own clone. | Ba miền | dia-cau | Bắc;Trung;Nam
+B: Điểm yếu là gì? | Weak points? | Điểm yếu | khien
+A: Hay đọc sai số và chữ tiếng Anh, phải đổi sang chữ trước. | It misreads numbers and English, so spell them out first. | Đổi số ra chữ | bong-den
+B: Muốn giọng đọc riêng cho doanh nghiệp, nhắn CoreSol. | Want a custom business voice? Message CoreSol. | CoreSol | toa-nha
+## 022 | ElevenLabs tiếng Việt: hay và dở chỗ nào
+B: ElevenLabs đọc tiếng Việt có hay không? | Is ElevenLabs good at Vietnamese? | ElevenLabs | chip-ai
+A: Ngữ điệu mượt, cảm xúc tốt, dùng ngay trên web. | Smooth intonation, good emotion, right in the browser. | Hay | tim
+B: Còn dở chỗ nào? | And the downsides? | Dở | khien
+A: Trả tiền theo ký tự, làm hàng trăm clip là tốn. | Paid per character, costly at hundreds of clips. | Theo ký tự | tien
+A: Thỉnh thoảng giọng Việt vẫn lơ lớ, nhất là thanh hỏi ngã. | Vietnamese can still sound off, especially some tones. | Lơ lớ | khien
+B: Vậy anh chọn cái nào? | So which do you pick? | Chọn gì | muc-tieu
+A: Clip hàng loạt dùng VieNeu trên máy nhà cho rẻ. | Bulk clips use local VieNeu to save money. | Hàng loạt: VieNeu | nha
+A: Clip quảng cáo quan trọng mới cân nhắc bản trả phí. | Paid tools only for key ads. | Quảng cáo: trả phí | tien
+B: Cần chọn công cụ giọng cho đội, hỏi CoreSol. | Choosing voice tools for your team? Ask CoreSol. | CoreSol | toa-nha
+## 023 | Nhân bản giọng mình bằng AI, cần mấy phút ghi âm
+B: Giọng nam trong kênh là giọng anh thật à? | Is the male voice really yours? | Giọng thật? | nguoi
+A: Là giọng mình được nhân bản bằng VieNeu. | It's my voice, cloned with VieNeu. | Nhân bản | chip-ai
+B: Cần ghi âm bao lâu? | How much recording is needed? | Ghi bao lâu | dong-ho
+A: Một đoạn mẫu sạch là chạy được, càng sạch càng giống. | One clean sample works; cleaner means closer. | Mẫu sạch | khien
+A: Ghi ở phòng yên tĩnh, nói tự nhiên như đang kể chuyện. | Record somewhere quiet, speak like telling a story. | Phòng yên | nha
+B: Nghe có giống y không? | Does it sound identical? | Giống y? | muc-tieu
+A: Giống nhiều, nhưng câu dài vẫn hơi đều đều. | Close, but long lines get a bit flat. | Hơi đều | bieu-do
+A: Mẹo là chia câu ngắn, mỗi câu một ý. | Tip: short lines, one idea each. | Câu ngắn | bong-den
+B: Muốn nhân bản giọng người đại diện công ty, nhắn CoreSol. | Clone your company spokesperson? Message CoreSol. | CoreSol | toa-nha
+## 024 | Chọn giọng Bắc, Trung, Nam cho từng kênh
+B: Kênh nên dùng giọng miền nào? | Which regional accent should a channel use? | Giọng miền nào | dia-cau
+A: Theo khách của kênh đó, không theo sở thích mình. | Follow the audience, not your taste. | Theo khách | nguoi
+A: Bán hàng ở miền Nam thì giọng Nam nghe gần gũi hơn. | Selling in the South? A Southern voice feels closer. | Gần gũi | tim
+B: Một kênh dùng hai giọng được không? | Can one channel use two voices? | Hai giọng | nguoi-non,nguoi
+A: Được, như kênh này: một nam một nữ đối đáp. | Yes, like here: male and female in dialogue. | Đối đáp | tim
+A: Nhưng mỗi kênh nên giữ cố định cặp giọng đó. | But keep the same pair per channel. | Giữ cố định | khien
+B: Vì sao phải cố định? | Why fixed? | Vì sao | bong-den
+A: Người xem nhận ra kênh qua giọng, như nhận ra người quen. | Viewers recognize you by voice, like a friend. | Nhận ra | tim
+B: Cần chọn giọng cho thương hiệu, hỏi CoreSol. | Need a brand voice? Ask CoreSol. | CoreSol | toa-nha
+## 025 | Sửa AI đọc sai dấu, sai tên riêng
+B: AI đọc sai tên thương hiệu thì làm sao? | AI mispronounces brand names. Fix? | Đọc sai tên | khien
+A: Viết lại theo cách đọc, chỉ dùng cho phần giọng. | Respell it phonetically, for the voice only. | Viết theo cách đọc | bong-den
+A: Phụ đề vẫn giữ chữ gốc cho đúng chính tả. | Subtitles keep the original spelling. | Giữ chữ gốc | muc-tieu
+B: Còn số thì sao? | And numbers? | Số | bieu-do
+A: Đổi số ra chữ trước khi đọc. Một trăm bảy mươi bảy, không để máy tự đoán. | Spell numbers out first. Don't let it guess. | Số ra chữ | | 177;một trăm bảy mươi bảy
+A: Mình gom các từ hay sai vào một bảng, máy tự thay. | I keep a list of tricky words; the machine swaps them. | Bảng từ | bieu-do
+B: Có cần nghe lại không? | Still listen back? | Nghe lại | nguoi
+A: Có, nghe ít nhất hai câu mỗi clip. | Yes, at least two lines per clip. | Hai câu | tay
+B: Cần chuẩn hóa nội dung giọng đọc, nhắn CoreSol. | Need voice content standardized? Message CoreSol. | CoreSol | toa-nha
+## 026 | Giọng AI nghe tự nhiên hơn nhờ ngắt câu
+B: Sao giọng AI nghe như đọc bài? | Why does AI voice sound like reading? | Như đọc bài | chip-ai
+A: Vì câu quá dài, máy không biết chỗ nghỉ. | Lines are too long; it can't find pauses. | Câu quá dài | khien
+A: Chia mỗi câu dưới mười lăm chữ, đọc riêng từng câu. | Keep lines under fifteen words, voice each separately. | Dưới 15 chữ | | | <15 chữ
+B: Rồi ghép lại có bị rời rạc không? | Doesn't stitching feel choppy? | Rời rạc? | cau-thang
+A: Chèn khoảng nghỉ đều giữa các câu, chừng nửa giây. | Add even pauses, around half a second. | Nghỉ đều | dong-ho
+A: Câu hỏi và câu trả lời xen nhau cũng làm tự nhiên hơn. | Alternating questions and answers helps too. | Hỏi đáp | nguoi,tim
+B: Như hai giọng trong clip này? | Like the two voices here? | Như clip này | tim
+A: Đúng vậy. | Exactly. | Đúng | muc-tieu
+B: Muốn nội dung giọng đọc tự nhiên cho công ty, tìm CoreSol. | Want natural voice content? Find CoreSol. | CoreSol | toa-nha
+## 027 | Nhạc nền AI không dính bản quyền
+B: Nhạc nền lấy ở đâu cho khỏi dính bản quyền? | Where to get copyright-safe music? | Nhạc nền | tim
+A: Dùng kho nhạc miễn phí của chính nền tảng là an toàn nhất. | The platform's own free library is safest. | Kho nền tảng | khien
+A: Nhạc AI tạo ra thì đọc kỹ điều khoản từng công cụ. | With AI music, read each tool's terms. | Đọc điều khoản | bong-den
+B: Có nên dùng nhạc đang thịnh hành? | What about trending songs? | Nhạc hot? | ten-lua
+A: Clip doanh nghiệp thì tránh, dễ bị tắt tiếng hoặc gỡ. | Avoid for business clips: muted or removed. | Dễ bị gỡ | khien
+A: Nhạc nhỏ dưới giọng, đừng để át lời. | Keep music low under the voice. | Nhạc nhỏ | bieu-do
+B: Anh có dùng nhạc trong clip này không? | Any music in this clip? | Clip này | sao
+A: Không, chỉ giọng đọc, để lời nói rõ ràng. | No, just voice, for clarity. | Chỉ giọng | nguoi
+B: Cần soát rủi ro bản quyền nội dung, hỏi CoreSol. | Copyright risk review? Ask CoreSol. | CoreSol | toa-nha
+## 028 | Lồng tiếng clip tiếng Anh sang tiếng Việt
+B: Lồng tiếng clip tiếng Anh sang Việt bằng AI được không? | Can AI dub English clips into Vietnamese? | Lồng tiếng | dia-cau
+A: Được, ba bước: bóc lời, dịch, đọc lại. | Yes: transcribe, translate, re-voice. | Ba bước | cau-thang | Bóc lời;Dịch;Đọc
+A: Bản dịch phải rút ngắn, vì tiếng Việt thường dài hơn. | Shorten translations; Vietnamese runs longer. | Rút ngắn | dong-ho
+B: Có cần xin phép chủ clip không? | Need permission from the owner? | Xin phép | khien
+A: Cần. Dùng nội dung người khác phải có quyền. | Yes. You need rights to others' content. | Có quyền | khien
+A: Hợp nhất là lồng tiếng chính clip của mình. | Best use: dubbing your own clips. | Clip của mình | nguoi
+B: Rồi ngược lại, Việt sang Anh? | And Vietnamese to English? | Việt sang Anh | dia-cau
+A: Kênh này làm phụ đề Anh, để người nước ngoài cũng hiểu. | This channel adds English subtitles for foreign viewers. | Phụ đề Anh | dia-cau
+B: Cần nội dung song ngữ cho công ty, nhắn CoreSol. | Need bilingual content? Message CoreSol. | CoreSol | toa-nha
+## 029 | Bóc lời từ video bằng AI, độ chính xác thật
+B: AI bóc lời tiếng Việt có chính xác không? | Is AI transcription accurate in Vietnamese? | Bóc lời | chip-ai
+A: Giọng rõ, phòng yên thì khá tốt. | Clear voice, quiet room: pretty good. | Khá tốt | muc-tieu
+A: Sai nhiều nhất ở tên riêng, số và từ chuyên ngành. | Most errors: names, numbers, jargon. | Hay sai | khien | Tên;Số;Thuật ngữ
+B: Có cách nào đỡ sai hơn không? | Ways to reduce errors? | Đỡ sai | bong-den
+A: Đưa trước danh sách tên riêng cho AI tham khảo. | Give AI a list of names first. | Danh sách tên | bieu-do
+A: Đọc lại bản bóc trước khi dùng làm phụ đề. | Proofread before using as subtitles. | Đọc lại | tay
+B: Giọng vùng miền thì sao? | Regional accents? | Vùng miền | dia-cau
+A: Giọng địa phương nặng thì sai nhiều hơn, phải soát kỹ. | Strong accents mean more errors; check carefully. | Soát kỹ | khien
+B: Cần bóc lời cuộc họp cho công ty, tìm CoreSol. | Transcribing meetings? Find CoreSol. | CoreSol | toa-nha
+## 030 | Giọng AI đọc truyện, đọc tin, đọc quảng cáo khác nhau thế nào
+B: Đọc truyện, đọc tin, đọc quảng cáo khác nhau ra sao? | How do story, news, and ad reads differ? | Ba kiểu đọc | nguoi
+A: Đọc truyện chậm, có lên xuống, có khoảng nghỉ. | Stories: slow, varied, with pauses. | Truyện: chậm | trang
+A: Đọc tin đều, rõ, không cảm xúc nhiều. | News: steady, clear, neutral. | Tin: đều | dia-cau
+A: Quảng cáo nhanh, câu ngắn, nhấn vào lợi ích. | Ads: fast, short, benefit-focused. | Quảng cáo: nhanh | ten-lua
+B: Với AI thì chỉnh bằng cách nào? | How do you tune that with AI? | Chỉnh sao | chip-ai
+A: Chủ yếu bằng cách viết câu, không phải chỉnh máy. | Mostly through writing, not settings. | Viết câu | bong-den
+A: Chấm, phẩy và độ dài câu quyết định nhịp. | Punctuation and length set the rhythm. | Dấu câu | dong-ho
+B: Kênh này thuộc kiểu nào? | Which style is this channel? | Kênh này | sao
+A: Trò chuyện: hỏi ngắn, đáp gọn. | Conversation: short questions, tight answers. | Trò chuyện | tim
+B: Cần kịch bản quảng cáo cho sản phẩm, nhắn CoreSol. | Need ad scripts? Message CoreSol. | CoreSol | toa-nha
+## 031 | So sánh 5 công cụ đọc giọng tiếng Việt
+B: Chọn công cụ đọc giọng Việt thì nhìn vào đâu? | What matters when choosing Vietnamese TTS? | Chọn công cụ | muc-tieu
+A: Năm tiêu chí: giọng tự nhiên, đọc đúng dấu, giá, tốc độ, quyền dùng. | Five: naturalness, tones, price, speed, usage rights. | 5 tiêu chí | bieu-do | Tự nhiên;Đúng dấu;Giá
+A: Công cụ trên mây thì tiện nhưng trả theo lượt. | Cloud tools are easy but pay-per-use. | Trên mây | dia-cau,tien
+A: Chạy trên máy nhà thì miễn phí lượt nhưng phải cài. | Local tools are free per use but need setup. | Máy nhà | nha
+B: Anh thử bằng cách nào? | How do you test? | Cách thử | tay
+A: Cùng một đoạn văn có tên riêng và số, cho mỗi công cụ đọc. | Same text with names and numbers, read by each tool. | Cùng một đoạn | muc-tieu
+A: Nghe xem chỗ nào sai, đếm lỗi, rồi mới chọn. | Listen, count errors, then choose. | Đếm lỗi | bieu-do
+B: Kết quả của anh? | Your pick? | Kết quả | sao
+A: Hàng loạt thì VieNeu trên máy nhà, vì rẻ và đủ tốt. | For bulk: local VieNeu, cheap and good enough. | VieNeu | nha
+B: Cần đánh giá công cụ AI cho công ty, hỏi CoreSol. | Evaluating AI tools? Ask CoreSol. | CoreSol | toa-nha
+## 032 | Ghép giọng AI khớp khẩu hình
+B: Ghép giọng AI cho khớp miệng nhân vật được không? | Can AI voice match lip movement? | Khớp miệng | nguoi
+A: Có công cụ làm được, gọi là lip sync. | Yes, tools called lip sync. | Lip sync | chip-ai
+A: Nhưng làm từ mặt người thật thì phải có sự đồng ý. | But with real faces, you need consent. | Cần đồng ý | khien
+B: Kênh này có làm không? | Does this channel do it? | Kênh này | sao
+A: Không. Mình dùng hình vẽ, không dựng người thật nói. | No. Drawings only, no real faces talking. | Không dựng người | khien
+A: Vừa an toàn, vừa tránh luật nền tảng về nội dung giả. | Safer, and avoids synthetic-media rules. | An toàn | khien,muc-tieu
+B: Khi nào nên dùng lip sync? | When to use lip sync? | Khi nào | dong-ho
+A: Nhân vật hoạt hình riêng của thương hiệu, có ghi rõ là AI. | Your own brand cartoon, clearly labeled AI. | Ghi rõ AI | bong-den
+B: Muốn nhân vật hoạt hình cho thương hiệu, nhắn CoreSol. | Want a brand cartoon? Message CoreSol. | CoreSol | toa-nha
+## 033 | Làm sạch file ghi âm bị ồn bằng AI
+B: File ghi âm ồn quá, cứu được không? | Very noisy recording. Fixable? | File ồn | khien
+A: Phần lớn được. AI tách giọng nói khỏi tiếng nền. | Mostly. AI separates speech from noise. | Tách giọng | chip-ai
+A: Quạt, xe, tiếng gió thì lọc khá sạch. | Fans, traffic, wind clean up well. | Lọc được | muc-tieu | Quạt;Xe;Gió
+B: Có gì không lọc được? | What can't be fixed? | Không lọc được | khien
+A: Hai người nói chồng lên nhau, hoặc tiếng vang phòng lớn. | Overlapping speakers, big-room echo. | Khó lọc | nguoi,nguoi-non
+A: Lọc mạnh quá thì giọng nghe như robot. | Over-filtering sounds robotic. | Đừng quá tay | khien
+B: Vậy mẹo là gì? | Best tip? | Mẹo | bong-den
+A: Ghi cho sạch từ đầu vẫn rẻ nhất. | Record clean from the start: cheapest fix. | Ghi sạch | nha
+B: Cần quy trình âm thanh cho đội, tìm CoreSol. | Need an audio workflow? Find CoreSol. | CoreSol | toa-nha
+## 034 | Chi phí giọng AI cho 300 clip
+B: Ba trăm clip giọng AI hết bao nhiêu tiền? | Voice for 300 clips: how much? | 300 clip | tien | | 300
+A: Với mình gần như bằng không, vì chạy trên máy nhà. | Nearly zero for me: it runs at home. | Gần bằng 0 | nha
+A: Chỉ tốn điện và thời gian máy chạy. | Just electricity and machine time. | Điện + giờ máy | pin,dong-ho
+B: Dùng dịch vụ trả phí thì sao? | And with paid services? | Trả phí | tien
+A: Họ tính theo ký tự, nhân ba trăm clip là thành khoản lớn. | They charge per character; times 300 it adds up. | Theo ký tự | bieu-do
+A: Trước khi chọn, nhân thử: số chữ một clip nhân số clip. | Before choosing, multiply: words per clip by clip count. | Nhân thử | bong-den
+B: Có gì phải đánh đổi không? | Any trade-off? | Đánh đổi | khien
+A: Máy nhà phải bật, mất điện là dừng. | The PC must stay on; outages stop it. | Mất điện | pin,khien
+B: Cần tính chi phí AI trước khi làm lớn, hỏi CoreSol. | Cost out AI before scaling? Ask CoreSol. | CoreSol | toa-nha
+## 035 | Dùng giọng người thật hay AI cho kênh kiến thức
+B: Kênh kiến thức nên dùng giọng thật hay AI? | Knowledge channel: real voice or AI? | Thật hay AI | nguoi,chip-ai
+A: Giọng thật tạo tin tưởng, nhưng khó làm nhiều. | Real voices build trust but don't scale. | Giọng thật | tim
+A: Giọng AI làm được hàng trăm clip, nhưng dễ nhạt. | AI scales to hundreds but can feel bland. | Giọng AI | bieu-do
+B: Có cách nào lấy cả hai? | Can you get both? | Cả hai | muc-tieu
+A: Nhân bản giọng chính mình, như kênh này đang làm. | Clone your own voice, like this channel. | Clone giọng mình | nguoi
+A: Clip quan trọng thì tự đọc, clip hàng loạt để AI. | Record key clips yourself, bulk with AI. | Chia việc | cau-thang
+B: Có cần nói cho người xem biết không? | Should viewers be told? | Nói rõ? | khien
+A: Nên. Minh bạch giữ được lòng tin lâu dài. | Yes. Transparency keeps trust. | Minh bạch | tim
+B: Cần chiến lược nội dung cho công ty, nhắn CoreSol. | Need a content strategy? Message CoreSol. | CoreSol | toa-nha
+## 036 | Pháp lý khi nhân bản giọng người khác
+B: Nhân bản giọng người nổi tiếng có sao không? | Is cloning a celebrity's voice OK? | Giọng người khác | nguoi
+A: Rất rủi ro. Giọng nói gắn với danh tính của người đó. | Very risky. A voice is part of identity. | Rủi ro | khien
+A: Chỉ nhân bản khi có đồng ý rõ ràng, tốt nhất bằng văn bản. | Only with clear, preferably written, consent. | Có đồng ý | tay
+B: Giọng nhân viên công ty thì sao? | What about an employee's voice? | Nhân viên | toa-nha
+A: Cũng cần đồng ý, và ghi rõ được dùng vào việc gì. | Consent too, stating the uses. | Ghi rõ | bong-den
+A: Nghỉ việc rồi thì có còn dùng không, cũng phải ghi. | And whether it's used after they leave. | Sau nghỉ việc | khien
+B: Kênh này dùng giọng ai? | Whose voice is here? | Kênh này | sao
+A: Giọng của chính chủ kênh và một giọng có sẵn của công cụ. | The owner's own and a built-in tool voice. | Chính chủ | nguoi
+B: Cần soát rủi ro khi dùng AI, hỏi CoreSol. | Need an AI risk review? Ask CoreSol. | CoreSol | toa-nha
+## 037 | Tạo hiệu ứng âm thanh bằng AI
+B: Tiếng bấm, tiếng vút trong clip lấy ở đâu? | Where do clicks and whooshes come from? | Hiệu ứng | sao
+A: Có thể tạo bằng AI chỉ từ một câu mô tả. | AI can generate them from a description. | Từ mô tả | chip-ai
+A: Ví dụ: tiếng xe điện chạy qua, tiếng cửa cuốn kéo lên. | E.g., an e-bike passing, a shutter rolling up. | Ví dụ | xe-dien,cua
+B: Dùng nhiều có hay không? | Is more better? | Dùng nhiều? | bieu-do
+A: Không. Một hai tiếng đúng chỗ là đủ. | No. One or two well-placed is enough. | Đúng chỗ | muc-tieu
+A: Quá nhiều hiệu ứng làm người xem mệt. | Too many tire viewers out. | Quá nhiều | khien
+B: Âm lượng hiệu ứng thì sao? | Effect volume? | Âm lượng | bieu-do
+A: Nhỏ hơn giọng, để lời vẫn rõ nhất. | Below the voice, keep speech clearest. | Dưới giọng | nguoi
+B: Cần dựng clip chuyên nghiệp cho công ty, tìm CoreSol. | Need pro clips? Find CoreSol. | CoreSol | toa-nha
+## 038 | Giọng AI cho tổng đài, chatbot
+B: Tổng đài dùng giọng AI được chưa? | Can call centers use AI voice yet? | Tổng đài | dien-thoai
+A: Được cho việc lặp lại: báo lịch hẹn, xác nhận đơn. | Yes for routine: reminders, order confirmations. | Việc lặp | dong-ho | Lịch hẹn;Xác nhận đơn
+A: Câu trả lời phải lấy từ dữ liệu thật, không để AI đoán. | Answers must come from real data, not guesses. | Dữ liệu thật | bieu-do
+B: Khách hỏi khó thì sao? | Tough questions? | Câu khó | khien
+A: Chuyển ngay cho người thật. | Hand off to a human immediately. | Chuyển người | nguoi
+A: Giọng nên đúng vùng miền khách đang ở. | Match the customer's regional accent. | Đúng vùng | dia-cau
+B: Có nên nói rõ là máy đang trả lời? | Say it's a machine? | Nói rõ | khien
+A: Nên, khách sẽ thông cảm hơn khi máy chưa hiểu. | Yes, customers forgive more when warned. | Minh bạch | tim
+B: Cần chatbot hay tổng đài AI cho công ty, nhắn CoreSol. | Need an AI bot or call line? Message CoreSol. | CoreSol | toa-nha
+## 039 | Đọc 10 trang tài liệu thành audio bằng AI
+B: Tài liệu dài, đọc thành audio để nghe được không? | Can long documents become audio? | Thành audio | nha
+A: Được. Chia theo đoạn, mỗi đoạn một tệp. | Yes. Split by paragraph, one file each. | Chia đoạn | cau-thang
+A: Bảng và số nên viết lại thành câu trước khi đọc. | Rewrite tables and numbers as sentences first. | Bảng thành câu | bieu-do
+B: Nghe có dễ hiểu không? | Easy to follow? | Dễ hiểu? | bong-den
+A: Dễ hơn nếu AI tóm ý chính ở đầu mỗi phần. | Easier if AI summarizes each section first. | Tóm trước | chip-ai
+A: Nghe lúc chạy xe hay nấu ăn rất tiện. | Great while commuting or cooking. | Tiện | xe-dien
+B: Tài liệu nội bộ có an toàn không? | Is it safe for internal docs? | An toàn? | khien
+A: Chạy trên máy nhà thì tài liệu không rời khỏi máy. | Running locally, docs never leave the machine. | Không rời máy | nha,khien
+B: Cần biến tài liệu công ty thành audio, tìm CoreSol. | Turn company docs into audio? Find CoreSol. | CoreSol | toa-nha
+## 040 | Mẹo giữ giọng AI đều nhau cả loạt
+B: Làm cả loạt, sao giọng clip này to clip kia nhỏ? | Why do volumes vary across a series? | Không đều | bieu-do
+A: Vì mỗi lần đọc ra một mức khác nhau. | Each generation comes out different. | Mỗi lần mỗi khác | sao
+A: Mình chuẩn hóa mọi câu về cùng một mức âm lượng. | I normalize every line to one level. | Cùng mức | muc-tieu | | -14 LUFS
+B: Còn tốc độ đọc? | And speaking speed? | Tốc độ | dong-ho
+A: Giữ cùng một giọng mẫu và cùng cài đặt cho cả loạt. | Same reference and settings for the whole run. | Cùng cài đặt | khien
+A: Hai giọng nam nữ cũng phải được cân lại cho bằng nhau. | Male and female voices get balanced too. | Cân hai giọng | nguoi,nguoi-non
+B: Kiểm tra thế nào? | How to check? | Kiểm tra | khien
+A: Máy đo độ to sau khi xuất, lệch thì báo. | The machine measures after export and flags drift. | Đo sau xuất | bieu-do
+B: Cần quy trình nội dung đồng bộ, hỏi CoreSol. | Need consistent content workflows? Ask CoreSol. | CoreSol | toa-nha

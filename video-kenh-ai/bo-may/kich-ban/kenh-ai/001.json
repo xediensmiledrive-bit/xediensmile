@@ -2,6 +2,7 @@
  "ten": "Một đêm ra 20 clip: dây chuyền dựng video tự động của mình",
  "so_de": 1,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "09-giao-dien-ung-dung",
  "nghi": 0.4,
@@ -15,7 +16,7 @@
     "dong-ho"
    ],
    "so": "20/giờ",
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Đúng, và không ai ngồi cắt ghép cả.",
@@ -144,6 +145,16 @@
    "hinh": [
     "toa-nha",
     "ten-lua"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

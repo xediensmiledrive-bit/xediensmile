@@ -1,0 +1,118 @@
+{
+ "ten": "So sánh 5 công cụ đọc giọng tiếng Việt",
+ "so_de": 31,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Chọn công cụ đọc giọng Việt thì nhìn vào đâu?",
+   "giong": "nu",
+   "loi_en": "What matters when choosing Vietnamese TTS?",
+   "tieu_de": "Chọn công cụ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Năm tiêu chí: giọng tự nhiên, đọc đúng dấu, giá, tốc độ, quyền dùng.",
+   "giong": "nam",
+   "loi_en": "Five: naturalness, tones, price, speed, usage rights.",
+   "tieu_de": "5 tiêu chí",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Tự nhiên",
+    "Đúng dấu",
+    "Giá"
+   ]
+  },
+  {
+   "loi": "Công cụ trên mây thì tiện nhưng trả theo lượt.",
+   "giong": "nam",
+   "loi_en": "Cloud tools are easy but pay-per-use.",
+   "tieu_de": "Trên mây",
+   "hinh": [
+    "dia-cau",
+    "tien"
+   ]
+  },
+  {
+   "loi": "Chạy trên máy nhà thì miễn phí lượt nhưng phải cài.",
+   "giong": "nam",
+   "loi_en": "Local tools are free per use but need setup.",
+   "tieu_de": "Máy nhà",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Anh thử bằng cách nào?",
+   "giong": "nu",
+   "loi_en": "How do you test?",
+   "tieu_de": "Cách thử",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Cùng một đoạn văn có tên riêng và số, cho mỗi công cụ đọc.",
+   "giong": "nam",
+   "loi_en": "Same text with names and numbers, read by each tool.",
+   "tieu_de": "Cùng một đoạn",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Nghe xem chỗ nào sai, đếm lỗi, rồi mới chọn.",
+   "giong": "nam",
+   "loi_en": "Listen, count errors, then choose.",
+   "tieu_de": "Đếm lỗi",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Kết quả của anh?",
+   "giong": "nu",
+   "loi_en": "Your pick?",
+   "tieu_de": "Kết quả",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Hàng loạt thì VieNeu trên máy nhà, vì rẻ và đủ tốt.",
+   "giong": "nam",
+   "loi_en": "For bulk: local VieNeu, cheap and good enough.",
+   "tieu_de": "VieNeu",
+   "hinh": [
+    "nha"
+   ]
+  },
+  {
+   "loi": "Cần đánh giá công cụ AI cho công ty, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Evaluating AI tools? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

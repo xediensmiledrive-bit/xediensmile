@@ -1,0 +1,107 @@
+{
+ "ten": "Giọng AI cho tổng đài, chatbot",
+ "so_de": 38,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tổng đài dùng giọng AI được chưa?",
+   "giong": "nu",
+   "loi_en": "Can call centers use AI voice yet?",
+   "tieu_de": "Tổng đài",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Được cho việc lặp lại: báo lịch hẹn, xác nhận đơn.",
+   "giong": "nam",
+   "loi_en": "Yes for routine: reminders, order confirmations.",
+   "tieu_de": "Việc lặp",
+   "hinh": [
+    "dong-ho"
+   ],
+   "nhan": [
+    "Lịch hẹn",
+    "Xác nhận đơn"
+   ]
+  },
+  {
+   "loi": "Câu trả lời phải lấy từ dữ liệu thật, không để AI đoán.",
+   "giong": "nam",
+   "loi_en": "Answers must come from real data, not guesses.",
+   "tieu_de": "Dữ liệu thật",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Khách hỏi khó thì sao?",
+   "giong": "nu",
+   "loi_en": "Tough questions?",
+   "tieu_de": "Câu khó",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chuyển ngay cho người thật.",
+   "giong": "nam",
+   "loi_en": "Hand off to a human immediately.",
+   "tieu_de": "Chuyển người",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Giọng nên đúng vùng miền khách đang ở.",
+   "giong": "nam",
+   "loi_en": "Match the customer's regional accent.",
+   "tieu_de": "Đúng vùng",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Có nên nói rõ là máy đang trả lời?",
+   "giong": "nu",
+   "loi_en": "Say it's a machine?",
+   "tieu_de": "Nói rõ",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nên, khách sẽ thông cảm hơn khi máy chưa hiểu.",
+   "giong": "nam",
+   "loi_en": "Yes, customers forgive more when warned.",
+   "tieu_de": "Minh bạch",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần chatbot hay tổng đài AI cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI bot or call line? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

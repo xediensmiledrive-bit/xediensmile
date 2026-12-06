@@ -1,0 +1,103 @@
+{
+ "ten": "Pháp lý khi nhân bản giọng người khác",
+ "so_de": 36,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhân bản giọng người nổi tiếng có sao không?",
+   "giong": "nu",
+   "loi_en": "Is cloning a celebrity's voice OK?",
+   "tieu_de": "Giọng người khác",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Rất rủi ro. Giọng nói gắn với danh tính của người đó.",
+   "giong": "nam",
+   "loi_en": "Very risky. A voice is part of identity.",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Chỉ nhân bản khi có đồng ý rõ ràng, tốt nhất bằng văn bản.",
+   "giong": "nam",
+   "loi_en": "Only with clear, preferably written, consent.",
+   "tieu_de": "Có đồng ý",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Giọng nhân viên công ty thì sao?",
+   "giong": "nu",
+   "loi_en": "What about an employee's voice?",
+   "tieu_de": "Nhân viên",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Cũng cần đồng ý, và ghi rõ được dùng vào việc gì.",
+   "giong": "nam",
+   "loi_en": "Consent too, stating the uses.",
+   "tieu_de": "Ghi rõ",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Nghỉ việc rồi thì có còn dùng không, cũng phải ghi.",
+   "giong": "nam",
+   "loi_en": "And whether it's used after they leave.",
+   "tieu_de": "Sau nghỉ việc",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Kênh này dùng giọng ai?",
+   "giong": "nu",
+   "loi_en": "Whose voice is here?",
+   "tieu_de": "Kênh này",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Giọng của chính chủ kênh và một giọng có sẵn của công cụ.",
+   "giong": "nam",
+   "loi_en": "The owner's own and a built-in tool voice.",
+   "tieu_de": "Chính chủ",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần soát rủi ro khi dùng AI, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI risk review? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

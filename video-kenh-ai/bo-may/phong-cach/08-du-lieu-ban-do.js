@@ -8,7 +8,7 @@
   let cham = null;
   window.PC['08-du-lieu-ban-do'] = {
     ten: 'Dữ liệu và bản đồ', thoiGianVao: .8,
-    boCuc(c, bc) { bc.tieuDe = { x: 80, y: 440 }; bc.hinh.forEach(h => { h.s *= .8; h.y += 40; }); return bc; },
+    boCuc(c, bc) { bc.tieuDe = { x: 80, y: 440 }; bc.hinh.forEach(h => { h.s *= .8; h.y += bc.so ? -100 : 40; }); if (bc.so && bc.hinh.length) bc.so.y = Math.min(bc.so.y, 1110); return bc; },
     nen(ctx, st) {
       ctx.fillStyle = '#f4ede1'; ctx.fillRect(0, 0, W, H); ctx.drawImage(V.vanGiay('rgba(90,70,40,0.05)', 31, 7000), 0, 0);
       V.vietChu(ctx, (st.kb.ten || '').toUpperCase() + '  ·  DỮ LIỆU', 80, 236, { font: SANS(24, 700), mau: PHU, canh: 'left' });
@@ -23,8 +23,8 @@
       V.vietChu(ctx, `Hình ${st.i + 1}.${i + 1}`, x, y + s * .5 + 34, { font: SANS(22, 600), mau: PHU });
     },
     tieuDe(ctx, chu, p, v) {
-      if (v <= 0) return; ctx.save(); ctx.globalAlpha *= kep(v * 2); const cao = V.vietChu(ctx, chu, p.x, p.y + (1 - de.ra(v)) * 30, { font: SERIF(92), mau: MUC, canh: 'left', rong: 800, dongCao: 100 }); ctx.restore();
-      ctx.fillStyle = NHAN; ctx.fillRect(p.x, p.y + cao / 2 + 20, 120 * de.ra(doan(v, .3, 1)), 8);
+      if (v <= 0) return; ctx.save(); ctx.globalAlpha *= kep(v * 2); ctx.font = SERIF(92); const nd = V.ngatDong(ctx, chu, 800).length; ctx.restore(); ctx.save(); ctx.globalAlpha *= kep(v * 2); const cao = V.vietChu(ctx, chu, p.x, p.y + (nd - 1) * 50 + (1 - de.ra(v)) * 30, { font: SERIF(92), mau: MUC, canh: 'left', rong: 800, dongCao: 100 }); ctx.restore();
+      ctx.fillStyle = NHAN; ctx.fillRect(p.x, p.y + (nd - 1) * 50 + cao / 2 + 20, 120 * de.ra(doan(v, .3, 1)), 8);
     },
     chuong(ctx, chu, p, v) { if (v > 0) V.vietChu(ctx, chu.toUpperCase(), 80, 360, { font: SANS(26, 800), mau: NHAN, canh: 'left' }); },
     so(ctx, chu, p, v, st) {

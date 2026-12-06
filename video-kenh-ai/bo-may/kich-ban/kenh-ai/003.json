@@ -2,6 +2,7 @@
  "ten": "Google Flow và Veo: tốn bao nhiêu tín dụng một clip",
  "so_de": 3,
  "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
  "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
  "phong_cach": "06-tro-choi-dien-tu",
  "nghi": 0.4,
@@ -14,7 +15,7 @@
    "hinh": [
     "tien"
    ],
-   "chuong": "Dựng video bằng AI"
+   "chuong": "Khám Phá AI · Dựng video bằng AI"
   },
   {
    "loi": "Mình dùng Veo 3.1 Lite: mười tín dụng một cảnh tám giây.",
@@ -103,6 +104,16 @@
    "hinh": [
     "toa-nha",
     "tien"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
    ]
   }
  ]

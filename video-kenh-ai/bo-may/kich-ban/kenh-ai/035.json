@@ -1,0 +1,104 @@
+{
+ "ten": "Dùng giọng người thật hay AI cho kênh kiến thức",
+ "so_de": 35,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Kênh kiến thức nên dùng giọng thật hay AI?",
+   "giong": "nu",
+   "loi_en": "Knowledge channel: real voice or AI?",
+   "tieu_de": "Thật hay AI",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Giọng thật tạo tin tưởng, nhưng khó làm nhiều.",
+   "giong": "nam",
+   "loi_en": "Real voices build trust but don't scale.",
+   "tieu_de": "Giọng thật",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Giọng AI làm được hàng trăm clip, nhưng dễ nhạt.",
+   "giong": "nam",
+   "loi_en": "AI scales to hundreds but can feel bland.",
+   "tieu_de": "Giọng AI",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Có cách nào lấy cả hai?",
+   "giong": "nu",
+   "loi_en": "Can you get both?",
+   "tieu_de": "Cả hai",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Nhân bản giọng chính mình, như kênh này đang làm.",
+   "giong": "nam",
+   "loi_en": "Clone your own voice, like this channel.",
+   "tieu_de": "Clone giọng mình",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Clip quan trọng thì tự đọc, clip hàng loạt để AI.",
+   "giong": "nam",
+   "loi_en": "Record key clips yourself, bulk with AI.",
+   "tieu_de": "Chia việc",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Có cần nói cho người xem biết không?",
+   "giong": "nu",
+   "loi_en": "Should viewers be told?",
+   "tieu_de": "Nói rõ?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Nên. Minh bạch giữ được lòng tin lâu dài.",
+   "giong": "nam",
+   "loi_en": "Yes. Transparency keeps trust.",
+   "tieu_de": "Minh bạch",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Cần chiến lược nội dung cho công ty, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a content strategy? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

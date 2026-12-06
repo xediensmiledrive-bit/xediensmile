@@ -1,0 +1,104 @@
+{
+ "ten": "Tạo hiệu ứng âm thanh bằng AI",
+ "so_de": 37,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Tiếng bấm, tiếng vút trong clip lấy ở đâu?",
+   "giong": "nu",
+   "loi_en": "Where do clicks and whooshes come from?",
+   "tieu_de": "Hiệu ứng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Có thể tạo bằng AI chỉ từ một câu mô tả.",
+   "giong": "nam",
+   "loi_en": "AI can generate them from a description.",
+   "tieu_de": "Từ mô tả",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Ví dụ: tiếng xe điện chạy qua, tiếng cửa cuốn kéo lên.",
+   "giong": "nam",
+   "loi_en": "E.g., an e-bike passing, a shutter rolling up.",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "xe-dien",
+    "cua"
+   ]
+  },
+  {
+   "loi": "Dùng nhiều có hay không?",
+   "giong": "nu",
+   "loi_en": "Is more better?",
+   "tieu_de": "Dùng nhiều?",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Không. Một hai tiếng đúng chỗ là đủ.",
+   "giong": "nam",
+   "loi_en": "No. One or two well-placed is enough.",
+   "tieu_de": "Đúng chỗ",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Quá nhiều hiệu ứng làm người xem mệt.",
+   "giong": "nam",
+   "loi_en": "Too many tire viewers out.",
+   "tieu_de": "Quá nhiều",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Âm lượng hiệu ứng thì sao?",
+   "giong": "nu",
+   "loi_en": "Effect volume?",
+   "tieu_de": "Âm lượng",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Nhỏ hơn giọng, để lời vẫn rõ nhất.",
+   "giong": "nam",
+   "loi_en": "Below the voice, keep speech clearest.",
+   "tieu_de": "Dưới giọng",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần dựng clip chuyên nghiệp cho công ty, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need pro clips? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}

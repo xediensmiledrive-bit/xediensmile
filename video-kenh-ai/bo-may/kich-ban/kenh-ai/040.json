@@ -1,0 +1,105 @@
+{
+ "ten": "Mẹo giữ giọng AI đều nhau cả loạt",
+ "so_de": 40,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm cả loạt, sao giọng clip này to clip kia nhỏ?",
+   "giong": "nu",
+   "loi_en": "Why do volumes vary across a series?",
+   "tieu_de": "Không đều",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · Giọng đọc AI"
+  },
+  {
+   "loi": "Vì mỗi lần đọc ra một mức khác nhau.",
+   "giong": "nam",
+   "loi_en": "Each generation comes out different.",
+   "tieu_de": "Mỗi lần mỗi khác",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Mình chuẩn hóa mọi câu về cùng một mức âm lượng.",
+   "giong": "nam",
+   "loi_en": "I normalize every line to one level.",
+   "tieu_de": "Cùng mức",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "-14 LUFS"
+  },
+  {
+   "loi": "Còn tốc độ đọc?",
+   "giong": "nu",
+   "loi_en": "And speaking speed?",
+   "tieu_de": "Tốc độ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Giữ cùng một giọng mẫu và cùng cài đặt cho cả loạt.",
+   "giong": "nam",
+   "loi_en": "Same reference and settings for the whole run.",
+   "tieu_de": "Cùng cài đặt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Hai giọng nam nữ cũng phải được cân lại cho bằng nhau.",
+   "giong": "nam",
+   "loi_en": "Male and female voices get balanced too.",
+   "tieu_de": "Cân hai giọng",
+   "hinh": [
+    "nguoi",
+    "nguoi-non"
+   ]
+  },
+  {
+   "loi": "Kiểm tra thế nào?",
+   "giong": "nu",
+   "loi_en": "How to check?",
+   "tieu_de": "Kiểm tra",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Máy đo độ to sau khi xuất, lệch thì báo.",
+   "giong": "nam",
+   "loi_en": "The machine measures after export and flags drift.",
+   "tieu_de": "Đo sau xuất",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Cần quy trình nội dung đồng bộ, hỏi CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need consistent content workflows? Ask CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ]
+}
