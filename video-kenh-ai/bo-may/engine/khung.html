@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Khung dựng video vẽ bằng code</title>
+<style>html,body{margin:0;background:#111}canvas{display:block;width:540px;height:960px}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="chung.js"></script>
+<script src="dao-cu.js"></script>
+<script src="../phong-cach/01-phim-tu-lieu.js"></script>
+<script src="../phong-cach/02-bang-trang.js"></script>
+<script src="../phong-cach/03-do-hoa-chuyen-dong.js"></script>
+<script src="../phong-cach/04-giay-cat.js"></script>
+<script src="../phong-cach/05-ban-ve-ky-thuat.js"></script>
+<script src="../phong-cach/06-tro-choi-dien-tu.js"></script>
+<script src="../phong-cach/07-mo-hinh-3d.js"></script>
+<script src="../phong-cach/08-du-lieu-ban-do.js"></script>
+<script src="../phong-cach/09-giao-dien-ung-dung.js"></script>
+<script src="../phong-cach/10-chu-dong-ap-phich.js"></script>
+<script src="khung.js"></script>
+<script>
+// Xem thử trong trình duyệt: khung.html?kb=../kich-ban/ve-xe-dien-smile.json&pc=04-giay-cat
+(async () => {
+  const q = new URLSearchParams(location.search); if (!q.get('kb')) return;
+  const kb = await (await fetch(q.get('kb'))).json(); if (q.get('pc')) kb.phong_cach = q.get('pc');
+  const { tong } = await khoiTao(kb); const t0 = performance.now();
+  (function vong() { ve(((performance.now() - t0) / 1000) % tong); requestAnimationFrame(vong); })();
+})();
+</script>
+</body></html>

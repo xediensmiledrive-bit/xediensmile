@@ -1,0 +1,131 @@
+{
+ "ten": "Một đêm ra 20 clip: dây chuyền dựng video tự động của mình",
+ "so_de": 1,
+ "kenh": "kenh-ai",
+ "nguon": "hệ thống thật trên máy nhà, số liệu bàn giao 06/12/2026",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "nghi": 0.45,
+ "canh": [
+  {
+   "loi": "Một đêm, máy nhà mình dựng khoảng hai mươi clip mỗi giờ.",
+   "chuong": "01 Dây chuyền",
+   "tieu_de": "Một đêm",
+   "so": "20 clip/giờ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Không ai ngồi cắt ghép. Chỉ có một dây chuyền.",
+   "tieu_de": "Không cắt tay",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Bước một: AI viết kịch bản từ một danh sách đề.",
+   "chuong": "02 Bốn bước",
+   "tieu_de": "Bước 1",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Danh sách đề",
+    "Kịch bản"
+   ]
+  },
+  {
+   "loi": "Bước hai: VieNeu đọc giọng tiếng Việt ngay trên máy nhà.",
+   "tieu_de": "Bước 2",
+   "hinh": [
+    "nha"
+   ],
+   "nhan": [
+    "VieNeu",
+    "Không tốn phí"
+   ]
+  },
+  {
+   "loi": "Bước ba: code vẽ hình, ghép phụ đề, chuẩn âm lượng.",
+   "tieu_de": "Bước 3",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Hình",
+    "Phụ đề",
+    "-14 LUFS"
+   ]
+  },
+  {
+   "loi": "Bước bốn: cổng kiểm soát từng clip trước khi lưu.",
+   "tieu_de": "Bước 4",
+   "hinh": [
+    "khien"
+   ],
+   "nhan": [
+    "Cổng kiểm"
+   ]
+  },
+  {
+   "loi": "Sai logo, thiếu tiếng, tràn chữ là bị chặn lại.",
+   "chuong": "03 Cổng kiểm",
+   "tieu_de": "Bị chặn",
+   "hinh": [
+    "khien",
+    "cua"
+   ],
+   "nhan": [
+    "Sai logo",
+    "Thiếu tiếng",
+    "Tràn chữ"
+   ]
+  },
+  {
+   "loi": "Hôm nay một kênh đã xong 177 trên 200 clip.",
+   "chuong": "04 Số thật",
+   "tieu_de": "Smile Motor",
+   "so": "177/200",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Vài clip bị cổng chặn, mình phải sửa rồi chạy lại.",
+   "tieu_de": "Lỗi thật",
+   "hinh": [
+    "tay",
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Máy không nghĩ thay mình. Nó làm phần lặp lại.",
+   "chuong": "05 Bài học",
+   "tieu_de": "Nghĩ: người",
+   "hinh": [
+    "bong-den",
+    "chip-ai"
+   ],
+   "nhan": [
+    "Người nghĩ",
+    "Máy lặp"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp muốn dây chuyền như vậy, tìm CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha",
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Theo dõi kênh, mai mình mở từng khâu cho xem.",
+   "tieu_de": "Theo dõi",
+   "hinh": [
+    "tim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,709 @@
+{
+ "ten": "Hành trình Xe Điện Smile",
+ "nguon": "https://xediensmile.com/ve-xe-dien-smile",
+ "kenh": "smile",
+ "phong_cach": "04-giay-cat",
+ "giong_vieneu": "anh-tuan",
+ "canh": [
+  {
+   "loi": "Sài Gòn, một tiệm xe đạp nhỏ",
+   "chuong": "01 Tiệm của ba",
+   "nen": "ngay",
+   "hinh": [
+    "cua-hang",
+    "xe-dap"
+   ],
+   "tieu_de": "Sài Gòn",
+   "may_quay": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "tam": [
+     0.5,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "nha-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.15,
+     "vao": 0,
+     "khong_nay": true,
+     "xa": true
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.42,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "TIỆM XE ĐẠP",
+     "vao": 0.15
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.1,
+     "y": 0.646,
+     "co": 1,
+     "bat": false,
+     "vao": 0.3
+    },
+    {
+     "vat": "xe-dap",
+     "x": 0.8,
+     "y": 0.646,
+     "co": 0.9,
+     "vao": 0.45
+    },
+    {
+     "vat": "chim",
+     "x": 0.15,
+     "y": 0.2,
+     "den": 0.75,
+     "deu": true,
+     "vao": 0,
+     "co": 1.3,
+     "khong_nay": true
+    }
+   ]
+  },
+  {
+   "loi": "Ba gây dựng tiệm Phượng Hoàng",
+   "nen": "ngay",
+   "hinh": [
+    "nguoi",
+    "xe-dap"
+   ],
+   "may_quay": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "tam": [
+     0.6,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.38,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "PHƯỢNG HOÀNG",
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "xe-dap",
+     "x": 0.62,
+     "y": 0.646,
+     "co": 0.75,
+     "vao": 0.2
+    },
+    {
+     "nguoi": "chi",
+     "non": true,
+     "x": 0.8,
+     "y": 0.646,
+     "co": 2.3,
+     "huong": -1,
+     "vao": 0.35
+    },
+    {
+     "nhan": "Ba",
+     "x": 0.8,
+     "y": 0.38,
+     "vao": 0.8
+    }
+   ]
+  },
+  {
+   "loi": "Năm 2015, ba đi xa",
+   "nen": "dem",
+   "hinh": [
+    "cua-hang"
+   ],
+   "so": "2015",
+   "bau_khi": [
+    "sao"
+   ],
+   "may_quay": {
+    "zoom": [
+     1.12,
+     1
+    ],
+    "tam": [
+     0.5,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "PHƯỢNG HOÀNG",
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.86,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.1,
+     "sang_toa": [
+      260,
+      380
+     ]
+    },
+    {
+     "vat": "ghe",
+     "x": 0.78,
+     "y": 0.646,
+     "co": 1,
+     "vao": 0.45
+    }
+   ]
+  },
+  {
+   "loi": "Năm 2016, con trai tiếp quản",
+   "chuong": "02 Đổi sang xe điện",
+   "nen": "sang",
+   "hinh": [
+    "nguoi",
+    "cua-hang"
+   ],
+   "so": "2016",
+   "may_quay": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "lia": [
+     60,
+     0,
+     -40,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "PHƯỢNG HOÀNG",
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "nguoi": "di",
+     "balo": true,
+     "x": -0.05,
+     "den": 0.3,
+     "y": 0.646,
+     "co": 2.3,
+     "vao": 0,
+     "deu": true
+    }
+   ]
+  },
+  {
+   "loi": "Đổi sang xe điện, đặt tên Smile",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien"
+   ],
+   "may_quay": {
+    "zoom": [
+     1,
+     1.1
+    ],
+    "tam": [
+     0.45,
+     0.55
+    ]
+   },
+   "dung": [
+    {
+     "vat": "cua-hang",
+     "x": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "XE ĐIỆN SMILE",
+     "vao": 0
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.22,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.35
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.62,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0.5
+    },
+    {
+     "nguoi": "chi",
+     "balo": true,
+     "x": 0.86,
+     "y": 0.646,
+     "co": 2.2,
+     "huong": -1,
+     "vao": 0.2
+    }
+   ]
+  },
+  {
+   "loi": "Chỉ bán xe chính hãng",
+   "nen": "ngay",
+   "hinh": [
+    "khien"
+   ],
+   "nhan": [
+    "JVC",
+    "DK Bike",
+    "DV Mono"
+   ],
+   "may_quay": {
+    "zoom": [
+     1.08,
+     1
+    ],
+    "tam": [
+     0.5,
+     0.62
+    ]
+   },
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.2,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.5,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.15
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.8,
+     "y": 0.646,
+     "co": 0.85,
+     "vao": 0.3
+    },
+    {
+     "nhan": "JVC",
+     "x": 0.2,
+     "y": 0.49,
+     "vao": 0.45
+    },
+    {
+     "nhan": "DK Bike",
+     "x": 0.5,
+     "y": 0.47,
+     "vao": 0.6
+    },
+    {
+     "nhan": "DV Mono",
+     "x": 0.8,
+     "y": 0.49,
+     "vao": 0.75
+    },
+    {
+     "vat": "khien",
+     "x": 0.5,
+     "y": 0.36,
+     "co": 0.9,
+     "vao": 0.9
+    }
+   ]
+  },
+  {
+   "loi": "Bán xe chính hãng, là tôn trọng khách hàng",
+   "nen": "ngay",
+   "hinh": [
+    "tim"
+   ],
+   "may_quay": {
+    "zoom": [
+     1,
+     1.12
+    ],
+    "tam": [
+     0.5,
+     0.58
+    ]
+   },
+   "dung": [
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.78,
+     "y": 0.646,
+     "co": 0.8,
+     "vao": 0
+    },
+    {
+     "nguoi": "trao",
+     "balo": true,
+     "x": 0.3,
+     "y": 0.646,
+     "co": 2.3,
+     "vao": 0.1
+    },
+    {
+     "nguoi": "dung",
+     "x": 0.6,
+     "y": 0.646,
+     "co": 2.2,
+     "huong": -1,
+     "toc": true,
+     "vao": 0.25
+    },
+    {
+     "vat": "chia-khoa",
+     "x": 0.45,
+     "y": 0.565,
+     "co": 0.7,
+     "vao": 0.6
+    },
+    {
+     "vat": "tim",
+     "x": 0.45,
+     "y": 0.46,
+     "co": 0.55,
+     "vao": 0.9
+    }
+   ]
+  },
+  {
+   "loi": "Hơn 8 năm, từng chiếc xe, từng khách hàng",
+   "chuong": "03 Vươn xa",
+   "nen": "chieu",
+   "hinh": [
+    "xe-dien",
+    "nguoi",
+    "xe-dien"
+   ],
+   "so": "8+ năm",
+   "may_quay": {
+    "zoom": [
+     1,
+     1
+    ],
+    "lia": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dung": [
+    {
+     "nguoi": "di",
+     "x": 1.05,
+     "den": 0.7,
+     "y": 0.646,
+     "co": 1.7,
+     "huong": -1,
+     "vao": 0,
+     "deu": true,
+     "pha": 1
+    },
+    {
+     "nguoi": "di",
+     "toc": true,
+     "x": 1.15,
+     "den": 0.85,
+     "y": 0.646,
+     "co": 1.6,
+     "huong": -1,
+     "vao": 0.2,
+     "deu": true,
+     "pha": 2
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": -0.2,
+     "den": 0.45,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0
+    },
+    {
+     "nguoi": "lai-xe",
+     "balo": true,
+     "x": -0.215,
+     "den": 0.435,
+     "y": 0.6646,
+     "co": 2.0,
+     "vao": 0
+    }
+   ]
+  },
+  {
+   "loi": "Từ một tiệm, thành 6 chi nhánh",
+   "nen": "chieu",
+   "du_lieu": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "nhan": [
+    "2016",
+    "2018",
+    "2020",
+    "2022",
+    "2024",
+    "2026"
+   ],
+   "bieu_do": "cot",
+   "so": "6 chi nhánh",
+   "may_quay": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "tam": [
+     0.5,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "cau-thang",
+     "x": 0.47,
+     "y": 0.646,
+     "co": 2.0,
+     "vao": 0,
+     "co_san": true
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.16,
+     "y": 0.5625,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.1
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.29,
+     "y": 0.5625,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.25
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.42,
+     "y": 0.479,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.4
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.55,
+     "y": 0.479,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.55
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.68,
+     "y": 0.396,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.7
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.81,
+     "y": 0.396,
+     "co": 0.3,
+     "bien": "SMILE",
+     "vao": 0.85
+    },
+    {
+     "nguoi": "leo",
+     "balo": true,
+     "x": 0.34,
+     "y": 0.5625,
+     "co": 1.5,
+     "vao": 0.3
+    }
+   ],
+   "vi_tri_so": 0.29
+  },
+  {
+   "loi": "Sài Gòn, Đồng Tháp, Phan Thiết",
+   "nen": "chieu",
+   "ban_do": [
+    {
+     "ten": "TP.HCM",
+     "noi": "tp-hcm",
+     "so": 4
+    },
+    {
+     "ten": "Đồng Tháp",
+     "noi": "dong-thap",
+     "so": 1
+    },
+    {
+     "ten": "Phan Thiết",
+     "noi": "phan-thiet",
+     "so": 1
+    }
+   ]
+  },
+  {
+   "loi": "Mở cửa từ 8 giờ sáng đến 9 giờ tối",
+   "nen": "dem",
+   "hinh": [
+    "dong-ho",
+    "cua-hang"
+   ],
+   "so": "8h - 21h",
+   "bau_khi": [
+    "sao"
+   ],
+   "may_quay": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "tam": [
+     0.5,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "thanh-pho",
+     "x": 0.5,
+     "y": 0.646,
+     "co": 1.1,
+     "dem": true,
+     "vao": 0,
+     "khong_nay": true,
+     "co_san": true,
+     "xa": true
+    },
+    {
+     "vat": "cua-hang",
+     "x": 0.42,
+     "y": 0.646,
+     "co": 1.1,
+     "bien": "XE ĐIỆN SMILE",
+     "sang": true,
+     "vao": 0.1,
+     "sang_toa": [
+      420,
+      200
+     ]
+    },
+    {
+     "vat": "den-duong",
+     "x": 0.88,
+     "y": 0.646,
+     "co": 1.05,
+     "vao": 0.25,
+     "sang_toa": [
+      240,
+      380
+     ]
+    },
+    {
+     "nguoi": "vay",
+     "balo": true,
+     "x": 0.72,
+     "y": 0.646,
+     "co": 2.2,
+     "huong": -1,
+     "vao": 0.4
+    }
+   ]
+  },
+  {
+   "loi": "Xe Điện Smile, hành trình vẫn tiếp tục",
+   "nen": "sang",
+   "hinh": [
+    "xe-dien"
+   ],
+   "tieu_de": "Xe Điện Smile",
+   "so": "088.889.8850",
+   "ket": true,
+   "bau_khi": [
+    "bui"
+   ],
+   "may_quay": {
+    "zoom": [
+     1.1,
+     1
+    ],
+    "tam": [
+     0.5,
+     0.6
+    ]
+   },
+   "dung": [
+    {
+     "vat": "chim",
+     "x": 0.6,
+     "y": 0.3,
+     "den": 0.9,
+     "deu": true,
+     "vao": 0,
+     "co": 1.3,
+     "khong_nay": true
+    },
+    {
+     "vat": "xe-dien",
+     "mau": true,
+     "x": 0.1,
+     "den": 0.6,
+     "y": 0.646,
+     "co": 1.1,
+     "vao": 0
+    },
+    {
+     "nguoi": "lai-xe",
+     "balo": true,
+     "x": 0.085,
+     "den": 0.585,
+     "y": 0.6646,
+     "co": 2.0,
+     "vao": 0
+    }
+   ]
+  }
+ ],
+ "nghi": 0.45,
+ "giong": "giong/ve-xe-dien-smile"
+}
