@@ -1,0 +1,112 @@
+{
+ "ten": "AI xóa file: luôn sao lưu trước",
+ "so_de": 223,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "AI có lỡ xóa file của anh bao giờ chưa?",
+   "giong": "nu",
+   "loi_en": "Has AI ever deleted your files?",
+   "tieu_de": "Xóa file",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem. Ai dùng lâu cũng sợ lệnh xóa.",
+   "giong": "nam",
+   "loi_en": "The 1.4M-view 1,000-hour video: long-time users fear delete commands.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Mình có luật: trước khi xóa hay ghi đè, phải nhìn file đó trước.",
+   "giong": "nam",
+   "loi_en": "My rule: look at a file before deleting or overwriting.",
+   "tieu_de": "Nhìn trước",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Còn gì nữa?",
+   "giong": "nu",
+   "loi_en": "What else?",
+   "tieu_de": "Còn gì",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Việc quan trọng đẩy lên git. Máy hỏng hay xóa nhầm vẫn kéo lại được.",
+   "giong": "nam",
+   "loi_en": "Important work goes to git; recoverable after mistakes.",
+   "tieu_de": "Đẩy lên git",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Bộ chạy hàng loạt chỉ thêm file mới, không xóa clip cũ.",
+   "giong": "nam",
+   "loi_en": "The batch runner only adds files, never deletes clips.",
+   "tieu_de": "Chỉ thêm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Xóa hàng loạt thì sao?",
+   "giong": "nu",
+   "loi_en": "Bulk deletes?",
+   "tieu_de": "Xóa hàng loạt",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Phải hỏi người trước. Việc không quay lại được thì AI không tự làm.",
+   "giong": "nam",
+   "loi_en": "Ask a person first. AI never does irreversible things alone.",
+   "tieu_de": "Hỏi người",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần quy trình AI an toàn dữ liệu, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need data-safe AI processes? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

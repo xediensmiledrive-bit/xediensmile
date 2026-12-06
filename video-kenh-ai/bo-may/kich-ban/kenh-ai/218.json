@@ -1,0 +1,117 @@
+{
+ "ten": "Làm cố vấn AI cho doanh nghiệp nhỏ",
+ "so_de": 218,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Doanh nghiệp nhỏ có cần cố vấn AI không anh?",
+   "giong": "nu",
+   "loi_en": "Do small businesses need AI advisors?",
+   "tieu_de": "Cố vấn AI",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video cho đội AI agent vận hành công ty có hơn năm mươi nghìn lượt xem. Doanh nghiệp nhỏ muốn nhưng không biết bắt đầu.",
+   "giong": "nam",
+   "loi_en": "The AI-run company video has 50K+ views. SMEs want it but don't know how.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Cố vấn tốt không bán công cụ. Họ tìm việc nào đáng tự động trước.",
+   "giong": "nam",
+   "loi_en": "Good advisors don't sell tools. They find what to automate first.",
+   "tieu_de": "Tìm việc đáng",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Tìm bằng cách nào?",
+   "giong": "nu",
+   "loi_en": "How?",
+   "tieu_de": "Cách tìm",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Liệt kê việc lặp lại, bấm giờ, xếp theo giờ tiết kiệm và rủi ro.",
+   "giong": "nam",
+   "loi_en": "List repetitive tasks, time them, rank by savings and risk.",
+   "tieu_de": "Xếp hạng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Liệt kê",
+    "Bấm giờ",
+    "Xếp hạng"
+   ]
+  },
+  {
+   "loi": "Việc có tiền, giá, cam kết thì để sau, luôn có người duyệt.",
+   "giong": "nam",
+   "loi_en": "Money and commitments come later, always reviewed.",
+   "tieu_de": "Để sau",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp nhỏ có đủ tiền không?",
+   "giong": "nu",
+   "loi_en": "Can SMEs afford it?",
+   "tieu_de": "Đủ tiền?",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Bắt đầu một việc nhỏ, có kết quả rồi mới mở rộng.",
+   "giong": "nam",
+   "loi_en": "Start small; expand after results.",
+   "tieu_de": "Bắt đầu nhỏ",
+   "hinh": [
+    "ten-lua"
+   ]
+  },
+  {
+   "loi": "Cần cố vấn AI cho doanh nghiệp nhỏ, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI advisor for your SME? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

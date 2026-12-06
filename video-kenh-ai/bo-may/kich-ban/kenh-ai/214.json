@@ -1,0 +1,119 @@
+{
+ "ten": "Lỗi khi nhận dự án AI đầu tiên",
+ "so_de": 214,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nhận dự án AI đầu tiên hay sai ở đâu anh?",
+   "giong": "nu",
+   "loi_en": "Common first AI project mistakes?",
+   "tieu_de": "Dự án đầu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video hơn một nghìn giờ dùng Claude Code có hơn một triệu bốn trăm nghìn lượt xem, đầy bài học về lỗi.",
+   "giong": "nam",
+   "loi_en": "The 1.4M-view 1,000-hour video is full of mistake lessons.",
+   "tieu_de": "1,4 triệu view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.4M"
+  },
+  {
+   "loi": "Lỗi đầu tiên là hứa tự động trăm phần trăm.",
+   "giong": "nam",
+   "loi_en": "First mistake: promising 100% automation.",
+   "tieu_de": "Hứa 100%",
+   "hinh": [
+    "bong-den"
+   ]
+  },
+  {
+   "loi": "Lỗi thứ hai?",
+   "giong": "nu",
+   "loi_en": "Second?",
+   "tieu_de": "Lỗi hai",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Chạy hàng loạt trước khi khách duyệt một bản mẫu. Sai là sai cả loạt.",
+   "giong": "nam",
+   "loi_en": "Batching before sample approval. One error spreads.",
+   "tieu_de": "Chưa duyệt mẫu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Lỗi thứ ba là không ghi lại luật khách chỉnh, lần sau AI lặp lại lỗi cũ.",
+   "giong": "nam",
+   "loi_en": "Third: not recording client corrections; AI repeats them.",
+   "tieu_de": "Không ghi luật",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Vậy nên làm gì?",
+   "giong": "nu",
+   "loi_en": "So what to do?",
+   "tieu_de": "Nên làm gì",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Hứa vừa sức, làm mẫu trước, và mỗi lần khách sửa thì ghi luật ngay.",
+   "giong": "nam",
+   "loi_en": "Promise modestly, sample first, record every correction.",
+   "tieu_de": "Ba điều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Hứa vừa",
+    "Làm mẫu",
+    "Ghi luật"
+   ]
+  },
+  {
+   "loi": "Cần triển khai AI không vấp lỗi, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI rolled out right? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "Lỗi khi nhận dự",
+ "dong_duoi": "án AI đầu tiên",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code. This Is What I Learned",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

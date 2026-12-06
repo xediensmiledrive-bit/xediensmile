@@ -1,0 +1,118 @@
+{
+ "ten": "Làm dịch vụ dựng video AI cho doanh nghiệp",
+ "so_de": 202,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Làm dịch vụ dựng video AI cho doanh nghiệp có được không anh?",
+   "giong": "nu",
+   "loi_en": "Can you sell AI video services to businesses?",
+   "tieu_de": "Dịch vụ video",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video quy trình làm YouTube AI bằng Claude từ A tới Z có gần một trăm chín mươi nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A full Claude YouTube workflow course has nearly 190K views.",
+   "tieu_de": "189k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "189k"
+  },
+  {
+   "loi": "Doanh nghiệp không cần một clip. Họ cần đều đặn, đúng thương hiệu.",
+   "giong": "nam",
+   "loi_en": "Businesses need consistency and on-brand clips, not one clip.",
+   "tieu_de": "Đều đặn",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Vậy bán cái gì?",
+   "giong": "nu",
+   "loi_en": "Sell what?",
+   "tieu_de": "Bán gì",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Bán dây chuyền: khuôn riêng, giọng riêng, cổng kiểm logo, số clip mỗi tuần.",
+   "giong": "nam",
+   "loi_en": "Sell the pipeline: templates, voices, logo checks, weekly volume.",
+   "tieu_de": "Dây chuyền",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Khách duyệt một clip mẫu, rồi mới chạy cả loạt.",
+   "giong": "nam",
+   "loi_en": "The client approves one sample, then the batch runs.",
+   "tieu_de": "Duyệt mẫu",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Khó nhất ở đâu?",
+   "giong": "nu",
+   "loi_en": "Hardest part?",
+   "tieu_de": "Khó nhất",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Giữ thương hiệu và số liệu đúng. Clip sai logo là mất khách.",
+   "giong": "nam",
+   "loi_en": "Brand and data accuracy. A wrong logo loses the client.",
+   "tieu_de": "Đúng thương hiệu",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Cần dựng video AI cho doanh nghiệp, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI videos for your business? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=hpJuB3llhbk",
+   "luot_xem": 537153,
+   "tieu_de": "Claude Code + YouTube = $39,700/Tháng (Không Cần Lộ Mặt)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=f80O5U06_js",
+   "luot_xem": 189060,
+   "tieu_de": "Quy Trình Làm YouTube AI Kiếm Tiền Bằng Claude 2026 Từ A-Z | Full Course",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

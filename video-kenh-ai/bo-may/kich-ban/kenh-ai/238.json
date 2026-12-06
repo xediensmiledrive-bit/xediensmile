@@ -1,0 +1,119 @@
+{
+ "ten": "Hệ thống phụ thuộc một tài khoản",
+ "so_de": 238,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Cả hệ thống dựa vào một tài khoản AI có nguy hiểm không anh?",
+   "giong": "nu",
+   "loi_en": "One AI account powering everything. Risky?",
+   "tieu_de": "Một tài khoản",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video chỉ cách khỏi trả hai mươi đô cho Claude Code có hơn sáu mươi sáu nghìn lượt xem. Ai cũng tìm đường khác.",
+   "giong": "nam",
+   "loi_en": "A skip-the-$20 Claude Code video has 66K+ views. People seek alternatives.",
+   "tieu_de": "66k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "66k"
+  },
+  {
+   "loi": "Nguy hiểm. Tài khoản bị giới hạn hay đổi điều khoản là cả hệ thống dừng.",
+   "giong": "nam",
+   "loi_en": "Risky. Limits or term changes stop everything.",
+   "tieu_de": "Cả hệ dừng",
+   "hinh": [
+    "pin"
+   ]
+  },
+  {
+   "loi": "Anh phòng thế nào?",
+   "giong": "nu",
+   "loi_en": "How do you guard?",
+   "tieu_de": "Phòng sao",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Javis đổi được mười một bộ não. Một hãng có chuyện thì chuyển hãng khác.",
+   "giong": "nam",
+   "loi_en": "Javis swaps eleven brains. One vendor fails, switch.",
+   "tieu_de": "11 bộ não",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "11"
+  },
+  {
+   "loi": "Video Flow có thêm hai tài khoản miễn phí dự phòng cho gói Pro.",
+   "giong": "nam",
+   "loi_en": "Flow has two free backup accounts beside Pro.",
+   "tieu_de": "Dự phòng",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Còn chạy nền suốt ngày?",
+   "giong": "nu",
+   "loi_en": "24/7 background runs?",
+   "tieu_de": "Chạy nền",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Gói cá nhân tính cho dùng cá nhân. Chạy nền liên tục nên cân nhắc khóa API riêng.",
+   "giong": "nam",
+   "loi_en": "Personal plans are for personal use. Consider API keys for 24/7 runs.",
+   "tieu_de": "Khóa API riêng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Cần hệ thống AI không phụ thuộc một nơi, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI without single points of failure? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=-Nfb82_he_g",
+   "luot_xem": 66093,
+   "tieu_de": "Ngừng trả $20/tháng cho Claude Code — Đây Là Cách Dùng Miễn Phí Vĩnh Viễn",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=vNFhXoBeDt0",
+   "luot_xem": 224043,
+   "tieu_de": "Vì Sao Mình Bỏ ChatGPT Sang Claude",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "ten": "Tin AI quá mức trong việc quan trọng",
+ "so_de": 233,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Có nên giao hết việc quan trọng cho AI không anh?",
+   "giong": "nu",
+   "loi_en": "Hand all important work to AI?",
+   "tieu_de": "Tin quá mức",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video Elon Musk cảnh báo về AI có hơn sáu trăm ba mươi nghìn lượt xem. Người ta vừa mê vừa sợ.",
+   "giong": "nam",
+   "loi_en": "An Elon Musk AI warning video has 630K+ views. Fascination and fear.",
+   "tieu_de": "638k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "638k"
+  },
+  {
+   "loi": "Mình không sợ, nhưng chia rõ: việc lặp thì giao, việc một chiều thì người duyệt.",
+   "giong": "nam",
+   "loi_en": "No fear, just clear lines: repetitive tasks go to AI, irreversible ones get review.",
+   "tieu_de": "Chia rõ",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Việc một chiều là gì?",
+   "giong": "nu",
+   "loi_en": "Irreversible tasks?",
+   "tieu_de": "Việc một chiều",
+   "hinh": [
+    "trang"
+   ]
+  },
+  {
+   "loi": "Đăng bài, gửi tin cho khách, đổi giá, xóa dữ liệu.",
+   "giong": "nam",
+   "loi_en": "Posting, messaging customers, changing prices, deleting data.",
+   "tieu_de": "Bốn việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Đăng",
+    "Gửi khách",
+    "Đổi giá"
+   ]
+  },
+  {
+   "loi": "Kênh này cũng vậy: AI dựng ba trăm clip, nhưng không tự đăng cái nào.",
+   "giong": "nam",
+   "loi_en": "This channel too: AI builds 300 clips, posts none alone.",
+   "tieu_de": "Không tự đăng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có chậm không?",
+   "giong": "nu",
+   "loi_en": "Is that slow?",
+   "tieu_de": "Chậm?",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Chậm vài phút duyệt, đổi lại không có lỗi không sửa được.",
+   "giong": "nam",
+   "loi_en": "A few minutes' review prevents unfixable errors.",
+   "tieu_de": "Vài phút duyệt",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Cần phân việc giữa người và AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need human-AI task split? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "loi_en": "Khám Phá AI: real AI stories, daily.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek. Và Đây Là Điều Linh Học Được! | Làm Bạn Với AI EP 90",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=8-QzpAgU9b0",
+   "luot_xem": 638454,
+   "tieu_de": "Elon Musk: Thông qua AI, chúng ta đang triệu hồi quỷ dữ….",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "ten": "AI cho người bán hàng online",
+ "so_de": 219,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "14-the-tu-duy",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Người bán hàng online dùng AI được những gì anh?",
+   "giong": "nu",
+   "loi_en": "What can online sellers do with AI?",
+   "tieu_de": "Bán online",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video làm video affiliate bằng AI không cần kỹ năng có hơn ba mươi sáu nghìn lượt xem.",
+   "giong": "nam",
+   "loi_en": "A no-skills AI affiliate video has 36K+ views.",
+   "tieu_de": "36k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "36k"
+  },
+  {
+   "loi": "Ba việc AI làm tốt nhất cho người bán: video, mô tả sản phẩm, trả lời tin nhắn.",
+   "giong": "nam",
+   "loi_en": "AI's top three for sellers: videos, descriptions, replies.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Video",
+    "Mô tả",
+    "Tin nhắn"
+   ]
+  },
+  {
+   "loi": "Trả lời tin nhắn có sợ sai giá không?",
+   "giong": "nu",
+   "loi_en": "Wrong prices in replies?",
+   "tieu_de": "Sai giá?",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Có. Nên giá phải lấy từ bảng giá, không để AI tự nhớ.",
+   "giong": "nam",
+   "loi_en": "Yes. Prices come from the price list, not AI memory.",
+   "tieu_de": "Lấy bảng giá",
+   "hinh": [
+    "bieu-do"
+   ]
+  },
+  {
+   "loi": "Mình có cổng tiền: câu trả lời có số tiền phải khớp bảng giá mới gửi.",
+   "giong": "nam",
+   "loi_en": "A money gate: prices must match before sending.",
+   "tieu_de": "Cổng tiền",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Video thì sao?",
+   "giong": "nu",
+   "loi_en": "Videos?",
+   "tieu_de": "Video",
+   "hinh": [
+    "may"
+   ]
+  },
+  {
+   "loi": "Mỗi sản phẩm vài clip ngắn, xoay khuôn, đừng đăng một mẫu lặp mãi.",
+   "giong": "nam",
+   "loi_en": "A few short clips per product, rotate templates.",
+   "tieu_de": "Xoay khuôn",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Cần AI cho cửa hàng online, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need AI for your online store? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "dong_tren": "AI cho người",
+ "dong_duoi": "bán hàng online",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=E5Iq9OO4siM",
+   "luot_xem": 36016,
+   "tieu_de": "Làm Video Affiliate Bằng AI: Không Kỹ Năng Vẫn Tạo VIDEO ĐẸP Trong 1 PHÚT | Big Man Marketing",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=LUF56HURU5c",
+   "luot_xem": 106556,
+   "tieu_de": "How to make AI VIDEO from VEO 3.1 to make money with Affiliate Health Industry (Hot Trend 2026) |...",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

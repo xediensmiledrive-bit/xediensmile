@@ -1,0 +1,112 @@
+{
+ "ten": "Clip bị nền tảng gỡ vì bản quyền nhạc",
+ "so_de": 228,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Clip bị gỡ vì nhạc bản quyền thì làm sao anh?",
+   "giong": "nu",
+   "loi_en": "Clip removed for music copyright. Now?",
+   "tieu_de": "Bản quyền nhạc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · Lỗi và bài học"
+  },
+  {
+   "loi": "Video hỏi video AI có bật kiếm tiền được không có gần bảy mươi nghìn lượt xem. Bản quyền là một lý do bị chặn.",
+   "giong": "nam",
+   "loi_en": "A monetization video has nearly 70K views; copyright is one blocker.",
+   "tieu_de": "69k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "69k"
+  },
+  {
+   "loi": "Cách chắc nhất là không dùng nhạc mình không có quyền.",
+   "giong": "nam",
+   "loi_en": "Safest: don't use music you lack rights to.",
+   "tieu_de": "Không dùng",
+   "hinh": [
+    "khien"
+   ]
+  },
+  {
+   "loi": "Vậy clip của kênh dùng nhạc gì?",
+   "giong": "nu",
+   "loi_en": "What music does this channel use?",
+   "tieu_de": "Nhạc gì",
+   "hinh": [
+    "tim"
+   ]
+  },
+  {
+   "loi": "Clip vẽ code chủ yếu là giọng đối đáp. Âm thanh do máy tạo, không lấy nhạc người khác.",
+   "giong": "nam",
+   "loi_en": "Code clips are mostly dialogue; sounds are generated, not borrowed.",
+   "tieu_de": "Âm do máy tạo",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Cả khung hình cũng vẽ bằng code, nên không vướng ảnh của ai.",
+   "giong": "nam",
+   "loi_en": "Visuals are code-drawn too, so no borrowed images.",
+   "tieu_de": "Hình tự vẽ",
+   "hinh": [
+    "sao"
+   ]
+  },
+  {
+   "loi": "Lỡ bị gỡ rồi?",
+   "giong": "nu",
+   "loi_en": "Already removed?",
+   "tieu_de": "Lỡ bị gỡ",
+   "hinh": [
+    "dong-ho"
+   ]
+  },
+  {
+   "loi": "Ghi lại lý do, thêm cổng kiểm nguồn âm thanh trước khi xuất.",
+   "giong": "nam",
+   "loi_en": "Log why, add an audio-source check before export.",
+   "tieu_de": "Thêm cổng",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Cần nội dung AI an toàn bản quyền, tìm CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need copyright-safe AI content? Find CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=RIuYROuzgNc",
+   "luot_xem": 69493,
+   "tieu_de": "Làm Youtube Bằng AI, Video AI Có BẬT KIẾM TIỀN Được Không? Đây Là Câu Trả Lời Chính Xác",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

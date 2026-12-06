@@ -1,0 +1,118 @@
+{
+ "ten": "Bán khóa học AI có còn ăn",
+ "so_de": 205,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "15-ky-thuat-3d",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Giờ bán khóa học AI còn ai mua không anh?",
+   "giong": "nu",
+   "loi_en": "Do AI courses still sell?",
+   "tieu_de": "Khóa học AI",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video làm chủ Claude từ A tới Z có hơn hai trăm sáu mươi nghìn lượt xem, miễn phí.",
+   "giong": "nam",
+   "loi_en": "A free Claude A-to-Z video has 260K+ views.",
+   "tieu_de": "267k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "267k"
+  },
+  {
+   "loi": "Kiến thức cơ bản đã miễn phí đầy mạng. Bán lại thì khó.",
+   "giong": "nam",
+   "loi_en": "Basics are free everywhere. Reselling is hard.",
+   "tieu_de": "Đầy mạng",
+   "hinh": [
+    "dia-cau"
+   ]
+  },
+  {
+   "loi": "Vậy người ta trả tiền cho gì?",
+   "giong": "nu",
+   "loi_en": "What do people pay for?",
+   "tieu_de": "Trả cho gì",
+   "hinh": [
+    "tien"
+   ]
+  },
+  {
+   "loi": "Cho việc áp vào ngành của họ, và cho người đi kèm sửa lỗi.",
+   "giong": "nam",
+   "loi_en": "Applying it to their industry, with someone fixing errors.",
+   "tieu_de": "Áp vào ngành",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Một chủ xưởng không cần học prompt. Họ cần quy trình chạy được trong xưởng.",
+   "giong": "nam",
+   "loi_en": "A factory owner needs a working process, not prompt lessons.",
+   "tieu_de": "Quy trình chạy",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Vậy nên bán gì?",
+   "giong": "nu",
+   "loi_en": "Sell what then?",
+   "tieu_de": "Nên bán gì",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Bán đồng hành: dựng cùng, chạy thử, bàn giao. Giá trị nằm ở kết quả.",
+   "giong": "nam",
+   "loi_en": "Sell partnership: build, test, hand over. Value is results.",
+   "tieu_de": "Đồng hành",
+   "hinh": [
+    "nguoi"
+   ]
+  },
+  {
+   "loi": "Cần đồng hành đưa AI vào doanh nghiệp, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need a partner to bring in AI? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "loi_en": "This is Khám Phá AI. See you next time.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=kn_6-0cwLiI",
+   "luot_xem": 267021,
+   "tieu_de": "Làm Chủ Claude AI Từ A-Z Toàn Tập Cho Người Mới 2026 (Thực Hành Cùng Mình)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=Muyb8QK-kjI",
+   "luot_xem": 148976,
+   "tieu_de": "Làm Chủ Claude AI Dành Cho Người Mới (Mini-Course)",
+   "nen_tang": "YouTube"
+  }
+ ]
+}

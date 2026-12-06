@@ -1,0 +1,123 @@
+{
+ "ten": "Nghề mới nhờ AI: người vận hành AI",
+ "so_de": 201,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "nguon": "kinh nghiệm hệ thống thật của anh Tuấn; số liệu chỉ lấy từ bàn giao/hệ thống",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Nghe nói có nghề mới là người vận hành AI, làm gì vậy anh?",
+   "giong": "nu",
+   "loi_en": "There's a new job: AI operator. What is it?",
+   "tieu_de": "Người vận hành AI",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · Nghề và thu nhập với AI"
+  },
+  {
+   "loi": "Video cho đội AI agent vận hành công ty có hơn năm mươi nghìn lượt xem. Đằng sau luôn có người vận hành.",
+   "giong": "nam",
+   "loi_en": "An AI-run company video has 50K+ views. Someone always operates it.",
+   "tieu_de": "54k view",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "54k"
+  },
+  {
+   "loi": "Người vận hành không viết từng chữ. Họ dựng dây chuyền, đặt luật, soát kết quả.",
+   "giong": "nam",
+   "loi_en": "Operators don't write every word. They build pipelines, set rules, check.",
+   "tieu_de": "Ba việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Dây chuyền",
+    "Luật",
+    "Soát"
+   ]
+  },
+  {
+   "loi": "Cần biết code không?",
+   "giong": "nu",
+   "loi_en": "Need coding?",
+   "tieu_de": "Cần code?",
+   "hinh": [
+    "chip-ai"
+   ]
+  },
+  {
+   "loi": "Biết đọc code càng tốt, nhưng quan trọng hơn là hiểu việc của doanh nghiệp.",
+   "giong": "nam",
+   "loi_en": "Reading code helps, but knowing the business matters more.",
+   "tieu_de": "Hiểu việc",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Ví dụ kênh này: người chọn đề, đặt khuôn, duyệt mẫu. Máy làm phần còn lại.",
+   "giong": "nam",
+   "loi_en": "This channel: a person picks topics, templates, approves. The machine does the rest.",
+   "tieu_de": "Người và máy",
+   "hinh": [
+    "tay"
+   ]
+  },
+  {
+   "loi": "Học từ đâu?",
+   "giong": "nu",
+   "loi_en": "Learn where?",
+   "tieu_de": "Học từ đâu",
+   "hinh": [
+    "cau-thang"
+   ]
+  },
+  {
+   "loi": "Nhận một quy trình thật, tự động một khâu, ghi lại kết quả.",
+   "giong": "nam",
+   "loi_en": "Take a real workflow, automate one step, record results.",
+   "tieu_de": "Một khâu",
+   "hinh": [
+    "muc-tieu"
+   ]
+  },
+  {
+   "loi": "Doanh nghiệp cần người vận hành AI, nhắn CoreSol.",
+   "giong": "nu",
+   "loi_en": "Need an AI operator? Message CoreSol.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha"
+   ]
+  },
+  {
+   "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "loi_en": "Follow Khám Phá AI for more.",
+   "giong": "nam",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ]
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=Tx7QiS5asAo",
+   "luot_xem": 54539,
+   "tieu_de": "Claude AI: Cách Tôi Cho Đội Ngũ AI Agent Vận Hành Cả Công Ty (Demo thực tế)",
+   "nen_tang": "YouTube"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=5VLIhTDQxfY",
+   "luot_xem": 34841,
+   "tieu_de": "Cách Mình Giao Toàn Bộ Sản Xuất Content Cho Claude AI Agent - Bạn No Code Cũng Làm Được",
+   "nen_tang": "YouTube"
+  }
+ ]
+}
