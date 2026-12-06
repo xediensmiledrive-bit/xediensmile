@@ -1,0 +1,99 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Nghe nói máy nhà anh dựng hai mươi clip mỗi giờ?",
+   "doc": "Nghe nói máy nhà anh dựng hai mươi clip mỗi giờ?",
+   "giay": 3.19
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đúng, và không ai ngồi cắt ghép cả.",
+   "doc": "Đúng, và không ai ngồi cắt ghép cả.",
+   "giay": 2.58
+  },
+  {
+   "so": 3,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy dây chuyền gồm những bước nào?",
+   "doc": "Vậy dây chuyền gồm những bước nào?",
+   "giay": 4.4
+  },
+  {
+   "so": 4,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Một, AI viết kịch bản từ danh sách đề.",
+   "doc": "Một, ây ai viết kịch bản từ danh sách đề.",
+   "giay": 2.75
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Hai, VieNeu đọc giọng Việt ngay trên máy nhà.",
+   "doc": "Hai, Vi Niu đọc giọng Việt ngay trên máy nhà.",
+   "giay": 2.94
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ba, code vẽ hình, ghép phụ đề, chuẩn âm lượng.",
+   "doc": "Ba, code vẽ hình, ghép phụ đề, chuẩn âm lượng.",
+   "giay": 3.02
+  },
+  {
+   "so": 7,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bốn, cổng kiểm soát từng clip trước khi lưu.",
+   "doc": "Bốn, cổng kiểm soát từng clip trước khi lưu.",
+   "giay": 3.11
+  },
+  {
+   "so": 8,
+   "giong": "Mỹ Duyên",
+   "goc": "Cổng kiểm chặn những lỗi gì?",
+   "doc": "Cổng kiểm chặn những lỗi gì?",
+   "giay": 2.55
+  },
+  {
+   "so": 9,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Hôm nay một kênh xong 177 trên 200 clip, vài clip bị chặn phải sửa.",
+   "doc": "Hôm nay một kênh xong một trăm bảy mươi bảy trên hai trăm clip, vài clip bị chặn phải sửa.",
+   "giay": 5.33
+  },
+  {
+   "so": 10,
+   "giong": "Mỹ Duyên",
+   "goc": "Máy làm hết, người còn làm gì?",
+   "doc": "Máy làm hết, người còn làm gì?",
+   "giay": 2.48
+  },
+  {
+   "so": 11,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Người nghĩ đề và duyệt. Máy làm phần lặp lại.",
+   "doc": "Người nghĩ đề và duyệt. Máy làm phần lặp lại.",
+   "giay": 2.47
+  },
+  {
+   "so": 12,
+   "giong": "Mỹ Duyên",
+   "goc": "Doanh nghiệp muốn dây chuyền như vậy thì tìm CoreSol nhé.",
+   "doc": "Doanh nghiệp muốn dây chuyền như vậy thì tìm Co Sôn nhé.",
+   "giay": 3.49
+  },
+  {
+   "so": 13,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.51
+  }
+ ]
+}
