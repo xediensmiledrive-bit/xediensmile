@@ -4,4 +4,4 @@
 - `kich-ban/NNN.json`: kịch bản cùng định dạng bộ máy video-kenh-ai (canh: loi, loi_en, giong nu/nam, tieu_de, hinh, so, nhan, chuong), thêm `loai: video-dai`, `kho: 16:9`, `can_cu`, `nguon_kiem`.
 - `kich-ban/NNN-doc.md`: bản đọc cho anh duyệt.
 - `doc_giong_kb.py`: bản chép từ video-kenh-ai, thêm cách đọc đơn vị (Wh, TWh, GB, ml...) và tên (ChatGPT, OpenAI, GPT, IEA).
-- Bộ máy dựng hiện là khổ dọc 9:16; video dài cần bản dựng 16:9 (chưa làm, chỉ viết kịch bản).
+- Dựng: bộ máy chung /mnt/project-files/video-ve-code/bo-may/ từ bản 2.4 có khổ ngang 1920x1080 cho cả 16 phong cách; kịch bản đã có "kho": "16:9" (máy nhận) hoặc dùng --kho ngang. Bản riêng kênh AI trên máy nhà có thể còn bản cũ chỉ dọc.
