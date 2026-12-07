@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Prompt thế nào thì được điểm cao anh?",
+   "doc": "Prompt thế nào thì được điểm cao anh?",
+   "giay": 3.28
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem.",
+   "doc": "Video tư duy viết prompt cho người mới có hơn hai trăm tám mươi nghìn lượt xem.",
+   "giay": 4.34
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình chấm theo bốn câu: ai đọc, để làm gì, theo mẫu nào, kiểm bằng gì.",
+   "doc": "Mình chấm theo bốn câu: ai đọc, để làm gì, theo mẫu nào, kiểm bằng gì.",
+   "giay": 4.73
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Ví dụ prompt điểm thấp?",
+   "doc": "Ví dụ prompt điểm thấp?",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Viết bài về xe điện. Không biết cho ai, dài bao nhiêu, để làm gì.",
+   "doc": "Viết bài về xe điện. Không biết cho ai, dài bao nhiêu, để làm gì.",
+   "giay": 4.32
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Điểm cao: bài 500 chữ cho chủ tiệm muốn bán xe điện, kèm bài mẫu đã duyệt.",
+   "doc": "Điểm cao: bài năm trăm chữ cho chủ tiệm muốn bán xe điện, kèm bài mẫu đã duyệt.",
+   "giay": 5.07
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có cần chữ đẹp?",
+   "doc": "Có cần chữ đẹp?",
+   "giay": 1.12
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không. Rõ ràng thắng văn hay. Video dạy viết prompt dễ cũng gần 100 nghìn lượt xem.",
+   "doc": "Không. Rõ ràng thắng văn hay. Video dạy viết prompt dễ cũng gần một trăm nghìn lượt xem.",
+   "giay": 5.24
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đào tạo viết yêu cầu AI, tìm CoreSol.",
+   "doc": "Cần đào tạo viết yêu cầu ây ai, tìm Co Sôn.",
+   "giay": 3.26
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.9
+  }
+ ]
+}

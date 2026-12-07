@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Có điều cơ bản nào về AI mà nhiều người chưa biết không anh?",
+   "doc": "Có điều cơ bản nào về ây ai mà nhiều người chưa biết không anh?",
+   "giay": 3.75
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video 99% người dùng AI không biết năm điều cơ bản có hơn 550 nghìn lượt xem.",
+   "doc": "Video chín mươi chín phần trăm người dùng ây ai không biết năm điều cơ bản có hơn năm trăm năm mươi nghìn lượt xem.",
+   "giay": 6.75
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo kinh nghiệm của mình: một, AI không nhớ giữa các phiên nếu không ghi ra file.",
+   "doc": "Theo kinh nghiệm của mình: một, ây ai không nhớ giữa các phiên nếu không ghi ra file.",
+   "giay": 4.84
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn gì nữa?",
+   "doc": "Còn gì nữa?",
+   "giay": 1.03
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Hai, nghe chắc chưa chắc đúng. Ba, mẫu tốt hơn mô tả dài.",
+   "doc": "Hai, nghe chắc chưa chắc đúng. Ba, mẫu tốt hơn mô tả dài.",
+   "giay": 4.2
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bốn, thông tin hay đổi thì bắt nó tìm lại. Năm, việc một chiều phải có người duyệt.",
+   "doc": "Bốn, thông tin hay đổi thì bắt nó tìm lại. Năm, việc một chiều phải có người duyệt.",
+   "giay": 6.08
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Điều nào hay bị quên nhất?",
+   "doc": "Điều nào hay bị quên nhất?",
+   "giay": 2.16
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Điều một. Nhiều người dặn đi dặn lại mỗi ngày, thay vì ghi một file luật.",
+   "doc": "Điều một. Nhiều người dặn đi dặn lại mỗi ngày, thay vì ghi một file luật.",
+   "giay": 4.05
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đội ngũ dùng AI đúng cơ bản, nhắn CoreSol.",
+   "doc": "Cần đội ngũ dùng ây ai đúng cơ bản, nhắn Co Sôn.",
+   "giay": 3.67
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.68
+  }
+ ]
+}

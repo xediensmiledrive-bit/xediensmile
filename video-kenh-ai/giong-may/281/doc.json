@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Bảy ngày tự động hóa được một việc không anh?",
+   "doc": "Bảy ngày tự động hóa được một việc không anh?",
+   "giay": 4.39
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tự động hóa mọi thứ với Claude không cần biết code có gần 300 nghìn lượt xem.",
+   "doc": "Video tự động hóa mọi thứ với Claude không cần biết code có gần ba trăm nghìn lượt xem.",
+   "giay": 5.59
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video giải thích tự động hóa không cần code cũng hơn 130 nghìn.",
+   "doc": "Video giải thích tự động hóa không cần code cũng hơn một trăm ba mươi nghìn.",
+   "giay": 3.9
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Ngày một làm gì?",
+   "doc": "Ngày một làm gì?",
+   "giay": 1.36
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ngày một, hai: chọn một việc lặp lại, bấm giờ làm tay.",
+   "doc": "Ngày một, hai: chọn một việc lặp lại, bấm giờ làm tay.",
+   "giay": 3.71
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ngày ba tới năm: nhờ AI dựng từng bước. Ngày sáu, bảy: chạy thật và đo giờ tiết kiệm.",
+   "doc": "Ngày ba tới năm: nhờ ây ai dựng từng bước. Ngày sáu, bảy: chạy thật và đo giờ tiết kiệm.",
+   "giay": 5.89
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Chọn việc gì cho dễ?",
+   "doc": "Chọn việc gì cho dễ?",
+   "giay": 1.6
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Báo cáo tuần, tóm email, hay đổi tên hàng loạt file.",
+   "doc": "Báo cáo tuần, tóm email, hay đổi tên hàng loạt file.",
+   "giay": 3.45
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Doanh nghiệp muốn chạy thử thách này cho đội, nhắn CoreSol.",
+   "doc": "Doanh nghiệp muốn chạy thử thách này cho đội, nhắn Co Sôn.",
+   "giay": 3.8
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.03
+  }
+ ]
+}

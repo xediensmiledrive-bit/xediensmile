@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Dựng một web từ đầu bằng AI mất bao lâu anh?",
+   "doc": "Dựng một web từ đầu bằng ây ai mất bao lâu anh?",
+   "giay": 3.1
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dựng app bằng Claude Code trong 23 phút có hơn 63 nghìn lượt xem.",
+   "doc": "Video dựng áp bằng Claude Code trong hai mươi ba phút có hơn sáu mươi ba nghìn lượt xem.",
+   "giay": 5.03
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video thiết kế website tự động 100% bằng AI cũng gần 70 nghìn.",
+   "doc": "Video thiết kế website tự động một trăm phần trăm bằng ây ai cũng gần bảy mươi nghìn.",
+   "giay": 5.96
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy 23 phút là xong?",
+   "doc": "Vậy hai mươi ba phút là xong?",
+   "giay": 2.19
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bản chạy được thì nhanh. Đưa lên mạng, có HTTPS, đẹp trên điện thoại thì thêm thời gian.",
+   "doc": "Bản chạy được thì nhanh. Đưa lên mạng, có HTTPS, đẹp trên điện thoại thì thêm thời gian.",
+   "giay": 6.37
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình từng gặp web chạy rồi mà quên HTTPS, như coresol.vn phải sửa lại.",
+   "doc": "Mình từng gặp web chạy rồi mà quên HTTPS, như coresol.vn phải sửa lại.",
+   "giay": 5.9
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Phần nào nên để người làm?",
+   "doc": "Phần nào nên để người làm?",
+   "giay": 1.84
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nội dung, giá, và lời kêu gọi. Đó là phần bán hàng.",
+   "doc": "Nội dung, giá, và lời kêu gọi. Đó là phần bán hàng.",
+   "giay": 3.78
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần web dựng nhanh bằng AI, nhắn CoreSol.",
+   "doc": "Cần web dựng nhanh bằng ây ai, nhắn Co Sôn.",
+   "giay": 3.02
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.92
+  }
+ ]
+}

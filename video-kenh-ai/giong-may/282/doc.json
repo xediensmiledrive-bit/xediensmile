@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Việc lặp lại nào người ta hay muốn tự động nhất anh?",
+   "doc": "Việc lặp lại nào người ta hay muốn tự động nhất anh?",
+   "giay": 3.53
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tự động cập nhật dữ liệu từ sheet này sang sheet khác có gần 600 nghìn lượt xem.",
+   "doc": "Video tự động cập nhật dữ liệu từ sheet này sang sheet khác có gần sáu trăm nghìn lượt xem.",
+   "giay": 5.49
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video gom dữ liệu nhiều file vào một bằng Power Query hơn 420 nghìn. Chép dán là nỗi khổ chung.",
+   "doc": "Video gom dữ liệu nhiều file vào một bằng Power Query hơn bốn trăm hai mươi nghìn. Chép dán là nỗi khổ chung.",
+   "giay": 7.36
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "AI giúp thế nào?",
+   "doc": "ây ai giúp thế nào?",
+   "giay": 1.51
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bạn mô tả bảng nguồn và bảng đích, AI viết công thức hoặc đoạn code nối hai bên.",
+   "doc": "Bạn mô tả bảng nguồn và bảng đích, ây ai viết công thức hoặc đoạn code nối hai bên.",
+   "giay": 5.11
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chạy một lần trên bản sao, so số dòng, rồi mới dùng thật.",
+   "doc": "Chạy một lần trên bản sao, so số dòng, rồi mới dùng thật.",
+   "giay": 3.94
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Nhiều file mỗi ngày thì sao?",
+   "doc": "Nhiều file mỗi ngày thì sao?",
+   "giay": 2.56
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đặt lịch chạy mỗi sáng, có lỗi thì báo về, không âm thầm bỏ qua.",
+   "doc": "Đặt lịch chạy mỗi sáng, có lỗi thì báo về, không âm thầm bỏ qua.",
+   "giay": 4.15
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần tự động hóa dữ liệu công ty, tìm CoreSol.",
+   "doc": "Cần tự động hóa dữ liệu công ty, tìm Co Sôn.",
+   "giay": 3.53
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.61
+  }
+ ]
+}

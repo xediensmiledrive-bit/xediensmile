@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Người mới học Claude Code nên bắt đầu đâu anh?",
+   "doc": "Người mới học Claude Code nên bắt đầu đâu anh?",
+   "giay": 3.31
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn Claude Code đầy đủ cho người mới có hơn 2,1 triệu lượt xem.",
+   "doc": "Video hướng dẫn Claude Code đầy đủ cho người mới có hơn hai phẩy một triệu lượt xem.",
+   "giay": 4.48
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ba thứ người mới cần biết đầu tiên: thư mục làm việc, file hướng dẫn, và cho phép lệnh.",
+   "doc": "Ba thứ người mới cần biết đầu tiên: thư mục làm việc, file hướng dẫn, và cho phép lệnh.",
+   "giay": 5.3
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "File hướng dẫn là gì?",
+   "doc": "File hướng dẫn là gì?",
+   "giay": 1.46
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Một file ghi luật của dự án. Phiên nào mở ra cũng đọc trước.",
+   "doc": "Một file ghi luật của dự án. Phiên nào mở ra cũng đọc trước.",
+   "giay": 3.66
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ máy của kênh này có file như vậy, ghi cả số phiên bản khi nâng cấp.",
+   "doc": "Bộ máy của kênh này có file như vậy, ghi cả số phiên bản khi nâng cấp.",
+   "giay": 4.26
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có nên cho nó toàn quyền?",
+   "doc": "Có nên cho nó toàn quyền?",
+   "giay": 1.83
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Lúc đầu thì không. Hỏi trước lệnh xóa, đẩy code, và gì gửi ra ngoài.",
+   "doc": "Lúc đầu thì không. Hỏi trước lệnh xóa, đẩy code, và gì gửi ra ngoài.",
+   "giay": 4.67
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đưa Claude Code vào đội kỹ thuật, tìm CoreSol.",
+   "doc": "Cần đưa Claude Code vào đội kỹ thuật, tìm Co Sôn.",
+   "giay": 4.19
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.51
+  }
+ ]
+}

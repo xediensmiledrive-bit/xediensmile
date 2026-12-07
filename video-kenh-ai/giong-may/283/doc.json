@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Học Python 10 phút có đủ để nhờ AI viết code không anh?",
+   "doc": "Học Python mười phút có đủ để nhờ ây ai viết code không anh?",
+   "giay": 4.15
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tự học Python trong 10 phút có hơn 720 nghìn lượt xem.",
+   "doc": "Video tự học Python trong mười phút có hơn bảy trăm hai mươi nghìn lượt xem.",
+   "giay": 4.21
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đủ để đọc hiểu đại khái. Và đọc hiểu là kỹ năng quan trọng nhất khi AI viết code.",
+   "doc": "Đủ để đọc hiểu đại khái. Và đọc hiểu là kỹ năng quan trọng nhất khi ây ai viết code.",
+   "giay": 4.88
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Sao đọc quan trọng hơn viết?",
+   "doc": "Sao đọc quan trọng hơn viết?",
+   "giay": 1.84
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Vì bạn phải biết AI định làm gì trước khi cho chạy, nhất là lệnh xóa.",
+   "doc": "Vì bạn phải biết ây ai định làm gì trước khi cho chạy, nhất là lệnh xóa.",
+   "giay": 4.45
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ máy của kênh này cũng do AI viết, người đọc và duyệt từng thay đổi lớn.",
+   "doc": "Bộ máy của kênh này cũng do ây ai viết, người đọc và duyệt từng thay đổi lớn.",
+   "giay": 4.73
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Học tiếp gì sau 10 phút?",
+   "doc": "Học tiếp gì sau mười phút?",
+   "giay": 1.77
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Biến, vòng lặp, đọc ghi file. Ba thứ đó gặp trong hầu hết code AI viết.",
+   "doc": "Biến, vòng lặp, đọc ghi file. Ba thứ đó gặp trong hầu hết code ây ai viết.",
+   "giay": 5.69
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đội ngũ làm việc cùng AI viết code, nhắn CoreSol.",
+   "doc": "Cần đội ngũ làm việc cùng ây ai viết code, nhắn Co Sôn.",
+   "giay": 4.15
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.63
+  }
+ ]
+}
