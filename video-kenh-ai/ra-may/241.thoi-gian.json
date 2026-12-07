@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Dữ liệu em đưa cho AI rồi nó đi đâu anh?",
+  "bd": 0.4,
+  "kt": 4.184
+ },
+ {
+  "loi": "Video hỏi AI chạy trên máy có phải chiêu quảng cáo có hơn 60 nghìn lượt xem. Người ta lo dữ liệu thật.",
+  "bd": 4.184,
+  "kt": 11.784
+ },
+ {
+  "loi": "Dùng AI trên mây thì dữ liệu được gửi lên máy chủ của hãng.",
+  "bd": 11.784,
+  "kt": 15.592
+ },
+ {
+  "loi": "Vậy có nên lo không?",
+  "bd": 15.592,
+  "kt": 17.624
+ },
+ {
+  "loi": "Đọc chính sách của gói bạn dùng: có dùng dữ liệu để huấn luyện không, giữ bao lâu.",
+  "bd": 17.624,
+  "kt": 23.28
+ },
+ {
+  "loi": "Dữ liệu nhạy cảm như giọng, hồ sơ khách thì mình xử lý trên máy nhà.",
+  "bd": 23.28,
+  "kt": 28.048
+ },
+ {
+  "loi": "Còn thông tin cá nhân khách?",
+  "bd": 28.048,
+  "kt": 30.152
+ },
+ {
+  "loi": "Che bớt tên, số điện thoại trước khi đưa AI. Nó vẫn làm được việc.",
+  "bd": 30.152,
+  "kt": 34.752
+ },
+ {
+  "loi": "Cần chính sách dữ liệu khi dùng AI, nhắn CoreSol.",
+  "bd": 34.752,
+  "kt": 39.016
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 39.016,
+  "kt": 42.224
+ }
+]

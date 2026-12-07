@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Chatbot báo sai giá cho khách thì xử lý sao anh?",
+  "bd": 0.4,
+  "kt": 4.52
+ },
+ {
+  "loi": "Video dựng chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Bot bán hàng đang rất hot.",
+  "bd": 4.52,
+  "kt": 12.696
+ },
+ {
+  "loi": "Bot nhớ giá cũ, hoặc tự làm tròn. Khách chụp lại là thành cam kết.",
+  "bd": 12.696,
+  "kt": 17.512
+ },
+ {
+  "loi": "Chặn thế nào?",
+  "bd": 17.512,
+  "kt": 19.064
+ },
+ {
+  "loi": "Cổng tiền: mọi con số tiền trong câu trả lời phải khớp bảng giá hiện tại.",
+  "bd": 19.064,
+  "kt": 23.832
+ },
+ {
+  "loi": "Thêm 20 câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy.",
+  "bd": 23.832,
+  "kt": 29.776
+ },
+ {
+  "loi": "Lỡ báo sai rồi?",
+  "bd": 29.776,
+  "kt": 31.736
+ },
+ {
+  "loi": "Người liên hệ khách ngay, xin lỗi rõ ràng, rồi thêm câu đó vào bộ bẫy.",
+  "bd": 31.736,
+  "kt": 36.432
+ },
+ {
+  "loi": "Cần chatbot không sai giá, nhắn CoreSol.",
+  "bd": 36.432,
+  "kt": 40.12
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 40.12,
+  "kt": 43.112
+ }
+]

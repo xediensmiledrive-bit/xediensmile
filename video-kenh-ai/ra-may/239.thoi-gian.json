@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Hệ thống chạy lỗi mà không biết lỗi ở đâu thì sao anh?",
+  "bd": 0.4,
+  "kt": 4.832
+ },
+ {
+  "loi": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+  "bd": 4.832,
+  "kt": 10.632
+ },
+ {
+  "loi": "Agent chạy nhiều bước. Không ghi lại từng bước thì lỗi như mò kim.",
+  "bd": 10.632,
+  "kt": 14.824
+ },
+ {
+  "loi": "Ghi gì vào nhật ký?",
+  "bd": 14.824,
+  "kt": 16.784
+ },
+ {
+  "loi": "Đang làm clip nào, xong bao nhiêu, lỗi gì, lúc mấy giờ.",
+  "bd": 16.784,
+  "kt": 21.216
+ },
+ {
+  "loi": "Bộ chạy hàng loạt ghi tiến độ vào một file, nhìn là biết làm tới đâu.",
+  "bd": 21.216,
+  "kt": 25.984
+ },
+ {
+  "loi": "Có cần đọc hằng ngày?",
+  "bd": 25.984,
+  "kt": 28.016
+ },
+ {
+  "loi": "Không cần. Có lỗi thì mở ra, tìm dòng cuối trước khi hỏng.",
+  "bd": 28.016,
+  "kt": 31.92
+ },
+ {
+  "loi": "Cần hệ thống AI dễ theo dõi, nhắn CoreSol.",
+  "bd": 31.92,
+  "kt": 35.704
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 35.704,
+  "kt": 38.96
+ }
+]

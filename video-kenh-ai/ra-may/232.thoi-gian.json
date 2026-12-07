@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Lỡ để lộ khóa API lên mạng thì sao anh?",
+  "bd": 0.4,
+  "kt": 4.352
+ },
+ {
+  "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem.",
+  "bd": 4.352,
+  "kt": 9.768
+ },
+ {
+  "loi": "Khóa lộ là người khác dùng tiền của bạn. Phải thu hồi ngay.",
+  "bd": 9.768,
+  "kt": 13.72
+ },
+ {
+  "loi": "Hay lộ ở đâu?",
+  "bd": 13.72,
+  "kt": 15.992
+ },
+ {
+  "loi": "Đẩy file chứa khóa lên git, hoặc dán khóa vào ảnh chụp màn hình.",
+  "bd": 15.992,
+  "kt": 20.16
+ },
+ {
+  "loi": "Mình có luật: không đẩy file bí mật lên git, khóa để riêng trong biến môi trường.",
+  "bd": 20.16,
+  "kt": 25.096
+ },
+ {
+  "loi": "Còn cách phòng thêm?",
+  "bd": 25.096,
+  "kt": 27.536
+ },
+ {
+  "loi": "Đặt trần chi tiêu cho mỗi khóa, lỡ lộ cũng không mất quá nhiều.",
+  "bd": 27.536,
+  "kt": 31.728
+ },
+ {
+  "loi": "Cần rà bảo mật hệ thống AI, tìm CoreSol.",
+  "bd": 31.728,
+  "kt": 35.656
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 35.656,
+  "kt": 39.128
+ }
+]
