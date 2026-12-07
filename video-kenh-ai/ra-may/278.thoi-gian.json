@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Phần mềm nội bộ của công ty có nối AI được không anh?",
+  "bd": 0.4,
+  "kt": 4.856
+ },
+ {
+  "loi": "Video hỏi MCP có thay API không, giải thích dễ hiểu, có hơn 70 nghìn lượt xem.",
+  "bd": 4.856,
+  "kt": 11.328
+ },
+ {
+  "loi": "Video giải thích MCP và cách nối máy chủ MCP cũng hơn 60 nghìn.",
+  "bd": 11.328,
+  "kt": 17.296
+ },
+ {
+  "loi": "Tự dựng có khó không?",
+  "bd": 17.296,
+  "kt": 19.328
+ },
+ {
+  "loi": "Nếu phần mềm có API, một MCP nhỏ chỉ là lớp bọc vài chức năng đọc.",
+  "bd": 19.328,
+  "kt": 25.056
+ },
+ {
+  "loi": "Bắt đầu bằng quyền chỉ đọc: doanh thu, tồn kho, đơn hàng.",
+  "bd": 25.056,
+  "kt": 29.248
+ },
+ {
+  "loi": "Khi nào cho AI ghi?",
+  "bd": 29.248,
+  "kt": 31.352
+ },
+ {
+  "loi": "Khi đọc đã chạy ổn, và việc ghi có người duyệt hoặc có cổng kiểm.",
+  "bd": 31.352,
+  "kt": 35.952
+ },
+ {
+  "loi": "Cần nối AI với phần mềm nội bộ, tìm CoreSol.",
+  "bd": 35.952,
+  "kt": 40
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 40,
+  "kt": 43.448
+ }
+]

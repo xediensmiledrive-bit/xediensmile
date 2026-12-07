@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "AI làm việc với Google Sheets của công ty được tới đâu anh?",
+  "bd": 0.4,
+  "kt": 5.36
+ },
+ {
+  "loi": "Video dùng AI trong Google Sheets làm việc thông minh hơn có hơn 120 nghìn lượt xem.",
+  "bd": 5.36,
+  "kt": 12.144
+ },
+ {
+  "loi": "Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn 65 nghìn.",
+  "bd": 12.144,
+  "kt": 17.392
+ },
+ {
+  "loi": "Việc nào làm được?",
+  "bd": 17.392,
+  "kt": 20.072
+ },
+ {
+  "loi": "Viết công thức, làm sạch dữ liệu, tóm tắt bảng, vẽ biểu đồ.",
+  "bd": 20.072,
+  "kt": 24.624
+ },
+ {
+  "loi": "Báo cáo tuần thì cho AI đọc bảng, so với tuần trước, viết ba dòng nhận xét.",
+  "bd": 24.624,
+  "kt": 29.872
+ },
+ {
+  "loi": "Có sợ AI sửa sai dữ liệu?",
+  "bd": 29.872,
+  "kt": 32.6
+ },
+ {
+  "loi": "Cho AI quyền xem, viết kết quả ra trang mới. Bảng gốc giữ nguyên.",
+  "bd": 32.6,
+  "kt": 37.128
+ },
+ {
+  "loi": "Cần tự động báo cáo từ Sheets, nhắn CoreSol.",
+  "bd": 37.128,
+  "kt": 40.816
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 40.816,
+  "kt": 44.072
+ }
+]

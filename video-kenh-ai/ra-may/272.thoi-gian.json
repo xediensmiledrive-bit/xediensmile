@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Em dùng Gemini hằng ngày, còn tính năng gì em bỏ sót không anh?",
+  "bd": 0.4,
+  "kt": 5.216
+ },
+ {
+  "loi": "Video bạn chỉ mới dùng 20% tính năng Gemini có hơn 100 nghìn lượt xem.",
+  "bd": 5.216,
+  "kt": 10.872
+ },
+ {
+  "loi": "Phần nhiều người bỏ sót: đọc file dài, nghiên cứu sâu, và nối với Google Drive.",
+  "bd": 10.872,
+  "kt": 16.648
+ },
+ {
+  "loi": "Nghiên cứu sâu là gì?",
+  "bd": 16.648,
+  "kt": 18.752
+ },
+ {
+  "loi": "Nó tự tìm nhiều nguồn và viết báo cáo có link. Bạn vẫn phải bấm kiểm vài link.",
+  "bd": 18.752,
+  "kt": 23.928
+ },
+ {
+  "loi": "Muốn dùng mô hình Gemini cho lập trình thì đi qua Antigravity CLI hoặc API, vì Gemini CLI đã bị cắt gói cá nhân.",
+  "bd": 23.928,
+  "kt": 34.6
+ },
+ {
+  "loi": "Vậy chọn Gemini khi nào?",
+  "bd": 34.6,
+  "kt": 37.112
+ },
+ {
+  "loi": "Khi tài liệu nằm trong Google, và cần tóm nhanh.",
+  "bd": 37.112,
+  "kt": 40.32
+ },
+ {
+  "loi": "Cần tận dụng hết AI trong công ty, tìm CoreSol.",
+  "bd": 40.32,
+  "kt": 44.512
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 44.512,
+  "kt": 47.552
+ }
+]

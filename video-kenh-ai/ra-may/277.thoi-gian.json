@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Khách đặt lịch qua Zalo lộn xộn quá, AI giúp được không anh?",
+  "bd": 0.4,
+  "kt": 5.264
+ },
+ {
+  "loi": "Video chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Đặt lịch là việc hay làm nhất.",
+  "bd": 5.264,
+  "kt": 12.384
+ },
+ {
+  "loi": "Video hẹn giờ cho AI tự chạy việc cũng hơn 20 nghìn.",
+  "bd": 12.384,
+  "kt": 16.48
+ },
+ {
+  "loi": "Quy trình thế nào?",
+  "bd": 16.48,
+  "kt": 18.824
+ },
+ {
+  "loi": "Khách nhắn, AI hỏi ngày giờ, kiểm lịch trống, ghi vào lịch, nhắc trước một ngày.",
+  "bd": 18.824,
+  "kt": 24.096
+ },
+ {
+  "loi": "Javis có lịch nhắc sẵn, nhưng chỉ tạo khi lịch và kênh báo đã nối đủ.",
+  "bd": 24.096,
+  "kt": 29.368
+ },
+ {
+  "loi": "Trùng lịch thì sao?",
+  "bd": 29.368,
+  "kt": 31.472
+ },
+ {
+  "loi": "AI đề xuất giờ khác, không tự dời lịch khách đã chốt.",
+  "bd": 31.472,
+  "kt": 35.424
+ },
+ {
+  "loi": "Cần đặt lịch tự động qua Zalo, nhắn CoreSol.",
+  "bd": 35.424,
+  "kt": 39.256
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 39.256,
+  "kt": 42.44
+ }
+]

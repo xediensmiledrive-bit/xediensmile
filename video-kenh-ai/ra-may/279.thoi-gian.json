@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Ngồi quán cà phê mà ra lệnh máy ở nhà làm việc được không anh?",
+  "bd": 0.4,
+  "kt": 5.36
+ },
+ {
+  "loi": "Video dựng nhân viên AI chạy suốt, tự nhắn tin qua Telegram, có hơn 40 nghìn lượt xem.",
+  "bd": 5.36,
+  "kt": 11.76
+ },
+ {
+  "loi": "Video trợ lý AI trên Telegram bằng n8n cũng hơn 52 nghìn.",
+  "bd": 11.76,
+  "kt": 17.584
+ },
+ {
+  "loi": "Anh làm thật chưa?",
+  "bd": 17.584,
+  "kt": 20
+ },
+ {
+  "loi": "Hằng ngày. Kênh này dựng bằng phiên điều khiển từ xa chạy trên máy nhà.",
+  "bd": 20,
+  "kt": 24.576
+ },
+ {
+  "loi": "Mình ra lệnh, máy nhà đọc giọng, xuất clip, đẩy kết quả lên git.",
+  "bd": 24.576,
+  "kt": 29.224
+ },
+ {
+  "loi": "Có rủi ro gì?",
+  "bd": 29.224,
+  "kt": 31.088
+ },
+ {
+  "loi": "Máy nhà phải bật. Và mỗi lần mở quyền vào thư mục đều cần người đồng ý.",
+  "bd": 31.088,
+  "kt": 35.712
+ },
+ {
+  "loi": "Cần hệ thống làm việc từ xa bằng AI, nhắn CoreSol.",
+  "bd": 35.712,
+  "kt": 40.144
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 40.144,
+  "kt": 42.776
+ }
+]
