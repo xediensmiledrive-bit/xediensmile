@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Kỹ sư SpaceX dựng đội AI agent thế nào hả anh?",
+  "bd": 0.4,
+  "kt": 4.664
+ },
+ {
+  "loi": "Video tóm 55 phút chia sẻ của kỹ sư Lauren Tan về đội AI agent có gần 150 nghìn lượt xem.",
+  "bd": 4.664,
+  "kt": 12.672
+ },
+ {
+  "loi": "Ý chính dễ áp dụng: mỗi agent một việc hẹp, có người điều phối.",
+  "bd": 12.672,
+  "kt": 16.912
+ },
+ {
+  "loi": "Hệ thống của anh có giống không?",
+  "bd": 16.912,
+  "kt": 19.352
+ },
+ {
+  "loi": "Có. Một luồng điều phối, mỗi kênh video một luồng riêng.",
+  "bd": 19.352,
+  "kt": 23.4
+ },
+ {
+  "loi": "Các luồng không làm thay việc của nhau, chỉ báo nhau khi phụ thuộc.",
+  "bd": 23.4,
+  "kt": 27.736
+ },
+ {
+  "loi": "Khó nhất là gì?",
+  "bd": 27.736,
+  "kt": 29.528
+ },
+ {
+  "loi": "Chia tài nguyên. Ba luồng cùng xuất video trên một máy phải xếp hàng.",
+  "bd": 29.528,
+  "kt": 33.984
+ },
+ {
+  "loi": "Cần dựng đội AI agent cho công ty, tìm CoreSol.",
+  "bd": 33.984,
+  "kt": 38.392
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 38.392,
+  "kt": 41.888
+ }
+]

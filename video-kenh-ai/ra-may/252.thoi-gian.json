@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Chạy AI trên máy riêng có giữ dữ liệu an toàn hơn không anh?",
+  "bd": 0.4,
+  "kt": 5.192
+ },
+ {
+  "loi": "Video hỏi khi nào dùng AI trên mây, khi nào dùng AI trên máy, có hơn 220 nghìn lượt xem.",
+  "bd": 5.192,
+  "kt": 12.192
+ },
+ {
+  "loi": "An toàn hơn ở chỗ dữ liệu không rời máy.",
+  "bd": 12.192,
+  "kt": 15.16
+ },
+ {
+  "loi": "Anh chạy gì trên máy nhà?",
+  "bd": 15.16,
+  "kt": 17.264
+ },
+ {
+  "loi": "Bộ giọng VieNeu, gồm cả giọng nhân bản của anh Tuấn. Giọng là dữ liệu nhạy cảm.",
+  "bd": 17.264,
+  "kt": 22.176
+ },
+ {
+  "loi": "Mô hình lớn thì vẫn dùng trên mây, vì máy nhà không đủ sức.",
+  "bd": 22.176,
+  "kt": 26.128
+ },
+ {
+  "loi": "Vậy chia sao?",
+  "bd": 26.128,
+  "kt": 27.752
+ },
+ {
+  "loi": "Dữ liệu nhạy cảm xử lý ở nhà, việc suy nghĩ chung lên mây, chỉ gửi phần cần.",
+  "bd": 27.752,
+  "kt": 32.616
+ },
+ {
+  "loi": "Cần AI nội bộ giữ dữ liệu công ty, tìm CoreSol.",
+  "bd": 32.616,
+  "kt": 37.936
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 37.936,
+  "kt": 40.952
+ }
+]

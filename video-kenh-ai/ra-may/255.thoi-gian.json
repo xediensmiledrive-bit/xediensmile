@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "AI trả lời chắc nịch, em có nên tin luôn không anh?",
+  "bd": 0.4,
+  "kt": 4.664
+ },
+ {
+  "loi": "Video cẩm nang về mô hình ngôn ngữ cho người không muốn tụt hậu có gần 380 nghìn lượt xem.",
+  "bd": 4.664,
+  "kt": 10.608
+ },
+ {
+  "loi": "Mô hình ngôn ngữ đoán chữ tiếp theo. Nghe chắc không có nghĩa là đúng.",
+  "bd": 10.608,
+  "kt": 14.656
+ },
+ {
+  "loi": "Kiểm sao cho nhanh?",
+  "bd": 14.656,
+  "kt": 17.336
+ },
+ {
+  "loi": "Bắt AI đưa nguồn. Bấm vào ít nhất một link xem có đúng không.",
+  "bd": 17.336,
+  "kt": 22.248
+ },
+ {
+  "loi": "Số liệu, luật, giá thì bắt buộc kiểm. Ý tưởng, văn phong thì nhẹ tay hơn.",
+  "bd": 22.248,
+  "kt": 27.52
+ },
+ {
+  "loi": "Kênh này kiểm thế nào?",
+  "bd": 27.52,
+  "kt": 29.792
+ },
+ {
+  "loi": "Mỗi số lượt xem trong clip đều có link và được máy nhà ghi lại.",
+  "bd": 29.792,
+  "kt": 34.272
+ },
+ {
+  "loi": "Cần quy trình kiểm thông tin AI, nhắn CoreSol.",
+  "bd": 34.272,
+  "kt": 38.296
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 38.296,
+  "kt": 41.192
+ }
+]

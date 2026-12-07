@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Tạo agent AI đầu tiên trong 20 phút, thật không anh?",
+  "bd": 0.4,
+  "kt": 5.168
+ },
+ {
+  "loi": "Video tạo agent đầu tiên trong 20 phút không cần code có hơn 1 triệu lượt xem.",
+  "bd": 5.168,
+  "kt": 10.752
+ },
+ {
+  "loi": "Dựng một agent chạy được thì 20 phút là có thể.",
+  "bd": 10.752,
+  "kt": 14.752
+ },
+ {
+  "loi": "Vậy khó ở đâu?",
+  "bd": 14.752,
+  "kt": 16.544
+ },
+ {
+  "loi": "Cho nó chạy ổn mỗi ngày, xử lý trường hợp lạ, mới mất thời gian.",
+  "bd": 16.544,
+  "kt": 20.832
+ },
+ {
+  "loi": "Bộ dựng clip này cũng vậy: bản đầu nhanh, phần còn lại là sửa từng lỗi và ghi luật.",
+  "bd": 20.832,
+  "kt": 26.56
+ },
+ {
+  "loi": "Người mới nên làm agent gì?",
+  "bd": 26.56,
+  "kt": 29.144
+ },
+ {
+  "loi": "Agent làm một việc nhỏ, mỗi ngày, có kết quả kiểm được. Như tóm email buổi sáng.",
+  "bd": 29.144,
+  "kt": 34.416
+ },
+ {
+  "loi": "Cần agent chạy ổn cho công ty, nhắn CoreSol.",
+  "bd": 34.416,
+  "kt": 38.224
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 38.224,
+  "kt": 41.696
+ }
+]

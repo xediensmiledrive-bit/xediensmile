@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Có thật dựng được nhân viên AI chạy suốt ngày đêm không anh?",
+  "bd": 0.4,
+  "kt": 4.928
+ },
+ {
+  "loi": "Video hướng dẫn toàn tập Hermes Agent có hơn 620 nghìn lượt xem.",
+  "bd": 4.928,
+  "kt": 9.984
+ },
+ {
+  "loi": "Hai video khác về chạy agent trên VPS, nhắn qua Telegram, đều trên 40 nghìn.",
+  "bd": 9.984,
+  "kt": 16.528
+ },
+ {
+  "loi": "Chạy suốt có tốn không?",
+  "bd": 16.528,
+  "kt": 18.584
+ },
+ {
+  "loi": "Máy thì rẻ. Tốn ở lượt gọi mô hình. Phải đặt trần và lịch chạy.",
+  "bd": 18.584,
+  "kt": 23.208
+ },
+ {
+  "loi": "Javis cũng làm vậy: vòng lặp, lịch nhắc, kết quả gửi về đúng kênh người hỏi.",
+  "bd": 23.208,
+  "kt": 28.408
+ },
+ {
+  "loi": "Có rủi ro gì?",
+  "bd": 28.408,
+  "kt": 30.2
+ },
+ {
+  "loi": "Chạy suốt bằng gói cá nhân có thể vượt mức cho phép. Nên dùng khóa API cho việc nền.",
+  "bd": 30.2,
+  "kt": 35.976
+ },
+ {
+  "loi": "Cần nhân viên AI cho doanh nghiệp, nhắn CoreSol.",
+  "bd": 35.976,
+  "kt": 40.24
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 40.24,
+  "kt": 43.592
+ }
+]
