@@ -71,6 +71,42 @@ def tao(d, ten_de, nhom):
                  "dung": [{"vat": "chim", "x": .15, "y": .2, "co": 1.3, "vao": 0, "khong_nay": True}, vat("xe-dien", .55, co=.95), {"nguoi": "lai-xe", "x": .55, "y": .62, "co": 2.2, "vao": .2}]})
     return {"ten": f"Đề {d['so']} - {ten_de}", "nhom": nhom, "nguon": "Kinh nghiệm mở tiệm (không số liệu)", "kenh": "thay-ky-tuan",
             "phong_cach": PC[d["k"]][d["so"] % 2 if d["so"] != 31 else 0], "khuon": TEN_K[d["k"]], "nghi": 0.45, "giong": f"giong/tkt-{d['so']}", "can_cu": d.get("can_cu", []), "canh": canh}
+
+# 16-hoat-hinh-chibi (bo-may 2.3): K2 đề lẻ từ 201 trở đi (đề dưới 200 đã dựng rồi, giữ nguyên)
+def dung_chibi(kb, d):
+    nu = d["canh"][0][0].strip().split()[0] in ("Chị", "Cô", "Bà", "Em")
+    KH = {"chibi": True, "toc": "dai" if nu else "ngan", "ao": "#f4a259" if not nu else "#ff8fab", "quan": "#3b5b9a"}
+    TH = {"chibi": True, "toc": "ngan", "mau_toc": "#8a8a8a", "kinh": True, "rau": True, "ao": "#ffffff", "ghile": "#7a5230", "quan": "#3b3f55"}
+    M = {  # ma: (boi_canh, mat, tu_the, cam, xe)
+     "T": ("pho", "vui", "vay", "tim", 0), "H": ("cua-hang", "vui", "gio-tay", "tim", 1), "B": ("dem", "buon", "om-dau", "?", 0),
+     "X": ("pho", "vui", "chi", "!", 1), "XN": ("cua-hang", "binh", "chi", "?", 1), "D": ("dem", "binh", "khoanh", "", 0),
+     "G": ("cua-hang", "vui", "cam-tien", "tien", 0), "K": ("pho", "ngac", "di", "?", 0), "P": ("cua-hang", "binh", "chi", "!", 0),
+     "TI": ("cua-hang", "binh", "cam-tien", "tien", 0), "S": ("toc-do", "ngac", "om-dau", "!", 0), "O": ("pho", "vui", "chi", "", 0),
+     "C": ("dem", "so", "om-dau", "!?", 0), "V": ("troi", "vui", "vay", "tim", 0), "Q": ("troi", "vui", "gio-tay", "!", 0), "N": ("cua-hang", "binh", "chi", "!", 0)}
+    thay = False
+    for c, f in zip(kb["canh"], d["canh"]):
+        f = [x for x in f if not x.startswith("EN:")] + [""] * 6
+        ma = (f[3].strip() or "N")
+        bc, mat, tt, cam, xe = M.get(ma, M["N"])
+        if "Thầy" in c["loi"]: thay = True
+        la_thay = thay and c.get("giong_doc") == "nam" and ("Thầy" in c["loi"] or ma in ("N", "P", "TI", "G", "D", "XN"))
+        nv = dict(TH if la_thay else KH)
+        if ma in ("S", "C") and not la_thay: nv.update(x=.5, y=.95, co=2.9)  # cận mặt
+        elif xe: nv.update(x=.3, y=.75, co=1.75); 
+        else: nv.update(x=.5, y=.73, co=1.9)
+        nv.update(mat=mat, tu_the=tt, vao=.08)
+        if cam: nv["cam"] = cam
+        if ma == "C": nv["mo_hoi"] = True
+        dung = [nv]
+        if xe: dung.insert(0, {"vat": "xe", "x": .7, "y": .75, "co": 1.05, "mau": "#22a6f2", "huong": -1, "vao": .15})
+        if ma == "TI": dung.append({"vat": "coc-tien", "x": .78, "y": .78, "co": 1.0, "vao": .2})
+        if ma in ("T", "O"): c["tiem"] = {"chu": "TIỆM XE ĐIỆN", "dong": False}
+        if ma == "S": c["mau_toc"] = "#ffd23f"
+        c["boi_canh"] = bc; c["dung"] = dung; c.pop("nen", None)
+    k = kb["canh"][-1]  # cảnh chốt
+    k["boi_canh"] = "troi"; k.pop("nen", None)
+    k["dung"] = [{"vat": "xe", "x": .66, "y": .76, "co": 1.2, "mau": "#22a6f2", "chay": True, "vao": .05}, dict(TH, x=.3, y=.77, co=1.85, mat="vui", tu_the="vay", vao=.15)]
+    kb["phong_cach"] = "16-hoat-hinh-chibi"
 if __name__ == "__main__":
     de = {}
     for ln in open("/mnt/project-files/video-chu-de/thay-ky-tuan-mo-tiem-300-de.csv", encoding="utf-8-sig").read().splitlines()[1:]:
@@ -81,7 +117,9 @@ if __name__ == "__main__":
     for d in doc(sys.argv[1]):
         t, n = de[d["so"]]
         if not d.get("can_cu"): d["can_cu"] = V[str(d["so"])]["can_cu"]
-        kb = tao(d, t, n); kb["trang_thai_de"] = V[str(d["so"])]["trang_thai"]
+        kb = tao(d, t, n)
+        if d["k"] == 2 and d["so"] > 200 and (d["so"] % 2 if d["so"] <= 270 else (d["so"] // 4) % 2 == 0): dung_chibi(kb, d)
+        kb["trang_thai_de"] = V[str(d["so"])]["trang_thai"]
         assert 6 <= len(kb["canh"]) <= 14, d["so"]
         if not kb["can_cu"]: print("THIEU CAN CU", d["so"])
         miss = [c["loi"] for c in kb["canh"] if not c.get("loi_en")]

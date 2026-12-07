@@ -3,7 +3,7 @@
  "nhom": "Giữ khách và mở rộng",
  "nguon": "Kinh nghiệm mở tiệm (không số liệu)",
  "kenh": "thay-ky-tuan",
- "phong_cach": "04-giay-cat",
+ "phong_cach": "16-hoat-hinh-chibi",
  "khuon": "K2 Tình huống",
  "nghi": 0.45,
  "giong": "giong/tkt-328",
@@ -24,246 +24,262 @@
  "canh": [
   {
    "loi": "Khách anh Toàn đòi độ động cơ cho xe chạy nhanh hơn.",
-   "nen": "sang",
    "hinh": [
     "nguoi",
     "cua-hang"
    ],
    "dung": [
     {
-     "vat": "cua-hang",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "di",
-     "x": 0.75,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.1,
-     "huong": -1
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "ngac",
+     "tu_the": "di",
+     "vao": 0.08,
+     "cam": "?"
     }
    ],
    "loi_en": "Toan's customer wanted a motor upgrade for more speed.",
    "tieu_de": "Đòi độ máy",
    "chuong": "Thầy Kỳ Tuấn Xe Điện",
-   "giong_doc": "nu"
+   "giong_doc": "nu",
+   "boi_canh": "pho"
   },
   {
    "loi": "Anh định nhận vì tiền công cao.",
-   "nen": "chieu",
    "hinh": [
     "nguoi",
     "dong-ho"
    ],
    "dung": [
     {
-     "nguoi": "buon",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "ghe",
-     "x": 0.22,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "buon",
+     "tu_the": "om-dau",
+     "vao": 0.08,
+     "cam": "?"
     }
    ],
    "loi_en": "He nearly agreed for the high fee.",
    "tieu_de": "Tiền công cao",
-   "giong_doc": "nu"
+   "giong_doc": "nu",
+   "boi_canh": "dem"
   },
   {
    "loi": "Rồi anh nhớ lời Thầy dặn hôm trước.",
-   "nen": "sang",
    "hinh": [
     "nguoi",
     "xe-dien"
    ],
    "dung": [
     {
-     "vat": "xe-dien",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 0.8,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "trao",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.1
-    },
-    {
-     "nguoi": "dung",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.25,
+     "vat": "xe",
+     "x": 0.7,
+     "y": 0.75,
+     "co": 1.05,
+     "mau": "#22a6f2",
      "huong": -1,
-     "toc": true
+     "vao": 0.15
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#8a8a8a",
+     "kinh": true,
+     "rau": true,
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.3,
+     "y": 0.75,
+     "co": 1.75,
+     "mat": "vui",
+     "tu_the": "gio-tay",
+     "vao": 0.08,
+     "cam": "tim"
     }
    ],
    "loi_en": "Then he remembered my advice.",
    "tieu_de": "Nhớ lời dặn",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "boi_canh": "cua-hang"
   },
   {
    "loi": "Thầy dặn: độ quá giới hạn của hãng và luật là không làm.",
-   "nen": "dem",
    "hinh": [
     "sao",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "buon",
-     "x": 0.6,
-     "y": 0.646,
-     "co": 2.2,
-     "vao": 0.0
-    },
-    {
-     "vat": "xe-dien",
-     "x": 0.25,
-     "y": 0.646,
-     "co": 0.75,
-     "vao": 0.2
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#8a8a8a",
+     "kinh": true,
+     "rau": true,
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.5,
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "so",
+     "tu_the": "om-dau",
+     "vao": 0.08,
+     "cam": "!?",
+     "mo_hoi": true
     }
    ],
    "loi_en": "I'd said: never modify beyond maker specs or the law.",
    "tieu_de": "Không độ quá giới hạn",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "boi_canh": "dem"
   },
   {
    "loi": "Xe chạy quá sức thì pin, phanh, khung không chịu nổi.",
-   "nen": "ngay",
    "hinh": [
     "xe-dien",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.3,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
+     "vat": "xe",
+     "x": 0.7,
+     "y": 0.75,
+     "co": 1.05,
+     "mau": "#22a6f2",
+     "huong": -1,
+     "vao": 0.15
     },
     {
-     "vat": "xe-dien",
-     "x": 0.7,
-     "y": 0.646,
-     "co": 0.85,
-     "vao": 0.2,
-     "mau": true
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#8a8a8a",
+     "kinh": true,
+     "rau": true,
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.3,
+     "y": 0.75,
+     "co": 1.75,
+     "mat": "binh",
+     "tu_the": "chi",
+     "vao": 0.08,
+     "cam": "?"
     }
    ],
    "loi_en": "Overpowered bikes strain battery, brakes, frame.",
    "tieu_de": "Không chịu nổi",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "boi_canh": "cua-hang"
   },
   {
    "loi": "Anh tư vấn khách nâng cấp đúng thông số cho phép, kiểm an toàn.",
-   "nen": "chieu",
    "hinh": [
     "tien",
     "nguoi"
    ],
    "dung": [
     {
-     "nguoi": "dung",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#8a8a8a",
+     "kinh": true,
+     "rau": true,
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.5,
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "binh",
+     "tu_the": "cam-tien",
+     "vao": 0.08,
+     "cam": "tien"
     },
     {
-     "vat": "vali",
-     "x": 0.72,
-     "y": 0.646,
+     "vat": "coc-tien",
+     "x": 0.78,
+     "y": 0.78,
      "co": 1.0,
      "vao": 0.2
     }
    ],
    "loi_en": "He advised upgrades within allowed specs, with safety checks.",
    "tieu_de": "Đúng thông số",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "boi_canh": "cua-hang"
   },
   {
    "loi": "Khách hiểu, tin anh hơn, giới thiệu bạn bè.",
-   "nen": "ngay",
    "hinh": [
     "cua-hang",
     "nguoi"
    ],
    "dung": [
     {
-     "vat": "cua-hang",
-     "x": 0.4,
-     "y": 0.646,
-     "co": 1.05,
-     "vao": 0.0,
-     "bien": "TIỆM XE ĐIỆN"
-    },
-    {
-     "nguoi": "dung",
-     "x": 0.76,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.2,
-     "huong": -1
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "vui",
+     "tu_the": "vay",
+     "vao": 0.08,
+     "cam": "tim"
     }
    ],
    "loi_en": "The customer understood, trusted him more, referred friends.",
    "tieu_de": "Tin hơn",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "tiem": {
+    "chu": "TIỆM XE ĐIỆN",
+    "dong": false
+   },
+   "boi_canh": "pho"
   },
   {
    "loi": "Từ chối đúng lúc cũng là giữ khách.",
-   "nen": "ngay",
    "hinh": [
     "nguoi",
     "tim"
    ],
    "dung": [
     {
-     "nguoi": "vay",
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
      "x": 0.5,
-     "y": 0.646,
-     "co": 2.25,
-     "vao": 0.0
-    },
-    {
-     "vat": "cay",
-     "x": 0.15,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.2
-    },
-    {
-     "vat": "cay",
-     "x": 0.85,
-     "y": 0.646,
-     "co": 1.0,
-     "vao": 0.3
+     "y": 0.73,
+     "co": 1.9,
+     "mat": "vui",
+     "tu_the": "vay",
+     "vao": 0.08,
+     "cam": "tim"
     }
    ],
    "loi_en": "Saying no at the right time also keeps customers.",
    "tieu_de": "Từ chối đúng lúc",
-   "giong_doc": "nam"
+   "giong_doc": "nam",
+   "boi_canh": "troi"
   },
   {
    "loi": "Thầy Kỳ Tuấn Xe Điện, muốn đi xa, bán xe thật thà.",
    "giong_doc": "nam",
-   "nen": "sang",
    "tieu_de": "Thầy Kỳ Tuấn Xe Điện",
    "loi_en": "Thay Ky Tuan EV: to go far, sell bikes honestly.",
    "ket": true,
@@ -272,28 +288,32 @@
    ],
    "dung": [
     {
-     "vat": "chim",
-     "x": 0.15,
-     "y": 0.2,
-     "co": 1.3,
-     "vao": 0,
-     "khong_nay": true
+     "vat": "xe",
+     "x": 0.66,
+     "y": 0.76,
+     "co": 1.2,
+     "mau": "#22a6f2",
+     "chay": true,
+     "vao": 0.05
     },
     {
-     "vat": "xe-dien",
-     "x": 0.55,
-     "y": 0.646,
-     "co": 0.95,
-     "vao": 0.0
-    },
-    {
-     "nguoi": "lai-xe",
-     "x": 0.55,
-     "y": 0.62,
-     "co": 2.2,
-     "vao": 0.2
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#8a8a8a",
+     "kinh": true,
+     "rau": true,
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.3,
+     "y": 0.77,
+     "co": 1.85,
+     "mat": "vui",
+     "tu_the": "vay",
+     "vao": 0.15
     }
-   ]
+   ],
+   "boi_canh": "troi"
   }
  ],
  "trang_thai_de": "thay đề mới theo content thắng"
