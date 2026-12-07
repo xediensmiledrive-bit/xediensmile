@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Trợ lý AI chỉ 40 dòng code, thật không anh?",
+  "bd": 0.4,
+  "kt": 4.688
+ },
+ {
+  "loi": "Video lập trình trợ lý ảo bằng Python 40 dòng có hơn 160 nghìn lượt xem.",
+  "bd": 4.688,
+  "kt": 11.136
+ },
+ {
+  "loi": "Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần 57 nghìn.",
+  "bd": 11.136,
+  "kt": 17.272
+ },
+ {
+  "loi": "Vậy ai cũng làm được?",
+  "bd": 17.272,
+  "kt": 19.712
+ },
+ {
+  "loi": "Bản chạy được thì có. 40 dòng gọi API, nhận câu trả lời, in ra.",
+  "bd": 19.712,
+  "kt": 25.224
+ },
+ {
+  "loi": "Thứ làm nó hữu ích là phần sau: nhớ ngữ cảnh, dùng công cụ, giới hạn chi phí.",
+  "bd": 25.224,
+  "kt": 30.952
+ },
+ {
+  "loi": "Có nên tự viết không?",
+  "bd": 30.952,
+  "kt": 32.912
+ },
+ {
+  "loi": "Nên viết một lần để hiểu. Dùng hằng ngày thì chọn khung có sẵn như Javis.",
+  "bd": 32.912,
+  "kt": 37.992
+ },
+ {
+  "loi": "Cần trợ lý AI riêng cho công ty, nhắn CoreSol.",
+  "bd": 37.992,
+  "kt": 42.088
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 42.088,
+  "kt": 45.416
+ }
+]

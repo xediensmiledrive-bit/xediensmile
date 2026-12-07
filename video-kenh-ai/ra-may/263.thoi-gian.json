@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "MCP là gì mà nối được AI với phần mềm bán hàng anh?",
+  "bd": 0.4,
+  "kt": 5.168
+ },
+ {
+  "loi": "Video giải thích MCP, API và CLI cho người mới có gần 100 nghìn lượt xem.",
+  "bd": 5.168,
+  "kt": 12.24
+ },
+ {
+  "loi": "MCP như ổ cắm chung. Phần mềm nào có ổ cắm thì AI cắm vào đọc được số.",
+  "bd": 12.24,
+  "kt": 18.136
+ },
+ {
+  "loi": "Javis dùng MCP để làm gì?",
+  "bd": 18.136,
+  "kt": 20.984
+ },
+ {
+  "loi": "Đọc doanh thu, quảng cáo, lịch hẹn từ nơi bạn đã nối, rồi báo cáo bằng số thật.",
+  "bd": 20.984,
+  "kt": 26.928
+ },
+ {
+  "loi": "Chưa nối nguồn nào thì Javis nói thẳng là chưa có, không bịa số.",
+  "bd": 26.928,
+  "kt": 31.336
+ },
+ {
+  "loi": "Phần mềm Việt có MCP chưa?",
+  "bd": 31.336,
+  "kt": 33.968
+ },
+ {
+  "loi": "Chưa nhiều. Có thì cắm, chưa có thì tự dựng một MCP nhỏ đọc dữ liệu.",
+  "bd": 33.968,
+  "kt": 39
+ },
+ {
+  "loi": "Cần nối AI với phần mềm công ty, nhắn CoreSol.",
+  "bd": 39,
+  "kt": 43.24
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 43.24,
+  "kt": 46.64
+ }
+]
