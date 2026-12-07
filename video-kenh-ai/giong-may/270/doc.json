@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Shop bán trên Facebook có nên dùng chatbot AI không anh?",
+   "doc": "Shop bán trên Facebook có nên dùng chatbot ây ai không anh?",
+   "giay": 4.35
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn chatbot AI trong một phần mềm bán hàng Việt có gần 1 triệu lượt xem.",
+   "doc": "Video hướng dẫn chatbot ây ai trong một phần mềm bán hàng Việt có gần một triệu lượt xem.",
+   "giay": 4.92
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chủ shop rất cần, vì tin nhắn đến cả đêm.",
+   "doc": "Chủ shop rất cần, vì tin nhắn đến cả đêm.",
+   "giay": 2.7
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Bot làm được gì?",
+   "doc": "Bot làm được gì?",
+   "giay": 1.36
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chào khách, hỏi nhu cầu, gửi ảnh và giá đúng bảng, ghi số điện thoại.",
+   "doc": "Chào khách, hỏi nhu cầu, gửi ảnh và giá đúng bảng, ghi số điện thoại.",
+   "giay": 4.38
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giá phải lấy từ bảng giá, không để bot tự nhớ. Đó là luật cổng tiền.",
+   "doc": "Giá phải lấy từ bảng giá, không để bot tự nhớ. Đó là luật cổng tiền.",
+   "giay": 4.49
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Khách khó thì sao?",
+   "doc": "Khách khó thì sao?",
+   "giay": 1.44
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bot nhận ra và chuyển người ngay. Đừng để bot cãi khách.",
+   "doc": "Bot nhận ra và chuyển người ngay. Đừng để bot cãi khách.",
+   "giay": 3.39
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chatbot cho shop, tìm CoreSol.",
+   "doc": "Cần chatbot cho shop, tìm Co Sôn.",
+   "giay": 2.61
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.84
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Dựng web tự chấm điểm bằng AI trong 10 phút, có thật không anh?",
+   "doc": "Dựng web tự chấm điểm bằng ây ai trong mười phút, có thật không anh?",
+   "giay": 4.32
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dựng website tự chấm điểm bằng AI trong 10 phút có gần 47 nghìn lượt xem.",
+   "doc": "Video dựng website tự chấm điểm bằng ây ai trong mười phút có gần bốn mươi bảy nghìn lượt xem.",
+   "giay": 5.52
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bản đầu thì có. AI viết giao diện, câu hỏi, và phần chấm.",
+   "doc": "Bản đầu thì có. ây ai viết giao diện, câu hỏi, và phần chấm.",
+   "giay": 3.94
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Doanh nghiệp dùng vào việc gì?",
+   "doc": "Doanh nghiệp dùng vào việc gì?",
+   "giay": 1.69
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Kiểm tra nhân viên mới về sản phẩm, quy trình, bảng giá.",
+   "doc": "Kiểm tra nhân viên mới về sản phẩm, quy trình, bảng giá.",
+   "giay": 3.22
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giống 20 câu bẫy mình dùng thử chatbot, nhưng cho người.",
+   "doc": "Giống hai mươi câu bẫy mình dùng thử chatbot, nhưng cho người.",
+   "giay": 3.22
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần lưu ý gì?",
+   "doc": "Cần lưu ý gì?",
+   "giay": 1.2
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đáp án phải do người duyệt. AI chấm theo đáp án sai thì cả bài sai.",
+   "doc": "Đáp án phải do người duyệt. ây ai chấm theo đáp án sai thì cả bài sai.",
+   "giay": 4.71
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần web đào tạo nội bộ bằng AI, nhắn CoreSol.",
+   "doc": "Cần web đào tạo nội bộ bằng ây ai, nhắn Co Sôn.",
+   "giay": 3.74
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.72
+  }
+ ]
+}

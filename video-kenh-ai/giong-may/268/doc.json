@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Gemini trong Google Docs với Gmail dùng được việc gì anh?",
+   "doc": "Gemini trong Google Docs với Gmail dùng được việc gì anh?",
+   "giay": 3.61
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video AI cho Google Docs, Slides và Gmail có gần 100 nghìn lượt xem.",
+   "doc": "Video ây ai cho Google Docs, Slides và Gmail có gần một trăm nghìn lượt xem.",
+   "giay": 4.91
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn trọn bộ AI trong Google Workspace cũng gần 100 nghìn.",
+   "doc": "Video hướng dẫn trọn bộ ây ai trong Google Workspace cũng gần một trăm nghìn.",
+   "giay": 4.23
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Việc nào tiện nhất?",
+   "doc": "Việc nào tiện nhất?",
+   "giay": 1.75
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Tóm chuỗi email dài, soạn nháp trả lời, và viết lại văn bản cho gọn.",
+   "doc": "Tóm chuỗi email dài, soạn nháp trả lời, và viết lại văn bản cho gọn.",
+   "giay": 4.66
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Lợi lớn là nó nằm sẵn trong chỗ bạn làm việc, không phải chép qua lại.",
+   "doc": "Lợi lớn là nó nằm sẵn trong chỗ bạn làm việc, không phải chép qua lại.",
+   "giay": 4.5
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Văn bản hành chính có dùng được không?",
+   "doc": "Văn bản hành chính có dùng được không?",
+   "giay": 2.42
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Soạn nháp được, nhưng thể thức, số hiệu, chữ ký thì người kiểm.",
+   "doc": "Soạn nháp được, nhưng thể thức, số hiệu, chữ ký thì người kiểm.",
+   "giay": 4.11
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đưa AI vào Google Workspace công ty, tìm CoreSol.",
+   "doc": "Cần đưa ây ai vào Google Workspace công ty, tìm Co Sôn.",
+   "giay": 4.31
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.98
+  }
+ ]
+}

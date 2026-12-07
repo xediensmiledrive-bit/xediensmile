@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "MCP là gì mà nối được AI với phần mềm bán hàng anh?",
+   "doc": "MCP là gì mà nối được ây ai với phần mềm bán hàng anh?",
+   "giay": 4.32
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video giải thích MCP, API và CLI cho người mới có gần 100 nghìn lượt xem.",
+   "doc": "Video giải thích MCP, A P I và CLI cho người mới có gần một trăm nghìn lượt xem.",
+   "giay": 6.64
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "MCP như ổ cắm chung. Phần mềm nào có ổ cắm thì AI cắm vào đọc được số.",
+   "doc": "MCP như ổ cắm chung. Phần mềm nào có ổ cắm thì ây ai cắm vào đọc được số.",
+   "giay": 5.46
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Javis dùng MCP để làm gì?",
+   "doc": "Javis dùng MCP để làm gì?",
+   "giay": 2.42
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đọc doanh thu, quảng cáo, lịch hẹn từ nơi bạn đã nối, rồi báo cáo bằng số thật.",
+   "doc": "Đọc doanh thu, quảng cáo, lịch hẹn từ nơi bạn đã nối, rồi báo cáo bằng số thật.",
+   "giay": 5.5
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chưa nối nguồn nào thì Javis nói thẳng là chưa có, không bịa số.",
+   "doc": "Chưa nối nguồn nào thì Javis nói thẳng là chưa có, không bịa số.",
+   "giay": 3.97
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Phần mềm Việt có MCP chưa?",
+   "doc": "Phần mềm Việt có MCP chưa?",
+   "giay": 2.2
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chưa nhiều. Có thì cắm, chưa có thì tự dựng một MCP nhỏ đọc dữ liệu.",
+   "doc": "Chưa nhiều. Có thì cắm, chưa có thì tự dựng một MCP nhỏ đọc dữ liệu.",
+   "giay": 4.59
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần nối AI với phần mềm công ty, nhắn CoreSol.",
+   "doc": "Cần nối ây ai với phần mềm công ty, nhắn Co Sôn.",
+   "giay": 3.81
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.95
+  }
+ ]
+}

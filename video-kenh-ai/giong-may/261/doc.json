@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Zalo nhiều nhóm quá, AI tóm giúp mỗi tối được không anh?",
+   "doc": "Zalo nhiều nhóm quá, ây ai tóm giúp mỗi tối được không anh?",
+   "giay": 4.24
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dùng n8n tạo chatbot Zalo cá nhân có hơn 170 nghìn lượt xem. Người Việt sống trên Zalo.",
+   "doc": "Video dùng ntámn tạo chatbot Zalo cá nhân có hơn một trăm bảy mươi nghìn lượt xem. Người Việt sống trên Zalo.",
+   "giay": 7.74
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Javis có bộ Zalo riêng: đọc, tìm hội thoại, và tóm tắt theo nhóm.",
+   "doc": "Javis có bộ Zalo riêng: đọc, tìm hội thoại, và tóm tắt theo nhóm.",
+   "giay": 4.8
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Tóm kiểu gì cho dễ đọc?",
+   "doc": "Tóm kiểu gì cho dễ đọc?",
+   "giay": 1.84
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mỗi nhóm ba dòng: việc đã chốt, việc cần mình trả lời, việc có hạn chót.",
+   "doc": "Mỗi nhóm ba dòng: việc đã chốt, việc cần mình trả lời, việc có hạn chót.",
+   "giay": 4.39
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đặt lịch bảy giờ tối, kết quả gửi về một chỗ.",
+   "doc": "Đặt lịch bảy giờ tối, kết quả gửi về một chỗ.",
+   "giay": 3.06
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "AI có tự trả lời luôn không?",
+   "doc": "ây ai có tự trả lời luôn không?",
+   "giay": 2.4
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chỉ gửi khi người yêu cầu, và phải đúng nhóm. Tên trùng thì hỏi lại, không đoán.",
+   "doc": "Chỉ gửi khi người yêu cầu, và phải đúng nhóm. Tên trùng thì hỏi lại, không đoán.",
+   "giay": 5.0
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần AI xử lý Zalo cho công ty, nhắn CoreSol.",
+   "doc": "Cần ây ai xử lý Zalo cho công ty, nhắn Co Sôn.",
+   "giay": 3.77
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.59
+  }
+ ]
+}

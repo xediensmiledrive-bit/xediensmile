@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm video Veo 3 miễn phí qua Gemini được không anh?",
+   "doc": "Làm video Veo ba miễn phí qua Gemini được không anh?",
+   "giay": 3.76
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tạo video Veo 3 miễn phí bằng Gemini có hơn 80 nghìn lượt xem.",
+   "doc": "Video tạo video Veo ba miễn phí bằng Gemini có hơn tám mươi nghìn lượt xem.",
+   "giay": 4.94
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video giải thích Veo 3 trong hai phút có hơn 230 nghìn. Ai cũng muốn thử.",
+   "doc": "Video giải thích Veo ba trong hai phút có hơn hai trăm ba mươi nghìn. Ai cũng muốn thử.",
+   "giay": 5.45
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Miễn phí thì giới hạn sao?",
+   "doc": "Miễn phí thì giới hạn sao?",
+   "giay": 1.91
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Số lượt rất ít. Bên Flow, tài khoản thường 50 tín dụng một ngày, mỗi cảnh 10 tín dụng.",
+   "doc": "Số lượt rất ít. Bên Flow, tài khoản thường năm mươi tín dụng một ngày, mỗi cảnh mười tín dụng.",
+   "giay": 5.29
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Tức là khoảng năm cảnh tám giây mỗi ngày. Đủ thử, chưa đủ làm kênh.",
+   "doc": "Tức là khoảng năm cảnh tám giây mỗi ngày. Đủ thử, chưa đủ làm kênh.",
+   "giay": 4.52
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Muốn làm đều thì sao?",
+   "doc": "Muốn làm đều thì sao?",
+   "giay": 2.24
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Gói trả phí, hoặc xen clip vẽ bằng code như kênh này để giảm tín dụng.",
+   "doc": "Gói trả phí, hoặc xen clip vẽ bằng code như kênh này để giảm tín dụng.",
+   "giay": 4.85
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần kế hoạch video AI tiết kiệm, tìm CoreSol.",
+   "doc": "Cần kế hoạch video ây ai tiết kiệm, tìm Co Sôn.",
+   "giay": 3.31
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.98
+  }
+ ]
+}

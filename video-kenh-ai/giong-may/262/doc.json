@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Cho AI trả lời khách trên Zalo tự động có ổn không anh?",
+   "doc": "Cho ây ai trả lời khách trên Zalo tự động có ổn không anh?",
+   "giay": 4.36
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video chatbot Zalo trợ lý ảo tự trả lời theo kịch bản có gần 27 nghìn lượt xem.",
+   "doc": "Video chatbot Zalo trợ lý ảo tự trả lời theo kịch bản có gần hai mươi bảy nghìn lượt xem.",
+   "giay": 5.9
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tạo bot Zalo miễn phí nối n8n cũng hơn 25 nghìn. Nhu cầu đều đặn.",
+   "doc": "Video tạo bot Zalo miễn phí nối ntámn cũng hơn hai mươi lăm nghìn. Nhu cầu đều đặn.",
+   "giay": 6.26
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Câu nào nên cho AI trả lời?",
+   "doc": "Câu nào nên cho ây ai trả lời?",
+   "giay": 2.32
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giờ mở cửa, địa chỉ, tình trạng đơn, câu hỏi lặp lại.",
+   "doc": "Giờ mở cửa, địa chỉ, tình trạng đơn, câu hỏi lặp lại.",
+   "giay": 3.56
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Câu có giá, khuyến mãi, bảo hành thì chuyển người, hoặc qua cổng tiền.",
+   "doc": "Câu có giá, khuyến mãi, bảo hành thì chuyển người, hoặc qua cổng tiền.",
+   "giay": 4.27
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Khách có khó chịu khi nói chuyện với máy không?",
+   "doc": "Khách có khó chịu khi nói chuyện với máy không?",
+   "giay": 3.36
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khách chỉ khó chịu khi máy trả lời sai hoặc vòng vo. Nhanh và đúng thì ổn.",
+   "doc": "Khách chỉ khó chịu khi máy trả lời sai hoặc vòng vo. Nhanh và đúng thì ổn.",
+   "giay": 5.44
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chatbot Zalo cho doanh nghiệp, tìm CoreSol.",
+   "doc": "Cần chatbot Zalo cho doanh nghiệp, tìm Co Sôn.",
+   "giay": 3.34
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.94
+  }
+ ]
+}

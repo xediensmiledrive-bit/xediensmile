@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Trợ lý AI chỉ 40 dòng code, thật không anh?",
+   "doc": "Trợ lý ây ai chỉ bốn mươi dòng code, thật không anh?",
+   "giay": 3.85
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video lập trình trợ lý ảo bằng Python 40 dòng có hơn 160 nghìn lượt xem.",
+   "doc": "Video lập trình trợ lý ảo bằng Python bốn mươi dòng có hơn một trăm sáu mươi nghìn lượt xem.",
+   "giay": 6.02
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dùng API OpenAI làm chatbot nói tiếng Việt cũng gần 57 nghìn.",
+   "doc": "Video dùng A P I OpenAI làm chatbot nói tiếng Việt cũng gần năm mươi bảy nghìn.",
+   "giay": 5.7
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy ai cũng làm được?",
+   "doc": "Vậy ai cũng làm được?",
+   "giay": 2.0
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bản chạy được thì có. 40 dòng gọi API, nhận câu trả lời, in ra.",
+   "doc": "Bản chạy được thì có. bốn mươi dòng gọi A P I, nhận câu trả lời, in ra.",
+   "giay": 5.07
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Thứ làm nó hữu ích là phần sau: nhớ ngữ cảnh, dùng công cụ, giới hạn chi phí.",
+   "doc": "Thứ làm nó hữu ích là phần sau: nhớ ngữ cảnh, dùng công cụ, giới hạn chi phí.",
+   "giay": 5.3
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có nên tự viết không?",
+   "doc": "Có nên tự viết không?",
+   "giay": 1.52
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nên viết một lần để hiểu. Dùng hằng ngày thì chọn khung có sẵn như Javis.",
+   "doc": "Nên viết một lần để hiểu. Dùng hằng ngày thì chọn khung có sẵn như Javis.",
+   "giay": 4.65
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần trợ lý AI riêng cho công ty, nhắn CoreSol.",
+   "doc": "Cần trợ lý ây ai riêng cho công ty, nhắn Co Sôn.",
+   "giay": 3.66
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.89
+  }
+ ]
+}
