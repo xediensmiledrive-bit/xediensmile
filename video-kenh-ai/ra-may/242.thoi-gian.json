@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Mật khẩu với khóa API để đâu cho an toàn anh?",
+  "bd": 0.4,
+  "kt": 4.688
+ },
+ {
+  "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem.",
+  "bd": 4.688,
+  "kt": 10.728
+ },
+ {
+  "loi": "Không để trong code, không dán vào chat, không đẩy lên git.",
+  "bd": 10.728,
+  "kt": 14.968
+ },
+ {
+  "loi": "Vậy để ở đâu?",
+  "bd": 14.968,
+  "kt": 16.592
+ },
+ {
+  "loi": "Biến môi trường trên máy chạy, hoặc trình quản lý mật khẩu.",
+  "bd": 16.592,
+  "kt": 20.256
+ },
+ {
+  "loi": "Ví dụ token của Claude Code chỉ nằm trong máy chạy, có hạn một năm và có nhắc gia hạn.",
+  "bd": 20.256,
+  "kt": 25.96
+ },
+ {
+  "loi": "Chia khóa cho nhân viên sao?",
+  "bd": 25.96,
+  "kt": 28.304
+ },
+ {
+  "loi": "Mỗi người một khóa riêng, có trần chi tiêu. Ai nghỉ thì thu hồi khóa đó.",
+  "bd": 28.304,
+  "kt": 33.264
+ },
+ {
+  "loi": "Cần rà bảo mật khi dùng AI, tìm CoreSol.",
+  "bd": 33.264,
+  "kt": 37.216
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 37.216,
+  "kt": 40.64
+ }
+]

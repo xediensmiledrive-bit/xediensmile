@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Agent có nên được toàn quyền không anh?",
+  "bd": 0.4,
+  "kt": 3.296
+ },
+ {
+  "loi": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. Quyền rộng là cửa hở.",
+  "bd": 3.296,
+  "kt": 11.4
+ },
+ {
+  "loi": "Nguyên tắc: cho đúng quyền cần cho việc đó, không hơn.",
+  "bd": 11.4,
+  "kt": 15.064
+ },
+ {
+  "loi": "Javis chia quyền thế nào?",
+  "bd": 15.064,
+  "kt": 18.128
+ },
+ {
+  "loi": "Ba mức: chỉ đọc và gợi ý, viết nháp, và làm thật.",
+  "bd": 18.128,
+  "kt": 21.984
+ },
+ {
+  "loi": "Việc mới thì bắt đầu ở mức nhẹ, chạy ổn rồi mới nâng.",
+  "bd": 21.984,
+  "kt": 25.648
+ },
+ {
+  "loi": "Plugin tự viết thì sao?",
+  "bd": 25.648,
+  "kt": 27.92
+ },
+ {
+  "loi": "Plugin tạo từ chat luôn tắt, người tự bật sau khi xem code.",
+  "bd": 27.92,
+  "kt": 31.968
+ },
+ {
+  "loi": "Cần phân quyền agent cho công ty, nhắn CoreSol.",
+  "bd": 31.968,
+  "kt": 36.232
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 36.232,
+  "kt": 39.536
+ }
+]

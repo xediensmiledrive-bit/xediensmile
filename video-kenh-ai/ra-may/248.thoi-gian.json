@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Cho AI điều khiển máy tính có nguy hiểm không anh?",
+  "bd": 0.4,
+  "kt": 4.04
+ },
+ {
+  "loi": "Video tiện ích Claude cho Chrome có hơn 70 nghìn lượt xem. AI bấm thay người là xu hướng thật.",
+  "bd": 4.04,
+  "kt": 10.272
+ },
+ {
+  "loi": "Có rủi ro. Nó bấm được nút gì thì cũng bấm nhầm được nút đó.",
+  "bd": 10.272,
+  "kt": 14.848
+ },
+ {
+  "loi": "Anh giới hạn thế nào?",
+  "bd": 14.848,
+  "kt": 16.808
+ },
+ {
+  "loi": "Chỉ mở thư mục cần dùng, chỉ cho vào trang cần thiết.",
+  "bd": 16.808,
+  "kt": 20.448
+ },
+ {
+  "loi": "Không cho bấm thanh toán, không cho nhập mật khẩu thay mình.",
+  "bd": 20.448,
+  "kt": 24.28
+ },
+ {
+  "loi": "Còn khi chạy từ xa?",
+  "bd": 24.28,
+  "kt": 26.312
+ },
+ {
+  "loi": "Mỗi lần mở quyền máy từ xa đều phải người bấm đồng ý. Có lúc việc kẹt chờ Allow, mình chấp nhận.",
+  "bd": 26.312,
+  "kt": 32.4
+ },
+ {
+  "loi": "Cần cho AI dùng máy tính an toàn, tìm CoreSol.",
+  "bd": 32.4,
+  "kt": 36.688
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 36.688,
+  "kt": 40.064
+ }
+]

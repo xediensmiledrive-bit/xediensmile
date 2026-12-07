@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Nhân bản giọng người khác có được không anh?",
+  "bd": 0.4,
+  "kt": 3.776
+ },
+ {
+  "loi": "Video nhân bản giọng y hệt mình trong năm phút có hơn 350 nghìn lượt xem.",
+  "bd": 3.776,
+  "kt": 9.624
+ },
+ {
+  "loi": "Giọng của mình thì được. Giọng người khác thì phải có họ đồng ý.",
+  "bd": 9.624,
+  "kt": 14.008
+ },
+ {
+  "loi": "Giọng nam trong kênh này của ai?",
+  "bd": 14.008,
+  "kt": 16.928
+ },
+ {
+  "loi": "Giọng nhân bản của anh Tuấn, chủ hệ thống, và anh đồng ý dùng.",
+  "bd": 16.928,
+  "kt": 20.904
+ },
+ {
+  "loi": "Giọng nữ là giọng có sẵn của bộ VieNeu, không nhân bản ai.",
+  "bd": 20.904,
+  "kt": 24.856
+ },
+ {
+  "loi": "Còn mặt người thật?",
+  "bd": 24.856,
+  "kt": 26.408
+ },
+ {
+  "loi": "Cũng vậy. Kênh này dùng hình vẽ, không dựng mặt người thật.",
+  "bd": 26.408,
+  "kt": 30.024
+ },
+ {
+  "loi": "Cần dùng giọng AI đúng luật, nhắn CoreSol.",
+  "bd": 30.024,
+  "kt": 33.496
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 33.496,
+  "kt": 36.968
+ }
+]

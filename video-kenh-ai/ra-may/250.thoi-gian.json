@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Dữ liệu AI làm ra sao lưu thế nào anh?",
+  "bd": 0.4,
+  "kt": 4.232
+ },
+ {
+  "loi": "Video nuôi agent và n8n trên một VPS có gần 150 nghìn lượt xem. Chạy nhiều thì càng cần sao lưu.",
+  "bd": 4.232,
+  "kt": 12.96
+ },
+ {
+  "loi": "Mình dùng git cho kịch bản và bộ máy. Mỗi lô xong là đẩy lên.",
+  "bd": 12.96,
+  "kt": 17.248
+ },
+ {
+  "loi": "Còn clip nặng?",
+  "bd": 17.248,
+  "kt": 18.824
+ },
+ {
+  "loi": "Clip để ở máy nhà và thư mục chung của dự án. Hai nơi, không phải một.",
+  "bd": 18.824,
+  "kt": 23.616
+ },
+ {
+  "loi": "Nguyên tắc: thứ gì làm lại mất hơn một giờ thì phải có bản thứ hai.",
+  "bd": 23.616,
+  "kt": 28.168
+ },
+ {
+  "loi": "Có cần thử khôi phục không?",
+  "bd": 28.168,
+  "kt": 30.584
+ },
+ {
+  "loi": "Có. Sao lưu chưa thử khôi phục thì chưa chắc là sao lưu.",
+  "bd": 30.584,
+  "kt": 34.344
+ },
+ {
+  "loi": "Cần hệ thống sao lưu cho dữ liệu AI, tìm CoreSol.",
+  "bd": 34.344,
+  "kt": 38.992
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 38.992,
+  "kt": 42.08
+ }
+]

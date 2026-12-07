@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Muốn làm lớn với AI thì tính chi phí trước thế nào anh?",
+  "bd": 0.4,
+  "kt": 4.688
+ },
+ {
+  "loi": "Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Hết giữa chừng là dở việc.",
+  "bd": 4.688,
+  "kt": 10.992
+ },
+ {
+  "loi": "Tính chi phí một đơn vị, rồi nhân số lượng. Với mình đơn vị là một clip.",
+  "bd": 10.992,
+  "kt": 16.432
+ },
+ {
+  "loi": "Ví dụ cụ thể đi anh.",
+  "bd": 16.432,
+  "kt": 18.464
+ },
+ {
+  "loi": "Clip Flow gần 100 tín dụng. 300 clip là 30 nghìn, vượt xa gói Pro.",
+  "bd": 18.464,
+  "kt": 24.168
+ },
+ {
+  "loi": "Nên 300 clip kênh này dùng vẽ code trên máy nhà, gần như không tốn tín dụng.",
+  "bd": 24.168,
+  "kt": 29.536
+ },
+ {
+  "loi": "Còn thời gian máy?",
+  "bd": 29.536,
+  "kt": 32.216
+ },
+ {
+  "loi": "Khoảng 17 clip một giờ một luồng. 300 clip là gần 18 giờ máy.",
+  "bd": 32.216,
+  "kt": 37.632
+ },
+ {
+  "loi": "Cần lập bài toán chi phí AI, nhắn CoreSol.",
+  "bd": 37.632,
+  "kt": 41.776
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 41.776,
+  "kt": 44.552
+ }
+]
