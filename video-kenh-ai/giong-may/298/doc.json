@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Tạo một trợ lý AI hiểu tài liệu công ty có khó không anh?",
+   "doc": "Tạo một trợ lý ây ai hiểu tài liệu công ty có khó không anh?",
+   "giay": 4.56
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tạo ChatGPT riêng lấy kiến thức từ file tải lên có hơn 270 nghìn lượt xem.",
+   "doc": "Video tạo ChatGPT riêng lấy kiến thức từ file tải lên có hơn hai trăm bảy mươi nghìn lượt xem.",
+   "giay": 5.57
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không khó. Tải lên quy trình, bảng giá, câu hỏi thường gặp, viết vài dòng hướng dẫn.",
+   "doc": "Không khó. Tải lên quy trình, bảng giá, câu hỏi thường gặp, viết vài dòng hướng dẫn.",
+   "giay": 5.27
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Có sợ nó trả lời sai không?",
+   "doc": "Có sợ nó trả lời sai không?",
+   "giay": 2.64
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Nên dặn nó chỉ trả lời từ tài liệu, không có thì nói không biết.",
+   "doc": "Có. Nên dặn nó chỉ trả lời từ tài liệu, không có thì nói không biết.",
+   "giay": 4.4
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giá thì phải cập nhật file mỗi khi đổi, không là nó báo giá cũ.",
+   "doc": "Giá thì phải cập nhật file mỗi khi đổi, không là nó báo giá cũ.",
+   "giay": 4.25
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Cho nhân viên dùng được không?",
+   "doc": "Cho nhân viên dùng được không?",
+   "giay": 1.68
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Được, nhưng không tải tài liệu mật hay thông tin cá nhân khách lên.",
+   "doc": "Được, nhưng không tải tài liệu mật hay thông tin cá nhân khách lên.",
+   "giay": 3.85
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần trợ lý AI hiểu công ty, tìm CoreSol.",
+   "doc": "Cần trợ lý ây ai hiểu công ty, tìm Co Sôn.",
+   "giay": 3.25
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.95
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Dựng sáu agent tự làm 200 việc mỗi ngày, có thật không anh?",
+   "doc": "Dựng sáu agent tự làm hai trăm việc mỗi ngày, có thật không anh?",
+   "giay": 4.44
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dựng đội sáu AI agent bằng n8n trong 30 phút có gần 70 nghìn lượt xem.",
+   "doc": "Video dựng đội sáu ây ai agent bằng ntámn trong ba mươi phút có gần bảy mươi nghìn lượt xem.",
+   "giay": 6.26
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khóa n8n từ số không có hơn 1,3 triệu lượt xem. Công cụ này đang rất được quan tâm.",
+   "doc": "Khóa ntámn từ số không có hơn một phẩy ba triệu lượt xem. Công cụ này đang rất được quan tâm.",
+   "giay": 6.23
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Sáu agent làm gì?",
+   "doc": "Sáu agent làm gì?",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mỗi con một việc hẹp: đọc tin, phân loại, viết nháp, đăng, báo cáo.",
+   "doc": "Mỗi con một việc hẹp: đọc tin, phân loại, viết nháp, đăng, báo cáo.",
+   "giay": 4.41
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Hệ thống của mình cũng chia vậy: mỗi kênh video một luồng, có một điều phối.",
+   "doc": "Hệ thống của mình cũng chia vậy: mỗi kênh video một luồng, có một điều phối.",
+   "giay": 3.97
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "200 việc có kiểm hết không?",
+   "doc": "hai trăm việc có kiểm hết không?",
+   "giay": 2.44
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không kiểm tay từng việc. Có cổng kiểm tự động và nhật ký để tra khi lỗi.",
+   "doc": "Không kiểm tay từng việc. Có cổng kiểm tự động và nhật ký để tra khi lỗi.",
+   "giay": 4.8
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đội agent cho doanh nghiệp, nhắn CoreSol.",
+   "doc": "Cần đội agent cho doanh nghiệp, nhắn Co Sôn.",
+   "giay": 3.36
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.83
+  }
+ ]
+}

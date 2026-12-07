@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm một agent từ đầu tới cuối gồm những bước nào anh?",
+   "doc": "Làm một agent từ đầu tới cuối gồm những bước nào anh?",
+   "giay": 4.11
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+   "doc": "Video quy trình lập trình ây ai agent cho người mới có hơn năm trăm ba mươi nghìn lượt xem.",
+   "giay": 6.24
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn chi tiết dựng agent tự động mọi việc hơn 210 nghìn.",
+   "doc": "Video hướng dẫn chi tiết dựng agent tự động mọi việc hơn hai trăm mười nghìn.",
+   "giay": 4.64
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Bước một là gì?",
+   "doc": "Bước một là gì?",
+   "giay": 1.68
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Viết rõ việc nó làm và không được làm. Như agent soát trả lời của bot bán xe.",
+   "doc": "Viết rõ việc nó làm và không được làm. Như agent soát trả lời của bot bán xe.",
+   "giay": 5.56
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Rồi nối dữ liệu, viết bộ câu thử, chạy thử, đặt lịch và nơi báo kết quả.",
+   "doc": "Rồi nối dữ liệu, viết bộ câu thử, chạy thử, đặt lịch và nơi báo kết quả.",
+   "giay": 5.35
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Bước nào hay bị bỏ?",
+   "doc": "Bước nào hay bị bỏ?",
+   "giay": 1.62
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ câu thử. Không có câu thử thì không biết agent sai lúc nào.",
+   "doc": "Bộ câu thử. Không có câu thử thì không biết agent sai lúc nào.",
+   "giay": 3.71
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần dựng agent cho công ty, tìm CoreSol.",
+   "doc": "Cần dựng agent cho công ty, tìm Co Sôn.",
+   "giay": 3.34
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.78
+  }
+ ]
+}

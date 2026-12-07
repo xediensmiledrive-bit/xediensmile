@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Học tiếng Anh với AI có hiệu quả không anh?",
+   "doc": "Học tiếng Anh với ây ai có hiệu quả không anh?",
+   "giay": 3.48
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video học ngoại ngữ hiệu quả hơn với Claude có hơn 280 nghìn lượt xem.",
+   "doc": "Video học ngoại ngữ hiệu quả hơn với Claude có hơn hai trăm tám mươi nghìn lượt xem.",
+   "giay": 4.39
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video luyện phản xạ tiếng Anh với ChatGPT cũng hơn 130 nghìn.",
+   "doc": "Video luyện phản xạ tiếng Anh với ChatGPT cũng hơn một trăm ba mươi nghìn.",
+   "giay": 4.9
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Học kiểu gì?",
+   "doc": "Học kiểu gì?",
+   "giay": 1.12
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cho AI đóng vai khách hàng nước ngoài, bạn trả lời, nó sửa lỗi sau mỗi câu.",
+   "doc": "Cho ây ai đóng vai khách hàng nước ngoài, bạn trả lời, nó sửa lỗi sau mỗi câu.",
+   "giay": 4.94
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Học từ vựng theo ngành của bạn, ví dụ xe điện, thay vì sách chung chung.",
+   "doc": "Học từ vựng theo ngành của bạn, ví dụ xe điện, thay vì sách chung chung.",
+   "giay": 4.26
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Kênh này có tiếng Anh không?",
+   "doc": "Kênh này có tiếng Anh không?",
+   "giay": 1.67
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Mỗi câu có phụ đề tiếng Anh ngay dưới tiếng Việt, xem là học luôn.",
+   "doc": "Có. Mỗi câu có phụ đề tiếng Anh ngay dưới tiếng Việt, xem là học luôn.",
+   "giay": 4.46
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đào tạo tiếng Anh ngành bằng AI cho đội, nhắn CoreSol.",
+   "doc": "Cần đào tạo tiếng Anh ngành bằng ây ai cho đội, nhắn Co Sôn.",
+   "giay": 4.35
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.18
+  }
+ ]
+}

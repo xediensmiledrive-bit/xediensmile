@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Cho bốn chatbot cùng làm một đề thì kết quả sao anh?",
+   "doc": "Cho bốn chatbot cùng làm một đề thì kết quả sao anh?",
+   "giay": 4.47
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video một bạn thử ChatGPT, Claude, Gemini, DeepSeek có gần 90 nghìn lượt xem.",
+   "doc": "Video một bạn thử ChatGPT, Claude, Gemini, DeepSeek có gần chín mươi nghìn lượt xem.",
+   "giay": 6.0
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video so chatbot miễn phí ChatGPT, Gemini, Grok cũng gần 130 nghìn.",
+   "doc": "Video so chatbot miễn phí ChatGPT, Gemini, Grok cũng gần một trăm ba mươi nghìn.",
+   "giay": 6.09
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm sao so cho công bằng?",
+   "doc": "Làm sao so cho công bằng?",
+   "giay": 2.37
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cùng đề, cùng tài liệu, cùng lúc. Che tên khi chấm để khỏi thiên vị.",
+   "doc": "Cùng đề, cùng tài liệu, cùng lúc. Che tên khi chấm để khỏi thiên vị.",
+   "giay": 4.51
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chấm bằng số chỗ phải sửa. Ít sửa nhất là thắng.",
+   "doc": "Chấm bằng số chỗ phải sửa. Ít sửa nhất là thắng.",
+   "giay": 3.42
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Kết quả có giữ lâu không?",
+   "doc": "Kết quả có giữ lâu không?",
+   "giay": 1.84
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không. Mỗi lần mô hình cập nhật nên chạy lại. Lưu đề thử để chạy nhanh.",
+   "doc": "Không. Mỗi lần mô hình cập nhật nên chạy lại. Lưu đề thử để chạy nhanh.",
+   "giay": 4.46
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chọn AI bằng thử nghiệm thật, nhắn CoreSol.",
+   "doc": "Cần chọn ây ai bằng thử nghiệm thật, nhắn Co Sôn.",
+   "giay": 3.82
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.27
+  }
+ ]
+}

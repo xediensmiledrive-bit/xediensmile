@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Người mới học n8n nên làm quy trình nào đầu tiên anh?",
+   "doc": "Người mới học ntámn nên làm quy trình nào đầu tiên anh?",
+   "giay": 5.03
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn n8n dựng AI agent và tự động hóa có hơn 220 nghìn lượt xem.",
+   "doc": "Video hướng dẫn ntámn dựng ây ai agent và tự động hóa có hơn hai trăm hai mươi nghìn lượt xem.",
+   "giay": 6.23
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khóa n8n từ A tới Z không cần code cũng hơn 150 nghìn.",
+   "doc": "Khóa ntámn từ A tới Z không cần code cũng hơn một trăm năm mươi nghìn.",
+   "giay": 4.89
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy làm gì trước?",
+   "doc": "Vậy làm gì trước?",
+   "giay": 2.24
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Một quy trình ba bước: có email mới, AI tóm ba dòng, gửi về Telegram.",
+   "doc": "Một quy trình ba bước: có email mới, ây ai tóm ba dòng, gửi về Telegram.",
+   "giay": 5.38
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nhỏ, chạy mỗi ngày, thấy kết quả ngay. Đó là mẫu tốt để học.",
+   "doc": "Nhỏ, chạy mỗi ngày, thấy kết quả ngay. Đó là mẫu tốt để học.",
+   "giay": 4.34
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Chạy n8n ở đâu?",
+   "doc": "Chạy ntámn ở đâu?",
+   "giay": 2.22
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Máy mình hoặc một VPS rẻ. Việc chạy suốt thì VPS ổn định hơn.",
+   "doc": "Máy mình hoặc một VPS rẻ. Việc chạy suốt thì VPS ổn định hơn.",
+   "giay": 5.41
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần quy trình tự động đầu tiên cho công ty, nhắn CoreSol.",
+   "doc": "Cần quy trình tự động đầu tiên cho công ty, nhắn Co Sôn.",
+   "giay": 4.16
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.94
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Claude ra nhiều tính năng quá, cái nào đáng dùng anh?",
+   "doc": "Claude ra nhiều tính năng quá, cái nào đáng dùng anh?",
+   "giay": 4.0
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video mọi thứ mới của Claude trong tháng có hơn 1 triệu lượt xem.",
+   "doc": "Video mọi thứ mới của Claude trong tháng có hơn một triệu lượt xem.",
+   "giay": 3.58
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình chỉ giữ cái nào giảm việc tay ngay trong tuần.",
+   "doc": "Mình chỉ giữ cái nào giảm việc tay ngay trong tuần.",
+   "giay": 3.12
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh giữ cái gì?",
+   "doc": "Anh giữ cái gì?",
+   "giay": 1.1
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Skill để lưu quy trình, MCP để nối công cụ, và điều khiển từ xa để chạy máy nhà.",
+   "doc": "Skill để lưu quy trình, MCP để nối công cụ, và điều khiển từ xa để chạy máy nhà.",
+   "giay": 6.18
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ba thứ đó chạy cả dây chuyền 300 clip của kênh này.",
+   "doc": "Ba thứ đó chạy cả dây chuyền ba trăm clip của kênh này.",
+   "giay": 3.23
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn tính năng bỏ qua?",
+   "doc": "Còn tính năng bỏ qua?",
+   "giay": 1.54
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cái nào đẹp mà không ra việc thật. Thử 30 phút, không ích thì bỏ.",
+   "doc": "Cái nào đẹp mà không ra việc thật. Thử ba mươi phút, không ích thì bỏ.",
+   "giay": 4.47
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần cập nhật AI đúng việc cho công ty, nhắn CoreSol.",
+   "doc": "Cần cập nhật ây ai đúng việc cho công ty, nhắn Co Sôn.",
+   "giay": 3.9
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.86
+  }
+ ]
+}

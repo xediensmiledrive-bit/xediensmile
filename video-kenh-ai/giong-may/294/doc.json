@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "AI làm được bao nhiêu phần việc của một nghề hả anh?",
+   "doc": "ây ai làm được bao nhiêu phần việc của một nghề hả anh?",
+   "giay": 3.28
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video 15 nghề có nguy cơ bị AI xóa sổ có hơn 340 nghìn lượt xem.",
+   "doc": "Video mười lăm nghề có nguy cơ bị ây ai xóa sổ có hơn ba trăm bốn mươi nghìn lượt xem.",
+   "giay": 5.26
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tự học để khó bị thay thế hơn 240 nghìn. Người ta vừa lo vừa tìm đường.",
+   "doc": "Video tự học để khó bị thay thế hơn hai trăm bốn mươi nghìn. Người ta vừa lo vừa tìm đường.",
+   "giay": 6.1
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Thử nghề dựng video đi anh.",
+   "doc": "Thử nghề dựng video đi anh.",
+   "giay": 2.17
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ở kênh này, AI làm phụ đề, giọng, vẽ hình, xuất clip. Phần lặp gần như hết.",
+   "doc": "Ở kênh này, ây ai làm phụ đề, giọng, vẽ hình, xuất clip. Phần lặp gần như hết.",
+   "giay": 5.53
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Phần còn của người: chọn đề, chốt khuôn, duyệt mẫu, quyết định đăng.",
+   "doc": "Phần còn của người: chọn đề, chốt khuôn, duyệt mẫu, quyết định đăng.",
+   "giay": 4.07
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy nghề có mất không?",
+   "doc": "Vậy nghề có mất không?",
+   "giay": 1.6
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Việc đổi, nghề không mất. Người dựng một clip thành người vận hành 300 clip.",
+   "doc": "Việc đổi, nghề không mất. Người dựng một clip thành người vận hành ba trăm clip.",
+   "giay": 4.66
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chuyển đổi vai trò nhân sự với AI, tìm CoreSol.",
+   "doc": "Cần chuyển đổi vai trò nhân sự với ây ai, tìm Co Sôn.",
+   "giay": 4.06
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.63
+  }
+ ]
+}
