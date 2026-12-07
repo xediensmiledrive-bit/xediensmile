@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Người mới học Claude Code nên bắt đầu đâu anh?",
+  "bd": 0.4,
+  "kt": 4.16
+ },
+ {
+  "loi": "Video hướng dẫn Claude Code đầy đủ cho người mới có hơn 2,1 triệu lượt xem.",
+  "bd": 4.16,
+  "kt": 9.072
+ },
+ {
+  "loi": "Ba thứ người mới cần biết đầu tiên: thư mục làm việc, file hướng dẫn, và cho phép lệnh.",
+  "bd": 9.072,
+  "kt": 14.824
+ },
+ {
+  "loi": "File hướng dẫn là gì?",
+  "bd": 14.824,
+  "kt": 16.712
+ },
+ {
+  "loi": "Một file ghi luật của dự án. Phiên nào mở ra cũng đọc trước.",
+  "bd": 16.712,
+  "kt": 20.808
+ },
+ {
+  "loi": "Bộ máy của kênh này có file như vậy, ghi cả số phiên bản khi nâng cấp.",
+  "bd": 20.808,
+  "kt": 25.504
+ },
+ {
+  "loi": "Có nên cho nó toàn quyền?",
+  "bd": 25.504,
+  "kt": 27.776
+ },
+ {
+  "loi": "Lúc đầu thì không. Hỏi trước lệnh xóa, đẩy code, và gì gửi ra ngoài.",
+  "bd": 27.776,
+  "kt": 32.88
+ },
+ {
+  "loi": "Cần đưa Claude Code vào đội kỹ thuật, tìm CoreSol.",
+  "bd": 32.88,
+  "kt": 37.504
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 37.504,
+  "kt": 40.448
+ }
+]

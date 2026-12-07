@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Dựng sáu agent tự làm 200 việc mỗi ngày, có thật không anh?",
+  "bd": 0.4,
+  "kt": 5.288
+ },
+ {
+  "loi": "Video dựng đội sáu AI agent bằng n8n trong 30 phút có gần 70 nghìn lượt xem.",
+  "bd": 5.288,
+  "kt": 11.976
+ },
+ {
+  "loi": "Khóa n8n từ số không có hơn 1,3 triệu lượt xem. Công cụ này đang rất được quan tâm.",
+  "bd": 11.976,
+  "kt": 18.64
+ },
+ {
+  "loi": "Sáu agent làm gì?",
+  "bd": 18.64,
+  "kt": 20.672
+ },
+ {
+  "loi": "Mỗi con một việc hẹp: đọc tin, phân loại, viết nháp, đăng, báo cáo.",
+  "bd": 20.672,
+  "kt": 25.512
+ },
+ {
+  "loi": "Hệ thống của mình cũng chia vậy: mỗi kênh video một luồng, có một điều phối.",
+  "bd": 25.512,
+  "kt": 29.92
+ },
+ {
+  "loi": "200 việc có kiểm hết không?",
+  "bd": 29.92,
+  "kt": 32.792
+ },
+ {
+  "loi": "Không kiểm tay từng việc. Có cổng kiểm tự động và nhật ký để tra khi lỗi.",
+  "bd": 32.792,
+  "kt": 38.016
+ },
+ {
+  "loi": "Cần đội agent cho doanh nghiệp, nhắn CoreSol.",
+  "bd": 38.016,
+  "kt": 41.8
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 41.8,
+  "kt": 45.056
+ }
+]

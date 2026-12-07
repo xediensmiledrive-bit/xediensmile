@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Prompt thế nào thì được điểm cao anh?",
+  "bd": 0.4,
+  "kt": 4.112
+ },
+ {
+  "loi": "Video tư duy viết prompt cho người mới có hơn 280 nghìn lượt xem.",
+  "bd": 4.112,
+  "kt": 8.88
+ },
+ {
+  "loi": "Mình chấm theo bốn câu: ai đọc, để làm gì, theo mẫu nào, kiểm bằng gì.",
+  "bd": 8.88,
+  "kt": 14.032
+ },
+ {
+  "loi": "Ví dụ prompt điểm thấp?",
+  "bd": 14.032,
+  "kt": 16.064
+ },
+ {
+  "loi": "Viết bài về xe điện. Không biết cho ai, dài bao nhiêu, để làm gì.",
+  "bd": 16.064,
+  "kt": 20.832
+ },
+ {
+  "loi": "Điểm cao: bài 500 chữ cho chủ tiệm muốn bán xe điện, kèm bài mẫu đã duyệt.",
+  "bd": 20.832,
+  "kt": 26.344
+ },
+ {
+  "loi": "Có cần chữ đẹp?",
+  "bd": 26.344,
+  "kt": 27.896
+ },
+ {
+  "loi": "Không. Rõ ràng thắng văn hay. Video dạy viết prompt dễ cũng gần 100 nghìn lượt xem.",
+  "bd": 27.896,
+  "kt": 33.576
+ },
+ {
+  "loi": "Cần đào tạo viết yêu cầu AI, tìm CoreSol.",
+  "bd": 33.576,
+  "kt": 37.264
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 37.264,
+  "kt": 40.592
+ }
+]

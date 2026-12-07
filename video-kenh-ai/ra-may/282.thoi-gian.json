@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Việc lặp lại nào người ta hay muốn tự động nhất anh?",
+  "bd": 0.4,
+  "kt": 4.376
+ },
+ {
+  "loi": "Video tự động cập nhật dữ liệu từ sheet này sang sheet khác có gần 600 nghìn lượt xem.",
+  "bd": 4.376,
+  "kt": 10.296
+ },
+ {
+  "loi": "Video gom dữ liệu nhiều file vào một bằng Power Query hơn 420 nghìn. Chép dán là nỗi khổ chung.",
+  "bd": 10.296,
+  "kt": 18.088
+ },
+ {
+  "loi": "AI giúp thế nào?",
+  "bd": 18.088,
+  "kt": 20.048
+ },
+ {
+  "loi": "Bạn mô tả bảng nguồn và bảng đích, AI viết công thức hoặc đoạn code nối hai bên.",
+  "bd": 20.048,
+  "kt": 25.584
+ },
+ {
+  "loi": "Chạy một lần trên bản sao, so số dòng, rồi mới dùng thật.",
+  "bd": 25.584,
+  "kt": 29.968
+ },
+ {
+  "loi": "Nhiều file mỗi ngày thì sao?",
+  "bd": 29.968,
+  "kt": 32.96
+ },
+ {
+  "loi": "Đặt lịch chạy mỗi sáng, có lỗi thì báo về, không âm thầm bỏ qua.",
+  "bd": 32.96,
+  "kt": 37.56
+ },
+ {
+  "loi": "Cần tự động hóa dữ liệu công ty, tìm CoreSol.",
+  "bd": 37.56,
+  "kt": 41.536
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 41.536,
+  "kt": 44.576
+ }
+]
