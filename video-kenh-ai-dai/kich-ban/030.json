@@ -1,0 +1,1075 @@
+{
+ "ten": "AI tốn bao nhiêu điện và nước: con số nào còn đúng",
+ "so_de": 30,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "08-du-lieu-ban-do",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=U00BVJRaao0",
+   "nen_tang": "YouTube",
+   "luot_xem": 616715,
+   "tieu_de": "Sử dụng AI có hại tới môi trường thế nào? (Lóng, 17 phút)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=P_fHJIYENdI",
+   "nen_tang": "YouTube",
+   "luot_xem": 10600000,
+   "tieu_de": "(phụ, cách kể khoa học) AlphaFold - Veritasium"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Gemini 0,24 Wh, 0,26 ml, 0,03 g CO2e, dưới 9 giây tivi, giảm 33 lần (21/08/2025)",
+   "nguon": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+  },
+  {
+   "y": "ChatGPT 0,34 Wh, 0,000085 gallon (1/15 thìa cà phê) (Altman, 2025)",
+   "nguon": "https://blog.samaltman.com/the-gentle-singularity"
+  },
+  {
+   "y": "Epoch AI 0,3 Wh; 2,5 Wh (7.500 chữ); 40 Wh (75.000 chữ); IEA tác tử ~50 Wh; Grok 4 ~0,31 TWh; EU 17.000 Wh/người/ngày; tắm 1 phút 160 Wh; IEA 485 TWh = 1,5%, AI 155 TWh; Mỹ 5%, Virginia >1/4, Ireland >20% (Our World in Data, 20/07/2026)",
+   "nguon": "https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use"
+  },
+  {
+   "y": "IEA Key Questions on Energy and AI 16/04/2026: 485 TWh năm 2025, tăng 17% so với 3%",
+   "nguon": "https://tei-energy.org/articles/2026-04-17-iea-key-questions-energy-ai-data-centre-demand"
+  },
+  {
+   "y": "IEA 19/11/2026: ~950 TWh năm 2030, AI hơn gấp ba",
+   "nguon": "https://jcoreresearch.com/en/news/2026-11-24-iea-global-data-centre-power-use-to-roughly-double-to-950-twh-by-2030/"
+  },
+  {
+   "y": "Making AI Less Thirsty: 0,5 lít cho 10-50 câu trả lời GPT-3 (2023)",
+   "nguon": "https://arxiv.org/abs/2304.03271"
+  },
+  {
+   "y": "Huấn luyện GPT-3 ~1.287 MWh (Patterson và cộng sự, 2021)",
+   "nguon": "https://arxiv.org/abs/2104.10350"
+  },
+  {
+   "y": "Ước cũ 2,9 Wh mỗi câu (2023-2024)",
+   "nguon": "https://report-ai.org/indexes/technical-benchmarks/ai-energy-water-per-query/"
+  },
+  {
+   "y": "Đèn LED 10 W ~1,5 phút; tác tử ~200 lần câu thường: tự tính từ số trên",
+   "nguon": "tính toán"
+  },
+  {
+   "y": "Hãng công nghệ ký mua điện hạt nhân cho trung tâm dữ liệu (Microsoft và Constellation, 09/2024)",
+   "nguon": "https://www.constellationenergy.com/newsroom/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số của hãng là tự công bố: lời thoại đã nói rõ.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em đọc trên mạng: mỗi lần hỏi ChatGPT là đổ đi một chai nước. Thật không?",
+   "loi_en": "I read online that every ChatGPT question pours away a bottle of water. True?",
+   "tieu_de": "Một câu hỏi = một chai nước?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "nhan_manh": [
+    "một chai nước"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Con số đó có gốc thật, nhưng đã cũ, và bị kể sai nhiều.",
+   "loi_en": "That number has a real origin, but it's old and often misquoted.",
+   "tieu_de": "Gốc thật, đã cũ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy AI tốn điện tốn nước thật sự là bao nhiêu?",
+   "loi_en": "So how much power and water does AI really use?",
+   "tieu_de": "Thật sự bao nhiêu?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi từ nhỏ tới lớn: một câu hỏi, một lần huấn luyện, rồi cả ngành trên thế giới. Toàn số có nguồn.",
+   "loi_en": "Today we go small to big: one question, one training run, then the whole industry. All sourced numbers.",
+   "tieu_de": "Nhỏ tới lớn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "1 câu hỏi",
+    "1 lần huấn luyện",
+    "Cả thế giới"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kèm luôn con số nào cũ rồi, con số nào còn đúng nha anh.",
+   "loi_en": "And tell me which numbers are outdated and which still hold.",
+   "tieu_de": "Số nào còn đúng?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chốt. Mình ghi rõ năm của từng con số.",
+   "loi_en": "Deal. I'll state the year of every figure.",
+   "tieu_de": "Có năm từng con số",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu với một câu hỏi bình thường.",
+   "loi_en": "Start with one ordinary question.",
+   "tieu_de": "Một câu hỏi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngày 21 tháng 8 năm 2025, Google công bố: một câu hỏi văn bản trung vị trên Gemini tốn 0,24 Wh điện.",
+   "loi_en": "On August 21, 2025, Google said a median Gemini text prompt uses 0.24 watt-hours.",
+   "tieu_de": "0,24 Wh",
+   "hinh": [
+    "bong-den"
+   ],
+   "so": "0,24 Wh",
+   "nhan_manh": [
+    "0,24 Wh"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "0,24 Wh là nhiều hay ít?",
+   "loi_en": "Is 0.24 watt-hours a lot?",
+   "tieu_de": "Nhiều hay ít?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google so là ít hơn xem tivi 9 giây. Mình tự tính thêm: bằng bóng đèn LED 10 W sáng chừng một phút rưỡi.",
+   "loi_en": "Google compares it to under nine seconds of TV. By our own math: a 10 watt LED bulb for about a minute and a half.",
+   "tieu_de": "Tivi 9 giây",
+   "hinh": [
+    "bong-den",
+    "dong-ho"
+   ],
+   "nhan": [
+    "Tivi: dưới 9 giây",
+    "Đèn LED 10 W: ~1,5 phút"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ChatGPT?",
+   "loi_en": "And ChatGPT?",
+   "tieu_de": "ChatGPT thì sao?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2025, Sam Altman viết trên blog: trung bình một câu hỏi ChatGPT tốn khoảng 0,34 Wh.",
+   "loi_en": "In 2025 Sam Altman wrote that an average ChatGPT query uses about 0.34 watt-hours.",
+   "tieu_de": "0,34 Wh",
+   "hinh": [
+    "bong-den"
+   ],
+   "so": "0,34 Wh",
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viện Epoch AI ước độc lập khoảng 0,3 Wh. Ba nguồn khá khớp nhau.",
+   "loi_en": "Epoch AI independently estimates about 0.3. The three sources roughly agree.",
+   "tieu_de": "Epoch AI: ~0,3 Wh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Google 0,24",
+    "OpenAI 0,34",
+    "Epoch 0,3"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mấy con số đáng sợ trên mạng từ đâu ra?",
+   "loi_en": "Then where do the scary numbers online come from?",
+   "tieu_de": "Số đáng sợ từ đâu?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ ước tính năm 2023, 2024, khi chip kém hiệu quả hơn, có nơi ước tới 2,9 Wh một câu.",
+   "loi_en": "From 2023 and 2024 estimates, when chips were less efficient; some guessed 2.9 per query.",
+   "tieu_de": "Ước cũ: 2,9 Wh",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "2,9 Wh",
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google còn nói trong 12 tháng tới tháng 5 năm 2025, điện cho mỗi câu hỏi giảm 33 lần.",
+   "loi_en": "Google also said energy per prompt fell 33 times in the 12 months to May 2025.",
+   "tieu_de": "Giảm 33 lần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "33 lần",
+   "nhan_manh": [
+    "33 lần"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghĩa là con số cũ sai bét?",
+   "loi_en": "So the old numbers were way off?",
+   "tieu_de": "Số cũ sai?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hẳn sai, mà lỗi thời. Công nghệ chạy nhanh hơn bài báo.",
+   "loi_en": "Not wrong, outdated. Technology moved faster than the articles.",
+   "tieu_de": "Lỗi thời, không phải sai",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có trường hợp nào tốn nhiều hơn không anh?",
+   "loi_en": "Are there cases that use much more?",
+   "tieu_de": "Khi nào tốn hơn?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Epoch AI ước câu hỏi dán vào chừng 7.500 chữ tốn khoảng 2,5 Wh. Dán 75.000 chữ thì khoảng 40 Wh.",
+   "loi_en": "Yes. Epoch AI estimates a 7,500-word input takes about 2.5 watt-hours. 75,000 words, about 40.",
+   "tieu_de": "Câu dài tốn hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "7.500 chữ: 2,5 Wh",
+    "75.000 chữ: 40 Wh"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "IEA còn ước: một việc tác tử AI có suy luận nhiều bước có thể tốn khoảng 50 Wh.",
+   "loi_en": "The IEA estimates a multi-step reasoning agent task can take about 50 watt-hours.",
+   "tieu_de": "Tác tử: ~50 Wh",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "50 Wh",
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gấp 200 lần câu hỏi thường!",
+   "loi_en": "Two hundred times an ordinary question!",
+   "tieu_de": "Gấp ~200 lần",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nên câu đúng phải là: tùy loại việc. Hỏi nhanh thì rẻ, giao AI làm cả buổi thì đắt hơn nhiều.",
+   "loi_en": "Right. The honest answer: it depends. Quick questions are cheap, long agent sessions cost far more.",
+   "tieu_de": "Tùy loại việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Một câu hỏi tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khoan, anh nói Wh rồi TWh, em rối quá. Giải thích đơn vị giúp em.",
+   "loi_en": "Wait, Wh and TWh confuse me. Explain the units.",
+   "tieu_de": "Wh là gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Wh là oát giờ: một thiết bị 1 W chạy 1 giờ. Nhà mình trả tiền theo kWh, tức số điện, bằng 1.000 Wh.",
+   "loi_en": "A watt-hour is a 1 watt device running for an hour. Our bills use kilowatt-hours, 1,000 watt-hours.",
+   "tieu_de": "1 số điện = 1.000 Wh",
+   "hinh": [
+    "bong-den",
+    "tien"
+   ],
+   "nhan": [
+    "Wh",
+    "kWh = số điện"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "MWh là một triệu Wh, TWh là một nghìn tỷ Wh. Cứ mỗi bậc gấp một nghìn lần.",
+   "loi_en": "A megawatt-hour is a million, a terawatt-hour a trillion. Each step is a thousand times.",
+   "tieu_de": "Mỗi bậc x1.000",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "kWh",
+    "MWh",
+    "GWh",
+    "TWh"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy 0,24 Wh thì bằng mấy số điện?",
+   "loi_en": "So 0.24 watt-hours is how many kilowatt-hours?",
+   "tieu_de": "0,24 Wh = ? số",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa tới 1 phần 4.000 số điện. Nói cách khác, 1 số điện đủ cho khoảng 4.000 câu hỏi kiểu đó.",
+   "loi_en": "Under a four-thousandth of a kilowatt-hour. One kilowatt-hour covers about 4,000 such questions.",
+   "tieu_de": "1 số điện ~ 4.000 câu",
+   "hinh": [
+    "tien",
+    "dien-thoai"
+   ],
+   "so": "4.000 câu",
+   "nhan_manh": [
+    "4.000 câu"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chữ trung vị Google dùng là sao?",
+   "loi_en": "And what does Google's 'median' mean?",
+   "tieu_de": "Trung vị là gì?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Xếp mọi câu hỏi từ nhẹ tới nặng, trung vị là câu đứng giữa. Nó không bị mấy câu cực dài kéo lên như số trung bình.",
+   "loi_en": "Line up all questions light to heavy; the median is the middle one. It isn't pulled up by very long queries like an average is.",
+   "tieu_de": "Trung vị: câu ở giữa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "trung vị",
+    "trung bình"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho nên số trung vị của Google và số trung bình của OpenAI không so thẳng với nhau được.",
+   "loi_en": "So Google's median and OpenAI's average can't be compared directly.",
+   "tieu_de": "Không so thẳng được",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì cần để ý nữa không anh?",
+   "loi_en": "Anything else to watch for?",
+   "tieu_de": "Còn gì nữa?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phạm vi tính. Nếu chỉ tính điện của chip đang chạy, Google ra 0,10 Wh. Tính cả máy chờ, làm mát, hao hụt thì ra 0,24 Wh.",
+   "loi_en": "Scope. Counting only active chips, Google gets 0.10. Including idle machines, cooling and overhead, 0.24.",
+   "tieu_de": "Phạm vi tính",
+   "hinh": [
+    "chip-ai",
+    "toa-nha"
+   ],
+   "nhan": [
+    "Chỉ chip: 0,10 Wh",
+    "Cả hệ thống: 0,24 Wh"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gấp hơn 2 lần chỉ vì cách khoanh vùng. Đọc con số nào cũng phải hỏi: tính những gì.",
+   "loi_en": "More than double just from where you draw the line. For any number, ask: what's included.",
+   "tieu_de": "Hỏi: tính những gì?",
+   "hinh": [
+    "khien"
+   ],
+   "nhan_manh": [
+    "tính những gì"
+   ],
+   "chuong": "Khám Phá AI · 03 Đọc con số cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới vụ chai nước.",
+   "loi_en": "Now the water bottle.",
+   "tieu_de": "Vụ chai nước",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gốc là bài nghiên cứu năm 2023 tên Making AI Less Thirsty, ước GPT-3 dùng khoảng nửa lít nước cho mỗi 10 tới 50 câu trả lời.",
+   "loi_en": "It comes from a 2023 study, Making AI Less Thirsty, estimating GPT-3 used about half a liter for every 10 to 50 responses.",
+   "tieu_de": "2023: 0,5 lít / 10-50 câu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "2023",
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi 10 tới 50 câu, chứ không phải mỗi câu.",
+   "loi_en": "Per 10 to 50 responses, not per response.",
+   "tieu_de": "Không phải mỗi câu",
+   "hinh": [
+    "khien"
+   ],
+   "nhan_manh": [
+    "10 tới 50 câu"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, tin đồn đã bỏ mất vế đó. Và đó là mô hình đời 2020, chạy trên phần cứng cũ.",
+   "loi_en": "Yes, the rumor dropped that part. And that was a 2020-era model on old hardware.",
+   "tieu_de": "Mô hình đời 2020",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Số mới bây giờ là bao nhiêu?",
+   "loi_en": "What are the new numbers?",
+   "tieu_de": "Số mới",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google 2025: 0,26 ml cho một câu hỏi, chừng 5 giọt nước. Altman 2025: khoảng 1 phần 15 thìa cà phê.",
+   "loi_en": "Google 2025: 0.26 milliliters per prompt, about five drops. Altman 2025: about one fifteenth of a teaspoon.",
+   "tieu_de": "5 giọt nước",
+   "hinh": [
+    "trang"
+   ],
+   "so": "0,26 ml",
+   "nhan_manh": [
+    "5 giọt"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Từ nửa chai xuống 5 giọt. Chênh dữ vậy.",
+   "loi_en": "From half a bottle to five drops. Huge gap.",
+   "tieu_de": "Nửa chai thành 5 giọt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phần vì chip hiệu quả hơn, một phần vì cách tính khác nhau. Số của hãng là tự công bố, chưa có bên thứ ba kiểm toán đầy đủ.",
+   "loi_en": "Partly more efficient chips, partly different methods. Company figures are self-reported, not fully audited by third parties.",
+   "tieu_de": "Hãng tự công bố",
+   "hinh": [
+    "khien"
+   ],
+   "nhan": [
+    "chip tốt hơn",
+    "cách tính khác"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nước đó dùng vào việc gì vậy anh?",
+   "loi_en": "What is that water used for?",
+   "tieu_de": "Nước dùng làm gì?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chủ yếu làm mát trung tâm dữ liệu. Nước bốc hơi trong tháp giải nhiệt, cộng nước dùng để làm ra điện ở nhà máy.",
+   "loi_en": "Mostly cooling data centers: water evaporating in cooling towers, plus water used to generate the electricity.",
+   "tieu_de": "Làm mát + phát điện",
+   "hinh": [
+    "toa-nha",
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho nên một câu hỏi thì nhỏ, nhưng một trung tâm dữ liệu lớn đặt ở vùng khô hạn lại là chuyện lớn với người dân quanh đó.",
+   "loi_en": "So one question is tiny, but a big data center in a dry region is a real issue for its neighbors.",
+   "tieu_de": "Nhỏ từng câu, lớn từng vùng",
+   "hinh": [
+    "toa-nha",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Còn nước thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn lúc dạy mô hình, chắc tốn khủng khiếp?",
+   "loi_en": "Training must use a frightening amount?",
+   "tieu_de": "Huấn luyện tốn bao nhiêu?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một nghiên cứu năm 2021 của Google và Berkeley ước huấn luyện GPT-3 tốn khoảng 1.287 MWh.",
+   "loi_en": "A 2021 Google and Berkeley study estimated training GPT-3 took about 1,287 megawatt-hours.",
+   "tieu_de": "GPT-3: 1.287 MWh",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "1.287 MWh",
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Epoch AI ước huấn luyện Grok 4 tốn khoảng 0,31 TWh, tức chừng 310.000 MWh.",
+   "loi_en": "Epoch AI estimates training Grok 4 took about 0.31 terawatt-hours, around 310,000 megawatt-hours.",
+   "tieu_de": "Grok 4: ~0,31 TWh",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "0,31 TWh",
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gấp mấy trăm lần chỉ trong vài năm.",
+   "loi_en": "Hundreds of times more in a few years.",
+   "tieu_de": "Gấp vài trăm lần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhưng huấn luyện làm một lần, còn trả lời câu hỏi thì diễn ra hàng tỷ lần mỗi ngày.",
+   "loi_en": "Yes. But training happens once, while answering happens billions of times a day.",
+   "tieu_de": "Một lần và hàng tỷ lần",
+   "hinh": [
+    "dong-ho",
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo Our World in Data, phần trả lời, gọi là suy luận, nhiều khả năng mới là phần tốn điện chính của AI.",
+   "loi_en": "According to Our World in Data, answering, called inference, likely dominates AI's energy use.",
+   "tieu_de": "Suy luận tốn chính",
+   "hinh": [
+    "bong-den"
+   ],
+   "nhan_manh": [
+    "suy luận"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện một mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ nhìn bức tranh lớn: cả ngành tốn bao nhiêu?",
+   "loi_en": "Now the big picture: how much does the whole industry use?",
+   "tieu_de": "Cả ngành",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cơ quan Năng lượng Quốc tế IEA tính năm 2025 các trung tâm dữ liệu dùng khoảng 485 TWh điện.",
+   "loi_en": "The International Energy Agency says data centers used about 485 terawatt-hours in 2025.",
+   "tieu_de": "485 TWh năm 2025",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "485 TWh",
+   "nhan_manh": [
+    "485 TWh"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Con số này so với cả thế giới thì sao?",
+   "loi_en": "How does that compare to the world?",
+   "tieu_de": "So với thế giới",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khoảng 1,5% điện toàn cầu. Trong đó trung tâm dữ liệu chuyên cho AI chừng 155 TWh, khoảng 0,5%.",
+   "loi_en": "About 1.5% of global electricity. AI-focused data centers are about 155 terawatt-hours, roughly 0.5%.",
+   "tieu_de": "1,5% điện thế giới",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1,5%",
+   "nhan": [
+    "Trung tâm dữ liệu: 1,5%",
+    "Riêng AI: ~0,5%"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ủa, nhỏ hơn em tưởng.",
+   "loi_en": "Huh, smaller than I thought.",
+   "tieu_de": "Nhỏ hơn em tưởng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhỏ về tỷ lệ, nhưng lớn ở tốc độ. Năm 2025 điện của trung tâm dữ liệu tăng 17%, trong khi nhu cầu điện thế giới chỉ tăng 3%.",
+   "loi_en": "Small in share, big in speed. In 2025 data center power grew 17%, while world demand grew 3%.",
+   "tieu_de": "Tăng 17% so với 3%",
+   "hinh": [
+    "ten-lua",
+    "bieu-do"
+   ],
+   "nhan": [
+    "Trung tâm dữ liệu +17%",
+    "Thế giới +3%"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Báo cáo IEA mới nhất tháng 11 năm 2026 dự báo tới 2030 sẽ lên khoảng 950 TWh, gấp đôi. Phần AI tăng hơn gấp ba.",
+   "loi_en": "The IEA's latest report in November 2026 projects about 950 terawatt-hours by 2030, double. The AI share more than triples.",
+   "tieu_de": "2030: ~950 TWh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "950 TWh",
+   "nhan_manh": [
+    "gấp đôi"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỗ nào chịu áp lực nhất?",
+   "loi_en": "Where is the strain worst?",
+   "tieu_de": "Nơi chịu áp lực",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nơi tập trung trung tâm dữ liệu. Ở Mỹ chúng dùng chừng 5% điện, bang Virginia hơn một phần tư, Ireland hơn 20%.",
+   "loi_en": "Where they cluster. In the US about 5% of power, Virginia over a quarter, Ireland over 20%.",
+   "tieu_de": "Mỹ 5%, Virginia >25%",
+   "hinh": [
+    "ghim",
+    "toa-nha"
+   ],
+   "nhan": [
+    "Mỹ ~5%",
+    "Virginia >25%",
+    "Ireland >20%"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tức là bài toán điện của AI không đều khắp thế giới, mà dồn vào vài điểm nóng.",
+   "loi_en": "So AI's power problem isn't spread evenly; it piles into a few hotspots.",
+   "tieu_de": "Dồn vào điểm nóng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Cả thế giới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Các hãng đang làm gì để bớt tốn điện?",
+   "loi_en": "What are companies doing to use less power?",
+   "tieu_de": "Giảm điện thế nào?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google kể ra vài hướng trong báo cáo 2025: chip tự thiết kế hiệu quả hơn, phần mềm phục vụ gọn hơn, và mô hình nhỏ cho việc nhỏ.",
+   "loi_en": "Google lists several in its 2025 report: more efficient custom chips, leaner serving software, and smaller models for small tasks.",
+   "tieu_de": "Chip, phần mềm, mô hình nhỏ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "Chip hiệu quả",
+    "Phần mềm gọn",
+    "Mô hình nhỏ"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình nhỏ cho việc nhỏ nghĩa là sao?",
+   "loi_en": "Smaller models for small tasks?",
+   "tieu_de": "Mô hình nhỏ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi giờ mở cửa thì không cần mô hình lớn nhất. Như đi chợ gần nhà thì đi xe đạp, không cần xe tải.",
+   "loi_en": "Asking opening hours doesn't need the biggest model. Like riding a bike to the corner market instead of a truck.",
+   "tieu_de": "Xe đạp hay xe tải",
+   "hinh": [
+    "xe-dap"
+   ],
+   "nhan": [
+    "việc nhỏ: mô hình nhỏ",
+    "việc khó: mô hình lớn"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn nguồn điện thì sao, có sạch không?",
+   "loi_en": "And the power source, is it clean?",
+   "tieu_de": "Điện có sạch không?",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tùy nơi. Cùng một câu hỏi, chạy ở nơi dùng điện mặt trời, gió thì thải ít khí hơn nhiều so với nơi chạy điện than.",
+   "loi_en": "It depends on location. The same question emits far less on solar and wind power than on coal.",
+   "tieu_de": "Tùy nguồn điện",
+   "hinh": [
+    "mat-troi",
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì vậy các hãng chạy đua ký mua điện tái tạo và cả điện hạt nhân cho trung tâm dữ liệu.",
+   "loi_en": "That's why companies race to sign renewable and even nuclear power deals for data centers.",
+   "tieu_de": "Đua mua điện sạch",
+   "hinh": [
+    "toa-nha",
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người dùng như mình góp phần được gì không?",
+   "loi_en": "Can users like us help?",
+   "tieu_de": "Mình làm được gì?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có ba việc nhỏ: chọn chế độ nhanh cho việc dễ, đừng dán cả tài liệu khi chỉ cần một đoạn, và đừng tạo lại ảnh, video vô tội vạ.",
+   "loi_en": "Three small things: use fast modes for easy tasks, don't paste whole documents when a paragraph will do, and don't regenerate images and video endlessly.",
+   "tieu_de": "3 việc nhỏ",
+   "hinh": [
+    "tay"
+   ],
+   "nhan": [
+    "Chế độ nhanh",
+    "Dán vừa đủ",
+    "Đừng tạo lại vô tội vạ"
+   ],
+   "chuong": "Khám Phá AI · 07 Các hãng giảm điện thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Là người dùng bình thường, em có nên áy náy mỗi lần hỏi AI không?",
+   "loi_en": "As a regular user, should I feel guilty every time I ask AI?",
+   "tieu_de": "Có nên áy náy?",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hãy so cho công bằng. Our World in Data tính người châu Âu trung bình dùng khoảng 17.000 Wh năng lượng điện mỗi ngày.",
+   "loi_en": "Compare fairly. Our World in Data puts average EU use at about 17,000 watt-hours of electricity per person per day.",
+   "tieu_de": "17.000 Wh mỗi ngày",
+   "hinh": [
+    "nguoi",
+    "bong-den"
+   ],
+   "so": "17.000 Wh",
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phút tắm vòi sen nước nóng điện tốn khoảng 160 Wh, bằng vài trăm câu hỏi AI thường.",
+   "loi_en": "A minute of electric shower takes about 160 watt-hours, several hundred ordinary AI questions.",
+   "tieu_de": "Tắm 1 phút = vài trăm câu",
+   "hinh": [
+    "trang"
+   ],
+   "so": "160 Wh",
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy hỏi vài chục câu mỗi ngày gần như không đáng kể.",
+   "loi_en": "So a few dozen questions a day barely matter.",
+   "tieu_de": "Vài chục câu: nhỏ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với một người thì đúng. Nhưng gần 1 tỷ người, cộng tác tử chạy suốt ngày, cộng video AI, thì cả hệ thống lại thành lớn.",
+   "loi_en": "For one person, yes. But nearly a billion people, plus agents running all day, plus AI video, add up.",
+   "tieu_de": "Một người nhỏ, tỷ người lớn",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Video AI tốn hơn chữ nhiều không anh?",
+   "loi_en": "Does AI video cost much more than text?",
+   "tieu_de": "Video AI thì sao?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều hơn rõ, vì mỗi giây phim là hàng chục khung hình phải tạo. Nhưng các hãng chưa công bố con số chuẩn, nên mình không đoán bừa.",
+   "loi_en": "Clearly more, since every second is dozens of generated frames. But no standard figures are published yet, so we won't guess.",
+   "tieu_de": "Chưa có số chuẩn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Vậy mình có nên lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại ba ý cho em nha.",
+   "loi_en": "Three takeaways please.",
+   "tieu_de": "3 ý mang về",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một, một câu hỏi chữ thường tốn chừng 0,24 tới 0,34 Wh và vài giọt nước, theo số các hãng công bố năm 2025.",
+   "loi_en": "One, an ordinary text question uses about 0.24 to 0.34 watt-hours and a few drops of water, per 2025 company figures.",
+   "tieu_de": "1. Một câu: rất nhỏ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai, câu dài và tác tử chạy nhiều bước tốn gấp hàng chục, hàng trăm lần.",
+   "loi_en": "Two, long inputs and multi-step agents cost tens to hundreds of times more.",
+   "tieu_de": "2. Tác tử: gấp trăm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, cả ngành chỉ chừng 1,5% điện thế giới nhưng tăng rất nhanh, và dồn vào vài nơi.",
+   "loi_en": "Three, the industry is about 1.5% of world power but growing fast and concentrated.",
+   "tieu_de": "3. Nhỏ, nhanh, dồn",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và luôn hỏi: con số này của năm nào.",
+   "loi_en": "And always ask: which year is this number from.",
+   "tieu_de": "Số của năm nào?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "nhan_manh": [
+    "năm nào"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Với AI, số liệu hai năm trước có thể đã lệch cả chục lần.",
+   "loi_en": "Exactly. With AI, two-year-old data can be off by ten times or more.",
+   "tieu_de": "Hai năm, lệch chục lần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Điều nên nhớ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp dùng AI nhiều thì tính chi phí thế nào cho đúng anh?",
+   "loi_en": "How should a business that uses AI a lot work out the cost?",
+   "tieu_de": "Doanh nghiệp tính chi phí",
+   "hinh": [
+    "toa-nha",
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống điện nước: đo theo từng việc, việc nào đáng giao AI, việc nào không. CoreSol giúp chủ doanh nghiệp vẽ bản đồ đó trước khi chi tiền.",
+   "loi_en": "Like utilities: measure per task, which jobs are worth giving AI and which aren't. CoreSol helps owners map that before spending.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha",
+    "bieu-do"
+   ],
+   "nhan_manh": [
+    "CoreSol"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hữu ích thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "If this helped, follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình mở hộp một trung tâm dữ liệu AI, xem bên trong có gì. Hẹn gặp lại.",
+   "loi_en": "Next time we open up an AI data center to see what's inside. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  }
+ ]
+}

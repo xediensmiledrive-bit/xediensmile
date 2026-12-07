@@ -1,0 +1,1158 @@
+{
+ "ten": "Mô hình ngôn ngữ lớn thật ra chỉ làm một việc: đoán chữ tiếp theo",
+ "so_de": 2,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI THẬT RA",
+ "dong_duoi": "CHỈ ĐOÁN CHỮ?",
+ "can_cu": [
+  {
+   "link": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+   "nen_tang": "YouTube",
+   "luot_xem": 8900000,
+   "tieu_de": "Large Language Models explained briefly (3Blue1Brown, 8 phút)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "nen_tang": "YouTube",
+   "luot_xem": 11000000,
+   "tieu_de": "Deep Dive into LLMs like ChatGPT (Andrej Karpathy)"
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=ZRpgQ1vLWhI",
+   "nen_tang": "YouTube",
+   "luot_xem": 379605,
+   "tieu_de": "Cẩm nang về LLMs (Sâu Kén, 32 phút)"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "ChatGPT 900 triệu người dùng mỗi tuần, 27/02/2026",
+   "nguon": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users"
+  },
+  {
+   "y": "Llama 3 học trên hơn 15 nghìn tỷ token (Meta, 04/2024)",
+   "nguon": "https://ai.meta.com/blog/meta-llama-3/"
+  },
+  {
+   "y": "Llama 2 70B là tệp khoảng 140 GB",
+   "nguon": "https://www.youtube.com/watch?v=zjkBMFhNj_g (Karpathy, Intro to LLMs, 11/2023)"
+  },
+  {
+   "y": "1 token khoảng 3/4 chữ tiếng Anh",
+   "nguon": "https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them"
+  },
+  {
+   "y": "Attention Is All You Need, Google, 2017",
+   "nguon": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+   "y": "GPT-3 175 tỷ tham số, 2020",
+   "nguon": "https://arxiv.org/abs/2005.14165"
+  },
+  {
+   "y": "o1 tháng 9/2024; DeepSeek-R1 tháng 1/2025 dùng học tăng cường",
+   "nguon": "https://openai.com/index/learning-to-reason-with-llms/ ; https://arxiv.org/abs/2501.12948"
+  },
+  {
+   "y": "Stochastic parrots, Bender và cộng sự, 2021",
+   "nguon": "https://dl.acm.org/doi/10.1145/3442188.3445922"
+  },
+  {
+   "y": "Othello-GPT tự dựng biểu diễn bàn cờ (Li và cộng sự, ICLR 2023)",
+   "nguon": "https://arxiv.org/abs/2210.13382"
+  },
+  {
+   "y": "Claude lên kế hoạch vần trước khi viết (Anthropic, 03/2025)",
+   "nguon": "https://www.anthropic.com/research/tracing-thoughts-language-model"
+  },
+  {
+   "y": "Cách chấm điểm thưởng đoán bừa gây ảo giác (OpenAI, 09/2025)",
+   "nguon": "https://openai.com/index/why-language-models-hallucinate/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại số người dùng ChatGPT ngay trước khi dựng (tin 07/2026 nói sắp chạm 1 tỷ, chưa có công bố chính thức).",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, mỗi tuần có bao nhiêu người hỏi chuyện ChatGPT vậy?",
+   "loi_en": "Every week, how many people talk to ChatGPT?",
+   "tieu_de": "Bao nhiêu người?",
+   "hinh": [
+    "dien-thoai",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "OpenAI công bố ngày 27 tháng 2 năm 2026: 900 triệu người mỗi tuần.",
+   "loi_en": "OpenAI said on February 27, 2026: 900 million people a week.",
+   "tieu_de": "900 triệu/tuần",
+   "hinh": [
+    "dia-cau"
+   ],
+   "so": "900 triệu",
+   "nhan_manh": [
+    "900 triệu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đông vậy mà em vẫn không hiểu bên trong nó làm gì.",
+   "loi_en": "That many, yet I still don't know what it does inside.",
+   "tieu_de": "Bên trong là gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói ra em sẽ bất ngờ: nó chỉ làm đúng một việc.",
+   "loi_en": "You'll be surprised: it does exactly one thing.",
+   "tieu_de": "Chỉ một việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một việc thôi? Viết thơ, viết code, dịch, tóm tắt mà một việc?",
+   "loi_en": "Just one? Poems, code, translation, summaries, all one thing?",
+   "tieu_de": "Viết, dịch, code...",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nó đoán chữ tiếp theo. Rồi đoán tiếp. Rồi đoán tiếp nữa.",
+   "loi_en": "Yes. It guesses the next word. Then the next. Then the next.",
+   "tieu_de": "Đoán chữ tiếp theo",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan_manh": [
+    "Đoán chữ tiếp theo"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hôm nay mình mổ xẻ chuyện đó cho kỹ nha anh.",
+   "loi_en": "Let's take that apart properly today.",
+   "tieu_de": "Mổ xẻ mô hình ngôn ngữ lớn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Mình đi qua sáu phần: trò nối chữ, chữ thành số, cơ chế chú ý, huấn luyện, vì sao nó bịa, và mình dùng sao cho khôn.",
+   "loi_en": "Sure. Six parts: the word game, words to numbers, attention, training, why it makes things up, and how to use it wisely.",
+   "tieu_de": "6 phần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Nối chữ",
+    "Chữ thành số",
+    "Chú ý",
+    "Huấn luyện",
+    "Vì sao bịa",
+    "Dùng khôn"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu từ đâu anh?",
+   "loi_en": "Where do we start?",
+   "tieu_de": "Trò nối chữ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ một trò ai cũng chơi. Anh nói: con mèo trèo lên cây...",
+   "loi_en": "From a game everyone plays. I say: the cat climbs up the...",
+   "tieu_de": "Con mèo trèo lên ...",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cây cau! Câu ca dao mà.",
+   "loi_en": "Areca tree! It's a folk rhyme.",
+   "tieu_de": "cây cau",
+   "hinh": [
+    "cay"
+   ],
+   "nhan_manh": [
+    "cây cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em vừa làm đúng việc của mô hình ngôn ngữ: nhìn chữ phía trước, đoán chữ phía sau.",
+   "loi_en": "You just did a language model's job: look at the words before, guess the next one.",
+   "tieu_de": "Nhìn trước, đoán sau",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng em đoán vì em thuộc bài.",
+   "loi_en": "But I guessed because I know the rhyme.",
+   "tieu_de": "Vì em thuộc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó cũng thuộc, chỉ là thuộc một lượng chữ khổng lồ.",
+   "loi_en": "It knows it too, from an enormous amount of text.",
+   "tieu_de": "Thuộc khổng lồ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khổng lồ cỡ nào?",
+   "loi_en": "How enormous?",
+   "tieu_de": "Cỡ nào?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Meta công bố mô hình Llama 3 năm 2024 học trên hơn 15 nghìn tỷ token.",
+   "loi_en": "Meta said Llama 3 in 2024 trained on over 15 trillion tokens.",
+   "tieu_de": "15 nghìn tỷ token",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "15.000 tỷ",
+   "nhan_manh": [
+    "15 nghìn tỷ"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Token là chữ hả anh?",
+   "loi_en": "Is a token a word?",
+   "tieu_de": "Token là gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như vậy. Token là mẩu chữ, có khi cả từ, có khi nửa từ.",
+   "loi_en": "Roughly. A token is a piece of text, sometimes a word, sometimes half.",
+   "tieu_de": "Token = mẩu chữ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "cả từ",
+    "nửa từ"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "OpenAI ước với tiếng Anh, 1 token khoảng 3 phần 4 chữ. Tiếng Việt thường tốn token hơn.",
+   "loi_en": "OpenAI estimates one English token is about three quarters of a word. Vietnamese usually needs more tokens.",
+   "tieu_de": "Tiếng Việt tốn hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy đọc chừng đó chữ thì nó nhớ nguyên văn hết à?",
+   "loi_en": "So after reading all that, it memorizes everything word for word?",
+   "tieu_de": "Nhớ nguyên văn?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Nó nén lại thành các con số, gọi là tham số. Giống một bản tóm tắt mờ của internet.",
+   "loi_en": "No. It compresses it into numbers called parameters. Like a blurry summary of the internet.",
+   "tieu_de": "Bản nén mờ của internet",
+   "hinh": [
+    "dia-cau",
+    "chip-ai"
+   ],
+   "nhan_manh": [
+    "bản tóm tắt mờ"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Andrej Karpathy từng mô tả: mô hình Llama 2 loại 70 tỷ tham số chỉ là một tệp nặng khoảng 140 GB.",
+   "loi_en": "Andrej Karpathy once described Llama 2 with 70 billion parameters as a single file of about 140 GB.",
+   "tieu_de": "Một tệp 140 GB",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "140 GB",
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cả internet nằm trong 140 GB, nghe như phép màu.",
+   "loi_en": "The internet in 140 GB sounds like magic.",
+   "tieu_de": "Phép màu?",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không phải phép màu. Nén mạnh nên mất chi tiết, và đó là gốc của chuyện bịa mình nói sau.",
+   "loi_en": "Not magic. Heavy compression loses detail, and that's the root of the making-things-up problem we'll get to.",
+   "tieu_de": "Nén thì mất chi tiết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Trò chơi nối chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy chỉ hiểu số. Vậy chữ biến thành số kiểu gì?",
+   "loi_en": "Machines only understand numbers. How do words become numbers?",
+   "tieu_de": "Chữ thành số",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi token được gán một dãy số dài, như tọa độ trên một tấm bản đồ nghĩa.",
+   "loi_en": "Each token gets a long list of numbers, like coordinates on a map of meaning.",
+   "tieu_de": "Tọa độ của nghĩa",
+   "hinh": [
+    "ghim",
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bản đồ nghĩa là sao anh?",
+   "loi_en": "A map of meaning?",
+   "tieu_de": "Bản đồ nghĩa",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ gần nghĩa đứng gần nhau. Mèo đứng gần chó, xa cái xe điện.",
+   "loi_en": "Similar words sit close. Cat sits near dog, far from an electric scooter.",
+   "tieu_de": "Gần nghĩa thì gần nhau",
+   "hinh": [
+    "ghim"
+   ],
+   "nhan": [
+    "mèo",
+    "chó",
+    "xe điện"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người ta gọi dãy số này là embedding. Ở mô hình lớn, mỗi dãy có hàng nghìn con số.",
+   "loi_en": "These number lists are called embeddings. In big models, each has thousands of numbers.",
+   "tieu_de": "Embedding",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan": [
+    "hàng nghìn chiều"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hàng nghìn chiều? Em chỉ tưởng tượng được ba chiều.",
+   "loi_en": "Thousands of dimensions? I can only picture three.",
+   "tieu_de": "Hàng nghìn chiều",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh cũng vậy. Cứ nghĩ mỗi chiều là một câu hỏi: có phải con vật không, có phải đồ ăn không, vui hay buồn.",
+   "loi_en": "Me too. Think of each dimension as a question: is it an animal, is it food, happy or sad.",
+   "tieu_de": "Mỗi chiều một câu hỏi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng máy tự học ra các chiều đó, không ai đặt tên cho chúng.",
+   "loi_en": "But the machine learns those dimensions itself; nobody names them.",
+   "tieu_de": "Máy tự học",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Chữ thành số"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có tọa độ rồi, làm sao nó hiểu cả câu?",
+   "loi_en": "With coordinates, how does it understand a whole sentence?",
+   "tieu_de": "Hiểu cả câu",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là phát minh quan trọng nhất: cơ chế chú ý, trong bài báo Attention Is All You Need của Google năm 2017.",
+   "loi_en": "This is the key invention: attention, from Google's 2017 paper Attention Is All You Need.",
+   "tieu_de": "Attention, 2017",
+   "hinh": [
+    "bong-den"
+   ],
+   "so": "2017",
+   "nhan_manh": [
+    "cơ chế chú ý"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chú ý vào cái gì?",
+   "loi_en": "Attention to what?",
+   "tieu_de": "Chú ý vào đâu?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi chữ nhìn sang các chữ khác trong câu để hiểu mình đang mang nghĩa nào.",
+   "loi_en": "Each word looks at the other words to work out which meaning it carries.",
+   "tieu_de": "Chữ nhìn chữ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ chữ bàn. Ngồi vào bàn ăn, khác hẳn bàn chuyện làm ăn.",
+   "loi_en": "Take the word 'bàn'. Sit at the table, versus discuss business.",
+   "tieu_de": "bàn ăn và bàn chuyện",
+   "hinh": [
+    "nha",
+    "tien"
+   ],
+   "nhan": [
+    "bàn ăn",
+    "bàn chuyện"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "À, nhìn chữ ăn hay chữ chuyện bên cạnh là biết.",
+   "loi_en": "Ah, looking at the neighbouring word tells you.",
+   "tieu_de": "Nhìn chữ bên cạnh",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Cơ chế chú ý cho mỗi chữ tự chấm điểm: chữ nào xung quanh đáng để mình nhìn nhất.",
+   "loi_en": "Right. Attention lets each word score which nearby words matter most.",
+   "tieu_de": "Chấm điểm chữ xung quanh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi dãy số của nó được chỉnh lại theo các chữ đó. Lặp lại qua hàng chục tầng.",
+   "loi_en": "Then its numbers are adjusted by those words. Repeated over dozens of layers.",
+   "tieu_de": "Hàng chục tầng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi tầng làm gì khác nhau?",
+   "loi_en": "What does each layer do differently?",
+   "tieu_de": "Mỗi tầng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tầng thấp hay nắm ngữ pháp, tầng cao hơn nắm ý, giọng văn, cả chuyện ai đang nói với ai. Đó là quan sát của giới nghiên cứu, chưa ai giải thích trọn.",
+   "loi_en": "Lower layers tend to capture grammar, higher ones meaning, tone, even who is talking to whom. That's researchers' observation; no one fully explains it yet.",
+   "tieu_de": "Thấp: ngữ pháp, cao: ý",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiến trúc này tên là gì anh?",
+   "loi_en": "What's this architecture called?",
+   "tieu_de": "Tên kiến trúc",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Transformer. Chữ T trong GPT chính là Transformer.",
+   "loi_en": "Transformer. The T in GPT is exactly that.",
+   "tieu_de": "GPT: chữ T",
+   "hinh": [
+    "chip-ai"
+   ],
+   "nhan_manh": [
+    "Transformer"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tới cuối, nó đoán chữ tiếp theo thế nào?",
+   "loi_en": "At the end, how does it pick the next word?",
+   "tieu_de": "Đoán ra sao?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó cho ra một bảng xác suất cho mọi token. Ví dụ cây cau 70%, cây bàng 10%, cây xoài 5%.",
+   "loi_en": "It outputs probabilities for every token. Say areca 70%, almond tree 10%, mango 5%.",
+   "tieu_de": "Bảng xác suất",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "cau 70%",
+    "bàng 10%",
+    "xoài 5%"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi nó luôn chọn cái cao nhất?",
+   "loi_en": "And it always picks the highest?",
+   "tieu_de": "Luôn chọn cao nhất?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hẳn. Có một núm vặn gọi là nhiệt độ. Vặn thấp thì chọn chắc ăn, vặn cao thì chọn liều hơn, văn bay hơn.",
+   "loi_en": "Not quite. There's a knob called temperature. Low means safe picks, high means riskier picks and livelier writing.",
+   "tieu_de": "Núm nhiệt độ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "nhan": [
+    "thấp: chắc",
+    "cao: bay"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì vậy cùng một câu hỏi, hỏi hai lần có thể ra hai câu trả lời khác nhau.",
+   "loi_en": "That's why the same question can get two different answers.",
+   "tieu_de": "Hỏi 2 lần, 2 kiểu",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Cơ chế chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy con số tham số đó ai đặt vào?",
+   "loi_en": "Who sets those parameter numbers?",
+   "tieu_de": "Ai đặt số?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai đặt tay. Ban đầu là số ngẫu nhiên. Máy đoán sai, đo độ sai, chỉnh một chút. Lặp hàng nghìn tỷ lần.",
+   "loi_en": "No one by hand. They start random. The model guesses wrong, measures the error, nudges a bit. Trillions of times.",
+   "tieu_de": "Đoán, đo sai, chỉnh",
+   "hinh": [
+    "dong-ho",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chắc tốn kém lắm.",
+   "loi_en": "That must cost a lot.",
+   "tieu_de": "Tốn kém",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất tốn. GPT-3 năm 2020 có 175 tỷ tham số. Các mô hình đầu bảng bây giờ tốn hàng chục nghìn chip chạy nhiều tháng.",
+   "loi_en": "Very. GPT-3 in 2020 had 175 billion parameters. Today's frontier models take tens of thousands of chips running for months.",
+   "tieu_de": "175 tỷ tham số",
+   "hinh": [
+    "chip-ai",
+    "tien"
+   ],
+   "so": "175 tỷ",
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước này gọi là tiền huấn luyện. Xong bước này mình có một cỗ máy viết tiếp văn bản, chưa phải trợ lý.",
+   "loi_en": "This is pretraining. After it you have a text continuer, not yet an assistant.",
+   "tieu_de": "Tiền huấn luyện",
+   "hinh": [
+    "cau-thang"
+   ],
+   "nhan": [
+    "Bước 1"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khác nhau chỗ nào?",
+   "loi_en": "What's the difference?",
+   "tieu_de": "Khác ở đâu?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em hỏi nó thủ đô nước Pháp là gì, nó có thể viết tiếp thêm năm câu hỏi đố nữa, vì trên mạng có nhiều trang đố vui như vậy.",
+   "loi_en": "Ask it the capital of France and it may continue with five more quiz questions, because the web has many quiz pages.",
+   "tieu_de": "Viết tiếp, chưa trả lời",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước 2, người ta cho nó học hàng loạt cuộc hội thoại mẫu: người hỏi, trợ lý trả lời tử tế. Gọi là tinh chỉnh có giám sát.",
+   "loi_en": "Step two, it learns from many example chats: a user asks, an assistant answers well. That's supervised fine-tuning.",
+   "tieu_de": "Tinh chỉnh có giám sát",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ],
+   "nhan": [
+    "Bước 2"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước 3, cho nó trả lời nhiều cách rồi chấm cái nào tốt hơn, để nó học theo. Ngày nay còn cho nó tự giải bài có đáp án rồi thưởng khi đúng.",
+   "loi_en": "Step three, it answers in several ways, the better ones are rewarded. Now models also solve problems with known answers and get rewarded when right.",
+   "tieu_de": "Học từ góp ý",
+   "hinh": [
+    "sao"
+   ],
+   "nhan": [
+    "Bước 3"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước thưởng khi đúng là cách tạo ra mấy mô hình biết suy nghĩ phải không?",
+   "loi_en": "Is that reward step how the thinking models are made?",
+   "tieu_de": "Mô hình suy luận",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hướng đó. OpenAI ra o1 tháng 9 năm 2024, DeepSeek công bố R1 tháng 1 năm 2025, cả hai dùng học tăng cường để mô hình nháp trước khi trả lời.",
+   "loi_en": "That's the idea. OpenAI's o1 in September 2024 and DeepSeek's R1 in January 2025 both used reinforcement learning to make the model draft before answering.",
+   "tieu_de": "Nháp trước khi trả lời",
+   "hinh": [
+    "bong-den",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Huấn luyện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới phần em sợ nhất: sao nó bịa mà mặt tỉnh bơ vậy?",
+   "loi_en": "Now the part I fear most: why does it make things up with a straight face?",
+   "tieu_de": "Vì sao bịa?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhớ lại: nó là bản nén mờ, và việc của nó là đoán chữ nghe hợp lý.",
+   "loi_en": "Remember: it's a blurry compression, and its job is to guess plausible words.",
+   "tieu_de": "Đoán cho hợp lý",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hợp lý và đúng là hai chuyện khác nhau. Câu sai vẫn có thể nghe rất xuôi tai.",
+   "loi_en": "Plausible and true are different things. A wrong sentence can still sound smooth.",
+   "tieu_de": "Xuôi tai khác đúng",
+   "hinh": [
+    "khien"
+   ],
+   "nhan_manh": [
+    "Hợp lý và đúng"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không có cách nào nó tự biết mình không biết à?",
+   "loi_en": "Can't it know that it doesn't know?",
+   "tieu_de": "Biết mình không biết?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 9 năm 2025, OpenAI viết một nghiên cứu nói thẳng: cách chấm điểm hiện nay thưởng cho việc đoán bừa.",
+   "loi_en": "In September 2025 OpenAI published research saying plainly: today's scoring rewards guessing.",
+   "tieu_de": "Chấm điểm thưởng đoán bừa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống thi trắc nghiệm không trừ điểm sai. Bỏ trống chắc chắn 0 điểm, đoán bừa còn có cơ hội.",
+   "loi_en": "Like a multiple choice test with no penalty. Blank is surely zero, a guess might score.",
+   "tieu_de": "Như thi trắc nghiệm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Bỏ trống: 0",
+    "Đoán: có thể +1"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu rồi. Học sinh nào cũng đoán bừa câu cuối giờ.",
+   "loi_en": "Got it. Every student guesses the last questions.",
+   "tieu_de": "Đoán bừa cuối giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ đề xuất chấm lại: trả lời sai bị trừ nặng hơn nói tôi không chắc. Các hãng đang giảm bịa, nhưng chưa ai xóa được hẳn.",
+   "loi_en": "They propose new scoring: confident errors cost more than saying 'not sure'. Labs are reducing it, but no one has eliminated it.",
+   "tieu_de": "Giảm được, chưa hết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người dùng như em phải làm sao?",
+   "loi_en": "So what should users like me do?",
+   "tieu_de": "Mình làm sao?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba thói quen. Một, việc quan trọng thì hỏi nguồn và mở nguồn ra đọc.",
+   "loi_en": "Three habits. One, for important matters ask for sources and open them.",
+   "tieu_de": "1. Hỏi nguồn, mở nguồn",
+   "hinh": [
+    "ghim"
+   ],
+   "nhan": [
+    "Thói quen 1"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai, đưa tài liệu thật cho nó đọc rồi hỏi trên tài liệu đó, đừng bắt nó nhớ.",
+   "loi_en": "Two, give it the real document and ask about that, don't rely on its memory.",
+   "tieu_de": "2. Đưa tài liệu thật",
+   "hinh": [
+    "toa-nha"
+   ],
+   "nhan": [
+    "Thói quen 2"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, con số, tên người, ngày tháng, luật lệ thì luôn kiểm lại. Đó là chỗ nó dễ trật nhất.",
+   "loi_en": "Three, always double check numbers, names, dates and laws. That's where it slips most.",
+   "tieu_de": "3. Kiểm số, tên, ngày",
+   "hinh": [
+    "bieu-do"
+   ],
+   "nhan": [
+    "Thói quen 3"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu hỏi triết học chút: chỉ đoán chữ thì có gọi là hiểu được không anh?",
+   "loi_en": "A philosophical one: if it only predicts words, does it really understand?",
+   "tieu_de": "Có hiểu thật không?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giới nghiên cứu cãi nhau chuyện này mấy năm nay, chưa ngã ngũ.",
+   "loi_en": "Researchers have argued about this for years, with no verdict.",
+   "tieu_de": "Chưa ngã ngũ",
+   "hinh": [
+    "nguoi",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phe thứ nhất có bài báo năm 2021 gọi mô hình ngôn ngữ là con vẹt ngẫu nhiên: lặp lại mẫu chữ mà không hiểu nghĩa.",
+   "loi_en": "One camp's 2021 paper called language models stochastic parrots: repeating patterns without meaning.",
+   "tieu_de": "Con vẹt ngẫu nhiên",
+   "hinh": [
+    "chip-ai"
+   ],
+   "so": "2021",
+   "nhan_manh": [
+    "con vẹt ngẫu nhiên"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn phe kia?",
+   "loi_en": "And the other camp?",
+   "tieu_de": "Phe còn lại",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phe kia đưa thí nghiệm. Năm 2023, một nhóm cho mô hình nhỏ chỉ học các nước đi cờ Othello, không hề thấy bàn cờ.",
+   "loi_en": "They point to experiments. In 2023 a team trained a small model only on Othello moves, never showing it a board.",
+   "tieu_de": "Thí nghiệm cờ Othello",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "2023",
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi soi bên trong, họ thấy mô hình tự dựng ra hình ảnh bàn cờ trong các con số của nó để đoán nước tiếp theo.",
+   "loi_en": "Looking inside, they found the model had built its own picture of the board in its numbers to predict the next move.",
+   "tieu_de": "Tự dựng bàn cờ bên trong",
+   "hinh": [
+    "chip-ai",
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghĩa là để đoán chữ cho giỏi, nó buộc phải mô phỏng thế giới đằng sau chữ?",
+   "loi_en": "So to predict well, it has to model the world behind the words?",
+   "tieu_de": "Đoán giỏi phải hiểu?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lập luận của phe này. Phe kia đáp: mô phỏng một phần chưa phải là hiểu như người.",
+   "loi_en": "That's their argument. The other side replies: partial modeling isn't human understanding.",
+   "tieu_de": "Hai lập luận",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anthropic cũng công bố các nghiên cứu soi mạch bên trong Claude, thấy nó lên kế hoạch vần trước khi viết một câu thơ.",
+   "loi_en": "Anthropic has published research tracing circuits inside Claude, finding it plans a rhyme before writing a line of poetry.",
+   "tieu_de": "Lên kế hoạch trước khi viết",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy câu trả lời thật thà là gì?",
+   "loi_en": "So what's the honest answer?",
+   "tieu_de": "Câu trả lời thật thà",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là chưa ai biết chắc. Nhưng với người dùng, câu hỏi hữu ích hơn là: việc này nó làm đúng tới đâu, và mình kiểm thế nào.",
+   "loi_en": "Nobody knows for sure. For users, the useful question is: how reliably does it do this task, and how do I check.",
+   "tieu_de": "Hỏi câu hữu ích hơn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Nó có hiểu thật không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe xong em thấy nó vừa giỏi vừa không đáng tin.",
+   "loi_en": "Now it feels both brilliant and untrustworthy.",
+   "tieu_de": "Giỏi nhưng chưa tin hẳn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách nghĩ đúng là: nó là một người thực tập đọc cực nhiều, nhanh, chăm, nhưng cần người kiểm việc.",
+   "loi_en": "The right frame: an intern who has read enormously, fast and tireless, but needs a reviewer.",
+   "tieu_de": "Thực tập sinh siêu tốc",
+   "hinh": [
+    "nguoi-non",
+    "chip-ai"
+   ],
+   "nhan_manh": [
+    "người thực tập"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giao việc cho thực tập sinh thì phải dặn kỹ.",
+   "loi_en": "With an intern you give clear instructions.",
+   "tieu_de": "Dặn kỹ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Câu lệnh rõ, có mục tiêu, có ví dụ, có tài liệu. Vì nó đoán dựa trên những gì mình đưa vào.",
+   "loi_en": "Right. Clear prompt, a goal, examples, documents. It guesses based on what you feed it.",
+   "tieu_de": "Mục tiêu, ví dụ, tài liệu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "nhan": [
+    "Mục tiêu",
+    "Ví dụ",
+    "Tài liệu"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đưa vào càng đúng, chữ nó đoán ra càng đúng. Chất lượng vào quyết định chất lượng ra.",
+   "loi_en": "The better the input, the better the guessed words. Quality in decides quality out.",
+   "tieu_de": "Vào đúng, ra đúng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại cho em ba ý mang về nha anh.",
+   "loi_en": "Give me three takeaways.",
+   "tieu_de": "3 ý mang về",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một, mô hình ngôn ngữ lớn đoán chữ tiếp theo, rất giỏi, từng chữ một.",
+   "loi_en": "One, a large language model predicts the next word, very well, one word at a time.",
+   "tieu_de": "1. Đoán từng chữ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai, nó hiểu ngữ cảnh nhờ cơ chế chú ý, và thành trợ lý nhờ ba bước huấn luyện.",
+   "loi_en": "Two, it understands context through attention, and becomes an assistant through three training steps.",
+   "tieu_de": "2. Chú ý + 3 bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, nó nghe hợp lý chứ chưa chắc đúng, nên người dùng giỏi là người biết kiểm.",
+   "loi_en": "Three, it sounds plausible, not necessarily true, so good users verify.",
+   "tieu_de": "3. Biết kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng cho khôn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn doanh nghiệp muốn đưa AI vào công việc thật thì bắt đầu từ đâu anh?",
+   "loi_en": "And for a business wanting AI in real work, where to start?",
+   "tieu_de": "Doanh nghiệp bắt đầu từ đâu?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ chính chỗ mình vừa nói: dữ liệu thật của công ty, quy trình rõ, và người kiểm. CoreSol làm đúng ba việc đó cùng chủ doanh nghiệp.",
+   "loi_en": "From what we just said: real company data, clear processes, and a reviewer. CoreSol does exactly those three with business owners.",
+   "tieu_de": "CoreSol",
+   "hinh": [
+    "toa-nha",
+    "chip-ai"
+   ],
+   "nhan_manh": [
+    "CoreSol"
+   ],
+   "chuong": "Khám Phá AI · 09 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình mở hộp cơ chế chú ý kỹ hơn, bằng hình vẽ. Hẹn gặp lại.",
+   "loi_en": "Next time we open up attention in detail, with drawings. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Kết"
+  }
+ ]
+}

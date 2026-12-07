@@ -1,0 +1,1298 @@
+[
+ {
+  "so": 1,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "AI, học máy, học sâu, AI tạo sinh: bốn chữ khác nhau thế nào",
+  "goc": "Bản đồ 4 vòng tròn lồng nhau, mỗi vòng 1 ví dụ đời thường",
+  "phut_du_kien": 9,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Định nghĩa ổn định; kiểm lại ví dụ sản phẩm (tên mô hình hiện hành 12/2026).",
+  "can_cu": [
+   {
+    "tieu_de": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+    "luot_xem": 4000000,
+    "phut": 10,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "99% of beginners don't master the AI basics",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+    "luot_xem": 923499,
+    "phut": 73,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 2,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Mô hình ngôn ngữ lớn thật ra chỉ làm một việc: đoán chữ tiếp theo",
+  "goc": "Từ trò chơi nối chữ tới ChatGPT 900 triệu người dùng mỗi tuần",
+  "phut_du_kien": 9,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "ĐÃ KIỂM 07/12: ChatGPT 900 triệu người/tuần (OpenAI 27/02/2026, TechCrunch); Transformer 2017; GPT-3 175 tỷ tham số; Llama 3 hơn 15 nghìn tỷ token; OpenAI 09/2025 giải thích ảo giác.",
+  "can_cu": [
+   {
+    "tieu_de": "Large Language Models explained briefly",
+    "kenh": "3Blue1Brown",
+    "link": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+    "luot_xem": 8900000,
+    "phut": 8,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Cẩm nang về LLMs dành cho những người không muốn tối cổ về AI",
+    "kenh": "Sâu Kén",
+    "link": "https://www.youtube.com/watch?v=ZRpgQ1vLWhI",
+    "luot_xem": 379605,
+    "phut": 32,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 3,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Transformer và cơ chế chú ý: bộ não của mọi chatbot",
+  "goc": "Giải thích 'chú ý' bằng câu tiếng Việt nhiều nghĩa",
+  "phut_du_kien": 11,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Bài báo 'Attention Is All You Need' 06/2017; kiểm xem kiến trúc mới (mamba, lai) đã thay transformer chưa tính tới 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Transformers, the tech behind LLMs",
+    "kenh": "3Blue1Brown",
+    "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+    "luot_xem": 12000000,
+    "phut": 27,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "What is generative AI and how does it work? Turing Lectures",
+    "kenh": "The Royal Institution",
+    "link": "https://www.youtube.com/watch?v=_6R7Ym6Vy_I",
+    "luot_xem": 1600000,
+    "phut": 46,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 4,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Token là gì, vì sao AI đếm chữ sai và tiếng Việt tốn token hơn",
+  "goc": "Thí nghiệm đếm chữ, so token Việt/Anh",
+  "phut_du_kien": 9,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm tỷ lệ token/chữ bằng bộ đếm thật lúc viết; giá token hiện hành.",
+  "can_cu": [
+   {
+    "tieu_de": "Let's build the GPT Tokenizer",
+    "kenh": "Andrej Karpathy",
+    "link": "https://www.youtube.com/watch?v=zduSFxRajkE",
+    "luot_xem": 1300000,
+    "phut": 133,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+    "luot_xem": 66870,
+    "phut": 17,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 5,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Embedding: AI hiểu nghĩa của chữ bằng tọa độ",
+  "goc": "Vua trừ đàn ông cộng phụ nữ bằng nữ hoàng, và giới hạn của ví dụ này",
+  "phut_du_kien": 9,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Khái niệm ổn định; dẫn word2vec 2013.",
+  "can_cu": [
+   {
+    "tieu_de": "LLMs Explained: Tokens, Embeddings, Transformers and More",
+    "kenh": "Syntax",
+    "link": "https://www.youtube.com/watch?v=YmLp8qe87A0",
+    "luot_xem": 1400000,
+    "phut": 52,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "What is a Vector Database?",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+    "luot_xem": 1000000,
+    "phut": 10,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 6,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Ba lớp huấn luyện một chatbot: đọc cả internet, học làm trợ lý, học từ góp ý",
+  "goc": "Đi theo hành trình 1 mô hình từ dữ liệu thô tới ChatGPT",
+  "phut_du_kien": 12,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm quy trình hậu huấn luyện mới (học tăng cường cho mô hình suy luận) theo công bố 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Deep Dive into LLMs like ChatGPT",
+    "kenh": "Andrej Karpathy",
+    "link": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "luot_xem": 11000000,
+    "phut": 211,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Anthropic Researcher Explains How LLMs Are Built and Trained",
+    "kenh": "Matthew Berman",
+    "link": "https://www.youtube.com/watch?v=Sjdvu4nHfDk",
+    "luot_xem": 111000,
+    "phut": 56,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 7,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Vì sao AI bịa chuyện như thật, và cách bắt bài",
+  "goc": "Bài kiểm tra trắc nghiệm thưởng cho người đoán bừa",
+  "phut_du_kien": 9,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "OpenAI 'Why language models hallucinate' 09/2025; kiểm tỷ lệ ảo giác mới nhất.",
+  "can_cu": [
+   {
+    "tieu_de": "Why Large Language Models Hallucinate",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=cfqtFvWOfg0",
+    "luot_xem": 385000,
+    "phut": 10,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 8,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Một câu trả lời của AI tốn gì: suy luận, bộ nhớ đệm, và tiền điện",
+  "goc": "Theo một câu hỏi đi từ điện thoại vào trung tâm dữ liệu",
+  "phut_du_kien": 9,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Dùng số điện mỗi câu hỏi đã kiểm (Google 08/2025, OpenAI 06/2025).",
+  "can_cu": [
+   {
+    "tieu_de": "What Is LLM Inference?",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=615-yWyS1n0",
+    "luot_xem": 152000,
+    "phut": 8,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "How KV Cache Speeds Up LLMs",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=o0gkdZBtwEg",
+    "luot_xem": 269000,
+    "phut": 11,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 9,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Chạy AI ngay trên máy nhà: lượng tử hóa là gì",
+  "goc": "Ép mô hình từ 140 GB xuống vừa máy tính cá nhân",
+  "phut_du_kien": 10,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm mô hình mở mới nhất chạy được máy thường 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Optimize Your AI - Quantization Explained",
+    "kenh": "Matt Williams",
+    "link": "https://www.youtube.com/watch?v=K75j8MkwgJ0",
+    "luot_xem": 564000,
+    "phut": 12,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Vũ dạy tôi Local AI",
+    "kenh": "Trực Tiếp Game",
+    "link": "https://www.youtube.com/watch?v=5qYoTkzHUt8",
+    "luot_xem": 428961,
+    "phut": 15,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Local AI và NPU có phải chiêu trò?",
+    "kenh": "Duy Luân Dễ Thương",
+    "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+    "luot_xem": 60531,
+    "phut": 13,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 10,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Mô hình biết suy nghĩ: AI suy luận khác chatbot thường ở đâu",
+  "goc": "Hai học sinh: một đứa trả lời ngay, một đứa nháp trước",
+  "phut_du_kien": 10,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Mốc o1 (09/2024), DeepSeek-R1 (01/2025); kiểm thế hệ hiện hành.",
+  "can_cu": [
+   {
+    "tieu_de": "7 AI Terms You Need to Know: Agents, RAG, ASI & More",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=VSFuqMh4hus",
+    "luot_xem": 1400000,
+    "phut": 11,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 11,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "AI Agent là gì thật sự, và vì sao năm 2026 ai cũng nói về nó",
+  "goc": "Chatbot trả lời, tác tử làm việc",
+  "phut_du_kien": 10,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Khái niệm ổn định; ví dụ sản phẩm kiểm 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "AI Agents, Clearly Explained",
+    "kenh": "Jeff Su",
+    "link": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+    "luot_xem": 5900000,
+    "phut": 10,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Giải Thích AI Agent Là Gì Như Thể Bạn Mới 5 Tuổi",
+    "kenh": "Huy Dao",
+    "link": "https://www.youtube.com/watch?v=fOHD4dmUqWQ",
+    "luot_xem": 81948,
+    "phut": 13,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 12,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "AI tạo sinh và AI tác tử: người viết nháp và người làm việc",
+  "goc": "Sàn đấu hai kiểu AI trên cùng một việc văn phòng",
+  "phut_du_kien": 8,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Khái niệm ổn định.",
+  "can_cu": [
+   {
+    "tieu_de": "Generative vs Agentic AI",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=EDb37y_MhRw",
+    "luot_xem": 1600000,
+    "phut": 7,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 13,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "RAG: cách cho AI đọc tài liệu riêng của công ty",
+  "goc": "Thủ thư tra sách trước khi trả lời",
+  "phut_du_kien": 10,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm cửa sổ ngữ cảnh hiện hành (có còn cần RAG không).",
+  "can_cu": [
+   {
+    "tieu_de": "What is Retrieval-Augmented Generation (RAG)?",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+    "luot_xem": 2100000,
+    "phut": 7,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "RAG Explained For Beginners",
+    "kenh": "KodeKloud",
+    "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0",
+    "luot_xem": 1000000,
+    "phut": 10,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 14,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Prompt, RAG hay tinh chỉnh: chọn cách nào cho đúng việc",
+  "goc": "Ba cách dạy một nhân viên mới",
+  "phut_du_kien": 10,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm giá tinh chỉnh và cửa sổ ngữ cảnh 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Is RAG Still Needed? Choosing the Best Approach for LLMs",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=UabBYexBD4k",
+    "luot_xem": 1200000,
+    "phut": 11,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "RAG vs Fine-Tuning vs Prompt Engineering",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=zYGDpG-pTho",
+    "luot_xem": 753000,
+    "phut": 13,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 15,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Từ viết câu lệnh tới thiết kế ngữ cảnh: kỹ năng mới khi làm với AI",
+  "goc": "Câu lệnh hay chưa đủ, phải đưa đúng hồ sơ",
+  "phut_du_kien": 10,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Khái niệm ổn định.",
+  "can_cu": [
+   {
+    "tieu_de": "Context Engineering vs. Prompt Engineering",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+    "luot_xem": 281000,
+    "phut": 8,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Prompt Engineering Tutorial",
+    "kenh": "freeCodeCamp.org",
+    "link": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+    "luot_xem": 2900000,
+    "phut": 42,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+    "luot_xem": 283225,
+    "phut": 17,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 16,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "MCP, API, dòng lệnh: ba nấc để AI chạm vào phần mềm của bạn",
+  "goc": "Ổ cắm chung cho mọi công cụ",
+  "phut_du_kien": 10,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tình trạng chuẩn MCP 12/2026 (ai quản lý, ai hỗ trợ).",
+  "can_cu": [
+   {
+    "tieu_de": "Tất tần tật MCP vs API vs CLI",
+    "kenh": "AI Native Lab",
+    "link": "https://www.youtube.com/watch?v=NdPk5Aiaf5M",
+    "luot_xem": 96547,
+    "phut": 40,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Tìm hiểu, xây dựng MCP Server",
+    "kenh": "Mì AI",
+    "link": "https://www.youtube.com/watch?v=6rDUTy87Xxg",
+    "luot_xem": 51210,
+    "phut": 57,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 17,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Agent Skills: dạy AI một nghề bằng một tệp hướng dẫn",
+  "goc": "Sổ tay nghề cho nhân viên AI",
+  "phut_du_kien": 9,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm chuẩn Agent Skills (giới hạn mô tả 1.024 ký tự) và nền tảng hỗ trợ 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "What AI Agent Skills Are and How They Work",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=Lg-meK5IU8Q",
+    "luot_xem": 638000,
+    "phut": 12,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+    "kenh": "Phan Đông Giang",
+    "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+    "luot_xem": 142341,
+    "phut": 19,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 18,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Trợ lý AI chạy 24/7: vòng lặp tác tử hoạt động thế nào",
+  "goc": "Nhìn bên trong một vòng: nghĩ, làm, kiểm, làm tiếp",
+  "phut_du_kien": 10,
+  "phong_cach": "06-tro-choi-dien-tu",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tình trạng dự án OpenClaw/Hermes 12/2026; cảnh báo bảo mật.",
+  "can_cu": [
+   {
+    "tieu_de": "What is OpenClaw? Inside AI Agents, LLMs and the Agentic Loop",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=L7FF8Zgab3M",
+    "luot_xem": 272000,
+    "phut": 12,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "Tìm hiểu và cài đặt OpenClaw",
+    "kenh": "Mì AI",
+    "link": "https://www.youtube.com/watch?v=MMaYlOu35_w",
+    "luot_xem": 60851,
+    "phut": 56,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Hermes Agent - Hướng Dẫn Toàn Tập",
+    "kenh": "Metics Media",
+    "link": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+    "luot_xem": 622958,
+    "phut": 34,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 19,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "10 cách kẻ xấu tấn công chatbot: bảo mật AI cho người không chuyên",
+  "goc": "Lời nhắn giấu trong email làm AI làm phản",
+  "phut_du_kien": 11,
+  "phong_cach": "06-tro-choi-dien-tu",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Dùng bản OWASP Top 10 cho LLM mới nhất (kiểm năm bản).",
+  "can_cu": [
+   {
+    "tieu_de": "OWASP's Top 10 Ways to Attack LLMs",
+    "kenh": "IBM Technology",
+    "link": "https://www.youtube.com/watch?v=gUNXZMcd2jU",
+    "luot_xem": 382000,
+    "phut": 25,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 20,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Lập trình có chết không khi AI tự viết code",
+  "goc": "Từ dự đoán 'hết lập trình' 2023 tới thực tế 2026",
+  "phut_du_kien": 11,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm số liệu tuyển dụng lập trình viên và tỷ lệ code do AI viết công bố 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Large Language Models and The End of Programming (CS50)",
+    "kenh": "CS50",
+    "link": "https://www.youtube.com/watch?v=JhCl-GeT4jw",
+    "luot_xem": 854000,
+    "phut": 67,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "I Have Spent 1000+ Hours With Claude Code",
+    "kenh": "The Coding Sloth",
+    "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+    "luot_xem": 1418873,
+    "phut": 22,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 21,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Lịch sử AI 75 năm: từ Turing tới ChatGPT",
+  "goc": "Ba mùa đông AI và ba lần hồi sinh",
+  "phut_du_kien": 12,
+  "phong_cach": "01-phim-tu-lieu",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Mốc lịch sử ổn định (1950 Turing, 1956 Dartmouth, 2012 AlexNet, 2017 Transformer, 2022 ChatGPT).",
+  "can_cu": [
+   {
+    "tieu_de": "Lịch sử phát triển của AI trong 13 phút",
+    "kenh": "Vui Vẻ",
+    "link": "https://www.youtube.com/watch?v=5hUSW7sb36w",
+    "luot_xem": 466926,
+    "phut": 13,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 22,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "AlphaFold: việc hữu ích nhất AI từng làm, và giải Nobel",
+  "goc": "Bài toán gấp protein 50 năm được giải",
+  "phut_du_kien": 11,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Nobel Hóa 2024 (Hassabis, Jumper, Baker); kiểm số cấu trúc trong cơ sở dữ liệu và thuốc đầu tiên tới thử nghiệm.",
+  "can_cu": [
+   {
+    "tieu_de": "AlphaFold - The Most Useful Thing AI Has Ever Done",
+    "kenh": "Veritasium",
+    "link": "https://www.youtube.com/watch?v=P_fHJIYENdI",
+    "luot_xem": 10600000,
+    "phut": 25,
+    "nguon_so": "rosetta.to"
+   }
+  ]
+ },
+ {
+  "so": 23,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "DeepMind và giấc mơ AGI: chuyện phim tài liệu 200 triệu lượt xem",
+  "goc": "Từ cờ vây tới protein",
+  "phut_du_kien": 12,
+  "phong_cach": "01-phim-tu-lieu",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Số 200 triệu do Hassabis tự công bố, ghi rõ; cần lấy link video gốc khi dò máy nhà.",
+  "can_cu": [
+   {
+    "tieu_de": "The Thinking Game (phim tài liệu Google DeepMind)",
+    "kenh": "Google DeepMind",
+    "link": "",
+    "luot_xem": 200000000,
+    "phut": 84,
+    "nguon_so": "editorialge.com: Hassabis báo trên X 28/12/2025"
+   }
+  ]
+ },
+ {
+  "so": 24,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Máy tính tương lai cho AI: chip tương tự, chip quang, và giới hạn điện",
+  "goc": "Vì sao chip số tốn điện khi chạy mạng nơ-ron",
+  "phut_du_kien": 11,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tiến độ chip tương tự/quang thương mại 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Future Computers Will Be Radically Different (Analog Computing)",
+    "kenh": "Veritasium",
+    "link": "https://www.youtube.com/watch?v=GVsUOuSjvcg",
+    "luot_xem": 12900000,
+    "phut": 22,
+    "nguon_so": "rosetta.to"
+   }
+  ]
+ },
+ {
+  "so": 25,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Bảy cấp độ AI: từ máy lọc thư rác tới siêu trí tuệ",
+  "goc": "Thang 7 bậc, mình đang đứng bậc nào",
+  "phut_du_kien": 10,
+  "phong_cach": "06-tro-choi-dien-tu",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Định nghĩa AGI/ASI còn tranh cãi: nêu nhiều định nghĩa.",
+  "can_cu": [
+   {
+    "tieu_de": "7 Levels of AI | The Future of Artificial Intelligence",
+    "kenh": "Cú Thông Thái",
+    "link": "https://www.youtube.com/watch?v=DU0BqyZUlUM",
+    "luot_xem": 378629,
+    "phut": 20,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 26,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Kịch bản AI 2027: một năm sau, điều gì đã đúng",
+  "goc": "Đối chiếu dự báo với tin thật",
+  "phut_du_kien": 12,
+  "phong_cach": "08-du-lieu-ban-do",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Rủi ro cao: phải đối chiếu từng mốc dự báo với tin 2026 có nguồn.",
+  "can_cu": [
+   {
+    "tieu_de": "We're Not Ready for Superintelligence (AI 2027)",
+    "kenh": "AI in Context",
+    "link": "",
+    "luot_xem": 8900000,
+    "phut": 33,
+    "nguon_so": "EA Forum, AI in Context tự báo"
+   }
+  ]
+ },
+ {
+  "so": 27,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Xe tự lái năm 2026: đã chạy thật tới đâu",
+  "goc": "Từ video 'nên muốn xe tự lái ngay' tới taxi không tài xế",
+  "phut_du_kien": 11,
+  "phong_cach": "07-mo-hinh-3d",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm số thành phố, số chuyến robotaxi 2026 (Waymo, Baidu, Tesla).",
+  "can_cu": [
+   {
+    "tieu_de": "Why You Should Want Driverless Cars On Roads Now",
+    "kenh": "Veritasium",
+    "link": "https://www.youtube.com/watch?v=yjztvddhZmI",
+    "luot_xem": 3500000,
+    "phut": 18,
+    "nguon_so": "rosetta.to"
+   }
+  ]
+ },
+ {
+  "so": 28,
+  "nhom": "C. Lịch sử và cột mốc",
+  "de": "Khi chatbot nói lời thù hằn: bài học an toàn AI từ một sự cố thật",
+  "goc": "Một thay đổi nhỏ trong câu lệnh hệ thống",
+  "phut_du_kien": 10,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Sự cố Grok 07/2025: kiểm lời giải thích chính thức của xAI.",
+  "can_cu": [
+   {
+    "tieu_de": "If you remember one AI disaster, make it this one",
+    "kenh": "AI in Context",
+    "link": "",
+    "luot_xem": 2700000,
+    "phut": 37,
+    "nguon_so": "EA Forum, AI in Context tự báo"
+   }
+  ]
+ },
+ {
+  "so": 29,
+  "nhom": "D. AI và xã hội",
+  "de": "AI và việc làm: nghề nào giảm, nghề nào tăng, số liệu thật",
+  "goc": "Đọc báo cáo, không đọc tít giật gân",
+  "phut_du_kien": 11,
+  "phong_cach": "08-du-lieu-ban-do",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm báo cáo việc làm 2026 (WEF Future of Jobs, ILO, Anthropic Economic Index).",
+  "can_cu": [
+   {
+    "tieu_de": "15 nghề này có nguy cơ bị xóa sổ vĩnh viễn",
+    "kenh": "CHẮC CHẮN THÀNH CÔNG",
+    "link": "https://www.youtube.com/watch?v=dXZXxw0efNg",
+    "luot_xem": 340509,
+    "phut": 22,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Đừng để AI giới hạn sự nghiệp",
+    "kenh": "VietnamWorks",
+    "link": "https://www.youtube.com/watch?v=ULswdDZfU3Q",
+    "luot_xem": 2089557,
+    "phut": 62,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 30,
+  "nhom": "D. AI và xã hội",
+  "de": "AI tốn bao nhiêu điện và nước: con số nào còn đúng",
+  "goc": "Một câu hỏi 0,24 Wh và cả ngành 485 TWh",
+  "phut_du_kien": 10,
+  "phong_cach": "08-du-lieu-ban-do",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "ĐÃ KIỂM 07/12: IEA 16/04/2026 và 19/11/2026; Google 21/08/2025; OpenAI (Altman) 2025.",
+  "can_cu": [
+   {
+    "tieu_de": "Sử dụng AI có hại tới môi trường thế nào?",
+    "kenh": "Lóng",
+    "link": "https://www.youtube.com/watch?v=U00BVJRaao0",
+    "luot_xem": 616715,
+    "phut": 17,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 31,
+  "nhom": "D. AI và xã hội",
+  "de": "Trí tuệ nhân tạo: thừa mứa và đói khát",
+  "goc": "Thừa mô hình, thiếu chip, thiếu điện, thiếu dữ liệu sạch",
+  "phut_du_kien": 11,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tình hình chip và đầu tư hạ tầng AI 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Trí Tuệ Nhân Tạo: Thừa mứa & Đói khát",
+    "kenh": "Duy Thanh Nguyen",
+    "link": "https://www.youtube.com/watch?v=EtWeEoPIJro",
+    "luot_xem": 439662,
+    "phut": 29,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 32,
+  "nhom": "A. AI hoạt động thế nào",
+  "de": "Mở hộp một mô hình GPT: bên trong có gì",
+  "goc": "Hai tệp: một tệp số, một tệp chạy",
+  "phut_du_kien": 11,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Ví dụ Llama 2 70B = 140 GB (Karpathy 11/2023); kiểm ví dụ mô hình mở mới hơn.",
+  "can_cu": [
+   {
+    "tieu_de": "Let's build GPT: from scratch, in code, spelled out",
+    "kenh": "Andrej Karpathy",
+    "link": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+    "luot_xem": 8500000,
+    "phut": 116,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "[1hr Talk] Intro to Large Language Models",
+    "kenh": "Andrej Karpathy",
+    "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+    "luot_xem": 4500000,
+    "phut": 60,
+    "nguon_so": "awesomepapers.io 12/2026"
+   }
+  ]
+ },
+ {
+  "so": 33,
+  "nhom": "D. AI và xã hội",
+  "de": "Học sinh có nên dùng ChatGPT: điều nghiên cứu nói",
+  "goc": "Công cụ học hay máy làm bài hộ",
+  "phut_du_kien": 11,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm quy định của Bộ GD-ĐT về AI trong trường học 2026 và nghiên cứu mới.",
+  "can_cu": [
+   {
+    "tieu_de": "Học sinh dưới 15 tuổi không nên sử dụng ChatGPT? (Trường Teen 2025)",
+    "kenh": "VTV7",
+    "link": "https://www.youtube.com/watch?v=NbvKJ0b7ppc",
+    "luot_xem": 451891,
+    "phut": 71,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 34,
+  "nhom": "D. AI và xã hội",
+  "de": "Dùng AI trong nghiên cứu khoa học cho đúng",
+  "goc": "Tổng quan tài liệu, trích dẫn bịa, và đạo đức học thuật",
+  "phut_du_kien": 10,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm chính sách tạp chí lớn về AI 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Dùng AI trong nghiên cứu khoa học: Như thế nào cho đúng?",
+    "kenh": "The Present Writer",
+    "link": "https://www.youtube.com/watch?v=tI_KyiqZWzo",
+    "luot_xem": 75346,
+    "phut": 14,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Làm tổng quan nghiên cứu với AI",
+    "kenh": "The Present Writer",
+    "link": "https://www.youtube.com/watch?v=abXVfIVrcxE",
+    "luot_xem": 80203,
+    "phut": 16,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 35,
+  "nhom": "D. AI và xã hội",
+  "de": "Dùng AI mà không làm mụ não: nghiên cứu về 'nợ nhận thức'",
+  "goc": "Ai viết, ai nghĩ",
+  "phut_du_kien": 10,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Nghiên cứu MIT 'Your Brain on ChatGPT' 06/2025 (chưa bình duyệt): nêu rõ giới hạn.",
+  "can_cu": [
+   {
+    "tieu_de": "How I Use AI to Increase Productivity Without Rotting My Brain",
+    "kenh": "Giang Ơi",
+    "link": "https://www.youtube.com/watch?v=re0XophBPXc",
+    "luot_xem": 138498,
+    "phut": 22,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 36,
+  "nhom": "D. AI và xã hội",
+  "de": "Thành người không thể thay thế thời AI",
+  "goc": "Kỹ năng AI không làm hộ",
+  "phut_du_kien": 10,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Dẫn số liệu kỹ năng từ WEF 2025/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+    "kenh": "Namanhsuit",
+    "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+    "luot_xem": 244711,
+    "phut": 15,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Đừng để AI giới hạn sự nghiệp",
+    "kenh": "VietnamWorks",
+    "link": "https://www.youtube.com/watch?v=ULswdDZfU3Q",
+    "luot_xem": 2089557,
+    "phut": 62,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 37,
+  "nhom": "D. AI và xã hội",
+  "de": "Rủi ro AI: Elon Musk, Hinton và cuộc tranh luận chưa ngã ngũ",
+  "goc": "Hai phe lo và không lo",
+  "phut_du_kien": 11,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm phát biểu và luật AI mới (EU AI Act lộ trình 2026).",
+  "can_cu": [
+   {
+    "tieu_de": "Elon Musk: Thông qua AI, chúng ta đang triệu hồi quỷ dữ",
+    "kenh": "Ms. Ruby",
+    "link": "https://www.youtube.com/watch?v=8-QzpAgU9b0",
+    "luot_xem": 638454,
+    "phut": 27,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 38,
+  "nhom": "D. AI và xã hội",
+  "de": "Video AI tràn mạng: cách nhận ra và luật mới của YouTube",
+  "goc": "Mắt thường còn phân biệt được không",
+  "phut_du_kien": 10,
+  "phong_cach": "10-chu-dong-ap-phich",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm chính sách YouTube 15/07/2025 (nội dung lặp, không chân thực) và nhãn nội dung AI.",
+  "can_cu": [
+   {
+    "tieu_de": "Sự thật kinh khủng về phim AI đang xâm chiếm cõi mạng",
+    "kenh": "KIẾN THỨC THÚ VỊ",
+    "link": "https://www.youtube.com/watch?v=DumZrOHUh2Y",
+    "luot_xem": 819067,
+    "phut": 12,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 39,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Người làm AI dùng AI thế nào: học cách của Karpathy",
+  "goc": "Chọn mô hình, chọn chế độ, kiểm lại",
+  "phut_du_kien": 11,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tên tính năng hiện hành.",
+  "can_cu": [
+   {
+    "tieu_de": "How I use LLMs",
+    "kenh": "Andrej Karpathy",
+    "link": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+    "luot_xem": 3000000,
+    "phut": 131,
+    "nguon_so": "awesomepapers.io 12/2026"
+   },
+   {
+    "tieu_de": "How I use AI to learn and work (2026)",
+    "kenh": "Duy Luân Dễ Thương",
+    "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+    "luot_xem": 575441,
+    "phut": 30,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 40,
+  "nhom": "D. AI và xã hội",
+  "de": "Doanh nghiệp nhỏ dùng AI thật: chỗ nào lời, chỗ nào phí",
+  "goc": "Ba việc nên giao, ba việc chưa nên",
+  "phut_du_kien": 10,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Số liệu khảo sát SME dùng AI 2026 (kiểm nguồn).",
+  "can_cu": [
+   {
+    "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc",
+    "kenh": "Trương Phương",
+    "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+    "luot_xem": 376685,
+    "phut": 27,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Tạo AI Agent Đầu Tiên trong 20 Phút",
+    "kenh": "Metics Media",
+    "link": "https://www.youtube.com/watch?v=rCkYVxOX-dI",
+    "luot_xem": 1082746,
+    "phut": 21,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 41,
+  "nhom": "E. Hiểu công cụ",
+  "de": "ChatGPT, Claude, Gemini: khác nhau ở đâu, chọn cái nào",
+  "goc": "So bằng cùng một bộ việc",
+  "phut_du_kien": 11,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Rủi ro cao: phiên bản, giá gói thay đổi liên tục; kiểm ngay trước khi dựng.",
+  "can_cu": [
+   {
+    "tieu_de": "Vì Sao Nhiều Người Bỏ ChatGPT sang dùng Gemini?",
+    "kenh": "Vật Vờ Studio",
+    "link": "https://www.youtube.com/watch?v=cGExijtHUKk",
+    "luot_xem": 285095,
+    "phut": 6,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "I Tested Gemini vs Claude vs ChatGPT",
+    "kenh": "Parker Prompts",
+    "link": "https://www.youtube.com/watch?v=18mkropUvl0",
+    "luot_xem": 218124,
+    "phut": 8,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+    "luot_xem": 88238,
+    "phut": 16,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 42,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Vì sao dân làm việc chuyển sang Claude",
+  "goc": "Viết dài, code, làm việc với tệp",
+  "phut_du_kien": 10,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm tính năng và gói hiện hành 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Vì Sao Mình Bỏ ChatGPT Sang Claude",
+    "kenh": "Nhật Anh AI",
+    "link": "https://www.youtube.com/watch?v=vNFhXoBeDt0",
+    "luot_xem": 224060,
+    "phut": 30,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Hướng Dẫn Toàn Diện Về Claude AI Cho Người Mới",
+    "kenh": "Metics Media",
+    "link": "https://www.youtube.com/watch?v=9oJySubZRSA",
+    "luot_xem": 3700627,
+    "phut": 60,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 43,
+  "nhom": "E. Hiểu công cụ",
+  "de": "NotebookLM: trợ lý nghiên cứu chỉ nói điều có trong tài liệu",
+  "goc": "Trích dẫn từng câu về nguồn",
+  "phut_du_kien": 9,
+  "phong_cach": "09-giao-dien-ung-dung",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm giới hạn nguồn, tính năng 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Here's how I use AI for research: NotebookLM",
+    "kenh": "Duy Luân Dễ Thương",
+    "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
+    "luot_xem": 207881,
+    "phut": 9,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Làm Chủ Hệ Sinh Thái Google AI",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=8HFRrRdSa94",
+    "luot_xem": 67309,
+    "phut": 119,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 44,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Viết phần mềm bằng tiếng Việt: Claude Code và lập trình bằng lời",
+  "goc": "Người không biết code dựng được gì",
+  "phut_du_kien": 11,
+  "phong_cach": "06-tro-choi-dien-tu",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm giá gói, giới hạn dùng 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Claude Code - Full Tutorial for Beginners",
+    "kenh": "Tech With Tim",
+    "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+    "luot_xem": 2116469,
+    "phut": 35,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Học Claude Code từ con số 0",
+    "kenh": "Thanh Trần - 5 Phút",
+    "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+    "luot_xem": 587969,
+    "phut": 131,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 45,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Tự động hóa quy trình bằng n8n: dây chuyền chạy khi bạn ngủ",
+  "goc": "Lắp quy trình như lắp lego",
+  "phut_du_kien": 11,
+  "phong_cach": "05-ban-ve-ky-thuat",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm giấy phép và giá n8n 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "n8n Tutorial – Zero to Hero Course",
+    "kenh": "freeCodeCamp.org",
+    "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
+    "luot_xem": 1365562,
+    "phut": 215,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content",
+    "kenh": "AI Native Lab",
+    "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
+    "luot_xem": 234438,
+    "phut": 101,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 46,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Tự động hóa không cần code là gì, và khi nào không nên",
+  "goc": "Bảng quyết định: tự động, bán tự động, làm tay",
+  "phut_du_kien": 9,
+  "phong_cach": "14-the-tu-duy",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Khái niệm ổn định.",
+  "can_cu": [
+   {
+    "tieu_de": "Tự động hóa tác vụ thường làm mà KHÔNG CẦN CODE",
+    "kenh": "Duy Luân Dễ Thương",
+    "link": "https://www.youtube.com/watch?v=RE13JBnf-Kg",
+    "luot_xem": 137465,
+    "phut": 13,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Bí Mật Tự Động Hóa Mọi Thứ với AI & Make.com",
+    "kenh": "Vincent Do",
+    "link": "https://www.youtube.com/watch?v=enxD6-tZ2lg",
+    "luot_xem": 83635,
+    "phut": 39,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 47,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Nguyên lý viết câu lệnh theo hướng dẫn của chính các hãng AI",
+  "goc": "Sáu bước, mỗi bước một ví dụ trước/sau",
+  "phut_du_kien": 10,
+  "phong_cach": "12-so-ke",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Dẫn tài liệu hướng dẫn chính thức hiện hành của các hãng.",
+  "can_cu": [
+   {
+    "tieu_de": "Anthropic's Guide to AI Prompt Engineering: 6 Steps",
+    "kenh": "Dũng Lại Lập Trình",
+    "link": "https://www.youtube.com/watch?v=GVvfWJkp3_s",
+    "luot_xem": 65323,
+    "phut": 9,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "x10 Prompt Quality",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=IP_sg5rcALY",
+    "luot_xem": 87902,
+    "phut": 31,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 48,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Máy tạo video AI hoạt động thế nào: khuếch tán từ nhiễu tới phim",
+  "goc": "Từ tuyết TV tới cảnh quay",
+  "phut_du_kien": 10,
+  "phong_cach": "15-ky-thuat-3d",
+  "rui_ro_loi_thoi": "cao",
+  "kiem": "Kiểm phiên bản Veo/Sora/Kling hiện hành và giá tín dụng 12/2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Cách sử dụng VEO3 - Tạo video AI có giọng nói",
+    "kenh": "Sơn Zim",
+    "link": "https://www.youtube.com/watch?v=1UXf_frViLU",
+    "luot_xem": 483503,
+    "phut": 11,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Trọn Bộ Kỹ Năng Tạo Video Với AI",
+    "kenh": "Thái Vân Linh Skills",
+    "link": "https://www.youtube.com/watch?v=M4qpxZ7Mqtg",
+    "luot_xem": 157705,
+    "phut": 37,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 49,
+  "nhom": "E. Hiểu công cụ",
+  "de": "Nhân bản giọng nói: 3 giây ghi âm và rủi ro lừa đảo",
+  "goc": "Mình tự nhân bản giọng thật để chứng minh",
+  "phut_du_kien": 10,
+  "phong_cach": "12-so-ke",
+  "rui_ro_loi_thoi": "trung bình",
+  "kiem": "Kiểm số vụ lừa đảo giả giọng do Bộ Công an cảnh báo 2026.",
+  "can_cu": [
+   {
+    "tieu_de": "Free AI Voice Cloning (Minimax Audio)",
+    "kenh": "Phong Menly - Ai Go",
+    "link": "https://www.youtube.com/watch?v=HD_kjaLO7_4",
+    "luot_xem": 188847,
+    "phut": 13,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Minimax - Công cụ tạo giọng AI, Clone giọng nói",
+    "kenh": "Sơn Zim",
+    "link": "https://www.youtube.com/watch?v=y1g1UeN8C0s",
+    "luot_xem": 118721,
+    "phut": 10,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ },
+ {
+  "so": 50,
+  "nhom": "B. Tác tử, RAG, công cụ",
+  "de": "Đội nhân viên AI cho doanh nghiệp: chia việc cho nhiều tác tử",
+  "goc": "Một trưởng nhóm, sáu nhân viên ảo",
+  "phut_du_kien": 11,
+  "phong_cach": "13-san-dau",
+  "rui_ro_loi_thoi": "thấp",
+  "kiem": "Khái niệm ổn định; ví dụ hệ thống thật của anh Tuấn.",
+  "can_cu": [
+   {
+    "tieu_de": "A Beginner's Guide to Building AI Agents",
+    "kenh": "Trương Phương",
+    "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+    "luot_xem": 247762,
+    "phut": 119,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút",
+    "kenh": "Thanh Trần - 5 Phút",
+    "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+    "luot_xem": 69771,
+    "phut": 33,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   },
+   {
+    "tieu_de": "Học được gì từ cách Lauren Tan xây dựng đội AI Agents",
+    "kenh": "Under30",
+    "link": "https://www.youtube.com/watch?v=awXIOPfptsA",
+    "luot_xem": 148336,
+    "phut": 31,
+    "nguon_so": "yt-dlp máy nhà 06/12/2026"
+   }
+  ]
+ }
+]
