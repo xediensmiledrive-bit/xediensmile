@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Có thật dựng được nhân viên AI chạy suốt ngày đêm không anh?",
+   "doc": "Có thật dựng được nhân viên ây ai chạy suốt ngày đêm không anh?",
+   "giay": 4.1
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hướng dẫn toàn tập Hermes Agent có hơn 620 nghìn lượt xem.",
+   "doc": "Video hướng dẫn toàn tập Hermes Agent có hơn sáu trăm hai mươi nghìn lượt xem.",
+   "giay": 4.61
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Hai video khác về chạy agent trên VPS, nhắn qua Telegram, đều trên 40 nghìn.",
+   "doc": "Hai video khác về chạy agent trên VPS, nhắn qua Telegram, đều trên bốn mươi nghìn.",
+   "giay": 6.1
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Chạy suốt có tốn không?",
+   "doc": "Chạy suốt có tốn không?",
+   "giay": 1.63
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Máy thì rẻ. Tốn ở lượt gọi mô hình. Phải đặt trần và lịch chạy.",
+   "doc": "Máy thì rẻ. Tốn ở lượt gọi mô hình. Phải đặt trần và lịch chạy.",
+   "giay": 4.19
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Javis cũng làm vậy: vòng lặp, lịch nhắc, kết quả gửi về đúng kênh người hỏi.",
+   "doc": "Javis cũng làm vậy: vòng lặp, lịch nhắc, kết quả gửi về đúng kênh người hỏi.",
+   "giay": 4.77
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có rủi ro gì?",
+   "doc": "Có rủi ro gì?",
+   "giay": 1.36
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chạy suốt bằng gói cá nhân có thể vượt mức cho phép. Nên dùng khóa API cho việc nền.",
+   "doc": "Chạy suốt bằng gói cá nhân có thể vượt mức cho phép. Nên dùng khóa A P I cho việc nền.",
+   "giay": 5.35
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần nhân viên AI cho doanh nghiệp, nhắn CoreSol.",
+   "doc": "Cần nhân viên ây ai cho doanh nghiệp, nhắn Co Sôn.",
+   "giay": 3.83
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.92
+  }
+ ]
+}

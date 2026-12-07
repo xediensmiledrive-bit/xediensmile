@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Chạy AI trên máy riêng có giữ dữ liệu an toàn hơn không anh?",
+   "doc": "Chạy ây ai trên máy riêng có giữ dữ liệu an toàn hơn không anh?",
+   "giay": 4.37
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hỏi khi nào dùng AI trên mây, khi nào dùng AI trên máy, có hơn 220 nghìn lượt xem.",
+   "doc": "Video hỏi khi nào dùng ây ai trên mây, khi nào dùng ây ai trên máy, có hơn hai trăm hai mươi nghìn lượt xem.",
+   "giay": 6.56
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "An toàn hơn ở chỗ dữ liệu không rời máy.",
+   "doc": "An toàn hơn ở chỗ dữ liệu không rời máy.",
+   "giay": 2.52
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh chạy gì trên máy nhà?",
+   "doc": "Anh chạy gì trên máy nhà?",
+   "giay": 1.66
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ giọng VieNeu, gồm cả giọng nhân bản của anh Tuấn. Giọng là dữ liệu nhạy cảm.",
+   "doc": "Bộ giọng Vi Niu, gồm cả giọng nhân bản của anh Tuấn. Giọng là dữ liệu nhạy cảm.",
+   "giay": 4.48
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mô hình lớn thì vẫn dùng trên mây, vì máy nhà không đủ sức.",
+   "doc": "Mô hình lớn thì vẫn dùng trên mây, vì máy nhà không đủ sức.",
+   "giay": 3.51
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy chia sao?",
+   "doc": "Vậy chia sao?",
+   "giay": 1.2
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Dữ liệu nhạy cảm xử lý ở nhà, việc suy nghĩ chung lên mây, chỉ gửi phần cần.",
+   "doc": "Dữ liệu nhạy cảm xử lý ở nhà, việc suy nghĩ chung lên mây, chỉ gửi phần cần.",
+   "giay": 4.44
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần AI nội bộ giữ dữ liệu công ty, tìm CoreSol.",
+   "doc": "Cần ây ai nội bộ giữ dữ liệu công ty, tìm Co Sôn.",
+   "giay": 4.88
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.58
+  }
+ ]
+}

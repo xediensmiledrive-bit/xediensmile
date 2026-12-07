@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Con em mới học cấp hai, có nên cho dùng AI không anh?",
+   "doc": "Con em mới học cấp hai, có nên cho dùng ây ai không anh?",
+   "giay": 4.12
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Tập Trường Teen tranh luận học sinh dưới 15 tuổi có nên dùng ChatGPT có hơn 450 nghìn lượt xem.",
+   "doc": "Tập Trường Teen tranh luận học sinh dưới mười lăm tuổi có nên dùng ChatGPT có hơn bốn trăm năm mươi nghìn lượt xem.",
+   "giay": 7.35
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Phụ huynh đang lo thật. Câu trả lời không phải cấm hẳn, mà dùng có cách.",
+   "doc": "Phụ huynh đang lo thật. Câu trả lời không phải cấm hẳn, mà dùng có cách.",
+   "giay": 4.2
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Có cách là sao?",
+   "doc": "Có cách là sao?",
+   "giay": 1.35
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Dùng AI để hỏi lại, giải thích bài, không dùng để chép đáp án.",
+   "doc": "Dùng ây ai để hỏi lại, giải thích bài, không dùng để chép đáp án.",
+   "giay": 4.45
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Xem điều kiện độ tuổi của từng ứng dụng, và dùng chung với con lúc đầu.",
+   "doc": "Xem điều kiện độ tuổi của từng ứng dụng, và dùng chung với con lúc đầu.",
+   "giay": 4.36
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn an toàn thông tin?",
+   "doc": "Còn an toàn thông tin?",
+   "giay": 1.64
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Dặn con không đưa tên trường, địa chỉ, ảnh cá nhân cho AI.",
+   "doc": "Dặn con không đưa tên trường, địa chỉ, ảnh cá nhân cho ây ai.",
+   "giay": 3.82
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Doanh nghiệp cần đào tạo AI an toàn, nhắn CoreSol.",
+   "doc": "Doanh nghiệp cần đào tạo ây ai an toàn, nhắn Co Sôn.",
+   "giay": 4.01
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.76
+  }
+ ]
+}

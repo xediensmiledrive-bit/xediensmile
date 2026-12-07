@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "AI trả lời chắc nịch, em có nên tin luôn không anh?",
+   "doc": "ây ai trả lời chắc nịch, em có nên tin luôn không anh?",
+   "giay": 3.83
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video cẩm nang về mô hình ngôn ngữ cho người không muốn tụt hậu có gần 380 nghìn lượt xem.",
+   "doc": "Video cẩm nang về mô hình ngôn ngữ cho người không muốn tụt hậu có gần ba trăm tám mươi nghìn lượt xem.",
+   "giay": 5.51
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mô hình ngôn ngữ đoán chữ tiếp theo. Nghe chắc không có nghĩa là đúng.",
+   "doc": "Mô hình ngôn ngữ đoán chữ tiếp theo. Nghe chắc không có nghĩa là đúng.",
+   "giay": 3.62
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Kiểm sao cho nhanh?",
+   "doc": "Kiểm sao cho nhanh?",
+   "giay": 2.24
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bắt AI đưa nguồn. Bấm vào ít nhất một link xem có đúng không.",
+   "doc": "Bắt ây ai đưa nguồn. Bấm vào ít nhất một link xem có đúng không.",
+   "giay": 4.48
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Số liệu, luật, giá thì bắt buộc kiểm. Ý tưởng, văn phong thì nhẹ tay hơn.",
+   "doc": "Số liệu, luật, giá thì bắt buộc kiểm. Ý tưởng, văn phong thì nhẹ tay hơn.",
+   "giay": 4.85
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Kênh này kiểm thế nào?",
+   "doc": "Kênh này kiểm thế nào?",
+   "giay": 1.84
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mỗi số lượt xem trong clip đều có link và được máy nhà ghi lại.",
+   "doc": "Mỗi số lượt xem trong clip đều có link và được máy nhà ghi lại.",
+   "giay": 4.04
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần quy trình kiểm thông tin AI, nhắn CoreSol.",
+   "doc": "Cần quy trình kiểm thông tin ây ai, nhắn Co Sôn.",
+   "giay": 3.58
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.46
+  }
+ ]
+}

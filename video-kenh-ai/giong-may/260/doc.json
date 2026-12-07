@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Kỹ sư SpaceX dựng đội AI agent thế nào hả anh?",
+   "doc": "Kỹ sư SpaceX dựng đội ây ai agent thế nào hả anh?",
+   "giay": 3.82
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tóm 55 phút chia sẻ của kỹ sư Lauren Tan về đội AI agent có gần 150 nghìn lượt xem.",
+   "doc": "Video tóm năm mươi lăm phút chia sẻ của kỹ sư Lauren Tan về đội ây ai agent có gần một trăm năm mươi nghìn lượt xem.",
+   "giay": 7.58
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ý chính dễ áp dụng: mỗi agent một việc hẹp, có người điều phối.",
+   "doc": "Ý chính dễ áp dụng: mỗi agent một việc hẹp, có người điều phối.",
+   "giay": 3.81
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Hệ thống của anh có giống không?",
+   "doc": "Hệ thống của anh có giống không?",
+   "giay": 2.0
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Một luồng điều phối, mỗi kênh video một luồng riêng.",
+   "doc": "Có. Một luồng điều phối, mỗi kênh video một luồng riêng.",
+   "giay": 3.61
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Các luồng không làm thay việc của nhau, chỉ báo nhau khi phụ thuộc.",
+   "doc": "Các luồng không làm thay việc của nhau, chỉ báo nhau khi phụ thuộc.",
+   "giay": 3.91
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Khó nhất là gì?",
+   "doc": "Khó nhất là gì?",
+   "giay": 1.36
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chia tài nguyên. Ba luồng cùng xuất video trên một máy phải xếp hàng.",
+   "doc": "Chia tài nguyên. Ba luồng cùng xuất video trên một máy phải xếp hàng.",
+   "giay": 4.01
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần dựng đội AI agent cho công ty, tìm CoreSol.",
+   "doc": "Cần dựng đội ây ai agent cho công ty, tìm Co Sôn.",
+   "giay": 3.97
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.06
+  }
+ ]
+}

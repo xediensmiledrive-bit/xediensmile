@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "AI làm 80% việc văn phòng, nghe có quá không anh?",
+   "doc": "ây ai làm tám mươi phần trăm việc văn phòng, nghe có quá không anh?",
+   "giay": 4.56
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tự động hóa 80% việc bằng Claude Cowork có hơn 370 nghìn lượt xem.",
+   "doc": "Video tự động hóa tám mươi phần trăm việc bằng Claude Cowork có hơn ba trăm bảy mươi nghìn lượt xem.",
+   "giay": 5.34
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Thêm hai video hướng dẫn Cowork, mỗi cái trên 100 nghìn. Người ta muốn thật.",
+   "doc": "Thêm hai video hướng dẫn Cowork, mỗi cái trên một trăm nghìn. Người ta muốn thật.",
+   "giay": 4.41
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy có thật không?",
+   "doc": "Vậy có thật không?",
+   "giay": 2.07
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Với việc lặp lại như báo cáo, email, bảng tính thì gần thật.",
+   "doc": "Với việc lặp lại như báo cáo, email, bảng tính thì gần thật.",
+   "giay": 4.06
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Việc cần quyết định, cần chịu trách nhiệm thì vẫn của người.",
+   "doc": "Việc cần quyết định, cần chịu trách nhiệm thì vẫn của người.",
+   "giay": 3.26
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Bắt đầu từ đâu?",
+   "doc": "Bắt đầu từ đâu?",
+   "giay": 1.65
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ghi một tuần việc của bạn, đánh dấu việc lặp. Đó là phần giao được.",
+   "doc": "Ghi một tuần việc của bạn, đánh dấu việc lặp. Đó là phần giao được.",
+   "giay": 4.24
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đưa AI vào việc văn phòng, nhắn CoreSol.",
+   "doc": "Cần đưa ây ai vào việc văn phòng, nhắn Co Sôn.",
+   "giay": 3.27
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.88
+  }
+ ]
+}
