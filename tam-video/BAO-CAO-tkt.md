@@ -549,3 +549,6 @@ Node.js v24.19.0
 - 07/12 10:20:52  ✅ tkt-324 xong: 33.9 giây, -15.0 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 130 giây)
 - 07/12 10:21:35  ✅ tkt-325 xong: 26.5 giây, -15.3 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 41 giây)
 - 07/12 10:22:31  ✅ tkt-326 xong: 27.5 giây, -14.8 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 56 giây)
+- 07/12 10:23:47  ✅ tkt-327 xong: 28.0 giây, -14.8 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 71 giây)
+- 07/12 10:24:54  ✅ tkt-328 xong: 31.5 giây, -14.7 LUFS, khuôn 16-hoat-hinh-chibi / K2 Tình huống (dựng 64 giây)
+- 07/12 10:25:29  ✅ tkt-329 xong: 24.9 giây, -15.2 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 32 giây)
