@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Chạy được trên máy này mà sang máy kia hỏng, sao vậy anh?",
+  "bd": 0.4,
+  "kt": 5.24
+ },
+ {
+  "loi": "Video đưa web lên mạng không cần cấu hình VPS có hơn 500 nghìn lượt xem. Ai cũng sợ cài đặt.",
+  "bd": 5.24,
+  "kt": 11.832
+ },
+ {
+  "loi": "Mình gặp hoài: máy nhà chạy Windows, máy trên mây chạy Linux.",
+  "bd": 11.832,
+  "kt": 16.192
+ },
+ {
+  "loi": "Khác nhau ở đâu?",
+  "bd": 16.192,
+  "kt": 17.984
+ },
+ {
+  "loi": "Đường dẫn file, công cụ cài sẵn, và mạng. Máy mây còn bị chặn YouTube.",
+  "bd": 17.984,
+  "kt": 23.232
+ },
+ {
+  "loi": "Nên việc dò YouTube chạy ở máy nhà, viết kịch bản chạy trên mây.",
+  "bd": 23.232,
+  "kt": 27.568
+ },
+ {
+  "loi": "Làm sao cho chắc?",
+  "bd": 27.568,
+  "kt": 30.248
+ },
+ {
+  "loi": "Ghi rõ lệnh chạy cho từng máy, và thử một clip trước khi chạy cả loạt.",
+  "bd": 30.248,
+  "kt": 34.704
+ },
+ {
+  "loi": "Cần hệ thống AI chạy ổn định, nhắn CoreSol.",
+  "bd": 34.704,
+  "kt": 38.776
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 38.776,
+  "kt": 42.2
+ }
+]
