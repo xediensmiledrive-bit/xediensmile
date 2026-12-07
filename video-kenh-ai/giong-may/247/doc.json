@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Nhân bản giọng người khác có được không anh?",
+   "doc": "Nhân bản giọng người khác có được không anh?",
+   "giay": 2.93
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video nhân bản giọng y hệt mình trong năm phút có hơn 350 nghìn lượt xem.",
+   "doc": "Video nhân bản giọng y hệt mình trong năm phút có hơn ba trăm năm mươi nghìn lượt xem.",
+   "giay": 5.42
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giọng của mình thì được. Giọng người khác thì phải có họ đồng ý.",
+   "doc": "Giọng của mình thì được. Giọng người khác thì phải có họ đồng ý.",
+   "giay": 3.95
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Giọng nam trong kênh này của ai?",
+   "doc": "Giọng nam trong kênh này của ai?",
+   "giay": 2.48
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giọng nhân bản của anh Tuấn, chủ hệ thống, và anh đồng ý dùng.",
+   "doc": "Giọng nhân bản của anh Tuấn, chủ hệ thống, và anh đồng ý dùng.",
+   "giay": 3.53
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Giọng nữ là giọng có sẵn của bộ VieNeu, không nhân bản ai.",
+   "doc": "Giọng nữ là giọng có sẵn của bộ Vi Niu, không nhân bản ai.",
+   "giay": 3.52
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn mặt người thật?",
+   "doc": "Còn mặt người thật?",
+   "giay": 1.13
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cũng vậy. Kênh này dùng hình vẽ, không dựng mặt người thật.",
+   "doc": "Cũng vậy. Kênh này dùng hình vẽ, không dựng mặt người thật.",
+   "giay": 3.17
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần dùng giọng AI đúng luật, nhắn CoreSol.",
+   "doc": "Cần dùng giọng ây ai đúng luật, nhắn Co Sôn.",
+   "giay": 3.04
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 3.03
+  }
+ ]
+}

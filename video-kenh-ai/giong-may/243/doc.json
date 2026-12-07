@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Muốn làm lớn với AI thì tính chi phí trước thế nào anh?",
+   "doc": "Muốn làm lớn với ây ai thì tính chi phí trước thế nào anh?",
+   "giay": 3.85
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video vì sao nhanh hết lượt chat Claude có gần 70 nghìn lượt xem. Hết giữa chừng là dở việc.",
+   "doc": "Video vì sao nhanh hết lượt chat Claude có gần bảy mươi nghìn lượt xem. Hết giữa chừng là dở việc.",
+   "giay": 5.88
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Tính chi phí một đơn vị, rồi nhân số lượng. Với mình đơn vị là một clip.",
+   "doc": "Tính chi phí một đơn vị, rồi nhân số lượng. Với mình đơn vị là một clip.",
+   "giay": 5.0
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Ví dụ cụ thể đi anh.",
+   "doc": "Ví dụ cụ thể đi anh.",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Clip Flow gần 100 tín dụng. 300 clip là 30 nghìn, vượt xa gói Pro.",
+   "doc": "Clip Flow gần một trăm tín dụng. ba trăm clip là ba mươi nghìn, vượt xa gói Pro.",
+   "giay": 5.26
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nên 300 clip kênh này dùng vẽ code trên máy nhà, gần như không tốn tín dụng.",
+   "doc": "Nên ba trăm clip kênh này dùng vẽ code trên máy nhà, gần như không tốn tín dụng.",
+   "giay": 4.93
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn thời gian máy?",
+   "doc": "Còn thời gian máy?",
+   "giay": 2.24
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khoảng 17 clip một giờ một luồng. 300 clip là gần 18 giờ máy.",
+   "doc": "Khoảng mười bảy clip một giờ một luồng. ba trăm clip là gần mười tám giờ máy.",
+   "giay": 4.98
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần lập bài toán chi phí AI, nhắn CoreSol.",
+   "doc": "Cần lập bài toán chi phí ây ai, nhắn Co Sôn.",
+   "giay": 3.7
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.34
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Dữ liệu em đưa cho AI rồi nó đi đâu anh?",
+   "doc": "Dữ liệu em đưa cho ây ai rồi nó đi đâu anh?",
+   "giay": 3.36
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hỏi AI chạy trên máy có phải chiêu quảng cáo có hơn 60 nghìn lượt xem. Người ta lo dữ liệu thật.",
+   "doc": "Video hỏi ây ai chạy trên máy có phải chiêu quảng cáo có hơn sáu mươi nghìn lượt xem. Người ta lo dữ liệu thật.",
+   "giay": 7.15
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Dùng AI trên mây thì dữ liệu được gửi lên máy chủ của hãng.",
+   "doc": "Dùng ây ai trên mây thì dữ liệu được gửi lên máy chủ của hãng.",
+   "giay": 3.37
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy có nên lo không?",
+   "doc": "Vậy có nên lo không?",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đọc chính sách của gói bạn dùng: có dùng dữ liệu để huấn luyện không, giữ bao lâu.",
+   "doc": "Đọc chính sách của gói bạn dùng: có dùng dữ liệu để huấn luyện không, giữ bao lâu.",
+   "giay": 5.23
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Dữ liệu nhạy cảm như giọng, hồ sơ khách thì mình xử lý trên máy nhà.",
+   "doc": "Dữ liệu nhạy cảm như giọng, hồ sơ khách thì mình xử lý trên máy nhà.",
+   "giay": 4.34
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn thông tin cá nhân khách?",
+   "doc": "Còn thông tin cá nhân khách?",
+   "giay": 1.66
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Che bớt tên, số điện thoại trước khi đưa AI. Nó vẫn làm được việc.",
+   "doc": "Che bớt tên, số điện thoại trước khi đưa ây ai. Nó vẫn làm được việc.",
+   "giay": 4.17
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chính sách dữ liệu khi dùng AI, nhắn CoreSol.",
+   "doc": "Cần chính sách dữ liệu khi dùng ây ai, nhắn Co Sôn.",
+   "giay": 3.82
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.77
+  }
+ ]
+}

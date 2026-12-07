@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Mật khẩu với khóa API để đâu cho an toàn anh?",
+   "doc": "Mật khẩu với khóa A P I để đâu cho an toàn anh?",
+   "giay": 3.85
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem.",
+   "doc": "Video hacker phá A P I nếu thiếu bốn lớp bảo vệ có gần ba mươi sáu nghìn lượt xem.",
+   "giay": 5.6
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không để trong code, không dán vào chat, không đẩy lên git.",
+   "doc": "Không để trong code, không dán vào chat, không đẩy lên git.",
+   "giay": 3.81
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy để ở đâu?",
+   "doc": "Vậy để ở đâu?",
+   "giay": 1.2
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Biến môi trường trên máy chạy, hoặc trình quản lý mật khẩu.",
+   "doc": "Biến môi trường trên máy chạy, hoặc trình quản lý mật khẩu.",
+   "giay": 3.24
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ví dụ token của Claude Code chỉ nằm trong máy chạy, có hạn một năm và có nhắc gia hạn.",
+   "doc": "Ví dụ token của Claude Code chỉ nằm trong máy chạy, có hạn một năm và có nhắc gia hạn.",
+   "giay": 5.26
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Chia khóa cho nhân viên sao?",
+   "doc": "Chia khóa cho nhân viên sao?",
+   "giay": 1.92
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mỗi người một khóa riêng, có trần chi tiêu. Ai nghỉ thì thu hồi khóa đó.",
+   "doc": "Mỗi người một khóa riêng, có trần chi tiêu. Ai nghỉ thì thu hồi khóa đó.",
+   "giay": 4.52
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần rà bảo mật khi dùng AI, tìm CoreSol.",
+   "doc": "Cần rà bảo mật khi dùng ây ai, tìm Co Sôn.",
+   "giay": 3.52
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.99
+  }
+ ]
+}

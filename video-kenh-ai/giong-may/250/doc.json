@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Dữ liệu AI làm ra sao lưu thế nào anh?",
+   "doc": "Dữ liệu ây ai làm ra sao lưu thế nào anh?",
+   "giay": 3.38
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video nuôi agent và n8n trên một VPS có gần 150 nghìn lượt xem. Chạy nhiều thì càng cần sao lưu.",
+   "doc": "Video nuôi agent và ntámn trên một VPS có gần một trăm năm mươi nghìn lượt xem. Chạy nhiều thì càng cần sao lưu.",
+   "giay": 8.29
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình dùng git cho kịch bản và bộ máy. Mỗi lô xong là đẩy lên.",
+   "doc": "Mình dùng git cho kịch bản và bộ máy. Mỗi lô xong là đẩy lên.",
+   "giay": 3.86
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn clip nặng?",
+   "doc": "Còn clip nặng?",
+   "giay": 1.14
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Clip để ở máy nhà và thư mục chung của dự án. Hai nơi, không phải một.",
+   "doc": "Clip để ở máy nhà và thư mục chung của dự án. Hai nơi, không phải một.",
+   "giay": 4.36
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nguyên tắc: thứ gì làm lại mất hơn một giờ thì phải có bản thứ hai.",
+   "doc": "Nguyên tắc: thứ gì làm lại mất hơn một giờ thì phải có bản thứ hai.",
+   "giay": 4.11
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có cần thử khôi phục không?",
+   "doc": "Có cần thử khôi phục không?",
+   "giay": 1.99
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Sao lưu chưa thử khôi phục thì chưa chắc là sao lưu.",
+   "doc": "Có. Sao lưu chưa thử khôi phục thì chưa chắc là sao lưu.",
+   "giay": 3.33
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần hệ thống sao lưu cho dữ liệu AI, tìm CoreSol.",
+   "doc": "Cần hệ thống sao lưu cho dữ liệu ây ai, tìm Co Sôn.",
+   "giay": 4.21
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.65
+  }
+ ]
+}

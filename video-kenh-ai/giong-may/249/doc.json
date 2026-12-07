@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Agent có nên được toàn quyền không anh?",
+   "doc": "Agent có nên được toàn quyền không anh?",
+   "giay": 2.47
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem. Quyền rộng là cửa hở.",
+   "doc": "Video hacker phá A P I nếu thiếu bốn lớp bảo vệ có gần ba mươi sáu nghìn lượt xem. Quyền rộng là cửa hở.",
+   "giay": 7.67
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nguyên tắc: cho đúng quyền cần cho việc đó, không hơn.",
+   "doc": "Nguyên tắc: cho đúng quyền cần cho việc đó, không hơn.",
+   "giay": 3.23
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Javis chia quyền thế nào?",
+   "doc": "Javis chia quyền thế nào?",
+   "giay": 2.64
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ba mức: chỉ đọc và gợi ý, viết nháp, và làm thật.",
+   "doc": "Ba mức: chỉ đọc và gợi ý, viết nháp, và làm thật.",
+   "giay": 3.41
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Việc mới thì bắt đầu ở mức nhẹ, chạy ổn rồi mới nâng.",
+   "doc": "Việc mới thì bắt đầu ở mức nhẹ, chạy ổn rồi mới nâng.",
+   "giay": 3.23
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Plugin tự viết thì sao?",
+   "doc": "Plugin tự viết thì sao?",
+   "giay": 1.83
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Plugin tạo từ chat luôn tắt, người tự bật sau khi xem code.",
+   "doc": "Plugin tạo từ chat luôn tắt, người tự bật sau khi xem code.",
+   "giay": 3.62
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần phân quyền agent cho công ty, nhắn CoreSol.",
+   "doc": "Cần phân quyền agent cho công ty, nhắn Co Sôn.",
+   "giay": 3.83
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.87
+  }
+ ]
+}

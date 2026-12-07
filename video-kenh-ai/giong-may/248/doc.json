@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Cho AI điều khiển máy tính có nguy hiểm không anh?",
+   "doc": "Cho ây ai điều khiển máy tính có nguy hiểm không anh?",
+   "giay": 3.2
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tiện ích Claude cho Chrome có hơn 70 nghìn lượt xem. AI bấm thay người là xu hướng thật.",
+   "doc": "Video tiện ích Claude cho Chrome có hơn bảy mươi nghìn lượt xem. ây ai bấm thay người là xu hướng thật.",
+   "giay": 5.79
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có rủi ro. Nó bấm được nút gì thì cũng bấm nhầm được nút đó.",
+   "doc": "Có rủi ro. Nó bấm được nút gì thì cũng bấm nhầm được nút đó.",
+   "giay": 4.15
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh giới hạn thế nào?",
+   "doc": "Anh giới hạn thế nào?",
+   "giay": 1.52
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chỉ mở thư mục cần dùng, chỉ cho vào trang cần thiết.",
+   "doc": "Chỉ mở thư mục cần dùng, chỉ cho vào trang cần thiết.",
+   "giay": 3.21
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không cho bấm thanh toán, không cho nhập mật khẩu thay mình.",
+   "doc": "Không cho bấm thanh toán, không cho nhập mật khẩu thay mình.",
+   "giay": 3.39
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn khi chạy từ xa?",
+   "doc": "Còn khi chạy từ xa?",
+   "giay": 1.6
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mỗi lần mở quyền máy từ xa đều phải người bấm đồng ý. Có lúc việc kẹt chờ Allow, mình chấp nhận.",
+   "doc": "Mỗi lần mở quyền máy từ xa đều phải người bấm đồng ý. Có lúc việc kẹt chờ Allow, mình chấp nhận.",
+   "giay": 5.65
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần cho AI dùng máy tính an toàn, tìm CoreSol.",
+   "doc": "Cần cho ây ai dùng máy tính an toàn, tìm Co Sôn.",
+   "giay": 3.84
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.95
+  }
+ ]
+}

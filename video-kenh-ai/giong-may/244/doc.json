@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Nên mua gói tháng hay trả theo lượt dùng AI anh?",
+   "doc": "Nên mua gói tháng hay trả theo lượt dùng ây ai anh?",
+   "giay": 3.67
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video chỉ cách khỏi trả 20 đô một tháng cho Claude Code có hơn 66 nghìn lượt xem.",
+   "doc": "Video chỉ cách khỏi trả hai mươi đô một tháng cho Claude Code có hơn sáu mươi sáu nghìn lượt xem.",
+   "giay": 6.83
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Gói tháng hợp người dùng đều mỗi ngày. Trả theo lượt hợp việc lúc nhiều lúc ít.",
+   "doc": "Gói tháng hợp người dùng đều mỗi ngày. Trả theo lượt hợp việc lúc nhiều lúc ít.",
+   "giay": 4.62
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh dùng loại nào?",
+   "doc": "Anh dùng loại nào?",
+   "giay": 2.22
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cả hai. Gói Pro Flow cho video, khóa API cho việc chạy nền.",
+   "doc": "Cả hai. Gói Pro Flow cho video, khóa A P I cho việc chạy nền.",
+   "giay": 4.62
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Gói cá nhân dành cho dùng cá nhân. Chạy nền suốt ngày thì khóa API yên tâm hơn.",
+   "doc": "Gói cá nhân dành cho dùng cá nhân. Chạy nền suốt ngày thì khóa A P I yên tâm hơn.",
+   "giay": 5.55
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm sao biết mình hợp gói nào?",
+   "doc": "Làm sao biết mình hợp gói nào?",
+   "giay": 2.24
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ghi lại một tháng dùng thật, rồi so hai cách tính.",
+   "doc": "Ghi lại một tháng dùng thật, rồi so hai cách tính.",
+   "giay": 3.0
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chọn gói AI cho công ty, tìm CoreSol.",
+   "doc": "Cần chọn gói ây ai cho công ty, tìm Co Sôn.",
+   "giay": 3.78
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.44
+  }
+ ]
+}
