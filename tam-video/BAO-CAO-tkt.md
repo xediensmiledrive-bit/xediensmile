@@ -552,3 +552,6 @@ Node.js v24.19.0
 - 07/12 10:23:47  ✅ tkt-327 xong: 28.0 giây, -14.8 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 71 giây)
 - 07/12 10:24:54  ✅ tkt-328 xong: 31.5 giây, -14.7 LUFS, khuôn 16-hoat-hinh-chibi / K2 Tình huống (dựng 64 giây)
 - 07/12 10:25:29  ✅ tkt-329 xong: 24.9 giây, -15.2 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 32 giây)
+- 07/12 10:26:21  ✅ tkt-330 xong: 26.8 giây, -14.8 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 47 giây)
+- 07/12 10:26:37  Kéo về: 300 kịch bản (0 tệp mới/đổi)
+- 07/12 10:32:23  🏁 XONG loạt vẽ code: 299/299 đề (32–330; đề 31 do luồng điều phối dựng). Tất cả qua soát 1080x1920, có tiếng, quanh -14/-15 LUFS, đủ giọng, cảnh cuối câu chốt. Flow: 0 clip (Chrome máy nhà treo từ ~01h), tín dụng xedapsmile@ còn 618, xediensmiledrive@ 50/ngày.
