@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Một lỗi nhỏ trong khuôn mà chạy 300 clip thì sao anh?",
+   "doc": "Một lỗi nhỏ trong khuôn mà chạy ba trăm clip thì sao anh?",
+   "giay": 4.39
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video làm video Veo tự động kiếm tiền đa kênh có hơn 130 nghìn lượt xem. Ai cũng muốn chạy số lượng.",
+   "doc": "Video làm video Veo tự động kiếm tiền đa kênh có hơn một trăm ba mươi nghìn lượt xem. Ai cũng muốn chạy số lượng.",
+   "giay": 7.57
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là 300 clip phải dựng lại.",
+   "doc": "Số lượng làm lỗi to ra. Lỗi một giây trong khuôn là ba trăm clip phải dựng lại.",
+   "giay": 5.2
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh từng gặp chưa?",
+   "doc": "Anh từng gặp chưa?",
+   "giay": 2.24
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Khuôn thẻ tư duy từng không hiện tiêu đề. May phát hiện ở clip mẫu.",
+   "doc": "Có. Khuôn thẻ tư duy từng không hiện tiêu đề. May phát hiện ở clip mẫu.",
+   "giay": 4.53
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Vì vậy luôn dựng clip mẫu cho từng khuôn trước khi chạy cả loạt.",
+   "doc": "Vì vậy luôn dựng clip mẫu cho từng khuôn trước khi chạy cả loạt.",
+   "giay": 3.98
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn chạy dở mà phát hiện lỗi?",
+   "doc": "Còn chạy dở mà phát hiện lỗi?",
+   "giay": 2.96
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ chạy dừng khi có file dừng. Sửa khuôn, xóa clip lỗi, chạy tiếp.",
+   "doc": "Bộ chạy dừng khi có file dừng. Sửa khuôn, xóa clip lỗi, chạy tiếp.",
+   "giay": 4.99
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần sản xuất số lượng lớn không lỗi, tìm CoreSol.",
+   "doc": "Cần sản xuất số lượng lớn không lỗi, tìm Co Sôn.",
+   "giay": 3.42
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.01
+  }
+ ]
+}

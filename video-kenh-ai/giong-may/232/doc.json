@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Lỡ để lộ khóa API lên mạng thì sao anh?",
+   "doc": "Lỡ để lộ khóa A P I lên mạng thì sao anh?",
+   "giay": 3.52
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hacker phá API nếu thiếu bốn lớp bảo vệ có gần 36 nghìn lượt xem.",
+   "doc": "Video hacker phá A P I nếu thiếu bốn lớp bảo vệ có gần ba mươi sáu nghìn lượt xem.",
+   "giay": 4.97
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khóa lộ là người khác dùng tiền của bạn. Phải thu hồi ngay.",
+   "doc": "Khóa lộ là người khác dùng tiền của bạn. Phải thu hồi ngay.",
+   "giay": 3.52
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Hay lộ ở đâu?",
+   "doc": "Hay lộ ở đâu?",
+   "giay": 1.84
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đẩy file chứa khóa lên git, hoặc dán khóa vào ảnh chụp màn hình.",
+   "doc": "Đẩy file chứa khóa lên git, hoặc dán khóa vào ảnh chụp màn hình.",
+   "giay": 3.72
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình có luật: không đẩy file bí mật lên git, khóa để riêng trong biến môi trường.",
+   "doc": "Mình có luật: không đẩy file bí mật lên git, khóa để riêng trong biến môi trường.",
+   "giay": 4.51
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn cách phòng thêm?",
+   "doc": "Còn cách phòng thêm?",
+   "giay": 2.0
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đặt trần chi tiêu cho mỗi khóa, lỡ lộ cũng không mất quá nhiều.",
+   "doc": "Đặt trần chi tiêu cho mỗi khóa, lỡ lộ cũng không mất quá nhiều.",
+   "giay": 3.77
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần rà bảo mật hệ thống AI, tìm CoreSol.",
+   "doc": "Cần rà bảo mật hệ thống ây ai, tìm Co Sôn.",
+   "giay": 3.49
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 3.03
+  }
+ ]
+}

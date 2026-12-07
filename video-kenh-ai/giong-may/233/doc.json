@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Có nên giao hết việc quan trọng cho AI không anh?",
+   "doc": "Có nên giao hết việc quan trọng cho ây ai không anh?",
+   "giay": 3.24
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video Elon Musk cảnh báo về AI có hơn 630 nghìn lượt xem. Người ta vừa mê vừa sợ.",
+   "doc": "Video Elon Musk cảnh báo về ây ai có hơn sáu trăm ba mươi nghìn lượt xem. Người ta vừa mê vừa sợ.",
+   "giay": 6.76
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình không sợ, nhưng chia rõ: việc lặp thì giao, việc một chiều thì người duyệt.",
+   "doc": "Mình không sợ, nhưng chia rõ: việc lặp thì giao, việc một chiều thì người duyệt.",
+   "giay": 5.14
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Việc một chiều là gì?",
+   "doc": "Việc một chiều là gì?",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đăng bài, gửi tin cho khách, đổi giá, xóa dữ liệu.",
+   "doc": "Đăng bài, gửi tin cho khách, đổi giá, xóa dữ liệu.",
+   "giay": 3.58
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Kênh này cũng vậy: AI dựng 300 clip, nhưng không tự đăng cái nào.",
+   "doc": "Kênh này cũng vậy: ây ai dựng ba trăm clip, nhưng không tự đăng cái nào.",
+   "giay": 4.43
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có chậm không?",
+   "doc": "Có chậm không?",
+   "giay": 1.18
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Chậm vài phút duyệt, đổi lại không có lỗi không sửa được.",
+   "doc": "Chậm vài phút duyệt, đổi lại không có lỗi không sửa được.",
+   "giay": 3.89
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần phân việc giữa người và AI, nhắn CoreSol.",
+   "doc": "Cần phân việc giữa người và ây ai, nhắn Co Sôn.",
+   "giay": 3.55
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.98
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Có việc nào không nên tự động hóa không anh?",
+   "doc": "Có việc nào không nên tự động hóa không anh?",
+   "giay": 2.69
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video giải thích tự động hóa không cần code có hơn 130 nghìn lượt xem. Ai cũng hào hứng.",
+   "doc": "Video giải thích tự động hóa không cần code có hơn một trăm ba mươi nghìn lượt xem. Ai cũng hào hứng.",
+   "giay": 5.51
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Việc làm một lần mỗi tháng, mất năm phút, thì tự động còn tốn hơn làm tay.",
+   "doc": "Việc làm một lần mỗi tháng, mất năm phút, thì tự động còn tốn hơn làm tay.",
+   "giay": 4.85
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy chọn sao?",
+   "doc": "Vậy chọn sao?",
+   "giay": 1.28
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bấm giờ, nhân số lần. Tiết kiệm ít hơn công dựng và bảo trì thì bỏ.",
+   "doc": "Bấm giờ, nhân số lần. Tiết kiệm ít hơn công dựng và bảo trì thì bỏ.",
+   "giay": 4.36
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cũng có việc mình dựng xong rồi gỡ, như cổng chống lặp chặn nhầm clip tốt.",
+   "doc": "Cũng có việc mình dựng xong rồi gỡ, như cổng chống lặp chặn nhầm clip tốt.",
+   "giay": 4.62
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn việc chưa rõ quy trình?",
+   "doc": "Còn việc chưa rõ quy trình?",
+   "giay": 1.78
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Làm tay vài lần cho rõ, rồi mới tự động. Tự động thứ mơ hồ là nhân lỗi.",
+   "doc": "Làm tay vài lần cho rõ, rồi mới tự động. Tự động thứ mơ hồ là nhân lỗi.",
+   "giay": 4.9
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chọn đúng việc để tự động, tìm CoreSol.",
+   "doc": "Cần chọn đúng việc để tự động, tìm Co Sôn.",
+   "giay": 3.52
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.62
+  }
+ ]
+}

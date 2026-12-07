@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Cả hệ thống dựa vào một tài khoản AI có nguy hiểm không anh?",
+   "doc": "Cả hệ thống dựa vào một tài khoản ây ai có nguy hiểm không anh?",
+   "giay": 4.12
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video chỉ cách khỏi trả 20 đô cho Claude Code có hơn 66 nghìn lượt xem. Ai cũng tìm đường khác.",
+   "doc": "Video chỉ cách khỏi trả hai mươi đô cho Claude Code có hơn sáu mươi sáu nghìn lượt xem. Ai cũng tìm đường khác.",
+   "giay": 6.41
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nguy hiểm. Tài khoản bị giới hạn hay đổi điều khoản là cả hệ thống dừng.",
+   "doc": "Nguy hiểm. Tài khoản bị giới hạn hay đổi điều khoản là cả hệ thống dừng.",
+   "giay": 4.87
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh phòng thế nào?",
+   "doc": "Anh phòng thế nào?",
+   "giay": 1.27
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Javis đổi được 11 bộ não. Một hãng có chuyện thì chuyển hãng khác.",
+   "doc": "Javis đổi được mười một bộ não. Một hãng có chuyện thì chuyển hãng khác.",
+   "giay": 4.67
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video Flow có thêm hai tài khoản miễn phí dự phòng cho gói Pro.",
+   "doc": "Video Flow có thêm hai tài khoản miễn phí dự phòng cho gói Pro.",
+   "giay": 3.77
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Còn chạy nền suốt ngày?",
+   "doc": "Còn chạy nền suốt ngày?",
+   "giay": 2.39
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Gói cá nhân tính cho dùng cá nhân. Chạy nền liên tục nên cân nhắc khóa API riêng.",
+   "doc": "Gói cá nhân tính cho dùng cá nhân. Chạy nền liên tục nên cân nhắc khóa A P I riêng.",
+   "giay": 5.44
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần hệ thống AI không phụ thuộc một nơi, tìm CoreSol.",
+   "doc": "Cần hệ thống ây ai không phụ thuộc một nơi, tìm Co Sôn.",
+   "giay": 4.24
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.46
+  }
+ ]
+}

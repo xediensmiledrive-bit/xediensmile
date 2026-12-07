@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Chạy được trên máy này mà sang máy kia hỏng, sao vậy anh?",
+   "doc": "Chạy được trên máy này mà sang máy kia hỏng, sao vậy anh?",
+   "giay": 4.4
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video đưa web lên mạng không cần cấu hình VPS có hơn 500 nghìn lượt xem. Ai cũng sợ cài đặt.",
+   "doc": "Video đưa web lên mạng không cần cấu hình VPS có hơn năm trăm nghìn lượt xem. Ai cũng sợ cài đặt.",
+   "giay": 6.16
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình gặp hoài: máy nhà chạy Windows, máy trên mây chạy Linux.",
+   "doc": "Mình gặp hoài: máy nhà chạy Windows, máy trên mây chạy Linux.",
+   "giay": 3.93
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Khác nhau ở đâu?",
+   "doc": "Khác nhau ở đâu?",
+   "giay": 1.36
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đường dẫn file, công cụ cài sẵn, và mạng. Máy mây còn bị chặn YouTube.",
+   "doc": "Đường dẫn file, công cụ cài sẵn, và mạng. Máy mây còn bị chặn YouTube.",
+   "giay": 4.81
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nên việc dò YouTube chạy ở máy nhà, viết kịch bản chạy trên mây.",
+   "doc": "Nên việc dò YouTube chạy ở máy nhà, viết kịch bản chạy trên mây.",
+   "giay": 3.9
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm sao cho chắc?",
+   "doc": "Làm sao cho chắc?",
+   "giay": 2.24
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Ghi rõ lệnh chạy cho từng máy, và thử một clip trước khi chạy cả loạt.",
+   "doc": "Ghi rõ lệnh chạy cho từng máy, và thử một clip trước khi chạy cả loạt.",
+   "giay": 4.02
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần hệ thống AI chạy ổn định, nhắn CoreSol.",
+   "doc": "Cần hệ thống ây ai chạy ổn định, nhắn Co Sôn.",
+   "giay": 3.63
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.99
+  }
+ ]
+}

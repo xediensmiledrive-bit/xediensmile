@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Hệ thống chạy lỗi mà không biết lỗi ở đâu thì sao anh?",
+   "doc": "Hệ thống chạy lỗi mà không biết lỗi ở đâu thì sao anh?",
+   "giay": 4.0
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+   "doc": "Video quy trình lập trình ây ai agent cho người mới có hơn năm trăm ba mươi nghìn lượt xem.",
+   "giay": 5.37
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Agent chạy nhiều bước. Không ghi lại từng bước thì lỗi như mò kim.",
+   "doc": "Agent chạy nhiều bước. Không ghi lại từng bước thì lỗi như mò kim.",
+   "giay": 3.76
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Ghi gì vào nhật ký?",
+   "doc": "Ghi gì vào nhật ký?",
+   "giay": 1.52
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đang làm clip nào, xong bao nhiêu, lỗi gì, lúc mấy giờ.",
+   "doc": "Đang làm clip nào, xong bao nhiêu, lỗi gì, lúc mấy giờ.",
+   "giay": 4.01
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bộ chạy hàng loạt ghi tiến độ vào một file, nhìn là biết làm tới đâu.",
+   "doc": "Bộ chạy hàng loạt ghi tiến độ vào một file, nhìn là biết làm tới đâu.",
+   "giay": 4.33
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có cần đọc hằng ngày?",
+   "doc": "Có cần đọc hằng ngày?",
+   "giay": 1.6
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không cần. Có lỗi thì mở ra, tìm dòng cuối trước khi hỏng.",
+   "doc": "Không cần. Có lỗi thì mở ra, tìm dòng cuối trước khi hỏng.",
+   "giay": 3.47
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần hệ thống AI dễ theo dõi, nhắn CoreSol.",
+   "doc": "Cần hệ thống ây ai dễ theo dõi, nhắn Co Sôn.",
+   "giay": 3.36
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.81
+  }
+ ]
+}

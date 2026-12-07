@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm với AI nhiều vậy, anh rút ra bài học gì?",
+   "doc": "Làm với ây ai nhiều vậy, anh rút ra bài học gì?",
+   "giay": 3.42
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hơn 1 nghìn giờ dùng Claude Code có hơn 1,4 triệu lượt xem. Người ta thích nghe bài học thật.",
+   "doc": "Video hơn một nghìn giờ dùng Claude Code có hơn một phẩy bốn triệu lượt xem. Người ta thích nghe bài học thật.",
+   "giay": 6.43
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Một: mẫu trước, loạt sau. Hai: số liệu phải có nguồn. Ba: sửa là ghi luật.",
+   "doc": "Một: mẫu trước, loạt sau. Hai: số liệu phải có nguồn. Ba: sửa là ghi luật.",
+   "giay": 5.75
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Tiếp đi anh.",
+   "doc": "Tiếp đi anh.",
+   "giay": 0.95
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bốn: luật quan trọng phải có cổng kiểm. Năm: không phụ thuộc một hãng. Sáu: việc một chiều người duyệt.",
+   "doc": "Bốn: luật quan trọng phải có cổng kiểm. Năm: không phụ thuộc một hãng. Sáu: việc một chiều người duyệt.",
+   "giay": 6.35
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bảy: luôn bàn giao. Tám: đặt trần chi phí. Chín: kiểm trên điện thoại. Mười: bỏ cái không ra việc.",
+   "doc": "Bảy: luôn bàn giao. Tám: đặt trần chi phí. Chín: kiểm trên điện thoại. Mười: bỏ cái không ra việc.",
+   "giay": 7.5
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Bài nào quan trọng nhất?",
+   "doc": "Bài nào quan trọng nhất?",
+   "giay": 1.6
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mẫu trước, loạt sau. Nó cứu mình khỏi nhiều lỗi nhất.",
+   "doc": "Mẫu trước, loạt sau. Nó cứu mình khỏi nhiều lỗi nhất.",
+   "giay": 3.39
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần áp các bài học này vào công ty, tìm CoreSol.",
+   "doc": "Cần áp các bài học này vào công ty, tìm Co Sôn.",
+   "giay": 3.55
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.25
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Chatbot báo sai giá cho khách thì xử lý sao anh?",
+   "doc": "Chatbot báo sai giá cho khách thì xử lý sao anh?",
+   "giay": 3.68
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dựng chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Bot bán hàng đang rất hot.",
+   "doc": "Video dựng chatbot Zalo bằng ntámn có hơn một trăm bảy mươi nghìn lượt xem. Bot bán hàng đang rất hot.",
+   "giay": 7.73
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bot nhớ giá cũ, hoặc tự làm tròn. Khách chụp lại là thành cam kết.",
+   "doc": "Bot nhớ giá cũ, hoặc tự làm tròn. Khách chụp lại là thành cam kết.",
+   "giay": 4.37
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Chặn thế nào?",
+   "doc": "Chặn thế nào?",
+   "giay": 1.12
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cổng tiền: mọi con số tiền trong câu trả lời phải khớp bảng giá hiện tại.",
+   "doc": "Cổng tiền: mọi con số tiền trong câu trả lời phải khớp bảng giá hiện tại.",
+   "giay": 4.34
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Thêm 20 câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy.",
+   "doc": "Thêm hai mươi câu bẫy chạy lại mỗi lần đổi bot. Sai một câu là chưa cho chạy.",
+   "giay": 5.52
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Lỡ báo sai rồi?",
+   "doc": "Lỡ báo sai rồi?",
+   "giay": 1.52
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Người liên hệ khách ngay, xin lỗi rõ ràng, rồi thêm câu đó vào bộ bẫy.",
+   "doc": "Người liên hệ khách ngay, xin lỗi rõ ràng, rồi thêm câu đó vào bộ bẫy.",
+   "giay": 4.26
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chatbot không sai giá, nhắn CoreSol.",
+   "doc": "Cần chatbot không sai giá, nhắn Co Sôn.",
+   "giay": 3.26
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.54
+  }
+ ]
+}

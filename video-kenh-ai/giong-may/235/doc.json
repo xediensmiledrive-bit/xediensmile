@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Làm xong web đẹp trên máy tính mà điện thoại vỡ hết, anh gặp chưa?",
+   "doc": "Làm xong web đẹp trên máy tính mà điện thoại vỡ hết, anh gặp chưa?",
+   "giay": 5.28
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video thiết kế website tự động bằng AI có gần 70 nghìn lượt xem. Làm nhanh thì dễ quên kiểm.",
+   "doc": "Video thiết kế website tự động bằng ây ai có gần bảy mươi nghìn lượt xem. Làm nhanh thì dễ quên kiểm.",
+   "giay": 6.78
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Phần lớn khách xem bằng điện thoại. Không kiểm là mất khách.",
+   "doc": "Phần lớn khách xem bằng điện thoại. Không kiểm là mất khách.",
+   "giay": 3.18
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Kiểm thế nào nhanh?",
+   "doc": "Kiểm thế nào nhanh?",
+   "giay": 1.84
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cho máy chụp trang ở khung điện thoại trước khi giao.",
+   "doc": "Cho máy chụp trang ở khung điện thoại trước khi giao.",
+   "giay": 2.81
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Clip kênh này cũng vậy: khung dọc, chữ to, phụ đề không bị nút che.",
+   "doc": "Clip kênh này cũng vậy: khung dọc, chữ to, phụ đề không bị nút che.",
+   "giay": 4.37
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Anh từng bị nút che chữ à?",
+   "doc": "Anh từng bị nút che chữ à?",
+   "giay": 1.84
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Có. Một khuôn để mũi tên đè lên phụ đề. Sửa xong mới chạy loạt.",
+   "doc": "Có. Một khuôn để mũi tên đè lên phụ đề. Sửa xong mới chạy loạt.",
+   "giay": 4.54
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần web và video chuẩn điện thoại, nhắn CoreSol.",
+   "doc": "Cần web và video chuẩn điện thoại, nhắn Co Sôn.",
+   "giay": 3.74
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.62
+  }
+ ]
+}
