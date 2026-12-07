@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Phần mềm nội bộ của công ty có nối AI được không anh?",
+   "doc": "Phần mềm nội bộ của công ty có nối ây ai được không anh?",
+   "giay": 4.03
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hỏi MCP có thay API không, giải thích dễ hiểu, có hơn 70 nghìn lượt xem.",
+   "doc": "Video hỏi MCP có thay A P I không, giải thích dễ hiểu, có hơn bảy mươi nghìn lượt xem.",
+   "giay": 6.03
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video giải thích MCP và cách nối máy chủ MCP cũng hơn 60 nghìn.",
+   "doc": "Video giải thích MCP và cách nối máy chủ MCP cũng hơn sáu mươi nghìn.",
+   "giay": 5.53
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Tự dựng có khó không?",
+   "doc": "Tự dựng có khó không?",
+   "giay": 1.6
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nếu phần mềm có API, một MCP nhỏ chỉ là lớp bọc vài chức năng đọc.",
+   "doc": "Nếu phần mềm có A P I, một MCP nhỏ chỉ là lớp bọc vài chức năng đọc.",
+   "giay": 5.28
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bắt đầu bằng quyền chỉ đọc: doanh thu, tồn kho, đơn hàng.",
+   "doc": "Bắt đầu bằng quyền chỉ đọc: doanh thu, tồn kho, đơn hàng.",
+   "giay": 3.76
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Khi nào cho AI ghi?",
+   "doc": "Khi nào cho ây ai ghi?",
+   "giay": 1.68
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khi đọc đã chạy ổn, và việc ghi có người duyệt hoặc có cổng kiểm.",
+   "doc": "Khi đọc đã chạy ổn, và việc ghi có người duyệt hoặc có cổng kiểm.",
+   "giay": 4.16
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần nối AI với phần mềm nội bộ, tìm CoreSol.",
+   "doc": "Cần nối ây ai với phần mềm nội bộ, tìm Co Sôn.",
+   "giay": 3.61
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 3.01
+  }
+ ]
+}

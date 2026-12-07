@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Biến ảnh tĩnh thành nhân vật hoạt hình biết nói, làm sao anh?",
+   "doc": "Biến ảnh tĩnh thành nhân vật hoạt hình biết nói, làm sao anh?",
+   "giay": 5.75
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video tạo nhân vật hoạt hình nói chuyện bằng AI miễn phí có hơn 620 nghìn lượt xem.",
+   "doc": "Video tạo nhân vật hoạt hình nói chuyện bằng ây ai miễn phí có hơn sáu trăm hai mươi nghìn lượt xem.",
+   "giay": 6.04
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cách chung: ảnh nhân vật, file giọng, công cụ khớp khẩu hình.",
+   "doc": "Cách chung: ảnh nhân vật, file giọng, công cụ khớp khẩu hình.",
+   "giay": 3.58
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Giọng lấy ở đâu?",
+   "doc": "Giọng lấy ở đâu?",
+   "giay": 2.24
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Như kênh này: VieNeu đọc tiếng Việt trên máy nhà, hai giọng nam nữ.",
+   "doc": "Như kênh này: Vi Niu đọc tiếng Việt trên máy nhà, hai giọng nam nữ.",
+   "giay": 3.77
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nhân vật hoạt hình riêng còn giúp tránh luật video AI lặp khuôn.",
+   "doc": "Nhân vật hoạt hình riêng còn giúp tránh luật video ây ai lặp khuôn.",
+   "giay": 3.33
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có nên dùng ảnh người thật?",
+   "doc": "Có nên dùng ảnh người thật?",
+   "giay": 1.76
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Không, trừ khi có đồng ý. Tự vẽ nhân vật là chắc nhất.",
+   "doc": "Không, trừ khi có đồng ý. Tự vẽ nhân vật là chắc nhất.",
+   "giay": 3.8
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần nhân vật hoạt hình cho thương hiệu, nhắn CoreSol.",
+   "doc": "Cần nhân vật hoạt hình cho thương hiệu, nhắn Co Sôn.",
+   "giay": 4.28
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.62
+  }
+ ]
+}

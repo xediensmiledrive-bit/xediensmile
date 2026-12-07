@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Thấy người bỏ ChatGPT sang Gemini, người sang Claude, em nên theo ai anh?",
+   "doc": "Thấy người bỏ ChatGPT sang Gemini, người sang Claude, em nên theo ai anh?",
+   "giay": 6.31
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video vì sao nhiều người bỏ ChatGPT sang Gemini có hơn 280 nghìn lượt xem.",
+   "doc": "Video vì sao nhiều người bỏ ChatGPT sang Gemini có hơn hai trăm tám mươi nghìn lượt xem.",
+   "giay": 6.29
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video thử cả ba để bạn khỏi thử có hơn 210 nghìn.",
+   "doc": "Video thử cả ba để bạn khỏi thử có hơn hai trăm mười nghìn.",
+   "giay": 3.4
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy chọn sao?",
+   "doc": "Vậy chọn sao?",
+   "giay": 1.36
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Đừng theo người. Theo việc của bạn và thử cùng một đề.",
+   "doc": "Đừng theo người. Theo việc của bạn và thử cùng một đề.",
+   "giay": 3.39
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình dùng Claude Code cho dây chuyền, Gemini cho tài liệu Google, ChatGPT cho ảnh.",
+   "doc": "Mình dùng Claude Code cho dây chuyền, Gemini cho tài liệu Google, ChatGPT cho ảnh.",
+   "giay": 5.74
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Dùng nhiều có tốn không?",
+   "doc": "Dùng nhiều có tốn không?",
+   "giay": 1.68
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Bản miễn phí đủ cho nhiều việc. Chỉ trả cho cái bạn dùng nặng nhất.",
+   "doc": "Bản miễn phí đủ cho nhiều việc. Chỉ trả cho cái bạn dùng nặng nhất.",
+   "giay": 3.8
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần chọn AI cho từng việc, tìm CoreSol.",
+   "doc": "Cần chọn ây ai cho từng việc, tìm Co Sôn.",
+   "giay": 3.08
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.76
+  }
+ ]
+}

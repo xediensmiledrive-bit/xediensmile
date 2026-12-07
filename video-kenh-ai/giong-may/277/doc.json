@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Khách đặt lịch qua Zalo lộn xộn quá, AI giúp được không anh?",
+   "doc": "Khách đặt lịch qua Zalo lộn xộn quá, ây ai giúp được không anh?",
+   "giay": 4.44
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video chatbot Zalo bằng n8n có hơn 170 nghìn lượt xem. Đặt lịch là việc hay làm nhất.",
+   "doc": "Video chatbot Zalo bằng ntámn có hơn một trăm bảy mươi nghìn lượt xem. Đặt lịch là việc hay làm nhất.",
+   "giay": 6.69
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video hẹn giờ cho AI tự chạy việc cũng hơn 20 nghìn.",
+   "doc": "Video hẹn giờ cho ây ai tự chạy việc cũng hơn hai mươi nghìn.",
+   "giay": 3.65
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Quy trình thế nào?",
+   "doc": "Quy trình thế nào?",
+   "giay": 1.92
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khách nhắn, AI hỏi ngày giờ, kiểm lịch trống, ghi vào lịch, nhắc trước một ngày.",
+   "doc": "Khách nhắn, ây ai hỏi ngày giờ, kiểm lịch trống, ghi vào lịch, nhắc trước một ngày.",
+   "giay": 4.84
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Javis có lịch nhắc sẵn, nhưng chỉ tạo khi lịch và kênh báo đã nối đủ.",
+   "doc": "Javis có lịch nhắc sẵn, nhưng chỉ tạo khi lịch và kênh báo đã nối đủ.",
+   "giay": 4.83
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Trùng lịch thì sao?",
+   "doc": "Trùng lịch thì sao?",
+   "giay": 1.68
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "AI đề xuất giờ khác, không tự dời lịch khách đã chốt.",
+   "doc": "ây ai đề xuất giờ khác, không tự dời lịch khách đã chốt.",
+   "giay": 3.52
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần đặt lịch tự động qua Zalo, nhắn CoreSol.",
+   "doc": "Cần đặt lịch tự động qua Zalo, nhắn Co Sôn.",
+   "giay": 3.38
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+   "doc": "Mình là Khám Phá ây ai, hẹn bạn clip sau.",
+   "giay": 2.76
+  }
+ ]
+}

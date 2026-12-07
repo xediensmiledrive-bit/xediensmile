@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "Em dùng Gemini hằng ngày, còn tính năng gì em bỏ sót không anh?",
+   "doc": "Em dùng Gemini hằng ngày, còn tính năng gì em bỏ sót không anh?",
+   "giay": 4.38
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video bạn chỉ mới dùng 20% tính năng Gemini có hơn 100 nghìn lượt xem.",
+   "doc": "Video bạn chỉ mới dùng hai mươi phần trăm tính năng Gemini có hơn một trăm nghìn lượt xem.",
+   "giay": 5.23
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Phần nhiều người bỏ sót: đọc file dài, nghiên cứu sâu, và nối với Google Drive.",
+   "doc": "Phần nhiều người bỏ sót: đọc file dài, nghiên cứu sâu, và nối với Google Drive.",
+   "giay": 5.33
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Nghiên cứu sâu là gì?",
+   "doc": "Nghiên cứu sâu là gì?",
+   "giay": 1.68
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Nó tự tìm nhiều nguồn và viết báo cáo có link. Bạn vẫn phải bấm kiểm vài link.",
+   "doc": "Nó tự tìm nhiều nguồn và viết báo cáo có link. Bạn vẫn phải bấm kiểm vài link.",
+   "giay": 4.74
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Muốn dùng mô hình Gemini cho lập trình thì đi qua Antigravity CLI hoặc API, vì Gemini CLI đã bị cắt gói cá nhân.",
+   "doc": "Muốn dùng mô hình Gemini cho lập trình thì đi qua Antigravity CLI hoặc A P I, vì Gemini CLI đã bị cắt gói cá nhân.",
+   "giay": 10.24
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Vậy chọn Gemini khi nào?",
+   "doc": "Vậy chọn Gemini khi nào?",
+   "giay": 2.08
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khi tài liệu nằm trong Google, và cần tóm nhanh.",
+   "doc": "Khi tài liệu nằm trong Google, và cần tóm nhanh.",
+   "giay": 2.77
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần tận dụng hết AI trong công ty, tìm CoreSol.",
+   "doc": "Cần tận dụng hết ây ai trong công ty, tìm Co Sôn.",
+   "giay": 3.76
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+   "doc": "Khám Phá ây ai, chuyện thật về ây ai mỗi ngày.",
+   "giay": 2.6
+  }
+ ]
+}

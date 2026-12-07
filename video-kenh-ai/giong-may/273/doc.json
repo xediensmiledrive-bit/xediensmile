@@ -1,0 +1,78 @@
+{
+ "giong": {
+  "nam": "anh Tuấn (clone)",
+  "nu": "Mỹ Duyên"
+ },
+ "cau": [
+  {
+   "so": 1,
+   "giong": "Mỹ Duyên",
+   "goc": "AI làm việc với Google Sheets của công ty được tới đâu anh?",
+   "doc": "ây ai làm việc với Google Sheets của công ty được tới đâu anh?",
+   "giay": 4.52
+  },
+  {
+   "so": 2,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video dùng AI trong Google Sheets làm việc thông minh hơn có hơn 120 nghìn lượt xem.",
+   "doc": "Video dùng ây ai trong Google Sheets làm việc thông minh hơn có hơn một trăm hai mươi nghìn lượt xem.",
+   "giay": 6.35
+  },
+  {
+   "so": 3,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn 65 nghìn.",
+   "doc": "Video nối Gemini với Sheets làm bảng điều khiển trực tiếp cũng hơn sáu mươi lăm nghìn.",
+   "giay": 4.81
+  },
+  {
+   "so": 4,
+   "giong": "Mỹ Duyên",
+   "goc": "Việc nào làm được?",
+   "doc": "Việc nào làm được?",
+   "giay": 2.24
+  },
+  {
+   "so": 5,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Viết công thức, làm sạch dữ liệu, tóm tắt bảng, vẽ biểu đồ.",
+   "doc": "Viết công thức, làm sạch dữ liệu, tóm tắt bảng, vẽ biểu đồ.",
+   "giay": 4.12
+  },
+  {
+   "so": 6,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Báo cáo tuần thì cho AI đọc bảng, so với tuần trước, viết ba dòng nhận xét.",
+   "doc": "Báo cáo tuần thì cho ây ai đọc bảng, so với tuần trước, viết ba dòng nhận xét.",
+   "giay": 4.82
+  },
+  {
+   "so": 7,
+   "giong": "Mỹ Duyên",
+   "goc": "Có sợ AI sửa sai dữ liệu?",
+   "doc": "Có sợ ây ai sửa sai dữ liệu?",
+   "giay": 2.28
+  },
+  {
+   "so": 8,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Cho AI quyền xem, viết kết quả ra trang mới. Bảng gốc giữ nguyên.",
+   "doc": "Cho ây ai quyền xem, viết kết quả ra trang mới. Bảng gốc giữ nguyên.",
+   "giay": 4.09
+  },
+  {
+   "so": 9,
+   "giong": "Mỹ Duyên",
+   "goc": "Cần tự động báo cáo từ Sheets, nhắn CoreSol.",
+   "doc": "Cần tự động báo cáo từ Sheets, nhắn Co Sôn.",
+   "giay": 3.24
+  },
+  {
+   "so": 10,
+   "giong": "anh Tuấn (clone)",
+   "goc": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+   "doc": "Theo dõi Khám Phá ây ai để xem tiếp nhé.",
+   "giay": 2.82
+  }
+ ]
+}
