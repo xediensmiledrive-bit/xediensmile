@@ -294,3 +294,166 @@ Node.js v24.19.0
 - 07/12 07:20:02  ✅ tkt-216 xong: 29.9 giây, -14.9 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 54 giây)
 - 07/12 07:21:14  ✅ tkt-217 xong: 26.3 giây, -15.0 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 69 giây)
 - 07/12 07:22:25  ✅ tkt-218 xong: 30.6 giây, -15.2 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 70 giây)
+- 07/12 07:24:37  ✅ tkt-219 xong: 30.4 giây, -15.0 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 130 giây)
+- 07/12 07:25:31  ✅ tkt-220 xong: 27.5 giây, -14.8 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 51 giây)
+- 07/12 07:26:39  ✅ tkt-221 xong: 27.8 giây, -14.8 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 65 giây)
+- 07/12 07:29:26  ✅ tkt-222 xong: 29.8 giây, -14.6 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 165 giây)
+- 07/12 07:30:10  ✅ tkt-223 xong: 26.3 giây, -15.1 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 43 giây)
+- 07/12 07:31:09  ✅ tkt-224 xong: 29.1 giây, -15.0 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 57 giây)
+- 07/12 07:33:27  ✅ tkt-225 xong: 29.0 giây, -15.1 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 135 giây)
+- 07/12 07:34:29  ✅ tkt-226 xong: 29.2 giây, -14.8 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 58 giây)
+- 07/12 07:35:48  ✅ tkt-227 xong: 27.3 giây, -14.7 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 76 giây)
+- 07/12 07:36:47  ✅ tkt-228 xong: 25.8 giây, -15.1 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 58 giây)
+- 07/12 07:39:07  ✅ tkt-229 xong: 29.0 giây, -15.2 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 136 giây)
+- 07/12 07:39:58  ✅ tkt-230 xong: 29.5 giây, -14.9 LUFS, khuôn 02-bang-trang / K1 Thầy giảng (dựng 48 giây)
+- 07/12 07:41:00  ✅ tkt-231 xong: 29.0 giây, -14.9 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 58 giây)
+- 07/12 07:43:09  ✅ tkt-232 xong: 30.0 giây, -14.6 LUFS, khuôn 04-giay-cat / K2 Tình huống (dựng 128 giây)
+- 07/12 07:44:21  ✅ tkt-233 xong: 28.6 giây, -15.1 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 71 giây)
+- 07/12 07:44:37  ✅ tkt-100 xong (soát lại sau khi dừng máy): 31.6 giây, -14.9 LUFS
+- 07/12 07:44:38  ✅ tkt-101 xong (soát lại sau khi dừng máy): 29.6 giây, -14.7 LUFS
+- 07/12 07:44:38  ✅ tkt-102 xong (soát lại sau khi dừng máy): 30.1 giây, -14.8 LUFS
+- 07/12 07:44:39  ✅ tkt-103 xong (soát lại sau khi dừng máy): 30.5 giây, -15.1 LUFS
+- 07/12 07:44:40  ✅ tkt-104 xong (soát lại sau khi dừng máy): 34.8 giây, -15.1 LUFS
+- 07/12 07:44:40  ✅ tkt-105 xong (soát lại sau khi dừng máy): 33.0 giây, -15.0 LUFS
+- 07/12 07:44:41  ✅ tkt-106 xong (soát lại sau khi dừng máy): 28.2 giây, -14.9 LUFS
+- 07/12 07:44:42  ✅ tkt-107 xong (soát lại sau khi dừng máy): 31.4 giây, -14.3 LUFS
+- 07/12 07:44:42  ✅ tkt-108 xong (soát lại sau khi dừng máy): 29.4 giây, -15.2 LUFS
+- 07/12 07:44:43  ✅ tkt-109 xong (soát lại sau khi dừng máy): 28.0 giây, -15.4 LUFS
+- 07/12 07:44:44  ✅ tkt-110 xong (soát lại sau khi dừng máy): 30.4 giây, -14.7 LUFS
+- 07/12 07:44:44  ✅ tkt-111 xong (soát lại sau khi dừng máy): 28.9 giây, -14.8 LUFS
+- 07/12 07:44:45  ✅ tkt-112 xong (soát lại sau khi dừng máy): 29.6 giây, -14.6 LUFS
+- 07/12 07:44:45  ✅ tkt-113 xong (soát lại sau khi dừng máy): 29.6 giây, -14.8 LUFS
+- 07/12 07:44:46  ✅ tkt-114 xong (soát lại sau khi dừng máy): 26.9 giây, -15.2 LUFS
+- 07/12 07:44:46  ✅ tkt-115 xong (soát lại sau khi dừng máy): 27.5 giây, -15.0 LUFS
+- 07/12 07:44:47  ✅ tkt-116 xong (soát lại sau khi dừng máy): 27.7 giây, -15.0 LUFS
+- 07/12 07:44:48  ✅ tkt-117 xong (soát lại sau khi dừng máy): 25.4 giây, -15.1 LUFS
+- 07/12 07:44:48  ✅ tkt-118 xong (soát lại sau khi dừng máy): 26.9 giây, -15.1 LUFS
+- 07/12 07:44:49  ✅ tkt-119 xong (soát lại sau khi dừng máy): 33.7 giây, -14.7 LUFS
+- 07/12 07:44:49  ✅ tkt-120 xong (soát lại sau khi dừng máy): 29.4 giây, -14.8 LUFS
+- 07/12 07:44:50  ✅ tkt-121 xong (soát lại sau khi dừng máy): 28.2 giây, -15.2 LUFS
+- 07/12 07:44:51  ✅ tkt-122 xong (soát lại sau khi dừng máy): 27.0 giây, -14.7 LUFS
+- 07/12 07:44:51  ✅ tkt-123 xong (soát lại sau khi dừng máy): 29.2 giây, -15.0 LUFS
+- 07/12 07:44:52  ✅ tkt-124 xong (soát lại sau khi dừng máy): 27.5 giây, -14.9 LUFS
+- 07/12 07:44:52  ✅ tkt-125 xong (soát lại sau khi dừng máy): 28.2 giây, -14.8 LUFS
+- 07/12 07:44:53  ✅ tkt-126 xong (soát lại sau khi dừng máy): 29.1 giây, -14.9 LUFS
+- 07/12 07:44:54  ✅ tkt-127 xong (soát lại sau khi dừng máy): 28.3 giây, -15.1 LUFS
+- 07/12 07:44:54  ✅ tkt-128 xong (soát lại sau khi dừng máy): 28.1 giây, -14.9 LUFS
+- 07/12 07:44:55  ✅ tkt-129 xong (soát lại sau khi dừng máy): 26.7 giây, -14.9 LUFS
+- 07/12 07:44:56  ✅ tkt-130 xong (soát lại sau khi dừng máy): 31.0 giây, -14.7 LUFS
+- 07/12 07:44:56  ✅ tkt-131 xong (soát lại sau khi dừng máy): 29.2 giây, -14.8 LUFS
+- 07/12 07:44:57  ✅ tkt-132 xong (soát lại sau khi dừng máy): 30.6 giây, -15.0 LUFS
+- 07/12 07:44:57  ✅ tkt-133 xong (soát lại sau khi dừng máy): 32.2 giây, -14.6 LUFS
+- 07/12 07:44:58  ✅ tkt-134 xong (soát lại sau khi dừng máy): 28.3 giây, -15.3 LUFS
+- 07/12 07:44:59  ✅ tkt-135 xong (soát lại sau khi dừng máy): 25.9 giây, -15.2 LUFS
+- 07/12 07:44:59  ✅ tkt-136 xong (soát lại sau khi dừng máy): 30.5 giây, -14.9 LUFS
+- 07/12 07:45:00  ✅ tkt-137 xong (soát lại sau khi dừng máy): 31.3 giây, -14.8 LUFS
+- 07/12 07:45:01  ✅ tkt-138 xong (soát lại sau khi dừng máy): 29.4 giây, -14.9 LUFS
+- 07/12 07:45:01  ✅ tkt-139 xong (soát lại sau khi dừng máy): 29.9 giây, -15.1 LUFS
+- 07/12 07:45:02  ✅ tkt-140 xong (soát lại sau khi dừng máy): 31.6 giây, -14.9 LUFS
+- 07/12 07:45:02  ✅ tkt-141 xong (soát lại sau khi dừng máy): 31.1 giây, -14.9 LUFS
+- 07/12 07:45:03  ✅ tkt-142 xong (soát lại sau khi dừng máy): 28.0 giây, -14.8 LUFS
+- 07/12 07:45:04  ✅ tkt-143 xong (soát lại sau khi dừng máy): 30.0 giây, -14.9 LUFS
+- 07/12 07:45:05  ✅ tkt-144 xong (soát lại sau khi dừng máy): 30.9 giây, -14.9 LUFS
+- 07/12 07:45:05  ✅ tkt-145 xong (soát lại sau khi dừng máy): 28.0 giây, -15.1 LUFS
+- 07/12 07:45:06  ✅ tkt-146 xong (soát lại sau khi dừng máy): 29.6 giây, -15.0 LUFS
+- 07/12 07:45:07  ✅ tkt-147 xong (soát lại sau khi dừng máy): 30.8 giây, -14.7 LUFS
+- 07/12 07:45:07  ✅ tkt-148 xong (soát lại sau khi dừng máy): 30.0 giây, -15.0 LUFS
+- 07/12 07:45:08  ✅ tkt-149 xong (soát lại sau khi dừng máy): 29.5 giây, -14.7 LUFS
+- 07/12 07:45:09  ✅ tkt-150 xong (soát lại sau khi dừng máy): 30.0 giây, -15.1 LUFS
+- 07/12 07:45:09  ✅ tkt-151 xong (soát lại sau khi dừng máy): 28.7 giây, -14.7 LUFS
+- 07/12 07:45:10  ✅ tkt-152 xong (soát lại sau khi dừng máy): 24.5 giây, -14.9 LUFS
+- 07/12 07:45:11  ✅ tkt-153 xong (soát lại sau khi dừng máy): 29.3 giây, -14.6 LUFS
+- 07/12 07:45:12  ✅ tkt-156 xong (soát lại sau khi dừng máy): 30.7 giây, -14.6 LUFS
+- 07/12 07:45:12  ✅ tkt-157 xong (soát lại sau khi dừng máy): 28.4 giây, -14.7 LUFS
+- 07/12 07:45:13  ✅ tkt-158 xong (soát lại sau khi dừng máy): 29.2 giây, -14.5 LUFS
+- 07/12 07:45:13  ✅ tkt-159 xong (soát lại sau khi dừng máy): 29.2 giây, -14.9 LUFS
+- 07/12 07:45:14  ✅ tkt-160 xong (soát lại sau khi dừng máy): 33.4 giây, -14.6 LUFS
+- 07/12 07:45:15  ✅ tkt-161 xong (soát lại sau khi dừng máy): 28.6 giây, -15.2 LUFS
+- 07/12 07:45:15  ✅ tkt-162 xong (soát lại sau khi dừng máy): 30.7 giây, -15.1 LUFS
+- 07/12 07:45:16  ✅ tkt-163 xong (soát lại sau khi dừng máy): 27.4 giây, -15.1 LUFS
+- 07/12 07:45:17  ✅ tkt-164 xong (soát lại sau khi dừng máy): 31.4 giây, -14.9 LUFS
+- 07/12 07:45:17  ✅ tkt-165 xong (soát lại sau khi dừng máy): 29.7 giây, -14.8 LUFS
+- 07/12 07:45:18  ✅ tkt-166 xong (soát lại sau khi dừng máy): 28.4 giây, -15.0 LUFS
+- 07/12 07:45:19  ✅ tkt-167 xong (soát lại sau khi dừng máy): 25.7 giây, -15.0 LUFS
+- 07/12 07:45:19  ✅ tkt-168 xong (soát lại sau khi dừng máy): 31.2 giây, -14.5 LUFS
+- 07/12 07:45:20  ✅ tkt-169 xong (soát lại sau khi dừng máy): 28.5 giây, -15.0 LUFS
+- 07/12 07:45:20  ✅ tkt-170 xong (soát lại sau khi dừng máy): 29.5 giây, -15.0 LUFS
+- 07/12 07:45:21  ✅ tkt-171 xong (soát lại sau khi dừng máy): 29.9 giây, -15.0 LUFS
+- 07/12 07:45:22  ✅ tkt-172 xong (soát lại sau khi dừng máy): 25.8 giây, -14.9 LUFS
+- 07/12 07:45:22  ✅ tkt-173 xong (soát lại sau khi dừng máy): 30.4 giây, -14.7 LUFS
+- 07/12 07:45:23  ✅ tkt-174 xong (soát lại sau khi dừng máy): 28.9 giây, -14.9 LUFS
+- 07/12 07:45:24  ✅ tkt-175 xong (soát lại sau khi dừng máy): 28.5 giây, -14.9 LUFS
+- 07/12 07:45:25  ✅ tkt-176 xong (soát lại sau khi dừng máy): 31.0 giây, -15.2 LUFS
+- 07/12 07:45:26  ✅ tkt-177 xong (soát lại sau khi dừng máy): 31.0 giây, -15.0 LUFS
+- 07/12 07:45:26  ✅ tkt-178 xong (soát lại sau khi dừng máy): 32.1 giây, -14.8 LUFS
+- 07/12 07:45:27  ✅ tkt-180 xong (soát lại sau khi dừng máy): 26.6 giây, -14.8 LUFS
+- 07/12 07:45:27  ✅ tkt-181 xong (soát lại sau khi dừng máy): 28.4 giây, -15.0 LUFS
+- 07/12 07:45:28  ✅ tkt-182 xong (soát lại sau khi dừng máy): 31.0 giây, -15.0 LUFS
+- 07/12 07:45:29  ✅ tkt-183 xong (soát lại sau khi dừng máy): 30.8 giây, -14.8 LUFS
+- 07/12 07:45:30  ✅ tkt-184 xong (soát lại sau khi dừng máy): 29.6 giây, -15.0 LUFS
+- 07/12 07:45:31  ✅ tkt-185 xong (soát lại sau khi dừng máy): 27.3 giây, -14.7 LUFS
+- 07/12 07:45:31  ✅ tkt-186 xong (soát lại sau khi dừng máy): 33.1 giây, -14.6 LUFS
+- 07/12 07:45:32  ✅ tkt-187 xong (soát lại sau khi dừng máy): 29.1 giây, -15.1 LUFS
+- 07/12 07:45:33  ✅ tkt-188 xong (soát lại sau khi dừng máy): 31.8 giây, -15.0 LUFS
+- 07/12 07:45:34  ✅ tkt-189 xong (soát lại sau khi dừng máy): 30.1 giây, -14.8 LUFS
+- 07/12 07:45:34  ✅ tkt-190 xong (soát lại sau khi dừng máy): 28.8 giây, -14.8 LUFS
+- 07/12 07:45:35  ✅ tkt-191 xong (soát lại sau khi dừng máy): 30.4 giây, -14.9 LUFS
+- 07/12 07:45:36  ✅ tkt-192 xong (soát lại sau khi dừng máy): 26.5 giây, -15.0 LUFS
+- 07/12 07:45:36  ✅ tkt-193 xong (soát lại sau khi dừng máy): 29.9 giây, -14.9 LUFS
+- 07/12 07:45:37  ✅ tkt-194 xong (soát lại sau khi dừng máy): 34.3 giây, -15.1 LUFS
+- 07/12 07:45:38  ✅ tkt-195 xong (soát lại sau khi dừng máy): 30.5 giây, -15.1 LUFS
+- 07/12 07:45:39  ✅ tkt-196 xong (soát lại sau khi dừng máy): 29.5 giây, -15.2 LUFS
+- 07/12 07:45:40  ✅ tkt-197 xong (soát lại sau khi dừng máy): 30.0 giây, -14.8 LUFS
+- 07/12 07:45:40  ✅ tkt-198 xong (soát lại sau khi dừng máy): 32.4 giây, -15.0 LUFS
+- 07/12 07:45:41  ✅ tkt-199 xong (soát lại sau khi dừng máy): 33.5 giây, -14.7 LUFS
+- 07/12 07:45:41  ✅ tkt-200 xong (soát lại sau khi dừng máy): 26.4 giây, -14.8 LUFS
+- 07/12 07:45:42  ✅ tkt-201 xong (soát lại sau khi dừng máy): 27.4 giây, -15.1 LUFS
+- 07/12 07:45:43  ✅ tkt-202 xong (soát lại sau khi dừng máy): 32.8 giây, -15.1 LUFS
+- 07/12 07:45:44  ✅ tkt-203 xong (soát lại sau khi dừng máy): 25.1 giây, -14.8 LUFS
+- 07/12 07:45:44  ✅ tkt-204 xong (soát lại sau khi dừng máy): 32.4 giây, -15.0 LUFS
+- 07/12 07:45:45  ✅ tkt-205 xong (soát lại sau khi dừng máy): 25.5 giây, -15.2 LUFS
+- 07/12 07:45:46  ✅ tkt-206 xong (soát lại sau khi dừng máy): 30.9 giây, -14.8 LUFS
+- 07/12 07:45:46  ✅ tkt-207 xong (soát lại sau khi dừng máy): 30.4 giây, -14.7 LUFS
+- 07/12 07:45:47  ✅ tkt-208 xong (soát lại sau khi dừng máy): 29.7 giây, -14.9 LUFS
+- 07/12 07:45:47  ✅ tkt-209 xong (soát lại sau khi dừng máy): 29.7 giây, -15.2 LUFS
+- 07/12 07:45:48  ✅ tkt-210 xong (soát lại sau khi dừng máy): 24.9 giây, -15.3 LUFS
+- 07/12 07:45:49  ✅ tkt-211 xong (soát lại sau khi dừng máy): 31.1 giây, -14.9 LUFS
+- 07/12 07:45:49  ✅ tkt-212 xong (soát lại sau khi dừng máy): 27.9 giây, -14.9 LUFS
+- 07/12 07:45:50  ✅ tkt-213 xong (soát lại sau khi dừng máy): 28.7 giây, -15.1 LUFS
+- 07/12 07:45:50  ✅ tkt-214 xong (soát lại sau khi dừng máy): 26.4 giây, -14.8 LUFS
+- 07/12 07:45:51  ✅ tkt-215 xong (soát lại sau khi dừng máy): 28.9 giây, -14.8 LUFS
+- 07/12 07:45:51  ✅ tkt-216 xong (soát lại sau khi dừng máy): 29.9 giây, -14.9 LUFS
+- 07/12 07:45:52  ✅ tkt-217 xong (soát lại sau khi dừng máy): 26.3 giây, -15.0 LUFS
+- 07/12 07:45:53  ✅ tkt-218 xong (soát lại sau khi dừng máy): 30.6 giây, -15.2 LUFS
+- 07/12 07:45:53  ✅ tkt-219 xong (soát lại sau khi dừng máy): 30.4 giây, -15.0 LUFS
+- 07/12 07:45:54  ✅ tkt-220 xong (soát lại sau khi dừng máy): 27.5 giây, -14.8 LUFS
+- 07/12 07:45:55  ✅ tkt-221 xong (soát lại sau khi dừng máy): 27.8 giây, -14.8 LUFS
+- 07/12 07:45:55  ✅ tkt-222 xong (soát lại sau khi dừng máy): 29.8 giây, -14.6 LUFS
+- 07/12 07:45:56  ✅ tkt-223 xong (soát lại sau khi dừng máy): 26.3 giây, -15.1 LUFS
+- 07/12 07:45:57  ✅ tkt-224 xong (soát lại sau khi dừng máy): 29.1 giây, -15.0 LUFS
+- 07/12 07:45:58  ✅ tkt-225 xong (soát lại sau khi dừng máy): 29.0 giây, -15.1 LUFS
+- 07/12 07:45:59  ✅ tkt-226 xong (soát lại sau khi dừng máy): 29.2 giây, -14.8 LUFS
+- 07/12 07:45:59  ✅ tkt-227 xong (soát lại sau khi dừng máy): 27.3 giây, -14.7 LUFS
+- 07/12 07:46:00  ✅ tkt-228 xong (soát lại sau khi dừng máy): 25.8 giây, -15.1 LUFS
+- 07/12 07:46:01  ✅ tkt-230 xong (soát lại sau khi dừng máy): 29.5 giây, -14.9 LUFS
+- 07/12 07:46:02  ✅ tkt-231 xong (soát lại sau khi dừng máy): 29.0 giây, -14.9 LUFS
+- 07/12 07:46:02  ✅ tkt-232 xong (soát lại sau khi dừng máy): 30.0 giây, -14.6 LUFS
+- 07/12 07:46:03  ✅ tkt-88 xong (soát lại sau khi dừng máy): 28.8 giây, -14.7 LUFS
+- 07/12 07:46:04  ✅ tkt-89 xong (soát lại sau khi dừng máy): 32.6 giây, -14.7 LUFS
+- 07/12 07:46:05  ✅ tkt-91 xong (soát lại sau khi dừng máy): 28.3 giây, -14.9 LUFS
+- 07/12 07:46:05  ✅ tkt-92 xong (soát lại sau khi dừng máy): 28.9 giây, -15.0 LUFS
+- 07/12 07:46:06  ✅ tkt-93 xong (soát lại sau khi dừng máy): 28.7 giây, -15.1 LUFS
+- 07/12 07:46:07  ✅ tkt-94 xong (soát lại sau khi dừng máy): 31.8 giây, -14.8 LUFS
+- 07/12 07:46:08  ✅ tkt-95 xong (soát lại sau khi dừng máy): 28.2 giây, -14.8 LUFS
+- 07/12 07:46:08  ✅ tkt-96 xong (soát lại sau khi dừng máy): 31.9 giây, -15.0 LUFS
+- 07/12 07:46:09  ✅ tkt-97 xong (soát lại sau khi dừng máy): 28.8 giây, -14.8 LUFS
+- 07/12 07:46:10  ✅ tkt-98 xong (soát lại sau khi dừng máy): 32.6 giây, -15.1 LUFS
+- 07/12 07:46:10  ✅ tkt-99 xong (soát lại sau khi dừng máy): 29.2 giây, -15.1 LUFS
+- 07/12 07:46:24  ⚙️ Lên bộ máy 2.3 (có phong cách 16 hoạt hình chibi), bản 1.5 cất ở _luu-tru. Kéo 18 kịch bản đổi sang chibi. Đề 215, 219, 225 đã dựng phong cách cũ: giữ nguyên. Đề 229 đã dựng phong cách cũ: đổi tên tkt-229-phong-cach-cu.mp4, dựng lại bằng chibi. Khởi động lại máy chạy (sửa lỗi ghi đè trạng thái), đã ghi nhận lại 198 clip đạt; đề 154, 155, 179, 234 vào lại hàng đợi. Vẫn 1 luồng.
+- 07/12 07:46:25  --- Bắt đầu (pid 4056)
+- 07/12 07:46:26  Kéo về: 300 kịch bản (0 tệp mới/đổi)
+- 07/12 07:47:34  ✅ tkt-154 xong: 29.1 giây, -15.0 LUFS, khuôn 07-mo-hinh-3d / K4 Hỏi đáp (dựng 68 giây)
+- 07/12 07:48:56  ✅ tkt-155 xong: 29.7 giây, -15.2 LUFS, khuôn 01-phim-tu-lieu / K1 Thầy giảng (dựng 80 giây)
+- 07/12 07:49:36  ✅ tkt-179 xong: 31.6 giây, -14.9 LUFS, khuôn 05-ban-ve-ky-thuat / K3 Ba điều (dựng 40 giây)
+- 07/12 07:51:16  ✅ tkt-229 xong: 29.5 giây, -14.8 LUFS, khuôn 16-hoat-hinh-chibi / K2 Tình huống (dựng 73 giây)
+- 07/12 07:52:19  ✅ tkt-234 xong: 26.3 giây, -15.3 LUFS, khuôn 10-chu-dong-ap-phich / K3 Ba điều (dựng 61 giây)
