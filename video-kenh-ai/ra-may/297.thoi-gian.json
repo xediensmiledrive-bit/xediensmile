@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Người mới học n8n nên làm quy trình nào đầu tiên anh?",
+  "bd": 0.4,
+  "kt": 5.864
+ },
+ {
+  "loi": "Video hướng dẫn n8n dựng AI agent và tự động hóa có hơn 220 nghìn lượt xem.",
+  "bd": 5.864,
+  "kt": 12.528
+ },
+ {
+  "loi": "Khóa n8n từ A tới Z không cần code cũng hơn 150 nghìn.",
+  "bd": 12.528,
+  "kt": 17.848
+ },
+ {
+  "loi": "Vậy làm gì trước?",
+  "bd": 17.848,
+  "kt": 20.528
+ },
+ {
+  "loi": "Một quy trình ba bước: có email mới, AI tóm ba dòng, gửi về Telegram.",
+  "bd": 20.528,
+  "kt": 26.352
+ },
+ {
+  "loi": "Nhỏ, chạy mỗi ngày, thấy kết quả ngay. Đó là mẫu tốt để học.",
+  "bd": 26.352,
+  "kt": 31.12
+ },
+ {
+  "loi": "Chạy n8n ở đâu?",
+  "bd": 31.12,
+  "kt": 33.776
+ },
+ {
+  "loi": "Máy mình hoặc một VPS rẻ. Việc chạy suốt thì VPS ổn định hơn.",
+  "bd": 33.776,
+  "kt": 39.624
+ },
+ {
+  "loi": "Cần quy trình tự động đầu tiên cho công ty, nhắn CoreSol.",
+  "bd": 39.624,
+  "kt": 44.224
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 44.224,
+  "kt": 47.6
+ }
+]

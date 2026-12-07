@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Tạo một trợ lý AI hiểu tài liệu công ty có khó không anh?",
+  "bd": 0.4,
+  "kt": 5.384
+ },
+ {
+  "loi": "Video tạo ChatGPT riêng lấy kiến thức từ file tải lên có hơn 270 nghìn lượt xem.",
+  "bd": 5.384,
+  "kt": 11.376
+ },
+ {
+  "loi": "Không khó. Tải lên quy trình, bảng giá, câu hỏi thường gặp, viết vài dòng hướng dẫn.",
+  "bd": 11.376,
+  "kt": 17.08
+ },
+ {
+  "loi": "Có sợ nó trả lời sai không?",
+  "bd": 17.08,
+  "kt": 20.144
+ },
+ {
+  "loi": "Có. Nên dặn nó chỉ trả lời từ tài liệu, không có thì nói không biết.",
+  "bd": 20.144,
+  "kt": 24.984
+ },
+ {
+  "loi": "Giá thì phải cập nhật file mỗi khi đổi, không là nó báo giá cũ.",
+  "bd": 24.984,
+  "kt": 29.68
+ },
+ {
+  "loi": "Cho nhân viên dùng được không?",
+  "bd": 29.68,
+  "kt": 31.784
+ },
+ {
+  "loi": "Được, nhưng không tải tài liệu mật hay thông tin cá nhân khách lên.",
+  "bd": 31.784,
+  "kt": 36.072
+ },
+ {
+  "loi": "Cần trợ lý AI hiểu công ty, tìm CoreSol.",
+  "bd": 36.072,
+  "kt": 39.76
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 39.76,
+  "kt": 43.136
+ }
+]

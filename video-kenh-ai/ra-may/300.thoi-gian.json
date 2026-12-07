@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Claude làm slide, bảng tính, sửa hợp đồng được thật không anh?",
+  "bd": 0.4,
+  "kt": 5.36
+ },
+ {
+  "loi": "Video Claude làm slide, bảng tính và sửa hợp đồng có hơn 850 nghìn lượt xem.",
+  "bd": 5.36,
+  "kt": 11.712
+ },
+ {
+  "loi": "Video Claude cho Google Workspace cũng hơn 380 nghìn.",
+  "bd": 11.712,
+  "kt": 16.24
+ },
+ {
+  "loi": "Việc nào làm tốt nhất?",
+  "bd": 16.24,
+  "kt": 21.224
+ },
+ {
+  "loi": "Nháp slide từ ghi chú, dọn bảng tính, và đánh dấu điều khoản rủi ro trong hợp đồng.",
+  "bd": 21.224,
+  "kt": 26.448
+ },
+ {
+  "loi": "Hợp đồng thì AI chỉ đánh dấu chỗ cần xem. Người có chuyên môn quyết định.",
+  "bd": 26.448,
+  "kt": 31.648
+ },
+ {
+  "loi": "Thử trên việc thật thế nào?",
+  "bd": 31.648,
+  "kt": 33.872
+ },
+ {
+  "loi": "Lấy đúng file tuần này, bấm giờ làm tay và làm với AI, so số phút.",
+  "bd": 33.872,
+  "kt": 38.496
+ },
+ {
+  "loi": "Cần đưa AI vào việc văn phòng, tìm CoreSol.",
+  "bd": 38.496,
+  "kt": 42.52
+ },
+ {
+  "loi": "Theo dõi Khám Phá AI để xem tiếp nhé.",
+  "bd": 42.52,
+  "kt": 45.776
+ }
+]

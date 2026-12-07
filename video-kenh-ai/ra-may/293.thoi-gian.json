@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Cho bốn chatbot cùng làm một đề thì kết quả sao anh?",
+  "bd": 0.4,
+  "kt": 5.312
+ },
+ {
+  "loi": "Video một bạn thử ChatGPT, Claude, Gemini, DeepSeek có gần 90 nghìn lượt xem.",
+  "bd": 5.312,
+  "kt": 11.76
+ },
+ {
+  "loi": "Video so chatbot miễn phí ChatGPT, Gemini, Grok cũng gần 130 nghìn.",
+  "bd": 11.76,
+  "kt": 18.28
+ },
+ {
+  "loi": "Làm sao so cho công bằng?",
+  "bd": 18.28,
+  "kt": 21.08
+ },
+ {
+  "loi": "Cùng đề, cùng tài liệu, cùng lúc. Che tên khi chấm để khỏi thiên vị.",
+  "bd": 21.08,
+  "kt": 26.016
+ },
+ {
+  "loi": "Chấm bằng số chỗ phải sửa. Ít sửa nhất là thắng.",
+  "bd": 26.016,
+  "kt": 29.872
+ },
+ {
+  "loi": "Kết quả có giữ lâu không?",
+  "bd": 29.872,
+  "kt": 32.144
+ },
+ {
+  "loi": "Không. Mỗi lần mô hình cập nhật nên chạy lại. Lưu đề thử để chạy nhanh.",
+  "bd": 32.144,
+  "kt": 37.032
+ },
+ {
+  "loi": "Cần chọn AI bằng thử nghiệm thật, nhắn CoreSol.",
+  "bd": 37.032,
+  "kt": 41.296
+ },
+ {
+  "loi": "Khám Phá AI, chuyện thật về AI mỗi ngày.",
+  "bd": 41.296,
+  "kt": 45.008
+ }
+]

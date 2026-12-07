@@ -1,0 +1,52 @@
+[
+ {
+  "loi": "Làm một agent từ đầu tới cuối gồm những bước nào anh?",
+  "bd": 0.4,
+  "kt": 4.952
+ },
+ {
+  "loi": "Video quy trình lập trình AI agent cho người mới có hơn 530 nghìn lượt xem.",
+  "bd": 4.952,
+  "kt": 11.616
+ },
+ {
+  "loi": "Video hướng dẫn chi tiết dựng agent tự động mọi việc hơn 210 nghìn.",
+  "bd": 11.616,
+  "kt": 16.696
+ },
+ {
+  "loi": "Bước một là gì?",
+  "bd": 16.696,
+  "kt": 18.8
+ },
+ {
+  "loi": "Viết rõ việc nó làm và không được làm. Như agent soát trả lời của bot bán xe.",
+  "bd": 18.8,
+  "kt": 24.792
+ },
+ {
+  "loi": "Rồi nối dữ liệu, viết bộ câu thử, chạy thử, đặt lịch và nơi báo kết quả.",
+  "bd": 24.792,
+  "kt": 30.568
+ },
+ {
+  "loi": "Bước nào hay bị bỏ?",
+  "bd": 30.568,
+  "kt": 32.624
+ },
+ {
+  "loi": "Bộ câu thử. Không có câu thử thì không biết agent sai lúc nào.",
+  "bd": 32.624,
+  "kt": 36.768
+ },
+ {
+  "loi": "Cần dựng agent cho công ty, tìm CoreSol.",
+  "bd": 36.768,
+  "kt": 40.552
+ },
+ {
+  "loi": "Mình là Khám Phá AI, hẹn bạn clip sau.",
+  "bd": 40.552,
+  "kt": 43.76
+ }
+]
