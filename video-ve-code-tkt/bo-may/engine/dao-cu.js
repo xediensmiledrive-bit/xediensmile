@@ -77,6 +77,9 @@
     chan(tt.c[0], tt.c[1]); tay(tt.t[0], tt.t[1]);
     g.hinh(C(cDau[0], cDau[1], dau), 'da');
     if (k.toc) g.hinh(`M${cDau[0] - dau} ${cDau[1]} A${dau} ${dau} 0 0 1 ${cDau[0] + dau} ${cDau[1]} Q${cDau[0]} ${cDau[1] - dau * .4} ${cDau[0] - dau} ${cDau[1]} Z`, 'toc');
+    if (k.mat) { const ex = dau * .36, ey = cDau[1] - dau * .08, buon = tu === 'buon'; g.hinh(C(cDau[0] - ex, ey, dau * .11) + C(cDau[0] + ex, ey, dau * .11), 'mat');
+      g.que(buon ? [[cDau[0] - dau * .3, cDau[1] + dau * .5], [cDau[0], cDau[1] + dau * .36], [cDau[0] + dau * .3, cDau[1] + dau * .5]] : [[cDau[0] - dau * .32, cDau[1] + dau * .34], [cDau[0], cDau[1] + dau * .52], [cDau[0] + dau * .32, cDau[1] + dau * .34]], dau * .09, 'mat'); }
+    if (k.kinh) { const r = dau * .32, yk = cDau[1] - dau * .05; g.hinh(C(cDau[0] - dau * .38, yk, r) + C(cDau[0] + dau * .38, yk, r), 'kinh'); g.que([[cDau[0] - dau * .06, yk], [cDau[0] + dau * .06, yk]], 2.5, 'kinhGong'); }
     if (k.non) g.hinh(P([cDau[0] - dau * 2, cDau[1] - dau * .35], [cDau[0], cDau[1] - dau * 1.9], [cDau[0] + dau * 2, cDau[1] - dau * .35]), 'non');
     return { dau: cDau, tay: chi(tt.t[2], 60, vai[0], vai[1]), ngoi: !!tt.ngoi };
   }

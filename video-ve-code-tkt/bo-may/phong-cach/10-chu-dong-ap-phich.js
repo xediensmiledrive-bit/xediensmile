@@ -16,7 +16,7 @@
 
   window.PC['10-chu-dong-ap-phich'] = {
     ten: 'Chữ động và áp phích', thoiGianVao: .45,
-    boCuc(c, bc) { bc.tieuDe = { x: 470, y: 640 }; const hs = c.so && c.tieu_de; bc.hinh.forEach((h, i) => { h.s *= hs ? .38 : .55; h.y = hs ? 1135 : 1150; h.x = 250 + i * 240; }); if (bc.so) bc.so.y = c.tieu_de ? (bc.hinh.length ? 940 : 1000) : c.du_lieu ? 430 : 700; bc.nhan.forEach((n, j) => { n.y = 1060 + j * 100; n.x = 620 + j * 30; }); return bc; },
+    boCuc(c, bc) { bc.tieuDe = { x: 470, y: 640 }; const hs = c.so && c.tieu_de; bc.hinh.forEach((h, i) => { h.s *= hs ? .38 : .55; h.y = hs ? 1135 : 1150; h.x = 250 + i * 240; }); if (bc.so) bc.so.y = c.tieu_de ? (bc.hinh.length ? 940 : 1000) : c.du_lieu ? 430 : 700; const coN = bc.nhan.length > 0; if (coN) { bc.hinh.forEach((h, i) => { h.s = Math.min(h.s, 190); h.y = 1170; h.x = 170 + i * 190; }); if (bc.so) { bc.so.y = 930; bc.so.x = 300; } bc.nhan.forEach((n, j) => { n.x = 720; n.y = 905 + j * 104; }); } return bc; },
     nen(ctx, st) {
       ctx.fillStyle = KEM; ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = 'rgba(21,21,21,.16)'; for (let y = 0; y < H; y += 26) for (let x = (y / 26 % 2) * 13; x < W; x += 26) { const r = 1 + 5 * kep((x + y) / (W + H)); ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }
@@ -40,7 +40,7 @@
       ctx.font = AN(110); const w = Math.min(ctx.measureText(chu).width + 70, 860); ctx.fillStyle = KEM; ctx.fillRect(-w / 2, -80, w, 160); ctx.strokeStyle = DO; ctx.lineWidth = 10; ctx.strokeRect(-w / 2, -80, w, 160);
       V.vietChu(ctx, chu, 0, 4, { font: AN(110), mau: DO, vua: w - 50 }); ctx.restore();
     },
-    nhan(ctx, chu, x, y, v, st, j) { if (v <= 0) return; ctx.save(); ctx.translate(x + (1 - de.ra(v)) * 600, y); ctx.rotate(-.06); ctx.font = AN(60); const w = ctx.measureText(chu.toUpperCase()).width + 50; ctx.fillStyle = DEN; ctx.fillRect(-w / 2, -44, w, 88); ctx.fillStyle = j % 2 ? VANG : KEM; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(chu.toUpperCase(), 0, 3); ctx.restore(); },
+    nhan(ctx, chu, x, y, v, st, j) { if (v <= 0) return; ctx.save(); ctx.translate(x + (1 - de.ra(v)) * 600, y); ctx.rotate(-.06); let px = 60; ctx.font = AN(px); while (ctx.measureText(chu.toUpperCase()).width > 300 && px > 34) { px -= 2; ctx.font = AN(px); } const w = ctx.measureText(chu.toUpperCase()).width + 50; ctx.fillStyle = DEN; ctx.fillRect(-w / 2, -44, w, 88); ctx.fillStyle = j % 2 ? VANG : KEM; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(chu.toUpperCase(), 0, 3); ctx.restore(); },
     duLieu(ctx, c, vg, p) {
       const d = c.du_lieu, m = Math.max(...d), n = d.length, bw = 100, x0 = 110, gap = (780 - bw * n) / (n - 1), day = 1320;
       d.forEach((v, i) => { const h = 640 * v / m * de.dan(doan(p, i * .07, .45 + i * .07)), x = x0 + i * (bw + gap);

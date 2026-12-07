@@ -1,0 +1,376 @@
+{
+ "ten": "Anh Tư ham xe rẻ",
+ "nguon": "https://xediensmile.com/ve-xe-dien-smile",
+ "kenh": "smile",
+ "phong_cach": "16-hoat-hinh-chibi",
+ "nghi": 0.4,
+ "canh": [
+  {
+   "loi": "Anh Tư muốn mua chiếc xe điện đầu tiên.",
+   "loi_en": "Tu wants to buy his first e-scooter.",
+   "nhan_manh": [
+    "xe điện đầu tiên"
+   ],
+   "boi_canh": "pho",
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.72,
+     "co": 1.9,
+     "mat": "vui",
+     "tu_the": "vay",
+     "cam": "tim",
+     "vao": 0.1
+    }
+   ]
+  },
+  {
+   "loi": "Trên mạng có chiếc rẻ hơn hẳn ba triệu.",
+   "loi_en": "Online, one is a full three million cheaper.",
+   "nhan_manh": [
+    "rẻ hơn",
+    "ba triệu"
+   ],
+   "boi_canh": "toc-do",
+   "mau_toc": "#ffd23f",
+   "so": "RẺ HƠN 3 TRIỆU",
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.95,
+     "co": 2.9,
+     "mat": "ngac",
+     "tu_the": "om-dau",
+     "cam": "!",
+     "vao": 0.05
+    }
+   ]
+  },
+  {
+   "loi": "Tiệm lạ, không hóa đơn, không bảo hành.",
+   "loi_en": "Unknown shop, no invoice, no warranty.",
+   "nhan_manh": [
+    "không hóa đơn",
+    "không bảo hành"
+   ],
+   "boi_canh": "pho",
+   "tiem": {
+    "chu": "XE GIÁ SỐC",
+    "dong": false
+   },
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#222",
+     "rau": true,
+     "mu": "coi",
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.68,
+     "y": 0.74,
+     "co": 1.85,
+     "mat": "gian",
+     "tu_the": "chong-nanh",
+     "vao": 0.05
+    },
+    {
+     "vat": "xe",
+     "x": 0.28,
+     "y": 0.76,
+     "co": 1.0,
+     "mau": "#ff7a59",
+     "vao": 0.15
+    },
+    {
+     "nhan": "Không hóa đơn",
+     "x": 0.3,
+     "y": 0.33,
+     "vao": 0.6
+    },
+    {
+     "nhan": "Không bảo hành",
+     "x": 0.68,
+     "y": 0.37,
+     "vao": 1.1
+    }
+   ]
+  },
+  {
+   "loi": "Anh Tư vẫn chốt, vì rẻ.",
+   "loi_en": "Tu buys anyway, because it is cheap.",
+   "nhan_manh": [
+    "vì rẻ"
+   ],
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.3,
+     "y": 0.74,
+     "co": 1.85,
+     "mat": "vui",
+     "tu_the": "cam-tien",
+     "vao": 0.05
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "mau_toc": "#222",
+     "rau": true,
+     "mu": "coi",
+     "ao": "#ffffff",
+     "ghile": "#7a5230",
+     "quan": "#3b3f55",
+     "x": 0.72,
+     "y": 0.74,
+     "co": 1.85,
+     "mat": "gian",
+     "tu_the": "vay",
+     "huong": -1,
+     "cam": "tien",
+     "vao": 0.1
+    }
+   ]
+  },
+  {
+   "loi": "Hai tháng sau, pin phồng, xe chết máy giữa đường.",
+   "loi_en": "Two months later, the battery swells and the bike dies mid-road.",
+   "nhan_manh": [
+    "pin phồng",
+    "chết máy"
+   ],
+   "boi_canh": "troi",
+   "chuong": "2 tháng sau",
+   "dung": [
+    {
+     "vat": "xe",
+     "x": 0.58,
+     "y": 0.74,
+     "co": 1.25,
+     "mau": "#ff7a59",
+     "pin_phong": true,
+     "khoi": true,
+     "vao": 0.05
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.24,
+     "y": 0.75,
+     "co": 1.6,
+     "mat": "so",
+     "tu_the": "om-dau",
+     "cam": "!?",
+     "vao": 0.2
+    }
+   ]
+  },
+  {
+   "loi": "Quay lại tìm tiệm, tiệm đã đóng cửa.",
+   "loi_en": "He goes back. The shop is gone.",
+   "nhan_manh": [
+    "đóng cửa"
+   ],
+   "boi_canh": "pho",
+   "tiem": {
+    "chu": "XE GIÁ SỐC",
+    "dong": true
+   },
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.75,
+     "co": 1.85,
+     "mat": "buon",
+     "tu_the": "dung",
+     "cam": "?",
+     "vao": 0.1
+    }
+   ]
+  },
+  {
+   "loi": "Tiền sửa pin gần bằng số tiền đã tiết kiệm.",
+   "loi_en": "Fixing the battery costs almost what he saved.",
+   "nhan_manh": [
+    "gần bằng"
+   ],
+   "boi_canh": "toc-do",
+   "mau_toc": "#7cc8ff",
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.5,
+     "y": 0.95,
+     "co": 2.9,
+     "mat": "khoc",
+     "tu_the": "dung",
+     "vao": 0.05
+    }
+   ]
+  },
+  {
+   "loi": "Lần sau, anh Tư ghé Xe Điện Smile.",
+   "loi_en": "Next time, Tu visits Xe Dien Smile.",
+   "nhan_manh": [
+    "Xe Điện Smile"
+   ],
+   "boi_canh": "cua-hang",
+   "bien_tuong": "XE ĐIỆN SMILE",
+   "dung": [
+    {
+     "vat": "xe",
+     "x": 0.27,
+     "y": 0.64,
+     "co": 1.0,
+     "mau": "#22a6f2",
+     "vao": 0.05
+    },
+    {
+     "vat": "xe",
+     "x": 0.73,
+     "y": 0.64,
+     "co": 1.0,
+     "mau": "#ffd23f",
+     "huong": -1,
+     "vao": 0.15
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.36,
+     "y": 0.79,
+     "co": 1.6,
+     "mat": "binh",
+     "tu_the": "dung",
+     "vao": 0.3
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "mu": "luoi-trai",
+     "ao": "#1f6feb",
+     "quan": "#2b2b33",
+     "x": 0.66,
+     "y": 0.79,
+     "co": 1.6,
+     "mat": "vui",
+     "tu_the": "vay",
+     "huong": -1,
+     "vao": 0.4
+    }
+   ]
+  },
+  {
+   "loi": "Xe chính hãng, có hóa đơn, bảo hành rõ ràng.",
+   "loi_en": "Genuine bikes, with an invoice and a clear warranty.",
+   "nhan_manh": [
+    "chính hãng",
+    "bảo hành rõ ràng"
+   ],
+   "dung": [
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "mu": "luoi-trai",
+     "ao": "#1f6feb",
+     "quan": "#2b2b33",
+     "x": 0.66,
+     "y": 0.79,
+     "co": 1.6,
+     "mat": "vui",
+     "tu_the": "chi",
+     "huong": -1,
+     "vao": 0.05
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.34,
+     "y": 0.79,
+     "co": 1.6,
+     "mat": "vui",
+     "tu_the": "gio-tay",
+     "cam": "tim",
+     "vao": 0.1
+    },
+    {
+     "nhan": "Chính hãng",
+     "x": 0.22,
+     "y": 0.38,
+     "vao": 0.4
+    },
+    {
+     "nhan": "Có hóa đơn",
+     "x": 0.52,
+     "y": 0.42,
+     "vao": 0.8
+    },
+    {
+     "nhan": "Bảo hành",
+     "x": 0.8,
+     "y": 0.38,
+     "vao": 1.2
+    }
+   ]
+  },
+  {
+   "loi": "Đừng ham rẻ vài triệu. Mua xe chính hãng ở Xe Điện Smile.",
+   "loi_en": "Don't chase a few million. Buy genuine at Xe Dien Smile.",
+   "nhan_manh": [
+    "chính hãng",
+    "Xe Điện Smile"
+   ],
+   "boi_canh": "troi",
+   "tieu_de": "Xe Điện Smile",
+   "dung": [
+    {
+     "vat": "xe",
+     "x": 0.66,
+     "y": 0.76,
+     "co": 1.2,
+     "mau": "#22a6f2",
+     "chay": true,
+     "vao": 0.05
+    },
+    {
+     "chibi": true,
+     "toc": "ngan",
+     "ao": "#f4a259",
+     "quan": "#3b5b9a",
+     "x": 0.3,
+     "y": 0.77,
+     "co": 1.85,
+     "mat": "vui",
+     "tu_the": "vay",
+     "mu": "bao-hiem",
+     "vao": 0.15
+    }
+   ]
+  }
+ ]
+}

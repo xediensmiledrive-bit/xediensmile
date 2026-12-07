@@ -1,0 +1,363 @@
+{
+ "ten": "Ai giữ được tiền",
+ "kenh": "coresol",
+ "phong_cach": "13-san-dau",
+ "doi": {
+  "xanh": "HÙNG",
+  "do": "QUANG"
+ },
+ "canh": [
+  {
+   "loi": "Hùng và Quang cùng mở shop, cùng vốn năm trăm triệu.",
+   "loi_en": "Hung and Quang open shops with the same 500 million capital.",
+   "nhan_manh": [
+    "năm trăm triệu"
+   ],
+   "tieu_de": "Ai giữ được tiền?",
+   "den": "ca-hai",
+   "ty_so": [
+    0,
+    0
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hiệp một, doanh thu: Quang bán gấp đôi Hùng.",
+   "loi_en": "Round one, revenue: Quang sells twice as much.",
+   "nhan_manh": [
+    "gấp đôi"
+   ],
+   "chuong": "Hiệp 1 · Doanh thu",
+   "hiep": "1/3",
+   "du_lieu": [
+    1,
+    2
+   ],
+   "den": "do",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Nhưng Quang cho khách nợ tới sáu mươi ngày.",
+   "loi_en": "But Quang lets customers pay in sixty days.",
+   "nhan_manh": [
+    "sáu mươi ngày"
+   ],
+   "so": "Nợ 60 ngày",
+   "den": "do",
+   "ty_so": [
+    0,
+    1
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hùng thu tiền ngay, ít khách hơn nhưng tiền về túi.",
+   "loi_en": "Hung collects cash upfront: fewer sales, but money in hand.",
+   "nhan_manh": [
+    "thu tiền ngay"
+   ],
+   "den": "xanh",
+   "nhan": [
+    "Thu ngay",
+    "Tiền về túi"
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hiệp hai, dòng tiền: cuối tháng Quang hết tiền trả lương.",
+   "loi_en": "Round two, cash flow: Quang can't make payroll.",
+   "nhan_manh": [
+    "hết tiền"
+   ],
+   "chuong": "Hiệp 2 · Dòng tiền",
+   "hiep": "2/3",
+   "den": "do",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hùng vẫn đủ lương, còn dư nhập thêm hàng.",
+   "loi_en": "Hung pays everyone and still restocks.",
+   "nhan_manh": [
+    "còn dư"
+   ],
+   "den": "xanh",
+   "ty_so": [
+    1,
+    1
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hiệp ba, kiểm soát: mỗi sáng Hùng xem bốn con số.",
+   "loi_en": "Round three, control: every morning Hung checks four numbers.",
+   "nhan_manh": [
+    "bốn con số"
+   ],
+   "chuong": "Hiệp 3 · Kiểm soát",
+   "hiep": "3/3",
+   "den": "xanh",
+   "bang": [
+    {
+     "ten": "Doanh thu",
+     "trang": "on"
+    },
+    {
+     "ten": "Chi phí",
+     "trang": "on"
+    },
+    {
+     "ten": "Tồn kho",
+     "trang": "loi"
+    },
+    {
+     "ten": "Lợi nhuận",
+     "trang": "on"
+    }
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Chỉ nhảy vào khi có sai lệch, việc nhỏ để nhân viên tự duyệt.",
+   "loi_en": "He steps in only on red flags; staff approve the small stuff.",
+   "nhan_manh": [
+    "sai lệch"
+   ],
+   "den": "xanh",
+   "nhan": [
+    "Tự duyệt ≤ 10tr",
+    "Báo khi lệch"
+   ],
+   "ty_so": [
+    2,
+    1
+   ],
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Hùng thắng, không vì bán nhiều, mà vì giữ được tiền.",
+   "loi_en": "Hung wins, not by selling more, but by keeping the cash.",
+   "nhan_manh": [
+    "giữ được tiền"
+   ],
+   "tieu_de": "Hùng thắng",
+   "den": "xanh",
+   "thoi_luong": 3.4
+  },
+  {
+   "loi": "Muốn có bảng bốn con số như Hùng, tìm CoreSol.",
+   "loi_en": "Want Hung's four-number dashboard? Find CoreSol.",
+   "nhan_manh": [
+    "CoreSol"
+   ],
+   "so": "CoreSol",
+   "den": "trang",
+   "thoi_luong": 3.4
+  }
+ ],
+ "can_cu": [
+  {
+   "link": "https://www.facebook.com/share/r/1JA5eMQRGA/",
+   "nen_tang": "facebook-reels",
+   "luot_xem": "mẫu anh gửi"
+  }
+ ],
+ "san_khau": [
+  {
+   "tu": 0,
+   "den": 9,
+   "dung": [
+    {
+     "nguoi": "dung",
+     "doi": "xanh",
+     "x": 0.32,
+     "y": 0.5729166666666666,
+     "co": 2.3,
+     "vao": 0,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "x": 0.32
+       }
+      ],
+      [
+       2,
+       0,
+       {
+        "x": 0.32,
+        "tu_the": "dung"
+       }
+      ],
+      [
+       3,
+       0,
+       {
+        "x": 0.32,
+        "tu_the": "chi"
+       }
+      ],
+      [
+       4,
+       0,
+       {
+        "x": 0.32,
+        "tu_the": "dung"
+       }
+      ],
+      [
+       5,
+       0,
+       {
+        "x": 0.32,
+        "tu_the": "vay"
+       }
+      ],
+      [
+       6,
+       0,
+       {
+        "x": 0.32,
+        "tu_the": "chi"
+       }
+      ],
+      [
+       8,
+       0,
+       {
+        "x": 0.4,
+        "tu_the": "vay"
+       }
+      ]
+     ],
+     "ra": [
+      9,
+      0
+     ]
+    },
+    {
+     "nguoi": "dung",
+     "doi": "do",
+     "huong": -1,
+     "x": 0.68,
+     "y": 0.5729166666666666,
+     "co": 2.3,
+     "vao": 0.2,
+     "kf": [
+      [
+       0,
+       0,
+       {
+        "x": 0.68
+       }
+      ],
+      [
+       1,
+       0,
+       {
+        "x": 0.68,
+        "tu_the": "vay"
+       }
+      ],
+      [
+       2,
+       0,
+       {
+        "x": 0.68,
+        "tu_the": "trao"
+       }
+      ],
+      [
+       4,
+       0,
+       {
+        "x": 0.68,
+        "tu_the": "buon"
+       }
+      ],
+      [
+       6,
+       0,
+       {
+        "x": 0.74,
+        "tu_the": "buon"
+       }
+      ]
+     ],
+     "ra": [
+      9,
+      0
+     ]
+    }
+   ],
+   "kf_quay": [
+    [
+     0,
+     0,
+     {
+      "zoom": 1,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    [
+     2,
+     0,
+     {
+      "zoom": 1.08,
+      "tam": [
+       0.62,
+       0.5
+      ]
+     }
+    ],
+    [
+     3,
+     0,
+     {
+      "zoom": 1.08,
+      "tam": [
+       0.38,
+       0.5
+      ]
+     }
+    ],
+    [
+     4,
+     0,
+     {
+      "zoom": 1.0,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    [
+     8,
+     0,
+     {
+      "zoom": 1.1,
+      "tam": [
+       0.4,
+       0.5
+      ]
+     }
+    ],
+    [
+     9,
+     0,
+     {
+      "zoom": 1,
+      "tam": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -62,6 +62,9 @@ if (giong && fs.existsSync(giong) && fs.statSync(giong).isDirectory()) {
   kb.canh.forEach((c, i) => { c.bat_dau = t; c.ket_thuc = t + (tong - MO) * so[i] / tg; t = c.ket_thuc; });
 } else if (giong && giong !== true && !fs.existsSync(giong)) { console.error('Không thấy giọng ' + giong); process.exit(4); }
 
+// Luật 07/12 0h15: kịch bản phải dựa trên content thắng (Reels/TikTok/X/IG/Shorts): trường can_cu [{link, nen_tang, luot_xem}].
+const CHUA_CAN_CU = !(Array.isArray(kb.can_cu) && kb.can_cu.some(x => x && x.link)) && !['smile', 'balamat', 'hoanhi', 'khac'].includes(kb.kenh) && /\.mp4$/i.test(RA);
+if (CHUA_CAN_CU) { if (!/-chua-can-cu/i.test(RA)) RA = RA.replace(/\.mp4$/i, '-chua-can-cu.mp4'); console.warn('\n!!! KỊCH BẢN THIẾU can_cu (link content thắng), KHÔNG XUẤT BẢN THẬT. Tệp ra: ' + path.basename(RA) + '\n'); }
 // Luật 07/12 0h05: chỉ gửi anh clip HOÀN CHỈNH (giọng + phụ đề Việt/Anh + đúng khuôn). Không giọng thì đổi tên và cảnh báo.
 const CHUA_GIONG = !(giong && giong !== true) && /\.mp4$/i.test(RA);
 if (CHUA_GIONG) { if (!/-chua-giong\.mp4$/i.test(RA)) RA = RA.replace(/\.mp4$/i, '-chua-giong.mp4'); console.warn('\n!!! BẢN NÀY CHƯA CÓ GIỌNG, KHÔNG GỬI ANH. Tệp ra: ' + path.basename(RA) + '\n'); }
