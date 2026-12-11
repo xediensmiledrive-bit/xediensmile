@@ -1,0 +1,101 @@
+!so_de=41
+!phong_cach=13-san-dau
+!phu=09-giao-dien-ung-dung,08-du-lieu-ban-do
+!tren=CHATGPT, CLAUDE, GEMINI
+!duoi=SO BẰNG CÙNG MỘT BỘ VIỆC
+!kiem=Giá gói tiêu dùng đọc ngày 03/12/2026: ChatGPT Plus 20 USD, Pro 100/200/500 USD; Claude Pro 20 USD (17 USD nếu trả năm), Max 100 USD, Ultra 200 USD; Google AI Plus 4,99 USD, AI Pro 19,99 USD, AI Ultra 99,99/199,99 USD|https://endless.app/blog/ai-subscription-prices
+!kiem=Mô hình đầu bảng 01/12/2026: Claude Fable 5.2 và Opus 5.5, GPT-6.2 Astra, Gemini 4 Carbon và Gemini 4 Neon (nguồn thứ ba, kiểm lại trang hãng)|https://dev.to/noor4tech/ai-model-comparison-december-2026-claude-gpt-and-gemini-with-official-prices-1akp
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. RỦI RO LỖI THỜI CAO: không đọc tên phiên bản trong lời, chỉ nói "bản mới nhất"; giá kiểm lại trang hãng ngay trước khi dựng, giá Việt Nam có thể khác do thuế. Điểm mạnh từng bên nói theo xu hướng chung, khuyên người xem tự thử bằng bộ việc. Không chê hãng nào.
+@Mở đầu
+Q|Anh ơi, em đang trả tiền ChatGPT. Bạn em khen Claude, sếp em dùng Gemini. Rốt cuộc cái nào tốt nhất anh?|I pay for ChatGPT. My friend praises Claude, my boss uses Gemini. Which is actually best?|Cái nào tốt nhất|trang
+A|Câu trả lời thật lòng: không có cái tốt nhất cho mọi người. Mỗi bên mạnh ở chỗ khác, và thứ hạng đổi gần như mỗi vài tháng.|Honest answer: there's no best for everyone. Each is strong in different areas, and rankings shift every few months.|Không có tốt nhất|bieu-do
+Q|Vậy làm sao em chọn được?|Then how do I choose?|Chọn thế nào|muc-tieu
+A|Hôm nay mình làm như một trận đấu. Mình đưa cả ba cùng một bộ việc thật, chấm theo tiêu chí rõ ràng.|Today we run a match. Same set of real tasks for all three, judged on clear criteria.|Cùng một bộ việc|cau-thang
+A|Rồi em tự chạy lại bộ việc đó với công việc của em.|Then you rerun that set with your own work.|Cùng một bộ việc|cau-thang
+@Vì sao so sánh trên mạng hay lệch
+Q|Trên mạng có cả trăm video so sánh rồi, sao không xem đó luôn anh?|There are hundreds of comparison videos. Why not watch those?|Xem video so sánh|dien-thoai
+A|Xem được, nhưng có ba cái bẫy. Một, video quay vài tháng trước thì phiên bản đã khác. Hai, người làm thường thử việc của họ, không phải việc của em.|You can, but there are three traps. One, a video from months ago tests older versions. Two, they test their tasks, not yours.|Ba cái bẫy|khien
+A|Ba, nhiều video chỉ hỏi một hai câu rồi kết luận. Mô hình ngôn ngữ trả lời mỗi lần mỗi khác, nên một câu chưa nói lên gì.|Three, many ask one or two questions and conclude. Language models answer differently each time, so one question proves little.|Một câu chưa đủ|bong-den
+Q|Còn mấy bảng xếp hạng điểm chuẩn thì sao?|What about benchmark leaderboards?|Bảng xếp hạng|bieu-do
+A|Bảng xếp hạng đo những bài thi chung như toán, lập trình. Có ích để biết xu hướng.|Leaderboards measure common tests like math and coding. Useful for trends.|Điểm chuẩn và đời thật|bieu-do
+A|Nhưng điểm cao hơn vài phần trăm chưa chắc em thấy khác khi viết email hay làm báo cáo.|But a few percent higher may not feel different when writing emails or reports.|Điểm chuẩn và đời thật|bieu-do
+@Bộ việc để thi
+Q|Vậy bộ việc của mình gồm những gì anh?|So what's in our task set?|Bộ việc gồm gì|cau-thang
+A|Năm việc mà dân văn phòng hay làm. Một, viết email khó: từ chối khách mà vẫn giữ quan hệ. Hai, tóm tắt một tài liệu dài hai mươi trang.|Five common office tasks. One, a tricky email: decline a client while keeping the relationship. Two, summarize a twenty-page document.|Năm việc văn phòng|trang
+A|Ba, phân tích một bảng số liệu bán hàng. Bốn, tìm thông tin mới trên mạng có dẫn nguồn.|Three, analyze a sales spreadsheet. Four, find recent info online with sources.|Bảng, tìm tin, mã|bieu-do
+A|Năm, viết một đoạn mã nhỏ, như công thức bảng tính hoặc trang web đơn giản.|Five, write small code, like a spreadsheet formula or simple webpage.|Bảng, tìm tin, mã|bieu-do
+Q|Chấm theo tiêu chí gì anh?|What criteria?|Tiêu chí chấm|muc-tieu
+A|Bốn tiêu chí. Đúng không. Dùng được ngay không, hay phải sửa nhiều. Văn tiếng Việt có tự nhiên không. Và có bịa thông tin không.|Four criteria. Is it correct. Usable right away, or needs heavy editing. Is the Vietnamese natural. And does it make things up.|Bốn tiêu chí|khien
+@Vòng 1: viết tiếng Việt
+Q|Vòng đầu, viết email từ chối khách. Ai thắng anh?|Round one, the rejection email. Who wins?|Vòng 1: viết email|trang
+A|Cả ba đều viết được, và đã khá hơn nhiều so với hai năm trước.|All three can do it, much better than two years ago.|Khác ở giọng văn|nguoi
+A|Khác biệt nằm ở giọng văn. Có bản nghe như dịch từ tiếng Anh, có bản nghe như người Việt viết.|The difference is tone. Some sound translated from English, some sound natively Vietnamese.|Khác ở giọng văn|nguoi
+A|Nhiều người dùng nhận xét Claude viết văn dài tự nhiên, ít sáo rỗng. Nhưng em nên tự thử, vì cảm nhận văn phong rất chủ quan.|Many users say Claude writes long-form naturally, with fewer clichés. But test it yourself; style is very subjective.|Tự thử văn phong|bong-den
+Q|Có mẹo gì để cả ba viết hay hơn không anh?|Any tips to make all three write better?|Mẹo viết hay hơn|bong-den
+A|Có. Đưa một email mẫu em từng viết, nói rõ người nhận là ai, quan hệ ra sao. Mô hình nào cũng viết tốt hơn hẳn khi có bối cảnh.|Yes. Give a sample email you wrote, say who the recipient is and your relationship. Every model writes much better with context.|Đưa email mẫu|nguoi-non
+@Vòng 2: tóm tắt tài liệu dài
+Q|Vòng hai, tóm tắt tài liệu hai mươi trang thì sao?|Round two, summarizing twenty pages?|Vòng 2: tóm tắt|trang
+A|Cả ba đều nhận được tài liệu dài. Gemini và Claude thường được khen ở khả năng đọc tài liệu rất dài. ChatGPT cũng làm tốt với tài liệu cỡ này.|All three handle long documents. Gemini and Claude are often praised for very long documents. ChatGPT also does fine at this size.|Cả ba đọc được dài|trang
+A|Cái cần kiểm không phải tóm tắt có hay không, mà có bỏ sót ý quan trọng không. Mẹo là hỏi thêm: tài liệu có điều khoản nào bất lợi cho mình không.|What to check isn't whether the summary reads well, but whether it missed key points. Tip: ask if the document has clauses unfavorable to you.|Có bỏ sót ý không|khien
+Q|Vậy em phải đọc lại tài liệu gốc à?|So I must reread the original?|Phải đọc lại gốc?|trang
+A|Với tài liệu quan trọng như hợp đồng, có. Nhờ AI chỉ ra trang và đoạn, em mở ra đọc đúng chỗ đó. Vẫn nhanh hơn đọc từ đầu nhiều.|For important ones like contracts, yes. Ask AI to point to page and paragraph, then read that spot. Still much faster than starting over.|Chỉ trang, đọc đúng|ghim
+@Vòng 3: bảng số liệu
+Q|Vòng ba, phân tích bảng bán hàng. Ai mạnh hơn anh?|Round three, sales analysis. Who's stronger?|Vòng 3: bảng số|bieu-do
+A|Cả ba đều có chỗ chạy mã để tính và vẽ biểu đồ.|All three can run code to calculate and chart.|Chạy mã để tính|chip-ai
+A|ChatGPT làm việc này từ khá sớm nên quen tay. Gemini có lợi thế nếu dữ liệu nằm sẵn trong Google Sheets.|ChatGPT has done this a long time. Gemini has an edge if data already sits in Google Sheets.|Chạy mã để tính|chip-ai
+A|Điều quan trọng là bắt AI tính bằng mã, không tính nhẩm. Rồi tự kiểm một hai con số tổng. Sai một số tổng là cả báo cáo sai.|The key is making AI calculate with code, not mentally. Then check one or two totals yourself. One wrong total ruins the report.|Kiểm số tổng|muc-tieu
+@Vòng 4: tìm tin mới
+Q|Vòng bốn, tìm tin mới có dẫn nguồn. Kết quả sao anh?|Round four, recent info with sources?|Vòng 4: tìm tin|dia-cau
+A|Cả ba đều tìm web được. Gemini có lợi thế từ cỗ máy tìm kiếm của Google. ChatGPT và Claude cũng tìm và dẫn đường link.|All three can search the web. Gemini benefits from Google's search engine. ChatGPT and Claude also search and cite links.|Cả ba tìm web|dia-cau
+A|Nhưng bẫy chung là đường link có thật mà nội dung bị tóm sai. Mở ít nhất hai nguồn ra đọc trước khi tin. Câu hỏi càng mới, càng dễ sai.|But a common trap is a real link with a misread summary. Open at least two sources before trusting. The newer the topic, the more errors.|Link thật, tóm sai|ghim
+@Vòng 5: viết mã
+Q|Vòng cuối, viết mã thì sao anh?|Final round, coding?|Vòng 5: viết mã|chip-ai
+A|Đây là vòng dân lập trình quan tâm nhất. Claude thường được giới lập trình khen nhiều, nhất là việc sửa mã trong dự án lớn.|Programmers care most about this. Claude is often praised by developers, especially for editing large codebases.|Dân lập trình khen|chip-ai
+A|Các bản mới của GPT và Gemini cũng rất mạnh.|New GPT and Gemini versions are also very strong.|Dân lập trình khen|chip-ai
+A|Với việc nhỏ như công thức bảng tính, cả ba đều làm tốt. Khác biệt chỉ rõ khi việc lớn và dài. Người không làm lập trình gần như không thấy khác.|For small tasks like spreadsheet formulas, all three are good. Differences only show on big, long work. Non-programmers barely notice.|Việc nhỏ thì như nhau|bieu-do
+@Hệ sinh thái mới là khác biệt lớn
+Q|Nghe vậy thì ba cái na ná nhau hả anh?|So they're all similar?|Na ná nhau?|bieu-do
+A|Về trí thông minh thì khá sát. Khác biệt lớn nhất lại nằm ở hệ sinh thái: nó nối với công cụ nào em đang dùng.|In intelligence, quite close. The biggest difference is ecosystem: what tools it connects to that you already use.|Khác ở hệ sinh thái|dia-cau
+A|Gemini nằm sẵn trong Gmail, Google Drive, Docs. Nếu công ty em dùng Google, đây là lợi thế lớn. ChatGPT có hệ sinh thái rộng, tạo ảnh, trò chuyện bằng giọng nói phổ biến.|Gemini lives in Gmail, Drive and Docs. If your company uses Google, that's a big plus. ChatGPT has a broad ecosystem, with popular image and voice features.|Google hay ChatGPT|dien-thoai
+A|Claude mạnh ở làm việc với tệp, dự án dài, và có công cụ lập trình riêng. Nhiều người dùng Claude cho việc viết và phân tích nghiêm túc.|Claude is strong with files, long projects, and has its own coding tool. Many use Claude for serious writing and analysis.|Claude: tệp, dự án|trang
+@Dữ liệu của em đi đâu
+Q|Còn chuyện dữ liệu thì sao anh? Em đưa tài liệu công ty lên có an toàn không?|What about data? Is it safe to upload company documents?|Dữ liệu đi đâu|khien
+A|Đây là tiêu chí nhiều người quên. Với gói cá nhân, mỗi hãng có cài đặt riêng về việc dùng cuộc trò chuyện để huấn luyện.|Many forget this criterion. On personal plans, each company has its own setting on using chats for training.|Xem cài đặt riêng tư|khien
+A|Em nên vào phần cài đặt quyền riêng tư để xem và tắt nếu muốn.|Check privacy settings and turn it off if you want.|Xem cài đặt riêng tư|khien
+A|Với gói doanh nghiệp, cả ba đều cam kết không dùng dữ liệu để huấn luyện.|On business plans, all three commit not to train on your data.|Gói doanh nghiệp|toa-nha
+A|Nếu công ty em xử lý thông tin khách hàng, nên dùng gói này, đừng dùng tài khoản cá nhân.|If your company handles customer info, use those plans, not personal accounts.|Gói doanh nghiệp|toa-nha
+Q|Vậy tiêu chí thứ năm là dữ liệu hả anh?|So data is the fifth criterion?|Tiêu chí thứ năm|muc-tieu
+A|Đúng. Với doanh nghiệp, có khi đây là tiêu chí quan trọng nhất, quan trọng hơn cả việc ai viết hay hơn một chút.|Yes. For businesses it may be the most important, more than who writes slightly better.|Quan trọng nhất|khien
+@Trợ lý tự làm việc
+Q|Em nghe nói giờ AI còn tự làm việc thay mình, như tự đặt lịch, tự mở web. Ba bên có khác ở đây không?|I hear AI now does work for you, like booking or browsing. Do they differ here?|AI tự làm việc|may
+A|Đây là mặt trận mới, các hãng gọi là tác tử.|This is the new front; companies call them agents.|Mặt trận tác tử|ten-lua
+A|Cả ba đều có tính năng để AI tự thao tác trình duyệt hay tự chạy nhiều bước. Tên gọi và mức độ đổi rất nhanh.|All three let AI operate a browser or run multi-step tasks. Names and capabilities change fast.|Mặt trận tác tử|ten-lua
+A|Lời khuyên là bắt đầu với việc ít rủi ro, như tìm và so giá. Đừng để AI tự trả tiền hay tự gửi email cho khách khi chưa duyệt lại.|Start with low-risk tasks, like finding and comparing prices. Don't let AI pay or email customers without your review.|Bắt đầu ít rủi ro|tay
+Q|Vậy tác tử cũng nên đưa vào bộ thi luôn anh?|Should agents be in the test set too?|Thi cả tác tử|cau-thang
+A|Nếu em định dùng thì nên.|If you plan to use them, yes.|Một việc nhiều bước|cau-thang
+A|Cho cả ba làm cùng một việc nhiều bước, như lập danh sách nhà cung cấp kèm giá, rồi xem cái nào làm xong mà không cần em sửa.|Give all three the same multi-step job, like listing suppliers with prices, and see which finishes without fixes.|Một việc nhiều bước|cau-thang
+@Giá cả
+Q|Còn giá thì sao anh, cái nào rẻ hơn?|What about price? Which is cheaper?|Giá thì sao|tien
+A|Cả ba đều có bản miễn phí, giới hạn số lần dùng và bản mô hình.|All three have free tiers with usage and model limits.|Khoảng 20 đô một tháng|tien
+A|Gói phổ biến nhất của cả ba đều khoảng 20 đô một tháng, theo giá đọc đầu tháng 12 năm 2026.|The most popular paid plan for each is about 20 dollars a month, per prices read in early December 2026.|Khoảng 20 đô một tháng|tien
+A|Google còn có gói rẻ hơn, khoảng 5 đô. Còn các gói cao cấp từ 100 đô trở lên dành cho người dùng rất nhiều, như lập trình cả ngày.|Google also has a cheaper plan, about 5 dollars. Premium plans from 100 dollars up are for heavy users, like all-day coding.|Gói rẻ và gói cao|tien
+Q|Giá ở Việt Nam có khác không anh?|Are Vietnam prices different?|Giá ở Việt Nam|cua-hang
+A|Có thể khác vì thuế và cách thanh toán. Em nên xem giá ngay trong ứng dụng trước khi mua. Giá và tên gói đổi khá thường xuyên.|They may differ due to taxes and payment methods. Check prices in the app before buying. Prices and plan names change often.|Xem giá trong app|dien-thoai
+@Nên chọn thế nào
+Q|Vậy rốt cuộc em nên chọn sao anh?|So in the end, how should I choose?|Chọn sao đây|muc-tieu
+A|Một tuần thử. Dùng bản miễn phí của cả ba, chạy năm việc thật của em, ghi điểm theo bốn tiêu chí. Cuối tuần, trả tiền cái thắng nhiều vòng nhất.|A one-week trial. Use all three free tiers, run your five real tasks, score on four criteria. At week's end, pay for the one winning most rounds.|Thử một tuần|dong-ho
+A|Nếu công ty dùng Google, ưu tiên thử Gemini. Nếu làm lập trình hay viết dài nhiều, ưu tiên thử Claude.|If your company uses Google, try Gemini first. For coding or long writing, try Claude first.|Gợi ý theo nhu cầu|cau-thang
+A|Nếu muốn một ứng dụng làm đủ thứ, ChatGPT là điểm khởi đầu dễ.|For an all-rounder, ChatGPT is an easy start.|Gợi ý theo nhu cầu|cau-thang
+Q|Có nên trả tiền cả ba không anh?|Should I pay for all three?|Trả cả ba?|tien
+A|Phần lớn người dùng không cần. Trả một gói chính, giữ bản miễn phí hai cái còn lại để so chéo câu quan trọng. Vừa tiết kiệm vừa có ý kiến thứ hai.|Most people don't need to. Pay for one main plan, keep the other two free for cross-checking important questions. Saves money and gives second opinions.|Một gói chính|tay
+@Đừng trung thành tuyệt đối
+Q|Em đã quen ChatGPT rồi, đổi có mệt không?|I'm used to ChatGPT. Is switching tiring?|Đổi có mệt không|nguoi-non
+A|Chuyển qua lại giữa các ứng dụng giờ khá dễ, vì cách dùng gần giống nhau. Cái mất nhất là lịch sử trò chuyện và chỉ dẫn riêng, nhưng chép sang được.|Switching is fairly easy now since they work alike. The main loss is chat history and custom instructions, but those can be copied over.|Chuyển khá dễ|cua
+A|Lời khuyên là đừng trung thành tuyệt đối với hãng nào. Thứ hạng thay đổi liên tục. Mỗi sáu tháng, chạy lại bộ năm việc một lần để xem có nên đổi không.|Advice: don't be loyal to any one company. Rankings change constantly. Every six months, rerun your five tasks to see if you should switch.|Sáu tháng thử lại|dong-ho
+@Kết
+Q|Tóm lại: ba bên khá sát về trí thông minh. Khác biệt chính ở giọng văn, hệ sinh thái và việc em cần làm.|Recap: the three are close in intelligence. Main differences: writing style, ecosystem, and your needs.|Tóm lại|trang
+A|Đừng chọn theo video người khác. Chạy năm việc thật của em, chấm bốn tiêu chí, rồi trả tiền một gói chính. Và luôn kiểm lại số liệu, nguồn.|Don't choose by others' videos. Run your five real tasks, score four criteria, pay for one main plan. And always verify numbers and sources.|Chạy bộ việc của em|cau-thang
+Q|Doanh nghiệp muốn dùng AI mà không bị khóa vào một hãng thì nhờ ai anh?|Who helps businesses use AI without vendor lock-in?|Không khóa một hãng|toa-nha
+A|CoreSol giúp doanh nghiệp dựng trợ lý AI đổi được mô hình bên dưới, chọn hãng hợp từng việc, dữ liệu vẫn nằm trong tay mình. Tìm CoreSol nha.|CoreSol builds business AI assistants with swappable models underneath, picking the best vendor per task, data staying yours. Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình bàn vì sao nhiều dân làm việc chuyển sang Claude. Hẹn gặp lại.|Next: why many professionals are switching to Claude. See you.|Hẹn tập sau|tay

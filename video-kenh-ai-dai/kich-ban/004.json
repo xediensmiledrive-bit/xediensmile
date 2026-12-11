@@ -1,0 +1,891 @@
+{
+ "ten": "Token là gì, vì sao AI đếm chữ sai và tiếng Việt tốn token hơn",
+ "so_de": 4,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "TOKEN LÀ GÌ",
+ "dong_duoi": "VÌ SAO TIẾNG VIỆT TỐN HƠN",
+ "can_cu": [
+  {
+   "tieu_de": "Let's build the GPT Tokenizer",
+   "kenh": "Andrej Karpathy",
+   "link": "https://www.youtube.com/watch?v=zduSFxRajkE",
+   "luot_xem": 1300000,
+   "phut": 133,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Tại Sao Bạn Nhanh Hết Lượt Chat Với Claude? 12 Cách Quản Lý Token",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=B8_TeUW3n-A",
+   "luot_xem": 66870,
+   "phut": 17,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Đếm thật 11/12/2026 bằng tiktoken: câu Việt 16 chữ = 35 token (bộ cl100k, đời GPT-4) và 20 token (bộ o200k, đời GPT-4o trở đi); câu Anh cùng ý 14 chữ = 16 token cả hai bộ",
+   "nguon": "https://github.com/openai/tiktoken"
+  },
+  {
+   "y": "Chữ \"Nguyễn\" = 5 token ở cl100k, 2 token ở o200k; \" strawberry\" = 1 token ở cả hai bộ",
+   "nguon": "https://github.com/openai/tiktoken"
+  },
+  {
+   "y": "Giá API tính theo token đầu vào và đầu ra, giá đầu ra cao hơn đầu vào",
+   "nguon": "https://openai.com/api/pricing/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá cụ thể từng gói (hay đổi). Số token đo trên bộ tách của OpenAI; hãng khác tách khác, chỉ nói xu hướng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em hỏi chatbot chữ \"strawberry\" có mấy chữ r, nó trả lời sai. Máy giỏi vậy mà đếm chữ dở vậy anh?",
+   "loi_en": "I asked a chatbot how many r's are in \"strawberry\" and it got it wrong. Why can't it count letters?",
+   "tieu_de": "Đếm chữ sai?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì máy không nhìn thấy chữ cái như em. Nó nhìn thấy những mẩu nhỏ gọi là token.",
+   "loi_en": "Because it doesn't see letters like you do. It sees small pieces called tokens.",
+   "tieu_de": "Máy thấy token",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Token là gì? Em nghe hoài mà chưa hiểu rõ.",
+   "loi_en": "What's a token? I hear it all the time.",
+   "tieu_de": "Token là gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình làm rõ: token là gì, vì sao máy đếm chữ sai, và vì sao tiếng Việt từng tốn token hơn tiếng Anh nhiều.",
+   "loi_en": "Today: what tokens are, why it miscounts letters, and why Vietnamese used to cost far more tokens than English.",
+   "tieu_de": "Ba câu hỏi hôm nay",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình có đếm thật bằng công cụ tách token, nên số trong clip là số đo, không phải đoán.",
+   "loi_en": "We counted with a real tokenizer, so the numbers here are measured, not guessed.",
+   "tieu_de": "Số đo thật",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy token là một chữ hả anh?",
+   "loi_en": "So a token is a word?",
+   "tieu_de": "Token là một chữ?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hẳn. Token là mẩu chữ mà máy hay gặp. Có khi là cả từ, có khi nửa từ, có khi chỉ một dấu.",
+   "loi_en": "Not quite. A token is a chunk the machine sees often: a whole word, half a word, or just a mark.",
+   "tieu_de": "Mẩu chữ hay gặp",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống trò xếp chữ bằng con dấu. Từ phổ biến có con dấu riêng. Từ hiếm phải ghép nhiều con dấu nhỏ.",
+   "loi_en": "Like stamping words. Common words get their own stamp. Rare words need several small stamps.",
+   "tieu_de": "Như con dấu",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai quyết định con dấu nào có sẵn?",
+   "loi_en": "Who decides which stamps exist?",
+   "tieu_de": "Ai làm con dấu",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một chương trình tách token, học từ một kho văn bản khổng lồ. Mẩu nào xuất hiện nhiều thì được làm thành con dấu.",
+   "loi_en": "A tokenizer, learned from a huge text corpus. Pieces that appear often become stamps.",
+   "tieu_de": "Học từ kho văn bản",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bộ con dấu này cố định trước khi mô hình học. Mô hình chỉ biết làm việc với những con dấu đó.",
+   "loi_en": "This stamp set is fixed before the model trains. The model only works with those stamps.",
+   "tieu_de": "Bộ dấu cố định",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Token là mẩu chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Quay lại chữ strawberry. Vì sao nó đếm sai?",
+   "loi_en": "Back to strawberry. Why the miscount?",
+   "tieu_de": "Vì sao đếm sai",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình đo thử: cả chữ strawberry, có khoảng trắng phía trước, chỉ là đúng một token.",
+   "loi_en": "We measured: the whole word strawberry, with a leading space, is exactly one token.",
+   "tieu_de": "Strawberry là 1 token",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với máy, đó là một con dấu nguyên khối. Bên trong có mấy chữ r, nó không trực tiếp nhìn thấy.",
+   "loi_en": "To the machine, it's a single stamp. It can't directly see how many r's are inside.",
+   "tieu_de": "Không thấy bên trong",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống em nhìn logo một hãng, biết hãng gì nhưng không đếm từng nét.",
+   "loi_en": "Like seeing a brand logo: you know it, but don't count strokes.",
+   "tieu_de": "Như nhìn logo",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ hay. Muốn đếm, máy phải nhớ cách đánh vần từ dữ liệu đã học, mà phần đó không phải lúc nào cũng chắc.",
+   "loi_en": "Good example. To count, it must recall spelling from training, which isn't always reliable.",
+   "tieu_de": "Nhớ cách đánh vần",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các mô hình suy luận mới thường tự tách từng chữ ra rồi đếm, nên đúng hơn. Nhưng gốc của lỗi vẫn là token.",
+   "loi_en": "Newer reasoning models often spell it out first, so they do better. But tokens remain the root cause.",
+   "tieu_de": "Mô hình mới đỡ hơn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy việc đếm chữ, đếm ký tự thì em nên làm sao?",
+   "loi_en": "So for counting letters or characters, what should I do?",
+   "tieu_de": "Đếm thì làm sao",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ nó viết một đoạn mã nhỏ để đếm, hoặc dùng công cụ đếm chữ. Đừng tin đếm nhẩm của chatbot.",
+   "loi_en": "Ask it to write a small counting script, or use a counter tool. Don't trust its mental count.",
+   "tieu_de": "Dùng công cụ đếm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao đếm chữ sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chuyện tiếng Việt tốn token hơn là sao anh?",
+   "loi_en": "And why does Vietnamese cost more tokens?",
+   "tieu_de": "Tiếng Việt tốn hơn?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình làm thí nghiệm. Câu tiếng Việt: hôm nay trời đẹp, mình đi uống cà phê với bạn bè ở gần nhà nhé. Mười sáu chữ.",
+   "loi_en": "Our test. A Vietnamese sentence about nice weather and coffee with friends near home. Sixteen words.",
+   "tieu_de": "Câu tiếng Việt",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu tiếng Anh cùng ý, mười bốn chữ. Mình cho cả hai qua hai bộ tách token của OpenAI.",
+   "loi_en": "The English version, fourteen words. We ran both through two OpenAI tokenizers.",
+   "tieu_de": "Câu tiếng Anh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bộ đời cũ, dùng cho GPT-4: tiếng Anh mười sáu token, tiếng Việt ba mươi lăm token. Gấp hơn hai lần.",
+   "loi_en": "The old one, used by GPT-4: English sixteen tokens, Vietnamese thirty-five. More than double.",
+   "tieu_de": "Đời cũ: gấp hơn 2 lần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gấp đôi luôn! Sao chênh vậy anh?",
+   "loi_en": "Double! Why so different?",
+   "tieu_de": "Sao chênh vậy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì kho văn bản để làm con dấu chủ yếu là tiếng Anh. Chữ Việt có dấu bị bẻ vụn ra nhiều mẩu.",
+   "loi_en": "Because the stamp-making corpus was mostly English. Accented Vietnamese got broken into many bits.",
+   "tieu_de": "Chữ có dấu bị bẻ vụn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ chữ \"Nguyễn\". Ở bộ cũ là năm token. Một cái họ mà tốn năm con dấu.",
+   "loi_en": "Take \"Nguyễn\". Five tokens in the old set. One surname, five stamps.",
+   "tieu_de": "Nguyễn = 5 token",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Thí nghiệm tiếng Việt và tiếng Anh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bây giờ còn vậy không anh?",
+   "loi_en": "Is it still like that?",
+   "tieu_de": "Giờ còn vậy không",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đỡ nhiều rồi. Bộ tách mới, dùng từ GPT-4o trở đi, có nhiều con dấu cho các ngôn ngữ khác hơn.",
+   "loi_en": "Much better. The newer tokenizer, from GPT-4o on, has more stamps for other languages.",
+   "tieu_de": "Bộ mới đỡ nhiều",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cùng câu đó, bộ mới: tiếng Việt hai mươi token, tiếng Anh vẫn mười sáu. Chỉ còn hơn khoảng một phần tư.",
+   "loi_en": "Same sentence, new set: Vietnamese twenty, English still sixteen. Only about a quarter more.",
+   "tieu_de": "Đời mới: hơn 25%",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ \"Nguyễn\" ở bộ mới còn hai token. Từ năm xuống hai.",
+   "loi_en": "\"Nguyễn\" in the new set: two tokens. Down from five.",
+   "tieu_de": "Nguyễn còn 2",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là tiếng Việt được đối xử công bằng hơn rồi.",
+   "loi_en": "So Vietnamese is treated more fairly now.",
+   "tieu_de": "Công bằng hơn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Công bằng hơn, nhưng chưa ngang. Và mỗi hãng có bộ tách riêng, nên con số khác nhau giữa các chatbot.",
+   "loi_en": "Fairer, not equal. And each company has its own tokenizer, so numbers vary across chatbots.",
+   "tieu_de": "Mỗi hãng một bộ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Bộ tách token mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tốn token thì sao anh? Em dùng bản miễn phí mà.",
+   "loi_en": "So what if it uses more tokens? I use the free version.",
+   "tieu_de": "Tốn token thì sao",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bản miễn phí thì token quyết định em được chat bao lâu trước khi bị giới hạn.",
+   "loi_en": "On free plans, tokens decide how long you can chat before hitting a limit.",
+   "tieu_de": "Giới hạn lượt chat",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn doanh nghiệp gọi qua API thì trả tiền theo token: token đưa vào và token máy viết ra.",
+   "loi_en": "Businesses using the API pay per token: tokens in and tokens out.",
+   "tieu_de": "API tính theo token",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Token máy viết ra thường đắt hơn token đưa vào. Nên câu trả lời dài dòng là tốn tiền thật.",
+   "loi_en": "Output tokens usually cost more than input. So wordy answers cost real money.",
+   "tieu_de": "Viết ra đắt hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy một chatbot bán hàng nói tiếng Việt cả ngày thì tốn hơn bản tiếng Anh?",
+   "loi_en": "So a Vietnamese sales bot running all day costs more than an English one?",
+   "tieu_de": "Bot tiếng Việt tốn hơn",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hơi hơn, tùy bộ tách. Với mô hình đời cũ thì chênh nhiều. Nên chọn mô hình cũng là chọn chi phí.",
+   "loi_en": "Somewhat, depending on the tokenizer. With older models, a lot. Choosing a model is choosing a cost.",
+   "tieu_de": "Mô hình = chi phí",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Token và tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngoài tiền, token còn ảnh hưởng gì nữa không anh?",
+   "loi_en": "Besides money, what else do tokens affect?",
+   "tieu_de": "Token ảnh hưởng gì nữa",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ảnh hưởng trí nhớ. Mỗi chatbot chỉ đọc được một số token tối đa cùng lúc, gọi là cửa sổ ngữ cảnh.",
+   "loi_en": "Memory. Each chatbot reads a maximum number of tokens at once, the context window.",
+   "tieu_de": "Cửa sổ ngữ cảnh",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Văn bản tốn token nhiều thì cửa sổ đầy nhanh hơn. Cùng một cửa sổ, tài liệu tiếng Anh nhét được nhiều trang hơn.",
+   "loi_en": "Token-heavy text fills the window faster. Same window, more pages of English fit.",
+   "tieu_de": "Đầy cửa sổ nhanh hơn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hèn chi dán tài liệu dài vào là nó bỏ sót đoạn cuối.",
+   "loi_en": "That's why it misses the end of long documents.",
+   "tieu_de": "Bỏ sót đoạn cuối",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phần là vậy. Tài liệu dài nên tóm ý chính trước, hoặc chia từng phần.",
+   "loi_en": "Partly. Summarize key points first, or split long docs.",
+   "tieu_de": "Chia tài liệu dài",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Token còn ảnh hưởng tốc độ. Máy viết ra từng token một, nhiều token thì chờ lâu hơn.",
+   "loi_en": "Tokens also affect speed. It writes one token at a time; more tokens, longer wait.",
+   "tieu_de": "Ảnh hưởng tốc độ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Token và trí nhớ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn lỗi nào khác cũng từ token mà ra không anh?",
+   "loi_en": "Any other errors caused by tokens?",
+   "tieu_de": "Lỗi khác từ token",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Đảo ngược chữ, ví dụ viết ngược chữ \"cà phê\", máy hay làm sai vì nó không cầm từng chữ cái.",
+   "loi_en": "Yes. Reversing words, like spelling \"cà phê\" backwards, often fails because it doesn't hold letters.",
+   "tieu_de": "Viết ngược chữ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm thơ đúng số chữ, đúng vần, cũng dễ trượt. Vần nằm ở chữ cái cuối, mà chữ cái lại giấu trong token.",
+   "loi_en": "Poems with exact syllable counts and rhymes slip too. Rhymes live in letters hidden inside tokens.",
+   "tieu_de": "Gieo vần dễ trượt",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phép tính số lớn cũng vậy. Một con số dài bị cắt thành mấy mẩu không theo hàng đơn vị, hàng chục.",
+   "loi_en": "Big-number arithmetic too. A long number is chopped into chunks that ignore place value.",
+   "tieu_de": "Số lớn bị cắt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tính tiền, tính lương thì sao anh?",
+   "loi_en": "So what about calculating money or payroll?",
+   "tieu_de": "Tính tiền thì sao",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để máy tính hoặc bảng tính làm. Chatbot giỏi viết công thức, nhưng đừng để nó nhẩm.",
+   "loi_en": "Let a calculator or spreadsheet do it. Chatbots write formulas well, but don't let them do mental math.",
+   "tieu_de": "Để bảng tính làm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Những lỗi khác do token"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em gửi ảnh, gửi giọng nói cho chatbot thì có tính token không anh?",
+   "loi_en": "If I send images or voice, are those tokens too?",
+   "tieu_de": "Ảnh có tính token?",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Ảnh được cắt thành nhiều ô nhỏ, mỗi ô thành một số token. Ảnh càng to, càng nét thì càng nhiều ô.",
+   "loi_en": "Yes. Images are cut into tiles, each becoming tokens. Bigger, sharper images mean more tiles.",
+   "tieu_de": "Ảnh cắt thành ô",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giọng nói cũng được cắt theo từng đoạn thời gian ngắn. Nói càng lâu, token càng nhiều.",
+   "loi_en": "Audio is cut into short time slices. The longer you talk, the more tokens.",
+   "tieu_de": "Giọng cắt theo giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy gửi một ảnh chụp màn hình có khi tốn hơn gõ chữ?",
+   "loi_en": "So a screenshot might cost more than typing?",
+   "tieu_de": "Ảnh tốn hơn chữ?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều khi đúng vậy. Nếu chỉ cần chữ trong ảnh thì dán chữ vào sẽ rẻ và chính xác hơn.",
+   "loi_en": "Often yes. If you only need the text, pasting it is cheaper and more accurate.",
+   "tieu_de": "Dán chữ rẻ hơn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn khi cần máy nhìn bố cục, màu sắc, biểu đồ, thì gửi ảnh là đáng tiền.",
+   "loi_en": "When it needs to see layout, colors, or charts, an image is worth it.",
+   "tieu_de": "Khi nào gửi ảnh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Token của ảnh và giọng nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe nói mô hình suy luận nghĩ lâu thì tốn nhiều hơn. Có thật không anh?",
+   "loi_en": "I heard reasoning models cost more when they think longer. True?",
+   "tieu_de": "Nghĩ lâu tốn hơn?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thật. Mô hình suy luận viết ra cả một đoạn suy nghĩ trước khi trả lời. Đoạn đó cũng là token.",
+   "loi_en": "True. Reasoning models write out a chain of thought before answering. That's tokens too.",
+   "tieu_de": "Suy nghĩ cũng là token",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có khi em chỉ thấy năm dòng trả lời, nhưng phía sau máy đã nghĩ cả ngàn token.",
+   "loi_en": "You might see five lines, but behind them it thought through a thousand tokens.",
+   "tieu_de": "Nghĩ ngầm ngàn token",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy câu hỏi đơn giản có nên dùng mô hình suy luận không?",
+   "loi_en": "Should simple questions use reasoning models?",
+   "tieu_de": "Hỏi dễ có cần không",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không cần. Hỏi giờ mở cửa, dịch một câu, thì mô hình nhanh là đủ. Bài toán nhiều bước mới cần nghĩ lâu.",
+   "loi_en": "No. Opening hours or a quick translation, a fast model is enough. Multi-step problems need thinking.",
+   "tieu_de": "Việc dễ, mô hình nhanh",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều công cụ cho chỉnh mức suy nghĩ. Chọn đúng mức là tiết kiệm được kha khá.",
+   "loi_en": "Many tools let you set the thinking level. The right level saves a fair amount.",
+   "tieu_de": "Chỉnh mức suy nghĩ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Token suy nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn tự đếm token thì làm sao anh?",
+   "loi_en": "How can I count tokens myself?",
+   "tieu_de": "Tự đếm token",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng lớn đều có trang đếm token miễn phí. Dán chữ vào là thấy nó bị cắt thành mẩu nào.",
+   "loi_en": "Major providers offer free token counters. Paste text and see how it's split.",
+   "tieu_de": "Trang đếm miễn phí",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi mẩu được tô một màu. Nhìn chữ tiếng Việt bị cắt vụn là hiểu ngay vì sao nó tốn.",
+   "loi_en": "Each chunk is colored. Seeing Vietnamese chopped up, you instantly see why it costs more.",
+   "tieu_de": "Tô màu từng mẩu",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp có cần đo kỹ vậy không anh?",
+   "loi_en": "Do businesses need to measure that closely?",
+   "tieu_de": "Có cần đo kỹ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu chatbot trả lời vài ngàn khách mỗi tháng thì nên. Đo một tuần là biết mỗi cuộc chat tốn bao nhiêu.",
+   "loi_en": "If the bot serves thousands of customers a month, yes. A week of measuring shows cost per chat.",
+   "tieu_de": "Đo một tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ đó mới tính được giá vốn, và biết cắt bớt chỗ nào mà không làm dở câu trả lời.",
+   "loi_en": "Then you know the unit cost, and where to trim without hurting answers.",
+   "tieu_de": "Biết chỗ cắt bớt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Tự đo token"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho ví dụ một cửa hàng bị tốn token oan đi.",
+   "loi_en": "Give an example of a shop wasting tokens.",
+   "tieu_de": "Tốn token oan",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 12 Một ví dụ cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một tiệm cho chatbot đọc nguyên bảng giá ba mươi trang trong mỗi lượt khách hỏi.",
+   "loi_en": "A shop had its bot read a thirty-page price list on every customer question.",
+   "tieu_de": "Đọc 30 trang mỗi lượt",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Một ví dụ cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khách chỉ hỏi một món, nhưng máy đọc cả ba mươi trang. Tiền token chủ yếu đổ vào đó.",
+   "loi_en": "The customer asked about one item, but it read all thirty pages. Most of the cost went there.",
+   "tieu_de": "Hỏi 1 món, đọc cả cuốn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Một ví dụ cửa hàng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sửa sao anh?",
+   "loi_en": "How to fix it?",
+   "tieu_de": "Sửa sao",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Một ví dụ cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tra trước món khách hỏi, chỉ đưa đúng vài dòng liên quan cho máy đọc. Tốn ít hẳn mà trả lời còn chuẩn hơn.",
+   "loi_en": "Look up the item first and pass only the relevant lines. Far cheaper, and more accurate.",
+   "tieu_de": "Chỉ đưa dòng cần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Một ví dụ cửa hàng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có mẹo nào tiết kiệm token không anh?",
+   "loi_en": "Any tips to save tokens?",
+   "tieu_de": "Mẹo tiết kiệm",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 13 Mẹo tiết kiệm token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: hỏi gọn, nói rõ cần gì. Bỏ lời chào hỏi dài, bỏ đoạn dán thừa.",
+   "loi_en": "One: ask concisely, say what you need. Skip long greetings and extra pasted text.",
+   "tieu_de": "Hỏi gọn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Mẹo tiết kiệm token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: yêu cầu độ dài câu trả lời. Ví dụ, trả lời trong năm gạch đầu dòng. Vừa rẻ vừa dễ đọc.",
+   "loi_en": "Two: set the answer length, like five bullet points. Cheaper and easier to read.",
+   "tieu_de": "Đặt độ dài",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Mẹo tiết kiệm token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: việc lặp lại thì viết sẵn một mẫu câu lệnh, đừng giải thích lại từ đầu mỗi lần.",
+   "loi_en": "Three: for repeated tasks, keep a prompt template instead of re-explaining each time.",
+   "tieu_de": "Dùng mẫu sẵn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Mẹo tiết kiệm token"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: với doanh nghiệp, so giá vài mô hình trên chính dữ liệu tiếng Việt của mình trước khi chọn.",
+   "loi_en": "Four: businesses should compare a few models on their own Vietnamese data before choosing.",
+   "tieu_de": "Thử trên dữ liệu mình",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 13 Mẹo tiết kiệm token"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: máy đọc token chứ không đọc chữ cái, nên đếm chữ, viết ngược, tính số lớn dễ sai.",
+   "loi_en": "Recap: machines read tokens, not letters, so counting, reversing, and big math go wrong.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tiếng Việt từng tốn gấp hơn hai lần tiếng Anh, giờ ở bộ mới chỉ hơn khoảng một phần tư. Token là tiền, là trí nhớ, là tốc độ.",
+   "loi_en": "Vietnamese once cost over twice as much; now about a quarter more. Tokens mean money, memory, speed.",
+   "tieu_de": "Token là tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng AI tiếng Việt mà không bị đội chi phí thì nhờ ai anh?",
+   "loi_en": "Who can help a business use Vietnamese AI without runaway costs?",
+   "tieu_de": "Không đội chi phí",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn mô hình hợp túi tiền, đo token trên dữ liệu thật, và dựng quy trình gọn. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps pick an affordable model, measures tokens on real data, and builds lean workflows. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hữu ích thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Found it useful? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình nói về chuyện AI bịa thông tin: vì sao nó tự tin mà vẫn sai. Hẹn gặp lại.",
+   "loi_en": "Next: why AI makes things up confidently. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  }
+ ]
+}

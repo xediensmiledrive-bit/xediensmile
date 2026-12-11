@@ -1,0 +1,825 @@
+{
+ "ten": "Dùng AI trong nghiên cứu khoa học cho đúng",
+ "so_de": 34,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "09-giao-dien-ung-dung"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "DÙNG AI TRONG NGHIÊN CỨU",
+ "dong_duoi": "CHO ĐÚNG VÀ CHO SẠCH",
+ "can_cu": [
+  {
+   "tieu_de": "Dùng AI trong nghiên cứu khoa học: Như thế nào cho đúng?",
+   "kenh": "The Present Writer",
+   "link": "https://www.youtube.com/watch?v=tI_KyiqZWzo",
+   "luot_xem": 75346,
+   "phut": 14,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Làm tổng quan nghiên cứu với AI",
+   "kenh": "The Present Writer",
+   "link": "https://www.youtube.com/watch?v=abXVfIVrcxE",
+   "luot_xem": 80203,
+   "phut": 16,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Nature Portfolio: mô hình ngôn ngữ không được đứng tên tác giả; dùng phải ghi rõ ở phần phương pháp; không chấp nhận ảnh do AI tạo trong bài, trừ ngoại lệ",
+   "nguon": "https://www.nature.com/nature-portfolio/editorial-policies/ai"
+  },
+  {
+   "y": "Walters và Wilder (Scientific Reports 09/2023): 55% trích dẫn GPT-3.5 đưa ra là bịa, 18% với GPT-4",
+   "nguon": "https://www.nature.com/articles/s41598-023-41032-5"
+  },
+  {
+   "y": "ICMJE (khuyến nghị cập nhật): AI không đủ điều kiện làm tác giả; tác giả phải công bố việc dùng AI và chịu trách nhiệm nội dung",
+   "nguon": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html"
+  },
+  {
+   "y": "Mata v. Avianca (tòa liên bang New York, 22/06/2023): luật sư bị phạt vì nộp án lệ do ChatGPT bịa",
+   "nguon": "https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm chính sách AI của các tạp chí lớn và trường đại học Việt Nam 12/2026 trước khi dựng. Tỷ lệ trích dẫn bịa là của mô hình đời 2023; đời mới có tìm web ít bịa hơn nhưng vẫn phải kiểm.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em đang làm luận văn thạc sĩ. Bạn em nói cứ cho AI viết phần tổng quan tài liệu cho nhanh. Có nên không anh?",
+   "loi_en": "I'm writing my master's thesis. A friend says let AI write the literature review. Should I?",
+   "tieu_de": "Cho AI viết luận văn?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi này đụng tới cả đạo đức học thuật lẫn chất lượng nghiên cứu. Câu trả lời ngắn: dùng AI để hỗ trợ thì được, để viết hộ thì không.",
+   "loi_en": "This touches both academic ethics and research quality. Short answer: AI to assist, yes; to ghostwrite, no.",
+   "tieu_de": "Hỗ trợ, không viết hộ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ranh giới giữa hỗ trợ và viết hộ nằm ở đâu anh?",
+   "loi_en": "Where's the line between assisting and ghostwriting?",
+   "tieu_de": "Ranh giới ở đâu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình làm rõ: chỗ nào AI giúp tốt, chỗ nào AI hay gài bẫy, các tạp chí lớn quy định gì, và cách dùng sạch sẽ.",
+   "loi_en": "Today: where AI helps, where it sets traps, what major journals require, and how to use it cleanly.",
+   "tieu_de": "Bốn câu hỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghiên cứu là nơi một câu sai có thể bị trích lại cả trăm lần. Nên ở đây phải cẩn thận gấp bội so với viết bài mạng xã hội.",
+   "loi_en": "In research, one wrong sentence can be cited hundreds of times. So be far more careful than with social posts.",
+   "tieu_de": "Cẩn thận gấp bội",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bẫy lớn nhất khi dùng AI nghiên cứu là gì anh?",
+   "loi_en": "What's the biggest trap in research AI use?",
+   "tieu_de": "Bẫy lớn nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trích dẫn bịa. AI đưa ra tên bài báo, tên tác giả, tên tạp chí, năm xuất bản nghe rất thật, nhưng bài đó không hề tồn tại.",
+   "loi_en": "Fabricated citations. AI gives article titles, authors, journals, years that sound real, but the paper doesn't exist.",
+   "tieu_de": "Trích dẫn bịa",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2023, Walters và Wilder đăng trên Scientific Reports: với mô hình GPT-3.5, năm mươi lăm phần trăm trích dẫn nó đưa ra là bịa. Với GPT-4 là mười tám phần trăm.",
+   "loi_en": "In 2023, Walters and Wilder reported in Scientific Reports: 55% of GPT-3.5's citations were fabricated; 18% for GPT-4.",
+   "tieu_de": "55% và 18% bịa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình bây giờ chắc đỡ hơn rồi anh?",
+   "loi_en": "Today's models must be better?",
+   "tieu_de": "Giờ đỡ hơn chưa",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đỡ hơn nhiều, nhất là khi bật tìm kiếm web, nó dẫn đường link thật. Nhưng vẫn có lúc gán sai nội dung cho bài thật, hoặc tóm tắt sai kết luận.",
+   "loi_en": "Much better, especially with web search linking real sources. But it still sometimes misattributes content or misstates conclusions.",
+   "tieu_de": "Đỡ hơn nhưng vẫn sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quy tắc sắt: mọi trích dẫn phải tự mở bài gốc ra đọc. Chưa đọc bài gốc thì không được đưa vào luận văn.",
+   "loi_en": "Iron rule: open and read every cited source yourself. If you haven't read it, it doesn't go in.",
+   "tieu_de": "Đọc bài gốc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Cái bẫy lớn nhất: trích dẫn bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao AI lại bịa trích dẫn vậy anh?",
+   "loi_en": "Why does AI fabricate citations?",
+   "tieu_de": "Vì sao bịa",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì như mình kể ở tập mở hộp mô hình, nó là bản nén có mất mát của internet.",
+   "loi_en": "As in our model episode, it's a lossy compression of the internet.",
+   "tieu_de": "Đoán ra cái giống",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó nhớ trích dẫn thường có dạng gì, rồi đoán ra một cái có dạng giống vậy.",
+   "loi_en": "It knows what citations look like and generates one with that shape.",
+   "tieu_de": "Đoán ra cái giống",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tên tác giả nổi tiếng trong ngành, tên tạp chí đúng chuyên ngành, năm hợp lý. Mọi thứ đều hợp lý, chỉ có điều bài báo không có thật.",
+   "loi_en": "A well-known author in the field, a fitting journal, a plausible year. All plausible, except the paper isn't real.",
+   "tieu_de": "Hợp lý mà không thật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nguy hiểm thật, vì nhìn rất uy tín.",
+   "loi_en": "Dangerous, since it looks authoritative.",
+   "tieu_de": "Nhìn rất uy tín",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đã có luật sư ở Mỹ bị tòa phạt vì nộp hồ sơ dẫn các bản án do AI bịa ra.",
+   "loi_en": "Right. US lawyers have been sanctioned for filing briefs citing AI-invented cases.",
+   "tieu_de": "Bị phạt, bị rút bài",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trong học thuật, bị phát hiện thì có thể bị rút bài, mất bằng.",
+   "loi_en": "In academia, discovery can mean retraction or a revoked degree.",
+   "tieu_de": "Bị phạt, bị rút bài",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao AI bịa trích dẫn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Các tạp chí lớn quy định thế nào về AI anh?",
+   "loi_en": "What do major journals require?",
+   "tieu_de": "Tạp chí quy định",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nature và nhiều tạp chí lớn thống nhất: AI không được đứng tên tác giả, vì AI không chịu trách nhiệm được cho nội dung.",
+   "loi_en": "Nature and many major journals agree: AI can't be listed as an author, because it can't take responsibility.",
+   "tieu_de": "AI không đứng tên",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dùng AI để viết thì phải ghi rõ trong bài, thường ở phần phương pháp. Riêng sửa câu chữ, chính tả thì nhiều nơi không bắt ghi.",
+   "loi_en": "Using AI for writing must be disclosed, usually in methods. Mere copyediting often needn't be.",
+   "tieu_de": "Phải ghi rõ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ảnh, biểu đồ do AI tạo thì sao anh?",
+   "loi_en": "What about AI-generated images and figures?",
+   "tieu_de": "Ảnh do AI tạo",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nature không chấp nhận ảnh do AI tạo trong bài, trừ vài ngoại lệ. Ảnh khoa học là bằng chứng, nên phải từ dữ liệu thật.",
+   "loi_en": "Nature doesn't accept AI-generated images in papers, with few exceptions. Scientific images are evidence and must come from real data.",
+   "tieu_de": "Ảnh là bằng chứng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hội đồng biên tập y khoa quốc tế ICMJE cũng khuyến nghị tương tự: tác giả phải công bố việc dùng AI và chịu trách nhiệm toàn bộ nội dung.",
+   "loi_en": "The ICMJE also recommends: authors must disclose AI use and take full responsibility for content.",
+   "tieu_de": "Tác giả chịu trách",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Tạp chí quy định gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy AI giúp được gì trong nghiên cứu anh?",
+   "loi_en": "So where does AI help in research?",
+   "tieu_de": "AI giúp gì",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: tìm tài liệu. Các công cụ tìm kiếm học thuật có AI giúp tìm bài liên quan nhanh hơn, gợi ý từ khóa em chưa nghĩ tới.",
+   "loi_en": "One: finding literature. AI-powered academic search finds related papers faster and suggests keywords you missed.",
+   "tieu_de": "Tìm tài liệu nhanh",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: đọc nhanh. Dán bài báo em đã có vào, nhờ AI tóm tắt phương pháp, kết quả, giới hạn. Nhưng vẫn phải đọc lại phần quan trọng.",
+   "loi_en": "Two: faster reading. Paste a paper you have and ask for methods, results, limitations. Still read key parts yourself.",
+   "tieu_de": "Tóm tắt bài đã có",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: viết code phân tích dữ liệu, vẽ biểu đồ, kiểm lỗi thống kê. Đây là chỗ AI tiết kiệm nhiều thời gian nhất cho nhiều người.",
+   "loi_en": "Three: writing analysis code, plotting, checking statistics. Where AI saves the most time for many.",
+   "tieu_de": "Viết code phân tích",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn viết thì sao anh?",
+   "loi_en": "And writing?",
+   "tieu_de": "Còn viết thì sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: sửa câu chữ, nhất là khi viết bằng tiếng Anh. Em viết ý của mình trước, nhờ AI sửa cho trôi chảy, rồi đọc lại xem nó có đổi ý không.",
+   "loi_en": "Four: polishing language, especially in English. Write your ideas first, have AI smooth them, then check it didn't change meaning.",
+   "tieu_de": "Sửa câu chữ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Chỗ AI giúp tốt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngoài trích dẫn bịa còn bẫy nào nữa anh?",
+   "loi_en": "Other traps besides fake citations?",
+   "tieu_de": "Bẫy khác",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Chỗ AI gài bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tóm tắt sai. AI tóm tắt bài báo có thể bỏ mất điều kiện quan trọng, ví dụ kết quả chỉ đúng với chuột, nó lại nói như đúng với người.",
+   "loi_en": "Wrong summaries. AI may drop crucial caveats, like results only in mice stated as if in humans.",
+   "tieu_de": "Tóm tắt mất điều kiện",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Chỗ AI gài bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phân tích sai mà trông đúng. Code AI viết chạy ra số, nhưng có thể dùng sai phép thống kê. Không hiểu phương pháp thì không phát hiện được.",
+   "loi_en": "Analyses that look right but aren't. AI code runs and outputs numbers, but may use the wrong statistical test. Without understanding methods, you won't catch it.",
+   "tieu_de": "Số chạy chưa chắc đúng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Chỗ AI gài bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chuyện ý tưởng thì sao anh?",
+   "loi_en": "What about ideas?",
+   "tieu_de": "Ý tưởng thì sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Chỗ AI gài bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ AI gợi ý hướng nghiên cứu thì được, nhưng ý tưởng của nó thường là trung bình của những gì đã có. Cái mới thật sự vẫn cần người nghiên cứu.",
+   "loi_en": "Asking AI for research directions is fine, but its ideas tend to average what exists. Real novelty still needs the researcher.",
+   "tieu_de": "Ý tưởng trung bình",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Chỗ AI gài bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dán dữ liệu nghiên cứu vào chatbot có sao không anh?",
+   "loi_en": "Is pasting research data into chatbots OK?",
+   "tieu_de": "Dán dữ liệu được không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu và riêng tư"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cẩn thận. Dữ liệu bệnh nhân, phỏng vấn có tên người, dữ liệu chưa công bố thì không nên dán vào chatbot công cộng. Có thể vi phạm cam kết với người tham gia.",
+   "loi_en": "Careful. Patient data, named interviews, unpublished data shouldn't go into public chatbots. It may breach participant agreements.",
+   "tieu_de": "Dữ liệu nhạy cảm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu và riêng tư"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi trường hoặc viện xem có công cụ AI được duyệt không. Nhiều nơi có bản dành cho tổ chức, cam kết không dùng dữ liệu để huấn luyện.",
+   "loi_en": "Ask your institution about approved AI tools. Many have enterprise versions that don't train on your data.",
+   "tieu_de": "Dùng bản được duyệt",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu và riêng tư"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ẩn tên đi rồi dán được không anh?",
+   "loi_en": "Can I anonymize and then paste?",
+   "tieu_de": "Ẩn tên rồi dán",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu và riêng tư"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đỡ hơn, nhưng ẩn danh không kỹ thì vẫn lộ được người qua chi tiết. Đọc kỹ quy định đạo đức nghiên cứu của nơi em làm.",
+   "loi_en": "Better, but poor anonymization can still identify people through details. Read your institution's research ethics rules.",
+   "tieu_de": "Ẩn danh cho kỹ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu và riêng tư"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em quy trình dùng AI sạch sẽ cho luận văn đi.",
+   "loi_en": "Give me a clean AI workflow for my thesis.",
+   "tieu_de": "Quy trình sạch",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một: tự đặt câu hỏi nghiên cứu. Bước hai: dùng công cụ tìm tài liệu có AI, nhưng tự đọc bài gốc và ghi chú bằng lời mình.",
+   "loi_en": "Step one: set your own research question. Two: use AI search tools, but read originals and take notes in your own words.",
+   "tieu_de": "Tự đặt câu hỏi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước ba: tự viết bản nháp. Bước bốn: nhờ AI sửa câu chữ, rồi so lại từng đoạn. Bước năm: tự kiểm mọi trích dẫn, mọi con số.",
+   "loi_en": "Three: write your own draft. Four: have AI polish it, then compare each paragraph. Five: verify every citation and number.",
+   "tieu_de": "Tự nháp, AI sửa",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước sáu: ghi một đoạn ngắn trong luận văn nói rõ đã dùng AI vào việc gì. Minh bạch thì không ai trách.",
+   "loi_en": "Six: include a short statement on how you used AI. Transparency earns no blame.",
+   "tieu_de": "Ghi rõ đã dùng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe vẫn tiết kiệm thời gian mà vẫn sạch.",
+   "loi_en": "Still saves time, still clean.",
+   "tieu_de": "Vừa nhanh vừa sạch",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và quan trọng nhất: em hiểu từng chữ mình nộp, bảo vệ được trước hội đồng. Đó mới là mục đích của việc làm nghiên cứu.",
+   "loi_en": "Right. Most importantly: you understand every word and can defend it before the committee. That's the point of research.",
+   "tieu_de": "Bảo vệ trước hội đồng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Quy trình dùng sạch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em dùng công cụ tìm tài liệu có AI thì sao anh? Mấy trang đó trả về bài báo thật mà.",
+   "loi_en": "What about AI literature search tools? Those return real papers.",
+   "tieu_de": "Công cụ tìm bài báo",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Loại công cụ tìm trong kho bài báo thật thì an toàn hơn nhiều, vì nó trả về bài có thật kèm đường dẫn.",
+   "loi_en": "Tools that search real paper databases are much safer, since they return real papers with links.",
+   "tieu_de": "Tìm trong kho thật",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng tóm tắt của nó vẫn có thể hiểu sai nội dung bài.",
+   "loi_en": "But their summaries can still misread a paper.",
+   "tieu_de": "Tìm trong kho thật",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có ba bước em nên giữ. Một, mở từng bài và đọc ít nhất phần tóm tắt gốc.",
+   "loi_en": "Keep three steps. One, open each paper and read the original abstract.",
+   "tieu_de": "Ba bước kiểm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai, kiểm tên tác giả, năm và tạp chí. Ba, xem bài đó đã bị rút lại hay chưa.",
+   "loi_en": "Two, check authors, year and journal. Three, check whether it was retracted.",
+   "tieu_de": "Ba bước kiểm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bài bị rút lại là sao anh?",
+   "loi_en": "What does retracted mean?",
+   "tieu_de": "Bài bị rút lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là bài đã đăng nhưng sau đó tạp chí gỡ vì sai số liệu hoặc gian lận.",
+   "loi_en": "A paper the journal withdrew after publication, for bad data or fraud.",
+   "tieu_de": "Bài đã bị gỡ",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI có thể vẫn dẫn những bài này như bình thường, vì nó học từ dữ liệu cũ.",
+   "loi_en": "AI may still cite it as normal, because it learned from older data.",
+   "tieu_de": "Bài đã bị gỡ",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trích một bài đã bị rút lại trong luận văn là lỗi khá nặng. Hội đồng sẽ hỏi em có thật sự đọc nguồn hay không.",
+   "loi_en": "Citing a retracted paper in a thesis is a serious mistake. The committee will ask whether you really read your sources.",
+   "tieu_de": "Lỗi khá nặng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Công cụ tìm tài liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn người chấm bài, người bình duyệt thì có được dùng AI không anh?",
+   "loi_en": "Can reviewers use AI too?",
+   "tieu_de": "Người bình duyệt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là chỗ nhiều người không để ý. Bản thảo gửi bình duyệt là tài liệu mật.",
+   "loi_en": "This is often overlooked. A manuscript under review is confidential.",
+   "tieu_de": "Bản thảo là mật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đưa nó lên một công cụ AI công cộng là làm lộ ý tưởng chưa công bố của người khác.",
+   "loi_en": "Uploading it to a public AI tool leaks someone else's unpublished ideas.",
+   "tieu_de": "Bản thảo là mật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì vậy nhiều nhà xuất bản lớn yêu cầu người bình duyệt không tải bản thảo lên công cụ AI. Trước khi làm, em nên đọc đúng quy định của tạp chí đó.",
+   "loi_en": "So many major publishers ask reviewers not to upload manuscripts to AI tools. Read that journal's exact rules before you do anything.",
+   "tieu_de": "Đọc quy định tạp chí",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu em chỉ nhờ AI sửa câu chữ cho nhận xét của mình thì sao?",
+   "loi_en": "What if I only ask AI to polish my review comments?",
+   "tieu_de": "Chỉ sửa câu chữ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu nhận xét không chứa nội dung bản thảo thì rủi ro thấp hơn. Nhưng quy định mỗi nơi khác nhau, nên cách an toàn là hỏi ban biên tập trước.",
+   "loi_en": "If your comments contain none of the manuscript, the risk is lower. But rules differ, so the safe move is to ask the editors first.",
+   "tieu_de": "Hỏi ban biên tập",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 AI và bình duyệt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em định nhờ AI viết mã phân tích dữ liệu khảo sát. Cái này chắc ổn hả anh?",
+   "loi_en": "I plan to have AI write my survey analysis code. That's fine, right?",
+   "tieu_de": "Nhờ AI viết mã",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết mã thì AI làm khá tốt, nhưng mã chạy được chưa chắc là mã đúng. Lỗi hay gặp là chọn sai phép kiểm định, hoặc lọc dữ liệu sai mà không báo.",
+   "loi_en": "AI writes code fairly well, but code that runs isn't necessarily correct. Common errors: the wrong statistical test, or silent bad filtering.",
+   "tieu_de": "Chạy chưa chắc đúng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách kiểm đơn giản là chạy thử trên một tập dữ liệu nhỏ mà em đã biết trước đáp án. Nếu kết quả lệch, mã có vấn đề.",
+   "loi_en": "A simple check: run it on a small dataset whose answer you already know. If the result differs, the code has a problem.",
+   "tieu_de": "Thử đáp án biết trước",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và em phải hiểu từng dòng mã đang làm gì. Hội đồng hỏi vì sao chọn kiểm định này mà em không trả lời được thì rất khó bảo vệ.",
+   "loi_en": "And you must understand what each line does. If the committee asks why you chose a test and you can't answer, the defense is hard.",
+   "tieu_de": "Hiểu từng dòng mã",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là AI giúp em nhanh hơn, nhưng em vẫn phải tự hiểu hết.",
+   "loi_en": "So AI makes me faster, but I still have to understand everything.",
+   "tieu_de": "Nhanh, vẫn phải hiểu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. AI rút ngắn thời gian gõ, không rút ngắn phần suy nghĩ. Phần suy nghĩ mới là thứ luận văn chấm điểm.",
+   "loi_en": "Exactly. AI shortens the typing, not the thinking. The thinking is what a thesis is graded on.",
+   "tieu_de": "Rút ngắn phần gõ",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kiểm số liệu và phân tích"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ai bị phát hiện vì dùng AI bịa trích dẫn thật chưa anh?",
+   "loi_en": "Has anyone actually been caught for AI-fabricated citations?",
+   "tieu_de": "Đã có ai bị bắt chưa",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Chuyện thật đã xảy ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và không ít. Năm 2023, một vụ kiện ở New York gây chú ý khi luật sư nộp văn bản có những án lệ do ChatGPT bịa ra, và bị tòa phạt.",
+   "loi_en": "Yes, quite a few. In 2023, a New York case drew attention when lawyers filed briefs citing cases ChatGPT invented, and were sanctioned.",
+   "tieu_de": "Án lệ bịa ở New York",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Chuyện thật đã xảy ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ đó tới nay, nhiều tòa án và trường đại học đã gặp những trường hợp tương tự. Điểm chung là người dùng tin AI mà không mở nguồn ra kiểm.",
+   "loi_en": "Since then, many courts and universities have seen similar cases. The common thread: users trusted AI without opening the sources.",
+   "tieu_de": "Không mở nguồn ra kiểm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Chuyện thật đã xảy ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trong học thuật, hậu quả có thể là bài bị rút, luận văn bị hủy, hoặc bị kỷ luật. Mấy phút kiểm nguồn rẻ hơn rất nhiều.",
+   "loi_en": "In academia, the result can be a retracted paper, a cancelled thesis, or discipline. A few minutes of checking is far cheaper.",
+   "tieu_de": "Kiểm nguồn rẻ hơn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Chuyện thật đã xảy ra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI giúp tìm tài liệu, đọc nhanh, viết code, sửa câu chữ. Nhưng hay bịa trích dẫn, tóm tắt mất điều kiện, và không được đứng tên tác giả.",
+   "loi_en": "Recap: AI helps find literature, read faster, code, and polish. But it fabricates citations, drops caveats, and can't be an author.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quy tắc sắt: đọc bài gốc, kiểm mọi con số, ghi rõ đã dùng AI, và tự chịu trách nhiệm. Dùng vậy thì vừa nhanh vừa sạch.",
+   "loi_en": "Iron rules: read originals, check every number, disclose AI use, and own the work. Fast and clean.",
+   "tieu_de": "Quy tắc sắt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Viện, trường muốn có công cụ AI nội bộ an toàn cho nghiên cứu thì nhờ ai anh?",
+   "loi_en": "Who helps institutions set up safe in-house research AI?",
+   "tieu_de": "AI nội bộ an toàn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp dựng trợ lý tra cứu chỉ dẫn nguồn thật, giữ dữ liệu trong nội bộ, và có quy trình kiểm trích dẫn. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds research assistants citing real sources, keeping data in-house, with citation checks. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình tiếp tục với một chủ đề khác về AI. Hẹn gặp lại.",
+   "loi_en": "Next time, another AI topic. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

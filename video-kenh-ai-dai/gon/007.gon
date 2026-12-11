@@ -1,0 +1,114 @@
+!so_de=7
+!phong_cach=14-the-tu-duy
+!phu=05-ban-ve-ky-thuat,13-san-dau
+!tren=AI BỊA CHUYỆN
+!duoi=VÀ CÁCH BẮT BÀI
+!kiem=OpenAI 09/2025: cách chấm điểm thưởng đoán bừa hơn nói không biết làm mô hình ảo giác|https://openai.com/index/why-language-models-hallucinate/
+!kiem=Vụ luật sư nộp án lệ do ChatGPT bịa, Mata v. Avianca, tòa New York phạt 5.000 USD (06/2023)|https://www.nytimes.com/2023/06/22/nyregion/lawyers-chatgpt-schwartz-loduca.html
+!kiem=Air Canada phải bồi thường vì chatbot hứa sai chính sách hoàn tiền (tòa British Columbia, 02/2024)|https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu tỉ lệ ảo giác của mô hình cụ thể (thay đổi nhanh).
+@Mở đầu
+Q|Anh ơi, hôm qua em hỏi AI về một cuốn sách, nó kể tên tác giả, năm xuất bản rành rọt. Mà sách đó không có thật.|Yesterday AI described a book, author, year, all crisp. The book doesn't exist.|Sách không có thật|trang,bong-den
+A|Người ta gọi đó là ảo giác. AI bịa ra thông tin nghe rất thật, giọng rất tự tin.|That's called hallucination. AI invents real-sounding info with full confidence.|Ảo giác|chip-ai
+Q|Sao nó không nói em không biết cho rồi?|Why not just say it doesn't know?|Sao không nhận?|nguoi
+A|Câu hỏi hay nhất của tập hôm nay. Câu trả lời nằm ở một bài kiểm tra trắc nghiệm.|Best question today. The answer lies in a multiple-choice test.|Bài trắc nghiệm|ghim
+Q|Trắc nghiệm thì liên quan gì anh?|What's a test got to do with it?|Liên quan gì?|bong-den
+A|Từ từ anh kể. Cuối tập em sẽ có năm cách bắt bài AI bịa, dùng được ngay.|Bear with me. By the end you'll have five ways to catch it, usable right away.|Năm cách bắt bài|muc-tieu|5 cách
+Q|Năm cách, em ghi lại liền.|Five ways, noting them down.|Em ghi lại|trang
+A|Nhưng trước hết phải hiểu nó bịa từ đâu ra. Hiểu gốc thì bắt bài dễ hơn nhiều.|But first, where it comes from. Knowing the root makes catching it far easier.|Hiểu gốc trước|cay
+@Vì sao AI bịa
+Q|Vậy gốc rễ là gì anh?|So what's the root?|Gốc rễ|cay
+A|Nhớ lại: mô hình ngôn ngữ chỉ đoán chữ tiếp theo nghe hợp lý nhất. Hợp lý chứ không phải đúng.|Remember: a language model guesses the most plausible next word. Plausible, not true.|Hợp lý, chưa chắc đúng|khien
+Q|Nghe hợp lý với đúng khác nhau dữ vậy sao?|Is plausible that different from true?|Hợp lý khác đúng?|bong-den
+A|Một cuốn sách có tên, có tác giả, có năm. Đoán ra một bộ như vậy rất hợp lý, dù cuốn đó chưa từng tồn tại.|A book has a title, author, year. Guessing such a set is plausible even if it never existed.|Đoán ra bộ hợp lý|trang
+Q|Vậy nó không có cái kho sự thật để tra?|So it has no fact store to look up?|Không có kho sự thật?|toa-nha
+A|Không hẳn như một cuốn từ điển. Kiến thức của nó trộn trong hàng tỷ con số, nhớ mờ như người đọc lướt.|Not like a dictionary. Knowledge is blended in billions of numbers, fuzzy like a skimmer's memory.|Nhớ mờ|chip-ai
+Q|Chuyện hiếm thì nhớ mờ hơn chuyện phổ biến?|Rare things fuzzier than common ones?|Hiếm thì mờ hơn|bieu-do
+A|Đúng. Hỏi thủ đô nước Pháp thì gần như không sai. Hỏi ngày sinh một người ít ai biết thì dễ bịa.|Yes. France's capital, almost never wrong. A little-known person's birthday, easy to invent.|Hiếm thì dễ bịa|khien
+@Ba kiểu bịa hay gặp
+Q|Bịa có nhiều kiểu không anh, hay chỉ bịa sách bịa người?|Are there different kinds of invention, or just fake books and people?|Bịa có mấy kiểu?|bong-den
+A|Anh chia ba kiểu. Kiểu một: bịa sự vật, như sách, người, án lệ, sản phẩm không có thật.|Three kinds. One: inventing things, like books, people, cases, products.|Kiểu 1: bịa sự vật|trang|3 kiểu
+Q|Kiểu hai?|Two?|Kiểu hai|ghim
+A|Kiểu hai: bịa chi tiết. Sự việc có thật nhưng sai số liệu, sai năm, sai tên người tham gia.|Two: wrong details. Real events, but wrong numbers, years, or names.|Kiểu 2: sai chi tiết|bieu-do
+Q|Kiểu này khó phát hiện hơn nhỉ.|Harder to spot.|Khó phát hiện|khien
+A|Khó nhất. Vì phần lớn đúng nên mình tin luôn phần sai. Cẩn thận nhất với con số.|The hardest. Mostly right, so we trust the wrong part too. Be careful with numbers.|Cẩn thận con số|khien
+Q|Kiểu ba?|Three?|Kiểu ba|cau-thang
+A|Kiểu ba: bịa suy luận. Các bước nghe rất mạch lạc nhưng có một bước nhảy cóc sai.|Three: invented reasoning. Steps sound coherent but one leap is wrong.|Kiểu 3: suy luận sai|chip-ai
+Q|Như bài toán giải đẹp mà sai từ dòng thứ hai.|Like a neat math solution wrong from line two.|Sai từ dòng hai|trang
+A|Đúng. Với suy luận, em bắt nó viết ra từng bước, rồi tự soát xem bước nào không có căn cứ.|Right. Have it show each step, then check which step lacks support.|Soát từng bước|tay
+Q|Vậy mỗi kiểu bịa có cách soi riêng.|Each kind has its own check.|Mỗi kiểu một cách soi|muc-tieu
+A|Đúng. Sự vật thì tra có tồn tại không, chi tiết thì đối chiếu nguồn, suy luận thì soát bước.|Right. Things: do they exist. Details: compare sources. Reasoning: check steps.|Ba cách soi|ghim
+@Bài kiểm tra thưởng đoán bừa
+Q|Giờ tới chuyện bài trắc nghiệm.|Now the multiple-choice part.|Bài trắc nghiệm|ghim
+A|Em đi thi trắc nghiệm, câu nào không biết, bỏ trống được không điểm. Đoán bừa thì có cơ may đúng.|On a test, a blank scores zero. A wild guess might score.|Bỏ trống hay đoán|trang
+Q|Thì đoán chứ anh, bỏ trống là dại.|Then guess; leaving it blank is silly.|Cứ đoán|sao
+A|Chính xác. Và AI cũng bị chấm điểm theo kiểu đó trong lúc huấn luyện và lúc đo xếp hạng.|Exactly. And AI gets scored that way during training and benchmarks.|AI cũng bị chấm vậy|bieu-do
+Q|Tức là nói không biết bị chấm thấp hơn đoán bừa?|So "I don't know" scores worse than guessing?|Nhận dốt bị trừ|khien
+A|Đúng. Tháng 9 năm 2025, OpenAI công bố một bài giải thích: cách chấm như vậy dạy mô hình đoán bừa cho tự tin.|Yes. In September 2025 OpenAI explained: such scoring teaches models to guess confidently.|OpenAI giải thích 2025|trang|2025
+Q|Hóa ra lỗi một phần ở người chấm.|So it's partly the grader's fault.|Lỗi ở người chấm|nguoi
+A|Một phần lớn. Họ đề xuất: phạt nặng câu sai tự tin, cho điểm khi mô hình thật thà nói không chắc.|A big part. They propose penalizing confident errors and rewarding honest uncertainty.|Thưởng sự thật thà|tim
+Q|Giống thi có trừ điểm câu sai, ai không chắc thì không dám đoán bừa.|Like tests that deduct for wrong answers, so you don't guess blindly.|Thi có trừ điểm|muc-tieu
+A|Đúng hình ảnh đó. Nhưng đổi cả ngành chấm điểm thì cần thời gian. Trong lúc chờ, mình phải tự bắt bài.|That's it. Changing industry-wide scoring takes time. Meanwhile, we catch it ourselves.|Mình tự bắt bài|tay
+@Bịa ra sao trong đời thật
+Q|Có vụ nào AI bịa gây chuyện thật chưa anh?|Any real cases where it caused trouble?|Vụ thật|toa-nha
+A|Có. Năm 2023 ở New York, một luật sư nộp lên tòa sáu án lệ do ChatGPT đưa. Cả sáu vụ đều không có thật.|Yes. In 2023 in New York, a lawyer filed six precedents ChatGPT gave him. None existed.|Sáu án lệ bịa|khien|6 vụ
+Q|Trời, rồi sao anh?|Oh no, then?|Rồi sao?|bong-den
+A|Tòa phạt các luật sư năm nghìn đô la, và vụ này lên báo khắp thế giới.|The court fined the lawyers five thousand dollars, and it made world news.|Phạt 5.000 đô|tien|5.000 USD
+Q|Còn với doanh nghiệp thì sao?|And businesses?|Doanh nghiệp?|cua-hang
+A|Năm 2024, chatbot của hãng Air Canada hứa với khách một chính sách hoàn tiền không có thật.|In 2024, Air Canada's chatbot promised a refund policy that didn't exist.|Chatbot hứa sai|dien-thoai|2024
+Q|Hãng có phải chịu không?|Did the airline have to pay?|Hãng có chịu?|tien
+A|Có. Tòa ở Canada buộc hãng bồi thường, nói rằng hãng chịu trách nhiệm cho mọi điều trên trang của mình, kể cả chatbot.|Yes. A Canadian tribunal made it pay, saying the airline is responsible for everything on its site, chatbot included.|Hãng phải chịu|khien
+Q|Vậy chatbot cửa hàng em hứa bậy thì em chịu.|So if my shop's bot promises nonsense, I pay.|Bot hứa, chủ chịu|nguoi
+A|Đúng. Đó là lý do dựng chatbot cho khách phải có luật chặt và nguồn tài liệu rõ.|Right. That's why customer bots need tight rules and clear sources.|Luật chặt, nguồn rõ|trang
+@Cách một và hai
+Q|Giờ vào năm cách bắt bài nha anh.|Now the five ways.|Năm cách|muc-tieu
+A|Cách một: hỏi nguồn. Bảo AI ghi rõ thông tin lấy từ đâu, có đường dẫn.|One: ask for sources. Have the AI cite where info comes from, with links.|Cách 1: hỏi nguồn|ghim
+Q|Lỡ nó bịa luôn cả đường dẫn?|What if it invents the link too?|Bịa luôn link?|khien
+A|Có thể lắm. Nên phải bấm vào xem đường dẫn có thật không, và trang đó có nói đúng điều AI trích không.|Quite possible. Click it: does it exist, and does it say what the AI claims?|Bấm vào kiểm|tay
+Q|Cách hai?|Two?|Cách hai|trang
+A|Cách hai: cho phép nó nói không biết. Ghi thẳng trong câu lệnh: nếu không chắc, hãy nói không chắc.|Two: permit "I don't know". Write it in: if unsure, say so.|Cách 2: cho nhận dốt|bong-den
+Q|Chỉ vậy mà có tác dụng?|That alone works?|Vậy có tác dụng?|sao
+A|Giảm được đáng kể trong nhiều trường hợp, vì mình gỡ bớt áp lực phải trả lời bằng mọi giá.|It cuts errors notably in many cases, relieving pressure to answer at all costs.|Gỡ áp lực|tim
+@Cách ba, bốn, năm
+Q|Cách ba?|Three?|Cách ba|ghim
+A|Cách ba: đưa tài liệu cho nó đọc. Thay vì hỏi trống, dán văn bản vào và bảo chỉ trả lời dựa trên đó.|Three: give it documents. Instead of asking cold, paste text and say answer only from it.|Cách 3: đưa tài liệu|trang
+Q|Như cho học sinh thi có mở sách.|Like an open-book exam.|Thi mở sách|nguoi-non
+A|Đúng. Thi mở sách thì ít bịa hơn hẳn. Đây cũng là ý tưởng của RAG, mình sẽ nói riêng một tập.|Yes. Open-book means far less invention. That's RAG's idea too, its own episode.|Ý tưởng RAG|chip-ai
+Q|Cách bốn?|Four?|Cách bốn|cau-thang
+A|Cách bốn: hỏi lại theo cách khác. Hỏi hai ba lần, mỗi lần đổi câu chữ. Câu trả lời đổi lung tung là dấu hiệu bịa.|Four: rephrase and ask again. If answers keep shifting, it's likely invented.|Cách 4: hỏi lại|bieu-do
+Q|Còn cách năm?|And five?|Cách năm|muc-tieu
+A|Cách năm: biết vùng nguy hiểm. Tên người, số liệu, ngày tháng, trích dẫn, luật lệ. Gặp mấy thứ này là kiểm.|Five: know the danger zones. Names, figures, dates, quotes, laws. See these, check.|Cách 5: vùng nguy hiểm|khien
+Q|Năm vùng đó em dán lên màn hình luôn.|I'll stick those five on my screen.|Dán lên màn hình|ghim
+A|Ý hay. Văn phong, ý tưởng thì AI giúp rất tốt. Con số và sự kiện thì luôn cần người kiểm.|Good idea. For style and ideas AI helps a lot. Numbers and facts always need checking.|Số và sự kiện cần kiểm|tay
+@AI mới có hết bịa chưa
+Q|Mấy AI mới nhất chắc ít bịa hơn rồi phải không anh?|The newest AIs must hallucinate less?|AI mới ít bịa?|chip-ai
+A|Nhìn chung có giảm, nhất là khi AI được tra mạng hoặc đọc tài liệu trước khi trả lời. Nhưng chưa về không.|Generally yes, especially with web search or documents first. But not to zero.|Giảm nhưng chưa hết|bieu-do
+Q|Sao chưa hết được?|Why not zero?|Sao chưa hết?|bong-den
+A|Vì gốc rễ vẫn là đoán chữ hợp lý. Mình chỉ làm cho nó đoán có căn cứ hơn, chứ không đổi bản chất.|The root is still plausible guessing. We make it better grounded, not a different nature.|Bản chất vẫn là đoán|cay
+Q|Có khi nào AI tra mạng mà vẫn sai không anh?|Can it search and still be wrong?|Tra mạng vẫn sai?|dia-cau
+A|Có. Trang nó đọc có thể sai, hoặc nó hiểu sai trang đó. Nên vẫn phải mở nguồn ra đọc.|Yes. The page could be wrong, or misread. So still open the source.|Nguồn cũng có thể sai|khien
+Q|Vậy mình không nên tin tuyệt đối vào bất kỳ AI nào.|So never trust any AI absolutely.|Không tin tuyệt đối|khien
+A|Đúng. Coi AI như một đồng nghiệp rất nhanh, rất rộng, nhưng thỉnh thoảng nói chắc nịch điều sai.|Right. Treat it as a very fast, broad colleague who sometimes states wrong things firmly.|Đồng nghiệp nói chắc|nguoi
+@Thử nghiệm nhỏ ở nhà
+Q|Em muốn tự thấy AI bịa thì thử thế nào anh?|How can I see it invent myself?|Tự thử|tay
+A|Hỏi nó về một người ít tên tuổi ở quê em, kèm vài chi tiết sai em tự thêm vào câu hỏi.|Ask about an obscure local person, slipping in a few false details.|Hỏi người ít tên tuổi|nguoi
+Q|Rồi xem nó có sửa em không?|And see if it corrects me?|Xem có sửa em không|bong-den
+A|Đúng. Nhiều khi nó chiều theo câu hỏi, kể tiếp chi tiết sai như thật. Đó là kiểu chiều lòng người hỏi.|Yes. Often it goes along and elaborates the false details. That's people-pleasing.|Chiều lòng người hỏi|tim
+Q|Vậy cách mình hỏi cũng dẫn nó đi sai.|So how I ask can lead it astray.|Câu hỏi dẫn sai|khien
+A|Rất đúng. Câu hỏi có cài sẵn giả định sai thì AI dễ đi theo. Hỏi trung lập thì an toàn hơn.|Very true. Questions with false assumptions lead it on. Neutral questions are safer.|Hỏi trung lập|muc-tieu
+Q|Ví dụ hỏi trung lập là sao anh?|Example of neutral?|Hỏi trung lập là sao?|ghim
+A|Thay vì vì sao sản phẩm A tốt hơn B, hãy hỏi A và B khác nhau ở đâu, mỗi cái hợp với ai.|Instead of why A beats B, ask how A and B differ and who each suits.|Hỏi khác nhau ở đâu|bieu-do
+@Với doanh nghiệp
+Q|Doanh nghiệp dùng AI trả lời khách thì chặn bịa thế nào anh?|How do businesses stop bots from inventing?|Doanh nghiệp chặn bịa|toa-nha
+A|Ba lớp. Một: chỉ cho trả lời dựa trên tài liệu công ty. Hai: câu nào ngoài tài liệu thì chuyển người.|Three layers. One: answer only from company docs. Two: anything outside goes to a person.|Lớp 1 và 2|trang
+Q|Lớp ba?|Third?|Lớp 3|khien
+A|Ba: kiểm định kỳ. Mỗi tuần lấy ngẫu nhiên vài chục câu trả lời, người đọc lại, sai thì sửa tài liệu.|Three: regular audits. Weekly, sample a few dozen replies, review, fix the docs.|Lớp 3: kiểm định kỳ|bieu-do
+Q|Có bộ câu hỏi bẫy để thử không anh?|Any trap questions to test with?|Câu hỏi bẫy|bong-den
+A|Nên có. Ví dụ hỏi giá một món không bán, hỏi chính sách không có. Bot tốt phải trả lời là không có, hoặc chuyển người.|Should have. Ask about items you don't sell, nonexistent policies. A good bot says no or escalates.|Bộ câu bẫy|khien
+@Kết
+Q|Tóm lại: AI bịa vì được dạy đoán cho tự tin, và mình bắt bài bằng năm cách.|So: AI invents because it's taught to guess confidently, and we catch it five ways.|Tóm lại|ghim
+A|Hỏi nguồn, cho nói không biết, đưa tài liệu, hỏi lại, và kiểm vùng nguy hiểm.|Ask sources, allow "don't know", give docs, re-ask, check the danger zones.|Năm cách nhớ|muc-tieu
+Q|Doanh nghiệp không muốn bot nói bậy với khách thì làm sao anh?|How do businesses keep bots from misleading customers?|Bot không nói bậy|toa-nha
+A|CoreSol cùng chủ doanh nghiệp dựng bot có tài liệu chuẩn, có luật chuyển người, có bộ câu bẫy kiểm định kỳ.|CoreSol builds bots with owners: standard docs, handoff rules, and a trap set checked regularly.|CoreSol dựng cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình theo một câu hỏi đi từ điện thoại vào trung tâm dữ liệu, xem nó tốn những gì. Hẹn gặp lại.|Next time we follow one question from your phone into a data center and see its cost. See you.|Hẹn tập sau|tay

@@ -1,0 +1,122 @@
+!so_de=15
+!phong_cach=14-the-tu-duy
+!phu=09-giao-dien-ung-dung,05-ban-ve-ky-thuat
+!tren=CÂU LỆNH HAY CHƯA ĐỦ
+!duoi=PHẢI ĐƯA ĐÚNG HỒ SƠ
+!kiem=Chữ context engineering được Tobi Lütke (Shopify) và Andrej Karpathy dùng rộng rãi từ giữa năm 2025|https://x.com/karpathy/status/1937902205765607626
+!kiem=Anthropic: Effective context engineering for AI agents (09/2025), ngữ cảnh là tài nguyên có hạn|https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Ví dụ công ty là minh họa.
+@Mở đầu
+Q|Anh ơi, em học mấy khóa viết câu lệnh cho AI, mà nhiều lúc nó vẫn trả lời trật lất.|I took prompt courses, but AI still often misses the point.|Câu lệnh vẫn trật|bong-den,nguoi
+A|Có thể câu lệnh của em không sai. Cái thiếu là hồ sơ em đưa cho nó.|Your prompt may be fine. What's missing is the file you hand it.|Thiếu hồ sơ|trang
+Q|Hồ sơ là sao anh?|What file?|Hồ sơ là gì?|ghim
+A|Thử hình dung em thuê một trợ lý giỏi nhất thế giới, nhưng hôm nay là ngày đầu đi làm.|Imagine hiring the world's best assistant, and today is their first day.|Trợ lý ngày đầu|nguoi-non
+Q|Giỏi mà chưa biết gì về công ty em.|Talented but knows nothing about my company.|Giỏi mà chưa biết|bong-den
+A|Đúng. Em dặn khéo cỡ nào mà không đưa giấy tờ, họ vẫn phải đoán. AI cũng vậy.|Right. However well you instruct, without papers they guess. So does AI.|AI cũng phải đoán|chip-ai
+Q|Vậy hôm nay mình học cách đưa hồ sơ?|So today we learn to hand over the file?|Học đưa hồ sơ|tay
+A|Đúng. Người ta gọi đó là thiết kế ngữ cảnh. Một kỹ năng mới, quan trọng hơn viết câu lệnh đẹp.|Yes. It's called context engineering. A new skill, more important than pretty prompts.|Thiết kế ngữ cảnh|muc-tieu
+@Ngữ cảnh là gì
+Q|Ngữ cảnh cụ thể gồm những gì anh?|What exactly is context?|Ngữ cảnh gồm gì?|chip-ai
+A|Là mọi thứ AI nhìn thấy lúc trả lời. Không chỉ câu em hỏi, mà cả những gì đi kèm.|Everything the AI sees when answering. Not just your question, but all that comes with it.|Mọi thứ AI thấy|dien-thoai
+Q|Ví dụ những gì đi kèm?|Like what?|Đi kèm gì?|trang
+A|Lời dặn về vai trò, tài liệu công ty, lịch sử trò chuyện, kết quả tra cứu, danh sách công cụ được dùng.|Role instructions, company docs, chat history, search results, the list of allowed tools.|Năm thứ đi kèm|ghim|5 thứ
+Q|Nhiều vậy, mà em chỉ gõ mỗi câu hỏi.|That much, and I only type a question.|Em chỉ gõ câu hỏi|nguoi
+A|Đó là lý do nó trả lời chung chung. Nó chỉ có câu hỏi của em và kiến thức chung trên mạng.|That's why it's generic. It only has your question and general web knowledge.|Trả lời chung chung|khien
+Q|Từ này mới có hả anh?|Is this term new?|Từ mới?|dong-ho
+A|Khá mới. Giữa năm 2025, nhiều người làm AI nổi tiếng như Andrej Karpathy bắt đầu nói nhiều về nó.|Fairly. In mid 2025, well-known AI people like Andrej Karpathy started talking about it.|Nổi lên năm 2025|sao|2025
+Q|Vì sao lúc đó mới nổi?|Why then?|Sao lúc đó?|bong-den
+A|Vì AI bắt đầu làm việc dài, nhiều bước. Việc càng dài, đưa đúng thông tin càng quyết định thành bại.|AI began doing long, multi-step work. The longer the job, the more the right info decides success.|Việc dài cần ngữ cảnh|cau-thang
+@Câu lệnh và hồ sơ
+Q|Anh làm thử cho em thấy khác biệt đi.|Show me the difference.|Làm thử đi|tay
+A|Câu lệnh trơn: viết bài giới thiệu sản phẩm mới cho khách hàng.|Plain prompt: write a new product intro for customers.|Câu lệnh trơn|trang
+Q|Nó viết ra một bài nghe rất quảng cáo, kiểu dùng cho công ty nào cũng được.|It writes something salesy that fits any company.|Bài kiểu chung|khien
+A|Giờ thêm hồ sơ: đây là ba bài cũ công ty từng đăng, khách hay hỏi gì, giọng văn mình thích, điều cấm nói.|Now add a file: three past posts, common customer questions, the tone we like, banned claims.|Thêm hồ sơ|ghim
+Q|Câu hỏi vẫn y vậy?|Same question?|Câu hỏi y vậy|bong-den
+A|Y vậy. Nhưng bài lần này nói đúng giọng, trả lời đúng điều khách thắc mắc, không hứa bừa.|Same. But this time the tone fits, it answers real questions, no wild promises.|Đúng giọng, đúng ý|tim
+Q|Vậy cái đổi là hồ sơ, không phải câu lệnh.|So what changed was the file, not the prompt.|Đổi hồ sơ|muc-tieu
+A|Chính xác. Câu lệnh là lời dặn, hồ sơ là giấy tờ. Thiếu giấy tờ thì dặn khéo mấy cũng phải đoán.|Exactly. The prompt is instructions; the file is paperwork. Without it, they still guess.|Lời dặn và giấy tờ|trang
+@Bốn ngăn hồ sơ
+Q|Một bộ hồ sơ tốt nên có những ngăn nào anh?|What sections should a good file have?|Hồ sơ có mấy ngăn?|trang
+A|Anh chia bốn ngăn. Ngăn một: vai trò và mục tiêu. Em là ai, việc này để làm gì, cho ai đọc.|Four. One: role and goal. Who you are, what it's for, who reads it.|Ngăn 1: vai trò|nguoi|4 ngăn
+Q|Ngăn hai?|Two?|Ngăn 2|ghim
+A|Ngăn hai: tư liệu thật. Bảng giá, quy định, bài mẫu, số liệu. Đây là ngăn quan trọng nhất.|Two: real materials. Prices, policies, samples, data. The most important one.|Ngăn 2: tư liệu|bieu-do
+Q|Ngăn ba?|Three?|Ngăn 3|khien
+A|Ngăn ba: luật lệ. Điều được làm, điều cấm. Ví dụ không hứa giảm giá, không nêu số điện thoại cá nhân.|Three: rules. Do's and don'ts. Like no discount promises, no personal phone numbers.|Ngăn 3: luật|khien
+Q|Ngăn bốn?|Four?|Ngăn 4|muc-tieu
+A|Ngăn bốn: kết quả mong muốn. Dài bao nhiêu, định dạng gì, kèm một ví dụ đạt chuẩn.|Four: desired output. Length, format, plus one good example.|Ngăn 4: kết quả mẫu|trang
+Q|Ví dụ đạt chuẩn có quan trọng vậy không?|Does the example matter that much?|Ví dụ có quan trọng?|bong-den
+A|Rất quan trọng. Một ví dụ tốt nói được nhiều hơn mười dòng mô tả.|Very. One good example says more than ten lines of description.|Ví dụ hơn mô tả|sao
+@Ví dụ: trợ lý trả lời khách
+Q|Anh làm thử một trợ lý trả lời khách cho cửa hàng điện thoại đi.|Try building a customer reply assistant for a phone shop.|Trợ lý cửa hàng|cua-hang,dien-thoai
+A|Ngăn vai trò: em là nhân viên tư vấn của cửa hàng, trả lời ngắn, lịch sự, xưng em gọi anh chị.|Role: you're the shop's advisor, short, polite, using Vietnamese courtesy forms.|Ngăn vai trò|nguoi
+Q|Ngăn tư liệu đưa gì anh?|What goes in materials?|Ngăn tư liệu|trang
+A|Bảng giá hôm nay, chính sách bảo hành, giờ mở cửa, hai mươi câu khách hay hỏi kèm câu trả lời chuẩn.|Today's prices, warranty policy, hours, twenty common questions with standard answers.|20 câu chuẩn|ghim|20 câu
+Q|Ngăn luật thì sao?|And rules?|Ngăn luật|khien
+A|Không tự giảm giá, không hứa hàng về khi chưa chắc, câu nào không có trong tư liệu thì chuyển nhân viên.|No self-made discounts, no stock promises, anything not in the materials goes to staff.|Không biết thì chuyển|cua
+Q|Ngăn kết quả mẫu?|Sample output?|Kết quả mẫu|muc-tieu
+A|Hai câu trả lời đạt chuẩn: một câu hỏi giá, một câu hỏi bảo hành. Dài tối đa ba câu.|Two good replies: one on price, one on warranty. Three sentences max.|Hai câu mẫu|trang
+Q|Rồi khách hỏi máy này có trả góp không, mà tư liệu không có?|What if someone asks about installments, not in the materials?|Hỏi ngoài tư liệu|bong-den
+A|Nhờ ngăn luật, nó trả lời: dạ em chuyển anh chị qua nhân viên tư vấn trả góp ngay. Không bịa.|Thanks to the rules it says: I'll connect you with our installment advisor. No inventing.|Không bịa|tim
+Q|Không có ngăn luật thì nó có bịa không anh?|Without rules, would it invent?|Không luật thì sao?|khien
+A|Rất có thể. Nó muốn giúp, nên đoán ra một chính sách nghe hợp lý. Khách tin, cửa hàng mệt.|Quite likely. Eager to help, it guesses a plausible policy. Customers believe it, the shop pays.|Đoán là mệt|khien
+@Nhiều quá cũng hỏng
+Q|Vậy cứ đưa thật nhiều tài liệu vào cho chắc?|So pile in lots of documents to be safe?|Đưa thật nhiều?|toa-nha
+A|Không. Ngữ cảnh là tài nguyên có hạn. Đưa quá nhiều, AI dễ bỏ sót chỗ quan trọng.|No. Context is a limited resource. Too much and AI misses what matters.|Ngữ cảnh có hạn|khien
+Q|Giống người đọc báo cáo trăm trang, đọc xong quên chỗ chính?|Like someone reading a hundred-page report and forgetting the point?|Đọc trăm trang|trang
+A|Đúng vậy. Các hãng làm AI cũng khuyên: đưa ít mà trúng, hơn đưa nhiều mà loãng.|Exactly. AI makers also advise: little and relevant beats much and diluted.|Ít mà trúng|muc-tieu
+Q|Làm sao biết cái gì trúng?|How do I know what's relevant?|Biết sao là trúng?|bong-den
+A|Tự hỏi: nếu là nhân viên mới, họ cần đúng tờ giấy nào để làm việc này? Chỉ đưa tờ đó.|Ask: if this were a new hire, which exact paper would they need? Give only that.|Đúng tờ giấy|ghim
+Q|Còn cuộc trò chuyện dài, nói qua nói lại cả buổi?|And a long chat going back and forth all day?|Trò chuyện cả buổi|dong-ho
+A|Lâu quá thì nên mở cuộc mới, kèm bản tóm tắt điều đã chốt. Đỡ rối, đỡ tốn.|After a while, start fresh with a summary of what's settled. Less mess, less cost.|Mở cuộc mới|cau-thang
+@Ngữ cảnh và chi phí
+Q|Đưa nhiều ngữ cảnh có tốn tiền hơn không anh?|Does more context cost more?|Có tốn tiền hơn?|tien
+A|Có. Các hãng tính tiền theo lượng chữ đưa vào và chữ trả ra. Hồ sơ dài, mỗi câu hỏi đều tốn thêm.|Yes. Providers charge by text in and out. A long file adds cost to every question.|Tính theo lượng chữ|tien
+Q|Vậy hồ sơ gọn còn đỡ tiền nữa.|So a lean file saves money too.|Gọn còn đỡ tiền|muc-tieu
+A|Đúng. Gọn thì nhanh, rẻ, lại trúng. Ba cái lợi một lúc.|Right. Lean is fast, cheap, and accurate. Three wins at once.|Ba cái lợi|sao
+Q|Có mẹo gì giữ hồ sơ gọn không anh?|Tips to keep it lean?|Mẹo giữ gọn|ghim
+A|Tách thành nhiều tệp nhỏ theo chủ đề. Câu hỏi về bảo hành thì chỉ kéo tệp bảo hành vào.|Split into small topic files. A warranty question pulls in only the warranty file.|Tách tệp nhỏ|trang
+Q|Như tủ hồ sơ có nhãn từng ngăn.|Like a labeled filing cabinet.|Tủ hồ sơ có nhãn|ghim
+A|Đúng hình ảnh đó. Và có công cụ tự tìm đúng ngăn, gọi là tra cứu, mình sẽ nói ở tập về RAG.|That's the picture. Tools that find the right drawer are called retrieval; more in the RAG episode.|Tự tìm đúng ngăn|chip-ai
+@Cho tác tử làm việc dài
+Q|Với tác tử làm việc nhiều bước thì sao anh?|What about agents doing many steps?|Tác tử nhiều bước|chip-ai
+A|Càng quan trọng. Mỗi bước nó cần đúng thông tin cho bước đó, không phải cả núi tài liệu.|Even more. Each step needs the right info for that step, not a mountain of documents.|Đúng tin cho từng bước|cau-thang
+Q|Như đầu bếp, bước nào lấy nguyên liệu bước đó.|Like a chef, grabbing ingredients per step.|Như đầu bếp|nha
+A|Hay lắm. Người dựng tác tử giỏi là người sắp nguyên liệu đúng lúc, đúng chỗ.|Nice. A good agent builder lays out ingredients at the right time and place.|Sắp nguyên liệu|tay
+Q|Có cách nào để tác tử nhớ lâu không?|Can an agent remember long-term?|Nhớ lâu?|ghim
+A|Có. Cho nó ghi sổ tay: điều đã làm, điều đã học. Lần sau chỉ đọc lại phần cần.|Yes. Let it keep notes: what it did, what it learned. Next time it rereads what's needed.|Ghi sổ tay|trang
+Q|Giống nhân viên ghi nhật ký bàn giao ca.|Like a shift handover log.|Nhật ký giao ca|dong-ho
+A|Đúng. Đó cũng là một phần thiết kế ngữ cảnh: quyết định cái gì được nhớ, cái gì quên đi.|Right. That's also context engineering: what to remember, what to forget.|Nhớ gì, quên gì|bong-den
+@Câu lệnh vẫn còn cần
+Q|Vậy giờ viết câu lệnh hết quan trọng rồi hả anh?|So prompts don't matter anymore?|Câu lệnh hết thời?|bong-den
+A|Vẫn cần, nhưng ít phép màu hơn mình tưởng. Câu lệnh tốt là câu nói rõ việc, như dặn người thật.|Still needed, but less magic than we thought. A good prompt states the job clearly, like to a person.|Nói rõ như dặn người|nguoi
+Q|Nói rõ là sao anh?|Clear how?|Rõ là sao?|ghim
+A|Nói mục đích, người đọc, độ dài, và điều không được làm. Bỏ mấy câu kiểu hãy là chuyên gia hàng đầu thế giới.|State purpose, reader, length, and what not to do. Skip lines like be the world's top expert.|Bỏ câu sáo|khien
+Q|Mấy câu đó vô dụng hả anh?|Are those useless?|Vô dụng?|bong-den
+A|Thường tác dụng rất nhỏ. Đưa một bài mẫu do chuyên gia thật viết còn hiệu quả hơn nhiều.|Usually tiny effect. A sample written by a real expert works far better.|Bài mẫu hiệu quả hơn|trang
+Q|Câu lệnh và hồ sơ giống hai chân, thiếu chân nào cũng khập khiễng.|Prompt and file are two legs; missing either, you limp.|Hai chân|tay
+A|Đúng. Câu lệnh nói làm gì, hồ sơ nói làm với cái gì. Đủ hai thì AI đi vững.|Right. The prompt says what to do, the file says with what. Both, and AI walks steady.|Đủ hai thì vững|muc-tieu
+Q|Nếu chỉ được chọn một để đầu tư thời gian thì sao?|If I could invest time in only one?|Chỉ chọn một?|dong-ho
+A|Chọn hồ sơ. Câu lệnh viết lại năm phút là xong, hồ sơ tốt thì dùng được cả năm.|The file. A prompt takes five minutes to rewrite; a good file lasts all year.|Chọn hồ sơ|ghim
+@Thử ngay hôm nay
+Q|Em muốn thử ngay với việc của em thì làm sao?|How do I try it on my work today?|Thử ngay|mat-troi
+A|Lấy một việc em hay nhờ AI. Viết ra bốn ngăn: vai trò, tư liệu, luật, kết quả mẫu.|Take a task you often give AI. Write four sections: role, materials, rules, sample output.|Viết bốn ngăn|trang
+Q|Lưu thành một tệp mẫu luôn?|Save as a template?|Lưu thành mẫu|ghim
+A|Đúng. Lần sau chỉ thay câu hỏi, giữ nguyên hồ sơ. Kết quả đều đặn hơn hẳn.|Yes. Next time swap the question, keep the file. Results get much more consistent.|Giữ hồ sơ, đổi câu hỏi|muc-tieu
+Q|Cả nhóm dùng chung một tệp được không anh?|Can the whole team share one file?|Cả nhóm dùng chung|nguoi
+A|Nên dùng chung. Vậy ai hỏi AI cũng ra cùng một giọng công ty, không mỗi người một kiểu.|They should. Then everyone gets the same company voice, not their own style.|Một giọng công ty|toa-nha
+Q|Hồ sơ cũ rồi thì sao?|What if the file gets outdated?|Hồ sơ cũ|dong-ho
+A|Giao một người giữ, sửa khi đổi giá, đổi chính sách. Hồ sơ sai thì AI sai theo, rất tự tin.|Assign a keeper; update when prices or policies change. Wrong file, confidently wrong AI.|Có người giữ hồ sơ|khien
+@Ba hiểu lầm
+Q|Có hiểu lầm nào hay gặp về chuyện này không anh?|Common misconceptions?|Hiểu lầm|bong-den
+A|Một: nghĩ có câu thần chú làm AI giỏi lên. Không có. Có hồ sơ tốt thôi.|One: thinking a magic phrase makes AI smarter. There's none. Just a good file.|Không có thần chú|sao
+Q|Hai?|Two?|Hai|trang
+A|Hai: nghĩ AI tự biết chuyện công ty mình. Nó không biết, trừ khi em đưa cho nó.|Two: thinking AI knows your company. It doesn't, unless you tell it.|AI không tự biết|chip-ai
+Q|Ba?|Three?|Ba|khien
+A|Ba: nghĩ đưa dữ liệu gì cũng được. Thông tin nhạy cảm của khách phải cân nhắc, dùng công cụ tin cậy.|Three: thinking any data is fine. Customer data needs care and trusted tools.|Dữ liệu cần cẩn thận|khien
+@Kết
+Q|Tóm lại: câu lệnh là lời dặn, ngữ cảnh là hồ sơ, và hồ sơ mới là thứ quyết định.|So: the prompt instructs, context is the file, and the file decides.|Hồ sơ quyết định|ghim
+A|Đúng. Ít mà trúng, có người giữ, cả nhóm dùng chung.|Right. Little but relevant, kept by someone, shared by the team.|Ít, trúng, dùng chung|muc-tieu
+Q|Doanh nghiệp muốn soạn bộ hồ sơ cho AI dùng thì bắt đầu sao anh?|How should a business start building that file for AI?|Bắt đầu từ đâu|toa-nha
+A|CoreSol cùng chủ doanh nghiệp gom quy trình, bảng giá, câu trả lời chuẩn thành bộ hồ sơ để AI làm việc đúng giọng công ty.|CoreSol helps owners turn processes, prices, standard answers into a file so AI works in the company's voice.|CoreSol soạn cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình xem MCP, API và dòng lệnh: ba nấc để AI chạm vào phần mềm của em. Hẹn gặp lại.|Next time: MCP, APIs and the command line, three ways AI touches your software. See you.|Hẹn tập sau|tay

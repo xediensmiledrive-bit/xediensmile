@@ -1,0 +1,123 @@
+!so_de=50
+!phong_cach=13-san-dau
+!phu=09-giao-dien-ung-dung,14-the-tu-duy
+!tren=ĐỘI NHÂN VIÊN AI
+!duoi=CHO DOANH NGHIỆP
+!kiem=Kiến trúc điều phối và tác tử con (orchestrator-workers), nhiều tác tử chia việc (Anthropic, 12/2024 và How we built our multi-agent research system, 06/2025)|https://www.anthropic.com/engineering/multi-agent-research-system
+!kiem=Hệ nhiều tác tử tốn token gấp nhiều lần một cuộc trò chuyện thường (Anthropic 06/2025: khoảng 15 lần)|https://www.anthropic.com/engineering/multi-agent-research-system
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Đội sáu nhân viên ảo là ví dụ minh họa.
+@Mở đầu
+Q|Anh ơi, em thấy người ta khoe dựng cả đội nhân viên AI, mỗi con một việc. Làm được thật không anh?|People show off whole AI teams, each agent with a job. Is that real?|Đội nhân viên AI|nguoi,chip-ai
+A|Làm được, và đang có công ty dùng thật. Nhưng đội AI cũng như đội người: chia việc dở là loạn.|Yes, companies use it. But AI teams are like human ones: bad division means chaos.|Chia dở là loạn|khien
+Q|Vậy chia việc thế nào cho đúng?|So how to divide work well?|Chia sao cho đúng?|bong-den
+A|Hôm nay mình dựng thử một đội: một trưởng nhóm và sáu nhân viên ảo, cho một cửa hàng bán online.|Today we build one: a team lead and six virtual staff, for an online shop.|Một trưởng, sáu người|toa-nha|6 người
+Q|Nghe như phim khoa học viễn tưởng.|Like science fiction.|Như phim viễn tưởng|sao
+A|Thực tế hơn em nghĩ. Mỗi nhân viên ảo chỉ là một tác tử có vai trò, công cụ và giới hạn rõ ràng.|More real than you think. Each is just an agent with a clear role, tools and limits.|Vai, công cụ, giới hạn|ghim
+Q|Cuối tập em muốn biết khi nào nên có cả đội, khi nào một con là đủ.|By the end I want to know when a team beats a single agent.|Đội hay một con?|muc-tieu
+A|Có ngay. Và cả cái giá phải trả, vì đội AI không hề rẻ.|Coming. And the price, because AI teams aren't cheap.|Cái giá|tien
+@Vì sao cần đội
+Q|Sao không để một tác tử làm hết cho gọn?|Why not one agent for everything?|Một con làm hết?|chip-ai
+A|Một người ôm mười việc thì việc nào cũng làm nửa vời. Tác tử cũng vậy: ôm nhiều thì rối ngữ cảnh.|One person juggling ten jobs does all half-way. Agents too: too much muddles the context.|Ôm nhiều thì rối|khien
+Q|Rối ngữ cảnh là sao anh?|Muddled context?|Rối ngữ cảnh|bong-den
+A|Đầu nó phải chứa cả chính sách đổi trả, cả bảng giá, cả lịch đăng bài, cả công nợ. Nhiều quá thì dễ lẫn.|It holds returns policy, prices, posting schedule, debts all at once. Too much, it mixes up.|Chứa quá nhiều|trang
+Q|Chia ra thì mỗi con chỉ nhớ phần mình.|Split up, each remembers its part.|Mỗi con một phần|ghim
+A|Đúng. Mỗi nhân viên ảo có hồ sơ gọn, làm sâu một việc. Và có thể làm song song cùng lúc.|Right. Each has a lean file, goes deep on one job, and they can work in parallel.|Gọn và song song|cau-thang
+@Trưởng nhóm
+Q|Bắt đầu với trưởng nhóm nha anh.|Start with the team lead.|Trưởng nhóm|nguoi
+A|Trưởng nhóm nhận yêu cầu từ chủ, chia nhỏ thành việc, giao cho đúng người, rồi gom kết quả lại.|The lead takes the owner's request, splits it, assigns it, then gathers results.|Nhận, chia, giao, gom|tay
+Q|Trưởng nhóm có tự làm không?|Does the lead do work?|Trưởng có làm?|bong-den
+A|Ít thôi. Việc chính là điều phối và kiểm. Người ta gọi kiểu này là một điều phối viên với các tác tử con.|Little. Mainly coordinating and checking. It's called an orchestrator with sub-agents.|Điều phối và kiểm|ghim
+Q|Như quản lý ca ở cửa hàng.|Like a shift manager.|Như quản lý ca|cua-hang
+A|Đúng hình ảnh đó. Và trưởng nhóm cũng là người báo lên chủ khi có việc vượt quyền.|Exactly. And the lead escalates to the owner when something exceeds authority.|Báo lên chủ|dien-thoai
+@Sáu nhân viên ảo
+Q|Giờ tới sáu nhân viên. Người thứ nhất?|Now the six. First?|Sáu nhân viên|nguoi-non
+A|Một: nhân viên trực tin nhắn. Trả lời câu quen, ghi đơn, chuyển câu khó lên trưởng nhóm.|One: message desk. Routine replies, logs orders, escalates hard ones.|1: trực tin nhắn|dien-thoai
+Q|Hai?|Two?|Hai|ghim
+A|Hai: nhân viên kho. Tra tồn kho, báo hàng sắp hết, đề xuất số lượng nhập.|Two: inventory. Checks stock, flags low items, suggests reorder quantities.|2: kho|cua-hang
+Q|Ba?|Three?|Ba|ghim
+A|Ba: nhân viên nội dung. Viết nháp bài đăng, mô tả sản phẩm, theo giọng thương hiệu.|Three: content. Drafts posts and product descriptions in the brand voice.|3: nội dung|trang
+Q|Bốn?|Four?|Bốn|ghim
+A|Bốn: nhân viên số liệu. Tổng hợp doanh thu, so tuần trước, viết năm dòng tóm tắt mỗi sáng.|Four: data. Compiles sales, compares to last week, writes a five-line morning summary.|4: số liệu|bieu-do
+Q|Năm?|Five?|Năm|ghim
+A|Năm: nhân viên công nợ. Theo dõi khách nợ, soạn tin nhắc lịch sự đúng hạn.|Five: receivables. Tracks debts, drafts polite timely reminders.|5: công nợ|tien
+Q|Sáu?|Six?|Sáu|ghim
+A|Sáu: nhân viên kiểm. Đọc lại việc của năm người kia, đối chiếu với luật công ty, bắt lỗi trước khi ra ngoài.|Six: reviewer. Rereads the others' work against company rules, catching errors before release.|6: kiểm|khien
+Q|Có cả nhân viên kiểm, hay thật.|A reviewer too, nice.|Có người kiểm|sao
+A|Rất quan trọng. Tác tử tự kiểm bài mình hay bỏ sót. Một con khác kiểm thì khách quan hơn.|Crucial. Agents miss their own errors. Another one checking is more objective.|Kiểm chéo|khien
+@Đội AI cho xưởng sản xuất
+Q|Còn xưởng sản xuất thì đội AI trông thế nào anh?|What about a factory?|Đội cho xưởng|may
+A|Khác hẳn cửa hàng. Nhân viên ảo một theo dõi tiến độ từng đơn qua từng công đoạn.|Very different. Agent one tracks each order through each stage.|Theo dõi tiến độ|cau-thang
+Q|Hai?|Two?|Hai|ghim
+A|Hai lo vật tư: so định mức với tồn kho, báo trước thứ gì sắp thiếu cho đơn tuần sau.|Two handles materials: compares requirements to stock, warns of shortages for next week.|Lo vật tư|cua-hang
+Q|Ba?|Three?|Ba|ghim
+A|Ba ghi nhận lỗi sản phẩm từ báo cáo của tổ trưởng, gom nhóm lỗi hay gặp mỗi tuần.|Three logs defects from team leads' reports and groups recurring ones weekly.|Gom nhóm lỗi|khien
+Q|Còn ai trả lời khách hỏi đơn tới đâu rồi?|Who answers customers asking about order status?|Trả lời khách|dien-thoai
+A|Nhân viên bốn, đọc dữ liệu từ nhân viên một để trả lời đúng tiến độ, không hứa ngày giao khi chưa chắc.|Agent four, using agent one's data for accurate status, never promising dates it isn't sure of.|Không hứa bừa|khien
+Q|Vậy các nhân viên ảo dùng chung dữ liệu.|So agents share data.|Dùng chung dữ liệu|trang
+A|Đúng. Một nguồn số liệu chung, mỗi người được xem phần mình cần. Nguồn chung sai thì cả đội sai, nên phải giữ sạch.|Right. One shared source, each sees what it needs. If it's wrong, all are wrong, so keep it clean.|Một nguồn chung|toa-nha
+@Một buổi sáng của đội
+Q|Anh cho em xem cả đội chạy một buổi sáng.|Show me the team running one morning.|Một buổi sáng|mat-troi
+A|Bảy giờ, nhân viên số liệu gửi tóm tắt: doanh thu hôm qua giảm, một mẫu áo bán chạy sắp hết hàng.|At seven, data sends the summary: sales dipped, a best-selling shirt is running low.|Bảy giờ: tóm tắt|bieu-do
+Q|Rồi ai làm gì tiếp?|Then who does what?|Ai làm tiếp?|cau-thang
+A|Trưởng nhóm giao nhân viên kho tính số lượng nhập, giao nhân viên nội dung tạm ngừng quảng bá mẫu đó.|The lead tasks inventory with reorder math, and content with pausing that shirt's promotion.|Trưởng nhóm giao việc|tay
+Q|Thông minh ghê.|Clever.|Thông minh|sao
+A|Nhân viên kho đề xuất nhập hai trăm cái. Nhưng đặt hàng là chuyện tiền, nên trưởng nhóm gửi chủ duyệt.|Inventory suggests 200 units. Ordering is money, so the lead sends it for owner approval.|Tiền thì chủ duyệt|tien|200 cái
+Q|Chủ chỉ bấm duyệt trên điện thoại.|The owner just approves on the phone.|Chủ bấm duyệt|dien-thoai
+A|Đúng. Trong lúc đó nhân viên tin nhắn đã trả lời ba mươi khách, chuyển hai khách khó lên.|Right. Meanwhile the message desk answered thirty customers and escalated two.|Trả lời 30 khách|nguoi|30 khách
+Q|Và nhân viên kiểm đọc hết trước khi gửi?|And the reviewer read it all first?|Kiểm trước khi gửi|khien
+A|Những thứ ra ngoài như bài đăng, tin nhắc nợ thì có. Câu trả lời quen thì kiểm ngẫu nhiên.|Outgoing things like posts and debt reminders, yes. Routine replies get spot checks.|Kiểm ngẫu nhiên|bieu-do
+@Bảo mật trong đội
+Q|Nhiều nhân viên ảo như vậy, lộ dữ liệu thì sao anh?|With so many agents, what about data leaks?|Lộ dữ liệu|khien
+A|Nguyên tắc: mỗi nhân viên chỉ được quyền tối thiểu cho việc của mình. Nhân viên nội dung không cần xem công nợ.|Least privilege: each gets only what its job needs. Content doesn't need receivables.|Quyền tối thiểu|cua
+Q|Như phân quyền cho người thật.|Like permissions for people.|Như người thật|nguoi
+A|Đúng. Thêm nữa, nhân viên đọc tin nhắn từ ngoài vào dễ bị lừa bằng lời dặn giấu trong tin. Không cho nó quyền làm việc nguy hiểm.|Right. Also, agents reading outside messages can be tricked by hidden instructions. Deny them dangerous powers.|Dễ bị lừa qua tin|khien
+Q|Vậy nhân viên trực tin nhắn không được chuyển tiền, không được xóa đơn.|So the message agent can't move money or delete orders.|Không chuyển tiền|tien
+A|Chính xác. Nó chỉ trả lời và ghi đơn. Mọi thứ lớn hơn phải qua trưởng nhóm và chủ.|Exactly. It only replies and logs. Anything bigger goes through the lead and owner.|Việc lớn qua chủ|khien
+@Cái giá phải trả
+Q|Nghe hay quá. Có gì dở không anh?|Sounds great. Downsides?|Có gì dở?|khien
+A|Tốn. Một hãng làm AI từng công bố hệ nhiều tác tử của họ dùng khoảng mười lăm lần lượng chữ so với trò chuyện thường.|Cost. One AI maker reported their multi-agent system used about fifteen times the tokens of normal chat.|Tốn gấp 15 lần|tien|15 lần
+Q|Mười lăm lần!|Fifteen times!|Mười lăm lần|bieu-do
+A|Vì mỗi con đều phải đọc, nghĩ, báo cáo, và trưởng nhóm lại đọc hết báo cáo. Nhiều người thì nhiều giấy tờ.|Each reads, thinks, reports, and the lead reads all reports. More people, more paperwork.|Nhiều người nhiều giấy|trang
+Q|Còn gì nữa?|Anything else?|Còn gì?|bong-den
+A|Khó tìm lỗi. Kết quả sai thì phải lần xem sai từ nhân viên nào, ở bước nào. Cần ghi nhật ký đầy đủ.|Hard to debug. Wrong output means tracing which agent and step. You need full logs.|Khó tìm lỗi|khien
+Q|Và nếu hai nhân viên làm trái nhau?|And if two agents conflict?|Làm trái nhau|khien
+A|Có xảy ra. Nên chia việc không chồng lấn, mỗi việc chỉ một người chịu trách nhiệm.|It happens. Split work without overlap; one owner per task.|Không chồng lấn|ghim
+@Khi nào cần đội
+Q|Vậy khi nào mới nên có cả đội anh?|So when is a team worth it?|Khi nào cần đội?|muc-tieu
+A|Khi việc đủ nhiều và đủ khác nhau. Một cửa hàng nhỏ, một tác tử trả lời khách là đủ.|When work is large and varied enough. A small shop needs just one reply agent.|Việc nhiều và khác|bieu-do
+Q|Còn công ty vừa?|And mid-sized firms?|Công ty vừa|toa-nha
+A|Có thể hai ba nhân viên ảo: tin nhắn, số liệu, nội dung. Thêm dần khi một người đã chạy ổn.|Maybe two or three: messages, data, content. Add more once each is stable.|Thêm dần|cau-thang
+Q|Không dựng một lúc cả sáu.|Not all six at once.|Không dựng một lúc|khien
+A|Không. Dựng một lúc cả sáu là cách nhanh nhất để không biết hỏng ở đâu.|No. Building six at once is the fastest way to not know what broke.|Dựng một lúc là rối|khien
+@Con người trong đội
+Q|Có đội AI rồi thì nhân viên thật làm gì anh?|With an AI team, what do real staff do?|Người thật làm gì?|nguoi
+A|Họ thành người giao việc, người duyệt, và người xử lý phần khó. Giống từ thợ lên tổ trưởng.|They assign, approve and handle hard cases. Like going from worker to team lead.|Từ thợ lên tổ trưởng|cau-thang
+Q|Nghe như được thăng chức.|Sounds like a promotion.|Như thăng chức|sao
+A|Với người chịu học thì đúng vậy. Họ cần hiểu việc sâu hơn để kiểm được việc của AI.|For learners, yes. They need deeper understanding to check AI's work.|Hiểu sâu để kiểm|bong-den
+Q|Còn ai không muốn học?|And those who won't learn?|Không muốn học|khien
+A|Thì phần việc lặp lại của họ sẽ dần ít đi. Nên chủ doanh nghiệp cần đào tạo sớm, nói rõ lộ trình.|Their repetitive work will shrink. Owners should train early and explain the path.|Đào tạo sớm|nguoi-non
+Q|Có nên cho nhân viên tự đặt tên nhân viên ảo không anh, cho vui?|Should staff name the agents, for fun?|Đặt tên cho vui|tim
+A|Nên lắm. Gọi tên quen thì dễ giao việc, dễ nói chuyện, đỡ cảm giác bị máy thay thế.|Yes. Familiar names make delegating easier and ease the fear of replacement.|Gọi tên quen|tim
+@Ba sai lầm khi dựng đội
+Q|Người mới dựng đội AI hay sai gì anh?|Common beginner mistakes?|Sai lầm hay gặp|khien
+A|Một: đặt quá nhiều nhân viên cho việc ít. Tốn tiền chạy mà chẳng nhanh hơn một con.|One: too many agents for little work. Costs more, no faster than one.|Quá nhiều người|tien
+Q|Hai?|Two?|Hai|ghim
+A|Hai: không có nhân viên kiểm, tin luôn kết quả. Một lỗi nhỏ chạy qua cả đội thành lỗi lớn.|Two: no reviewer, trusting output. A small error grows across the team.|Không có người kiểm|khien
+Q|Ba?|Three?|Ba|bong-den
+A|Ba: không ghi nhật ký. Khi khách phàn nàn, không biết ai đã nói gì, làm gì, lúc nào.|Three: no logs. When customers complain, nobody knows who said or did what, when.|Không ghi nhật ký|trang
+Q|Nhật ký như sổ giao ca của đội.|Logs are the team's handover book.|Sổ giao ca|dong-ho
+A|Đúng. Có nhật ký thì sửa được, không có thì chỉ đoán.|Right. With logs you can fix; without, you guess.|Có sổ mới sửa được|ghim
+@Quản lý đội AI như đội người
+Q|Quản lý đội AI có giống quản lý người không anh?|Is managing AI like managing people?|Quản lý giống người?|nguoi
+A|Giống nhiều. Mô tả công việc rõ, cấp đúng quyền, có người kiểm, xem kết quả hằng tuần.|Very. Clear job descriptions, right access, reviewers, weekly results.|Mô tả việc rõ|trang
+Q|Mô tả công việc cho AI là gì anh?|A job description for AI?|Mô tả cho AI|ghim
+A|Là hồ sơ ngữ cảnh: vai trò, tài liệu được dùng, luật cấm, mẫu đầu ra. Viết càng rõ, làm càng đúng.|The context file: role, allowed docs, prohibitions, output samples. Clearer means better.|Hồ sơ ngữ cảnh|trang
+Q|Còn đánh giá thì sao?|And evaluation?|Đánh giá|bieu-do
+A|Mỗi tuần đếm: bao nhiêu việc đúng, bao nhiêu phải sửa, tốn bao nhiêu tiền chạy. Nhân viên ảo nào kém thì sửa hồ sơ.|Weekly: tasks right, tasks fixed, run cost. Weak agents get their files revised.|Đếm đúng, sửa, tiền|bieu-do
+@Kết
+Q|Tóm lại: đội AI có trưởng nhóm chia việc, nhân viên chuyên một việc, và một người kiểm.|So: a lead dividing work, specialists, and a reviewer.|Tóm lại|ghim
+A|Dựng dần từng người, chia việc không chồng lấn, việc tiền và khách quan trọng thì chủ duyệt.|Build one at a time, no overlap, owner approves money and key customers.|Dựng dần|muc-tieu
+Q|Doanh nghiệp muốn có đội nhân viên ảo như vậy thì bắt đầu từ đâu anh?|Where should a business start?|Bắt đầu từ đâu|toa-nha
+A|CoreSol cùng chủ doanh nghiệp chọn nhân viên ảo đầu tiên đáng dựng, viết hồ sơ cho từng vai, và giữ bước chủ duyệt.|CoreSol helps owners choose the first agent, write each role's file, and keep owner approval.|CoreSol dựng cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem các tập khác nha.|If you liked this, follow Khám Phá AI for more episodes.|Khám Phá AI|sao
+A|Đây là tập cuối của loạt năm mươi tập. Cảm ơn mọi người đã đi cùng. Hẹn gặp lại ở loạt sau.|This is the last of fifty episodes. Thanks for coming along. See you next series.|Hẹn loạt sau|tay

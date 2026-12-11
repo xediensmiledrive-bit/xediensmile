@@ -1,0 +1,699 @@
+{
+ "ten": "Máy tính tương lai cho AI: chip tương tự, chip quang, và giới hạn điện",
+ "so_de": 24,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "08-du-lieu-ban-do"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MÁY TÍNH TƯƠNG LAI CHO AI",
+ "dong_duoi": "CHIP TƯƠNG TỰ, CHIP QUANG",
+ "can_cu": [
+  {
+   "tieu_de": "Future Computers Will Be Radically Different (Analog Computing)",
+   "kenh": "Veritasium",
+   "link": "https://www.youtube.com/watch?v=GVsUOuSjvcg",
+   "luot_xem": 12900000,
+   "phut": 22,
+   "nguon_so": "rosetta.to"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "IEA Energy and AI (04/2025): trung tâm dữ liệu dùng khoảng 415 TWh năm 2024 (khoảng 1,5% điện thế giới), dự báo khoảng 945 TWh năm 2030",
+   "nguon": "https://www.iea.org/reports/energy-and-ai"
+  },
+  {
+   "y": "Tính toán trong bộ nhớ dạng tương tự (IBM Research, Nature 08/2023) và chip quang là hướng nghiên cứu; tới 12/2026 chủ yếu ở mức nghiên cứu, thử nghiệm hoặc dùng cho phần truyền dữ liệu, chưa thay chip số trong huấn luyện lớn",
+   "nguon": "https://www.nature.com/articles/s41586-023-06337-5"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. KHÔNG nói chip tương tự hay chip quang đã thương mại rộng. Kiểm tiến độ sản phẩm thương mại 12/2026 trước khi dựng. Số điện dẫn theo IEA.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, nghe nói AI tốn điện tới mức các hãng phải mua cả nhà máy điện hạt nhân. Thật không anh?",
+   "loi_en": "I heard AI uses so much power companies are buying nuclear plants. True?",
+   "tieu_de": "Mua cả nhà máy điện",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có những hợp đồng mua điện hạt nhân thật. Và gốc của chuyện tốn điện nằm ở chỗ ít ai để ý: cách con chip được thiết kế.",
+   "loi_en": "There are real nuclear power deals. And the root of the power use lies somewhere few notice: how chips are designed.",
+   "tieu_de": "Gốc ở con chip",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chip thì liên quan gì tốn điện anh?",
+   "loi_en": "What do chips have to do with it?",
+   "tieu_de": "Chip liên quan gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nhiều. Hôm nay mình xem vì sao chip số hiện nay tốn điện khi chạy AI, và các nhà khoa học đang thử những loại máy tính nào khác.",
+   "loi_en": "A lot. Today: why digital chips burn power running AI, and what alternative computers scientists are trying.",
+   "tieu_de": "Thử loại máy khác",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có chip tương tự, có chip dùng ánh sáng. Nghe như khoa học viễn tưởng, nhưng đã có trong phòng thí nghiệm.",
+   "loi_en": "Analog chips, chips using light. Sounds like sci-fi, but they're in labs already.",
+   "tieu_de": "Chip mới cho AI",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước hết, AI tốn điện cỡ nào anh?",
+   "loi_en": "First, how much power does AI use?",
+   "tieu_de": "Tốn cỡ nào",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo Cơ quan Năng lượng Quốc tế, năm 2024 các trung tâm dữ liệu trên thế giới dùng khoảng bốn trăm mười lăm TWh điện.",
+   "loi_en": "Per the International Energy Agency, data centers used about 415 TWh in 2024.",
+   "tieu_de": "415 TWh năm 2024",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cỡ một phẩy năm phần trăm điện toàn cầu. Con số đó gồm mọi loại dịch vụ, không chỉ AI, nhưng AI là phần tăng nhanh nhất.",
+   "loi_en": "About 1.5% of global electricity. That covers all services, not just AI, but AI is the fastest-growing part.",
+   "tieu_de": "1,5% điện thế giới",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn tương lai thì sao anh?",
+   "loi_en": "And the future?",
+   "tieu_de": "Tương lai thì sao",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng theo cơ quan này, tới năm 2030 có thể lên khoảng chín trăm bốn mươi lăm TWh, gấp hơn hai lần. Đó là kịch bản cơ sở, không phải chắc chắn.",
+   "loi_en": "Same agency: maybe about 945 TWh by 2030, more than double. A base scenario, not a certainty.",
+   "tieu_de": "Gấp đôi tới 2030",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình có một tập riêng phân tích kỹ điện và nước. Hôm nay mình tập trung vào câu hỏi: vì sao chip lại tốn như vậy.",
+   "loi_en": "We covered power and water in detail elsewhere. Today: why chips use so much.",
+   "tieu_de": "Vì sao chip tốn",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 AI tốn bao nhiêu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy vì sao chip tốn điện anh?",
+   "loi_en": "So why do chips use so much?",
+   "tieu_de": "Vì sao tốn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bất ngờ là phần lớn điện không dùng để tính, mà dùng để chở dữ liệu qua lại giữa bộ nhớ và bộ tính toán.",
+   "loi_en": "Surprisingly, most power isn't for computing, but for moving data between memory and the compute units.",
+   "tieu_de": "Chở dữ liệu tốn điện",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy tính ngày nay để bộ nhớ một nơi, bộ tính một nơi. Mỗi phép nhân phải chở số ra, tính, rồi chở kết quả về.",
+   "loi_en": "Today's computers keep memory and compute separate. Each multiply hauls numbers out, computes, hauls results back.",
+   "tieu_de": "Nhớ và tính tách rời",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như nấu ăn mà tủ lạnh để ở tầng khác.",
+   "loi_en": "Like cooking with the fridge on another floor.",
+   "tieu_de": "Tủ lạnh tầng khác",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ rất hay. Mỗi lần cần một quả trứng lại phải leo cầu thang. Nấu một món thì không sao, nấu cả triệu món thì mệt chết.",
+   "loi_en": "Great example. Climbing stairs for every egg. Fine for one dish, exhausting for a million.",
+   "tieu_de": "Leo cầu thang mỗi lần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mạng nơ-ron có hàng tỷ con số phải chở liên tục. Nên nút thắt không nằm ở tốc độ tính, mà ở đường chở. Ngành gọi là bức tường bộ nhớ.",
+   "loi_en": "Neural nets haul billions of numbers constantly. The bottleneck is the transport, not the math. It's called the memory wall.",
+   "tieu_de": "Bức tường bộ nhớ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nút thắt chở dữ liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Các hãng chip đang làm gì để đỡ vụ đó anh?",
+   "loi_en": "What are chipmakers doing about it?",
+   "tieu_de": "Hãng chip làm gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Chip số làm gì để đỡ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ đặt bộ nhớ sát bên chip, chồng nhiều tầng bộ nhớ lên nhau như nhà nhiều tầng, gọi là bộ nhớ băng thông cao.",
+   "loi_en": "They put memory right next to the chip, stacking memory layers like a tower, called high-bandwidth memory.",
+   "tieu_de": "Chồng bộ nhớ sát chip",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Chip số làm gì để đỡ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ còn dùng số ít bit hơn, tám bit, bốn bit, để mỗi lần chở được nhiều hơn. Giống chở hàng nén gọn thay vì để nguyên thùng.",
+   "loi_en": "They also use fewer bits, eight or four, so each trip carries more. Like shipping compressed goods instead of full crates.",
+   "tieu_de": "Dùng ít bit hơn",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Chip số làm gì để đỡ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là cải tiến dần chứ không đổi hẳn?",
+   "loi_en": "So incremental improvements, not a revolution?",
+   "tieu_de": "Cải tiến dần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Chip số làm gì để đỡ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chip số vẫn tiến bộ mỗi năm. Nhưng nhiều nhà khoa học nghĩ: hay là thay luôn cách tính, cho tính ngay trong bộ nhớ?",
+   "loi_en": "Right. Digital chips still improve yearly. But many scientists think: why not compute right inside memory?",
+   "tieu_de": "Tính ngay trong bộ nhớ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Chip số làm gì để đỡ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hồi trước nghe nói chip cứ hai năm mạnh gấp đôi. Giờ còn vậy không anh?",
+   "loi_en": "Chips used to double every two years. Still true?",
+   "tieu_de": "Hai năm gấp đôi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Định luật Moore chậm lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là định luật Moore, quan sát từ năm 1965 rằng số linh kiện trên chip tăng gấp đôi đều đặn. Nó đúng suốt mấy chục năm.",
+   "loi_en": "That's Moore's law, a 1965 observation that chip components double regularly. It held for decades.",
+   "tieu_de": "Định luật Moore",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Định luật Moore chậm lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng giờ linh kiện đã nhỏ cỡ vài chục nguyên tử. Thu nhỏ tiếp vừa khó vừa đắt, và lợi về điện không còn nhiều như trước.",
+   "loi_en": "But parts are now a few dozen atoms wide. Shrinking further is hard and costly, with smaller power gains.",
+   "tieu_de": "Nhỏ gần giới hạn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Định luật Moore chậm lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chip mới mạnh lên nhờ đâu anh?",
+   "loi_en": "Then how do new chips get stronger?",
+   "tieu_de": "Mạnh nhờ đâu",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Định luật Moore chậm lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ ghép nhiều mảnh chip vào một gói, chồng bộ nhớ lên, và thiết kế riêng cho AI. Không còn trông vào thu nhỏ là chính.",
+   "loi_en": "By packaging multiple chiplets, stacking memory, and AI-specific design. No longer relying mainly on shrinking.",
+   "tieu_de": "Ghép nhiều mảnh chip",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Định luật Moore chậm lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chip thiết kế riêng cho AI là sao anh?",
+   "loi_en": "What are AI-specific chips?",
+   "tieu_de": "Chip riêng cho AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Chip chuyên cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Card đồ họa làm được nhiều việc, nên có phần thừa. Một số hãng tự làm chip chỉ để chạy mạng nơ-ron, bỏ hết phần không cần.",
+   "loi_en": "Graphics cards are general-purpose, with extras. Some firms build chips solely for neural nets, cutting the rest.",
+   "tieu_de": "Bỏ phần không cần",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 06 Chip chuyên cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google có TPU từ năm 2016. Nhiều hãng lớn khác cũng tự thiết kế chip riêng để đỡ phụ thuộc và đỡ tốn điện.",
+   "loi_en": "Google has had TPUs since 2016. Many other giants design their own chips to cut dependence and power use.",
+   "tieu_de": "Google TPU",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Chip chuyên cho AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như xe chuyên chở hàng thay vì xe đa dụng.",
+   "loi_en": "Like a dedicated truck instead of a multi-purpose vehicle.",
+   "tieu_de": "Xe chuyên dụng",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 06 Chip chuyên cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng ý. Chuyên dụng thì hiệu quả hơn cho một việc, nhưng kém linh hoạt. Nếu cách làm AI đổi hẳn, chip chuyên dụng có thể lỗi thời.",
+   "loi_en": "Right. Specialized is more efficient for one job but less flexible. If AI methods change radically, they may become obsolete.",
+   "tieu_de": "Kém linh hoạt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Chip chuyên cho AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tính trong bộ nhớ là sao anh?",
+   "loi_en": "What's computing in memory?",
+   "tieu_de": "Tính trong bộ nhớ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là chip tương tự. Thay vì lưu số bằng chuỗi không và một, nó lưu bằng mức điện trở của từng ô nhớ, như núm vặn độ sáng đèn.",
+   "loi_en": "Analog chips. Instead of storing numbers as zeros and ones, they store them as each cell's resistance, like a dimmer knob.",
+   "tieu_de": "Lưu bằng điện trở",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho dòng điện chạy qua cả lưới ô nhớ, định luật vật lý tự làm phép nhân và cộng. Không cần chở số đi đâu cả.",
+   "loi_en": "Run current through the grid, and physics itself performs the multiply and add. No hauling numbers anywhere.",
+   "tieu_de": "Vật lý tự tính",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe thông minh quá. Sao chưa ai dùng anh?",
+   "loi_en": "Sounds brilliant. Why isn't everyone using it?",
+   "tieu_de": "Sao chưa dùng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì tương tự thì không chính xác tuyệt đối. Nhiệt độ thay đổi, linh kiện già đi, con số bị lệch. Tính một phép thì ổn, tính tỷ phép thì sai số dồn lại.",
+   "loi_en": "Analog isn't perfectly precise. Temperature shifts, components age, values drift. Fine for one operation, errors pile up over billions.",
+   "tieu_de": "Sai số dồn lại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2023, IBM công bố trên tạp chí Nature một chip thử nghiệm kiểu này chạy nhận dạng giọng nói tiết kiệm điện nhiều lần.",
+   "loi_en": "In 2023, IBM published in Nature a prototype that ran speech recognition with much better efficiency.",
+   "tieu_de": "Còn thử nghiệm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng tới cuối 2026 vẫn chủ yếu là thử nghiệm.",
+   "loi_en": "But by late 2026 it's still mostly experimental.",
+   "tieu_de": "Còn thử nghiệm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Chip tương tự"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chip dùng ánh sáng thì sao anh?",
+   "loi_en": "What about light-based chips?",
+   "tieu_de": "Chip dùng ánh sáng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chip quang dùng ánh sáng thay dòng điện. Ánh sáng đi nhanh, ít tỏa nhiệt, và nhiều màu ánh sáng có thể chạy chung một đường mà không lẫn nhau.",
+   "loi_en": "Optical chips use light instead of current. Light travels fast, makes little heat, and many colors can share one path without mixing.",
+   "tieu_de": "Ánh sáng thay điện",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho ánh sáng đi qua một mạng gương và bộ chia, nó cũng tự làm được phép nhân hàng loạt, như chip tương tự.",
+   "loi_en": "Pass light through a mesh of mirrors and splitters, and it performs bulk multiplications, like analog chips.",
+   "tieu_de": "Ánh sáng tự nhân",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chip quang đã dùng thật chưa anh?",
+   "loi_en": "Are optical chips used for real yet?",
+   "tieu_de": "Dùng thật chưa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần dùng thật nhiều nhất hiện nay là truyền dữ liệu: nối các chip với nhau bằng ánh sáng thay dây đồng, để chở nhanh và đỡ tốn điện.",
+   "loi_en": "The main real use today is data transport: linking chips with light instead of copper, faster and more efficient.",
+   "tieu_de": "Dùng để truyền dữ liệu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn tính toán hoàn toàn bằng ánh sáng thì vẫn khó: khó lưu trữ, khó làm các phép không phải phép nhân, và chuyển qua lại giữa điện với ánh sáng cũng tốn.",
+   "loi_en": "Fully optical computing is still hard: storage is tricky, non-multiply operations are hard, and converting between light and electricity costs energy.",
+   "tieu_de": "Tính bằng quang khó",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chip quang"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ai thử bắt chước bộ não không anh? Não người đâu có tốn điện nhiều.",
+   "loi_en": "Is anyone copying the brain? Brains use little power.",
+   "tieu_de": "Bắt chước bộ não",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Học từ bộ não"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Bộ não người chạy chỉ khoảng hai mươi watt, cỡ một bóng đèn nhỏ, mà làm được những việc AI tốn cả tòa nhà máy.",
+   "loi_en": "Yes. The human brain runs on about twenty watts, a small bulb, doing what AI needs buildings of machines for.",
+   "tieu_de": "Não chỉ 20 watt",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Học từ bộ não"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chip mô phỏng thần kinh cho từng nơ-ron chỉ chạy khi có tín hiệu, không chạy liên tục. Nghỉ thì không tốn điện.",
+   "loi_en": "Neuromorphic chips fire each neuron only on signals, not continuously. Idle means no power.",
+   "tieu_de": "Có tín hiệu mới chạy",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Học từ bộ não"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hay vậy sao chưa phổ biến anh?",
+   "loi_en": "Sounds great, why not widespread?",
+   "tieu_de": "Sao chưa phổ biến",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Học từ bộ não"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì các mô hình AI mạnh nhất hiện nay được thiết kế cho chip số. Muốn chạy trên chip kiểu não thì gần như phải nghĩ lại cách làm AI từ đầu.",
+   "loi_en": "Today's strongest models are designed for digital chips. Running them on brain-like chips means rethinking AI from scratch.",
+   "tieu_de": "Phải nghĩ lại từ đầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Học từ bộ não"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu chip mới chưa kịp, thì giới hạn điện sẽ chặn AI lại không anh?",
+   "loi_en": "If new chips lag, will power limits stall AI?",
+   "tieu_de": "Điện chặn AI không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Giới hạn điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lo ngại thật. Nhiều nơi trung tâm dữ liệu phải xếp hàng chờ được nối lưới điện. Có nơi điện, chứ không phải chip, mới là thứ thiếu.",
+   "loi_en": "A real concern. Many data centers queue for grid connections. In places, power, not chips, is the shortage.",
+   "tieu_de": "Thiếu điện, không chip",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Giới hạn điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên các hãng vừa ký mua điện hạt nhân, điện mặt trời, điện gió, vừa đổ tiền nghiên cứu cách làm AI hiệu quả hơn.",
+   "loi_en": "So companies sign deals for nuclear, solar, and wind power, while funding efficiency research.",
+   "tieu_de": "Mua điện, tối ưu",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 10 Giới hạn điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiệu quả có tăng thật không anh?",
+   "loi_en": "Is efficiency really improving?",
+   "tieu_de": "Hiệu quả có tăng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Giới hạn điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Mỗi năm, cùng một mức thông minh thì tốn ít điện hơn, nhờ chip tốt hơn, mô hình gọn hơn. Nhưng nhu cầu tăng còn nhanh hơn, nên tổng điện vẫn tăng.",
+   "loi_en": "Yes. Each year, the same intelligence costs less power, thanks to better chips and leaner models. But demand grows faster, so total power still rises.",
+   "tieu_de": "Nhu cầu tăng nhanh hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Giới hạn điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết mấy chuyện này thì mình dùng AI khác đi chỗ nào anh?",
+   "loi_en": "How should this change how we use AI?",
+   "tieu_de": "Dùng khác đi sao",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: việc nhỏ thì dùng mô hình nhỏ. Mô hình nhỏ chở ít số hơn, tốn ít điện hơn, mà nhiều việc vẫn đủ tốt.",
+   "loi_en": "One: small tasks, small models. They haul fewer numbers, use less power, and are often good enough.",
+   "tieu_de": "Việc nhỏ, mô hình nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: tránh gọi AI thừa. Một quy trình gọi AI mười lần cho việc mà một lần là đủ thì vừa tốn tiền vừa tốn điện.",
+   "loi_en": "Two: avoid needless calls. A workflow calling AI ten times when once suffices wastes money and power.",
+   "tieu_de": "Tránh gọi thừa",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bài học cho người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp nhỏ thì đâu ảnh hưởng gì tới điện thế giới.",
+   "loi_en": "A small business hardly affects global power.",
+   "tieu_de": "Nhỏ thì ảnh hưởng gì",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một doanh nghiệp thì nhỏ, nhưng tiền điện nằm trong giá API em trả. Dùng gọn là tiết kiệm tiền của chính mình trước.",
+   "loi_en": "One business is small, but power costs are baked into the API price you pay. Lean use saves your own money first.",
+   "tieu_de": "Tiết kiệm tiền mình",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bài học cho người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: chip số tốn điện chủ yếu vì chở dữ liệu, chip tương tự và chip quang tính ngay tại chỗ nhưng còn thử nghiệm.",
+   "loi_en": "Recap: digital chips burn power mostly hauling data; analog and optical chips compute in place but are still experimental.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điện đang thành giới hạn mới của AI. Hiệu quả tăng mỗi năm, nhưng nhu cầu tăng nhanh hơn. Dùng AI gọn là cách mỗi người góp phần.",
+   "loi_en": "Power is AI's new limit. Efficiency rises yearly, but demand rises faster. Lean AI use is everyone's contribution.",
+   "tieu_de": "Dùng AI gọn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng AI gọn, đúng cỡ, không tốn thừa thì nhờ ai anh?",
+   "loi_en": "Who helps a business use right-sized, lean AI?",
+   "tieu_de": "AI đúng cỡ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn mô hình đúng cỡ cho từng việc, cắt các lần gọi AI thừa, và đo chi phí thật mỗi tháng. Tìm CoreSol nha.",
+   "loi_en": "CoreSol picks right-sized models per task, cuts redundant calls, and tracks real monthly costs. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình leo thang bảy cấp độ AI, xem mình đang đứng bậc nào. Hẹn gặp lại.",
+   "loi_en": "Next: the seven levels of AI, and which step we're on. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

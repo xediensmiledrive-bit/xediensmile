@@ -1,0 +1,86 @@
+!so_de=24
+!phong_cach=15-ky-thuat-3d
+!phu=05-ban-ve-ky-thuat,08-du-lieu-ban-do
+!tren=MÁY TÍNH TƯƠNG LAI CHO AI
+!duoi=CHIP TƯƠNG TỰ, CHIP QUANG
+!kiem=IEA Energy and AI (04/2025): trung tâm dữ liệu dùng khoảng 415 TWh năm 2024 (khoảng 1,5% điện thế giới), dự báo khoảng 945 TWh năm 2030|https://www.iea.org/reports/energy-and-ai
+!kiem=Tính toán trong bộ nhớ dạng tương tự (IBM Research, Nature 08/2023) và chip quang là hướng nghiên cứu; tới 12/2026 chủ yếu ở mức nghiên cứu, thử nghiệm hoặc dùng cho phần truyền dữ liệu, chưa thay chip số trong huấn luyện lớn|https://www.nature.com/articles/s41586-023-06337-5
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. KHÔNG nói chip tương tự hay chip quang đã thương mại rộng. Kiểm tiến độ sản phẩm thương mại 12/2026 trước khi dựng. Số điện dẫn theo IEA.
+@Mở đầu
+Q|Anh ơi, nghe nói AI tốn điện tới mức các hãng phải mua cả nhà máy điện hạt nhân. Thật không anh?|I heard AI uses so much power companies are buying nuclear plants. True?|Mua cả nhà máy điện|bong-den
+A|Có những hợp đồng mua điện hạt nhân thật. Và gốc của chuyện tốn điện nằm ở chỗ ít ai để ý: cách con chip được thiết kế.|There are real nuclear power deals. And the root of the power use lies somewhere few notice: how chips are designed.|Gốc ở con chip|chip-ai
+Q|Chip thì liên quan gì tốn điện anh?|What do chips have to do with it?|Chip liên quan gì|khien
+A|Rất nhiều. Hôm nay mình xem vì sao chip số hiện nay tốn điện khi chạy AI, và các nhà khoa học đang thử những loại máy tính nào khác.|A lot. Today: why digital chips burn power running AI, and what alternative computers scientists are trying.|Thử loại máy khác|cau-thang
+A|Có chip tương tự, có chip dùng ánh sáng. Nghe như khoa học viễn tưởng, nhưng đã có trong phòng thí nghiệm.|Analog chips, chips using light. Sounds like sci-fi, but they're in labs already.|Chip mới cho AI|ten-lua
+@AI tốn bao nhiêu điện
+Q|Trước hết, AI tốn điện cỡ nào anh?|First, how much power does AI use?|Tốn cỡ nào|bieu-do
+A|Theo Cơ quan Năng lượng Quốc tế, năm 2024 các trung tâm dữ liệu trên thế giới dùng khoảng bốn trăm mười lăm TWh điện.|Per the International Energy Agency, data centers used about 415 TWh in 2024.|415 TWh năm 2024|bieu-do
+A|Cỡ một phẩy năm phần trăm điện toàn cầu. Con số đó gồm mọi loại dịch vụ, không chỉ AI, nhưng AI là phần tăng nhanh nhất.|About 1.5% of global electricity. That covers all services, not just AI, but AI is the fastest-growing part.|1,5% điện thế giới|dia-cau
+Q|Còn tương lai thì sao anh?|And the future?|Tương lai thì sao|dong-ho
+A|Cũng theo cơ quan này, tới năm 2030 có thể lên khoảng chín trăm bốn mươi lăm TWh, gấp hơn hai lần. Đó là kịch bản cơ sở, không phải chắc chắn.|Same agency: maybe about 945 TWh by 2030, more than double. A base scenario, not a certainty.|Gấp đôi tới 2030|bieu-do
+A|Mình có một tập riêng phân tích kỹ điện và nước. Hôm nay mình tập trung vào câu hỏi: vì sao chip lại tốn như vậy.|We covered power and water in detail elsewhere. Today: why chips use so much.|Vì sao chip tốn|chip-ai
+@Nút thắt chở dữ liệu
+Q|Vậy vì sao chip tốn điện anh?|So why do chips use so much?|Vì sao tốn|bong-den
+A|Bất ngờ là phần lớn điện không dùng để tính, mà dùng để chở dữ liệu qua lại giữa bộ nhớ và bộ tính toán.|Surprisingly, most power isn't for computing, but for moving data between memory and the compute units.|Chở dữ liệu tốn điện|cau-thang
+A|Máy tính ngày nay để bộ nhớ một nơi, bộ tính một nơi. Mỗi phép nhân phải chở số ra, tính, rồi chở kết quả về.|Today's computers keep memory and compute separate. Each multiply hauls numbers out, computes, hauls results back.|Nhớ và tính tách rời|toa-nha
+Q|Như nấu ăn mà tủ lạnh để ở tầng khác.|Like cooking with the fridge on another floor.|Tủ lạnh tầng khác|nha
+A|Ví dụ rất hay. Mỗi lần cần một quả trứng lại phải leo cầu thang. Nấu một món thì không sao, nấu cả triệu món thì mệt chết.|Great example. Climbing stairs for every egg. Fine for one dish, exhausting for a million.|Leo cầu thang mỗi lần|cau-thang
+A|Mạng nơ-ron có hàng tỷ con số phải chở liên tục. Nên nút thắt không nằm ở tốc độ tính, mà ở đường chở. Ngành gọi là bức tường bộ nhớ.|Neural nets haul billions of numbers constantly. The bottleneck is the transport, not the math. It's called the memory wall.|Bức tường bộ nhớ|khien
+@Chip số làm gì để đỡ
+Q|Các hãng chip đang làm gì để đỡ vụ đó anh?|What are chipmakers doing about it?|Hãng chip làm gì|chip-ai
+A|Họ đặt bộ nhớ sát bên chip, chồng nhiều tầng bộ nhớ lên nhau như nhà nhiều tầng, gọi là bộ nhớ băng thông cao.|They put memory right next to the chip, stacking memory layers like a tower, called high-bandwidth memory.|Chồng bộ nhớ sát chip|toa-nha
+A|Họ còn dùng số ít bit hơn, tám bit, bốn bit, để mỗi lần chở được nhiều hơn. Giống chở hàng nén gọn thay vì để nguyên thùng.|They also use fewer bits, eight or four, so each trip carries more. Like shipping compressed goods instead of full crates.|Dùng ít bit hơn|may
+Q|Vậy là cải tiến dần chứ không đổi hẳn?|So incremental improvements, not a revolution?|Cải tiến dần|bieu-do
+A|Đúng. Chip số vẫn tiến bộ mỗi năm. Nhưng nhiều nhà khoa học nghĩ: hay là thay luôn cách tính, cho tính ngay trong bộ nhớ?|Right. Digital chips still improve yearly. But many scientists think: why not compute right inside memory?|Tính ngay trong bộ nhớ|bong-den
+@Định luật Moore chậm lại
+Q|Hồi trước nghe nói chip cứ hai năm mạnh gấp đôi. Giờ còn vậy không anh?|Chips used to double every two years. Still true?|Hai năm gấp đôi|bieu-do
+A|Đó là định luật Moore, quan sát từ năm 1965 rằng số linh kiện trên chip tăng gấp đôi đều đặn. Nó đúng suốt mấy chục năm.|That's Moore's law, a 1965 observation that chip components double regularly. It held for decades.|Định luật Moore|chip-ai
+A|Nhưng giờ linh kiện đã nhỏ cỡ vài chục nguyên tử. Thu nhỏ tiếp vừa khó vừa đắt, và lợi về điện không còn nhiều như trước.|But parts are now a few dozen atoms wide. Shrinking further is hard and costly, with smaller power gains.|Nhỏ gần giới hạn|khien
+Q|Vậy chip mới mạnh lên nhờ đâu anh?|Then how do new chips get stronger?|Mạnh nhờ đâu|ten-lua
+A|Nhờ ghép nhiều mảnh chip vào một gói, chồng bộ nhớ lên, và thiết kế riêng cho AI. Không còn trông vào thu nhỏ là chính.|By packaging multiple chiplets, stacking memory, and AI-specific design. No longer relying mainly on shrinking.|Ghép nhiều mảnh chip|toa-nha
+@Chip chuyên cho AI
+Q|Chip thiết kế riêng cho AI là sao anh?|What are AI-specific chips?|Chip riêng cho AI|chip-ai
+A|Card đồ họa làm được nhiều việc, nên có phần thừa. Một số hãng tự làm chip chỉ để chạy mạng nơ-ron, bỏ hết phần không cần.|Graphics cards are general-purpose, with extras. Some firms build chips solely for neural nets, cutting the rest.|Bỏ phần không cần|may
+A|Google có TPU từ năm 2016. Nhiều hãng lớn khác cũng tự thiết kế chip riêng để đỡ phụ thuộc và đỡ tốn điện.|Google has had TPUs since 2016. Many other giants design their own chips to cut dependence and power use.|Google TPU|chip-ai
+Q|Như xe chuyên chở hàng thay vì xe đa dụng.|Like a dedicated truck instead of a multi-purpose vehicle.|Xe chuyên dụng|xe-dien
+A|Đúng ý. Chuyên dụng thì hiệu quả hơn cho một việc, nhưng kém linh hoạt. Nếu cách làm AI đổi hẳn, chip chuyên dụng có thể lỗi thời.|Right. Specialized is more efficient for one job but less flexible. If AI methods change radically, they may become obsolete.|Kém linh hoạt|khien
+@Chip tương tự
+Q|Tính trong bộ nhớ là sao anh?|What's computing in memory?|Tính trong bộ nhớ|chip-ai
+A|Là chip tương tự. Thay vì lưu số bằng chuỗi không và một, nó lưu bằng mức điện trở của từng ô nhớ, như núm vặn độ sáng đèn.|Analog chips. Instead of storing numbers as zeros and ones, they store them as each cell's resistance, like a dimmer knob.|Lưu bằng điện trở|bong-den
+A|Cho dòng điện chạy qua cả lưới ô nhớ, định luật vật lý tự làm phép nhân và cộng. Không cần chở số đi đâu cả.|Run current through the grid, and physics itself performs the multiply and add. No hauling numbers anywhere.|Vật lý tự tính|pin
+Q|Nghe thông minh quá. Sao chưa ai dùng anh?|Sounds brilliant. Why isn't everyone using it?|Sao chưa dùng|khien
+A|Vì tương tự thì không chính xác tuyệt đối. Nhiệt độ thay đổi, linh kiện già đi, con số bị lệch. Tính một phép thì ổn, tính tỷ phép thì sai số dồn lại.|Analog isn't perfectly precise. Temperature shifts, components age, values drift. Fine for one operation, errors pile up over billions.|Sai số dồn lại|khien
+A|Năm 2023, IBM công bố trên tạp chí Nature một chip thử nghiệm kiểu này chạy nhận dạng giọng nói tiết kiệm điện nhiều lần.|In 2023, IBM published in Nature a prototype that ran speech recognition with much better efficiency.|Còn thử nghiệm|trang
+A|Nhưng tới cuối 2026 vẫn chủ yếu là thử nghiệm.|But by late 2026 it's still mostly experimental.|Còn thử nghiệm|trang
+@Chip quang
+Q|Còn chip dùng ánh sáng thì sao anh?|What about light-based chips?|Chip dùng ánh sáng|bong-den
+A|Chip quang dùng ánh sáng thay dòng điện. Ánh sáng đi nhanh, ít tỏa nhiệt, và nhiều màu ánh sáng có thể chạy chung một đường mà không lẫn nhau.|Optical chips use light instead of current. Light travels fast, makes little heat, and many colors can share one path without mixing.|Ánh sáng thay điện|mat-troi
+A|Cho ánh sáng đi qua một mạng gương và bộ chia, nó cũng tự làm được phép nhân hàng loạt, như chip tương tự.|Pass light through a mesh of mirrors and splitters, and it performs bulk multiplications, like analog chips.|Ánh sáng tự nhân|chip-ai
+Q|Vậy chip quang đã dùng thật chưa anh?|Are optical chips used for real yet?|Dùng thật chưa|khien
+A|Phần dùng thật nhiều nhất hiện nay là truyền dữ liệu: nối các chip với nhau bằng ánh sáng thay dây đồng, để chở nhanh và đỡ tốn điện.|The main real use today is data transport: linking chips with light instead of copper, faster and more efficient.|Dùng để truyền dữ liệu|cau-thang
+A|Còn tính toán hoàn toàn bằng ánh sáng thì vẫn khó: khó lưu trữ, khó làm các phép không phải phép nhân, và chuyển qua lại giữa điện với ánh sáng cũng tốn.|Fully optical computing is still hard: storage is tricky, non-multiply operations are hard, and converting between light and electricity costs energy.|Tính bằng quang khó|khien
+@Học từ bộ não
+Q|Có ai thử bắt chước bộ não không anh? Não người đâu có tốn điện nhiều.|Is anyone copying the brain? Brains use little power.|Bắt chước bộ não|nguoi
+A|Có. Bộ não người chạy chỉ khoảng hai mươi watt, cỡ một bóng đèn nhỏ, mà làm được những việc AI tốn cả tòa nhà máy.|Yes. The human brain runs on about twenty watts, a small bulb, doing what AI needs buildings of machines for.|Não chỉ 20 watt|bong-den
+A|Chip mô phỏng thần kinh cho từng nơ-ron chỉ chạy khi có tín hiệu, không chạy liên tục. Nghỉ thì không tốn điện.|Neuromorphic chips fire each neuron only on signals, not continuously. Idle means no power.|Có tín hiệu mới chạy|chip-ai
+Q|Nghe hay vậy sao chưa phổ biến anh?|Sounds great, why not widespread?|Sao chưa phổ biến|khien
+A|Vì các mô hình AI mạnh nhất hiện nay được thiết kế cho chip số. Muốn chạy trên chip kiểu não thì gần như phải nghĩ lại cách làm AI từ đầu.|Today's strongest models are designed for digital chips. Running them on brain-like chips means rethinking AI from scratch.|Phải nghĩ lại từ đầu|cau-thang
+@Giới hạn điện
+Q|Nếu chip mới chưa kịp, thì giới hạn điện sẽ chặn AI lại không anh?|If new chips lag, will power limits stall AI?|Điện chặn AI không|khien
+A|Đó là lo ngại thật. Nhiều nơi trung tâm dữ liệu phải xếp hàng chờ được nối lưới điện. Có nơi điện, chứ không phải chip, mới là thứ thiếu.|A real concern. Many data centers queue for grid connections. In places, power, not chips, is the shortage.|Thiếu điện, không chip|bong-den
+A|Nên các hãng vừa ký mua điện hạt nhân, điện mặt trời, điện gió, vừa đổ tiền nghiên cứu cách làm AI hiệu quả hơn.|So companies sign deals for nuclear, solar, and wind power, while funding efficiency research.|Mua điện, tối ưu|mat-troi
+Q|Hiệu quả có tăng thật không anh?|Is efficiency really improving?|Hiệu quả có tăng|bieu-do
+A|Có. Mỗi năm, cùng một mức thông minh thì tốn ít điện hơn, nhờ chip tốt hơn, mô hình gọn hơn. Nhưng nhu cầu tăng còn nhanh hơn, nên tổng điện vẫn tăng.|Yes. Each year, the same intelligence costs less power, thanks to better chips and leaner models. But demand grows faster, so total power still rises.|Nhu cầu tăng nhanh hơn|bieu-do
+@Bài học cho người dùng
+Q|Biết mấy chuyện này thì mình dùng AI khác đi chỗ nào anh?|How should this change how we use AI?|Dùng khác đi sao|tay
+A|Một: việc nhỏ thì dùng mô hình nhỏ. Mô hình nhỏ chở ít số hơn, tốn ít điện hơn, mà nhiều việc vẫn đủ tốt.|One: small tasks, small models. They haul fewer numbers, use less power, and are often good enough.|Việc nhỏ, mô hình nhỏ|muc-tieu
+A|Hai: tránh gọi AI thừa. Một quy trình gọi AI mười lần cho việc mà một lần là đủ thì vừa tốn tiền vừa tốn điện.|Two: avoid needless calls. A workflow calling AI ten times when once suffices wastes money and power.|Tránh gọi thừa|tien
+Q|Doanh nghiệp nhỏ thì đâu ảnh hưởng gì tới điện thế giới.|A small business hardly affects global power.|Nhỏ thì ảnh hưởng gì|cua-hang
+A|Một doanh nghiệp thì nhỏ, nhưng tiền điện nằm trong giá API em trả. Dùng gọn là tiết kiệm tiền của chính mình trước.|One business is small, but power costs are baked into the API price you pay. Lean use saves your own money first.|Tiết kiệm tiền mình|tien
+@Kết
+Q|Tóm lại: chip số tốn điện chủ yếu vì chở dữ liệu, chip tương tự và chip quang tính ngay tại chỗ nhưng còn thử nghiệm.|Recap: digital chips burn power mostly hauling data; analog and optical chips compute in place but are still experimental.|Tóm lại|ghim
+A|Điện đang thành giới hạn mới của AI. Hiệu quả tăng mỗi năm, nhưng nhu cầu tăng nhanh hơn. Dùng AI gọn là cách mỗi người góp phần.|Power is AI's new limit. Efficiency rises yearly, but demand rises faster. Lean AI use is everyone's contribution.|Dùng AI gọn|tim
+Q|Doanh nghiệp muốn dùng AI gọn, đúng cỡ, không tốn thừa thì nhờ ai anh?|Who helps a business use right-sized, lean AI?|AI đúng cỡ|toa-nha
+A|CoreSol giúp chọn mô hình đúng cỡ cho từng việc, cắt các lần gọi AI thừa, và đo chi phí thật mỗi tháng. Tìm CoreSol nha.|CoreSol picks right-sized models per task, cuts redundant calls, and tracks real monthly costs. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình leo thang bảy cấp độ AI, xem mình đang đứng bậc nào. Hẹn gặp lại.|Next: the seven levels of AI, and which step we're on. See you.|Hẹn tập sau|tay

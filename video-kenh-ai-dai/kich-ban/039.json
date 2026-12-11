@@ -1,0 +1,747 @@
+{
+ "ten": "Người làm AI dùng AI thế nào: học cách của Karpathy",
+ "so_de": 39,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "05-ban-ve-ky-thuat"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "NGƯỜI LÀM AI DÙNG AI THẾ NÀO",
+ "dong_duoi": "HỌC CÁCH CỦA KARPATHY",
+ "can_cu": [
+  {
+   "tieu_de": "How I use LLMs",
+   "kenh": "Andrej Karpathy",
+   "link": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+   "luot_xem": 3000000,
+   "phut": 131,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "How I use AI to learn and work (2026)",
+   "kenh": "Duy Luân Dễ Thương",
+   "link": "https://www.youtube.com/watch?v=Pni_hG0wD0o",
+   "luot_xem": 575441,
+   "phut": 30,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Andrej Karpathy, \"How I use LLMs\" (YouTube 02/2025, hơn 2 tiếng): khung hội thoại là bộ nhớ làm việc, mở cuộc mới khi đổi chủ đề; chọn mô hình suy nghĩ cho bài khó; dùng tìm web cho tin mới; tải tài liệu lên để đọc cùng; hỏi nhiều mô hình rồi so",
+   "nguon": "https://www.youtube.com/watch?v=EWvNQjAaOHw"
+  },
+  {
+   "y": "Karpathy: đồng sáng lập OpenAI, từng phụ trách AI ở Tesla; đặt ra cụm \"vibe coding\" (02/2025)",
+   "nguon": "https://en.wikipedia.org/wiki/Vibe_coding"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Tên tính năng gọi chung (chế độ suy nghĩ, tìm web, nghiên cứu sâu, đọc tệp) vì mỗi hãng đặt tên khác và đổi liên tục; kiểm lại tên gói 12/2026 trước khi dựng. Không trích nguyên văn Karpathy khi chưa nghe lại đoạn đó.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em dùng ChatGPT cả năm rồi mà thấy lúc hay lúc dở. Người làm AI chuyên nghiệp họ dùng khác mình chỗ nào?",
+   "loi_en": "I've used ChatGPT for a year, sometimes great, sometimes bad. How do AI professionals use it differently?",
+   "tieu_de": "Lúc hay lúc dở",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi này có một video rất hay để trả lời.",
+   "loi_en": "There's a great video for this.",
+   "tieu_de": "Video của Karpathy",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Andrej Karpathy, một trong những người lập OpenAI và từng phụ trách AI ở Tesla, quay hơn hai tiếng chỉ để kể ông dùng AI hằng ngày ra sao.",
+   "loi_en": "Andrej Karpathy, an OpenAI co-founder who once led AI at Tesla, spent over two hours showing how he uses AI daily.",
+   "tieu_de": "Video của Karpathy",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai tiếng thì dài quá anh.",
+   "loi_en": "Two hours is long.",
+   "tieu_de": "Hai tiếng thì dài",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên hôm nay mình rút ra những thói quen đáng học nhất, giải thích vì sao chúng hiệu quả, rồi áp vào việc của em.",
+   "loi_en": "So today we pull out the most useful habits, explain why they work, and apply them to your work.",
+   "tieu_de": "Rút ra thói quen",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen đầu tiên là gì anh?",
+   "loi_en": "What's the first habit?",
+   "tieu_de": "Thói quen đầu tiên",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu rằng khung hội thoại là bộ nhớ làm việc của AI. Mọi thứ em gõ, mọi câu nó trả lời, đều được đọc lại mỗi lần nó viết tiếp.",
+   "loi_en": "Understand that the chat window is the AI's working memory. Everything you typed and it replied is re-read each time it writes.",
+   "tieu_de": "Bộ nhớ làm việc",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bộ nhớ này có giới hạn. Cuộc trò chuyện càng dài, càng nhiều chuyện lạc đề, AI càng dễ rối, nhớ nhầm chi tiết cũ, và chạy chậm hơn.",
+   "loi_en": "This memory is limited. The longer and more off-topic the chat, the more AI gets confused, misremembers details, and slows down.",
+   "tieu_de": "Dài quá thì rối",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em nên làm gì?",
+   "loi_en": "So what should I do?",
+   "tieu_de": "Nên làm gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đổi chủ đề thì mở cuộc trò chuyện mới. Karpathy làm vậy thường xuyên. Giống như dọn bàn trước khi làm việc mới, đầu óc gọn hơn.",
+   "loi_en": "Start a new chat when you change topics. Karpathy does this often. Like clearing your desk before a new task: a tidier mind.",
+   "tieu_de": "Mở cuộc trò chuyện mới",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều người giữ một cuộc trò chuyện cả tháng cho tiện. Đó chính là lý do AI của họ lúc hay lúc dở.",
+   "loi_en": "Many keep one chat for a month for convenience. That's exactly why their AI is sometimes great, sometimes bad.",
+   "tieu_de": "Một cuộc cả tháng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Thói quen 1: hiểu khung hội thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen thứ hai?",
+   "loi_en": "Second habit?",
+   "tieu_de": "Thói quen thứ hai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chọn đúng loại mô hình cho việc. Hầu hết ứng dụng AI giờ có hai kiểu: kiểu trả lời nhanh, và kiểu suy nghĩ lâu trước khi trả lời.",
+   "loi_en": "Pick the right model for the job. Most AI apps now have two kinds: fast responders, and ones that think longer first.",
+   "tieu_de": "Hai kiểu mô hình",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi đơn giản như dịch một câu, gợi ý tên món, thì dùng kiểu nhanh. Bài toán, lập trình, phân tích nhiều bước thì bật chế độ suy nghĩ.",
+   "loi_en": "Simple things like translating a sentence or naming a dish: use fast mode. Math, coding, multi-step analysis: turn on thinking mode.",
+   "tieu_de": "Nhanh hay suy nghĩ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không bật suy nghĩ cho mọi câu luôn anh?",
+   "loi_en": "Why not use thinking mode for everything?",
+   "tieu_de": "Sao không bật hết",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì nó chậm hơn, tốn lượt dùng hơn, và với câu dễ thì không tốt hơn. Đôi khi còn nghĩ quá lên, trả lời dài dòng.",
+   "loi_en": "It's slower, uses more quota, and isn't better on easy questions. Sometimes it overthinks and rambles.",
+   "tieu_de": "Chậm và tốn hơn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Karpathy cũng để ý gói mình trả tiền. Gói miễn phí thường dùng mô hình nhỏ hơn. Nếu kết quả kém, có khi không phải AI dở mà là đang dùng bản nhẹ.",
+   "loi_en": "Karpathy also watches which plan he pays for. Free tiers often use smaller models. Poor results may mean a lighter model, not bad AI.",
+   "tieu_de": "Gói free dùng bản nhẹ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Thói quen 2: chọn đúng mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen thứ ba?",
+   "loi_en": "Third habit?",
+   "tieu_de": "Thói quen thứ ba",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Biết khi nào cần cho AI dùng công cụ. Mô hình chỉ biết tới thời điểm nó được huấn luyện. Hỏi tin mới mà không bật tìm web thì nó có thể đoán bừa.",
+   "loi_en": "Know when AI needs tools. A model only knows up to its training cutoff. Ask about recent news without web search and it may guess.",
+   "tieu_de": "Lúc nào cần công cụ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên với tin tức, giá cả, lịch thi đấu, phiên bản phần mềm mới, hãy bật tìm web và mở nguồn nó dẫn ra để kiểm.",
+   "loi_en": "So for news, prices, schedules, new software versions, turn on web search and open the sources it cites.",
+   "tieu_de": "Bật tìm web",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chế độ nghiên cứu sâu thì sao anh?",
+   "loi_en": "What about deep research mode?",
+   "tieu_de": "Nghiên cứu sâu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là khi AI tự tìm hàng chục nguồn, đọc rồi viết báo cáo.",
+   "loi_en": "That's when AI searches dozens of sources, reads, and writes a report.",
+   "tieu_de": "Báo cáo là bản nháp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Karpathy dùng nó cho câu hỏi cần tổng hợp nhiều nơi, nhưng ông vẫn coi báo cáo là bản nháp đầu.",
+   "loi_en": "Karpathy uses it for questions needing synthesis, but treats the report as a first draft.",
+   "tieu_de": "Báo cáo là bản nháp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lý do là AI vẫn có thể hiểu sai một nguồn, hoặc gán số liệu nhầm chỗ. Báo cáo dài trông chuyên nghiệp lại càng dễ làm mình mất cảnh giác.",
+   "loi_en": "Because AI can still misread a source or misattribute numbers. A long, polished report makes it easier to drop your guard.",
+   "tieu_de": "Đẹp càng phải kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Thói quen 3: cho AI công cụ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen thứ tư?",
+   "loi_en": "Fourth habit?",
+   "tieu_de": "Thói quen thứ tư",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Thói quen 4: đưa tài liệu cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đưa tài liệu cho AI đọc thay vì bắt nó nhớ. Karpathy tải cả chương sách, bài báo khoa học lên rồi đọc cùng AI, hỏi từng đoạn khó.",
+   "loi_en": "Give AI documents instead of relying on its memory. Karpathy uploads book chapters and papers, then reads along with AI, asking about hard parts.",
+   "tieu_de": "Đọc cùng AI",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Thói quen 4: đưa tài liệu cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi có tài liệu trước mặt, AI trả lời dựa trên đó nên ít bịa hơn nhiều. Em cũng kiểm lại dễ, vì biết câu trả lời lấy từ đoạn nào.",
+   "loi_en": "With the document in front of it, AI answers from it and makes things up far less. You can check easily, knowing which passage it used.",
+   "tieu_de": "Ít bịa hơn nhiều",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Thói quen 4: đưa tài liệu cho AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em có thể dùng cách này để học không anh?",
+   "loi_en": "Can I use this to study?",
+   "tieu_de": "Dùng để học",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 05 Thói quen 4: đưa tài liệu cho AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất hợp. Đọc một đoạn, nhờ AI giải thích bằng ví dụ đời thường, rồi tự tóm tắt lại để AI chấm. Đó là học chủ động, nhớ lâu hơn đọc lướt.",
+   "loi_en": "Perfect for it. Read a passage, ask AI to explain with everyday examples, then summarize it yourself for AI to grade. Active learning sticks better.",
+   "tieu_de": "Học chủ động",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Thói quen 4: đưa tài liệu cho AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen thứ năm?",
+   "loi_en": "Fifth habit?",
+   "tieu_de": "Thói quen thứ năm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen 5: để AI chạy mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với việc tính toán, nhờ AI viết mã rồi chạy, thay vì nhẩm trong đầu. Mô hình ngôn ngữ đoán chữ, không phải máy tính, nên tính nhẩm số lớn dễ sai.",
+   "loi_en": "For calculations, have AI write and run code instead of computing in its head. Language models predict words, not numbers, so mental math often fails.",
+   "tieu_de": "Tính bằng mã",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen 5: để AI chạy mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều ứng dụng giờ có sẵn chỗ chạy mã. Em đưa bảng số liệu, nhờ nó vẽ biểu đồ hoặc tính trung bình, nó sẽ viết mã rồi đưa kết quả thật.",
+   "loi_en": "Many apps now have built-in code execution. Give it a data table, ask for a chart or averages, and it writes code and returns real results.",
+   "tieu_de": "Vẽ biểu đồ từ bảng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen 5: để AI chạy mã"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em vẫn phải kiểm kết quả chứ anh?",
+   "loi_en": "I still need to check the results?",
+   "tieu_de": "Vẫn phải kiểm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen 5: để AI chạy mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vẫn phải. Nhưng kiểm mã dễ hơn kiểm phép nhẩm, vì em thấy từng bước. Thử với vài con số em tự tính được trước.",
+   "loi_en": "Yes. But checking code is easier than checking mental math, since you see each step. Test with numbers you can compute yourself first.",
+   "tieu_de": "Kiểm từng bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen 5: để AI chạy mã"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn thói quen nào nữa không anh?",
+   "loi_en": "Any more habits?",
+   "tieu_de": "Còn thói quen nào",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có một thói quen hay: với câu hỏi quan trọng, hỏi cùng lúc vài mô hình khác hãng. Karpathy gọi vui đây như một hội đồng các mô hình.",
+   "loi_en": "A good one: for important questions, ask several models from different companies. Karpathy jokingly calls this a council of models.",
+   "tieu_de": "Hội đồng mô hình",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu các mô hình đều trả lời giống nhau, độ tin tăng lên.",
+   "loi_en": "If they agree, confidence goes up.",
+   "tieu_de": "Cãi nhau là dấu hiệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu chúng cãi nhau, đó là dấu hiệu câu hỏi khó hoặc thông tin chưa rõ, cần em tự tìm hiểu thêm.",
+   "loi_en": "If they disagree, the question is hard or the facts unclear, and you should dig further.",
+   "tieu_de": "Cãi nhau là dấu hiệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng trả tiền nhiều app thì tốn lắm anh.",
+   "loi_en": "Paying for many apps is expensive.",
+   "tieu_de": "Nhiều app thì tốn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không cần trả hết. Bản miễn phí của các hãng đủ để so chéo với câu quan trọng. Trả tiền một gói em dùng nhiều nhất là đủ.",
+   "loi_en": "You don't need to pay for all. Free tiers are enough to cross-check important questions. Pay for the one you use most.",
+   "tieu_de": "Trả một gói là đủ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen 6: hỏi nhiều mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em thấy Karpathy hay nói chuyện với AI bằng giọng nữa phải không?",
+   "loi_en": "Karpathy often talks to AI by voice, right?",
+   "tieu_de": "Nói bằng giọng",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen 7: nói thay vì gõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Ông nói rằng phần lớn câu hỏi ông đặt bằng giọng nói vì nhanh hơn gõ nhiều. Giờ nhận giọng tiếng Việt cũng khá tốt.",
+   "loi_en": "Yes. He says he asks much by voice because it's far faster than typing. Vietnamese speech recognition is fairly good now too.",
+   "tieu_de": "Nói nhanh hơn gõ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen 7: nói thay vì gõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mẹo nhỏ: nói thoải mái như đang kể cho đồng nghiệp, có cả bối cảnh, mục đích, điều mình lo. AI hiểu ý tốt hơn câu lệnh cụt.",
+   "loi_en": "Tip: speak freely as if explaining to a colleague, with context, purpose and concerns. AI understands better than terse commands.",
+   "tieu_de": "Kể như với đồng nghiệp",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen 7: nói thay vì gõ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người làm AI có tin AI tuyệt đối không anh?",
+   "loi_en": "Do AI insiders trust AI completely?",
+   "tieu_de": "Tin tuyệt đối?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Thói quen 8: biết chỗ AI yếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không, và đây có lẽ là bài học quan trọng nhất. Karpathy luôn coi AI như một trợ lý giỏi nhưng có thể nói sai một cách rất tự tin.",
+   "loi_en": "No, and this may be the most important lesson. Karpathy treats AI as a capable assistant that can be confidently wrong.",
+   "tieu_de": "Trợ lý tự tin nhầm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Thói quen 8: biết chỗ AI yếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ông đặc biệt cẩn thận với trích dẫn, số liệu, tên người, ngày tháng. Đó là những chỗ AI hay bịa nhất, vì nghe có vẻ hợp lý.",
+   "loi_en": "He's especially careful with citations, statistics, names and dates. These are where AI fabricates most, because they sound plausible.",
+   "tieu_de": "Chỗ AI hay bịa",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Thói quen 8: biết chỗ AI yếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy thì việc nào giao hẳn cho AI được anh?",
+   "loi_en": "So which tasks can be fully handed to AI?",
+   "tieu_de": "Giao hẳn việc gì",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Thói quen 8: biết chỗ AI yếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc mà sai cũng không sao, hoặc em kiểm nhanh được. Như nháp email, gợi ý ý tưởng, sửa câu chữ. Việc liên quan tiền, sức khỏe, pháp lý thì luôn có người kiểm.",
+   "loi_en": "Tasks where errors don't matter, or you can check fast. Drafting emails, brainstorming, editing text. Anything about money, health, or law needs human review.",
+   "tieu_de": "Sai không sao thì giao",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Thói quen 8: biết chỗ AI yếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi lần hỏi em phải kể lại mình là ai, làm nghề gì, mệt lắm anh.",
+   "loi_en": "Every time I ask, I have to explain who I am and my job. Tiring.",
+   "tieu_de": "Kể lại mỗi lần",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hầu hết ứng dụng giờ có chỗ ghi chỉ dẫn riêng và bộ nhớ.",
+   "loi_en": "Most apps now have custom instructions and memory.",
+   "tieu_de": "Ghi chỉ dẫn một lần",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em ghi một lần: em làm nghề gì, thích câu trả lời ngắn hay dài, viết tiếng Việt. AI sẽ nhớ cho các cuộc sau.",
+   "loi_en": "Write once: your job, short or long answers, Vietnamese. AI remembers for later chats.",
+   "tieu_de": "Ghi chỉ dẫn một lần",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Karpathy cũng dặn AI cách ông muốn nhận câu trả lời. Một dòng chỉ dẫn tốt tiết kiệm cả trăm lần gõ lại.",
+   "loi_en": "Karpathy also tells AI how he wants answers. One good instruction saves hundreds of retypes.",
+   "tieu_de": "Một dòng, đỡ trăm lần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng để AI nhớ nhiều về mình có sao không anh?",
+   "loi_en": "Is it risky to let AI remember a lot about me?",
+   "tieu_de": "AI nhớ nhiều có sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cần cân nhắc. Đừng đưa mật khẩu, số tài khoản, thông tin sức khỏe hay dữ liệu khách hàng vào bộ nhớ.",
+   "loi_en": "Be careful. Don't put passwords, account numbers, health info or customer data in memory.",
+   "tieu_de": "Không đưa dữ liệu nhạy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thỉnh thoảng mở phần bộ nhớ ra xem và xóa thứ không cần.",
+   "loi_en": "Occasionally review memory and delete what's unneeded.",
+   "tieu_de": "Không đưa dữ liệu nhạy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với việc công ty, nên dùng gói dành cho doanh nghiệp, nơi dữ liệu không dùng để huấn luyện. Đọc kỹ điều khoản trước khi đưa tài liệu nội bộ lên.",
+   "loi_en": "For work, use business plans where data isn't used for training. Read the terms before uploading internal documents.",
+   "tieu_de": "Gói doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là dặn một lần, nhưng chọn kỹ thứ để dặn.",
+   "loi_en": "So instruct once, but choose carefully what to share.",
+   "tieu_de": "Dặn một lần, chọn kỹ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chỉ dẫn càng rõ về cách làm việc thì càng có ích. Còn thông tin riêng tư thì càng ít càng tốt.",
+   "loi_en": "Right. The clearer your working instructions, the better. Private info, the less the better.",
+   "tieu_de": "Riêng tư: càng ít",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Thói quen 9: dặn AI một lần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe Karpathy đặt ra cụm từ lập trình bằng cảm hứng, là gì vậy anh?",
+   "loi_en": "I heard Karpathy coined vibe coding. What is it?",
+   "tieu_de": "Lập trình cảm hứng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình bằng cảm hứng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 2 năm 2025, ông mô tả kiểu làm phần mềm mà mình chỉ nói ý muốn, để AI viết mã, gần như không đọc mã. Cụm từ này lan rất nhanh.",
+   "loi_en": "In February 2025 he described building software by just stating what you want, letting AI write the code, barely reading it. The term spread fast.",
+   "tieu_de": "Nói ý, AI viết mã",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình bằng cảm hứng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng chính ông nói kiểu này hợp với dự án nhỏ, làm chơi cuối tuần. Phần mềm nghiêm túc vẫn cần người hiểu mã và kiểm kỹ.",
+   "loi_en": "But he himself said this suits small weekend projects. Serious software still needs people who understand and review the code.",
+   "tieu_de": "Hợp dự án nhỏ",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình bằng cảm hứng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy từ mai em nên đổi gì đầu tiên?",
+   "loi_en": "So what should I change first, starting tomorrow?",
+   "tieu_de": "Đổi gì đầu tiên",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp vào việc của em"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba việc. Một, mỗi chủ đề một cuộc trò chuyện. Hai, việc khó thì bật chế độ suy nghĩ, tin mới thì bật tìm web.",
+   "loi_en": "Three things. One, one chat per topic. Two, thinking mode for hard tasks, web search for recent info.",
+   "tieu_de": "Ba việc từ mai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp vào việc của em"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, đưa tài liệu cho AI thay vì hỏi suông, và kiểm lại mọi số liệu, trích dẫn. Chỉ ba việc này thôi, kết quả sẽ ổn định hơn rõ.",
+   "loi_en": "Three, give AI documents instead of bare questions, and verify all numbers and citations. Just these three will make results noticeably steadier.",
+   "tieu_de": "Kết quả ổn định hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp vào việc của em"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: người làm AI không có phép màu. Họ hiểu bộ nhớ hội thoại, chọn đúng mô hình, cho AI công cụ và tài liệu, rồi kiểm lại.",
+   "loi_en": "Recap: AI pros have no magic. They understand chat memory, pick the right model, give AI tools and documents, then verify.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và họ coi AI là trợ lý giỏi nhưng có thể sai tự tin. Thói quen kiểm lại mới là thứ tách người dùng giỏi với người dùng thường.",
+   "loi_en": "And they treat AI as a capable assistant that can be confidently wrong. The habit of checking is what separates good users from average ones.",
+   "tieu_de": "Thói quen kiểm lại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn cả đội dùng AI theo đúng mấy thói quen này thì nhờ ai anh?",
+   "loi_en": "Who helps a whole team adopt these AI habits?",
+   "tieu_de": "Cả đội dùng AI đúng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp dựng trợ lý AI có sẵn tài liệu nội bộ, có bước kiểm, và hướng dẫn cả đội dùng đúng cách. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps businesses build AI assistants with internal documents, review steps, and team training. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn chuyện ChatGPT, Claude, Gemini khác nhau ở đâu. Hẹn gặp lại.",
+   "loi_en": "Next: how ChatGPT, Claude and Gemini differ. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

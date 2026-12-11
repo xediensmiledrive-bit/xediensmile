@@ -1,0 +1,849 @@
+{
+ "ten": "Trợ lý AI chạy 24/7: vòng lặp tác tử hoạt động thế nào",
+ "so_de": 18,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "09-giao-dien-ung-dung"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "TRỢ LÝ AI CHẠY 24/7",
+ "dong_duoi": "BÊN TRONG VÒNG LẶP TÁC TỬ",
+ "can_cu": [
+  {
+   "tieu_de": "What is OpenClaw? Inside AI Agents, LLMs and the Agentic Loop",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=L7FF8Zgab3M",
+   "luot_xem": 272000,
+   "phut": 12,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Tìm hiểu và cài đặt OpenClaw",
+   "kenh": "Mì AI",
+   "link": "https://www.youtube.com/watch?v=MMaYlOu35_w",
+   "luot_xem": 60851,
+   "phut": 56,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Hermes Agent - Hướng Dẫn Toàn Tập",
+   "kenh": "Metics Media",
+   "link": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+   "luot_xem": 622958,
+   "phut": 34,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "ReAct (Yao và cộng sự, 10/2022): mô hình xen kẽ suy nghĩ và hành động, đọc kết quả rồi làm tiếp",
+   "nguon": "https://arxiv.org/abs/2210.03629"
+  },
+  {
+   "y": "Anthropic, Building effective agents (12/2024): tác tử là mô hình dùng công cụ trong vòng lặp, dựa vào phản hồi từ môi trường; khuyên bắt đầu từ quy trình đơn giản",
+   "nguon": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "y": "Báo cáo bảo mật 2026 về trợ lý cá nhân mã mở bị lộ cổng điều khiển và kỹ năng độc (kiểm nguồn cụ thể trước khi dựng)",
+   "nguon": "https://genai.owasp.org/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu tên dự án trợ lý mã mở cụ thể (OpenClaw, Hermes...) trong lời thoại vì tình trạng và lỗ hổng thay đổi nhanh; kiểm lại 12/2026 nếu muốn thêm. Ví dụ là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em thấy người ta khoe trợ lý AI tự làm việc suốt đêm: trả lời tin nhắn, dọn hộp thư, sáng ra báo cáo. Thật không anh?",
+   "loi_en": "People brag about AI assistants working all night: replying, cleaning inboxes, reporting in the morning. Real?",
+   "tieu_de": "Làm suốt đêm thật?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thật, nhưng không thần kỳ như quảng cáo. Bên trong chỉ là một vòng lặp rất đơn giản, lặp đi lặp lại.",
+   "loi_en": "Real, but less magical than advertised. Inside is a very simple loop, repeated.",
+   "tieu_de": "Một vòng lặp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng lặp gì anh?",
+   "loi_en": "What loop?",
+   "tieu_de": "Vòng lặp gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn bước: nghĩ, làm, kiểm, rồi làm tiếp. Hôm nay mình mở một vòng ra xem từng bước, và xem nó hỏng ở đâu.",
+   "loi_en": "Four steps: think, act, check, continue. Today we open one loop, step by step, and see where it breaks.",
+   "tieu_de": "Nghĩ, làm, kiểm, tiếp",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu vòng lặp này, em sẽ biết nên giao cho trợ lý việc gì, và việc gì tuyệt đối đừng giao.",
+   "loi_en": "Understand this loop and you'll know what to hand an assistant, and what never to.",
+   "tieu_de": "Giao gì, cấm gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tác tử khác chatbot chỗ nào anh?",
+   "loi_en": "How is an agent different from a chatbot?",
+   "tieu_de": "Khác chatbot",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot và tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chatbot hỏi một câu, đáp một câu, rồi đứng chờ em. Tác tử nhận một mục tiêu, rồi tự đi nhiều bước cho tới khi xong.",
+   "loi_en": "A chatbot answers one question and waits. An agent takes a goal and goes through many steps until done.",
+   "tieu_de": "Nhận mục tiêu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot và tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ: chatbot giúp em viết một email. Tác tử thì tự đọc hộp thư, chọn email cần trả lời, soạn, xếp lịch, rồi báo em.",
+   "loi_en": "A chatbot helps write one email. An agent reads the inbox, picks what needs replies, drafts, schedules, then reports.",
+   "tieu_de": "Tự đi nhiều bước",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot và tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như khác nhau giữa người tư vấn và người làm thuê trọn gói.",
+   "loi_en": "Like a consultant versus a full-service contractor.",
+   "tieu_de": "Tư vấn và làm trọn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot và tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ hay. Nhưng người làm trọn gói cần được giao việc rõ, cần đồ nghề, và cần người nghiệm thu.",
+   "loi_en": "Good analogy. But a contractor needs a clear brief, tools, and someone to sign off.",
+   "tieu_de": "Giao rõ, nghiệm thu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot và tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng lặp bắt đầu bằng nghĩ. Nghĩ cái gì anh?",
+   "loi_en": "The loop starts with thinking. About what?",
+   "tieu_de": "Nghĩ cái gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình đọc mục tiêu, đọc những gì đã làm, rồi tự hỏi: bước tiếp theo nên làm gì?",
+   "loi_en": "The model reads the goal and what's been done, then asks: what's the next step?",
+   "tieu_de": "Bước tiếp là gì",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ mục tiêu: dọn hộp thư sáng nay. Nó nghĩ: trước hết phải lấy danh sách email chưa đọc.",
+   "loi_en": "Say the goal is clean up this morning's inbox. It thinks: first, get the unread list.",
+   "tieu_de": "Lấy danh sách trước",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nó có lập kế hoạch cả buổi luôn không anh?",
+   "loi_en": "Does it plan the whole session?",
+   "tieu_de": "Lập kế hoạch cả buổi?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều tác tử viết kế hoạch ngắn trước, rồi sửa dần khi gặp chuyện bất ngờ. Kế hoạch cứng quá thì hỏng khi thực tế khác dự kiến.",
+   "loi_en": "Many write a short plan first, then adjust when surprises come. Rigid plans break when reality differs.",
+   "tieu_de": "Kế hoạch mềm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi tới bước làm.",
+   "loi_en": "Then act.",
+   "tieu_de": "Bước làm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình chọn một công cụ và viết yêu cầu: lấy hai mươi email chưa đọc mới nhất. Phần mềm bên ngoài thực hiện giùm.",
+   "loi_en": "The model picks a tool and writes a request: fetch the twenty newest unread emails. Outside software carries it out.",
+   "tieu_de": "Chọn công cụ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Công cụ có thể là đọc email, tìm web, mở tệp, chạy mã, gửi tin nhắn. Mỗi lần chỉ làm một việc nhỏ.",
+   "loi_en": "Tools can read email, search the web, open files, run code, send messages. One small action at a time.",
+   "tieu_de": "Mỗi lần một việc",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không làm một phát hết luôn anh?",
+   "loi_en": "Why not do it all at once?",
+   "tieu_de": "Sao không làm một phát",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mỗi bước phải nhìn kết quả bước trước mới biết làm gì tiếp. Như nấu ăn phải nếm rồi mới nêm.",
+   "loi_en": "Each step needs the previous result to decide the next. Like cooking: taste before seasoning.",
+   "tieu_de": "Nếm rồi mới nêm",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểm là kiểm cái gì anh?",
+   "loi_en": "What does checking mean?",
+   "tieu_de": "Kiểm cái gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: kiểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kết quả công cụ quay về, mô hình đọc nó. Có hai mươi email đây. Có cái lỗi không? Có cái lạ không? Đã gần mục tiêu chưa?",
+   "loi_en": "The tool result returns and the model reads it. Twenty emails here. Any errors? Anything odd? Closer to the goal?",
+   "tieu_de": "Đọc kết quả",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: kiểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là bước quan trọng nhất và hay bị làm ẩu nhất. Tác tử tốt kiểm kỹ. Tác tử dở thấy có kết quả là tưởng xong.",
+   "loi_en": "This is the most important step and the most often rushed. Good agents check carefully; bad ones assume success.",
+   "tieu_de": "Bước hay ẩu nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: kiểm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểm bằng cách nào cho chắc anh?",
+   "loi_en": "How to check reliably?",
+   "tieu_de": "Kiểm cho chắc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: kiểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tốt nhất là có tiêu chí rõ từ đầu. Ví dụ: mỗi email phải được gắn đúng một nhãn. Đếm thử là biết xong chưa.",
+   "loi_en": "Best is clear criteria upfront. Like: every email gets exactly one label. Count to verify.",
+   "tieu_de": "Tiêu chí rõ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: kiểm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi làm tiếp là quay lại bước một?",
+   "loi_en": "And continue means back to step one?",
+   "tieu_de": "Quay lại bước một",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: làm tiếp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mô hình nghĩ tiếp: email này là khách hỏi giá, cần soạn trả lời. Rồi làm, rồi kiểm, cứ thế từng vòng.",
+   "loi_en": "Yes. It thinks: this one's a price question, needs a reply. Act, check, loop again.",
+   "tieu_de": "Từng vòng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: làm tiếp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một việc vừa phải có thể mất vài chục vòng. Mỗi vòng là một lần gọi mô hình, tốn token và thời gian.",
+   "loi_en": "A moderate task may take dozens of loops. Each is a model call, costing tokens and time.",
+   "tieu_de": "Vài chục vòng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: làm tiếp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi nào thì nó dừng anh?",
+   "loi_en": "When does it stop?",
+   "tieu_de": "Khi nào dừng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: làm tiếp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi nó tự thấy đạt mục tiêu, khi hết số vòng cho phép, hoặc khi gặp chuyện cần hỏi người. Ba cái phanh này phải có đủ.",
+   "loi_en": "When it judges the goal met, when it hits the loop limit, or when it needs a human. All three brakes are required.",
+   "tieu_de": "Ba cái phanh",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: làm tiếp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy cả đêm vài trăm vòng thì nó có nhớ hết không anh?",
+   "loi_en": "Hundreds of loops overnight, does it remember everything?",
+   "tieu_de": "Nhớ hết không",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Trí nhớ của tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không nhớ hết được. Mỗi vòng thêm kết quả vào ngữ cảnh. Tới lúc đầy cửa sổ thì phải tóm tắt hoặc bỏ bớt.",
+   "loi_en": "It can't. Each loop adds results to context. When the window fills, it must summarize or drop things.",
+   "tieu_de": "Đầy thì tóm tắt",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 07 Trí nhớ của tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tác tử tốt ghi sổ tay riêng: đã làm gì, còn gì, lưu ý gì. Vòng sau đọc sổ tay thay vì đọc lại mọi thứ.",
+   "loi_en": "Good agents keep a notebook: done, remaining, caveats. The next loop reads it instead of everything.",
+   "tieu_de": "Ghi sổ tay riêng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Trí nhớ của tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như ca đêm bàn giao cho ca sáng.",
+   "loi_en": "Like a night shift handing over to the morning shift.",
+   "tieu_de": "Bàn giao ca",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Trí nhớ của tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Sổ bàn giao viết rõ thì ca sau làm tiếp trơn tru. Viết ẩu thì ca sau làm lại từ đầu hoặc làm trùng.",
+   "loi_en": "Exactly. A clear handover lets the next shift continue smoothly. A sloppy one means redoing or duplicating work.",
+   "tieu_de": "Sổ bàn giao rõ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Trí nhớ của tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chạy hai mươi tư trên bảy là sao anh?",
+   "loi_en": "So how does 24/7 work?",
+   "tieu_de": "Chạy 24/7",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy suốt đêm thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là đặt lịch cho vòng lặp tự thức dậy. Mỗi giờ một lần, hoặc khi có email mới, khi có đơn hàng mới thì chạy.",
+   "loi_en": "Schedule the loop to wake up: hourly, or when a new email or order arrives.",
+   "tieu_de": "Đặt lịch thức dậy",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy suốt đêm thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó cần một máy chạy liên tục, trên máy chủ thuê hoặc máy để ở nhà, cùng quyền truy cập các công cụ.",
+   "loi_en": "It needs an always-on machine, rented server or home computer, with tool access.",
+   "tieu_de": "Máy chạy liên tục",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy suốt đêm thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngủ dậy có kết quả, nghe sướng thật.",
+   "loi_en": "Waking up to results sounds great.",
+   "tieu_de": "Ngủ dậy có kết quả",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy suốt đêm thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sướng nếu làm đúng. Nhưng không ai canh nghĩa là sai cũng không ai thấy. Một lỗi nhỏ lặp lại cả đêm thành lỗi to.",
+   "loi_en": "Great if done right. But unsupervised means mistakes go unseen. A small error repeated all night becomes a big one.",
+   "tieu_de": "Sai cả đêm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy suốt đêm thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy một đêm tốn bao nhiêu tiền anh?",
+   "loi_en": "How much does one night cost?",
+   "tieu_de": "Tốn bao nhiêu",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tiền một đêm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tùy số vòng và mô hình. Mỗi vòng đọc lại cả ngữ cảnh, nên càng về cuối đêm mỗi vòng càng đắt.",
+   "loi_en": "Depends on loops and model. Each loop rereads context, so later loops cost more.",
+   "tieu_de": "Càng về cuối càng đắt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Tiền một đêm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn đặt trần chi phí: hết hạn mức thì dừng và báo. Đừng để sáng ra mới thấy hóa đơn.",
+   "loi_en": "Always set a spending cap: stop and alert at the limit. Don't discover the bill in the morning.",
+   "tieu_de": "Đặt trần chi phí",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tiền một đêm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cách nào giảm không anh?",
+   "loi_en": "Any way to reduce it?",
+   "tieu_de": "Giảm chi phí",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Tiền một đêm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dùng mô hình nhỏ cho bước dễ như phân loại, mô hình lớn chỉ cho bước khó. Và giữ sổ tay gọn để mỗi vòng đọc ít hơn.",
+   "loi_en": "Use small models for easy steps like sorting, big ones only for hard steps. Keep the notebook lean.",
+   "tieu_de": "Nhỏ dễ, lớn khó",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Tiền một đêm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tác tử hay hỏng kiểu gì anh?",
+   "loi_en": "How do agents typically fail?",
+   "tieu_de": "Hỏng kiểu gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: lặp vô tận. Cứ thử một cách sai, lỗi, rồi thử lại y vậy, cả trăm lần, đốt tiền token.",
+   "loi_en": "One: infinite loops. Trying the same wrong approach a hundred times, burning tokens.",
+   "tieu_de": "Lặp vô tận",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: lạc đề. Đang dọn hộp thư, thấy một email thú vị, rồi đi làm việc khác không ai giao.",
+   "loi_en": "Two: drifting. Cleaning the inbox, spots an interesting email, wanders off to unassigned work.",
+   "tieu_de": "Lạc đề",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: tưởng xong. Báo cáo đã xử lý hết trong khi mới làm được một nửa.",
+   "loi_en": "Three: false completion. Reports everything done when only half is.",
+   "tieu_de": "Tưởng xong",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe giống nhân viên mới quá anh.",
+   "loi_en": "Sounds just like a new hire.",
+   "tieu_de": "Như nhân viên mới",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Nên cách quản cũng giống: giao rõ, giới hạn quyền, kiểm kết quả, đọc nhật ký làm việc.",
+   "loi_en": "Very. So manage it the same: clear briefs, limited permissions, check results, read the work log.",
+   "tieu_de": "Quản như nhân viên",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Những kiểu hỏng hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy một mình suốt đêm thì có nguy hiểm gì về bảo mật không anh?",
+   "loi_en": "Any security risks running alone overnight?",
+   "tieu_de": "Nguy hiểm bảo mật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và đây là chỗ nhiều người bỏ qua. Tác tử đọc email lạ, trang web lạ. Trong đó có thể giấu lời nhắn dụ nó làm bậy.",
+   "loi_en": "Yes, often ignored. Agents read unknown emails and pages that may hide instructions luring them astray.",
+   "tieu_de": "Lời nhắn giấu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2026 đã có báo cáo về trợ lý mã mở chạy trên máy cá nhân bị để lộ ra mạng, hoặc cài phải kỹ năng độc.",
+   "loi_en": "This year saw many cases of open-source personal assistants exposed to the internet or installing malicious skills.",
+   "tieu_de": "Đã có vụ thật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phải làm sao anh?",
+   "loi_en": "So what to do?",
+   "tieu_de": "Phải làm sao",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chạy trong máy riêng, tách khỏi dữ liệu quan trọng. Chỉ cấp quyền đúng việc. Việc gửi ra ngoài, chi tiền, xóa thì để người duyệt sáng hôm sau.",
+   "loi_en": "Run it on a separate machine, away from critical data. Minimal permissions. Sending out, spending, deleting wait for morning approval.",
+   "tieu_de": "Để người duyệt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và đừng bao giờ mở cổng điều khiển tác tử ra internet mà không khóa. Đó là cửa sau cho kẻ xấu.",
+   "loi_en": "And never expose the agent's control panel to the internet unlocked. That's a back door for attackers.",
+   "tieu_de": "Khóa cổng điều khiển",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 11 Bảo mật khi chạy một mình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có khi nào người ta cho nhiều tác tử làm chung không anh?",
+   "loi_en": "Do people run several agents together?",
+   "tieu_de": "Nhiều tác tử",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Một tác tử trưởng chia việc, mấy tác tử con làm từng phần song song, rồi trưởng gom lại.",
+   "loi_en": "Yes. A lead agent splits the work, sub-agents handle parts in parallel, and the lead merges results.",
+   "tieu_de": "Trưởng và con",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hợp với việc chia được, như nghiên cứu nhiều nguồn cùng lúc. Nhanh hơn, nhưng tốn token gấp nhiều lần.",
+   "loi_en": "Good for divisible work, like researching many sources at once. Faster, but many times the tokens.",
+   "tieu_de": "Nhanh mà tốn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có rủi ro gì thêm không anh?",
+   "loi_en": "Any extra risks?",
+   "tieu_de": "Rủi ro thêm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bàn giao giữa các tác tử dễ rơi rớt thông tin. Tác tử con hiểu sai đề thì trưởng gom lại một đống sai.",
+   "loi_en": "Handoffs between agents drop information. If a sub-agent misreads the brief, the lead merges a pile of errors.",
+   "tieu_de": "Rơi rớt khi bàn giao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên bắt đầu với một tác tử làm tốt đã. Chỉ chia nhiều khi một mình thật sự quá chậm.",
+   "loi_en": "Start with one agent doing well. Split only when one is genuinely too slow.",
+   "tieu_de": "Một tác tử trước",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Nhiều tác tử phối hợp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy việc nào nên giao cho tác tử chạy đêm anh?",
+   "loi_en": "So what jobs suit overnight agents?",
+   "tieu_de": "Giao việc gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Giao việc gì cho tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc lặp lại, có tiêu chí rõ, làm sai không mất tiền ngay. Ví dụ: gắn nhãn email, tóm tắt báo cáo, soạn nháp trả lời, kiểm tồn kho.",
+   "loi_en": "Repetitive, clear criteria, mistakes not instantly costly. Like labeling email, summarizing reports, drafting replies, checking stock.",
+   "tieu_de": "Lặp lại, tiêu chí rõ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 13 Giao việc gì cho tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đầu ra là bản nháp để người xem buổi sáng, chứ không phải hành động đã gửi đi.",
+   "loi_en": "Output is drafts for morning review, not actions already sent.",
+   "tieu_de": "Đầu ra là bản nháp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Giao việc gì cho tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn việc nào tuyệt đối đừng giao?",
+   "loi_en": "And what never to hand over?",
+   "tieu_de": "Tuyệt đối đừng giao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Giao việc gì cho tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuyển tiền, ký hợp đồng, đăng bài thay thương hiệu, trả lời khiếu nại nặng, xóa dữ liệu. Sai một lần là khó gỡ.",
+   "loi_en": "Transferring money, signing contracts, posting as the brand, handling serious complaints, deleting data. One mistake is hard to undo.",
+   "tieu_de": "Sai là khó gỡ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 13 Giao việc gì cho tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp nhỏ muốn thử thì bắt đầu sao anh?",
+   "loi_en": "How should a small business start?",
+   "tieu_de": "Bắt đầu sao",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 14 Bắt đầu từ nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đừng dựng tác tử làm mọi thứ. Chọn một việc, chạy ban ngày có người ngồi xem một tuần. Ổn rồi mới cho chạy đêm.",
+   "loi_en": "Don't build an everything-agent. Pick one task, run it by day with someone watching for a week. Then go overnight.",
+   "tieu_de": "Một việc, một tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 14 Bắt đầu từ nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều khi một quy trình cố định, các bước định sẵn, lại tốt hơn tác tử tự do. Rẻ hơn, dễ đoán hơn, dễ sửa hơn.",
+   "loi_en": "Often a fixed workflow with set steps beats a free agent. Cheaper, more predictable, easier to fix.",
+   "tieu_de": "Quy trình cố định",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 14 Bắt đầu từ nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tức là đừng thấy tác tử hot mà dùng cho mọi thứ.",
+   "loi_en": "So don't use agents for everything just because they're hot.",
+   "tieu_de": "Đừng chạy trào lưu",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Bắt đầu từ nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chỉ dùng tác tử khi các bước thật sự không đoán trước được. Còn lại, quy trình cố định là đủ.",
+   "loi_en": "Right. Use agents only when steps truly can't be predicted. Otherwise, a fixed workflow is enough.",
+   "tieu_de": "Khi nào cần tác tử",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 14 Bắt đầu từ nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: tác tử là vòng lặp nghĩ, làm, kiểm, làm tiếp, có ba cái phanh, và có thể đặt lịch chạy suốt đêm.",
+   "loi_en": "Recap: an agent loops think, act, check, continue, has three brakes, and can be scheduled overnight.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hay hỏng kiểu lặp vô tận, lạc đề, tưởng xong. Chạy một mình thì giữ quyền chặt, đầu ra là bản nháp, việc chi tiền phải có người duyệt.",
+   "loi_en": "Fails by looping, drifting, false completion. Alone, keep permissions tight, output drafts, and approve spending.",
+   "tieu_de": "Quyền chặt, bản nháp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có trợ lý chạy đêm mà an toàn thì nhờ ai anh?",
+   "loi_en": "Who helps a business run a safe overnight assistant?",
+   "tieu_de": "Trợ lý đêm an toàn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn việc hợp để giao, dựng vòng lặp có phanh, cấp quyền tối thiểu, và gắn bước duyệt buổi sáng. Tìm CoreSol nha.",
+   "loi_en": "CoreSol picks suitable tasks, builds loops with brakes, minimal permissions, and a morning review step. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình kể mười cách kẻ xấu tấn công chatbot, để em biết đường phòng. Hẹn gặp lại.",
+   "loi_en": "Next: ten ways attackers hit chatbots, so you can defend. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  }
+ ]
+}

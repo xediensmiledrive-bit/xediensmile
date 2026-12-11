@@ -1,0 +1,88 @@
+!so_de=32
+!phong_cach=15-ky-thuat-3d
+!phu=05-ban-ve-ky-thuat,09-giao-dien-ung-dung
+!tren=MỞ HỘP MỘT MÔ HÌNH GPT
+!duoi=BÊN TRONG CÓ GÌ
+!kiem=Karpathy, Intro to Large Language Models (11/2023): Llama 2 70B gồm 2 tệp, tệp tham số khoảng 140 GB (70 tỷ x 2 byte) và tệp chạy khoảng 500 dòng C; huấn luyện ước khoảng 10 TB chữ, 6.000 GPU, 12 ngày, khoảng 2 triệu USD|https://www.youtube.com/watch?v=zjkBMFhNj_g
+!kiem=Mô hình mở mới (Llama 3, Qwen, gpt-oss...) vẫn phát hành dạng tệp trọng số kèm mã chạy, định dạng phổ biến safetensors, GGUF|https://huggingface.co/docs/safetensors/index
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Con số huấn luyện là ước lượng Karpathy nêu năm 2023 cho Llama 2 70B, ghi rõ. Hình bên trong là minh họa đơn giản hóa.
+@Mở đầu
+Q|Anh ơi, nếu em tải một mô hình AI về máy, mở ra thì bên trong có gì vậy anh?|If I download an AI model and open it, what's inside?|Bên trong có gì|chip-ai
+A|Bất ngờ lắm: chỉ có hai tệp. Một tệp toàn số, rất to. Một tệp chạy, rất nhỏ. Hết.|Surprisingly: just two files. One huge file of numbers. One tiny file to run it. That's it.|Chỉ hai tệp|trang
+Q|Chỉ hai tệp mà biết làm thơ, viết code, trò chuyện?|Two files that write poems, code, and chat?|Hai tệp mà giỏi vậy|sao
+A|Đúng vậy. Cách giải thích này anh mượn từ Andrej Karpathy, một nhà nghiên cứu AI nổi tiếng, trong bài giảng năm 2023 có hàng triệu lượt xem.|Yes. This explanation comes from Andrej Karpathy, a well-known AI researcher, in a 2023 talk with millions of views.|Theo Karpathy|nguoi
+A|Hôm nay mình mở từng tệp ra xem, rồi xem tệp số đó được làm ra thế nào, và nó giữ kiến thức kiểu gì.|Today we open each file, see how the number file is made, and how it holds knowledge.|Mở từng tệp|cua
+@Tệp thứ nhất: tệp số
+Q|Tệp số là tệp gì anh?|What's the number file?|Tệp số|bieu-do
+A|Lấy ví dụ Karpathy dùng: mô hình mở Llama 2 bảy mươi tỷ tham số của Meta. Tệp số chứa đúng bảy mươi tỷ con số.|Take Karpathy's example: Meta's open Llama 2 with 70 billion parameters. The number file holds exactly 70 billion numbers.|Bảy mươi tỷ con số|chip-ai
+A|Mỗi số lưu bằng hai byte, nên cả tệp nặng khoảng một trăm bốn mươi GB. Gần bằng vài chục bộ phim chất lượng cao.|Each number is two bytes, so the file is about 140 GB. Roughly a few dozen high-quality movies.|Nặng 140 GB|may
+Q|Mở tệp đó ra đọc được không anh?|Can you open and read it?|Đọc được không|trang
+A|Mở được, nhưng chỉ thấy hàng tỷ con số lẻ kiểu không phẩy không ba, âm không phẩy một hai. Không có chữ nào, không có câu nào, không có quy tắc nào.|You can, but you'll see billions of odd numbers like 0.03, minus 0.12. No words, no sentences, no rules.|Toàn số lẻ|bieu-do
+A|Toàn bộ kiến thức, cách nói chuyện, cách viết code đều nằm trong cách sắp xếp những con số đó. Nhìn bằng mắt thì không hiểu được.|All knowledge, conversational style, coding ability lives in how those numbers are arranged. Unreadable by eye.|Kiến thức ở cách xếp|bong-den
+@Tệp thứ hai: tệp chạy
+Q|Còn tệp chạy thì sao anh?|And the run file?|Tệp chạy|may
+A|Theo Karpathy, tệp chạy có thể viết chỉ khoảng năm trăm dòng code. Nó làm một việc: đọc chữ em gõ, nhân với tệp số, đoán chữ tiếp theo.|Per Karpathy, the run file can be about 500 lines of code. It does one thing: read your input, multiply through the numbers, predict the next word.|Năm trăm dòng code|trang
+A|Đoán xong một chữ, gắn vào, rồi đoán tiếp. Cứ thế lặp lại cho tới hết câu trả lời.|Predict one word, append it, predict again. Repeat until the answer is done.|Đoán rồi lặp lại|cau-thang
+Q|Năm trăm dòng thôi hả anh? Em tưởng phải hàng triệu dòng.|Only 500 lines? I thought millions.|Chỉ năm trăm dòng|sao
+A|Phần chạy đơn giản đến bất ngờ. Toàn bộ sự phức tạp nằm ở tệp số. Giống bản nhạc thì phức tạp, còn máy phát nhạc thì đơn giản.|The running part is surprisingly simple. All complexity lives in the numbers. Like a complex song on a simple player.|Máy phát đơn giản|bong-den
+A|Có hai tệp đó trên máy tính đủ mạnh, em chạy được mô hình mà không cần mạng. Không ai biết em hỏi gì.|With both files on a strong enough computer, you can run the model offline. Nobody knows what you ask.|Chạy không cần mạng|nha
+@Tệp số được làm ra thế nào
+Q|Vậy tệp số đó ai làm ra anh?|Who makes the number file?|Ai làm tệp số|toa-nha
+A|Đây là phần đắt nhất. Karpathy ước tính cho Llama 2: lấy khoảng mười TB chữ từ internet, dùng khoảng sáu ngàn card đồ họa, chạy liền mười hai ngày.|This is the expensive part. Karpathy's estimate for Llama 2: about 10 TB of internet text, about 6,000 GPUs, running for twelve days.|6.000 card, 12 ngày|chip-ai
+A|Chi phí ước khoảng hai triệu đô. Và đó là mô hình năm 2023. Mô hình hàng đầu bây giờ tốn gấp nhiều lần.|Cost roughly two million dollars. And that's a 2023 model. Today's top models cost many times more.|Khoảng hai triệu đô|tien
+Q|Mười TB chữ ép thành một trăm bốn mươi GB số. Vậy là nén lại?|10 TB of text squeezed into 140 GB of numbers. So it's compression?|Ép chữ thành số|may
+A|Karpathy ví đúng như vậy: như nén cả internet thành một tệp zip, nhưng là nén có mất mát. Nó không nhớ nguyên văn, mà nhớ đại ý, quy luật.|Karpathy compares it exactly: like zipping the internet, but lossy. It doesn't memorize verbatim, it keeps gist and patterns.|Nén có mất mát|trang
+A|Vì nén có mất mát nên nó có thể nhớ sai chi tiết, trộn hai chuyện với nhau. Đó là một gốc của chuyện AI bịa.|Lossy means it can misremember details or blend stories. That's one root of AI hallucinations.|Gốc của chuyện bịa|khien
+@Một chữ đi qua mô hình
+Q|Anh tả thử một chữ đi qua mô hình như thế nào đi.|Walk me through one word passing through the model.|Một chữ đi qua|cau-thang
+A|Em gõ: thủ đô Việt Nam là. Câu đó được cắt thành token, mỗi token đổi thành một dãy vài ngàn con số, như tọa độ của nó trong một không gian ý nghĩa.|You type: "The capital of Vietnam is". It's split into tokens, each turned into a list of thousands of numbers, like coordinates in a space of meaning.|Chữ thành tọa độ|ghim
+A|Trong không gian đó, chữ có nghĩa gần nhau thì nằm gần nhau. Hà Nội nằm gần thủ đô, gần Việt Nam. Mèo nằm gần chó hơn gần xe hơi.|In that space, similar meanings sit close. Hanoi near capital and Vietnam. Cat nearer dog than car.|Nghĩa gần, nằm gần|dia-cau
+Q|Rồi qua các lớp thì sao anh?|Then through the layers?|Qua các lớp|cau-thang
+A|Mỗi lớp nhân các tọa độ đó với một phần của tệp số, trộn thông tin giữa các chữ, rồi chuyển lên lớp trên. Tọa độ dịch chuyển dần về phía câu trả lời.|Each layer multiplies the coordinates by part of the number file, mixes information across words, and passes it up. The coordinates drift toward the answer.|Tọa độ dịch dần|bieu-do
+A|Tới lớp cuối, mô hình chấm điểm mọi token có thể có. Hà Nội được điểm cao nhất. Nó chọn Hà Nội, gắn vào, rồi lặp lại cho chữ kế.|At the last layer, every possible token is scored. Hanoi scores highest. It picks Hanoi, appends it, and repeats.|Chấm điểm và chọn|muc-tieu
+@Bên trong tệp số có cấu trúc gì
+Q|Bảy mươi tỷ số đó xếp lộn xộn hay có trật tự anh?|Are those 70 billion numbers random or organized?|Xếp có trật tự|cau-thang
+A|Có trật tự. Chúng chia thành nhiều lớp chồng lên nhau, vài chục tới hơn trăm lớp. Mỗi lớp có phần chú ý và phần xử lý.|Organized. They're split into stacked layers, dozens to over a hundred. Each has an attention part and a processing part.|Nhiều lớp chồng nhau|toa-nha
+A|Chữ đi vào từ lớp dưới, đi qua từng lớp, mỗi lớp hiểu thêm một chút. Tới lớp trên cùng thì ra dự đoán chữ tiếp theo.|Text enters at the bottom, passes up through layers, each adding understanding. The top layer outputs the next-word prediction.|Đi qua từng lớp|cau-thang
+Q|Lớp nào giữ kiến thức gì anh?|Which layer holds what knowledge?|Lớp nào giữ gì|bong-den
+A|Không ai biết hết. Các nhà nghiên cứu đang mò từng chút: thấy lớp dưới hay xử lý chữ và ngữ pháp, lớp giữa và trên hay giữ ý nghĩa, kiến thức.|Nobody fully knows. Researchers are probing: lower layers tend to handle words and grammar, middle and upper ones meaning and knowledge.|Còn đang mò|chip-ai
+A|Có cả một ngành nghiên cứu chỉ để mở hộp đen này, gọi là diễn giải cơ chế.|A whole field, mechanistic interpretability, tries to open this black box.|Ngành mở hộp đen|khien
+A|Họ đã tìm ra một số khái niệm cụ thể nằm ở đâu, nhưng còn rất xa mới hiểu hết.|They've located some specific concepts, but full understanding is far off.|Ngành mở hộp đen|khien
+@Từ tệp số tới trợ lý
+Q|Tệp số vừa huấn luyện xong là thành trợ lý luôn chưa anh?|Is the freshly trained file already an assistant?|Thành trợ lý chưa|nguoi
+A|Chưa. Như mình kể ở tập ba lớp huấn luyện, lúc đầu nó chỉ là mô hình nền, biết viết tiếp văn bản. Phải học thêm cách làm trợ lý.|Not yet. As in our training episode, it's first a base model that continues text. It must learn to be an assistant.|Mới là mô hình nền|trang
+A|Phần học thêm này rẻ hơn nhiều, chỉ sửa nhẹ tệp số. Vẫn là bảy mươi tỷ số đó, chỉ chỉnh lại một chút.|This extra training is much cheaper, lightly adjusting the numbers. Still those 70 billion numbers, slightly tuned.|Chỉnh nhẹ tệp số|tay
+Q|Vậy hai bản trợ lý và mô hình nền nặng như nhau?|So base and assistant versions weigh the same?|Nặng như nhau|bieu-do
+A|Đúng. Cùng kích cỡ, chỉ khác giá trị các con số. Giống cùng một cây đàn, chỉnh dây khác nhau thì ra âm thanh khác nhau.|Yes. Same size, different values. Like the same guitar tuned differently, producing different sounds.|Cùng đàn, khác dây|tim
+@Sửa kiến thức có dễ không
+Q|Nếu mô hình nhớ sai một chuyện, mở tệp số ra sửa được không anh?|If the model remembers something wrong, can you edit the number file?|Sửa tệp được không|tay
+A|Rất khó. Không có con số nào ghi riêng chuyện đó. Kiến thức trải khắp hàng tỷ số, sửa chỗ này có thể làm lệch chỗ khác.|Very hard. No single number stores that fact. Knowledge is spread across billions; changing one spot can disturb others.|Kiến thức trải khắp|khien
+A|Nên cách phổ biến là không sửa tệp, mà đưa thêm tài liệu đúng cho mô hình đọc lúc trả lời. Gọi là tra cứu kèm theo.|So the common approach is not editing, but feeding correct documents at answer time. It's called retrieval.|Tra cứu kèm theo|trang
+Q|Như sửa sách giáo khoa khó, nên phát thêm tờ đính chính.|Like issuing an erratum sheet instead of reprinting the textbook.|Tờ đính chính|trang
+A|Đúng ý. Với doanh nghiệp, đây là cách chính để AI nói đúng giá, đúng chính sách của mình: cho nó tra tài liệu đã duyệt, không cần huấn luyện lại.|Exactly. For businesses, it's the main way to get AI to state your prices and policies correctly: let it look up approved documents, no retraining.|Cách cho doanh nghiệp|toa-nha
+@To hơn có giỏi hơn
+Q|Mô hình bảy tỷ với bảy mươi tỷ khác nhau nhiều không anh?|How different are 7-billion and 70-billion models?|Nhỏ và to khác gì|bieu-do
+A|Cùng cấu trúc, chỉ khác số lớp và độ rộng mỗi lớp. Mô hình to nhớ nhiều hơn, suy luận tốt hơn, nhưng chạy chậm và tốn hơn.|Same structure, fewer or more layers and width. Bigger remembers more and reasons better, but runs slower and costs more.|Cùng cấu trúc|chip-ai
+A|Có điều, nhờ dữ liệu tốt hơn và cách huấn luyện tốt hơn, mô hình nhỏ đời mới đôi khi giỏi ngang mô hình to đời cũ.|Though with better data and training, new small models sometimes match old big ones.|Nhỏ mới bằng to cũ|ten-lua
+Q|Vậy không phải cứ to là thắng.|So bigger isn't always better.|To chưa chắc thắng|khien
+A|Đúng. Chọn mô hình cũng như chọn xe: chở hàng nặng mới cần xe tải, đi chợ thì xe máy là đủ.|Right. Choosing a model is like choosing a vehicle: trucks for heavy loads, a scooter for the market.|Như chọn xe|xe-dien
+@Mô hình đóng và mô hình mở
+Q|ChatGPT có cho tải hai tệp đó về không anh?|Can you download ChatGPT's two files?|Tải ChatGPT được không|dien-thoai
+A|Mô hình chính của ChatGPT, Claude, Gemini thì không. Đó là mô hình đóng, hai tệp nằm trên máy chủ của hãng. Em chỉ gửi câu hỏi và nhận câu trả lời.|ChatGPT, Claude, and Gemini's main models, no. They're closed; the files stay on company servers. You send questions and get answers.|Mô hình đóng|khien
+A|Mô hình mở như Llama, Qwen, Mistral, DeepSeek, gpt-oss thì công bố tệp số. Ai cũng tải về, chạy, chỉnh sửa được, theo điều khoản của từng hãng.|Open models like Llama, Qwen, Mistral, DeepSeek, gpt-oss publish their weights. Anyone can download, run, and modify them, per each license.|Mô hình mở|dia-cau
+Q|Mở vậy có nguy hiểm không anh?|Isn't openness risky?|Mở có nguy hiểm|khien
+A|Đây là tranh luận lớn. Mở giúp nghiên cứu, cạnh tranh, giữ dữ liệu riêng tư.|A big debate. Openness aids research, competition, privacy.|Tranh luận lớn|ghim
+A|Nhưng cũng có thể bị gỡ bỏ phần an toàn để làm điều xấu. Mỗi phía đều có lý.|But safety features can be stripped for misuse. Both sides have points.|Tranh luận lớn|ghim
+@Vì sao biết điều này có ích
+Q|Biết bên trong mô hình chỉ là hai tệp thì giúp gì cho em anh?|How does knowing it's two files help me?|Biết để làm gì|bong-den
+A|Một: em hiểu AI không có phép màu. Nó là con số học từ chữ người viết. Nó giỏi ở những gì có nhiều trong dữ liệu, yếu ở chỗ hiếm.|One: AI isn't magic. It's numbers learned from human text. Strong where data is plentiful, weak where it's rare.|Không có phép màu|sao
+A|Hai: em hiểu vì sao nó bịa: nén có mất mát. Ba: em hiểu vì sao có thể chạy AI riêng trong máy, giữ dữ liệu không ra ngoài.|Two: why it hallucinates: lossy compression. Three: why private, offline AI is possible, keeping data in-house.|Hiểu vì sao bịa|khien
+Q|Doanh nghiệp có nên tự giữ hai tệp riêng không anh?|Should a business host its own two files?|Tự giữ hai tệp|toa-nha
+A|Khi dữ liệu thật nhạy cảm thì đáng tính. Còn phần lớn việc thường thì dùng mô hình đóng qua API vẫn rẻ và tiện hơn. Chọn theo việc, không theo trào lưu.|Worth it for truly sensitive data. For most routine work, closed models via API are cheaper and easier. Choose by task, not trend.|Chọn theo việc|muc-tieu
+@Kết
+Q|Tóm lại: mô hình GPT là hai tệp, một tệp số khổng lồ và một tệp chạy nhỏ. Tệp số là internet được nén có mất mát.|Recap: a GPT model is two files, a giant number file and a small run file. The numbers are lossy-compressed internet.|Tóm lại|ghim
+A|Làm ra tệp số tốn hàng triệu đô, chạy nó thì đơn giản. Kiến thức nằm trong cách xếp số, và con người vẫn đang học cách đọc nó.|Making the numbers costs millions; running them is simple. Knowledge lives in their arrangement, and we're still learning to read it.|Còn học cách đọc|bong-den
+Q|Doanh nghiệp muốn chọn giữa mô hình đóng và mô hình mở tự chạy thì nhờ ai anh?|Who helps a business choose between closed and self-hosted open models?|Chọn đóng hay mở|toa-nha
+A|CoreSol giúp so chi phí, độ riêng tư, chất lượng trên dữ liệu thật của doanh nghiệp, rồi mới chọn cách chạy. Tìm CoreSol nha.|CoreSol compares cost, privacy, and quality on your real data before choosing how to run. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình bàn: học sinh có nên dùng ChatGPT, nghiên cứu nói gì. Hẹn gặp lại.|Next: should students use ChatGPT? What research says. See you.|Hẹn tập sau|tay

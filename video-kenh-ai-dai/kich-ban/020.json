@@ -1,0 +1,817 @@
+{
+ "ten": "Lập trình có chết không khi AI tự viết code",
+ "so_de": 20,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "08-du-lieu-ban-do",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "LẬP TRÌNH CÓ CHẾT KHÔNG",
+ "dong_duoi": "KHI AI TỰ VIẾT CODE",
+ "can_cu": [
+  {
+   "tieu_de": "Large Language Models and The End of Programming (CS50)",
+   "kenh": "CS50",
+   "link": "https://www.youtube.com/watch?v=JhCl-GeT4jw",
+   "luot_xem": 854000,
+   "phut": 67,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "I Have Spent 1000+ Hours With Claude Code",
+   "kenh": "The Coding Sloth",
+   "link": "https://www.youtube.com/watch?v=YAsxyoTWFDA",
+   "luot_xem": 1418873,
+   "phut": 22,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "DX (04/2026, hơn 500 tổ chức, quý 1/2026): tỷ lệ code đã gộp do AI viết trung bình 27,4%, tăng từ 22% quý trước",
+   "nguon": "https://newsletter.getdx.com/p/ai-generated-merged-code-holds-steady"
+  },
+  {
+   "y": "Indeed Hiring Lab (08/07/2026, dữ liệu Mỹ tới 06/2026): tin tuyển lập trình vẫn thấp hơn mức 02/2020 27,5%; 37% phần tăng từ 05/2025 tới 05/2026 là việc có chữ AI trong tên, 71% phần tăng là vị trí cấp cao",
+   "nguon": "https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số tuyển dụng là của Mỹ, không suy ra Việt Nam. Không nêu tên công ty sa thải cụ thể. Kiểm lại số liệu mới hơn trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em đang tính học lập trình, mà ai cũng nói AI viết code hết rồi, học làm gì nữa. Có đúng không anh?",
+   "loi_en": "I'm thinking of learning to code, but everyone says AI writes all the code now. Is that true?",
+   "tieu_de": "Học code còn kịp?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi này cãi nhau suốt ba năm nay. Hôm nay mình làm một trận tranh luận: một bên nói lập trình sắp chết, một bên nói không.",
+   "loi_en": "This has been debated for three years. Today, a debate: one side says programming is dying, the other says no.",
+   "tieu_de": "Trận tranh luận",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đứng bên nói sắp chết nha, cho có không khí.",
+   "loi_en": "I'll argue it's dying, for drama.",
+   "tieu_de": "Em bên sắp chết",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Anh đứng bên kia. Nhưng cả hai phải dùng số liệu thật, không nói cảm tính.",
+   "loi_en": "Fine. I'll take the other side. But both of us use real data, no gut feelings.",
+   "tieu_de": "Dùng số thật",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cuối trận, mình xem số liệu nghiêng về đâu, và người mới vào nghề nên làm gì.",
+   "loi_en": "At the end, we'll see where the data leans, and what newcomers should do.",
+   "tieu_de": "Số nghiêng về đâu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em mở màn: năm 2023 đã có nhiều người nổi tiếng nói chẳng mấy chốc không ai cần học lập trình nữa.",
+   "loi_en": "Opening: in 2023 famous people said soon nobody would need to learn programming.",
+   "tieu_de": "Lời tiên tri 2023",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Lời tiên tri năm 2023"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, hồi đó nhiều lời như vậy lắm. Có người nói ngôn ngữ lập trình mới là tiếng Anh, ai biết nói là lập trình được.",
+   "loi_en": "True, plenty of that. Some said the new programming language is English; anyone who can talk can code.",
+   "tieu_de": "Nói là lập trình",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Lời tiên tri năm 2023"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi ba năm sau thì sao anh?",
+   "loi_en": "And three years later?",
+   "tieu_de": "Ba năm sau",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Lời tiên tri năm 2023"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba năm sau, ai cũng nhờ AI viết code được thật. Nhưng nghề lập trình chưa biến mất. Nó đổi hình dạng.",
+   "loi_en": "Three years on, anyone can get AI to write code. But programming hasn't vanished. It changed shape.",
+   "tieu_de": "Nghề đổi hình dạng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Lời tiên tri năm 2023"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình sẽ xem nó đổi ra sao bằng hai loại số: bao nhiêu code do AI viết, và tuyển dụng lập trình viên ra sao.",
+   "loi_en": "We'll see how with two kinds of data: how much code AI writes, and how hiring has fared.",
+   "tieu_de": "Hai loại số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Lời tiên tri năm 2023"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em ra đòn: AI giờ viết gần hết code rồi phải không anh?",
+   "loi_en": "My attack: AI writes nearly all code now, right?",
+   "tieu_de": "AI viết gần hết?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa gần hết. DX khảo sát hơn năm trăm tổ chức trong quý một năm 2026.",
+   "loi_en": "Not nearly all. DX surveyed over 500 organizations in Q1 2026.",
+   "tieu_de": "Khảo sát DX",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kết quả: trung bình khoảng hai mươi bảy phần trăm code đã vào sản phẩm là do AI viết.",
+   "loi_en": "Result: on average about 27% of shipped code was AI-written.",
+   "tieu_de": "Khoảng 27 phần trăm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quý trước đó là hai mươi hai phần trăm. Tức là tăng nhanh, nhưng vẫn còn khoảng ba phần tư do người viết hoặc người sửa lại.",
+   "loi_en": "The prior quarter was 22%. Rising fast, but about three quarters is still human-written or human-edited.",
+   "tieu_de": "Tăng nhanh, chưa hết",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng em thấy có công ty khoe AI viết quá nửa code.",
+   "loi_en": "But some companies boast AI writes over half their code.",
+   "tieu_de": "Có nơi quá nửa",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, ở từng nơi, từng đội. Trung bình chung thì thấp hơn. Và cách đếm khác nhau: đếm dòng AI gợi ý, hay đếm dòng thật sự vào sản phẩm.",
+   "loi_en": "Yes, at some teams. The overall average is lower. And counting differs: lines suggested versus lines actually shipped.",
+   "tieu_de": "Cách đếm khác nhau",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một điểm nữa: số dòng code không phải là giá trị. Viết nhiều dòng hơn không có nghĩa là làm ra phần mềm tốt hơn.",
+   "loi_en": "Also: lines of code aren't value. More lines don't mean better software.",
+   "tieu_de": "Nhiều code chưa tốt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 AI viết bao nhiêu code"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đánh tiếp: tuyển lập trình viên giảm mạnh rồi còn gì.",
+   "loi_en": "Next attack: programmer hiring has dropped sharply.",
+   "tieu_de": "Tuyển dụng giảm",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cái này em đúng một phần. Theo Indeed Hiring Lab công bố tháng bảy năm 2026, tin tuyển lập trình ở Mỹ vẫn còn thấp.",
+   "loi_en": "You are partly right. Per Indeed Hiring Lab, July 2026, US software postings are still low.",
+   "tieu_de": "Số liệu Indeed",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "So với tháng hai năm 2020, số tin tuyển thấp hơn khoảng hai mươi bảy phẩy năm phần trăm.",
+   "loi_en": "Compared with February 2020, postings are about 27.5% lower.",
+   "tieu_de": "Thấp hơn 2020",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng phải nói rõ: giảm mạnh nhất là từ năm 2022, khi lãi suất tăng và các công ty công nghệ cắt giảm, trước khi AI viết code giỏi.",
+   "loi_en": "But note: the steepest drop began in 2022, with rising rates and tech cuts, before AI coded well.",
+   "tieu_de": "Giảm từ trước AI",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy không phải tại AI hết?",
+   "loi_en": "So it's not all AI?",
+   "tieu_de": "Không phải tại AI hết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không phải tại AI hết, nhưng AI có góp phần, nhất là ở vị trí mới ra trường. Nhiều việc đơn giản trước giao cho người mới, giờ AI làm.",
+   "loi_en": "Not all, but AI contributes, especially for entry-level roles. Simple tasks once given to juniors now go to AI.",
+   "tieu_de": "Người mới bị ảnh hưởng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Tuyển dụng ra sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có chỗ nào tuyển tăng không anh?",
+   "loi_en": "Is hiring growing anywhere?",
+   "tieu_de": "Chỗ nào tăng",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Phần tăng lại nằm ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Cũng theo Indeed, từ tháng năm 2025 tới tháng năm 2026, ba mươi bảy phần trăm phần tin tuyển tăng thêm là việc có chữ AI trong tên vị trí.",
+   "loi_en": "Yes. Also per Indeed, 37% of the posting increase from May 2025 to May 2026 was roles with AI in the title.",
+   "tieu_de": "37 phần trăm có chữ AI",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Phần tăng lại nằm ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và bảy mươi mốt phần trăm phần tăng là vị trí cấp cao. Tức là thị trường đang cần người giỏi, biết dùng AI, hơn là người mới.",
+   "loi_en": "And 71% of the increase was senior roles. The market wants skilled people who use AI, more than newcomers.",
+   "tieu_de": "Cần người giỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Phần tăng lại nằm ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là nghề không chết, mà khó vào hơn.",
+   "loi_en": "So the profession isn't dying, just harder to enter.",
+   "tieu_de": "Khó vào hơn",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 05 Phần tăng lại nằm ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là cách đọc hợp lý nhất. Cửa vào hẹp lại, nhưng người đã vào và biết dùng AI thì làm được nhiều hơn trước.",
+   "loi_en": "That's the most reasonable reading. The entrance narrowed, but those inside using AI do more than before.",
+   "tieu_de": "Cửa vào hẹp lại",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 05 Phần tăng lại nằm ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu AI viết code, thì lập trình viên ngồi làm gì cả ngày anh?",
+   "loi_en": "If AI writes code, what do programmers do all day?",
+   "tieu_de": "Làm gì cả ngày",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 06 Lập trình viên giờ làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ít gõ hơn, nghĩ và đọc nhiều hơn. Hiểu khách cần gì, chia việc cho AI, đọc lại code AI viết, kiểm tra, sửa chỗ sai.",
+   "loi_en": "Less typing, more thinking and reading. Understand needs, delegate to AI, review its code, test, fix.",
+   "tieu_de": "Ít gõ, nghĩ nhiều",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Lập trình viên giờ làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều khảo sát năm 2026 cho thấy thời gian tiết kiệm từ AI phần lớn chuyển sang đọc và kiểm code. Viết nhanh hơn thì phải soát nhiều hơn.",
+   "loi_en": "Many 2026 surveys show time saved by AI mostly shifts to reviewing. Faster writing means more checking.",
+   "tieu_de": "Chuyển sang soát code",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Lập trình viên giờ làm gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như từ thợ xây thành giám sát công trình.",
+   "loi_en": "Like going from bricklayer to site supervisor.",
+   "tieu_de": "Thợ thành giám sát",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Lập trình viên giờ làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình ảnh khá sát. Nhưng giám sát giỏi phải từng biết xây. Không hiểu code thì không biết AI viết sai ở đâu.",
+   "loi_en": "Pretty close. But good supervisors once laid bricks. Without understanding code, you can't spot AI's mistakes.",
+   "tieu_de": "Phải từng biết xây",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Lập trình viên giờ làm gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh tả một ngày làm việc của lập trình viên năm 2026 đi.",
+   "loi_en": "Describe a programmer's day in 2026.",
+   "tieu_de": "Một ngày làm việc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sáng đọc yêu cầu, hỏi lại khách cho rõ. Rồi viết bản mô tả việc thật kỹ, giao cho trợ lý AI viết bản đầu.",
+   "loi_en": "Morning: read requirements, clarify with the client. Then write a detailed task spec and have the AI draft it.",
+   "tieu_de": "Viết mô tả việc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trong lúc AI viết, người đó soát code AI viết hôm qua, chạy kiểm thử, ghi chỗ cần sửa.",
+   "loi_en": "While AI writes, they review yesterday's AI code, run tests, note fixes.",
+   "tieu_de": "Soát code hôm qua",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như quản lý một nhóm nhân viên ảo.",
+   "loi_en": "Sounds like managing a virtual team.",
+   "tieu_de": "Quản nhóm ảo",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Và kỹ năng quan trọng nhất trở thành giao việc rõ và kiểm kết quả kỹ, đúng như quản lý người.",
+   "loi_en": "Very. The key skills become clear delegation and careful checking, just like managing people.",
+   "tieu_de": "Giao rõ, kiểm kỹ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người không viết mô tả rõ thì AI làm sai, rồi mất thời gian sửa còn nhiều hơn tự viết.",
+   "loi_en": "Unclear specs mean AI gets it wrong, and fixing takes longer than writing it yourself.",
+   "tieu_de": "Mô tả mờ là mất công",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Code AI viết có chất lượng không anh?",
+   "loi_en": "Is AI-written code good quality?",
+   "tieu_de": "Chất lượng code AI",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chạy được thì thường chạy được. Nhưng hay có lỗi khó thấy: lỗ hổng bảo mật, xử lý thiếu trường hợp lạ, viết trùng lặp.",
+   "loi_en": "It usually runs. But often has subtle flaws: security holes, missed edge cases, duplication.",
+   "tieu_de": "Lỗi khó thấy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều khảo sát cho thấy phần lớn lập trình viên chưa hoàn toàn tin code AI viết. Họ vẫn đọc lại trước khi gộp.",
+   "loi_en": "Surveys show most developers don't fully trust AI code. They still review before merging.",
+   "tieu_de": "Chưa hoàn toàn tin",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tốc độ có thật sự nhanh hơn không anh?",
+   "loi_en": "So is it actually faster?",
+   "tieu_de": "Có nhanh hơn thật",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhanh hơn ở phần viết. Nhưng nếu không có quy trình soát tốt, lỗi dồn lại, sau này sửa tốn hơn. Nhanh ẩu là nợ.",
+   "loi_en": "Faster at writing. But without good review, bugs pile up and cost more later. Rushed speed is debt.",
+   "tieu_de": "Nhanh ẩu là nợ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đội làm tốt là đội vừa dùng AI viết, vừa siết khâu kiểm thử tự động. Hai cái đi cùng nhau.",
+   "loi_en": "Strong teams pair AI writing with tighter automated testing. The two go together.",
+   "tieu_de": "Viết và kiểm đi cùng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của code AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em vẫn chưa phục. Sao AI chưa thay hẳn được?",
+   "loi_en": "Not convinced. Why can't AI fully replace them?",
+   "tieu_de": "Sao chưa thay hẳn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: AI viết đoạn ngắn rất giỏi, nhưng hệ thống lớn có hàng trăm phần nối nhau. Nó dễ sửa chỗ này làm hỏng chỗ kia.",
+   "loi_en": "One: AI writes short code well, but large systems have hundreds of connected parts. Fixing one breaks another.",
+   "tieu_de": "Hệ thống lớn khó",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: đề bài thật luôn mơ hồ. Khách nói muốn một cái app, nhưng không biết mình cần gì. Phải có người hỏi đúng câu.",
+   "loi_en": "Two: real requirements are vague. Clients want an app but don't know what they need. Someone must ask the right questions.",
+   "tieu_de": "Đề bài mơ hồ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: ai chịu trách nhiệm khi phần mềm làm mất tiền khách? Vẫn phải là một con người ký tên.",
+   "loi_en": "Three: who's accountable when software loses customer money? Still a human who signs off.",
+   "tieu_de": "Ai chịu trách nhiệm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng AI tiến bộ nhanh lắm, năm sau thì sao?",
+   "loi_en": "But AI improves fast. What about next year?",
+   "tieu_de": "Năm sau thì sao",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chắc chắn nó còn giỏi hơn. Phần việc của người sẽ dịch lên cao hơn nữa. Nhưng chưa có số liệu nào cho thấy nghề biến mất trong vài năm tới.",
+   "loi_en": "It'll surely improve. Human work will shift higher still. But no data shows the profession vanishing in the next few years.",
+   "tieu_de": "Dịch lên cao hơn",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao AI chưa thay hẳn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn người không biết code như em, giờ tự làm app được không anh?",
+   "loi_en": "Can non-coders like me build apps now?",
+   "tieu_de": "Không code vẫn làm app",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Người không biết code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, ở mức nhỏ. Công cụ làm app bằng lời nói cho em dựng trang đặt lịch, bảng quản lý đơn giản trong một buổi chiều.",
+   "loi_en": "Yes, small ones. Talk-to-build tools let you make a booking page or a simple tracker in an afternoon.",
+   "tieu_de": "App nhỏ một buổi",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 10 Người không biết code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng app lớn, có tiền, có dữ liệu khách, thì vẫn cần người hiểu kỹ thuật soát bảo mật và sao lưu.",
+   "loi_en": "But big apps with money or customer data still need technical people to check security and backups.",
+   "tieu_de": "App lớn cần người soát",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Người không biết code"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là lập trình không chết, mà lan ra cho nhiều người hơn.",
+   "loi_en": "So programming isn't dying, it's spreading to more people.",
+   "tieu_de": "Lan ra nhiều người",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Người không biết code"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Ai cũng làm được phần mềm nhỏ. Người chuyên thì lo phần khó, phần lớn, phần phải chịu trách nhiệm.",
+   "loi_en": "Right. Anyone can build small software. Specialists handle the hard, large, accountable parts.",
+   "tieu_de": "Ai cũng làm được nhỏ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Người không biết code"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy số liệu đó là của Mỹ. Ở Việt Nam thì sao anh?",
+   "loi_en": "Those numbers are American. What about Vietnam?",
+   "tieu_de": "Ở Việt Nam thì sao",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình ở Việt Nam"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình chưa có số đo tương tự cho Việt Nam, nên không suy ra được. Nhưng nhiều công ty Việt làm gia công cho nước ngoài, nên chịu ảnh hưởng theo.",
+   "loi_en": "We lack comparable Vietnamese data, so we can't infer. But many Vietnamese firms do outsourcing abroad, so trends carry over.",
+   "tieu_de": "Chưa có số đo",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình ở Việt Nam"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc gia công đơn giản, viết theo đặc tả có sẵn, là phần dễ bị AI làm thay nhất. Việc hiểu khách, thiết kế hệ thống thì ít hơn.",
+   "loi_en": "Simple outsourced work from fixed specs is most exposed to AI. Client understanding and system design less so.",
+   "tieu_de": "Gia công dễ bị thay",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình ở Việt Nam"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người Việt học lập trình nên nhắm tới đâu?",
+   "loi_en": "So where should Vietnamese learners aim?",
+   "tieu_de": "Nên nhắm tới đâu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình ở Việt Nam"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhắm tới phần hiểu việc và thiết kế. Và tiếng Anh vẫn rất quan trọng, vì công cụ, tài liệu, khách hàng phần lớn dùng tiếng Anh.",
+   "loi_en": "Aim at understanding and design. And English still matters a lot, since tools, docs, and clients mostly use it.",
+   "tieu_de": "Vẫn cần tiếng Anh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Lập trình ở Việt Nam"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em có nên học lập trình nữa không anh?",
+   "loi_en": "So should I still learn programming?",
+   "tieu_de": "Có nên học không",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Người mới nên học gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên, nhưng học khác đi. Học nền tảng để đọc hiểu code: dữ liệu chạy ra sao, lỗi từ đâu, bảo mật là gì. Đừng chỉ học thuộc cú pháp.",
+   "loi_en": "Yes, but differently. Learn fundamentals to read code: how data flows, where bugs come from, what security means. Not just syntax.",
+   "tieu_de": "Học nền tảng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Người mới nên học gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học dùng AI ngay từ đầu, nhưng tự làm lại bằng tay vài lần để hiểu. Không hiểu mà chỉ chép thì mãi không biết AI sai chỗ nào.",
+   "loi_en": "Use AI from day one, but redo things by hand sometimes to understand. Copying without understanding means never spotting its errors.",
+   "tieu_de": "Tự làm lại bằng tay",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Người mới nên học gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì nữa anh?",
+   "loi_en": "Anything else?",
+   "tieu_de": "Còn gì nữa",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Người mới nên học gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học một ngành cụ thể. Lập trình viên hiểu bán lẻ, hiểu kế toán, hiểu y tế sẽ khó bị thay hơn người chỉ biết code chung chung.",
+   "loi_en": "Learn a domain. Programmers who understand retail, accounting, or healthcare are harder to replace than generalists.",
+   "tieu_de": "Hiểu một ngành",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Người mới nên học gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy trận này ai thắng anh?",
+   "loi_en": "So who won the debate?",
+   "tieu_de": "Ai thắng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Phán quyết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Số liệu nghiêng về phía nghề không chết, nhưng đang đổi mạnh. Em thắng ở chỗ: cửa vào cho người mới hẹp hơn thật.",
+   "loi_en": "Data says the profession isn't dying but changing fast. You win one point: the door for newcomers really narrowed.",
+   "tieu_de": "Nghề đổi mạnh",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Phán quyết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh thắng ở chỗ: nhu cầu người giỏi, biết dùng AI vẫn tăng, và phần việc cần người chịu trách nhiệm vẫn còn đó.",
+   "loi_en": "I win this: demand for skilled AI-using people is rising, and accountable work remains.",
+   "tieu_de": "Người giỏi vẫn cần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Phán quyết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hòa nhưng có bài học.",
+   "loi_en": "A draw, with a lesson.",
+   "tieu_de": "Hòa có bài học",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 13 Phán quyết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Bài học là đừng hỏi AI có thay mình không. Hãy hỏi mình dùng AI giỏi tới đâu.",
+   "loi_en": "Right. The lesson: don't ask if AI will replace you. Ask how well you use AI.",
+   "tieu_de": "Dùng AI giỏi tới đâu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 13 Phán quyết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI viết khoảng một phần tư tới một phần ba code ở nhiều nơi, tuyển dụng người mới khó hơn, người giỏi biết dùng AI vẫn được săn.",
+   "loi_en": "Recap: AI writes about a quarter to a third of code in many places, entry hiring is harder, skilled AI users are in demand.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lập trình không chết. Nó dịch từ gõ code sang hiểu việc, giao việc cho AI, và chịu trách nhiệm cho kết quả.",
+   "loi_en": "Programming isn't dead. It shifts from typing to understanding, delegating to AI, and owning results.",
+   "tieu_de": "Không chết, đổi dạng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn đội ngũ của mình dùng AI làm phần mềm cho đúng cách thì nhờ ai anh?",
+   "loi_en": "Who helps a business's team build software with AI properly?",
+   "tieu_de": "Dùng AI đúng cách",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn công cụ, dựng quy trình AI viết người soát, và đào tạo đội ngũ tới khi tự làm được. Tìm CoreSol nha.",
+   "loi_en": "CoreSol picks tools, sets up AI-writes, human-reviews workflows, and trains your team until self-sufficient. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình kể lịch sử bảy mươi lăm năm của AI, từ Turing tới ChatGPT. Hẹn gặp lại.",
+   "loi_en": "Next: 75 years of AI history, from Turing to ChatGPT. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  }
+ ]
+}

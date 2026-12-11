@@ -1,0 +1,94 @@
+!so_de=9
+!phong_cach=05-ban-ve-ky-thuat
+!phu=09-giao-dien-ung-dung,15-ky-thuat-3d
+!tren=CHẠY AI TRÊN MÁY NHÀ
+!duoi=LƯỢNG TỬ HÓA LÀ GÌ
+!kiem=Mô hình 70 tỷ tham số ở dạng 16 bit cần khoảng 140 GB chỉ để chứa trọng số (70 tỷ x 2 byte); 4 bit còn khoảng 35-40 GB|https://huggingface.co/docs/transformers/main/en/quantization/overview
+!kiem=OpenAI phát hành mô hình mở gpt-oss (08/2025); bản 20b chạy được trên máy có khoảng 16 GB bộ nhớ|https://openai.com/index/introducing-gpt-oss/
+!kiem=llama.cpp với định dạng GGUF và Ollama là công cụ phổ biến chạy mô hình lượng tử hóa trên máy cá nhân|https://github.com/ggml-org/llama.cpp
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Số GB là ước lượng cho phần trọng số, chưa tính bộ nhớ đệm. Kiểm lại mô hình mở mới nhất chạy được máy thường trước khi dựng.
+@Mở đầu
+Q|Anh ơi, em muốn chạy AI ngay trên máy tính ở nhà, khỏi gửi dữ liệu ra ngoài. Được không anh?|Can I run AI on my home computer, without sending data out?|Chạy AI ở nhà?|nha
+A|Được, và giờ dễ hơn nhiều so với vài năm trước. Bí quyết nằm ở một chữ nghe hơi đáng sợ: lượng tử hóa.|Yes, and far easier than a few years ago. The secret is a scary-sounding word: quantization.|Lượng tử hóa|chip-ai
+Q|Nghe như vật lý hạt nhân vậy anh.|Sounds like nuclear physics.|Như vật lý hạt nhân|sao
+A|Không đáng sợ vậy đâu. Hiểu đơn giản là nén mô hình lại cho nhỏ, như nén ảnh cho nhẹ mà vẫn xem rõ.|Not that scary. Simply, it's compressing a model, like shrinking a photo while keeping it clear.|Nén cho nhỏ|may
+A|Hôm nay mình xem: vì sao mô hình nặng, nén kiểu gì, mất gì, và máy nhà em chạy được tới đâu.|Today: why models are heavy, how compression works, what's lost, and what your machine can handle.|Bốn câu hỏi|muc-tieu
+@Mô hình nặng vì đâu
+Q|Mô hình AI nặng cỡ nào anh?|How heavy is an AI model?|Nặng cỡ nào|bieu-do
+A|Mô hình là một đống con số, gọi là tham số. Mô hình bảy mươi tỷ tham số nghĩa là bảy mươi tỷ con số.|A model is a pile of numbers called parameters. A seventy-billion model has seventy billion numbers.|Bảy mươi tỷ con số|chip-ai
+A|Mỗi con số lưu ở dạng mười sáu bit, tức hai byte. Bảy mươi tỷ nhân hai là khoảng một trăm bốn mươi GB.|Each is stored in sixteen bits, two bytes. Seventy billion times two is about 140 GB.|Khoảng 140 GB|bieu-do
+Q|Một trăm bốn mươi GB! Máy em có mười sáu GB bộ nhớ thôi.|140 GB! My computer has only sixteen.|Máy chỉ 16 GB|nha
+A|Đúng vậy. Mà muốn chạy nhanh thì phải chứa vừa bộ nhớ của card đồ họa, thường còn nhỏ hơn nữa.|Right. And to run fast it must fit in GPU memory, usually even smaller.|Phải vừa card đồ họa|chip-ai
+A|Đó là lý do trước đây chạy AI lớn phải thuê máy chủ đắt tiền.|That's why big AI used to need expensive servers.|Phải thuê máy chủ|toa-nha
+@Tham số là gì
+Q|Khoan đã anh, tham số là cái gì mà nhiều dữ vậy?|Wait, what exactly is a parameter?|Tham số là gì|chip-ai
+A|Hình dung một bảng điều khiển âm thanh có bảy mươi tỷ núm vặn. Mỗi núm là một tham số.|Picture a mixing desk with seventy billion knobs. Each knob is a parameter.|Bảy mươi tỷ núm vặn|tay
+A|Lúc huấn luyện, máy vặn từng núm qua lại hàng tỷ lần cho tới khi đoán chữ tiếp theo thật giỏi.|During training, every knob gets nudged billions of times until next-word prediction is excellent.|Vặn tới khi giỏi|bieu-do
+Q|Vậy kiến thức nằm trong mấy cái núm đó?|So knowledge lives in those knobs?|Kiến thức trong núm|bong-den
+A|Đúng. Không có ô nào ghi Hà Nội là thủ đô. Kiến thức trải đều trong vị trí của hàng tỷ núm.|Yes. No cell says Hanoi is the capital. Knowledge is spread across the positions of billions of knobs.|Kiến thức trải đều|dia-cau
+A|Lượng tử hóa chỉ là ghi vị trí mỗi núm thô hơn một chút. Bảng điều khiển vẫn vậy, chỉ là vạch chia thưa hơn.|Quantization just records each knob's position more coarsely. Same desk, fewer tick marks.|Vạch chia thưa hơn|ghim
+@Nén bằng cách làm tròn
+Q|Vậy lượng tử hóa nén kiểu gì anh?|So how does quantization compress?|Nén kiểu gì|may
+A|Bằng cách làm tròn. Thay vì ghi con số thật chi tiết, mình ghi gọn hơn, ít chữ số hơn.|By rounding. Instead of storing each number in detail, store it more briefly.|Làm tròn|ghim
+A|Giống ghi giá tiền. Một trăm hai mươi ba ngàn bốn trăm năm mươi sáu đồng, ghi gọn là một trăm hai mươi ba ngàn. Vẫn đủ dùng.|Like prices. 123,456 đồng becomes 123 thousand. Still good enough.|Như làm tròn giá|tien
+Q|Từ mười sáu bit xuống còn bao nhiêu anh?|From sixteen bits down to what?|Xuống bao nhiêu bit|bieu-do
+A|Phổ biến là tám bit và bốn bit. Bốn bit thì nhỏ còn một phần tư. Mô hình một trăm bốn mươi GB còn khoảng ba mươi lăm tới bốn mươi GB.|Commonly eight or four bits. Four bits is a quarter the size. 140 GB becomes roughly 35 to 40 GB.|4 bit còn 1 phần tư|bieu-do
+A|Có người còn ép xuống ba bit, hai bit. Nhỏ nữa, nhưng bắt đầu ngớ ngẩn rõ rệt.|Some go to three or two bits. Smaller still, but noticeably dumber.|Ép quá thì ngớ ngẩn|khien
+@Nén thông minh
+Q|Làm tròn đều hết mọi núm luôn hả anh?|Are all knobs rounded equally?|Làm tròn đều?|khien
+A|Cách đơn giản thì đều. Cách thông minh thì không. Có một số ít núm cực kỳ quan trọng, lệch chút là hỏng nhiều.|Simple methods, yes. Smart ones, no. A few knobs are critical; small errors there do real damage.|Núm quan trọng|muc-tieu
+A|Các kỹ thuật nén mới tìm ra những núm đó, giữ chúng chi tiết, chỉ làm tròn mạnh những núm ít ảnh hưởng.|Newer methods find those knobs, keep them precise, and round only the less important ones hard.|Giữ núm quan trọng|khien
+Q|Như nén ảnh mà giữ nét khuôn mặt, làm mờ phông nền.|Like compressing a photo but keeping faces sharp and blurring the background.|Giữ mặt, mờ nền|nguoi
+A|Ví dụ rất trúng. Nhờ vậy bản bốn bit ngày nay tốt hơn hẳn bản bốn bit vài năm trước.|Spot on. That's why today's four-bit versions beat four-bit versions from a few years ago.|Bốn bit nay tốt hơn|bieu-do
+A|Có hãng còn huấn luyện mô hình biết trước sẽ bị nén, nên nó học cách chịu được làm tròn ngay từ đầu.|Some labs even train models aware they'll be compressed, so they tolerate rounding from the start.|Học trước để chịu nén|cau-thang
+@Mất gì khi nén
+Q|Làm tròn vậy có làm AI dở đi không anh?|Does rounding make it worse?|Có dở đi không|khien
+A|Có, nhưng ít hơn em nghĩ. Ở tám bit, gần như không nhận ra khác biệt. Ở bốn bit, hơi kém một chút trong việc khó.|Yes, less than you'd think. At eight bits, hardly noticeable. At four, slightly worse on hard tasks.|Kém ít hơn nghĩ|bieu-do
+A|Vì mô hình có rất nhiều con số dư thừa. Mỗi số lệch một chút thì cả đám bù trừ cho nhau.|Because models are highly redundant. Small errors in each number tend to cancel out.|Lệch bù trừ nhau|tay
+Q|Việc nào dễ bị ảnh hưởng nhất anh?|Which tasks suffer most?|Việc nào ảnh hưởng|muc-tieu
+A|Toán nhiều bước, lập trình dài, và ngôn ngữ ít dữ liệu như tiếng Việt thường tụt trước. Trò chuyện thường thì ít khi thấy.|Multi-step math, long code, and low-resource languages like Vietnamese drop first. Casual chat rarely shows it.|Tiếng Việt tụt trước|trang
+A|Nên chọn mức nén thì thử trên đúng việc của mình, bằng tiếng Việt, chứ đừng chỉ tin bảng điểm tiếng Anh.|So test the compression level on your actual tasks, in Vietnamese, not just English benchmarks.|Thử bằng tiếng Việt|muc-tieu
+@Máy nhà chạy được tới đâu
+Q|Vậy máy em mười sáu GB chạy được mô hình cỡ nào?|So what size runs on my sixteen gigabytes?|Máy 16 GB chạy gì|nha
+A|Quy tắc ước lượng: bốn bit thì mỗi tỷ tham số cần khoảng nửa GB, cộng thêm chỗ cho bộ nhớ đệm.|Rule of thumb: at four bits, each billion parameters needs about half a GB, plus room for cache.|Nửa GB mỗi tỷ|bieu-do
+A|Máy mười sáu GB chạy thoải mái mô hình bảy tới mười bốn tỷ tham số. Hai mươi tỷ thì vừa sát.|Sixteen gigabytes comfortably runs seven to fourteen billion parameters. Twenty billion is a tight fit.|7 tới 14 tỷ thoải mái|nha
+Q|Có mô hình nào cụ thể không anh?|Any specific models?|Mô hình cụ thể|ghim
+A|Có nhiều họ mô hình mở: Llama, Qwen, Gemma, Mistral, DeepSeek. Tháng tám năm 2025, OpenAI còn phát hành gpt-oss, bản hai mươi tỷ chạy được trên máy khoảng mười sáu GB.|Many open families: Llama, Qwen, Gemma, Mistral, DeepSeek. In August 2025 OpenAI released gpt-oss; the 20B version runs on about 16 GB.|Nhiều họ mô hình mở|sao
+A|Mô hình mở ra bản mới rất nhanh, nên trước khi chọn, em xem bảng xếp hạng mới nhất và thử vài cái.|Open models update fast, so check the latest leaderboards and try a few.|Ra bản mới liên tục|dong-ho
+@Công cụ chạy dễ nhất
+Q|Em không rành lập trình thì cài kiểu gì anh?|I'm not a coder. How do I install it?|Không rành thì sao|nguoi
+A|Có công cụ làm sẵn. Ollama và LM Studio cho tải mô hình đã nén sẵn, bấm vài nút là trò chuyện được.|There are ready tools. Ollama and LM Studio download pre-compressed models; a few clicks and you're chatting.|Ollama, LM Studio|may
+A|Bên dưới phần lớn dùng llama.cpp, một dự án mã nguồn mở chuyên chạy mô hình nén trên máy thường, kể cả không có card rời.|Underneath, most use llama.cpp, an open-source project for running compressed models on ordinary machines, even without a GPU.|Nền là llama.cpp|chip-ai
+Q|Không có card đồ họa cũng chạy được hả anh?|It runs without a graphics card?|Không card vẫn chạy|nha
+A|Chạy được, nhưng chậm hơn nhiều. Máy Mac đời mới chạy khá ổn vì bộ nhớ dùng chung cho cả chip đồ họa.|Yes, but much slower. Newer Macs do well because memory is shared with the graphics chip.|Không card thì chậm|dong-ho
+A|Tên tệp mô hình thường có ghi mức nén, kiểu Q4 hay Q8. Số càng nhỏ, tệp càng nhẹ, chất lượng càng giảm.|Model filenames show the level, like Q4 or Q8. Smaller numbers mean lighter files and lower quality.|Đọc tên Q4, Q8|trang
+@Ví dụ máy dựng 8 GB
+Q|Máy có card đồ họa tám GB, loại phổ thông, thì sao anh?|What about a mainstream 8 GB graphics card?|Card 8 GB|chip-ai
+A|Mô hình bảy, tám tỷ tham số bản bốn bit chừng bốn, năm GB, nằm gọn trong card. Trả lời nhanh, đủ dùng việc gọn.|A seven or eight billion model at four bits is about four or five GB, fitting the card. Fast enough for simple jobs.|Vừa mô hình 8 tỷ|nha
+A|Mô hình lớn hơn thì một phần nằm card, một phần tràn sang bộ nhớ máy. Vẫn chạy, nhưng chậm đi rõ.|Bigger ones split between card and system memory. Still runs, but noticeably slower.|Tràn sang RAM thì chậm|dong-ho
+Q|Card đồ họa này cũng đang dùng dựng video thì sao?|What if the card is also rendering video?|Vừa dựng video|may
+A|Hai việc sẽ giành nhau bộ nhớ card. Nên xếp lịch: dựng video một lúc, chạy AI một lúc, đừng chồng lên nhau.|They'll fight over card memory. Schedule them: video at one time, AI at another, not overlapping.|Xếp lịch tránh giành|dong-ho
+@Mô hình trên điện thoại
+Q|Còn AI chạy ngay trên điện thoại thì sao anh?|And AI running right on phones?|AI trên điện thoại|dien-thoai
+A|Điện thoại đời mới đã có chip riêng cho AI. Chúng chạy mô hình rất nhỏ, vài tỷ tham số, nén mạnh.|New phones have dedicated AI chips. They run tiny models, a few billion parameters, heavily compressed.|Chip AI trong máy|chip-ai
+A|Đủ để tóm tắt tin nhắn, gợi ý trả lời, dịch nhanh, mà không gửi gì lên mạng.|Enough to summarize messages, suggest replies, quick translation, nothing sent online.|Đủ việc gọn|tay
+Q|Việc khó thì nó gửi lên mây hả anh?|Hard tasks go to the cloud?|Việc khó lên mây|may
+A|Thường là vậy. Nhiều hãng chia đôi: việc nhẹ làm trên máy, việc nặng gửi lên trung tâm dữ liệu.|Usually. Many split it: light work on device, heavy work in the data center.|Chia nhẹ và nặng|cau-thang
+@Khi nào nên chạy ở nhà
+Q|Vậy em có nên bỏ chatbot trả tiền, chạy ở nhà hết không anh?|Should I drop paid chatbots and run everything at home?|Bỏ hẳn bản trả tiền?|tien
+A|Chưa nên bỏ hẳn. Mô hình chạy máy nhà vẫn kém xa mô hình lớn nhất trên mây ở việc khó.|Not entirely. Home models still trail the biggest cloud models on hard tasks.|Còn kém mô hình lớn|bieu-do
+A|Chạy ở nhà hợp ba trường hợp: dữ liệu nhạy cảm không được gửi ra ngoài, không có mạng, hoặc việc lặp lại số lượng lớn.|Home fits three cases: sensitive data that can't leave, no internet, or large repetitive jobs.|Ba trường hợp nên dùng|muc-tieu
+Q|Ví dụ việc lặp lại số lượng lớn là gì anh?|Example of a large repetitive job?|Ví dụ việc lặp|cua-hang
+A|Phân loại mười ngàn email, gắn nhãn cả kho ảnh sản phẩm, tóm tắt hồ sơ cũ. Chạy qua đêm, không tốn tiền token.|Sorting ten thousand emails, tagging a product photo library, summarizing old files. Overnight, no token fees.|Chạy qua đêm miễn phí|dong-ho
+A|Nhưng nhớ tính tiền điện và tiền máy. Máy chạy liên tục nhiều giờ cũng tốn, chỉ là không hiện trên hóa đơn API.|But count power and hardware. Running for hours costs too, it just isn't on an API bill.|Vẫn tốn điện|bong-den
+@Bảo mật khi chạy ở nhà
+Q|Chạy ở nhà là an toàn tuyệt đối luôn hả anh?|Is running at home totally secure?|An toàn tuyệt đối?|khien
+A|An toàn hơn về chuyện dữ liệu không rời máy. Nhưng tải mô hình từ nguồn lạ vẫn có rủi ro, nên lấy từ trang chính thức.|Safer in that data stays put. But downloading from unknown sources is risky; use official pages.|Tải nguồn chính thức|khien
+A|Và máy nhà cũng cần cập nhật phần mềm, đặt mật khẩu, sao lưu. Dữ liệu nằm ở đâu thì trách nhiệm giữ nằm ở đó.|Home machines need updates, passwords, backups. Wherever data lives, so does responsibility.|Tự giữ an toàn|nha
+@Kết
+Q|Tóm lại: lượng tử hóa là làm tròn con số trong mô hình, từ mười sáu bit xuống tám hay bốn bit, nhỏ đi hai tới bốn lần.|Recap: quantization rounds model numbers from sixteen bits to eight or four, two to four times smaller.|Tóm lại|ghim
+A|Mất một chút chất lượng, nhất là việc khó và tiếng Việt. Đổi lại, máy mười sáu GB đã chạy được AI riêng, dữ liệu không rời nhà.|Some quality is lost, especially on hard tasks and Vietnamese. In return, a 16 GB machine runs private AI.|Đổi lại AI riêng|nha
+Q|Doanh nghiệp muốn có AI chạy nội bộ cho dữ liệu nhạy cảm thì sao anh?|What about a business wanting in-house AI for sensitive data?|AI chạy nội bộ|toa-nha
+A|CoreSol giúp chọn mô hình mở và mức nén hợp việc, thử trên dữ liệu tiếng Việt thật, rồi dựng trên máy của doanh nghiệp. Tìm CoreSol nha.|CoreSol helps pick an open model and compression level, tests on real Vietnamese data, then deploys on your machines. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình so mô hình biết suy nghĩ với chatbot thường: khác nhau ở đâu. Hẹn gặp lại.|Next: reasoning models versus regular chatbots. See you.|Hẹn tập sau|tay

@@ -1,0 +1,1060 @@
+{
+ "ten": "Prompt, RAG hay tinh chỉnh: chọn cách nào cho đúng việc",
+ "so_de": 14,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "05-ban-ve-ky-thuat"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CÂU LỆNH, RAG",
+ "dong_duoi": "HAY TINH CHỈNH?",
+ "can_cu": [
+  {
+   "tieu_de": "Is RAG Still Needed? Choosing the Best Approach for LLMs",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=UabBYexBD4k",
+   "luot_xem": 1200000,
+   "phut": 11,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "RAG vs Fine-Tuning vs Prompt Engineering",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=zYGDpG-pTho",
+   "luot_xem": 753000,
+   "phut": 13,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Hướng dẫn chọn giữa prompt, RAG và fine-tuning: thử prompt trước, RAG cho kiến thức, tinh chỉnh cho hành vi/định dạng",
+   "nguon": "https://platform.openai.com/docs/guides/optimizing-llm-accuracy"
+  },
+  {
+   "y": "RAG: Lewis và cộng sự, Facebook AI, 2020",
+   "nguon": "https://arxiv.org/abs/2005.11401"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá tinh chỉnh (hay đổi).",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em muốn AI hiểu đúng chuyện công ty em. Người thì bảo viết câu lệnh, người bảo RAG, người bảo tinh chỉnh.",
+   "loi_en": "I want AI to understand my company. Some say prompts, some RAG, some fine-tuning.",
+   "tieu_de": "Ba lời khuyên",
+   "hinh": [
+    "bong-den",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều đúng, mỗi cái hợp một việc. Hôm nay mình cho ba cách lên sàn đấu.",
+   "loi_en": "All three are right for different jobs. Today they enter the ring.",
+   "tieu_de": "Ba cách lên sàn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "3 cách",
+   "nhan_manh": [
+    "3 cách"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em cần một hình ảnh dễ nhớ.",
+   "loi_en": "I need an easy picture.",
+   "tieu_de": "Hình ảnh dễ nhớ",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung em nhận một nhân viên mới. Có ba cách dạy họ.",
+   "loi_en": "Imagine a new hire. Three ways to teach them.",
+   "tieu_de": "Dạy nhân viên mới",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba cách là gì anh?",
+   "loi_en": "What are they?",
+   "tieu_de": "Ba cách dạy",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: dặn kỹ trước mỗi việc. Hai: đưa họ tủ hồ sơ để tra. Ba: cho đi học một khóa dài để đổi thói quen.",
+   "loi_en": "One: brief them before each job. Two: give them a filing cabinet. Three: send them on a long course.",
+   "tieu_de": "Dặn, tủ, khóa học",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "À, dặn là câu lệnh, tủ hồ sơ là RAG, khóa học là tinh chỉnh.",
+   "loi_en": "Ah: briefing is prompting, the cabinet is RAG, the course is fine-tuning.",
+   "tieu_de": "Ba hình ảnh",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn. Mỗi cách tốn công khác nhau, hiệu quả khác nhau. Mình chấm từng hiệp.",
+   "loi_en": "Exactly. Each costs and delivers differently. Let's score each round.",
+   "tieu_de": "Chấm từng hiệp",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Góc thứ nhất: câu lệnh. Nó làm được gì?",
+   "loi_en": "Corner one: prompting. What can it do?",
+   "tieu_de": "Góc 1: câu lệnh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu lệnh là lời dặn em gửi kèm mỗi lần hỏi: vai trò, giọng văn, luật, ví dụ mẫu.",
+   "loi_en": "The instructions you send each time: role, tone, rules, examples.",
+   "tieu_de": "Lời dặn mỗi lần",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ưu điểm lớn nhất?",
+   "loi_en": "Biggest strength?",
+   "tieu_de": "Ưu điểm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhanh và rẻ. Sửa trong năm phút, thấy kết quả ngay, không cần kỹ sư.",
+   "loi_en": "Fast and cheap. Edit in five minutes, see results right away, no engineer needed.",
+   "tieu_de": "Nhanh và rẻ",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhược điểm thì sao?",
+   "loi_en": "Weakness?",
+   "tieu_de": "Nhược điểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lời dặn có giới hạn độ dài. Không thể dán cả trăm trang tài liệu vào mỗi câu hỏi.",
+   "loi_en": "Instructions have length limits. You can't paste a hundred pages every time.",
+   "tieu_de": "Giới hạn độ dài",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Với lại dán nhiều thì tốn tiền mỗi lần hỏi.",
+   "loi_en": "And pasting a lot costs money each time.",
+   "tieu_de": "Tốn tiền mỗi lần",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Câu lệnh hợp với việc định hình cách trả lời, chứ không hợp chứa cả kho kiến thức.",
+   "loi_en": "Right. Prompts shape how it answers, not hold a whole knowledge base.",
+   "tieu_de": "Định hình cách trả lời",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi nào chọn câu lệnh?",
+   "loi_en": "When to choose it?",
+   "tieu_de": "Khi nào chọn?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn bắt đầu từ đây. Các hãng AI đều khuyên: thử câu lệnh tốt trước, chưa đủ mới tính tiếp.",
+   "loi_en": "Always start here. AI makers advise: try a good prompt first, add more only if needed.",
+   "tieu_de": "Luôn bắt đầu ở đây",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Góc một: câu lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Góc thứ hai: RAG. Chữ này dài dòng quá anh.",
+   "loi_en": "Corner two: RAG. Long acronym.",
+   "tieu_de": "Góc 2: RAG",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết tắt của tạo sinh có tra cứu. Trước khi trả lời, AI tra tài liệu của em, lấy đoạn liên quan, rồi mới viết.",
+   "loi_en": "Retrieval augmented generation. Before answering, it searches your docs, pulls relevant bits, then writes.",
+   "tieu_de": "Tra rồi mới viết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai nghĩ ra cách này?",
+   "loi_en": "Who came up with it?",
+   "tieu_de": "Ai nghĩ ra?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tên RAG xuất hiện trong một nghiên cứu của Facebook AI năm 2020. Giờ thành cách phổ biến nhất ở doanh nghiệp.",
+   "loi_en": "The name comes from a 2020 Facebook AI paper. Now it's the most common approach in business.",
+   "tieu_de": "Ra đời 2020",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "2020",
+   "nhan_manh": [
+    "2020"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ưu điểm?",
+   "loi_en": "Strengths?",
+   "tieu_de": "Ưu điểm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kiến thức cập nhật được ngay. Đổi bảng giá hôm nay, chiều nay AI trả lời giá mới.",
+   "loi_en": "Knowledge updates instantly. Change prices today, AI answers with them this afternoon.",
+   "tieu_de": "Cập nhật ngay",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì nữa?",
+   "loi_en": "More?",
+   "tieu_de": "Còn gì?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trả lời có nguồn: AI chỉ ra đoạn nào trong tài liệu nào. Người kiểm dễ, ít bịa hơn.",
+   "loi_en": "Answers with sources: which passage, which document. Easy to check, less invention.",
+   "tieu_de": "Có nguồn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhược điểm?",
+   "loi_en": "Weakness?",
+   "tieu_de": "Nhược điểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tra sai đoạn thì trả lời sai. Tài liệu lộn xộn, cũ mới lẫn nhau thì AI cũng lộn xộn.",
+   "loi_en": "Wrong passage, wrong answer. Messy, mixed old and new docs make a messy AI.",
+   "tieu_de": "Tra sai thì sai",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phần dọn tài liệu quan trọng lắm.",
+   "loi_en": "So cleaning docs matters a lot.",
+   "tieu_de": "Dọn tài liệu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quan trọng nhất. Tám phần công sức làm RAG là sắp xếp, dọn dẹp, cập nhật tài liệu.",
+   "loi_en": "Most important. Most of RAG work is organizing, cleaning, updating documents.",
+   "tieu_de": "Phần lớn là dọn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi nào chọn RAG?",
+   "loi_en": "When to pick RAG?",
+   "tieu_de": "Khi nào chọn RAG?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi AI cần biết kiến thức riêng, nhiều, hay thay đổi: sản phẩm, chính sách, quy trình, hồ sơ khách.",
+   "loi_en": "When AI needs private, large, changing knowledge: products, policies, processes, records.",
+   "tieu_de": "Kiến thức hay đổi",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Góc hai: RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh mở nắp RAG cho em xem nó chạy thế nào đi.",
+   "loi_en": "Open up RAG and show me how it runs.",
+   "tieu_de": "Mở nắp RAG",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một, cắt tài liệu thành đoạn nhỏ, mỗi đoạn vài trăm chữ, như xé sách thành từng phiếu.",
+   "loi_en": "Step one: cut documents into small chunks, like tearing a book into index cards.",
+   "tieu_de": "Cắt thành phiếu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Bước 2",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Biến mỗi phiếu thành tọa độ nghĩa, cất vào một kho có thể tìm theo nghĩa.",
+   "loi_en": "Turn each card into meaning coordinates and store them in a searchable index.",
+   "tieu_de": "Phiếu thành tọa độ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước ba là lúc khách hỏi?",
+   "loi_en": "Step three is when someone asks?",
+   "tieu_de": "Bước 3: khách hỏi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Câu hỏi cũng thành tọa độ, kho tìm ra vài phiếu gần nghĩa nhất.",
+   "loi_en": "Yes. The question becomes coordinates; the index finds the nearest cards.",
+   "tieu_de": "Tìm phiếu gần nhất",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi bước bốn, AI đọc mấy phiếu đó và viết câu trả lời.",
+   "loi_en": "Then step four, AI reads them and answers.",
+   "tieu_de": "Bước 4: đọc và viết",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn. Và kèm luôn phiếu nào làm nguồn, để người kiểm bấm vào xem.",
+   "loi_en": "Exactly. Plus which cards were the source, for checking.",
+   "tieu_de": "Kèm nguồn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phiếu cắt to quá hay nhỏ quá thì sao?",
+   "loi_en": "What if cards are too big or small?",
+   "tieu_de": "Phiếu to hay nhỏ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhỏ quá thì mất ý, to quá thì loãng. Phải thử với tài liệu thật để tìm cỡ vừa.",
+   "loi_en": "Too small loses meaning, too big dilutes. Test on real docs to find the size.",
+   "tieu_de": "Thử cỡ vừa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lại phải thử, phải đo.",
+   "loi_en": "Testing again.",
+   "tieu_de": "Lại phải đo",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn luôn. RAG là nghề thủ công nhiều hơn người ta nghĩ.",
+   "loi_en": "Always. RAG is more craft than people think.",
+   "tieu_de": "Nghề thủ công",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong RAG"
+  },
+  {
+   "giong": "nu",
+   "loi": "Góc ba: tinh chỉnh. Nghe nặng ký nhất.",
+   "loi_en": "Corner three: fine-tuning. Sounds heaviest.",
+   "tieu_de": "Góc 3: tinh chỉnh",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tinh chỉnh là huấn luyện thêm mô hình bằng hàng trăm, hàng nghìn ví dụ mẫu của em, để đổi thói quen trả lời.",
+   "loi_en": "Training the model further on hundreds or thousands of your examples to change its habits.",
+   "tieu_de": "Huấn luyện thêm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đổi thói quen là sao anh?",
+   "loi_en": "Change habits how?",
+   "tieu_de": "Đổi thói quen",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Như luôn trả lời đúng một định dạng, đúng một giọng rất riêng, hoặc làm giỏi một việc hẹp lặp đi lặp lại.",
+   "loi_en": "Like always using one format, one distinctive voice, or excelling at one narrow repeated task.",
+   "tieu_de": "Định dạng, giọng riêng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tinh chỉnh không dùng để nhồi kiến thức?",
+   "loi_en": "So not for stuffing in knowledge?",
+   "tieu_de": "Không nhồi kiến thức?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là hiểu lầm phổ biến nhất. Tinh chỉnh dạy cách làm, kém ở việc nhớ sự thật hay thay đổi như giá cả.",
+   "loi_en": "The most common myth. It teaches how, but is poor at remembering changing facts like prices.",
+   "tieu_de": "Dạy cách, không dạy số",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đổi giá thì phải huấn luyện lại?",
+   "loi_en": "Price changes mean retraining?",
+   "tieu_de": "Đổi giá phải dạy lại",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tốn thời gian, tốn tiền, cần người có chuyên môn. Đó là nhược điểm lớn.",
+   "loi_en": "Yes. Time, money, expertise. That's the big downside.",
+   "tieu_de": "Tốn công dạy lại",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi nào mới nên chọn tinh chỉnh?",
+   "loi_en": "When to choose it then?",
+   "tieu_de": "Khi nào chọn?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi đã thử câu lệnh tốt và RAG mà vẫn không ra đúng kiểu mình cần, và việc đó lặp lại rất nhiều.",
+   "loi_en": "When good prompts and RAG still miss the style, and the task repeats massively.",
+   "tieu_de": "Đã thử hai cách kia",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Góc ba: tinh chỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ chấm điểm đi anh. Hiệp một: chi phí bắt đầu.",
+   "loi_en": "Score it. Round one: startup cost.",
+   "tieu_de": "Hiệp 1: chi phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu lệnh gần như miễn phí. RAG tốn công dọn tài liệu và dựng hệ thống tra. Tinh chỉnh tốn nhất.",
+   "loi_en": "Prompting is nearly free. RAG costs doc cleanup and search setup. Fine-tuning costs most.",
+   "tieu_de": "Câu lệnh rẻ nhất",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "cot=1,4,8",
+   "nhan_manh": [
+    "cot=1,4,8"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiệp hai: cập nhật kiến thức.",
+   "loi_en": "Round two: updating knowledge.",
+   "tieu_de": "Hiệp 2: cập nhật",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nam",
+   "loi": "RAG thắng rõ. Sửa tài liệu là xong. Tinh chỉnh thua vì phải dạy lại.",
+   "loi_en": "RAG wins clearly. Edit the doc, done. Fine-tuning loses, needs retraining.",
+   "tieu_de": "RAG thắng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiệp ba: giọng riêng, định dạng chuẩn.",
+   "loi_en": "Round three: distinctive voice, strict format.",
+   "tieu_de": "Hiệp 3: giọng riêng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tinh chỉnh thắng, nhất là khi cần hàng triệu câu trả lời cùng một kiểu. Câu lệnh tốt về nhì.",
+   "loi_en": "Fine-tuning wins, especially for millions of same-style answers. Good prompts come second.",
+   "tieu_de": "Tinh chỉnh thắng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiệp bốn: có nguồn để kiểm.",
+   "loi_en": "Round four: verifiable sources.",
+   "tieu_de": "Hiệp 4: có nguồn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nam",
+   "loi": "RAG thắng. Mỗi câu trả lời chỉ ra đoạn tài liệu gốc. Hai cách kia khó chỉ nguồn.",
+   "loi_en": "RAG wins. Each answer points to its passage. The others struggle to cite.",
+   "tieu_de": "RAG có nguồn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tổng điểm RAG dẫn đầu?",
+   "loi_en": "So RAG leads overall?",
+   "tieu_de": "RAG dẫn đầu?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với doanh nghiệp nhỏ, câu lệnh tốt cộng RAG giải quyết phần lớn nhu cầu. Tinh chỉnh để dành cho trường hợp đặc biệt.",
+   "loi_en": "For small businesses, good prompts plus RAG cover most needs. Fine-tuning is for special cases.",
+   "tieu_de": "Câu lệnh cộng RAG",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Chấm điểm sàn đấu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ai dùng cả ba cách cùng lúc không anh?",
+   "loi_en": "Does anyone combine all three?",
+   "tieu_de": "Dùng cả ba?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, ở hệ thống lớn. Câu lệnh đặt vai trò, RAG đưa kiến thức, tinh chỉnh giữ giọng và định dạng.",
+   "loi_en": "Yes, in big systems. Prompts set the role, RAG adds knowledge, fine-tuning keeps voice and format.",
+   "tieu_de": "Ba lớp chồng nhau",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như nhân viên vừa được dặn, vừa có tủ hồ sơ, vừa học xong khóa đào tạo.",
+   "loi_en": "Like a hire who's briefed, has the cabinet, and finished training.",
+   "tieu_de": "Đủ cả ba",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhưng doanh nghiệp nhỏ thường chỉ cần hai lớp đầu. Lớp ba để sau khi đã lớn.",
+   "loi_en": "Right. But small businesses usually need only the first two. The third comes later.",
+   "tieu_de": "Nhỏ thì hai lớp",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có lộ trình nào để đi dần không anh?",
+   "loi_en": "A path to go step by step?",
+   "tieu_de": "Lộ trình đi dần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng một: câu lệnh tốt và bộ câu hỏi kiểm. Tháng hai, ba: dọn tài liệu, dựng RAG. Sau đó đo rồi mới tính tiếp.",
+   "loi_en": "Month one: good prompts and a test set. Months two and three: clean docs, build RAG. Then measure.",
+   "tieu_de": "Tháng 1 đến 3",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe rất thực tế, không vội.",
+   "loi_en": "Very practical, no rush.",
+   "tieu_de": "Thực tế",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vội là tốn. Mỗi bước có số đo rồi hãy bước tiếp.",
+   "loi_en": "Rushing costs. Measure each step before the next.",
+   "tieu_de": "Có số rồi bước",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Kết hợp cả ba"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em ba tình huống, em tự chọn thử nha.",
+   "loi_en": "Give me three cases to pick myself.",
+   "tieu_de": "Ba tình huống",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: cửa hàng muốn bot trả lời giá và tồn kho mỗi ngày.",
+   "loi_en": "One: a shop wants a bot answering daily prices and stock.",
+   "tieu_de": "Tình huống 1",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giá đổi hoài, cần kiến thức mới. RAG.",
+   "loi_en": "Prices change, need fresh knowledge. RAG.",
+   "tieu_de": "Chọn RAG",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Hai: công ty muốn mọi email gửi khách viết đúng giọng thân thiện, ngắn gọn.",
+   "loi_en": "Right. Two: a company wants every email in one friendly, short voice.",
+   "tieu_de": "Tình huống 2",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái này câu lệnh tốt kèm vài email mẫu là đủ?",
+   "loi_en": "A good prompt with sample emails is enough?",
+   "tieu_de": "Chọn câu lệnh",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đủ trong phần lớn trường hợp. Ba: một sàn thương mại cần phân loại hàng triệu mô tả sản phẩm theo đúng mã ngành.",
+   "loi_en": "Usually. Three: a marketplace must classify millions of product descriptions into exact codes.",
+   "tieu_de": "Tình huống 3",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc hẹp, lặp cực nhiều, cần cực chuẩn. Tinh chỉnh?",
+   "loi_en": "Narrow, massive, strict. Fine-tuning?",
+   "tieu_de": "Chọn tinh chỉnh",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mười điểm. Em vừa làm đúng việc của một cố vấn AI đó.",
+   "loi_en": "Ten out of ten. You just did an AI advisor's job.",
+   "tieu_de": "Mười điểm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Ba tình huống thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đưa tài liệu công ty cho AI tra, em lo bị lộ quá anh.",
+   "loi_en": "I'm worried company docs leak if AI searches them.",
+   "tieu_de": "Lo lộ dữ liệu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lo là đúng. Hỏi rõ ba điều: tài liệu lưu ở đâu, ai xem được, có dùng để huấn luyện mô hình không.",
+   "loi_en": "Right to worry. Ask: where it's stored, who sees it, is it used for training.",
+   "tieu_de": "Hỏi ba điều",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Với RAG thì tài liệu có bị đưa vào huấn luyện không?",
+   "loi_en": "Does RAG put docs into training?",
+   "tieu_de": "RAG có huấn luyện?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bản thân RAG không huấn luyện gì, chỉ tra rồi đưa vào câu hỏi. Nhưng còn tùy điều khoản của dịch vụ em dùng.",
+   "loi_en": "RAG itself trains nothing; it just looks up. But it depends on the service's terms.",
+   "tieu_de": "Tùy điều khoản",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn phân quyền, nhân viên này không được xem lương nhân viên kia?",
+   "loi_en": "And permissions, so staff can't see each other's salaries?",
+   "tieu_de": "Phân quyền",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phải làm. Kho tài liệu cần phân quyền, AI chỉ tra trong phần người hỏi được phép xem.",
+   "loi_en": "Must do. The store needs permissions; AI searches only what the asker may see.",
+   "tieu_de": "Chỉ tra phần được xem",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Dữ liệu công ty đi đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có bẫy nào hay gặp không anh?",
+   "loi_en": "Common traps?",
+   "tieu_de": "Bẫy hay gặp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy một: nhảy ngay vào tinh chỉnh vì nghe oai, trong khi câu lệnh tốt đã đủ.",
+   "loi_en": "One: jumping to fine-tuning because it sounds impressive, when a prompt would do.",
+   "tieu_de": "Bẫy 1: ham oai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bẫy hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Bẫy 2",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm RAG với tài liệu cũ, mâu thuẫn nhau. AI tra ra hai đáp án khác nhau, khách hoang mang.",
+   "loi_en": "RAG on outdated, conflicting docs. Two different answers, confused customers.",
+   "tieu_de": "Bẫy 2: tài liệu cũ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bẫy ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Bẫy 3",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không đo. Phải có bộ câu hỏi kiểm cố định, mỗi lần sửa thì chạy lại để biết tốt lên hay xấu đi.",
+   "loi_en": "No measurement. Keep a fixed test set; rerun after every change.",
+   "tieu_de": "Bẫy 3: không đo",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bộ câu hỏi kiểm khoảng bao nhiêu câu anh?",
+   "loi_en": "How many test questions?",
+   "tieu_de": "Bao nhiêu câu kiểm?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu vài chục câu thật khách hay hỏi, kèm đáp án đúng. Dần dần thêm câu khó, câu bẫy.",
+   "loi_en": "Start with a few dozen real customer questions and correct answers, then add hard and trap ones.",
+   "tieu_de": "Vài chục câu thật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: câu lệnh để dặn, RAG để tra, tinh chỉnh để đổi thói quen.",
+   "loi_en": "So: prompts brief, RAG looks up, fine-tuning changes habits.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và thứ tự là: câu lệnh trước, RAG sau, tinh chỉnh khi thật cần. Đo ở mọi bước.",
+   "loi_en": "Order: prompts first, then RAG, fine-tune only if needed. Measure every step.",
+   "tieu_de": "Thứ tự ba bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chủ doanh nghiệp không rành mấy cái này thì sao anh?",
+   "loi_en": "What if owners don't know this stuff?",
+   "tieu_de": "Chủ không rành",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp chọn đúng cách cho đúng việc, dọn tài liệu, dựng bộ câu hỏi kiểm trước khi chi tiền lớn.",
+   "loi_en": "CoreSol helps owners choose the right method, clean docs, and build test sets before big spending.",
+   "tieu_de": "CoreSol chọn cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình nói chuyện thiết kế ngữ cảnh, kỹ năng mới khi làm việc với AI. Hẹn gặp lại.",
+   "loi_en": "Next time: context engineering, the new skill for working with AI. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+ "ten": "Video AI tràn mạng: cách nhận ra và luật mới của YouTube",
+ "so_de": 38,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "10-chu-dong-ap-phich",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "VIDEO AI TRÀN MẠNG",
+ "dong_duoi": "CÁCH NHẬN RA VÀ LUẬT YOUTUBE",
+ "can_cu": [
+  {
+   "tieu_de": "Sự thật kinh khủng về phim AI đang xâm chiếm cõi mạng",
+   "kenh": "KIẾN THỨC THÚ VỊ",
+   "link": "https://www.youtube.com/watch?v=DumZrOHUh2Y",
+   "luot_xem": 819067,
+   "phut": 12,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "YouTube Partner Program 15/07/2025: đổi tên \"nội dung lặp lại\" thành \"nội dung không chân thực\" (mass-produced, repetitive); không bật kiếm tiền cho nội dung sản xuất hàng loạt",
+   "nguon": "https://techcrunch.com/2025/07/09/youtube-prepares-crackdown-on-mass-produced-and-repetitive-videos-as-concern-over-ai-slop-grows"
+  },
+  {
+   "y": "YouTube làm rõ: video phản ứng, bình luận có góp ý riêng không bị nhắm",
+   "nguon": "https://www.searchenginejournal.com/youtube-clarifies-monetization-update-targeting-spam-not-reaction-channels/550123/"
+  },
+  {
+   "y": "Công cụ phát hiện khuôn mặt (likeness detection) ra mắt 21/10/2025 cho đối tác YPP; 18/05/2026 mở cho mọi người dùng đủ điều kiện từ 18 tuổi, xác minh giấy tờ + video selfie, chỉ khuôn mặt chưa có giọng",
+   "nguon": "https://www.androidauthority.com/youtube-likeness-detection-expansion-3667840/"
+  },
+  {
+   "y": "TechCrunch 21/10/2025: likeness detection chính thức ra mắt",
+   "nguon": "https://techcrunch.com/2025/10/21/youtubes-likeness-detection-technology-has-officially-launched"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại tên mục trong YouTube Studio (nhãn \"nội dung bị thay đổi hoặc tổng hợp\") và chính sách YPP 12/2026 trước khi dựng. Không khẳng định mắt thường luôn phân biệt được.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, dạo này em lướt mạng thấy toàn video kỳ lạ: mèo nấu ăn, ông cụ kể chuyện cảm động, tin nóng không rõ nguồn. Nhiều cái là AI làm phải không anh?",
+   "loi_en": "Lately my feed is full of strange videos: cats cooking, touching stories from old men, unsourced breaking news. Many are AI, right?",
+   "tieu_de": "Video lạ khắp nơi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Công cụ tạo video bằng AI giờ rẻ và nhanh, nên có những kênh làm hàng trăm video mỗi ngày chỉ để câu lượt xem.",
+   "loi_en": "Yes. AI video tools are now cheap and fast, so some channels churn out hundreds of videos a day just to farm views.",
+   "tieu_de": "Trăm video mỗi ngày",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hôm nay mình bàn gì anh?",
+   "loi_en": "What are we covering today?",
+   "tieu_de": "Hôm nay bàn gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba chuyện. Một, nhận ra video AI bằng mắt và bằng công cụ. Hai, luật mới của YouTube. Ba, người làm nội dung nên dùng AI sao cho không bị phạt.",
+   "loi_en": "Three things. One, spotting AI videos by eye and by tool. Two, YouTube's new rules. Three, how creators can use AI without penalties.",
+   "tieu_de": "Ba chuyện",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao tự nhiên video AI nhiều vậy anh?",
+   "loi_en": "Why so many AI videos all of a sudden?",
+   "tieu_de": "Vì sao bùng nổ",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao video AI bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì ba thứ cùng lúc. Mô hình tạo video đẹp hơn hẳn, có cả tiếng. Giá rẻ đi. Và nền tảng trả tiền theo lượt xem, nên có người coi đây là mỏ vàng.",
+   "loi_en": "Three things at once. Video models got much better, with sound. Prices dropped. And platforms pay per view, so some see a gold mine.",
+   "tieu_de": "Ba thứ cùng lúc",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao video AI bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kiểu làm phổ biến là lấy một khuôn, thay vài chữ, cho máy đọc, rồi đăng hàng loạt. Nội dung na ná nhau, không có góc nhìn riêng.",
+   "loi_en": "A common method: take a template, swap a few words, add machine narration, post in bulk. Content looks alike, with no point of view.",
+   "tieu_de": "Một khuôn, đăng loạt",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao video AI bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người xem có thấy phiền không anh?",
+   "loi_en": "Do viewers mind?",
+   "tieu_de": "Người xem phiền không",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao video AI bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, nhiều người phàn nàn. Trên mạng còn có tên gọi riêng cho loại này, tạm hiểu là rác AI. Đó cũng là lý do các nền tảng phải ra tay.",
+   "loi_en": "Yes, many complain. There's even a name for it online, roughly AI slop. That's partly why platforms had to act.",
+   "tieu_de": "Rác AI",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao video AI bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em nhìn bằng mắt thì nhận ra được không?",
+   "loi_en": "Can I spot them by eye?",
+   "tieu_de": "Nhìn bằng mắt",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phần thôi, và càng ngày càng khó. Nhưng vẫn có vài dấu hiệu nên để ý. Đầu tiên là tay và ngón tay.",
+   "loi_en": "Only partly, and it's getting harder. But some signs are still worth watching. First, hands and fingers.",
+   "tieu_de": "Nhìn tay trước",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Video AI hay làm ngón tay dính vào nhau, đổi số ngón giữa chừng, hoặc tay cầm đồ vật mà đồ vật trôi qua tay.",
+   "loi_en": "AI video often fuses fingers, changes finger counts mid-clip, or has objects slipping through hands.",
+   "tieu_de": "Ngón tay kỳ lạ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thứ hai là khuôn mặt khi quay ngang. Nhìn thẳng thì rất thật, nhưng lúc nghiêng đầu, tai, tóc và kính hay bị méo.",
+   "loi_en": "Second, faces turning sideways. Head-on they look real, but when turning, ears, hair and glasses often warp.",
+   "tieu_de": "Mặt khi quay ngang",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn miệng nói có khớp tiếng không anh?",
+   "loi_en": "What about lip sync?",
+   "tieu_de": "Miệng có khớp không",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là dấu hiệu thứ ba. Miệng hơi trễ tiếng, răng thay đổi hình dạng, hoặc giọng quá đều, không thở, không vấp.",
+   "loi_en": "That's the third sign. Lips lag slightly, teeth change shape, or the voice is too even, no breaths, no stumbles.",
+   "tieu_de": "Giọng quá đều",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 03 Nhìn bằng mắt: khuôn mặt và tay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngoài người ra thì nhìn cảnh vật có thấy gì không?",
+   "loi_en": "Anything in the scenery?",
+   "tieu_de": "Nhìn cảnh vật",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Chữ trên biển hiệu thường bị lỗi, chữ vô nghĩa hoặc đổi giữa các khung hình. Bóng đổ có khi ngược hướng nguồn sáng.",
+   "loi_en": "Yes. Text on signs is often garbled or changes between frames. Shadows sometimes point the wrong way.",
+   "tieu_de": "Chữ trên biển hiệu",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vật thể cũng hay biến mất hoặc nhân đôi khi máy quay lia qua. Một chiếc xe đi sau cột điện rồi biến thành chiếc khác.",
+   "loi_en": "Objects also vanish or duplicate as the camera pans. A car passes behind a pole and becomes a different car.",
+   "tieu_de": "Vật thể biến hình",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một mẹo nữa là xem độ dài cảnh. Nhiều công cụ chỉ tạo đoạn ngắn vài giây, nên video AI hay cắt cảnh liên tục, cảnh nào cũng dài gần bằng nhau.",
+   "loi_en": "Another tip: scene length. Many tools only make clips a few seconds long, so AI videos cut constantly, each shot about the same length.",
+   "tieu_de": "Cảnh dài đều nhau",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng nếu người làm sửa hết mấy lỗi đó thì sao anh?",
+   "loi_en": "But what if creators fix all those flaws?",
+   "tieu_de": "Sửa hết lỗi thì sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì mắt thường gần như chịu. Đó là lý do mình không nên chỉ dựa vào mắt. Phải hỏi thêm: video này từ đâu ra, ai đăng đầu tiên.",
+   "loi_en": "Then the naked eye mostly fails. That's why we shouldn't rely on eyes alone. Ask: where did this come from, who posted it first.",
+   "tieu_de": "Mắt thường chịu thua",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nhìn bằng mắt: cảnh và chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểm nguồn thì làm sao anh?",
+   "loi_en": "How do I check the source?",
+   "tieu_de": "Kiểm nguồn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Kiểm bằng nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một, xem kênh đăng có lịch sử không, hay mới lập mà đã đăng cả trăm video. Bước hai, tìm xem báo chính thống có đưa tin đó không.",
+   "loi_en": "Step one, check if the channel has history, or is new with hundreds of uploads. Step two, see if mainstream news reports it.",
+   "tieu_de": "Xem lịch sử kênh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Kiểm bằng nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước ba, chụp một khung hình rồi tìm ngược bằng hình ảnh. Nếu ảnh gốc xuất hiện ở nơi khác với nội dung khác, video có thể đã bị chế.",
+   "loi_en": "Step three, screenshot a frame and do a reverse image search. If the original appears elsewhere with other content, it may be fabricated.",
+   "tieu_de": "Tìm ngược bằng ảnh",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Kiểm bằng nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với tin nóng như thiên tai, tai nạn, chiến sự, càng phải cẩn thận. Đây là loại dễ bị làm giả nhất vì người xem chia sẻ rất nhanh.",
+   "loi_en": "With breaking news like disasters, accidents or war, be extra careful. These are the easiest to fake, because people share fast.",
+   "tieu_de": "Tin nóng dễ giả nhất",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Kiểm bằng nguồn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cách nào máy tự nhận ra video AI không anh, khỏi phải soi bằng mắt?",
+   "loi_en": "Is there a way machines can detect AI video, so we needn't squint?",
+   "tieu_de": "Máy tự nhận ra",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hướng đó, gọi là dấu ẩn. Một số công ty gắn tín hiệu vô hình vào hình và tiếng do AI của họ tạo ra. Google gọi công cụ của mình là SynthID.",
+   "loi_en": "There's that approach, called watermarking. Some companies embed invisible signals in images and audio their AI makes. Google calls its tool SynthID.",
+   "tieu_de": "Dấu ẩn vô hình",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hướng ngược lại là gắn chứng nhận cho video quay thật. Có tiêu chuẩn chung tên C2PA, ghi lại máy nào quay, ai chỉnh, chỉnh gì.",
+   "loi_en": "The reverse approach certifies real footage. A shared standard called C2PA records which camera shot it, who edited it, and how.",
+   "tieu_de": "Chứng nhận video thật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là giải quyết xong rồi hả anh?",
+   "loi_en": "So that solves it?",
+   "tieu_de": "Xong rồi chứ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Dấu ẩn chỉ có khi công ty làm AI chịu gắn. Công cụ mã nguồn mở thì có thể không gắn gì.",
+   "loi_en": "Not yet. Watermarks exist only if the AI company adds them. Open-source tools may add nothing.",
+   "tieu_de": "Chưa giải quyết xong",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và nhiều mạng xã hội xóa thông tin kèm theo khi nén video.",
+   "loi_en": "And many platforms strip metadata when compressing video.",
+   "tieu_de": "Chưa giải quyết xong",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên dấu ẩn là một lớp giúp đỡ, không phải tấm khiên hoàn hảo. Thói quen kiểm nguồn vẫn là lớp quan trọng nhất.",
+   "loi_en": "So watermarks are a helpful layer, not a perfect shield. The habit of checking sources is still the most important layer.",
+   "tieu_de": "Một lớp, chưa là khiên",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Dấu ẩn trong video"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn video chỉ có giọng đọc AI với hình minh họa thì sao anh?",
+   "loi_en": "What about videos with just AI narration and stock visuals?",
+   "tieu_de": "Video giọng AI",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Giọng nói AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Loại này rất phổ biến. Giọng AI bây giờ khá tự nhiên, nhưng hay đọc sai tên riêng, ngắt câu lạ, và cảm xúc đều đều từ đầu tới cuối.",
+   "loi_en": "Very common. AI voices are fairly natural now, but often mispronounce names, pause oddly, and keep one emotional tone throughout.",
+   "tieu_de": "Đọc sai tên riêng",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 07 Giọng nói AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giọng AI không có lỗi gì, nhiều kênh tử tế cũng dùng. Vấn đề là nội dung phía sau: có nguồn không, có ý riêng không, hay chỉ ghép từ chỗ khác.",
+   "loi_en": "AI voice isn't wrong in itself; many good channels use it. The question is the content behind it: sourced, original, or just stitched together.",
+   "tieu_de": "Giọng không có lỗi",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Giọng nói AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em nên đánh giá video bằng nội dung, không phải bằng việc có AI hay không.",
+   "loi_en": "So judge videos by content, not by whether AI was used.",
+   "tieu_de": "Đánh giá bằng nội dung",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Giọng nói AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Câu hỏi đúng là video này có trung thực với người xem không, chứ không phải nó được làm bằng công cụ gì.",
+   "loi_en": "Exactly. The right question is whether the video is honest with viewers, not what tool made it.",
+   "tieu_de": "Trung thực là chính",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Giọng nói AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "YouTube có gắn nhãn video AI không anh?",
+   "loi_en": "Does YouTube label AI videos?",
+   "tieu_de": "Nhãn AI trên YouTube",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhãn AI trên YouTube"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Khi đăng video, người làm phải khai nếu nội dung trông như thật mà được tạo hoặc chỉnh bằng AI. Khi đó YouTube hiện nhãn cho người xem.",
+   "loi_en": "Yes. When uploading, creators must disclose if realistic-looking content was made or altered with AI. YouTube then shows a label to viewers.",
+   "tieu_de": "Người đăng phải khai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhãn AI trên YouTube"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phải khai khi video làm người thật nói điều họ không nói, sửa cảnh quay sự kiện thật, hoặc tạo cảnh thật mà chưa từng xảy ra.",
+   "loi_en": "You must disclose when a video makes real people say things they didn't, alters footage of real events, or creates realistic scenes that never happened.",
+   "tieu_de": "Ba trường hợp khai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhãn AI trên YouTube"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn dùng AI để viết kịch bản hay chỉnh màu thì sao anh?",
+   "loi_en": "What about using AI for scripts or color grading?",
+   "tieu_de": "Viết kịch bản bằng AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhãn AI trên YouTube"
+  },
+  {
+   "giong": "nam",
+   "loi": "Những việc đó thường không cần khai. Hoạt hình rõ ràng là tưởng tượng cũng vậy. Điểm mấu chốt là người xem có thể bị lừa là thật hay không.",
+   "loi_en": "Those usually don't need disclosure, nor does clearly fantastical animation. The key is whether viewers could be fooled into thinking it's real.",
+   "tieu_de": "Mấu chốt: có lừa không",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhãn AI trên YouTube"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe nói YouTube đổi luật kiếm tiền, đúng không anh?",
+   "loi_en": "I heard YouTube changed its monetization rules?",
+   "tieu_de": "Luật kiếm tiền mới",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Từ ngày 15 tháng 7 năm 2025, YouTube đổi tên mục nội dung lặp lại thành nội dung không chân thực trong chương trình đối tác.",
+   "loi_en": "Yes. From July 15, 2025, YouTube renamed repetitious content to inauthentic content in its Partner Program.",
+   "tieu_de": "Từ 15 tháng 7 năm 2025",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nội dung không chân thực là loại sản xuất hàng loạt, lặp lại, na ná nhau như làm theo khuôn. Loại này không được bật kiếm tiền.",
+   "loi_en": "Inauthentic content means mass-produced, repetitive, template-like videos. These can't be monetized.",
+   "tieu_de": "Sản xuất hàng loạt",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy dùng AI là bị cấm kiếm tiền hả anh?",
+   "loi_en": "So using AI means no monetization?",
+   "tieu_de": "Dùng AI là bị cấm?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. YouTube nói rõ AI vẫn dùng được. Cái bị nhắm là nội dung hàng loạt, không có giá trị riêng, dù làm bằng AI hay không.",
+   "loi_en": "No. YouTube says AI is still fine. The target is mass-produced content with no unique value, whether AI-made or not.",
+   "tieu_de": "AI vẫn dùng được",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nam",
+   "loi": "YouTube cũng làm rõ: video phản ứng, video bình luận có góp ý riêng của người làm thì không bị ảnh hưởng.",
+   "loi_en": "YouTube also clarified: reaction and commentary videos with the creator's own input aren't affected.",
+   "tieu_de": "Có góp ý riêng thì ổn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Luật tháng 7 năm 2025"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu ai đó dùng AI giả mặt em để đăng video thì sao anh?",
+   "loi_en": "What if someone uses AI to fake my face in videos?",
+   "tieu_de": "Bị giả mặt thì sao",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Công cụ chống giả mặt"
+  },
+  {
+   "giong": "nam",
+   "loi": "YouTube có công cụ phát hiện khuôn mặt, ra mắt tháng 10 năm 2025, ban đầu cho người làm nội dung trong chương trình đối tác.",
+   "loi_en": "YouTube has a likeness detection tool, launched October 2025, first for creators in its Partner Program.",
+   "tieu_de": "Công cụ phát hiện mặt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Công cụ chống giả mặt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 5 năm 2026, YouTube mở rộng cho mọi người dùng đủ điều kiện từ 18 tuổi. Đăng ký trong YouTube Studio, xác minh bằng giấy tờ và một đoạn video tự quay.",
+   "loi_en": "In May 2026 it expanded to all eligible users 18 and up. Enroll in YouTube Studio, verifying with ID and a short selfie video.",
+   "tieu_de": "Mở cho mọi người từ 18",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Công cụ chống giả mặt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Công cụ sẽ tìm video có mặt mình do AI tạo, rồi mình có thể yêu cầu gỡ. Lưu ý là hiện chỉ dò khuôn mặt, chưa dò giọng nói.",
+   "loi_en": "The tool finds AI videos with your face, and you can request removal. Note: it only detects faces for now, not voices.",
+   "tieu_de": "Dò mặt, chưa dò giọng",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 Công cụ chống giả mặt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kênh vi phạm thì bị gì anh?",
+   "loi_en": "What happens to violating channels?",
+   "tieu_de": "Vi phạm thì sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Hậu quả khi vi phạm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhẹ thì bị tắt kiếm tiền. Nếu cố tình không khai nhãn nhiều lần, video có thể bị gỡ hoặc kênh bị phạt thêm.",
+   "loi_en": "Minor cases lose monetization. Repeatedly failing to disclose can lead to removed videos or further penalties.",
+   "tieu_de": "Tắt kiếm tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Hậu quả khi vi phạm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Video giả mạo người thật để lừa đảo thì còn nặng hơn, vì đụng tới luật pháp, không chỉ luật nền tảng.",
+   "loi_en": "Videos impersonating real people for scams are worse, because they break the law, not just platform rules.",
+   "tieu_de": "Giả mạo là phạm luật",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Hậu quả khi vi phạm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy những kênh đăng cả trăm video AI mỗi ngày sẽ chết hết hả anh?",
+   "loi_en": "So channels posting hundreds of AI videos daily will all die?",
+   "tieu_de": "Kênh đăng loạt chết?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Hậu quả khi vi phạm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa chắc chết hết, nhưng con đường kiếm tiền hẹp lại nhiều. Kênh sống lâu là kênh có góc nhìn riêng, người xem quay lại vì tin họ.",
+   "loi_en": "Not necessarily all, but the monetization path narrows a lot. Channels that last have their own perspective; viewers return because they trust them.",
+   "tieu_de": "Kênh có góc nhìn riêng",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Hậu quả khi vi phạm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu em làm kênh và dùng AI thì làm sao cho đúng anh?",
+   "loi_en": "If I run a channel with AI, how do I do it right?",
+   "tieu_de": "Dùng AI cho đúng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Người làm nội dung dùng AI đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có năm nguyên tắc. Một, nội dung phải có ý riêng của mình, không chép khuôn. Hai, khai nhãn khi cảnh trông như thật.",
+   "loi_en": "Five principles. One, content must carry your own ideas, not template copies. Two, label realistic-looking scenes.",
+   "tieu_de": "Năm nguyên tắc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Người làm nội dung dùng AI đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, kiểm sự thật mọi con số trước khi đăng. Bốn, không dùng mặt hay giọng người thật khi chưa xin phép. Năm, đăng vừa sức, đừng đua số lượng.",
+   "loi_en": "Three, fact-check every number before posting. Four, never use real faces or voices without permission. Five, post at a sustainable pace; don't race on volume.",
+   "tieu_de": "Kiểm số, xin phép",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Người làm nội dung dùng AI đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kênh mình cũng dùng AI vẽ hình đó anh?",
+   "loi_en": "Our channel uses AI-assisted visuals too, right?",
+   "tieu_de": "Kênh mình cũng dùng AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Người làm nội dung dùng AI đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, và mình theo đúng mấy nguyên tắc trên: mỗi tập có nghiên cứu, có nguồn kiểm, có góc nhìn riêng. AI là công cụ, không phải người làm thay.",
+   "loi_en": "Yes, and we follow those principles: each episode has research, checked sources and our own angle. AI is a tool, not a replacement.",
+   "tieu_de": "AI là công cụ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Người làm nội dung dùng AI đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba mẹ em lớn tuổi hay tin video trên mạng lắm. Em nên dặn gì?",
+   "loi_en": "My older parents believe online videos easily. What should I tell them?",
+   "tieu_de": "Dặn ba mẹ",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Dạy người thân nhận ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dặn một câu dễ nhớ: video càng gây sốc, càng giục chia sẻ hay chuyển tiền, càng phải dừng lại kiểm.",
+   "loi_en": "One easy rule: the more shocking a video, the more it urges sharing or sending money, the more you should stop and check.",
+   "tieu_de": "Càng sốc càng kiểm",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 13 Dạy người thân nhận ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và đừng chuyển tiền chỉ vì thấy mặt hay nghe giọng người quen trong video. Gọi lại số quen để hỏi trực tiếp.",
+   "loi_en": "And never send money just because you see or hear someone familiar in a video. Call a known number and ask directly.",
+   "tieu_de": "Gọi lại số quen",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 13 Dạy người thân nhận ra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: mắt thường còn nhận ra một phần qua tay, mặt, chữ, cảnh. Nhưng chắc nhất là kiểm nguồn.",
+   "loi_en": "Recap: the eye still catches some by hands, faces, text and scenes. But checking sources is most reliable.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "YouTube bắt khai nhãn video trông như thật, tắt kiếm tiền nội dung hàng loạt từ tháng 7 năm 2025, và có công cụ chống giả mặt.",
+   "loi_en": "YouTube requires labels on realistic content, demonetized mass-produced content from July 2025, and has a tool against face fakes.",
+   "tieu_de": "AI có giá trị riêng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI vẫn dùng được, miễn có giá trị riêng.",
+   "loi_en": "AI is fine with unique value.",
+   "tieu_de": "AI có giá trị riêng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn làm nội dung bằng AI mà không thành rác thì nhờ ai anh?",
+   "loi_en": "Who helps businesses make AI content that isn't slop?",
+   "tieu_de": "Nội dung AI tử tế",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp dựng quy trình làm nội dung có AI hỗ trợ, có bước kiểm sự thật và giữ giọng riêng của thương hiệu. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps businesses build AI-assisted content workflows with fact-checks and their own brand voice. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình học cách một người làm AI hàng đầu dùng AI mỗi ngày. Hẹn gặp lại.",
+   "loi_en": "Next: how a leading AI researcher uses AI every day. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  }
+ ]
+}

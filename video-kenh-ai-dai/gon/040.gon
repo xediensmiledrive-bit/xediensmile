@@ -1,0 +1,119 @@
+!so_de=40
+!phong_cach=13-san-dau
+!phu=14-the-tu-duy,08-du-lieu-ban-do
+!tren=DOANH NGHIỆP NHỎ DÙNG AI
+!duoi=CHỖ NÀO LỜI, CHỖ NÀO PHÍ
+!kiem=Nguyên tắc bắt đầu một việc nhỏ, đo trước sau, có người kiểm (tổng hợp hướng dẫn triển khai của các hãng AI)|https://www.anthropic.com/engineering/building-effective-agents
+!kiem=Vụ Air Canada phải bồi thường vì chatbot hứa sai (02/2024): doanh nghiệp chịu trách nhiệm lời chatbot|https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Mọi con số giờ/tiền là ví dụ minh họa, đã nói rõ trong lời.
+@Mở đầu
+Q|Anh ơi, ai cũng bảo doanh nghiệp nhỏ phải dùng AI ngay kẻo tụt hậu. Có đúng không anh?|Everyone says small businesses must adopt AI now or fall behind. True?|Phải dùng ngay?|toa-nha,bong-den
+A|Đúng một nửa. Dùng đúng chỗ thì lời thật. Dùng sai chỗ thì tốn tiền, tốn công, còn mất khách.|Half true. In the right place it pays. In the wrong place it wastes money and loses customers.|Đúng một nửa|khien
+Q|Vậy chỗ nào lời, chỗ nào phí anh?|So where does it pay and where does it waste?|Lời hay phí?|tien
+A|Hôm nay mình cho sáu việc lên sàn đấu: ba việc nên giao AI, ba việc chưa nên.|Today six tasks enter the ring: three to give AI, three not yet.|Sáu việc lên sàn|muc-tieu|6 việc
+Q|Em lấy giấy ghi liền.|Getting paper.|Em ghi liền|trang
+A|Ghi thêm một cột: việc đó ở công ty em tốn bao nhiêu giờ mỗi tuần. Cuối video mình tính lời lỗ.|Add a column: hours per week at your company. We'll do the math at the end.|Thêm cột số giờ|dong-ho
+Q|Có tính toán luôn, nghe thực tế.|With math, very practical.|Có tính toán|bieu-do
+A|Phải thực tế. Doanh nghiệp nhỏ không có tiền để thử cho vui.|Must be. Small businesses can't afford experiments for fun.|Không thử cho vui|khien
+@Việc nên giao một: trả lời câu hỏi lặp lại
+Q|Việc nên giao đầu tiên là gì anh?|First task to hand over?|Việc nên 1|ten-lua
+A|Trả lời câu hỏi lặp lại của khách: giá, giờ mở cửa, địa chỉ, cách đặt hàng, bảo hành.|Answering repeat customer questions: price, hours, address, ordering, warranty.|Câu hỏi lặp lại|dien-thoai
+Q|Sao việc này hợp với AI?|Why does it suit AI?|Sao hợp?|bong-den
+A|Vì câu trả lời đã có sẵn, chỉ cần tra đúng. Khách nhắn lúc nửa đêm cũng được trả lời ngay.|The answers exist, it just needs to look up. Midnight messages get instant replies.|Nửa đêm vẫn trả lời|mat-troi
+Q|Còn rủi ro?|And risk?|Rủi ro|khien
+A|Rủi ro là bot hứa bậy. Năm 2024 một hãng bay ở Canada phải bồi thường vì chatbot hứa sai chính sách hoàn tiền.|The bot promising nonsense. In 2024 a Canadian airline paid out over a chatbot's wrong refund promise.|Bot hứa bậy|khien|2024
+Q|Vậy phải chặn thế nào?|How to prevent it?|Chặn thế nào?|cua
+A|Chỉ cho trả lời từ bộ câu trả lời chuẩn. Câu nào ngoài bộ thì chuyển người. Kiểm lại mỗi tuần.|Answer only from approved responses. Anything else goes to a person. Review weekly.|Bộ trả lời chuẩn|trang
+Q|Lời ở đâu anh?|Where's the gain?|Lời ở đâu?|tien
+A|Ví dụ một tiệm mỗi ngày mất hai tiếng trả lời tin nhắn giống nhau. Giao AI bảy phần, người còn đọc phần khó.|Say a shop spends two hours daily on identical messages. AI takes most; people handle hard ones.|Đỡ phần lớn giờ|bieu-do
+@Việc nên giao hai: tóm tắt và soạn nháp
+Q|Việc nên giao thứ hai?|Second task?|Việc nên 2|ten-lua
+A|Tóm tắt và soạn nháp: biên bản họp, email trả lời, bài đăng, mô tả sản phẩm.|Summaries and drafts: meeting notes, email replies, posts, product descriptions.|Tóm tắt, soạn nháp|trang
+Q|Viết thì AI giỏi rồi.|AI is good at writing.|AI viết giỏi|sao
+A|Giỏi phần nháp. Người vẫn sửa lần cuối cho đúng giọng, đúng số liệu, đúng điều được hứa.|Good at drafts. People still do the final edit for voice, numbers, promises.|Người sửa lần cuối|tay
+Q|Mô tả sản phẩm cả trăm món thì đỡ ghê.|A hundred product descriptions would be a relief.|Trăm mô tả|cua-hang|100 món
+A|Đúng. Đưa AI thông số thật của từng món và hai bài mẫu đạt chuẩn. Nó viết, người duyệt nhanh.|Right. Give real specs and two good samples. It writes, people approve fast.|Thông số thật, bài mẫu|ghim
+Q|Không đưa thông số thì sao?|Without specs?|Thiếu thông số|bong-den
+A|Nó bịa thông số nghe rất hợp lý. Khách mua về thấy khác là mất uy tín.|It invents plausible specs. Customers notice the mismatch, trust is gone.|Bịa thông số|khien
+@Việc nên giao ba: báo cáo và nhắc việc
+Q|Việc nên giao thứ ba?|Third?|Việc nên 3|ten-lua
+A|Báo cáo định kỳ và nhắc việc: doanh thu hôm qua, đơn sắp trễ, công nợ đến hạn, lịch hẹn ngày mai.|Routine reports and reminders: yesterday's sales, late orders, due debts, tomorrow's appointments.|Báo cáo, nhắc việc|bieu-do
+Q|Cái này có cần AI không, hay chỉ cần phần mềm?|Does this need AI or just software?|Cần AI không?|chip-ai
+A|Câu hỏi rất hay. Phần lớn chỉ cần quy trình tự động, rẻ và chắc. AI thêm vào phần viết tóm tắt dễ đọc.|Great question. Mostly just automation, cheap and reliable. AI adds a readable summary.|Phần lớn là tự động|cau-thang
+Q|Vậy không phải cái gì cũng gắn AI cho oai.|So no need to slap AI on everything.|Không gắn cho oai|khien
+A|Đúng. Chủ doanh nghiệp mỗi sáng đọc năm dòng tóm tắt là biết công ty đang ra sao, đó mới là cái lời.|Right. An owner reading five summary lines each morning to know the company's state, that's the gain.|Năm dòng mỗi sáng|mat-troi
+Q|Nhắc công nợ có lời gì không anh?|Does debt reminding pay off?|Nhắc nợ có lời?|tien
+A|Thường lời rõ. Nhắc đều đặn, lịch sự, đúng hạn thì tiền về sớm hơn, đỡ cảnh quên rồi ngại đòi.|Usually clearly. Regular, polite, timely reminders bring cash in sooner, no awkward chasing.|Tiền về sớm hơn|tien
+@Việc chưa nên một: quyết định về tiền
+Q|Giờ sang ba việc chưa nên. Việc một?|Now the three not-yet tasks. One?|Việc chưa nên 1|khien
+A|Quyết định về tiền: duyệt giảm giá, duyệt chi, chuyển khoản. AI gom số và đề xuất được, nhưng người bấm nút.|Money decisions: discounts, spending, transfers. AI gathers and suggests; people press the button.|Quyết định tiền|tien
+Q|Lỡ AI đề xuất sai thì sao?|If AI suggests wrong?|Đề xuất sai|bong-den
+A|Thì người phát hiện. Vì vậy phải để người duyệt. Sai về tiền thì không lấy lại được.|Then a person catches it. That's why people approve. Money mistakes don't come back.|Tiền không quay lại|khien
+Q|Có công ty cho AI tự chi tiền không anh?|Do companies let AI spend on its own?|AI tự chi?|toa-nha
+A|Có thử nghiệm, nhưng với doanh nghiệp nhỏ thì chưa nên. Lời ít mà rủi ro lớn.|Some experiment, but small businesses shouldn't yet. Little gain, big risk.|Lời ít, rủi ro lớn|bieu-do
+@Việc chưa nên hai: chăm khách đang giận
+Q|Việc chưa nên thứ hai?|Second not-yet?|Việc chưa nên 2|khien
+A|Để AI một mình xử lý khách đang giận. AI soạn nháp được, nhưng người phải gửi.|Letting AI alone handle angry customers. It can draft, a person must send.|Khách đang giận|tim
+Q|Vì sao anh?|Why?|Vì sao?|bong-den
+A|Khách giận cần cảm giác có người thật lắng nghe. Một câu trả lời đúng mà lạnh là mất khách.|Angry customers need to feel a real person listening. A correct but cold reply loses them.|Cần người thật|nguoi
+Q|Mà khách nhận ra là bot thì càng giận.|And noticing it's a bot makes them angrier.|Nhận ra bot càng giận|khien
+A|Đúng. AI giúp người phát hiện sớm khách nào đang bực, để người xử lý ngay. Đó là cách dùng đúng.|Right. AI helps spot upset customers early so a person steps in. That's the right use.|Phát hiện sớm|chip-ai
+@Việc chưa nên ba: tự động quy trình còn rối
+Q|Việc chưa nên thứ ba?|Third not-yet?|Việc chưa nên 3|khien
+A|Tự động một quy trình còn rối. Mỗi người làm một kiểu thì AI cũng làm lung tung.|Automating a messy process. If everyone does it differently, AI will too.|Quy trình còn rối|cau-thang
+Q|Vậy phải làm gì trước?|Then what first?|Làm gì trước?|trang
+A|Viết quy trình ra giấy, thống nhất một cách làm, chạy tay vài tuần cho trơn. Rồi mới tự động.|Write it down, agree on one way, run it manually a few weeks. Then automate.|Viết ra trước|trang
+Q|Nghe chậm mà chắc.|Slow but sure.|Chậm mà chắc|muc-tieu
+A|Đúng. Tự động hóa cái rối chỉ làm rối nhanh hơn, mà còn khó gỡ hơn.|Right. Automating a mess just makes it messier faster, and harder to undo.|Rối nhanh hơn|khien
+@Chuyện hai tiệm
+Q|Anh kể em nghe hai cách làm khác nhau đi, cho dễ thấy.|Tell me two contrasting approaches.|Chuyện hai tiệm|cua-hang
+A|Hình dung hai tiệm mỹ phẩm cùng phố. Tiệm A mua một lúc năm công cụ AI vì nghe quảng cáo.|Picture two cosmetics shops on one street. Shop A buys five AI tools at once after ads.|Tiệm A mua năm món|tien|5 công cụ
+Q|Rồi sao anh?|Then?|Rồi sao?|bong-den
+A|Không ai trong tiệm rành, mỗi công cụ dùng được vài ngày rồi bỏ. Cuối tháng chỉ thấy hóa đơn.|No one knows them well; each gets a few days' use, then dropped. Month end, only bills.|Chỉ thấy hóa đơn|khien
+Q|Còn tiệm B?|And Shop B?|Tiệm B|cua-hang
+A|Tiệm B ghi một tuần xem mất giờ vào đâu. Thấy trả lời tin nhắn tốn nhất, nên chỉ làm đúng việc đó.|Shop B logs a week, sees messaging costs most, and tackles only that.|Tiệm B chọn một việc|muc-tieu
+Q|Một việc thôi?|Just one?|Một việc thôi|ghim
+A|Một việc, có bộ câu trả lời chuẩn, có người duyệt tuần đầu. Ba tháng sau mới thêm việc thứ hai.|One, with standard answers and approval the first week. A second task three months later.|Chậm mà chắc|cau-thang
+Q|Em đoán tiệm B lời hơn.|I'd guess Shop B wins.|Tiệm B lời hơn|sao
+A|Thường là vậy. Không phải vì công cụ xịn hơn, mà vì chọn đúng việc và có người lo tới nơi.|Usually. Not better tools, but the right task and someone seeing it through.|Chọn đúng việc|tay
+@Tính lời lỗ
+Q|Giờ tính lời lỗ cho em đi anh.|Now do the math.|Tính lời lỗ|bieu-do
+A|Ví dụ minh họa: tiệm tốn hai tiếng mỗi ngày trả lời khách, một tiếng làm báo cáo, một tiếng nhắc việc.|Illustration: a shop spends two hours a day on replies, one on reports, one on reminders.|Bốn tiếng mỗi ngày|dong-ho|4 giờ
+Q|Bốn tiếng mỗi ngày là nhiều thật.|Four hours a day is a lot.|Bốn tiếng|dong-ho
+A|Giả sử AI và tự động hóa đỡ được một nửa. Hai tiếng mỗi ngày, gần năm mươi tiếng mỗi tháng.|Say AI and automation save half. Two hours a day, nearly fifty a month.|Gần 50 giờ/tháng|bieu-do|cot=4,2
+Q|Năm mươi tiếng đó đáng bao nhiêu tiền?|What are those fifty hours worth?|Đáng bao nhiêu?|tien
+A|Nhân với giá một giờ công của người đang làm. Rồi so với chi phí dùng công cụ và công dựng.|Multiply by that person's hourly cost. Compare with tool and setup costs.|Nhân giá giờ công|tien
+Q|Còn cái lời không đo bằng tiền?|And gains not measured in money?|Lời không ra tiền|tim
+A|Khách được trả lời nhanh hơn, chủ đỡ mệt hơn, nhân viên làm việc có ích hơn. Cũng nên ghi lại.|Faster replies, a less tired owner, staff doing more useful work. Note those too.|Nhanh hơn, đỡ mệt|sao
+@Ba câu hỏi trước khi chi tiền
+Q|Trước khi mua giải pháp AI, em nên hỏi gì anh?|Before buying an AI solution, what should I ask?|Hỏi trước khi mua|ghim
+A|Một: giải quyết đúng việc nào, đo bằng con số nào? Không trả lời được là chưa nên mua.|One: which task exactly, measured how? No answer, don't buy.|Câu 1: đo bằng gì|muc-tieu
+Q|Hai?|Two?|Hai|trang
+A|Hai: dữ liệu của em nằm ở đâu, ngưng dùng có lấy lại được không? Ghi vào hợp đồng.|Two: where is your data, can you take it back if you stop? Put it in the contract.|Câu 2: dữ liệu ở đâu|khien
+Q|Ba?|Three?|Ba|nguoi
+A|Ba: ai trong công ty em phụ trách, có người kèm tuần đầu không? Công cụ không ai lo thì bỏ xó.|Three: who owns it internally, is there coaching the first weeks? Unowned tools gather dust.|Câu 3: ai phụ trách|nguoi-non
+@Nhân viên lo mất việc
+Q|Nhân viên em nghe nói dùng AI là lo bị thay. Em nói sao với họ anh?|My staff fear AI replacing them. What do I tell them?|Nhân viên lo|nguoi
+A|Nói thật mục tiêu: AI làm phần lặp lại nhàm chán, người làm phần cần con người.|Be honest about the goal: AI does the dull repeats, people do the human part.|Nói thật mục tiêu|tim
+Q|Phần cần con người là gì anh?|What's the human part?|Phần của người|nguoi-non
+A|Chăm khách quen, tư vấn khách khó, xử lý sự cố, nghĩ cách bán tốt hơn. AI không làm thay được những việc đó.|Caring for regulars, advising tough customers, handling incidents, improving sales. AI can't do those.|Việc AI không thay|sao
+Q|Cho họ tham gia chọn việc giao AI luôn được không?|Can they help choose what AI takes?|Cho nhân viên chọn|tay
+A|Rất nên. Người làm hằng ngày biết rõ việc nào nhàm nhất. Họ chọn thì họ ủng hộ, không chống.|Absolutely. Daily doers know the dullest work. If they choose, they support it.|Họ chọn, họ ủng hộ|khien
+Q|Còn ai giỏi dùng AI thì khen thưởng?|And reward those good with AI?|Khen người dùng giỏi|sao
+A|Đúng. Người dùng giỏi sẽ dạy lại người khác. Văn hóa đó quý hơn mọi công cụ.|Yes. Good users teach others. That culture beats any tool.|Văn hóa quý hơn|cay
+Q|Vậy là AI về mà không ai mất việc.|So AI arrives and no one loses a job.|Không ai mất việc|tim
+A|Với doanh nghiệp nhỏ, thường là vậy: cùng số người, làm được nhiều việc có giá trị hơn.|For small businesses, usually: same people, more valuable work.|Giá trị hơn|bieu-do
+@Lộ trình ba tháng
+Q|Nếu bắt đầu thì đi lộ trình thế nào anh?|If we start, what's the path?|Lộ trình|cau-thang
+A|Tháng một: chọn một việc nên giao, đo số giờ trước, chạy thử có người duyệt.|Month one: pick one task, measure hours first, trial with approval.|Tháng 1|dong-ho
+Q|Tháng hai?|Month two?|Tháng 2|dong-ho
+A|Tháng hai: sửa theo lỗi thật, dạy cả nhóm dùng, bắt đầu cho chạy tự động phần ít rủi ro.|Month two: fix real errors, train the team, let low-risk parts run on their own.|Tháng 2: sửa, dạy|nguoi
+Q|Tháng ba?|Month three?|Tháng 3|bieu-do
+A|Tháng ba: đo lại số giờ, tính lời lỗ thật. Lời thì làm việc thứ hai, không lời thì dừng, không tiếc.|Month three: remeasure, compute real gains. Pays, do a second task; doesn't, stop, no regrets.|Tháng 3: đo lại|muc-tieu
+@Kết
+Q|Tóm lại: nên giao trả lời lặp lại, soạn nháp, báo cáo nhắc việc. Chưa nên giao tiền, khách giận, quy trình rối.|So: give repeat replies, drafts, reports; not money, angry customers, messy processes.|Tóm lại|ghim
+A|Và luôn đo trước, đo sau. Không có số thì không biết lời hay phí.|And always measure before and after. No numbers, no idea if it pays.|Đo trước, đo sau|bieu-do
+Q|Chủ doanh nghiệp bận quá, không có thời gian tự đo, tự chọn thì sao anh?|Owners too busy to measure and choose?|Chủ quá bận|toa-nha
+A|CoreSol làm đúng việc đó: buổi khám vận hành đầu miễn phí, chỉ ra việc nào lời, việc nào phí, rồi cùng làm và đo.|That's CoreSol's job: a free first check-up, showing what pays and what wastes, then building and measuring together.|CoreSol khám cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình so ChatGPT, Claude và Gemini bằng cùng một bộ việc. Hẹn gặp lại.|Next time: ChatGPT, Claude and Gemini on the same set of tasks. See you.|Hẹn tập sau|tay

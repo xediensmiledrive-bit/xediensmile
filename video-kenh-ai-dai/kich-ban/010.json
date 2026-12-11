@@ -1,0 +1,803 @@
+{
+ "ten": "Mô hình biết suy nghĩ: AI suy luận khác chatbot thường ở đâu",
+ "so_de": 10,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MÔ HÌNH BIẾT SUY NGHĨ",
+ "dong_duoi": "KHÁC CHATBOT THƯỜNG Ở ĐÂU",
+ "can_cu": [
+  {
+   "tieu_de": "7 AI Terms You Need to Know: Agents, RAG, ASI & More",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=VSFuqMh4hus",
+   "luot_xem": 1400000,
+   "phut": 11,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "OpenAI giới thiệu o1 (09/2024), mô hình nghĩ trước khi trả lời, học bằng học tăng cường",
+   "nguon": "https://openai.com/index/learning-to-reason-with-llms/"
+  },
+  {
+   "y": "DeepSeek-R1 (01/2025) công bố cách huấn luyện suy luận bằng học tăng cường, mã mở",
+   "nguon": "https://arxiv.org/abs/2501.12948"
+  },
+  {
+   "y": "Tới 12/2026 các hãng lớn đều có chế độ suy nghĩ hoặc mô hình suy luận, nhiều nơi gộp vào một mô hình tự chọn mức nghĩ",
+   "nguon": "https://openai.com/index/introducing-gpt-5/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu điểm thi cụ thể của mô hình nào (hay đổi). Ví dụ bài toán trong clip là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em thấy chatbot giờ có nút suy nghĩ lâu. Bấm vào thì nó chờ cả phút mới trả lời. Nó nghĩ thật hả anh?",
+   "loi_en": "Chatbots now have a \"think longer\" button. It waits a minute before answering. Is it really thinking?",
+   "tieu_de": "Nó nghĩ thật hả?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo một nghĩa nào đó thì có. Nó viết nháp trước, tự kiểm, rồi mới trả lời. Hôm nay mình mổ xẻ chuyện đó.",
+   "loi_en": "In a sense, yes. It drafts, checks itself, then answers. Today we dig into that.",
+   "tieu_de": "Viết nháp trước",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khác gì chatbot thường anh?",
+   "loi_en": "How is that different from a regular chatbot?",
+   "tieu_de": "Khác gì thường",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung hai học sinh. Đứa thứ nhất nghe đề là trả lời ngay. Đứa thứ hai lấy giấy nháp ra tính rồi mới nói.",
+   "loi_en": "Picture two students. One answers instantly. The other works it out on scratch paper first.",
+   "tieu_de": "Hai học sinh",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chatbot thường là đứa thứ nhất. Mô hình suy luận là đứa thứ hai. Cả hai đều thông minh, nhưng hợp những bài khác nhau.",
+   "loi_en": "A regular chatbot is the first. A reasoning model is the second. Both smart, suited to different problems.",
+   "tieu_de": "Mỗi đứa hợp một bài",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đứa trả lời ngay thì có gì không tốt anh?",
+   "loi_en": "What's wrong with the instant answerer?",
+   "tieu_de": "Trả lời ngay sao",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó viết từng chữ, chữ nào đã viết là không sửa được. Câu hỏi dễ thì ổn. Câu cần nhiều bước thì dễ trượt.",
+   "loi_en": "It writes word by word and can't take back a word. Fine for easy questions. Multi-step ones trip it up.",
+   "tieu_de": "Viết rồi không sửa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho ví dụ đi.",
+   "loi_en": "Give an example.",
+   "tieu_de": "Ví dụ đi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một tiệm bán ba trăm ly trà sữa, mỗi ly lời tám ngàn, trừ tiền mặt bằng mười hai triệu, rồi chia đôi cho hai chủ. Mỗi người được bao nhiêu?",
+   "loi_en": "A shop sells 300 milk teas at 8,000 profit each, pays 12 million rent, and splits the rest between two owners. How much each?",
+   "tieu_de": "Bài trà sữa",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bài này phải làm ba bước. Trả lời ngay thì dễ quên bước trừ tiền mặt bằng, hoặc chia nhầm chỗ.",
+   "loi_en": "It takes three steps. Answering instantly, it may forget the rent or divide wrongly.",
+   "tieu_de": "Ba bước dễ quên",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người cũng hay sai vậy, nếu nhẩm vội.",
+   "loi_en": "People make that mistake too when rushing.",
+   "tieu_de": "Người cũng sai",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và cách người sửa là lấy giấy ra nháp. Máy cũng vậy.",
+   "loi_en": "Exactly. People fix it with scratch paper. So do machines.",
+   "tieu_de": "Lấy giấy nháp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Đứa trả lời ngay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh giải thử bài trà sữa theo kiểu người nháp đi.",
+   "loi_en": "Solve the milk tea problem the scratch-paper way.",
+   "tieu_de": "Giải bài trà sữa",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một: ba trăm ly nhân tám ngàn là hai triệu bốn trăm ngàn đồng tiền lời.",
+   "loi_en": "Step one: 300 cups times 8,000 is 2.4 million in profit.",
+   "tieu_de": "Bước một: tổng lời",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ủa, mới hai triệu bốn mà tiền mặt bằng tới mười hai triệu?",
+   "loi_en": "Wait, only 2.4 million but rent is 12 million?",
+   "tieu_de": "Lời không đủ tiền nhà",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đây là chỗ đứa trả lời ngay hay trượt. Nó cứ trừ rồi chia, ra con số âm mà không thấy lạ.",
+   "loi_en": "Right. That's where the instant answerer slips. It subtracts and divides, gets a negative, and doesn't notice.",
+   "tieu_de": "Ra số âm không thấy lạ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đứa nháp thì dừng lại hỏi: ba trăm ly là một ngày hay một tháng? Nếu một ngày thì một tháng lời khoảng bảy mươi hai triệu.",
+   "loi_en": "The drafter stops to ask: is 300 cups a day or a month? If daily, a month's profit is about 72 million.",
+   "tieu_de": "Hỏi lại đề",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trừ mười hai triệu còn sáu mươi triệu, chia đôi mỗi người ba mươi triệu một tháng. Đề mơ hồ thì phải nêu giả định.",
+   "loi_en": "Minus 12 million leaves 60, split is 30 million each a month. When a question is vague, state the assumption.",
+   "tieu_de": "Nêu giả định",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hay quá, cái hơn không nằm ở tính nhanh, mà ở biết nghi ngờ đề.",
+   "loi_en": "So the edge isn't fast math, it's questioning the problem.",
+   "tieu_de": "Biết nghi ngờ đề",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Mô hình suy luận tốt hay hỏi lại, hoặc ghi rõ nó hiểu đề thế nào. Đó là dấu hiệu nên tin hơn.",
+   "loi_en": "Exactly. Good reasoning models ask back or state how they read the problem. That's a sign to trust them more.",
+   "tieu_de": "Dấu hiệu đáng tin",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 03 Giải bài trà sữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước khi có mô hình suy luận, người ta làm sao anh?",
+   "loi_en": "Before reasoning models, what did people do?",
+   "tieu_de": "Trước đây làm sao",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Mẹo nghĩ từng bước"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người dùng phát hiện một mẹo: thêm câu \"hãy suy nghĩ từng bước\" vào cuối câu hỏi. Kết quả đúng hơn rõ rệt.",
+   "loi_en": "Users found a trick: add \"think step by step\" to the question. Accuracy jumped.",
+   "tieu_de": "Suy nghĩ từng bước",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Mẹo nghĩ từng bước"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao một câu đơn giản lại có tác dụng vậy?",
+   "loi_en": "Why does one simple phrase work?",
+   "tieu_de": "Sao có tác dụng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Mẹo nghĩ từng bước"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì nó khiến máy viết các bước ra trước. Mỗi bước viết ra thành ngữ cảnh cho bước sau. Viết ra là có chỗ dựa.",
+   "loi_en": "It makes the model write steps first. Each written step becomes context for the next. Writing gives it footing.",
+   "tieu_de": "Viết ra là có chỗ dựa",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Mẹo nghĩ từng bước"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng mẹo đó còn hên xui. Có khi nó viết các bước rồi vẫn sai, vì chưa ai dạy nó nghĩ cho tốt.",
+   "loi_en": "But the trick was hit or miss. It could write steps and still be wrong, never trained to think well.",
+   "tieu_de": "Còn hên xui",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Mẹo nghĩ từng bước"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mô hình suy luận được dạy nghĩ kiểu gì?",
+   "loi_en": "So how are reasoning models taught to think?",
+   "tieu_de": "Dạy nghĩ kiểu gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bằng học tăng cường. Giao hàng triệu bài có đáp án kiểm được, như toán và lập trình. Máy tự nháp, tự giải.",
+   "loi_en": "Through reinforcement learning. Millions of problems with checkable answers, like math and code. It drafts and solves.",
+   "tieu_de": "Học tăng cường",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng thì được thưởng, sai thì không. Không ai dạy cách nháp. Máy tự tìm ra kiểu nháp nào hay dẫn tới đáp án đúng.",
+   "loi_en": "Right answers get rewarded. Nobody teaches the drafting. It discovers which drafting leads to right answers.",
+   "tieu_de": "Đúng thì thưởng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi nó tự học được gì anh?",
+   "loi_en": "What does it learn on its own?",
+   "tieu_de": "Tự học được gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Những thói quen rất giống người giỏi: chia bài lớn thành bài nhỏ, thử một cách, thấy sai thì quay lại, kiểm đáp án trước khi nộp.",
+   "loi_en": "Habits like a skilled person: break big problems down, try an approach, backtrack when wrong, check before submitting.",
+   "tieu_de": "Thói quen người giỏi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm DeepSeek kể rằng mô hình của họ tự xuất hiện những câu như: khoan đã, để mình kiểm lại. Không ai dạy câu đó.",
+   "loi_en": "DeepSeek reported their model spontaneously wrote lines like \"wait, let me recheck.\" Nobody taught that.",
+   "tieu_de": "Khoan, kiểm lại",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Dạy máy cách nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình suy luận có từ khi nào anh?",
+   "loi_en": "When did reasoning models appear?",
+   "tieu_de": "Có từ khi nào",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Mốc thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng chín năm 2024, OpenAI ra mắt o1, mô hình đầu tiên được giới thiệu rộng rãi là biết nghĩ trước khi trả lời.",
+   "loi_en": "September 2024, OpenAI launched o1, the first widely introduced model that thinks before answering.",
+   "tieu_de": "o1 tháng 9 năm 2024",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 06 Mốc thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng một năm 2025, DeepSeek công bố R1 kèm cách huấn luyện, mã mở. Cả ngành học theo rất nhanh.",
+   "loi_en": "January 2025, DeepSeek released R1 with its training method, open weights. The industry followed fast.",
+   "tieu_de": "R1 tháng 1 năm 2025",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Mốc thời gian"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ thì sao anh?",
+   "loi_en": "And now?",
+   "tieu_de": "Giờ thì sao",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Mốc thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tới cuối 2026, hãng lớn nào cũng có chế độ suy nghĩ. Nhiều nơi gộp vào một mô hình, tự quyết câu nào cần nghĩ lâu.",
+   "loi_en": "By late 2026, every major lab has a thinking mode. Many merge it into one model that decides when to think long.",
+   "tieu_de": "Gộp vào một mô hình",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Mốc thời gian"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cho nó nghĩ càng lâu thì càng giỏi hả anh?",
+   "loi_en": "So the longer it thinks, the better?",
+   "tieu_de": "Càng lâu càng giỏi?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tới một mức thì đúng. Các hãng thấy rằng cho thêm thời gian nghĩ, điểm toán và mã tăng khá đều.",
+   "loi_en": "Up to a point, yes. Labs found more thinking time raises math and coding scores fairly steadily.",
+   "tieu_de": "Nghĩ thêm, điểm thêm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là một hướng mới: trước kia muốn giỏi hơn phải làm mô hình to hơn. Giờ có thêm cách cho nó nghĩ lâu hơn lúc trả lời.",
+   "loi_en": "A new direction: before, getting better meant bigger models. Now you can also let it think longer at answer time.",
+   "tieu_de": "Hướng mới",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng tới mức nào thì hết tác dụng?",
+   "loi_en": "But where does it stop helping?",
+   "tieu_de": "Tới đâu thì hết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tùy bài. Bài vượt quá hiểu biết của nó thì nghĩ bao lâu cũng vậy, như bắt người chưa học hóa giải bài hóa khó.",
+   "loi_en": "It depends. Beyond its knowledge, more thinking won't help, like asking someone who never studied chemistry to solve a hard chemistry problem.",
+   "tieu_de": "Quá sức thì thôi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên nhiều công cụ cho chọn mức nghĩ: thấp, vừa, cao. Bắt đầu mức vừa, chỉ nâng khi thấy kết quả chưa đạt.",
+   "loi_en": "So many tools offer low, medium, high. Start at medium; raise it only when results fall short.",
+   "tieu_de": "Bắt đầu mức vừa",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Nghĩ lâu hơn có giỏi hơn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình suy luận giỏi hơn hẳn ở việc gì anh?",
+   "loi_en": "Where are reasoning models clearly better?",
+   "tieu_de": "Giỏi ở đâu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Toán, lập trình, logic, lập kế hoạch nhiều bước. Những việc có đúng sai rõ ràng và cần nối nhiều bước.",
+   "loi_en": "Math, coding, logic, multi-step planning. Tasks with clear right answers that chain many steps.",
+   "tieu_de": "Toán, mã, kế hoạch",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ: soát hợp đồng tìm điều khoản mâu thuẫn, tính giá vốn qua nhiều tầng chi phí, sửa lỗi phần mềm khó.",
+   "loi_en": "Like finding conflicting clauses in contracts, costing through layers of expenses, fixing tough bugs.",
+   "tieu_de": "Soát hợp đồng, sửa lỗi",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn việc nào không cần anh?",
+   "loi_en": "Where isn't it needed?",
+   "tieu_de": "Việc không cần",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi giờ mở cửa, dịch một câu, viết lời chào, đặt tên sản phẩm. Nghĩ lâu không giúp gì, chỉ tốn thời gian và tiền.",
+   "loi_en": "Opening hours, a quick translation, a greeting, naming a product. Long thinking adds nothing but time and cost.",
+   "tieu_de": "Việc dễ không cần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc sáng tạo cảm tính như viết thơ, viết quảng cáo cũng không chắc hay hơn. Có khi còn khô cứng hơn.",
+   "loi_en": "Creative work like poems or ads isn't reliably better. Sometimes it's stiffer.",
+   "tieu_de": "Sáng tạo chưa chắc hay",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghĩ lâu thì tốn hơn bao nhiêu anh?",
+   "loi_en": "How much more does thinking cost?",
+   "tieu_de": "Tốn hơn bao nhiêu",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần nháp cũng là token. Có khi em chỉ thấy năm dòng trả lời, nhưng phía sau máy đã nháp hàng ngàn token.",
+   "loi_en": "The draft is tokens too. You may see five lines, but behind them thousands of tokens were drafted.",
+   "tieu_de": "Nháp cũng là token",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Qua API, phần nháp này thường tính tiền như token đầu ra. Nên một câu hỏi suy luận có thể tốn gấp chục lần câu thường.",
+   "loi_en": "On the API, drafts usually bill as output tokens. So a reasoning query can cost ten times a normal one.",
+   "tieu_de": "Có thể gấp chục lần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em có xem được phần nháp không anh?",
+   "loi_en": "Can I see the draft?",
+   "tieu_de": "Xem được nháp?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tùy hãng. Nhiều hãng chỉ cho xem bản tóm tắt phần nháp, không cho xem nguyên văn.",
+   "loi_en": "Depends. Many show only a summary of the reasoning, not the full text.",
+   "tieu_de": "Chỉ xem tóm tắt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và phần nháp không phải lúc nào cũng phản ánh đúng lý do máy chọn đáp án. Đừng coi nó là bằng chứng tuyệt đối.",
+   "loi_en": "And the draft doesn't always reflect the real reason for its answer. Don't treat it as absolute proof.",
+   "tieu_de": "Nháp chưa đủ tin",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Cái giá của suy nghĩ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghĩ kỹ vậy thì hết sai rồi phải không anh?",
+   "loi_en": "Thinking that hard, it's never wrong, right?",
+   "tieu_de": "Hết sai chưa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Vẫn có thể sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Nó sai ít hơn ở toán và mã, nhưng vẫn có thể bịa nguồn, bịa số liệu, nhất là chuyện ngoài dữ liệu học.",
+   "loi_en": "No. Fewer errors in math and code, but it can still invent sources or figures, especially outside its training.",
+   "tieu_de": "Vẫn có thể bịa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Vẫn có thể sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có khi nó còn nghĩ quá đà: bài dễ mà vòng vo, tự nghi ngờ đáp án đúng rồi đổi sang sai.",
+   "loi_en": "It can overthink too: circling on easy problems, doubting a right answer and switching to a wrong one.",
+   "tieu_de": "Nghĩ quá đà",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Vẫn có thể sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em vẫn phải kiểm lại kết quả.",
+   "loi_en": "So I still need to check results.",
+   "tieu_de": "Vẫn phải kiểm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Vẫn có thể sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn luôn, với việc quan trọng. Mẹo hay: yêu cầu nó ghi rõ giả định và chỉ ra chỗ nó không chắc.",
+   "loi_en": "Always, for important work. Tip: ask it to state assumptions and flag where it's unsure.",
+   "tieu_de": "Hỏi chỗ không chắc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Vẫn có thể sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy khi nào em bật nghĩ lâu, khi nào tắt anh?",
+   "loi_en": "So when do I turn thinking on or off?",
+   "tieu_de": "Bật hay tắt",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi mình một câu: việc này có đáp án đúng sai rõ và cần nhiều bước không? Có thì bật. Không thì tắt.",
+   "loi_en": "Ask: does it have a clear right answer and need many steps? Yes, turn it on. No, turn it off.",
+   "tieu_de": "Một câu tự hỏi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc có số tiền, hợp đồng, kế hoạch nhiều tuần thì bật. Việc trò chuyện, viết nhanh, dịch thì tắt.",
+   "loi_en": "Money, contracts, multi-week plans: on. Chatting, quick writing, translation: off.",
+   "tieu_de": "Có tiền thì bật",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp làm chatbot bán hàng thì dùng loại nào anh?",
+   "loi_en": "Which kind for a sales chatbot?",
+   "tieu_de": "Bot bán hàng dùng gì",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn là mô hình nhanh, vì khách cần trả lời ngay. Chỉ những bước như tính báo giá phức tạp mới chuyển sang mô hình suy luận.",
+   "loi_en": "Mostly fast models, since customers want instant replies. Only steps like complex quotes go to a reasoning model.",
+   "tieu_de": "Nhanh là chính",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách chia việc này giúp vừa nhanh, vừa rẻ, mà chỗ cần chính xác vẫn chính xác.",
+   "loi_en": "This split keeps it fast and cheap, while precise where it matters.",
+   "tieu_de": "Vừa nhanh vừa rẻ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Chọn chế độ cho đúng việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu em chỉ có bản miễn phí, không có nút nghĩ lâu thì sao anh?",
+   "loi_en": "What if my free version has no thinking button?",
+   "tieu_de": "Không có nút thì sao",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 12 Tự làm người nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em tự làm người nháp giúp nó. Chia bài thành từng bước, hỏi từng bước một, kiểm từng kết quả.",
+   "loi_en": "Be its scratch paper. Break the problem into steps, ask one at a time, check each result.",
+   "tieu_de": "Tự chia bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Tự làm người nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ bài trà sữa: hỏi tổng lời trước, rồi hỏi trừ tiền mặt bằng, rồi mới hỏi chia đôi. Ba câu ngắn đúng hơn một câu dài.",
+   "loi_en": "With the milk tea: ask total profit, then subtract rent, then split. Three short questions beat one long one.",
+   "tieu_de": "Ba câu ngắn",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 12 Tự làm người nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như mình dắt tay nó đi từng bậc.",
+   "loi_en": "Like walking it up step by step.",
+   "tieu_de": "Dắt từng bậc",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Tự làm người nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Và với tính toán thật, hãy để bảng tính làm. Chatbot lo phần hiểu đề, bảng tính lo phần cộng trừ.",
+   "loi_en": "Exactly. And for real math, use a spreadsheet. The bot understands the problem; the spreadsheet does arithmetic.",
+   "tieu_de": "Bảng tính lo số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Tự làm người nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: mô hình suy luận nháp trước rồi mới trả lời, được dạy bằng thưởng phạt trên bài có đáp án.",
+   "loi_en": "Recap: reasoning models draft first, trained with rewards on checkable problems.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giỏi toán, mã, kế hoạch nhiều bước. Tốn hơn, chậm hơn, vẫn có thể sai. Bật đúng lúc là khôn, bật mọi lúc là phí.",
+   "loi_en": "Great at math, code, planning. Costlier, slower, still fallible. On at the right time is smart; always on is waste.",
+   "tieu_de": "Bật đúng lúc",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn chia việc cho đúng loại AI thì nhờ ai anh?",
+   "loi_en": "Who helps a business match tasks to the right AI?",
+   "tieu_de": "Chia việc cho đúng AI",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp rà quy trình, chọn việc nào dùng mô hình nhanh, việc nào cần suy luận, và gắn bước người duyệt. Tìm CoreSol nha.",
+   "loi_en": "CoreSol reviews your workflows, picks fast or reasoning models per task, and adds human review. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình tiếp tục khám phá một góc khác của AI. Hẹn gặp lại.",
+   "loi_en": "Next time we explore another corner of AI. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

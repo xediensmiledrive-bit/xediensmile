@@ -1,0 +1,100 @@
+!so_de=34
+!phong_cach=05-ban-ve-ky-thuat
+!phu=14-the-tu-duy,09-giao-dien-ung-dung
+!tren=DÙNG AI TRONG NGHIÊN CỨU
+!duoi=CHO ĐÚNG VÀ CHO SẠCH
+!kiem=Nature Portfolio: mô hình ngôn ngữ không được đứng tên tác giả; dùng phải ghi rõ ở phần phương pháp; không chấp nhận ảnh do AI tạo trong bài, trừ ngoại lệ|https://www.nature.com/nature-portfolio/editorial-policies/ai
+!kiem=Walters và Wilder (Scientific Reports 09/2023): 55% trích dẫn GPT-3.5 đưa ra là bịa, 18% với GPT-4|https://www.nature.com/articles/s41598-023-41032-5
+!kiem=ICMJE (khuyến nghị cập nhật): AI không đủ điều kiện làm tác giả; tác giả phải công bố việc dùng AI và chịu trách nhiệm nội dung|https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+!kiem=Mata v. Avianca (tòa liên bang New York, 22/06/2023): luật sư bị phạt vì nộp án lệ do ChatGPT bịa|https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Kiểm chính sách AI của các tạp chí lớn và trường đại học Việt Nam 12/2026 trước khi dựng. Tỷ lệ trích dẫn bịa là của mô hình đời 2023; đời mới có tìm web ít bịa hơn nhưng vẫn phải kiểm.
+@Mở đầu
+Q|Anh ơi, em đang làm luận văn thạc sĩ. Bạn em nói cứ cho AI viết phần tổng quan tài liệu cho nhanh. Có nên không anh?|I'm writing my master's thesis. A friend says let AI write the literature review. Should I?|Cho AI viết luận văn?|trang
+A|Câu hỏi này đụng tới cả đạo đức học thuật lẫn chất lượng nghiên cứu. Câu trả lời ngắn: dùng AI để hỗ trợ thì được, để viết hộ thì không.|This touches both academic ethics and research quality. Short answer: AI to assist, yes; to ghostwrite, no.|Hỗ trợ, không viết hộ|khien
+Q|Ranh giới giữa hỗ trợ và viết hộ nằm ở đâu anh?|Where's the line between assisting and ghostwriting?|Ranh giới ở đâu|ghim
+A|Hôm nay mình làm rõ: chỗ nào AI giúp tốt, chỗ nào AI hay gài bẫy, các tạp chí lớn quy định gì, và cách dùng sạch sẽ.|Today: where AI helps, where it sets traps, what major journals require, and how to use it cleanly.|Bốn câu hỏi|muc-tieu
+A|Nghiên cứu là nơi một câu sai có thể bị trích lại cả trăm lần. Nên ở đây phải cẩn thận gấp bội so với viết bài mạng xã hội.|In research, one wrong sentence can be cited hundreds of times. So be far more careful than with social posts.|Cẩn thận gấp bội|bieu-do
+@Cái bẫy lớn nhất: trích dẫn bịa
+Q|Bẫy lớn nhất khi dùng AI nghiên cứu là gì anh?|What's the biggest trap in research AI use?|Bẫy lớn nhất|khien
+A|Trích dẫn bịa. AI đưa ra tên bài báo, tên tác giả, tên tạp chí, năm xuất bản nghe rất thật, nhưng bài đó không hề tồn tại.|Fabricated citations. AI gives article titles, authors, journals, years that sound real, but the paper doesn't exist.|Trích dẫn bịa|trang
+A|Năm 2023, Walters và Wilder đăng trên Scientific Reports: với mô hình GPT-3.5, năm mươi lăm phần trăm trích dẫn nó đưa ra là bịa. Với GPT-4 là mười tám phần trăm.|In 2023, Walters and Wilder reported in Scientific Reports: 55% of GPT-3.5's citations were fabricated; 18% for GPT-4.|55% và 18% bịa|bieu-do
+Q|Mô hình bây giờ chắc đỡ hơn rồi anh?|Today's models must be better?|Giờ đỡ hơn chưa|chip-ai
+A|Đỡ hơn nhiều, nhất là khi bật tìm kiếm web, nó dẫn đường link thật. Nhưng vẫn có lúc gán sai nội dung cho bài thật, hoặc tóm tắt sai kết luận.|Much better, especially with web search linking real sources. But it still sometimes misattributes content or misstates conclusions.|Đỡ hơn nhưng vẫn sai|khien
+A|Quy tắc sắt: mọi trích dẫn phải tự mở bài gốc ra đọc. Chưa đọc bài gốc thì không được đưa vào luận văn.|Iron rule: open and read every cited source yourself. If you haven't read it, it doesn't go in.|Đọc bài gốc|ghim
+@Vì sao AI bịa trích dẫn
+Q|Sao AI lại bịa trích dẫn vậy anh?|Why does AI fabricate citations?|Vì sao bịa|bong-den
+A|Vì như mình kể ở tập mở hộp mô hình, nó là bản nén có mất mát của internet.|As in our model episode, it's a lossy compression of the internet.|Đoán ra cái giống|chip-ai
+A|Nó nhớ trích dẫn thường có dạng gì, rồi đoán ra một cái có dạng giống vậy.|It knows what citations look like and generates one with that shape.|Đoán ra cái giống|chip-ai
+A|Tên tác giả nổi tiếng trong ngành, tên tạp chí đúng chuyên ngành, năm hợp lý. Mọi thứ đều hợp lý, chỉ có điều bài báo không có thật.|A well-known author in the field, a fitting journal, a plausible year. All plausible, except the paper isn't real.|Hợp lý mà không thật|khien
+Q|Nguy hiểm thật, vì nhìn rất uy tín.|Dangerous, since it looks authoritative.|Nhìn rất uy tín|khien
+A|Đúng. Đã có luật sư ở Mỹ bị tòa phạt vì nộp hồ sơ dẫn các bản án do AI bịa ra.|Right. US lawyers have been sanctioned for filing briefs citing AI-invented cases.|Bị phạt, bị rút bài|toa-nha
+A|Trong học thuật, bị phát hiện thì có thể bị rút bài, mất bằng.|In academia, discovery can mean retraction or a revoked degree.|Bị phạt, bị rút bài|toa-nha
+@Tạp chí quy định gì
+Q|Các tạp chí lớn quy định thế nào về AI anh?|What do major journals require?|Tạp chí quy định|trang
+A|Nature và nhiều tạp chí lớn thống nhất: AI không được đứng tên tác giả, vì AI không chịu trách nhiệm được cho nội dung.|Nature and many major journals agree: AI can't be listed as an author, because it can't take responsibility.|AI không đứng tên|nguoi
+A|Dùng AI để viết thì phải ghi rõ trong bài, thường ở phần phương pháp. Riêng sửa câu chữ, chính tả thì nhiều nơi không bắt ghi.|Using AI for writing must be disclosed, usually in methods. Mere copyediting often needn't be.|Phải ghi rõ|trang
+Q|Còn ảnh, biểu đồ do AI tạo thì sao anh?|What about AI-generated images and figures?|Ảnh do AI tạo|may
+A|Nature không chấp nhận ảnh do AI tạo trong bài, trừ vài ngoại lệ. Ảnh khoa học là bằng chứng, nên phải từ dữ liệu thật.|Nature doesn't accept AI-generated images in papers, with few exceptions. Scientific images are evidence and must come from real data.|Ảnh là bằng chứng|khien
+A|Hội đồng biên tập y khoa quốc tế ICMJE cũng khuyến nghị tương tự: tác giả phải công bố việc dùng AI và chịu trách nhiệm toàn bộ nội dung.|The ICMJE also recommends: authors must disclose AI use and take full responsibility for content.|Tác giả chịu trách|ghim
+@Chỗ AI giúp tốt
+Q|Vậy AI giúp được gì trong nghiên cứu anh?|So where does AI help in research?|AI giúp gì|tay
+A|Một: tìm tài liệu. Các công cụ tìm kiếm học thuật có AI giúp tìm bài liên quan nhanh hơn, gợi ý từ khóa em chưa nghĩ tới.|One: finding literature. AI-powered academic search finds related papers faster and suggests keywords you missed.|Tìm tài liệu nhanh|dia-cau
+A|Hai: đọc nhanh. Dán bài báo em đã có vào, nhờ AI tóm tắt phương pháp, kết quả, giới hạn. Nhưng vẫn phải đọc lại phần quan trọng.|Two: faster reading. Paste a paper you have and ask for methods, results, limitations. Still read key parts yourself.|Tóm tắt bài đã có|trang
+A|Ba: viết code phân tích dữ liệu, vẽ biểu đồ, kiểm lỗi thống kê. Đây là chỗ AI tiết kiệm nhiều thời gian nhất cho nhiều người.|Three: writing analysis code, plotting, checking statistics. Where AI saves the most time for many.|Viết code phân tích|chip-ai
+Q|Còn viết thì sao anh?|And writing?|Còn viết thì sao|trang
+A|Bốn: sửa câu chữ, nhất là khi viết bằng tiếng Anh. Em viết ý của mình trước, nhờ AI sửa cho trôi chảy, rồi đọc lại xem nó có đổi ý không.|Four: polishing language, especially in English. Write your ideas first, have AI smooth them, then check it didn't change meaning.|Sửa câu chữ|tay
+@Chỗ AI gài bẫy
+Q|Ngoài trích dẫn bịa còn bẫy nào nữa anh?|Other traps besides fake citations?|Bẫy khác|khien
+A|Tóm tắt sai. AI tóm tắt bài báo có thể bỏ mất điều kiện quan trọng, ví dụ kết quả chỉ đúng với chuột, nó lại nói như đúng với người.|Wrong summaries. AI may drop crucial caveats, like results only in mice stated as if in humans.|Tóm tắt mất điều kiện|trang
+A|Phân tích sai mà trông đúng. Code AI viết chạy ra số, nhưng có thể dùng sai phép thống kê. Không hiểu phương pháp thì không phát hiện được.|Analyses that look right but aren't. AI code runs and outputs numbers, but may use the wrong statistical test. Without understanding methods, you won't catch it.|Số chạy chưa chắc đúng|bieu-do
+Q|Còn chuyện ý tưởng thì sao anh?|What about ideas?|Ý tưởng thì sao|bong-den
+A|Nhờ AI gợi ý hướng nghiên cứu thì được, nhưng ý tưởng của nó thường là trung bình của những gì đã có. Cái mới thật sự vẫn cần người nghiên cứu.|Asking AI for research directions is fine, but its ideas tend to average what exists. Real novelty still needs the researcher.|Ý tưởng trung bình|nguoi
+@Dữ liệu và riêng tư
+Q|Dán dữ liệu nghiên cứu vào chatbot có sao không anh?|Is pasting research data into chatbots OK?|Dán dữ liệu được không|khien
+A|Cẩn thận. Dữ liệu bệnh nhân, phỏng vấn có tên người, dữ liệu chưa công bố thì không nên dán vào chatbot công cộng. Có thể vi phạm cam kết với người tham gia.|Careful. Patient data, named interviews, unpublished data shouldn't go into public chatbots. It may breach participant agreements.|Dữ liệu nhạy cảm|khien
+A|Hỏi trường hoặc viện xem có công cụ AI được duyệt không. Nhiều nơi có bản dành cho tổ chức, cam kết không dùng dữ liệu để huấn luyện.|Ask your institution about approved AI tools. Many have enterprise versions that don't train on your data.|Dùng bản được duyệt|toa-nha
+Q|Ẩn tên đi rồi dán được không anh?|Can I anonymize and then paste?|Ẩn tên rồi dán|nguoi
+A|Đỡ hơn, nhưng ẩn danh không kỹ thì vẫn lộ được người qua chi tiết. Đọc kỹ quy định đạo đức nghiên cứu của nơi em làm.|Better, but poor anonymization can still identify people through details. Read your institution's research ethics rules.|Ẩn danh cho kỹ|trang
+@Quy trình dùng sạch
+Q|Anh cho em quy trình dùng AI sạch sẽ cho luận văn đi.|Give me a clean AI workflow for my thesis.|Quy trình sạch|cau-thang
+A|Bước một: tự đặt câu hỏi nghiên cứu. Bước hai: dùng công cụ tìm tài liệu có AI, nhưng tự đọc bài gốc và ghi chú bằng lời mình.|Step one: set your own research question. Two: use AI search tools, but read originals and take notes in your own words.|Tự đặt câu hỏi|ghim
+A|Bước ba: tự viết bản nháp. Bước bốn: nhờ AI sửa câu chữ, rồi so lại từng đoạn. Bước năm: tự kiểm mọi trích dẫn, mọi con số.|Three: write your own draft. Four: have AI polish it, then compare each paragraph. Five: verify every citation and number.|Tự nháp, AI sửa|tay
+A|Bước sáu: ghi một đoạn ngắn trong luận văn nói rõ đã dùng AI vào việc gì. Minh bạch thì không ai trách.|Six: include a short statement on how you used AI. Transparency earns no blame.|Ghi rõ đã dùng|trang
+Q|Nghe vẫn tiết kiệm thời gian mà vẫn sạch.|Still saves time, still clean.|Vừa nhanh vừa sạch|tim
+A|Đúng. Và quan trọng nhất: em hiểu từng chữ mình nộp, bảo vệ được trước hội đồng. Đó mới là mục đích của việc làm nghiên cứu.|Right. Most importantly: you understand every word and can defend it before the committee. That's the point of research.|Bảo vệ trước hội đồng|nguoi
+@Công cụ tìm tài liệu
+Q|Vậy em dùng công cụ tìm tài liệu có AI thì sao anh? Mấy trang đó trả về bài báo thật mà.|What about AI literature search tools? Those return real papers.|Công cụ tìm bài báo|chip-ai
+A|Loại công cụ tìm trong kho bài báo thật thì an toàn hơn nhiều, vì nó trả về bài có thật kèm đường dẫn.|Tools that search real paper databases are much safer, since they return real papers with links.|Tìm trong kho thật|ghim
+A|Nhưng tóm tắt của nó vẫn có thể hiểu sai nội dung bài.|But their summaries can still misread a paper.|Tìm trong kho thật|ghim
+A|Có ba bước em nên giữ. Một, mở từng bài và đọc ít nhất phần tóm tắt gốc.|Keep three steps. One, open each paper and read the original abstract.|Ba bước kiểm|cau-thang
+A|Hai, kiểm tên tác giả, năm và tạp chí. Ba, xem bài đó đã bị rút lại hay chưa.|Two, check authors, year and journal. Three, check whether it was retracted.|Ba bước kiểm|cau-thang
+Q|Bài bị rút lại là sao anh?|What does retracted mean?|Bài bị rút lại|trang
+A|Là bài đã đăng nhưng sau đó tạp chí gỡ vì sai số liệu hoặc gian lận.|A paper the journal withdrew after publication, for bad data or fraud.|Bài đã bị gỡ|cua
+A|AI có thể vẫn dẫn những bài này như bình thường, vì nó học từ dữ liệu cũ.|AI may still cite it as normal, because it learned from older data.|Bài đã bị gỡ|cua
+A|Trích một bài đã bị rút lại trong luận văn là lỗi khá nặng. Hội đồng sẽ hỏi em có thật sự đọc nguồn hay không.|Citing a retracted paper in a thesis is a serious mistake. The committee will ask whether you really read your sources.|Lỗi khá nặng|khien
+@AI và bình duyệt
+Q|Còn người chấm bài, người bình duyệt thì có được dùng AI không anh?|Can reviewers use AI too?|Người bình duyệt|nguoi
+A|Đây là chỗ nhiều người không để ý. Bản thảo gửi bình duyệt là tài liệu mật.|This is often overlooked. A manuscript under review is confidential.|Bản thảo là mật|khien
+A|Đưa nó lên một công cụ AI công cộng là làm lộ ý tưởng chưa công bố của người khác.|Uploading it to a public AI tool leaks someone else's unpublished ideas.|Bản thảo là mật|khien
+A|Vì vậy nhiều nhà xuất bản lớn yêu cầu người bình duyệt không tải bản thảo lên công cụ AI. Trước khi làm, em nên đọc đúng quy định của tạp chí đó.|So many major publishers ask reviewers not to upload manuscripts to AI tools. Read that journal's exact rules before you do anything.|Đọc quy định tạp chí|trang
+Q|Nếu em chỉ nhờ AI sửa câu chữ cho nhận xét của mình thì sao?|What if I only ask AI to polish my review comments?|Chỉ sửa câu chữ|may
+A|Nếu nhận xét không chứa nội dung bản thảo thì rủi ro thấp hơn. Nhưng quy định mỗi nơi khác nhau, nên cách an toàn là hỏi ban biên tập trước.|If your comments contain none of the manuscript, the risk is lower. But rules differ, so the safe move is to ask the editors first.|Hỏi ban biên tập|nguoi-non
+@Kiểm số liệu và phân tích
+Q|Em định nhờ AI viết mã phân tích dữ liệu khảo sát. Cái này chắc ổn hả anh?|I plan to have AI write my survey analysis code. That's fine, right?|Nhờ AI viết mã|chip-ai
+A|Viết mã thì AI làm khá tốt, nhưng mã chạy được chưa chắc là mã đúng. Lỗi hay gặp là chọn sai phép kiểm định, hoặc lọc dữ liệu sai mà không báo.|AI writes code fairly well, but code that runs isn't necessarily correct. Common errors: the wrong statistical test, or silent bad filtering.|Chạy chưa chắc đúng|bieu-do
+A|Cách kiểm đơn giản là chạy thử trên một tập dữ liệu nhỏ mà em đã biết trước đáp án. Nếu kết quả lệch, mã có vấn đề.|A simple check: run it on a small dataset whose answer you already know. If the result differs, the code has a problem.|Thử đáp án biết trước|muc-tieu
+A|Và em phải hiểu từng dòng mã đang làm gì. Hội đồng hỏi vì sao chọn kiểm định này mà em không trả lời được thì rất khó bảo vệ.|And you must understand what each line does. If the committee asks why you chose a test and you can't answer, the defense is hard.|Hiểu từng dòng mã|bong-den
+Q|Vậy là AI giúp em nhanh hơn, nhưng em vẫn phải tự hiểu hết.|So AI makes me faster, but I still have to understand everything.|Nhanh, vẫn phải hiểu|dong-ho
+A|Đúng vậy. AI rút ngắn thời gian gõ, không rút ngắn phần suy nghĩ. Phần suy nghĩ mới là thứ luận văn chấm điểm.|Exactly. AI shortens the typing, not the thinking. The thinking is what a thesis is graded on.|Rút ngắn phần gõ|tim
+@Chuyện thật đã xảy ra
+Q|Có ai bị phát hiện vì dùng AI bịa trích dẫn thật chưa anh?|Has anyone actually been caught for AI-fabricated citations?|Đã có ai bị bắt chưa|trang
+A|Có, và không ít. Năm 2023, một vụ kiện ở New York gây chú ý khi luật sư nộp văn bản có những án lệ do ChatGPT bịa ra, và bị tòa phạt.|Yes, quite a few. In 2023, a New York case drew attention when lawyers filed briefs citing cases ChatGPT invented, and were sanctioned.|Án lệ bịa ở New York|toa-nha
+A|Từ đó tới nay, nhiều tòa án và trường đại học đã gặp những trường hợp tương tự. Điểm chung là người dùng tin AI mà không mở nguồn ra kiểm.|Since then, many courts and universities have seen similar cases. The common thread: users trusted AI without opening the sources.|Không mở nguồn ra kiểm|ghim
+A|Trong học thuật, hậu quả có thể là bài bị rút, luận văn bị hủy, hoặc bị kỷ luật. Mấy phút kiểm nguồn rẻ hơn rất nhiều.|In academia, the result can be a retracted paper, a cancelled thesis, or discipline. A few minutes of checking is far cheaper.|Kiểm nguồn rẻ hơn|tien
+@Kết
+Q|Tóm lại: AI giúp tìm tài liệu, đọc nhanh, viết code, sửa câu chữ. Nhưng hay bịa trích dẫn, tóm tắt mất điều kiện, và không được đứng tên tác giả.|Recap: AI helps find literature, read faster, code, and polish. But it fabricates citations, drops caveats, and can't be an author.|Tóm lại|ghim
+A|Quy tắc sắt: đọc bài gốc, kiểm mọi con số, ghi rõ đã dùng AI, và tự chịu trách nhiệm. Dùng vậy thì vừa nhanh vừa sạch.|Iron rules: read originals, check every number, disclose AI use, and own the work. Fast and clean.|Quy tắc sắt|khien
+Q|Viện, trường muốn có công cụ AI nội bộ an toàn cho nghiên cứu thì nhờ ai anh?|Who helps institutions set up safe in-house research AI?|AI nội bộ an toàn|toa-nha
+A|CoreSol giúp dựng trợ lý tra cứu chỉ dẫn nguồn thật, giữ dữ liệu trong nội bộ, và có quy trình kiểm trích dẫn. Tìm CoreSol nha.|CoreSol builds research assistants citing real sources, keeping data in-house, with citation checks. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình tiếp tục với một chủ đề khác về AI. Hẹn gặp lại.|Next time, another AI topic. See you.|Hẹn tập sau|tay

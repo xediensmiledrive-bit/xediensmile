@@ -1,0 +1,751 @@
+{
+ "ten": "Viết phần mềm bằng tiếng Việt: Claude Code và lập trình bằng lời",
+ "so_de": 44,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "VIẾT PHẦN MỀM BẰNG TIẾNG VIỆT",
+ "dong_duoi": "CLAUDE CODE VÀ LẬP TRÌNH BẰNG LỜI",
+ "can_cu": [
+  {
+   "tieu_de": "Claude Code - Full Tutorial for Beginners",
+   "kenh": "Tech With Tim",
+   "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+   "luot_xem": 2116469,
+   "phut": 35,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Học Claude Code từ con số 0",
+   "kenh": "Thanh Trần - 5 Phút",
+   "link": "https://www.youtube.com/watch?v=g-ZtK5u-iiw",
+   "luot_xem": 587969,
+   "phut": 131,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Claude Code có trong gói Pro 20 USD, Max 100 USD, Ultra 200 USD; giới hạn theo phiên 5 giờ và theo tuần",
+   "nguon": "https://www.morphllm.com/claude-code-pro"
+  },
+  {
+   "y": "Anthropic hỗ trợ: giới hạn tuần Claude Code, đợt nới 05-08/2026",
+   "nguon": "https://support.claude.com/en/articles/15910845-claude-code-mayaugust-2026-weekly-limits-promotion"
+  },
+  {
+   "y": "Karpathy đặt cụm \"vibe coding\" 02/2025: tả ý, để AI viết mã, gần như không đọc mã; hợp dự án nhỏ",
+   "nguon": "https://en.wikipedia.org/wiki/Vibe_coding"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Giá và giới hạn đổi thường xuyên, kiểm lại trang hỗ trợ 12/2026. Không hứa người không biết code làm được phần mềm lớn. Nhắc bảo mật: không dán khoá API, mật khẩu vào mã. Video căn cứ: Tech With Tim, Thanh Trần 5 Phút.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em không biết lập trình. Mà em thấy người ta nói giờ chỉ cần gõ tiếng Việt là AI viết phần mềm cho mình. Thật không anh?",
+   "loi_en": "I can't code. People say you just type Vietnamese and AI writes software for you. True?",
+   "tieu_de": "Gõ lời ra phần mềm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thật một phần. Với công cụ như Claude Code, em mô tả bằng lời, AI viết mã, chạy thử, sửa lỗi. Người không biết lập trình làm được công cụ nhỏ trong vài giờ.",
+   "loi_en": "Partly true. With tools like Claude Code, you describe in words, AI writes code, tests, fixes bugs. Non-coders can build small tools in hours.",
+   "tieu_de": "Thật một phần",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một phần là sao anh?",
+   "loi_en": "Partly how?",
+   "tieu_de": "Một phần là sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là làm công cụ nhỏ thì được, làm phần mềm lớn, nhiều người dùng, có tiền bạc thì vẫn cần người hiểu mã.",
+   "loi_en": "Small tools, yes. Large software with many users and money involved still needs people who understand code.",
+   "tieu_de": "Đi qua từng màn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi như một trò chơi, qua từng màn, để thấy giới hạn ở đâu.",
+   "loi_en": "Today we go level by level, like a game, to find the limits.",
+   "tieu_de": "Đi qua từng màn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn đầu tiên: Claude Code là gì vậy anh?",
+   "loi_en": "Level one: what is Claude Code?",
+   "tieu_de": "Màn 1: là gì",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là trợ lý lập trình của Anthropic.",
+   "loi_en": "Anthropic's coding assistant.",
+   "tieu_de": "Làm trong thư mục",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khác với khung chat, nó làm việc ngay trong thư mục dự án trên máy em hoặc trên mây, đọc được mọi tệp, tạo tệp mới, chạy lệnh.",
+   "loi_en": "Unlike a chat window, it works directly in your project folder, on your machine or in the cloud, reading files, creating files, running commands.",
+   "tieu_de": "Làm trong thư mục",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em nói: làm cho anh trang web ghi chi tiêu gia đình. Nó tự lên kế hoạch, viết mã, mở trang thử, thấy lỗi thì sửa, rồi báo lại cho em.",
+   "loi_en": "You say: build me a family expense tracker web page. It plans, writes code, opens the page to test, fixes errors, then reports back.",
+   "tieu_de": "Ví dụ ghi chi tiêu",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như có một lập trình viên ngồi cạnh hả anh?",
+   "loi_en": "Like a programmer sitting next to me?",
+   "tieu_de": "Như có người ngồi cạnh",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như vậy, nhưng là một lập trình viên rất nhanh, đôi khi tự tin quá mức. Em vẫn là người nói muốn gì và kiểm xem nó làm đúng chưa.",
+   "loi_en": "Close, but a very fast programmer who's sometimes overconfident. You still say what you want and check whether it's right.",
+   "tieu_de": "Nhanh nhưng tự tin quá",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Màn 1: Claude Code là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn hai: muốn dùng thì cần gì anh?",
+   "loi_en": "Level two: what do I need?",
+   "tieu_de": "Màn 2: cần gì",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cần một gói trả tiền của Claude. Theo giá đọc tháng 12 năm 2026, Claude Code có trong gói Pro khoảng 20 đô một tháng, gói cao hơn thì dùng được nhiều hơn.",
+   "loi_en": "You need a paid Claude plan. Per December 2026 prices, Claude Code is included in Pro at about 20 dollars a month; higher plans allow more use.",
+   "tieu_de": "Có trong gói Pro",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giới hạn tính theo phiên vài giờ và theo tuần. Dự án nhỏ thì gói thường đủ, người làm cả ngày hay chạm giới hạn.",
+   "loi_en": "Limits apply per few-hour session and per week. Small projects fit the standard plan; all-day users often hit the limit.",
+   "tieu_de": "Giới hạn phiên, tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có phải cài phức tạp không anh?",
+   "loi_en": "Is setup complicated?",
+   "tieu_de": "Cài có khó không",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giờ có bản chạy trong ứng dụng máy tính và trên web, không cần gõ lệnh nhiều.",
+   "loi_en": "There are desktop app and web versions now, with little command typing.",
+   "tieu_de": "Khó là mô tả cho rõ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bản dòng lệnh cũng chỉ cần một câu cài. Phần khó không phải cài, mà là biết mô tả cho rõ.",
+   "loi_en": "The command-line version installs in one line. The hard part isn't setup, it's describing clearly.",
+   "tieu_de": "Khó là mô tả cho rõ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Màn 2: cài đặt và giá"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn ba: mô tả sao cho AI hiểu anh?",
+   "loi_en": "Level three: how to describe so AI understands?",
+   "tieu_de": "Màn 3: mô tả",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói như giao việc cho người mới. Ai dùng, dùng để làm gì, cần những nút nào, dữ liệu lưu ở đâu.",
+   "loi_en": "Speak like briefing a new hire. Who uses it, for what, which buttons, where data is stored.",
+   "tieu_de": "Nói như giao việc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô tả mơ hồ thì AI đoán, mà đoán thì hay sai ý.",
+   "loi_en": "Vague descriptions make AI guess, and guesses miss.",
+   "tieu_de": "Nói như giao việc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ, đừng chỉ nói làm app bán hàng. Hãy nói: trang web một trang cho tiệm bánh, có danh sách bánh kèm giá.",
+   "loi_en": "For example, don't just say make a sales app. Say: a one-page bakery site listing cakes with prices.",
+   "tieu_de": "Mô tả cụ thể",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khách bấm chọn bánh thì hiện tổng tiền, chưa cần thanh toán. Càng cụ thể, AI càng ít phải đoán.",
+   "loi_en": "Customers tap cakes to see the total; no payment yet. The more specific, the less AI guesses.",
+   "tieu_de": "Càng cụ thể càng tốt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phải viết dài vậy mỗi lần hả anh?",
+   "loi_en": "Must I write that much every time?",
+   "tieu_de": "Phải viết dài?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chỉ lần đầu. Sau đó em sửa từng chút: đổi màu nút, thêm ô ghi chú. Làm từng bước nhỏ thì dễ kiểm hơn đòi một lần ra hết.",
+   "loi_en": "Only the first time. Then tweak bit by bit: change button color, add a notes field. Small steps are easier to check than one big ask.",
+   "tieu_de": "Sửa từng bước nhỏ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Màn 3: mô tả cho rõ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn bốn: người không biết code thực sự làm được gì anh?",
+   "loi_en": "Level four: what can non-coders really build?",
+   "tieu_de": "Màn 4: làm được gì",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Màn 4: những thứ làm được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Công cụ cá nhân và nội bộ nhỏ. Trang ghi chi tiêu, bảng theo dõi đơn hàng cho tiệm nhỏ, máy tính giá vật liệu, công cụ gộp nhiều tệp bảng tính thành một.",
+   "loi_en": "Personal and small internal tools. Expense trackers, order trackers for small shops, material cost calculators, tools merging spreadsheets.",
+   "tieu_de": "Công cụ nhỏ nội bộ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 05 Màn 4: những thứ làm được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hoặc tự động hoá việc lặp lại: đổi tên hàng trăm tệp ảnh theo quy tắc, rút số liệu từ nhiều tệp PDF ra bảng. Mấy việc này tiết kiệm hàng giờ mỗi tuần.",
+   "loi_en": "Or automating repetitive work: renaming hundreds of photos by rule, extracting data from PDFs into a table. These save hours weekly.",
+   "tieu_de": "Tự động hoá việc lặp",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Màn 4: những thứ làm được"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn trò chơi nhỏ thì sao anh?",
+   "loi_en": "What about small games?",
+   "tieu_de": "Trò chơi nhỏ",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Màn 4: những thứ làm được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm được và rất vui để học. Nhiều người bắt đầu bằng một trò chơi đơn giản cho con, rồi dần hiểu mã hoạt động ra sao.",
+   "loi_en": "Yes, and great for learning. Many start with a simple game for their kids, then gradually understand how code works.",
+   "tieu_de": "Làm trò chơi cho con",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 05 Màn 4: những thứ làm được"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn năm: cái gì chưa nên tự làm anh?",
+   "loi_en": "Level five: what shouldn't I build alone?",
+   "tieu_de": "Màn 5: chưa nên làm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba loại. Một, phần mềm xử lý tiền thật, như thanh toán. Hai, phần mềm giữ dữ liệu cá nhân của khách. Ba, phần mềm cho nhiều người dùng cùng lúc qua mạng.",
+   "loi_en": "Three kinds. One, software handling real money, like payments. Two, software storing customers' personal data. Three, software many people use at once online.",
+   "tieu_de": "Ba loại chưa nên",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lý do là lỗi bảo mật trong mã AI viết không hiện ra khi em bấm thử. Trang vẫn chạy đẹp, nhưng có thể để lộ dữ liệu cho người ngoài.",
+   "loi_en": "Because security flaws in AI-written code don't show when you click around. The page works fine but may expose data to outsiders.",
+   "tieu_de": "Lỗi bảo mật không hiện",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy làm sao biết mã có an toàn không anh?",
+   "loi_en": "So how do I know if code is secure?",
+   "tieu_de": "Biết an toàn không",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với người không biết mã, cách an toàn là nhờ người có chuyên môn xem lại trước khi đưa ra ngoài.",
+   "loi_en": "For non-coders, the safe way is having an expert review before going public.",
+   "tieu_de": "Nhờ người xem lại",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em cũng có thể nhờ chính AI rà bảo mật, nhưng đó chỉ là lớp đầu.",
+   "loi_en": "You can also ask AI to audit security, but that's only a first layer.",
+   "tieu_de": "Nhờ người xem lại",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Màn 5: những thứ chưa nên làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn sáu: người mới hay vấp chỗ nào anh?",
+   "loi_en": "Level six: where do beginners stumble?",
+   "tieu_de": "Màn 6: bẫy hay gặp",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Màn 6: bẫy hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy một: dán mật khẩu hay khoá dịch vụ thẳng vào mã, rồi đưa mã lên mạng. Người xấu quét được trong vài phút.",
+   "loi_en": "Trap one: pasting passwords or service keys into code, then putting it online. Bad actors find them in minutes.",
+   "tieu_de": "Dán mật khẩu vào mã",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Màn 6: bẫy hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy hai: để AI sửa liên tục mà không lưu bản cũ. Tới lúc hỏng thì không quay lại được. Học dùng công cụ lưu phiên bản như Git từ sớm.",
+   "loi_en": "Trap two: letting AI edit endlessly without saving old versions. When it breaks, there's no going back. Learn version control like Git early.",
+   "tieu_de": "Lưu bản cũ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Màn 6: bẫy hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy ba: AI nói xong rồi, em tin luôn. Hãy tự bấm thử từng chức năng, nhập dữ liệu lạ, để trống ô, xem nó có vỡ không.",
+   "loi_en": "Trap three: AI says done, you believe it. Test every feature yourself, enter odd data, leave fields blank, see if it breaks.",
+   "tieu_de": "Tự bấm thử",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Màn 6: bẫy hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu AI sửa mãi mà lỗi vẫn còn thì em làm sao anh?",
+   "loi_en": "What if AI keeps fixing but the bug stays?",
+   "tieu_de": "Sửa mãi không xong",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 08 Khi AI bí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuyện này hay gặp. AI có thể đi vòng tròn, sửa chỗ này hỏng chỗ kia. Lúc đó đừng bảo nó thử tiếp, mà dừng lại.",
+   "loi_en": "This is common. AI can go in circles, fixing one thing and breaking another. Then don't tell it to keep trying; stop.",
+   "tieu_de": "AI đi vòng tròn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Khi AI bí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mở cuộc trò chuyện mới, tả lại lỗi thật rõ: bấm nút nào, mong thấy gì, thực tế thấy gì. Đầu óc mới thường tìm ra cách mà cuộc cũ bị kẹt.",
+   "loi_en": "Start a fresh session and describe the bug clearly: which button, what you expected, what you got. A fresh start often finds what the old session missed.",
+   "tieu_de": "Mở phiên mới",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Khi AI bí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn nếu vẫn không được nữa?",
+   "loi_en": "And if it still fails?",
+   "tieu_de": "Vẫn không được",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Khi AI bí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quay về bản cũ còn chạy được, rồi làm lại thay đổi đó theo bước nhỏ hơn. Đây là lúc em thấy giá trị của việc lưu từng phiên bản.",
+   "loi_en": "Roll back to the last working version, then redo the change in smaller steps. That's when saving versions pays off.",
+   "tieu_de": "Quay về bản chạy được",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Khi AI bí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Màn bảy: làm vậy em có học được lập trình không anh?",
+   "loi_en": "Level seven: will I actually learn to code this way?",
+   "tieu_de": "Màn 7: có học được",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có nếu em chịu hỏi. Mỗi lần AI viết xong, hỏi nó: giải thích đoạn này làm gì, vì sao chọn cách này. Sau vài dự án, em đọc được mã cơ bản.",
+   "loi_en": "Yes, if you ask. After each piece, ask: explain what this does, why this approach. After a few projects, you'll read basic code.",
+   "tieu_de": "Hỏi để học",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn nếu chỉ bấm chấp nhận mà không đọc, em sẽ phụ thuộc hoàn toàn. Khi AI bí, em cũng bí theo.",
+   "loi_en": "But if you just click accept without reading, you'll be fully dependent. When AI is stuck, so are you.",
+   "tieu_de": "Chỉ bấm thì phụ thuộc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người ta gọi kiểu bấm chấp nhận đó là gì anh?",
+   "loi_en": "What do people call that accept-everything style?",
+   "tieu_de": "Gọi là gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 2 năm 2025, Karpathy gọi vui là lập trình theo cảm hứng: nói ý, để AI viết, gần như không đọc mã.",
+   "loi_en": "In February 2025 Karpathy jokingly called it vibe coding: state the idea, let AI write, barely read code.",
+   "tieu_de": "Lập trình cảm hứng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính ông nói nó hợp dự án cuối tuần, không hợp phần mềm nghiêm túc.",
+   "loi_en": "He said it suits weekend projects, not serious software.",
+   "tieu_de": "Lập trình cảm hứng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Màn 7: học được gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh kể một ví dụ thật từ đầu tới cuối đi.",
+   "loi_en": "Walk me through a real example end to end.",
+   "tieu_de": "Ví dụ thật",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một chủ tiệm sửa xe nhỏ ghi lịch hẹn khách trên giấy, hay quên. Anh ấy nói với Claude Code: làm trang ghi lịch hẹn chạy trên máy tính của tiệm.",
+   "loi_en": "A small repair shop owner logs appointments on paper and often forgets. He tells Claude Code: build an appointment page that runs on the shop computer.",
+   "tieu_de": "Lịch hẹn trên giấy",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh mô tả thêm: mỗi lịch có tên khách, loại xe, việc cần làm, giờ hẹn. Sáng mở lên thấy danh sách hôm nay, xếp theo giờ.",
+   "loi_en": "He adds: each booking has customer name, vehicle type, job, time. In the morning it shows today's list, sorted by time.",
+   "tieu_de": "Mô tả thêm chi tiết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lần đầu, trang hiện đúng nhưng chọn giờ khó dùng. Anh nhờ đổi sang nút chọn giờ lớn. Lần hai, anh nhờ thêm ô đánh dấu đã xong. Tổng cộng chừng hai tiếng.",
+   "loi_en": "First version works but the time picker is awkward. He asks for big time buttons. Second round, a done checkbox. About two hours total.",
+   "tieu_de": "Hai tiếng là xong",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dữ liệu khách lưu ở đâu anh?",
+   "loi_en": "Where is customer data stored?",
+   "tieu_de": "Dữ liệu lưu đâu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh ấy yêu cầu lưu ngay trên máy của tiệm, không đưa lên mạng.",
+   "loi_en": "He asked to store it on the shop computer, not online.",
+   "tieu_de": "Lưu trên máy tiệm",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì chỉ một máy dùng, cách này đơn giản và an toàn hơn. Anh còn nhờ thêm nút sao lưu ra ổ ngoài mỗi tuần.",
+   "loi_en": "With one machine, that's simpler and safer. He also added a weekly backup button to an external drive.",
+   "tieu_de": "Lưu trên máy tiệm",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây đúng là loại việc người không biết code làm tốt: nhỏ, một người dùng, không dính tiền, giải quyết đúng một chuyện phiền mỗi ngày.",
+   "loi_en": "This is exactly what non-coders do well: small, one user, no money involved, solving one daily annoyance.",
+   "tieu_de": "Đúng loại việc hợp",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Ví dụ: tiệm sửa xe nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn dân lập trình thật thì dùng Claude Code sao anh?",
+   "loi_en": "How do real programmers use Claude Code?",
+   "tieu_de": "Dân lập trình dùng sao",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Màn 8: dân lập trình dùng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ giao những việc tốn sức: viết phần kiểm thử, sửa lỗi lặt vặt, đổi tên hàng loạt, đọc dự án lạ để hiểu nhanh. Họ giữ phần thiết kế và quyết định.",
+   "loi_en": "They delegate grunt work: writing tests, fixing small bugs, mass renaming, quickly understanding unfamiliar projects. They keep design and decisions.",
+   "tieu_de": "Giao việc tốn sức",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 11 Màn 8: dân lập trình dùng ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và họ đọc kỹ mọi thay đổi trước khi chấp nhận. Đó là khác biệt lớn nhất với người mới: họ coi AI như đồng nghiệp cần duyệt, không phải cỗ máy luôn đúng.",
+   "loi_en": "And they review every change before accepting. That's the biggest difference from beginners: AI is a colleague to review, not an infallible machine.",
+   "tieu_de": "Duyệt mọi thay đổi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Màn 8: dân lập trình dùng ra sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em bắt đầu từ đâu anh?",
+   "loi_en": "So where do I start?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chọn một việc lặp lại em ghét nhất trong tuần. Mô tả nó cho Claude Code, nhờ làm một công cụ nhỏ chạy trên máy em, không đưa lên mạng.",
+   "loi_en": "Pick the repetitive task you hate most each week. Describe it to Claude Code; ask for a small tool running on your computer, not online.",
+   "tieu_de": "Việc em ghét nhất",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm xong, dùng thử một tuần, ghi lại chỗ chưa tiện rồi nhờ sửa. Sau dự án đầu, em sẽ biết mình làm được tới đâu.",
+   "loi_en": "When done, use it for a week, note what's awkward, ask for fixes. After the first project, you'll know how far you can go.",
+   "tieu_de": "Dùng thử một tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: người không biết code giờ làm được công cụ nhỏ bằng lời, nhất là việc cá nhân và tự động hoá việc lặp.",
+   "loi_en": "Recap: non-coders can now build small tools by describing them, especially personal tools and automation.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng phần mềm có tiền, dữ liệu khách hay nhiều người dùng thì cần người hiểu mã. Mô tả rõ, sửa từng bước, lưu bản cũ, tự bấm thử, và hỏi để học.",
+   "loi_en": "But software with money, customer data or many users needs people who understand code. Describe clearly, iterate, save versions, test yourself, and ask to learn.",
+   "tieu_de": "Năm thói quen",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có phần mềm làm bằng AI nhưng chắc chắn, an toàn thì nhờ ai anh?",
+   "loi_en": "Who helps businesses get AI-built software that's solid and secure?",
+   "tieu_de": "Phần mềm an toàn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp làm công cụ bằng AI có người chuyên môn rà mã, kiểm bảo mật và bảo trì về sau. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps businesses build AI-made tools with expert code review, security checks and ongoing maintenance. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình xem máy tạo video AI hoạt động thế nào, từ nhiễu tới phim. Hẹn gặp lại.",
+   "loi_en": "Next: how AI video generators work, from noise to film. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

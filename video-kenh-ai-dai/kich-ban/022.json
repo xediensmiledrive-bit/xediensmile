@@ -1,0 +1,747 @@
+{
+ "ten": "AlphaFold: việc hữu ích nhất AI từng làm, và giải Nobel",
+ "so_de": 22,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "01-phim-tu-lieu",
+  "05-ban-ve-ky-thuat"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "ALPHAFOLD",
+ "dong_duoi": "VIỆC HỮU ÍCH NHẤT CỦA AI",
+ "can_cu": [
+  {
+   "tieu_de": "AlphaFold - The Most Useful Thing AI Has Ever Done",
+   "kenh": "Veritasium",
+   "link": "https://www.youtube.com/watch?v=P_fHJIYENdI",
+   "luot_xem": 10600000,
+   "phut": 25,
+   "nguon_so": "rosetta.to"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Nobel Hóa học 2024: một nửa cho David Baker (thiết kế protein bằng máy tính), một nửa cho Demis Hassabis và John Jumper (dự đoán cấu trúc protein)",
+   "nguon": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+  },
+  {
+   "y": "AlphaFold 2 đạt độ chính xác gần thực nghiệm ở CASP14 (11/2020); cơ sở dữ liệu AlphaFold có hơn 200 triệu cấu trúc dự đoán (07/2022)",
+   "nguon": "https://alphafold.ebi.ac.uk/"
+  },
+  {
+   "y": "AlphaFold 3 (05/2024) dự đoán cả tương tác protein với ADN, ARN, phân tử thuốc",
+   "nguon": "https://www.nature.com/articles/s41586-024-07487-w"
+  },
+  {
+   "y": "Foldit (2008, Đại học Washington, phòng Baker); 2011 người chơi giải cấu trúc protease virus khỉ Mason-Pfizer trong khoảng 3 tuần",
+   "nguon": "https://www.nature.com/articles/nsmb.2119"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. KHÔNG nói đã có thuốc do AlphaFold tạo ra được duyệt; kiểm tình trạng thử nghiệm lâm sàng 12/2026 trước khi thêm. Hình protein là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, người ta hay nói AI làm thơ, làm ảnh. Có việc nào AI làm mà thật sự giúp loài người không anh?",
+   "loi_en": "People say AI writes poems and makes images. Has AI done anything that truly helps humanity?",
+   "tieu_de": "AI giúp gì thật",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và nhiều nhà khoa học coi đây là việc hữu ích nhất AI từng làm: giải bài toán gấp protein, một câu đố kéo dài năm mươi năm.",
+   "loi_en": "Yes, and many scientists call it AI's most useful feat: solving protein folding, a fifty-year puzzle.",
+   "tieu_de": "Bài toán năm mươi năm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gấp protein? Nghe như gấp giấy.",
+   "loi_en": "Folding proteins? Sounds like origami.",
+   "tieu_de": "Như gấp giấy",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng là giống gấp giấy, mà là gấp giấy siêu nhỏ bên trong mọi tế bào của em. Và nó đã mang về một giải Nobel năm 2024.",
+   "loi_en": "It is like origami, ultra-tiny origami inside every cell of yours. And it won a Nobel Prize in 2024.",
+   "tieu_de": "Nobel 2024",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi từ protein là gì, vì sao gấp khó, AlphaFold giải thế nào, tới việc nó đang giúp gì cho y học.",
+   "loi_en": "Today: what proteins are, why folding is hard, how AlphaFold solved it, and how it's helping medicine.",
+   "tieu_de": "Hành trình hôm nay",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Protein là gì vậy anh? Em chỉ biết là có trong thịt cá.",
+   "loi_en": "What's a protein? I only know it's in meat and fish.",
+   "tieu_de": "Protein là gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Protein là những cỗ máy tí hon trong cơ thể. Có cái chở oxy trong máu, có cái tiêu hóa thức ăn, có cái chống vi khuẩn.",
+   "loi_en": "Proteins are tiny machines in your body. Some carry oxygen in blood, some digest food, some fight bacteria.",
+   "tieu_de": "Cỗ máy tí hon",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi protein là một chuỗi dài, xâu từ hai mươi loại hạt nhỏ gọi là axit amin. Như chuỗi hạt cườm có hai mươi màu.",
+   "loi_en": "Each is a long chain strung from twenty kinds of small beads called amino acids. Like a twenty-color bead necklace.",
+   "tieu_de": "Chuỗi hạt cườm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cái chuỗi đó làm việc kiểu gì anh?",
+   "loi_en": "So how does the chain work?",
+   "tieu_de": "Chuỗi làm việc sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuỗi không nằm thẳng. Nó tự gấp lại thành một hình ba chiều rất cụ thể. Chính hình dạng đó quyết định protein làm được việc gì.",
+   "loi_en": "It doesn't stay straight. It folds into a specific 3D shape. That shape determines what the protein does.",
+   "tieu_de": "Hình dạng quyết định",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Như chìa khóa: cùng một miếng kim loại, gọt khác hình thì mở ổ khác. Gấp sai hình là protein hỏng việc, có khi gây bệnh.",
+   "loi_en": "Like a key: same metal, different cut, different lock. Misfolded, it fails, sometimes causing disease.",
+   "tieu_de": "Như chìa khóa",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 02 Protein là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết chuỗi hạt rồi thì đoán hình dạng chắc dễ?",
+   "loi_en": "Knowing the beads, isn't the shape easy to predict?",
+   "tieu_de": "Đoán có dễ không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cực khó. Một chuỗi vài trăm hạt có số cách gấp nhiều hơn số nguyên tử trong vũ trụ. Thử từng cách thì tới tận thế cũng chưa xong.",
+   "loi_en": "Extremely hard. A few hundred beads have more possible folds than atoms in the universe. Trying each would never finish.",
+   "tieu_de": "Nhiều hơn số nguyên tử",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vậy mà trong tế bào, protein tự gấp đúng chỉ trong tích tắc. Làm sao nó biết, đó là câu hỏi lớn từ những năm sáu mươi.",
+   "loi_en": "Yet in cells, proteins fold correctly in a blink. How they know has been a big question since the sixties.",
+   "tieu_de": "Tự gấp trong tích tắc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy trước đây các nhà khoa học tìm hình dạng bằng cách nào?",
+   "loi_en": "So how did scientists find shapes before?",
+   "tieu_de": "Trước đây tìm sao",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bằng thí nghiệm rất công phu: kết tinh protein, chiếu tia X, rồi giải ảnh. Một cấu trúc có khi mất cả năm, tốn rất nhiều tiền.",
+   "loi_en": "Painstaking experiments: crystallize the protein, shoot X-rays, decode images. One structure could take a year and lots of money.",
+   "tieu_de": "Một cấu trúc một năm",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sau mấy chục năm, cả thế giới mới giải được khoảng hơn hai trăm ngàn cấu trúc. Trong khi số protein đã biết chuỗi là hàng trăm triệu.",
+   "loi_en": "After decades, the world had solved around two hundred thousand structures, while known sequences numbered hundreds of millions.",
+   "tieu_de": "Giải được rất ít",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao gấp khó đoán"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước AlphaFold, có cách nào khác ngoài thí nghiệm không anh?",
+   "loi_en": "Before AlphaFold, any other approach besides experiments?",
+   "tieu_de": "Cách khác trước đây",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có một cách rất lạ: biến nó thành trò chơi. Năm 2008, đại học Washington ra game Foldit, cho người chơi tự xoay, gấp protein trên màn hình.",
+   "loi_en": "A strange one: make it a game. In 2008, the University of Washington launched Foldit, letting players twist and fold proteins on screen.",
+   "tieu_de": "Game Foldit",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2011, game thủ Foldit giải được cấu trúc một enzym của virus gây bệnh ở khỉ mà giới khoa học bế tắc hơn chục năm, chỉ trong khoảng ba tuần.",
+   "loi_en": "In 2011, Foldit players solved a monkey virus enzyme structure that stumped scientists for over a decade, in about three weeks.",
+   "tieu_de": "Ba tuần, mười năm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người chơi game mà giỏi hơn nhà khoa học?",
+   "loi_en": "Gamers beat scientists?",
+   "tieu_de": "Game thủ giỏi hơn",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở bài đó thì có, nhờ trực giác không gian của con người. Câu chuyện này cho thấy giải đố protein cần cả máy lẫn người.",
+   "loi_en": "On that one, yes, thanks to human spatial intuition. It shows protein puzzles need both machines and people.",
+   "tieu_de": "Cần cả máy lẫn người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và thú vị là Foldit đến từ phòng thí nghiệm của David Baker, người sau này cùng nhận Nobel năm 2024.",
+   "loi_en": "And interestingly, Foldit came from David Baker's lab, who later shared the 2024 Nobel.",
+   "tieu_de": "Từ phòng của Baker",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Khi game thủ giải đố protein"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ai thi đoán hình dạng protein không anh?",
+   "loi_en": "Is there a protein-guessing competition?",
+   "tieu_de": "Có cuộc thi không",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Từ năm 1994, cứ hai năm có cuộc thi tên CASP. Ban tổ chức đưa chuỗi của những protein vừa giải bằng thí nghiệm nhưng chưa công bố.",
+   "loi_en": "Yes. Since 1994, every two years, CASP gives teams sequences of freshly solved but unpublished proteins.",
+   "tieu_de": "Cuộc thi CASP",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các đội đoán hình dạng, rồi so với đáp án thật. Suốt hơn hai mươi năm, điểm số nhích lên rất chậm.",
+   "loi_en": "Teams predict shapes, then compare to the real answer. For over twenty years, scores crept up slowly.",
+   "tieu_de": "Điểm nhích chậm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi DeepMind tham gia?",
+   "loi_en": "Then DeepMind joined?",
+   "tieu_de": "DeepMind tham gia",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2018, DeepMind mang AlphaFold bản đầu tới và đứng nhất, nhưng còn xa mới đủ dùng. Tới năm 2020, AlphaFold 2 làm cả ngành sững sờ.",
+   "loi_en": "In 2018, DeepMind's first AlphaFold won but wasn't good enough. In 2020, AlphaFold 2 stunned the field.",
+   "tieu_de": "Sững sờ năm 2020",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở nhiều protein, hình nó đoán sát gần như kết quả thí nghiệm. Ban tổ chức tuyên bố bài toán năm mươi năm về cơ bản đã được giải.",
+   "loi_en": "For many proteins, its predictions nearly matched experiments. Organizers declared the fifty-year problem essentially solved.",
+   "tieu_de": "Coi như đã giải",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Cuộc thi CASP"
+  },
+  {
+   "giong": "nu",
+   "loi": "AlphaFold làm sao đoán giỏi vậy anh?",
+   "loi_en": "How does AlphaFold predict so well?",
+   "tieu_de": "Đoán giỏi sao",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó học từ hơn trăm ngàn cấu trúc đã giải bằng thí nghiệm. Học xem chuỗi hạt kiểu nào thường gấp thành hình kiểu nào.",
+   "loi_en": "It learned from over a hundred thousand experimentally solved structures: which bead patterns fold into which shapes.",
+   "tieu_de": "Học từ cấu trúc cũ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó còn dùng một mẹo của tiến hóa: so cùng một protein ở nhiều loài. Hai hạt hay đổi cùng lúc qua các loài thì thường nằm sát nhau khi gấp.",
+   "loi_en": "It also uses an evolutionary trick: compare one protein across species. Beads that change together usually sit close when folded.",
+   "tieu_de": "Mẹo tiến hóa",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hay vậy. Như đoán ai ngồi cạnh ai nhờ thấy họ hay đổi áo cùng lúc.",
+   "loi_en": "Clever. Like guessing who sits together because they change outfits together.",
+   "tieu_de": "Đổi áo cùng lúc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ dễ thương mà đúng ý. Rồi một mạng nơ-ron có cơ chế chú ý ghép mọi manh mối lại, sửa đi sửa lại nhiều vòng tới khi ra hình ba chiều.",
+   "loi_en": "Cute and accurate. Then an attention-based network combines all clues, refining over many rounds into a 3D shape.",
+   "tieu_de": "Ghép manh mối",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó còn tự chấm độ tin cậy cho từng phần. Phần nào chắc thì tô một màu, phần nào không chắc thì tô màu khác. Đây là điểm rất quý.",
+   "loi_en": "It also scores its own confidence for each part, coloring certain and uncertain regions differently. That's very valuable.",
+   "tieu_de": "Tự chấm độ tin",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 AlphaFold hoạt động thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giải được rồi thì họ làm gì tiếp anh?",
+   "loi_en": "After solving it, what did they do?",
+   "tieu_de": "Làm gì tiếp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Hai trăm triệu cấu trúc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2022, DeepMind cùng Viện Tin sinh học châu Âu công bố miễn phí hơn hai trăm triệu cấu trúc dự đoán, gần như mọi protein khoa học đã biết chuỗi.",
+   "loi_en": "In 2022, DeepMind and the European Bioinformatics Institute released over 200 million predicted structures free, nearly every known protein.",
+   "tieu_de": "Hơn 200 triệu cấu trúc",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Hai trăm triệu cấu trúc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ hai trăm ngàn lên hai trăm triệu. Việc trước đây mất một năm cho một cấu trúc, giờ tra trên mạng trong vài giây.",
+   "loi_en": "From two hundred thousand to two hundred million. What took a year per structure is now a few seconds' lookup.",
+   "tieu_de": "Một năm thành vài giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Hai trăm triệu cấu trúc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Miễn phí luôn hả anh?",
+   "loi_en": "Free?",
+   "tieu_de": "Miễn phí luôn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Hai trăm triệu cấu trúc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Miễn phí cho mọi người. Hàng triệu nhà nghiên cứu ở hàng trăm nước đã dùng, kể cả phòng thí nghiệm nhỏ không có tiền làm thí nghiệm tia X.",
+   "loi_en": "Free for all. Millions of researchers in hundreds of countries use it, including small labs that can't afford X-ray work.",
+   "tieu_de": "Ai cũng tra được",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Hai trăm triệu cấu trúc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sinh viên Việt Nam có dùng được kho AlphaFold không anh?",
+   "loi_en": "Can Vietnamese students use the AlphaFold database?",
+   "tieu_de": "Sinh viên dùng được",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Ai cũng dùng được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, miễn phí, chỉ cần vào trang web, gõ tên protein là xem được hình ba chiều, xoay qua xoay lại.",
+   "loi_en": "Yes, free. Visit the site, type a protein name, and view a rotatable 3D model.",
+   "tieu_de": "Gõ tên là xem",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Ai cũng dùng được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điều này rất quan trọng với những nơi ít tiền cho nghiên cứu. Trước đây muốn có cấu trúc phải có máy móc đắt tiền.",
+   "loi_en": "This matters hugely for underfunded places. Before, structures required expensive equipment.",
+   "tieu_de": "Công bằng hơn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Ai cũng dùng được"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như từ chỗ phải tự in sách, giờ có thư viện miễn phí.",
+   "loi_en": "Like going from printing your own books to a free library.",
+   "tieu_de": "Thư viện miễn phí",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Ai cũng dùng được"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Một công cụ AI tốt, mở cho mọi người, có thể làm cả ngành khoa học tiến nhanh ở khắp nơi, không chỉ ở nước giàu.",
+   "loi_en": "Exactly. A good AI tool open to all can speed up science everywhere, not just in rich countries.",
+   "tieu_de": "Mở cho mọi người",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 08 Ai cũng dùng được"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi tới giải Nobel.",
+   "loi_en": "Then the Nobel.",
+   "tieu_de": "Giải Nobel",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Giải Nobel 2024"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng mười năm 2024, Nobel Hóa học chia đôi. Một nửa cho Demis Hassabis và John Jumper của DeepMind vì AlphaFold.",
+   "loi_en": "October 2024, the Chemistry Nobel was split. Half to DeepMind's Demis Hassabis and John Jumper for AlphaFold.",
+   "tieu_de": "Hassabis và Jumper",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Giải Nobel 2024"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nửa còn lại cho David Baker ở Mỹ, người dùng máy tính để thiết kế protein hoàn toàn mới, chưa từng có trong tự nhiên.",
+   "loi_en": "The other half to David Baker in the US, who uses computers to design entirely new proteins never seen in nature.",
+   "tieu_de": "David Baker",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Giải Nobel 2024"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thiết kế protein mới để làm gì anh?",
+   "loi_en": "Why design new proteins?",
+   "tieu_de": "Thiết kế để làm gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Giải Nobel 2024"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để làm những cỗ máy tí hon theo ý mình: protein chặn virus, protein làm vắc-xin, protein phân hủy nhựa. Đoán hình và thiết kế hình là hai mặt một đồng xu.",
+   "loi_en": "To build custom tiny machines: proteins that block viruses, vaccine proteins, plastic-eating proteins. Predicting and designing are two sides of one coin.",
+   "tieu_de": "Hai mặt đồng xu",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Giải Nobel 2024"
+  },
+  {
+   "giong": "nu",
+   "loi": "AlphaFold đã giúp chữa bệnh chưa anh?",
+   "loi_en": "Has AlphaFold helped cure anything yet?",
+   "tieu_de": "Chữa bệnh chưa",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Giúp y học thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phải nói thật: tới giờ mình chưa kiểm được thuốc nào do AlphaFold tạo ra mà đã được duyệt bán. Làm thuốc mất cả chục năm thử nghiệm.",
+   "loi_en": "Honestly: we haven't verified any AlphaFold-derived drug approved for sale. Drugs take a decade of trials.",
+   "tieu_de": "Chưa có thuốc duyệt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Giúp y học thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng nó đã giúp rất nhiều bước đầu: hiểu cấu trúc protein của ký sinh trùng sốt rét, tìm chỗ bám cho thuốc mới, nghiên cứu enzym phân hủy nhựa.",
+   "loi_en": "But it's helped many early steps: understanding malaria parasite proteins, finding drug binding sites, studying plastic-degrading enzymes.",
+   "tieu_de": "Giúp nhiều bước đầu",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 10 Giúp y học thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là rút ngắn đường đi, chứ chưa phải về đích.",
+   "loi_en": "So it shortens the path, not finishes it.",
+   "tieu_de": "Rút ngắn đường",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Giúp y học thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Và năm 2024 có AlphaFold 3, đoán cả cách protein ôm lấy ADN, ARN và phân tử thuốc. Đó là thứ các nhà làm thuốc cần nhất.",
+   "loi_en": "Exactly. And 2024's AlphaFold 3 predicts how proteins bind DNA, RNA, and drug molecules. That's what drug makers need most.",
+   "tieu_de": "AlphaFold 3",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 10 Giúp y học thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "AlphaFold có chỗ nào chưa giỏi không anh?",
+   "loi_en": "Where does AlphaFold fall short?",
+   "tieu_de": "Chưa giỏi chỗ nào",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Giới hạn của AlphaFold"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Protein trong cơ thể chuyển động, đổi hình khi làm việc. AlphaFold chủ yếu cho một tấm ảnh tĩnh, chưa phải cả đoạn phim.",
+   "loi_en": "Yes. Real proteins move and change shape at work. AlphaFold mostly gives a still photo, not the whole movie.",
+   "tieu_de": "Ảnh tĩnh, chưa là phim",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 11 Giới hạn của AlphaFold"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có những đoạn protein vốn lỏng lẻo, không có hình cố định. Ở đó nó tự báo độ tin thấp, và người dùng phải biết đọc cảnh báo đó.",
+   "loi_en": "Some protein regions are naturally floppy, with no fixed shape. There it reports low confidence, and users must heed that.",
+   "tieu_de": "Đọc cảnh báo độ tin",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Giới hạn của AlphaFold"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy kết quả của nó vẫn cần thí nghiệm kiểm lại?",
+   "loi_en": "So its results still need lab checks?",
+   "tieu_de": "Vẫn cần thí nghiệm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Giới hạn của AlphaFold"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với việc quan trọng như làm thuốc thì luôn cần. AI rút ngắn chỗ phải thử, phòng thí nghiệm xác nhận chỗ đã chọn.",
+   "loi_en": "For high stakes like drugs, always. AI narrows what to test; the lab confirms what's chosen.",
+   "tieu_de": "AI lọc, người xác nhận",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Giới hạn của AlphaFold"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu chuyện AlphaFold dạy mình điều gì khi dùng AI hằng ngày anh?",
+   "loi_en": "What does AlphaFold teach us about everyday AI use?",
+   "tieu_de": "Bài học hằng ngày",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: AI mạnh nhất khi có bài toán rõ, có đáp án kiểm được, có dữ liệu tốt. AlphaFold có đủ cả ba.",
+   "loi_en": "One: AI is strongest with a clear problem, checkable answers, and good data. AlphaFold had all three.",
+   "tieu_de": "Bài rõ, đáp án rõ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: AI tốt biết nói chỗ nào nó không chắc. Hãy đòi công cụ AI của mình làm điều đó.",
+   "loi_en": "Two: good AI says where it's unsure. Demand that of your AI tools.",
+   "tieu_de": "Biết nói không chắc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: AI không thay người, mà làm người đi nhanh hơn. Nhà khoa học vẫn đặt câu hỏi, vẫn kiểm chứng, vẫn chịu trách nhiệm.",
+   "loi_en": "Three: AI doesn't replace people; it speeds them up. Scientists still ask, verify, and own results.",
+   "tieu_de": "Người chịu trách nhiệm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: protein gấp thành hình quyết định việc nó làm, đoán hình là bài toán năm mươi năm, AlphaFold giải được và mở miễn phí hơn hai trăm triệu cấu trúc.",
+   "loi_en": "Recap: a protein's shape decides its job; predicting it was a fifty-year problem; AlphaFold solved it and freely released over 200 million structures.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó mang về Nobel 2024, rút ngắn đường làm thuốc, nhưng chưa thay được thí nghiệm. Đó là AI hữu ích đúng nghĩa.",
+   "loi_en": "It earned a 2024 Nobel and speeds drug discovery, but doesn't replace experiments. That's truly useful AI.",
+   "tieu_de": "AI hữu ích đúng nghĩa",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn tìm bài toán rõ ràng để AI giúp thật thì nhờ ai anh?",
+   "loi_en": "Who helps a business find clear problems where AI truly helps?",
+   "tieu_de": "Tìm bài toán rõ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp tìm việc có đầu ra kiểm được, đủ dữ liệu, để AI làm nhanh mà người vẫn kiểm soát. Tìm CoreSol nha.",
+   "loi_en": "CoreSol finds tasks with checkable outputs and enough data, so AI speeds them up while people stay in control. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình kể chuyện DeepMind và giấc mơ AGI, từ cờ vây tới protein. Hẹn gặp lại.",
+   "loi_en": "Next: DeepMind and the AGI dream, from Go to proteins. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

@@ -1,0 +1,741 @@
+{
+ "ten": "Vì sao dân làm việc chuyển sang Claude",
+ "so_de": 42,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "13-san-dau"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "VÌ SAO DÂN LÀM VIỆC",
+ "dong_duoi": "CHUYỂN SANG CLAUDE",
+ "can_cu": [
+  {
+   "tieu_de": "Vì Sao Mình Bỏ ChatGPT Sang Claude",
+   "kenh": "Nhật Anh AI",
+   "link": "https://www.youtube.com/watch?v=vNFhXoBeDt0",
+   "luot_xem": 224060,
+   "phut": 30,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Hướng Dẫn Toàn Diện Về Claude AI Cho Người Mới",
+   "kenh": "Metics Media",
+   "link": "https://www.youtube.com/watch?v=9oJySubZRSA",
+   "luot_xem": 3700627,
+   "phut": 60,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "VentureBeat 16/09/2026: Anthropic gộp Cowork vào Claude chat (Pro, Max trước; Team, Free sau); ra mắt Claude Docs và Claude Slides (beta); Claude Code vẫn tách riêng; Claude đọc tệp, dùng connector, duyệt web, chạy việc nhiều bước, mặc định xin phép trước khi làm",
+   "nguon": "https://venturebeat.com/technology/anthropic-is-killing-off-cowork-and-folding-it-into-claude-launching-claude-docs-and-claude-slides"
+  },
+  {
+   "y": "Giá gói Claude đọc ngày 03/12/2026: Pro 20 USD (17 USD nếu trả năm), Max 100 USD, Ultra 200 USD",
+   "nguon": "https://endless.app/blog/ai-subscription-prices"
+  },
+  {
+   "y": "Claude: quản lý bộ nhớ (memory) trong ứng dụng",
+   "nguon": "https://support.claude.com/en/articles/12138966-managing-memory"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không quảng cáo một chiều: nêu cả điểm yếu (giới hạn lượt dùng, tạo ảnh không phải thế mạnh). Tên tính năng đổi nhanh, kiểm lại trong ứng dụng 12/2026 trước khi dựng. Video căn cứ: Nhật Anh AI, Metics Media.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, mấy tháng nay em thấy nhiều người làm nội dung, làm lập trình, làm văn phòng nói bỏ ChatGPT sang Claude. Có gì đặc biệt vậy anh?",
+   "loi_en": "Lately many content creators, programmers and office workers say they're leaving ChatGPT for Claude. What's special?",
+   "tieu_de": "Vì sao chuyển",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi hay, và mình sẽ trả lời công bằng. Claude có những điểm mạnh rõ ràng với một số kiểu việc, nhưng cũng có điểm yếu. Không phải ai chuyển cũng đúng.",
+   "loi_en": "Good question; let's be fair. Claude has clear strengths for some kinds of work, but also weaknesses. Not everyone who switches is right.",
+   "tieu_de": "Trả lời công bằng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Claude là của hãng nào vậy anh?",
+   "loi_en": "Who makes Claude?",
+   "tieu_de": "Claude của ai",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Claude do Anthropic làm, một công ty AI ở Mỹ, lập năm 2021 bởi một nhóm từng làm ở OpenAI. Hãng tập trung vào an toàn AI và khách doanh nghiệp.",
+   "loi_en": "Claude is made by Anthropic, a US AI company founded in 2021 by people who previously worked at OpenAI. It focuses on AI safety and business customers.",
+   "tieu_de": "Hãng Anthropic",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình xem năm lý do người ta hay nhắc khi chuyển, mỗi lý do kèm một ví dụ, và một phần nói thật về điểm yếu.",
+   "loi_en": "Today: five reasons people cite for switching, each with an example, plus an honest section on weaknesses.",
+   "tieu_de": "Năm lý do, điểm yếu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lý do đầu tiên là gì anh?",
+   "loi_en": "First reason?",
+   "tieu_de": "Lý do thứ nhất",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Lý do 1: viết dài tự nhiên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết dài tự nhiên. Nhiều người dùng nhận xét văn Claude ít sáo rỗng, ít câu kiểu tóm lại, tóm lại, và giữ được giọng văn qua một bài dài.",
+   "loi_en": "Natural long-form writing. Many users say Claude's prose has fewer clichés, less filler, and keeps a consistent voice across a long piece.",
+   "tieu_de": "Văn ít sáo rỗng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Lý do 1: viết dài tự nhiên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ, em đưa ba bài em từng viết, nhờ viết bài thứ tư cùng giọng. Claude thường bắt giọng khá sát, kể cả cách xưng hô tiếng Việt.",
+   "loi_en": "Example: give three pieces you wrote, ask for a fourth in the same voice. Claude often matches closely, even Vietnamese address forms.",
+   "tieu_de": "Bắt giọng người viết",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Lý do 1: viết dài tự nhiên"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng cái này chủ quan quá anh?",
+   "loi_en": "Isn't that too subjective?",
+   "tieu_de": "Có chủ quan không",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Lý do 1: viết dài tự nhiên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, văn phong là chủ quan. Có người lại thích văn ChatGPT hơn. Nên cách đúng là đưa cùng một yêu cầu cho cả hai rồi tự chọn.",
+   "loi_en": "Yes, style is subjective. Some prefer ChatGPT's. The right way is giving both the same prompt and choosing yourself.",
+   "tieu_de": "Đưa cùng yêu cầu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Lý do 1: viết dài tự nhiên"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lý do thứ hai?",
+   "loi_en": "Second reason?",
+   "tieu_de": "Lý do thứ hai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Lý do 2: lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lập trình. Claude được giới lập trình dùng rất nhiều, nhất là công cụ Claude Code chạy ngay trong máy tính, đọc cả dự án rồi sửa nhiều tệp một lúc.",
+   "loi_en": "Coding. Programmers use Claude heavily, especially Claude Code, which runs on your computer, reads the whole project and edits many files at once.",
+   "tieu_de": "Claude Code",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Lý do 2: lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khác với dán từng đoạn mã vào khung chat, công cụ này hiểu cả cấu trúc dự án, chạy thử, thấy lỗi rồi tự sửa tiếp.",
+   "loi_en": "Unlike pasting snippets into chat, it understands the project structure, runs tests, sees errors and keeps fixing.",
+   "tieu_de": "Hiểu cả dự án",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 03 Lý do 2: lập trình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người không biết lập trình có dùng được không anh?",
+   "loi_en": "Can non-programmers use it?",
+   "tieu_de": "Không biết code?",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 03 Lý do 2: lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dùng được cho việc nhỏ, và tập sau mình sẽ bàn kỹ. Nhưng với phần mềm nghiêm túc, vẫn cần người hiểu mã kiểm lại.",
+   "loi_en": "For small things, yes, and we'll cover it next time. But serious software still needs someone who understands code to review it.",
+   "tieu_de": "Việc nhỏ thì được",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Lý do 2: lập trình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lý do thứ ba?",
+   "loi_en": "Third reason?",
+   "tieu_de": "Lý do thứ ba",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm việc với tệp và dự án. Em tạo một dự án, bỏ vào tài liệu công ty, quy định, mẫu báo cáo.",
+   "loi_en": "Working with files and projects. Create a project, add company docs, policies, report templates.",
+   "tieu_de": "Kho tài liệu chung",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mọi cuộc trò chuyện trong dự án đó đều dùng chung kho tài liệu.",
+   "loi_en": "Every chat in that project shares the library.",
+   "tieu_de": "Kho tài liệu chung",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ, phòng kinh doanh tạo dự án chứa bảng giá và câu hỏi thường gặp. Ai trong nhóm hỏi cũng nhận câu trả lời theo đúng tài liệu đó.",
+   "loi_en": "Example: sales creates a project with the price list and FAQs. Anyone on the team gets answers based on those documents.",
+   "tieu_de": "Ví dụ phòng kinh doanh",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "ChatGPT cũng có dự án mà anh?",
+   "loi_en": "ChatGPT has projects too.",
+   "tieu_de": "ChatGPT cũng có",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, các hãng học nhau rất nhanh. Khác biệt nằm ở chi tiết: đọc được tài liệu dài tới đâu, trả lời có bám tài liệu không.",
+   "loi_en": "Right, companies copy each other fast. The difference is in details: how long a document it reads, how closely it sticks to it.",
+   "tieu_de": "Các hãng học nhau",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em nên thử với tài liệu thật của mình.",
+   "loi_en": "Test with your real files.",
+   "tieu_de": "Các hãng học nhau",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Lý do 3: làm việc với tệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lý do thứ tư?",
+   "loi_en": "Fourth reason?",
+   "tieu_de": "Lý do thứ tư",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ tháng 9 năm 2026, Anthropic gộp chế độ làm việc nhiều bước vào thẳng Claude.",
+   "loi_en": "Since September 2026, Anthropic merged its multi-step work mode into Claude itself.",
+   "tieu_de": "Một khung, nhiều việc",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giờ trong một khung chat, Claude có thể đọc tệp, nối với các dịch vụ khác, duyệt web và chạy việc dài.",
+   "loi_en": "In one chat, Claude can read files, connect to services, browse and run long tasks.",
+   "tieu_de": "Một khung, nhiều việc",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hãng cũng ra mắt Claude Docs để viết tài liệu cùng nhau và Claude Slides để làm bài trình chiếu, đều đang ở bản thử nghiệm.",
+   "loi_en": "They also launched Claude Docs for collaborative documents and Claude Slides for presentations, both in beta.",
+   "tieu_de": "Docs và Slides",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mặc định, Claude xin phép trước khi làm việc gì có tác động thật. Em có thể cho nó làm tiếp, chỉ dừng lại khi cần em xem kỹ.",
+   "loi_en": "By default Claude asks permission before taking real actions. You can let it continue, stopping only when you need to review closely.",
+   "tieu_de": "Xin phép trước khi làm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe giống có thêm một trợ lý văn phòng hả anh?",
+   "loi_en": "Sounds like an extra office assistant?",
+   "tieu_de": "Trợ lý văn phòng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như vậy, với việc như gom số liệu từ nhiều tệp thành báo cáo, hay soạn bài trình chiếu từ ghi chú. Nhưng em vẫn là người duyệt cuối.",
+   "loi_en": "Pretty much, for things like pulling data from many files into a report, or turning notes into slides. But you're still the final reviewer.",
+   "tieu_de": "Em duyệt cuối",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Lý do 4: một Claude làm nhiều việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lý do thứ năm?",
+   "loi_en": "Fifth reason?",
+   "tieu_de": "Lý do thứ năm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Lý do 5: nối với công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kết nối. Claude nối được với nhiều dịch vụ như lịch, email, ổ lưu trữ, công cụ quản lý công việc, qua một chuẩn mở tên MCP do chính Anthropic khởi xướng.",
+   "loi_en": "Connections. Claude connects to services like calendar, email, storage, task tools, via an open standard called MCP that Anthropic started.",
+   "tieu_de": "Chuẩn kết nối MCP",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Lý do 5: nối với công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn này giờ nhiều hãng khác cũng dùng. Lợi ích là một công cụ viết theo chuẩn có thể nối với nhiều trợ lý AI khác nhau.",
+   "loi_en": "Many other companies now use this standard too. The benefit: one tool built to the standard connects to many AI assistants.",
+   "tieu_de": "Nhiều hãng cùng dùng",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Lý do 5: nối với công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nối nhiều vậy có sợ lộ dữ liệu không anh?",
+   "loi_en": "Isn't connecting so much a data risk?",
+   "tieu_de": "Có sợ lộ dữ liệu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Lý do 5: nối với công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và em nên cẩn thận. Chỉ nối những gì cần, xem kỹ quyền nó xin, và với tài khoản công ty thì hỏi người quản trị trước.",
+   "loi_en": "Yes, be careful. Connect only what you need, review the permissions, and ask your admin first for company accounts.",
+   "tieu_de": "Chỉ nối thứ cần",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Lý do 5: nối với công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh kể thử một ngày làm việc thật dùng Claude xem nó ra sao.",
+   "loi_en": "Walk me through a real workday with Claude.",
+   "tieu_de": "Một ngày làm việc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sáng, chị trưởng phòng mở dự án của phòng, nhờ Claude đọc ba email khách gửi đêm qua và soạn nháp trả lời theo bảng giá trong dự án.",
+   "loi_en": "Morning: the manager opens her team project, asks Claude to read three overnight client emails and draft replies using the price list.",
+   "tieu_de": "Buổi sáng: email",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chị sửa vài chữ rồi gửi.",
+   "loi_en": "She edits a few words and sends.",
+   "tieu_de": "Buổi sáng: email",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trưa, chị đưa bảng doanh số tháng, nhờ Claude tính tăng giảm từng mặt hàng và vẽ biểu đồ. Chị kiểm lại hai con số tổng bằng bảng tính gốc.",
+   "loi_en": "Noon: she uploads monthly sales, asks Claude for item-level changes and a chart. She checks two totals against the original spreadsheet.",
+   "tieu_de": "Buổi trưa: số liệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chiều, chị nhờ Claude biến ghi chú cuộc họp thành bài trình chiếu mười trang để báo cáo sếp. Chị sắp lại thứ tự, thêm hai ý của mình.",
+   "loi_en": "Afternoon: she turns meeting notes into a ten-slide deck for her boss. She reorders slides and adds two of her own points.",
+   "tieu_de": "Chiều: trình chiếu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe thì nhanh, nhưng chị ấy vẫn sửa và kiểm mỗi bước.",
+   "loi_en": "Sounds fast, but she still edits and checks each step.",
+   "tieu_de": "Vẫn sửa và kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác, và đó là cách dùng đúng. AI làm phần nháp tốn sức, người làm phần quyết định và chịu trách nhiệm. Thời gian tiết kiệm nằm ở phần nháp.",
+   "loi_en": "Exactly, and that's the right way. AI does the laborious drafting; the human decides and is accountable. Time is saved on the drafts.",
+   "tieu_de": "Người quyết định",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Một ngày làm việc với Claude"
+  },
+  {
+   "giong": "nu",
+   "loi": "Claude có nhớ em là ai qua các lần chat không anh?",
+   "loi_en": "Does Claude remember me across chats?",
+   "tieu_de": "Claude có nhớ không",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có phần bộ nhớ em bật hoặc tắt được, và xem, sửa, xóa từng thứ nó nhớ.",
+   "loi_en": "There's memory you can turn on or off, and view, edit, delete.",
+   "tieu_de": "Bộ nhớ bật tắt được",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngoài ra có chỉ dẫn riêng để dặn cách trả lời, như ngắn gọn, xưng em gọi anh.",
+   "loi_en": "There are also custom instructions for answer style, like brevity or Vietnamese address forms.",
+   "tieu_de": "Bộ nhớ bật tắt được",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mẹo hay là để thông tin chung trong chỉ dẫn, còn tài liệu theo việc thì để trong dự án. Như vậy không bị lẫn chuyện công ty với chuyện riêng.",
+   "loi_en": "A good tip: general info in instructions, task documents in projects. That keeps work and personal matters separate.",
+   "tieu_de": "Chung và theo việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thế có nên để nó nhớ thông tin khách hàng không anh?",
+   "loi_en": "Should it remember customer information?",
+   "tieu_de": "Nhớ thông tin khách?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không nên với tài khoản cá nhân. Thông tin khách để trong gói doanh nghiệp có quản trị, và chỉ đưa phần cần cho việc đang làm.",
+   "loi_en": "Not on personal accounts. Keep customer info in a managed business plan, and only share what the current task needs.",
+   "tieu_de": "Không để ở nick riêng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Bộ nhớ và chỉ dẫn riêng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy Claude có điểm yếu gì anh?",
+   "loi_en": "So what are Claude's weaknesses?",
+   "tieu_de": "Điểm yếu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Điểm yếu nói thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thứ nhất là giới hạn lượt dùng. Người dùng nhiều, nhất là lập trình cả ngày, hay than chạm giới hạn của gói thường và phải lên gói đắt hơn.",
+   "loi_en": "First, usage limits. Heavy users, especially all-day coders, often complain about hitting limits on the standard plan and upgrading.",
+   "tieu_de": "Giới hạn lượt dùng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Điểm yếu nói thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thứ hai, tạo ảnh không phải thế mạnh của Claude. Nếu việc của em là làm hình nhiều, ChatGPT hay Gemini có công cụ tạo ảnh mạnh hơn.",
+   "loi_en": "Second, image generation isn't Claude's strength. If you make lots of images, ChatGPT or Gemini have stronger image tools.",
+   "tieu_de": "Tạo ảnh chưa mạnh",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Điểm yếu nói thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thứ ba, nếu công ty em sống trong Gmail và Google Drive, Gemini nằm sẵn ở đó, tiện hơn. Chuyển hãng chỉ vì người khác chuyển là sai lý do.",
+   "loi_en": "Third, if your company lives in Gmail and Google Drive, Gemini is already there and more convenient. Switching because others did is the wrong reason.",
+   "tieu_de": "Đừng theo phong trào",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Điểm yếu nói thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giá Claude bao nhiêu anh?",
+   "loi_en": "How much is Claude?",
+   "tieu_de": "Giá Claude",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Giá các gói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có bản miễn phí giới hạn. Gói Pro khoảng 20 đô một tháng, rẻ hơn chút nếu trả theo năm.",
+   "loi_en": "There's a limited free tier. Pro is about 20 dollars a month, slightly less yearly.",
+   "tieu_de": "Các gói từ miễn phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Giá các gói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gói Max khoảng 100 đô và Ultra khoảng 200 đô cho người dùng rất nhiều.",
+   "loi_en": "Max is about 100 and Ultra about 200 for heavy users.",
+   "tieu_de": "Các gói từ miễn phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Giá các gói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là giá đọc đầu tháng 12 năm 2026, ở Việt Nam có thể khác do thuế. Lời khuyên: dùng bản miễn phí một tuần với việc thật rồi mới trả tiền.",
+   "loi_en": "Those are early December 2026 prices; Vietnam may differ due to tax. Advice: use the free tier for a week on real work before paying.",
+   "tieu_de": "Thử một tuần rồi trả",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Giá các gói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu em quyết chuyển thì làm sao cho êm anh?",
+   "loi_en": "If I decide to switch, how do I do it smoothly?",
+   "tieu_de": "Chuyển cho êm",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 11 Chuyển sang thế nào cho êm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một, chép chỉ dẫn riêng em từng ghi bên ChatGPT sang phần cài đặt của Claude. Bước hai, gom tài liệu hay dùng vào một dự án.",
+   "loi_en": "Step one, copy your custom instructions from ChatGPT into Claude's settings. Step two, gather frequently used documents into a project.",
+   "tieu_de": "Chép dặn, gom tệp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Chuyển sang thế nào cho êm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước ba, đừng hủy gói cũ ngay. Dùng song song một tháng, việc nào bên nào làm tốt hơn thì ghi lại. Cuối tháng mới quyết.",
+   "loi_en": "Step three, don't cancel your old plan right away. Run both for a month, note which does each task better. Decide at month's end.",
+   "tieu_de": "Song song một tháng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Chuyển sang thế nào cho êm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có khi nào em nên giữ cả hai không?",
+   "loi_en": "Should I ever keep both?",
+   "tieu_de": "Giữ cả hai?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Chuyển sang thế nào cho êm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, nếu việc của em vừa viết vừa làm hình nhiều. Nhưng phần lớn người dùng chỉ cần một gói chính, bản miễn phí bên còn lại để so chéo.",
+   "loi_en": "Yes, if you both write and make lots of images. But most need one main plan, with the other's free tier for cross-checking.",
+   "tieu_de": "Một gói chính đủ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chuyển sang thế nào cho êm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Công ty nhỏ có nên dùng Claude cho cả nhóm không anh?",
+   "loi_en": "Should a small company use Claude for the whole team?",
+   "tieu_de": "Cả nhóm dùng Claude",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Dùng cho doanh nghiệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có gói nhóm và doanh nghiệp, với cam kết không dùng dữ liệu để huấn luyện và có trang quản trị. Hợp với công ty có nhiều tài liệu, quy trình cần làm theo.",
+   "loi_en": "There are team and enterprise plans, with a no-training commitment and admin controls. Good for companies with many documents and processes.",
+   "tieu_de": "Gói nhóm, doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Dùng cho doanh nghiệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng mua gói chỉ là bước đầu. Cái khó là dạy nhân viên dùng đúng, dựng sẵn dự án cho từng phòng, và có người chịu trách nhiệm kiểm kết quả.",
+   "loi_en": "But buying is just step one. The hard part is training staff, setting up projects per department, and having someone accountable for checking output.",
+   "tieu_de": "Mua gói mới là đầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Dùng cho doanh nghiệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: người ta chuyển sang Claude vì viết dài tự nhiên, lập trình mạnh, làm việc với tệp và dự án tốt, giờ làm được nhiều việc trong một khung chat.",
+   "loi_en": "Recap: people switch for natural long writing, strong coding, good file and project work, and now multi-step work in one chat.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng nó có giới hạn lượt dùng và tạo ảnh chưa mạnh. Chọn theo việc của em, dùng song song một tháng rồi mới quyết.",
+   "loi_en": "But it has usage limits and weaker image generation. Choose by your work, run both for a month, then decide.",
+   "tieu_de": "Chọn theo việc của em",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dựng sẵn dự án AI cho từng phòng ban thì nhờ ai anh?",
+   "loi_en": "Who helps businesses set up AI projects per department?",
+   "tieu_de": "Dựng AI cho phòng ban",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp dựng trợ lý AI cho từng phòng, gom tài liệu đúng chỗ, dạy nhân viên dùng và có bước kiểm kết quả. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds per-department AI assistants, organizes documents, trains staff and adds review steps. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình thử NotebookLM, trợ lý nghiên cứu chỉ nói điều có trong tài liệu. Hẹn gặp lại.",
+   "loi_en": "Next: NotebookLM, the research assistant that only says what's in your documents. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

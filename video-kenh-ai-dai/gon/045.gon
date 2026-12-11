@@ -1,0 +1,122 @@
+!so_de=45
+!phong_cach=05-ban-ve-ky-thuat
+!phu=09-giao-dien-ung-dung,15-ky-thuat-3d
+!tren=DÂY CHUYỀN CHẠY
+!duoi=KHI BẠN NGỦ
+!kiem=n8n: công cụ tự động hóa quy trình dạng nút kéo thả, tự cài trên máy chủ riêng được, có nút AI Agent|https://docs.n8n.io/
+!kiem=n8n thành lập năm 2019 tại Berlin, giấy phép fair-code (Sustainable Use License)|https://docs.n8n.io/sustainable-use-license/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá gói (hay đổi). Quy trình trong clip là ví dụ minh họa; kiểm tên nút theo bản n8n 12/2026 trước khi dựng.
+@Mở đầu
+Q|Anh ơi, em nghe dân công nghệ khen n8n hoài. Nó là cái gì vậy anh?|Tech folks keep praising n8n. What is it?|n8n là gì?|chip-ai,bong-den
+A|Là công cụ lắp quy trình tự động bằng cách nối các khối với nhau, như lắp lego. Lắp xong, nó chạy cả khi em ngủ.|A tool to build automations by connecting blocks, like Lego. Once built, it runs while you sleep.|Lắp như lego|tay
+Q|Chạy cả khi em ngủ, nghe sướng ghê.|Running while I sleep, sounds great.|Chạy khi ngủ|mat-troi
+A|Sướng nếu lắp đúng. Lắp sai thì nó cũng sai suốt đêm mà không ai biết.|Great if built right. Built wrong, it errs all night unnoticed.|Sai suốt đêm|khien
+Q|Hôm nay anh dạy em lắp một dây chuyền thật nha.|Teach me to build a real one today.|Lắp dây chuyền thật|muc-tieu
+A|Được. Mình lắp dây chuyền xử lý đơn hàng cho một cửa hàng online, từng khối một, rồi thêm AI vào giữa.|Sure. An order-handling line for an online shop, block by block, then add AI in the middle.|Dây chuyền đơn hàng|cua-hang
+Q|Em không biết code có làm được không?|Can I do it without coding?|Không biết code?|nguoi
+A|Phần lớn làm được bằng kéo thả. Chỗ nào khó mới cần vài dòng lệnh, giờ AI cũng viết hộ được.|Mostly drag and drop. Hard spots need a few lines, which AI can write now.|Phần lớn kéo thả|tay
+@n8n khác gì công cụ khác
+Q|Có nhiều công cụ kiểu này mà, sao người ta thích n8n?|There are many such tools. Why n8n?|Sao chọn n8n?|bong-den
+A|Một điểm lớn: em tự cài được lên máy chủ của mình. Dữ liệu nằm ở nhà mình, không phải đi qua bên khác.|A big one: you can self-host it. Data stays at home, not passing through others.|Tự cài được|toa-nha
+Q|Cái đó quan trọng với dữ liệu khách hàng.|That matters for customer data.|Quan trọng cho dữ liệu|khien
+A|Đúng. Điểm thứ hai: có sẵn hàng trăm khối nối với ứng dụng quen như email, bảng tính, nhiều ứng dụng nhắn tin.|Right. Second: hundreds of ready blocks for familiar apps like email, spreadsheets, messaging.|Hàng trăm khối|ghim
+Q|Còn điểm ba?|Third?|Điểm ba|ghim
+A|Có khối tác tử AI, gắn mô hình ngôn ngữ vào giữa quy trình. Người ta dùng nó dựng tác tử khá nhiều.|An AI agent block that plugs a language model into the flow. Widely used for building agents.|Khối tác tử AI|chip-ai
+Q|n8n có lâu chưa anh?|How old is n8n?|Có lâu chưa?|dong-ho
+A|Ra đời năm 2019 ở Berlin. Giấy phép của nó cho dùng nội bộ thoải mái, nhưng có điều kiện nếu đem bán lại.|Founded in 2019 in Berlin. Its license allows free internal use, with conditions for resale.|Ra đời 2019|toa-nha|2019
+@Ba loại khối
+Q|Một quy trình có những loại khối nào anh?|What kinds of blocks are there?|Các loại khối|cau-thang
+A|Ba loại chính. Khối kích hoạt: cái gì làm quy trình bắt đầu.|Three main kinds. Trigger: what starts it.|Khối kích hoạt|ten-lua|3 loại
+Q|Như có đơn mới, có email tới?|Like a new order or email?|Đơn mới, email tới|dien-thoai
+A|Đúng, hoặc tới giờ hẹn, hoặc ai đó điền form. Loại hai: khối hành động, làm một việc cụ thể.|Yes, or a schedule, or a form. Type two: action blocks doing one specific thing.|Khối hành động|tay
+Q|Loại ba?|Type three?|Loại ba|ghim
+A|Khối điều khiển: rẽ nhánh theo điều kiện, lặp qua danh sách, chờ, gộp dữ liệu. Nó là bộ não của dây chuyền.|Control blocks: branch on conditions, loop lists, wait, merge. The line's brain.|Khối điều khiển|chip-ai
+Q|Dữ liệu chạy từ khối này sang khối kia?|Data flows block to block?|Dữ liệu chạy qua|cau-thang
+A|Đúng. Mỗi khối nhận dữ liệu từ khối trước, xử lý, chuyền tiếp. Như băng chuyền trong nhà máy.|Yes. Each takes the previous block's data, processes it, passes it on. Like a factory belt.|Như băng chuyền|may
+@Lắp khối một và hai
+Q|Bắt đầu lắp nha anh. Khối đầu tiên?|Let's build. First block?|Khối đầu|ten-lua
+A|Khối kích hoạt: khi trang bán hàng có đơn mới. Trang bán hàng gửi thông tin đơn sang n8n.|Trigger: a new order on the store. The store sends the order data to n8n.|Kích hoạt: đơn mới|cua-hang
+Q|Thông tin đơn gồm gì?|What's in the order data?|Đơn gồm gì?|trang
+A|Tên khách, số điện thoại để giao hàng, món hàng, số lượng, địa chỉ, ghi chú.|Name, delivery phone, items, quantities, address, notes.|Thông tin đơn|ghim
+Q|Khối hai?|Block two?|Khối hai|ghim
+A|Ghi đơn vào bảng tính chung, để cả đội thấy. Một khối hành động là xong.|Log the order to a shared spreadsheet for the team. One action block.|Ghi vào bảng tính|bieu-do
+Q|Chỉ vậy đã đỡ được việc chép tay.|That alone ends manual copying.|Đỡ chép tay|tay
+A|Đúng. Nhiều cửa hàng chỉ cần tới đây là đã đỡ mỗi ngày nửa tiếng.|Right. Many shops save half an hour a day with just this.|Đỡ nửa tiếng|dong-ho
+@Lắp khối ba và bốn
+Q|Khối ba?|Block three?|Khối ba|ghim
+A|Khối rẽ nhánh: đơn trên hai triệu thì đi đường riêng, cần người gọi xác nhận. Đơn nhỏ đi thẳng.|A branch: orders over two million go a separate way with a confirmation call. Small ones go straight.|Rẽ nhánh theo giá|cau-thang
+Q|Sao đơn lớn phải gọi?|Why call for big orders?|Sao gọi đơn lớn?|bong-den
+A|Đơn lớn mà là đơn ảo thì thiệt hại lớn. Một cuộc gọi chặn được phần lớn đơn ảo.|A fake big order costs a lot. One call stops most fakes.|Chặn đơn ảo|khien
+Q|Khối bốn?|Block four?|Khối bốn|ghim
+A|Gửi tin nhắn xác nhận cho khách đơn nhỏ: cảm ơn, tóm tắt đơn, thời gian giao dự kiến.|Send small-order customers a confirmation: thanks, summary, expected delivery.|Tin xác nhận|dien-thoai
+Q|Còn đơn lớn thì sao?|And big orders?|Đơn lớn thì sao?|tien
+A|Nhánh đơn lớn gửi tin cho nhân viên phụ trách: có đơn lớn, gọi xác nhận trong ba mươi phút.|The big-order branch alerts staff: big order, confirm within thirty minutes.|Báo nhân viên gọi|nguoi
+@Thêm AI vào giữa
+Q|Giờ thêm AI vào đâu anh?|Where does AI go?|Thêm AI ở đâu?|chip-ai
+A|Vào chỗ cần đọc hiểu chữ: phần ghi chú của khách. Có khi khách ghi giao giờ hành chính, có khi ghi đổi màu.|Where text needs understanding: customer notes. Like office-hours delivery, or a color change.|Đọc ghi chú khách|trang
+Q|Ghi chú lộn xộn, luật không bắt được.|Messy notes defeat rules.|Luật không bắt được|khien
+A|Đúng. Khối AI đọc ghi chú, xếp vào một trong bốn nhãn: giờ giao, đổi hàng, hỏi thêm, không có gì.|Right. The AI block reads notes and tags one of four labels: delivery time, change, question, nothing.|Xếp bốn nhãn|ghim|4 nhãn
+Q|Chỉ xếp nhãn, không làm gì khác?|Only labels, nothing else?|Chỉ xếp nhãn|bong-den
+A|Chỉ xếp nhãn. Việc hẹp thì AI ít sai, dễ kiểm. Nhãn đổi hàng thì quy trình báo nhân viên xử lý.|Only labels. Narrow jobs mean few errors and easy checks. Change requests alert staff.|Việc hẹp ít sai|khien
+Q|Có cho AI tự sửa đơn luôn được không?|Can AI edit the order itself?|AI tự sửa đơn?|tay
+A|Lúc đầu thì không. Sửa đơn là đụng tiền, đụng hàng. Để người làm, chạy ổn vài tháng rồi tính.|Not at first. Edits touch money and stock. People do it; reconsider after months of stability.|Để người làm|nguoi
+@Lắp khối báo lỗi
+Q|Lỡ khối nào hỏng giữa đêm thì sao anh?|What if a block fails at night?|Hỏng giữa đêm|khien
+A|Đây là khối mà người mới hay quên nhất: quy trình báo lỗi. Có khối nào hỏng, nó tự nhắn người phụ trách.|The block beginners forget most: error handling. If anything fails, it messages the owner.|Khối báo lỗi|dien-thoai
+Q|Không có khối này thì sao?|Without it?|Không có thì sao?|bong-den
+A|Thì sáng ra mới phát hiện cả đêm không đơn nào được xác nhận. Khách gọi hỏi, mình không biết gì.|You'd find in the morning that no orders were confirmed overnight. Customers call, you know nothing.|Sáng mới biết|dong-ho
+Q|Vậy khối báo lỗi phải có từ ngày đầu.|So error alerts from day one.|Có từ ngày đầu|muc-tieu
+A|Bắt buộc. Và mỗi tuần mở nhật ký chạy ra xem: bao nhiêu lần chạy, bao nhiêu lần lỗi, lỗi ở đâu.|Mandatory. And weekly, review run logs: runs, failures, where.|Xem nhật ký mỗi tuần|bieu-do
+@Chạy thử trước khi chạy thật
+Q|Lắp xong là bật luôn hả anh?|Switch it on right after building?|Bật luôn?|ten-lua
+A|Chưa. Chạy thử với mười đơn giả, đủ kiểu: đơn nhỏ, đơn lớn, ghi chú lạ, thiếu địa chỉ.|Not yet. Test ten fake orders of every kind: small, big, odd notes, missing address.|Thử mười đơn giả|trang|10 đơn
+Q|Thiếu địa chỉ thì quy trình làm gì?|What happens with no address?|Thiếu địa chỉ|khien
+A|Đó là chỗ hay vỡ. Phải có nhánh riêng: thiếu thông tin thì báo người, không gửi xác nhận sai.|That's where things break. Need a branch: missing info alerts a person, no wrong confirmation.|Nhánh thiếu thông tin|cau-thang
+Q|Thử đủ kiểu rồi mới bật.|Test every case, then switch on.|Thử đủ rồi bật|muc-tieu
+A|Đúng. Tuần đầu bật song song với cách làm tay, so kết quả mỗi tối. Khớp rồi mới bỏ cách cũ.|Right. Week one, run alongside the manual way, compare nightly. Drop the old way once they match.|Chạy song song|bieu-do
+@Ví dụ một tiệm nhỏ
+Q|Anh cho một ví dụ thật cụ thể đi, kiểu một tiệm nhỏ thì dùng n8n làm gì?|Give a concrete example: what would a small shop do with n8n?|Ví dụ tiệm nhỏ|cua-hang
+A|Lấy một tiệm bán đồ online. Mỗi ngày có vài chục tin nhắn hỏi giá, hỏi hàng, hỏi giờ mở cửa.|Take an online shop. Every day dozens of messages ask about price, stock, opening hours.|Vài chục tin mỗi ngày|dien-thoai
+Q|Rồi dây chuyền sẽ làm gì với mấy tin đó?|And what does the line do with them?|Dây chuyền làm gì|cau-thang
+A|Khối kích hoạt bắt tin mới. Khối AI đọc và xếp loại: hỏi giá, khiếu nại, hay đặt hàng.|The trigger catches new messages. The AI block reads and sorts: price question, complaint, or order.|Đọc và xếp loại|chip-ai
+A|Hỏi giá thì tra bảng giá rồi soạn sẵn câu trả lời. Khiếu nại thì báo ngay cho chủ tiệm.|Price questions get a lookup and a drafted reply. Complaints alert the owner right away.|Mỗi loại một đường|ghim
+A|Đặt hàng thì ghi vào bảng tính, kèm tên, món, địa chỉ, để người đóng gói làm theo.|Orders go into a spreadsheet with name, item, address, for the packer to follow.|Ghi vào bảng tính|bieu-do
+Q|Vậy chủ tiệm còn phải làm gì không anh?|So what does the owner still do?|Chủ tiệm còn làm gì|nguoi
+A|Còn chứ. Chủ tiệm duyệt câu trả lời nhạy cảm, xử lý khiếu nại, và xem báo cáo cuối ngày.|Yes. The owner approves sensitive replies, handles complaints, and reads the end-of-day report.|Người vẫn quyết|tim
+A|Máy làm phần lặp lại, người giữ phần cần phán đoán. Đó là cách chia việc an toàn nhất.|Machines do the repetition, people keep the judgment. That's the safest split.|Máy lặp, người quyết|tay
+@Báo cáo tự gửi mỗi sáng
+Q|Anh nhắc báo cáo cuối ngày. Cái đó n8n làm được luôn hả?|You mentioned a daily report. n8n can do that too?|Báo cáo tự gửi|bieu-do
+A|Được. Kích hoạt theo giờ, ví dụ bảy giờ sáng. Dây chuyền tự chạy dù không ai bấm.|Yes. A schedule trigger, say 7 a.m. The line runs without anyone pressing a button.|Kích hoạt theo giờ|dong-ho
+A|Khối đầu đọc số đơn hôm qua, khối sau cộng doanh thu, khối AI viết ba dòng nhận xét.|The first block reads yesterday's orders, the next sums revenue, the AI block writes three lines of notes.|Đọc, cộng, nhận xét|chip-ai
+A|Khối cuối gửi tin nhắn cho chủ tiệm. Uống cà phê là đã biết hôm qua bán ra sao.|The last block messages the owner. By coffee time they know how yesterday went.|Biết số từ sáng|mat-troi
+Q|Nhưng AI viết nhận xét có sai không anh?|But can the AI notes be wrong?|AI có sai không|khien
+A|Có thể. Nên con số phải lấy thẳng từ dữ liệu, AI chỉ được diễn giải, không được tự đặt ra số.|It can. So the numbers must come straight from the data; the AI may only interpret, never invent numbers.|Số lấy từ dữ liệu|khien
+A|Đây là nguyên tắc quan trọng: tính toán để khối thường làm, AI chỉ làm phần chữ.|Key principle: let normal blocks calculate, AI handles only the words.|Máy tính, AI viết|bong-den
+@Chi phí chạy dây chuyền
+Q|Còn chi phí thì sao anh? Chạy cái này có tốn nhiều không?|What about cost? Is running this expensive?|Chi phí bao nhiêu|tien
+A|Có hai cách dùng. Một là thuê bản đám mây của n8n, trả theo tháng, tính theo số lần chạy.|Two ways. One is n8n's cloud version, paid monthly, priced by number of executions.|Bản đám mây|may
+A|Hai là tự cài trên máy chủ riêng. Bản cộng đồng miễn phí, chỉ tốn tiền thuê máy.|Two is self-hosting on your own server. The community edition is free; you pay for the server.|Tự cài máy riêng|toa-nha
+Q|Vậy tự cài là rẻ nhất rồi?|So self-hosting is cheapest?|Tự cài rẻ nhất|tien
+A|Rẻ về tiền, nhưng tốn công. Phải cập nhật, sao lưu, giữ bảo mật. Không ai lo là rủi ro.|Cheaper in money, costlier in effort: updates, backups, security. If nobody owns it, it's a risk.|Rẻ tiền, tốn công|khien
+A|Ngoài ra còn tiền gọi AI. Mỗi lần khối AI đọc tin là tốn một ít, nhiều tin thì cộng lại đáng kể.|There's also the AI cost. Each AI read costs a little, and it adds up with volume.|Tiền gọi AI|chip-ai
+A|Mẹo là chỉ gọi AI khi cần. Tin nào lọc được bằng từ khóa thì để khối thường lọc trước.|Tip: only call AI when needed. Filter what keywords can catch with normal blocks first.|Gọi AI khi cần|muc-tieu
+@Theo dõi dây chuyền đang chạy
+Q|Dây chuyền chạy rồi thì làm sao biết nó vẫn khỏe hả anh?|Once it runs, how do you know it's healthy?|Biết nó còn khỏe|tim
+A|n8n lưu lại từng lần chạy: chạy lúc nào, khối nào xong, khối nào lỗi. Nên xem mỗi tuần.|n8n logs each execution: when, which blocks passed, which failed. Review it weekly.|Nhật ký từng lần chạy|trang
+A|Thêm một dây chuyền nhỏ đếm số lần lỗi trong ngày. Vượt ngưỡng thì báo cho người giữ.|Add a small line that counts daily errors. Past a threshold, it alerts the owner.|Đếm lỗi mỗi ngày|bieu-do
+Q|Nghe như dây chuyền canh dây chuyền vậy.|Sounds like a line watching a line.|Máy canh máy|sao
+A|Đúng vậy. Tự động hóa tốt là tự động hóa biết tự kêu cứu khi hỏng.|Exactly. Good automation knows how to call for help when it breaks.|Biết tự kêu cứu|bong-den
+@Những chỗ hay vấp
+Q|Người mới dùng n8n hay vấp gì anh?|Common beginner stumbles?|Hay vấp gì|khien
+A|Một: lắp một dây chuyền khổng lồ làm mọi thứ. Hỏng một chỗ là đứng cả dây.|One: building a giant do-everything line. One break stops it all.|Dây chuyền khổng lồ|may
+Q|Nên chia nhỏ ra.|Split it then.|Chia nhỏ|ghim
+A|Đúng. Hai: để mật khẩu, khóa ứng dụng lung tung. Phải cất trong chỗ quản lý khóa của n8n, phân quyền người xem.|Right. Two: scattering passwords and keys. Store them in n8n's credential manager with permissions.|Cất khóa cẩn thận|khien
+Q|Ba?|Three?|Ba|bong-den
+A|Ba: không ai giữ. Người dựng nghỉ việc, dây chuyền hỏng không ai biết sửa. Phải ghi chú từng khối làm gì.|Three: no owner. The builder leaves, it breaks, nobody can fix it. Document each block.|Ghi chú từng khối|trang
+@Kết
+Q|Tóm lại: n8n là lego tự động hóa, có kích hoạt, hành động, điều khiển, và AI ở chỗ cần đọc chữ.|So: n8n is automation Lego, with triggers, actions, control, and AI where text needs reading.|Tóm lại|ghim
+A|Và ba điều sống còn: khối báo lỗi, chạy thử đủ kiểu, có người giữ. Thiếu một là dây chuyền thành bom hẹn giờ.|And three essentials: error alerts, thorough testing, an owner. Miss one and it's a time bomb.|Ba điều sống còn|khien
+Q|Doanh nghiệp muốn có dây chuyền như vậy mà không có người kỹ thuật thì sao anh?|What if a business has no technical staff?|Không có kỹ thuật|toa-nha
+A|CoreSol dựng dây chuyền theo đúng quy trình của doanh nghiệp, có báo lỗi, có ghi chú, và kèm người giữ tới khi quen.|CoreSol builds lines matching the business's process, with alerts and docs, coaching an owner until fluent.|CoreSol dựng cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình bàn tự động hóa không code là gì, và khi nào không nên dùng. Hẹn gặp lại.|Next time: what no-code automation is, and when not to use it. See you.|Hẹn tập sau|tay

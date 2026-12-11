@@ -1,0 +1,111 @@
+!so_de=36
+!phong_cach=14-the-tu-duy
+!phu=10-chu-dong-ap-phich,13-san-dau
+!tren=KHÔNG THỂ THAY THẾ
+!duoi=THỜI AI
+!kiem=Báo cáo Tương lai việc làm 2025 của Diễn đàn Kinh tế Thế giới: tư duy phân tích, khả năng thích ứng, lãnh đạo nằm trong nhóm kỹ năng được coi trọng nhất|https://www.weforum.org/publications/the-future-of-jobs-report-2025/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu tỉ lệ nghề mất/tăng (đã có ở tập 29).
+@Mở đầu
+Q|Anh ơi, em đọc tin AI viết được, vẽ được, code được. Em lo mình bị thay thế quá.|AI writes, draws, codes. I'm worried about being replaced.|Lo bị thay|nguoi,khien
+A|Lo là bình thường. Nhưng câu hỏi đúng không phải AI làm được gì, mà là việc nào AI làm không thay được em.|Worry is normal. But the right question isn't what AI can do, it's what it can't do in your place.|Câu hỏi đúng|bong-den
+Q|Có việc đó thật sao anh?|Do such tasks exist?|Có thật không?|bong-den
+A|Có, và nhiều hơn em nghĩ. Hôm nay mình đi qua sáu kỹ năng AI không làm hộ được.|Yes, more than you think. Today: six skills AI can't do for you.|Sáu kỹ năng|muc-tieu|6 kỹ năng
+Q|Sáu kỹ năng, em muốn biết cái nào học được ngay.|Which can I start learning now?|Cái nào học ngay|trang
+A|Cái nào cũng tập được từ tuần này. Không cần bằng cấp, chỉ cần thói quen.|All of them, starting this week. No degree needed, just habits.|Tập từ tuần này|cau-thang
+Q|Nghe có hy vọng rồi.|That sounds hopeful.|Có hy vọng|tim
+A|Nhưng trước hết phải hiểu AI giỏi ở đâu, để không cạnh tranh với nó ở chỗ đó.|But first, know where AI excels so you don't compete there.|Đừng đấu chỗ AI giỏi|khien
+@AI giỏi ở đâu
+Q|AI giỏi ở đâu anh?|Where does AI excel?|AI giỏi gì?|chip-ai
+A|Ở việc có khuôn mẫu: viết theo mẫu, tóm tắt, dịch, tra cứu, tính toán, làm nháp. Nhanh và không mệt.|At patterned work: templated writing, summaries, translation, lookup, calculation, drafts. Fast, tireless.|Việc có khuôn mẫu|trang
+Q|Mấy việc đó nhiều người đang làm hằng ngày.|Many people do that daily.|Nhiều người đang làm|nguoi
+A|Đúng. Phần đó của công việc sẽ thay đổi nhiều. Nhưng hiếm nghề nào chỉ toàn việc có khuôn mẫu.|Right. That part of jobs will change a lot. But few jobs are only patterned work.|Ít nghề chỉ có khuôn|khien
+Q|Vậy mỗi nghề là một bó việc, AI lấy bớt vài việc.|So each job is a bundle of tasks; AI takes some.|Nghề là bó việc|ghim
+A|Hình ảnh rất đúng. Người không thể thay là người giỏi phần việc còn lại trong bó, và biết dùng AI cho phần kia.|Exactly. The irreplaceable are great at the remaining tasks and use AI for the rest.|Giỏi phần còn lại|tay
+Q|Phần còn lại đó là gì anh?|What's the rest?|Phần còn lại?|bong-den
+A|Chính là sáu kỹ năng. Báo cáo việc làm năm 2025 của Diễn đàn Kinh tế Thế giới cũng xếp nhiều kỹ năng này lên đầu.|The six skills. The World Economic Forum's 2025 jobs report ranks many of them at the top.|Báo cáo 2025|bieu-do|2025
+@Bài học từ máy tính bỏ túi
+Q|Ngày xưa có công nghệ nào làm người ta lo y như vậy không anh?|Has any past tech caused the same fear?|Ngày xưa có lo?|dong-ho
+A|Nhiều lắm. Máy tính bỏ túi ra đời, người ta lo kế toán mất việc, học sinh không biết tính.|Plenty. When calculators arrived, people feared for accountants and students' math.|Máy tính bỏ túi|bieu-do
+Q|Rồi kế toán có mất việc không?|Did accountants lose jobs?|Kế toán mất việc?|nguoi
+A|Phần bấm số thì máy làm. Kế toán chuyển sang phân tích, tư vấn, kiểm soát. Nghề đổi hình chứ không biến mất.|The number crunching went to machines. Accountants moved to analysis, advice, control. The job changed shape.|Nghề đổi hình|cau-thang
+Q|Bảng tính điện tử cũng vậy?|Spreadsheets too?|Bảng tính cũng vậy|trang
+A|Cũng vậy. Người giỏi bảng tính làm được việc của cả phòng ngày xưa, và được trả cao hơn.|Same. Spreadsheet experts did a whole old department's work and earned more.|Giỏi công cụ hơn|tien
+Q|Nhưng AI làm được nhiều thứ hơn máy tính bỏ túi nhiều.|But AI does far more than a calculator.|AI làm nhiều hơn|chip-ai
+A|Đúng, nên lần này đổi nhanh và rộng hơn. Bài học vẫn giữ: người dùng công cụ giỏi đi trước người né công cụ.|True, so change is faster and wider. The lesson holds: tool masters outpace tool avoiders.|Bài học vẫn giữ|khien
+Q|Và người hiểu nghề sâu vẫn cần.|And deep expertise is still needed.|Hiểu sâu vẫn cần|sao
+A|Càng cần. Vì phải có người hiểu sâu mới biết AI trả lời sai ở đâu.|Even more, since only experts can tell where AI is wrong.|Biết AI sai ở đâu|bong-den
+@Một: đặt đúng câu hỏi
+Q|Kỹ năng một là gì anh?|Skill one?|Kỹ năng 1|ghim
+A|Đặt đúng câu hỏi. AI trả lời rất giỏi, nhưng hỏi gì là do người.|Asking the right question. AI answers well, but what to ask is human.|Đặt đúng câu hỏi|bong-den
+Q|Hỏi thì ai mà không hỏi được?|Anyone can ask.|Ai cũng hỏi được?|nguoi
+A|Hỏi thì dễ, hỏi đúng thì khó. Khách phàn nàn giao chậm. Hỏi sao giao nhanh hơn, hay hỏi vì sao khách cần nhanh?|Asking is easy, asking right is hard. A delivery complaint: how to go faster, or why do they need it fast?|Hỏi đúng thì khó|khien
+Q|Câu thứ hai mở ra hướng khác hẳn.|The second opens a whole new direction.|Hướng khác hẳn|cau-thang
+A|Đúng. Có khi khách chỉ cần biết chính xác giờ giao, chứ không cần giao nhanh hơn. Câu hỏi đúng tiết kiệm cả đống tiền.|Right. Maybe they just need an exact time, not faster. The right question saves a fortune.|Tiết kiệm cả đống|tien
+Q|Tập kỹ năng này thế nào anh?|How to practice?|Tập thế nào?|tay
+A|Mỗi khi có vấn đề, viết ra ba câu hỏi khác nhau về nó trước khi tìm cách giải. Chọn câu hay nhất.|For each problem, write three different questions before solving. Pick the best.|Viết ba câu hỏi|trang|3 câu
+@Hai: phán đoán và chịu trách nhiệm
+Q|Kỹ năng hai?|Skill two?|Kỹ năng 2|ghim
+A|Phán đoán và chịu trách nhiệm. AI đưa năm phương án. Chọn cái nào, chịu hậu quả ra sao, là người.|Judgment and accountability. AI gives five options; choosing and owning the outcome is human.|Phán đoán, nhận lỗi|khien
+Q|AI không chịu trách nhiệm được hả anh?|AI can't be accountable?|AI không chịu?|chip-ai
+A|Không ai kiện được AI. Khách, sếp, đối tác đều tìm người. Người dám quyết và dám nhận là người có giá.|No one sues an AI. Customers, bosses, partners look for a person. Those who decide and own it are valuable.|Người dám nhận|nguoi
+Q|Phán đoán thì cần kinh nghiệm.|Judgment needs experience.|Cần kinh nghiệm|dong-ho
+A|Cần kinh nghiệm và hiểu bối cảnh: hiểu khách này, đối tác này, công ty mình lúc này. AI không sống trong bối cảnh đó.|Experience and context: this customer, this partner, our company now. AI doesn't live in that context.|Hiểu bối cảnh|toa-nha
+Q|Tập thế nào?|How to practice?|Tập thế nào?|tay
+A|Mỗi lần quyết định, ghi lại lý do. Vài tháng sau đọc lại xem đúng sai ra sao. Đó là cách mài phán đoán.|For each decision, write the reason. Months later, review right and wrong. That's how judgment sharpens.|Ghi lý do quyết định|trang
+@Ba: hiểu người
+Q|Kỹ năng ba?|Skill three?|Kỹ năng 3|ghim
+A|Hiểu người: lắng nghe, đọc cảm xúc, tạo lòng tin, thuyết phục. Đặc biệt là khi người kia đang khó chịu.|Understanding people: listening, reading emotions, building trust, persuading. Especially when they're upset.|Hiểu người|tim
+Q|AI cũng viết được lời an ủi mà anh.|AI writes comforting words too.|AI cũng an ủi được?|chip-ai
+A|Viết được chữ. Nhưng ngồi trước một khách đang giận, nhìn ánh mắt, chọn lúc im lặng, lúc xin lỗi, đó là người.|It writes words. But facing an angry customer, reading their eyes, choosing silence or apology, that's human.|Đọc ánh mắt|nguoi
+Q|Người bán hàng giỏi chính là vậy.|That's what great salespeople do.|Bán hàng giỏi|cua-hang
+A|Đúng. Khi AI lo phần giấy tờ, người có kỹ năng hiểu người còn quý hơn trước.|Right. With AI on paperwork, people skills become even more precious.|Quý hơn trước|sao
+Q|Tập thế nào anh?|Practice?|Tập thế nào?|tay
+A|Mỗi ngày nói chuyện với một khách, chỉ hỏi và nghe, không bán. Ghi lại một điều mới học về họ.|Each day talk to one customer: ask and listen, don't sell. Note one new thing about them.|Hỏi và nghe|dien-thoai
+@Bốn: kết nối nhiều lĩnh vực
+Q|Kỹ năng bốn?|Skill four?|Kỹ năng 4|ghim
+A|Kết nối nhiều lĩnh vực. Người hiểu cả xe điện, cả bán hàng, cả số liệu sẽ thấy cơ hội mà người chỉ biết một mảng không thấy.|Connecting fields. Someone who knows EVs, sales and data sees opportunities single-field people miss.|Kết nối lĩnh vực|cau-thang
+Q|AI biết mọi lĩnh vực mà anh.|AI knows every field.|AI biết hết|chip-ai
+A|Biết nhiều, nhưng không tự đặt chúng cạnh nhau cho đúng vấn đề của em, trừ khi em hỏi đúng.|It knows a lot, but won't connect them for your problem unless you ask right.|Không tự kết nối|bong-den
+Q|Vậy kỹ năng bốn dựa vào kỹ năng một.|So skill four leans on skill one.|Bốn dựa vào một|ghim
+A|Đúng. Biết rộng giúp em hỏi những câu mà người khác không nghĩ ra. Tập bằng cách mỗi tháng học sơ một mảng mới.|Yes. Breadth helps you ask what others don't. Practice by learning a new area each month.|Mỗi tháng một mảng|trang
+@Năm: làm việc với AI
+Q|Kỹ năng năm?|Skill five?|Kỹ năng 5|ghim
+A|Làm việc với AI cho khéo. Biết giao việc gì, đưa hồ sơ gì, kiểm chỗ nào.|Working with AI well. Knowing what to delegate, what context to give, where to check.|Làm việc với AI|chip-ai
+Q|Cái này là kỹ năng mới hoàn toàn.|That's brand new.|Kỹ năng mới|sao
+A|Mới mà quan trọng. Người không bị thay thường không phải người chống AI, mà là người dùng AI giỏi nhất trong nhóm.|New and vital. The irreplaceable usually aren't AI resisters, but the team's best AI users.|Dùng AI giỏi nhất|ten-lua
+Q|Tập thế nào anh?|Practice?|Tập thế nào?|tay
+A|Mỗi tuần giao AI một việc mới, đo xem đỡ bao nhiêu thời gian, ghi lại chỗ nó hay sai.|Each week give AI a new task, measure time saved, note where it errs.|Mỗi tuần một việc|dong-ho
+Q|Ghi chỗ nó hay sai để làm gì?|Why note errors?|Ghi chỗ sai|bong-den
+A|Để biết vùng nguy hiểm. Người biết AI hay sai ở đâu là người kiểm giỏi. Mà người kiểm giỏi thì luôn cần.|To know the danger zones. Those who know where AI errs are great reviewers, always in demand.|Người kiểm luôn cần|khien
+@Sáu: học nhanh
+Q|Kỹ năng sáu?|Skill six?|Kỹ năng 6|ghim
+A|Học nhanh và thích nghi. Công cụ đổi mỗi vài tháng. Người học nhanh không sợ đổi.|Fast learning and adapting. Tools change every few months. Fast learners don't fear change.|Học nhanh|ten-lua
+Q|Học nhanh có bí quyết không anh?|Any secret?|Bí quyết?|bong-den
+A|Học bằng cách làm một việc thật nhỏ, ngay lập tức. Đọc mười bài hướng dẫn không bằng làm thử một lần.|Learn by doing something tiny, right away. Ten tutorials don't beat one try.|Làm thử ngay|tay
+Q|Mà AI cũng có thể dạy mình.|And AI can teach us too.|AI dạy mình|chip-ai
+A|Đúng. Nhờ AI giải thích, ra bài tập, chấm bài. Nhưng tự làm bài, đừng để nó làm hộ, kẻo học không vào.|Yes. Have it explain, set and grade exercises. But do them yourself, or nothing sticks.|Đừng để làm hộ|khien
+@Một ngày làm việc kiểu mới
+Q|Anh tả một ngày của người làm việc giỏi với AI đi.|Describe a day for someone great at working with AI.|Một ngày kiểu mới|mat-troi
+A|Sáng, AI tóm tắt sẵn email và tin nhắn. Người đó đọc năm phút, chọn ba việc quan trọng nhất trong ngày.|Morning: AI summarizes email and messages. Five minutes of reading, three priorities chosen.|Sáng: chọn ba việc|trang
+Q|Không phải đọc từng email nữa.|No more reading every email.|Không đọc từng email|dien-thoai
+A|Đúng. Trưa, AI soạn nháp báo giá và bài đăng. Người đó sửa giọng, kiểm số, gửi.|Right. Midday, AI drafts quotes and posts. They fix tone, check numbers, send.|Trưa: sửa và gửi|tay
+Q|Chiều thì sao anh?|Afternoon?|Chiều|dong-ho
+A|Chiều, người đó gặp khách, nghe khách kể khó khăn, nghĩ cách giải. Phần này không giao ai được.|Afternoon: meeting customers, hearing problems, solving them. Nobody else can do this part.|Chiều: gặp khách|nguoi
+Q|Vậy thời gian cho con người nhiều hơn.|So more time for humans.|Nhiều giờ cho người|tim
+A|Đó là điều đáng mong nhất. AI không lấy công việc, mà trả lại thời gian cho phần đáng làm nhất.|That's the best part. AI doesn't take the job; it gives time back for the work that matters.|Trả lại thời gian|sao
+@Ba sai lầm khi lo
+Q|Khi lo bị thay thế, người ta hay làm sai gì anh?|What mistakes do worried people make?|Sai lầm khi lo|khien
+A|Sai lầm một: chống hẳn, không đụng tới AI. Trong khi đồng nghiệp đã dùng giỏi.|One: refusing AI entirely while colleagues master it.|Sai lầm 1: chống hẳn|cua
+Q|Hai?|Two?|Hai|trang
+A|Hai: dựa hẳn, để AI làm hết, kể cả phần cần suy nghĩ. Lâu dần mất luôn kỹ năng của mình.|Two: total reliance, letting AI think too. Over time you lose your own skills.|Sai lầm 2: dựa hẳn|chip-ai
+Q|Ba?|Three?|Ba|bong-den
+A|Ba: chạy theo mọi công cụ mới, học mỗi thứ một chút mà không giỏi thứ gì.|Three: chasing every new tool, a little of each, mastering nothing.|Sai lầm 3: chạy theo|ten-lua
+Q|Vậy đường giữa là gì anh?|So the middle path?|Đường giữa|muc-tieu
+A|Giỏi sâu nghề của mình, dùng AI làm đòn bẩy cho nghề đó. Đòn bẩy chứ không phải cái nạng.|Go deep in your craft, use AI as its lever. A lever, not a crutch.|Đòn bẩy, không nạng|cau-thang
+@Kết
+Q|Tóm lại sáu kỹ năng: hỏi đúng, phán đoán, hiểu người, kết nối, làm với AI, học nhanh.|So six skills: ask right, judge, understand people, connect, work with AI, learn fast.|Sáu kỹ năng|ghim
+A|Đúng. Và nhớ: AI lấy bớt việc, không lấy được người biết làm phần còn lại cho giỏi.|Right. AI takes tasks, not people great at the rest.|Lấy việc, không người|muc-tieu
+Q|Còn doanh nghiệp muốn đội của mình mạnh lên nhờ AI thì sao anh?|And businesses wanting their teams stronger with AI?|Đội mạnh lên|toa-nha
+A|CoreSol giúp chủ doanh nghiệp giao phần lặp lại cho AI, và kèm nhân viên giỏi lên ở phần con người làm tốt nhất.|CoreSol helps owners hand repeats to AI and coaches staff in the human part.|CoreSol kèm cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình nói về rủi ro AI: Elon Musk, Hinton và cuộc tranh luận chưa ngã ngũ. Hẹn gặp lại.|Next time: AI risk, Musk, Hinton and an unsettled debate. See you.|Hẹn tập sau|tay

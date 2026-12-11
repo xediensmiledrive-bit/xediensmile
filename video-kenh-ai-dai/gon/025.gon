@@ -1,0 +1,92 @@
+!so_de=25
+!phong_cach=06-tro-choi-dien-tu
+!phu=14-the-tu-duy,10-chu-dong-ap-phich
+!tren=BẢY CẤP ĐỘ AI
+!duoi=MÌNH ĐANG Ở BẬC NÀO
+!kiem=Google DeepMind, Levels of AGI (11/2023): xếp AI theo mức năng lực (từ không AI tới siêu phàm) và độ rộng (hẹp, tổng quát)|https://arxiv.org/abs/2311.02462
+!kiem=Bloomberg (07/2024) đưa tin OpenAI dùng thang 5 bậc nội bộ: chatbot, người suy luận, tác tử, nhà sáng tạo, tổ chức|https://www.bloomberg.com/news/articles/2024-07-11/openai-sets-levels-to-track-progress-toward-superintelligent-ai
+!kiem=METR (03/2025): độ dài công việc (tính theo thời gian người giỏi làm) mà AI hoàn thành được với tỷ lệ 50% tăng gấp đôi khoảng mỗi 7 tháng|https://arxiv.org/abs/2503.14499
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Thang 7 bậc trong clip là khung giải thích của kênh, ghép từ nhiều cách chia, không phải chuẩn chính thức; nói rõ trong lời. AGI, ASI còn tranh cãi định nghĩa.
+@Mở đầu
+Q|Anh ơi, máy lọc thư rác cũng gọi là AI, ChatGPT cũng gọi là AI, siêu trí tuệ trong phim cũng gọi là AI. Sao một chữ mà rộng vậy anh?|A spam filter is AI, ChatGPT is AI, movie superintelligence is AI. Why is one word so broad?|Một chữ quá rộng|chip-ai
+A|Vì AI không phải một thứ, mà là cả một cái thang. Mỗi bậc làm được những việc rất khác nhau.|Because AI isn't one thing but a whole ladder. Each rung does very different things.|Cả một cái thang|cau-thang
+Q|Thang có mấy bậc anh?|How many rungs?|Mấy bậc|bieu-do
+A|Mỗi nơi chia một kiểu. Hôm nay mình dùng thang bảy bậc, ghép từ nhiều cách chia của các phòng thí nghiệm. Đây là khung giải thích, không phải chuẩn chính thức.|Every source differs. Today we use a seven-rung ladder combining several labs' schemes. An explanatory frame, not an official standard.|Thang bảy bậc|ghim
+A|Mỗi bậc mình xem: làm được gì, ví dụ quen thuộc, và còn thiếu gì để lên bậc trên. Cuối clip mình xem năm 2026 đang đứng đâu.|For each: what it does, a familiar example, and what it lacks to climb. At the end, where 2026 stands.|Năm 2026 ở đâu|muc-tieu
+@Bậc một: làm theo luật
+Q|Bậc thấp nhất là gì anh?|What's the lowest rung?|Bậc thấp nhất|ghim
+A|Bậc một: máy làm theo luật người viết sẵn. Nếu thư có chữ trúng thưởng thì cho vào thư rác. Nếu nhiệt độ quá ba mươi thì bật quạt.|Rung one: rule-following machines. If an email says "you've won", mark spam. If it's over thirty degrees, turn on the fan.|Làm theo luật|trang
+A|Không học gì cả. Người viết luật nào thì làm luật đó. Hệ chuyên gia thập niên tám mươi thuộc bậc này.|No learning. It does exactly the rules written. Eighties expert systems belong here.|Không học gì|khien
+Q|Vậy cái đó cũng gọi là AI hả anh?|That counts as AI?|Cũng là AI?|sao
+A|Ngày xưa thì có. Có câu đùa trong ngành: cái gì máy làm được rồi thì người ta thôi gọi là AI.|Back then, yes. An industry joke: once machines can do it, people stop calling it AI.|Câu đùa trong ngành|nguoi
+A|Điểm yếu: gặp chuyện chưa có luật thì bó tay. Kẻ gửi thư rác chỉ cần viết trúng thưởng sai chính tả là lọt.|Weakness: helpless with unforeseen cases. Spammers just misspell the trigger word to slip through.|Gặp chuyện lạ bó tay|khien
+@Bậc hai: học từ dữ liệu
+Q|Bậc hai là gì anh?|Rung two?|Bậc hai|ghim
+A|Máy tự học quy luật từ dữ liệu. Cho xem cả triệu thư đã đánh dấu rác hay không, nó tự tìm dấu hiệu, kể cả dấu hiệu người không nghĩ ra.|Machines learn patterns from data. Show a million labeled emails, and it finds signals, even ones humans wouldn't think of.|Tự học từ dữ liệu|bieu-do
+A|Gợi ý phim, chấm điểm tín dụng, dự báo hàng bán chạy đều thuộc bậc này. Nó đã âm thầm có mặt từ những năm chín mươi.|Movie recommendations, credit scoring, sales forecasts all sit here. Quietly around since the nineties.|Âm thầm từ lâu|dien-thoai
+Q|Giỏi hơn bậc một nhiều chứ anh.|Much better than rung one.|Giỏi hơn nhiều|ten-lua
+A|Giỏi hơn, nhưng mỗi mô hình chỉ làm đúng một việc. Mô hình lọc thư rác không biết gợi ý phim. Đó là AI hẹp.|Better, but each model does one job. A spam model can't recommend movies. That's narrow AI.|AI hẹp|muc-tieu
+@Bậc ba: nhìn và nghe
+Q|Bậc ba thì sao anh?|Rung three?|Bậc ba|ghim
+A|Học sâu giúp máy nhìn và nghe. Nhận ra khuôn mặt, đọc biển số, nghe giọng nói thành chữ, dịch máy khá hơn hẳn.|Deep learning lets machines see and hear: face recognition, plate reading, speech-to-text, much better translation.|Nhìn và nghe|may
+A|Bậc này bùng nổ từ năm 2012. Điện thoại mở khóa bằng mặt, trợ lý giọng nói, camera nhận diện đều thuộc đây.|This rung exploded from 2012. Face unlock, voice assistants, smart cameras all belong here.|Bùng nổ từ 2012|dien-thoai
+Q|Vẫn là AI hẹp hả anh?|Still narrow AI?|Vẫn hẹp|khien
+A|Vẫn hẹp, nhưng hẹp mà siêu giỏi. Có việc như nhận dạng ảnh trong một số bài kiểm tra, máy đã vượt người.|Still narrow, but superbly so. On some image recognition tests, machines surpassed humans.|Hẹp mà siêu giỏi|sao
+@Bậc bốn: trò chuyện và tạo ra
+Q|Bậc bốn chắc là ChatGPT?|Rung four must be ChatGPT?|Bậc bốn|ghim
+A|Đúng. Mô hình ngôn ngữ lớn: trò chuyện, viết bài, tóm tắt, dịch, làm thơ, vẽ ảnh, làm nhạc. Một mô hình làm được rất nhiều việc.|Yes. Large language models: chat, write, summarize, translate, poems, images, music. One model, many jobs.|Một mô hình nhiều việc|chip-ai
+A|Đây là bước nhảy lớn: lần đầu AI không còn hẹp hẳn. Nó hiểu yêu cầu bằng tiếng nói thường, không cần lập trình.|A big leap: for the first time AI isn't strictly narrow. It understands plain-language requests, no programming needed.|Không còn hẹp hẳn|bong-den
+Q|Thiếu gì để lên bậc trên anh?|What does it lack to climb?|Thiếu gì|khien
+A|Hay trả lời theo phản xạ, dễ sai bài nhiều bước, hay bịa. Và nó chỉ nói, không tự làm được gì ngoài khung chat.|It answers reflexively, slips on multi-step problems, makes things up. And it only talks; it can't act outside the chat.|Chỉ nói, chưa làm|trang
+@Bậc năm: suy luận
+Q|Bậc năm là gì anh?|Rung five?|Bậc năm|ghim
+A|Mô hình biết suy luận: nháp trước, chia bài toán, tự kiểm, rồi mới trả lời. Bắt đầu từ cuối năm 2024.|Reasoning models: draft first, decompose, self-check, then answer. Started in late 2024.|Biết suy luận|cau-thang
+A|Ở toán, lập trình, khoa học, bậc này đã đạt mức huy chương vàng thi toán quốc tế năm 2025. Một bước nhảy về chất lượng nghĩ.|In math, code, science, this rung reached gold-medal level at the 2025 International Math Olympiad. A leap in thinking quality.|Vàng toán quốc tế|sao
+Q|Vậy là thông minh như người rồi?|So it's as smart as humans?|Như người rồi?|nguoi
+A|Ở vài việc thì hơn nhiều người. Nhưng vẫn lệch: giải toán khó mà có khi đếm chữ sai, hiểu sai chuyện đời thường. Trí tuệ của nó lởm chởm, không đều.|At some tasks, better than most people. But uneven: solves hard math yet miscounts letters or misreads everyday situations. Its intelligence is jagged.|Trí tuệ lởm chởm|bieu-do
+@Bậc sáu: tác tử
+Q|Bậc sáu là gì anh?|Rung six?|Bậc sáu|ghim
+A|Tác tử: AI tự làm việc nhiều bước trong thế giới thật. Dùng máy tính, gọi phần mềm, viết code, chạy thử, sửa lỗi, kéo dài hàng giờ.|Agents: AI doing multi-step work in the real world. Using computers, calling software, coding, testing, fixing, for hours.|Tác tử tự làm|tay
+A|Năm 2025 và 2026 là những năm tác tử bùng lên, nhất là trong lập trình. Có tác tử làm được việc kéo dài nhiều giờ liền.|2025 and 2026 saw agents surge, especially in coding. Some handle tasks lasting hours.|Tác tử bùng lên|ten-lua
+Q|Vậy giờ mình đứng bậc sáu rồi hả anh?|So are we on rung six now?|Đang ở bậc sáu?|muc-tieu
+A|Đang ở đầu bậc sáu. Tác tử làm tốt việc có quy trình rõ, có cách kiểm. Gặp việc mơ hồ, kéo dài nhiều ngày thì vẫn hay lạc hướng, cần người giữ.|At the start of rung six. Agents handle clear, checkable workflows well. On vague, multi-day work they still drift and need supervision.|Đầu bậc sáu|ghim
+@Bậc bảy: AGI và hơn nữa
+Q|Bậc bảy chắc là AGI?|Rung seven must be AGI?|Bậc bảy|ghim
+A|Đúng. AI tổng quát: làm được hầu hết việc trí óc người làm được, học việc mới nhanh như người, tự thích nghi với tình huống lạ.|Yes. General AI: does most mental work humans can, learns new tasks as fast as people, adapts to novel situations.|AI tổng quát|chip-ai
+A|Phía trên còn ý tưởng siêu trí tuệ, vượt xa người ở hầu hết mọi lĩnh vực. Cái này hiện chỉ có trong lý thuyết và phim ảnh.|Above it lies superintelligence, far beyond humans in nearly everything. For now, only in theory and film.|Siêu trí tuệ|sao
+Q|Khi nào tới bậc bảy anh?|When do we reach rung seven?|Khi nào tới|dong-ho
+A|Không ai biết. Có người nói vài năm, có người nói vài chục năm, có người nói định nghĩa hiện nay chưa đủ rõ để biết khi nào là tới.|Nobody knows. Some say years, some decades, some say definitions are too vague to know when we've arrived.|Không ai biết|khien
+@Đo xem đang ở đâu
+Q|Làm sao người ta đo được AI đang ở bậc nào anh?|How do people measure which rung AI is on?|Đo bằng cách nào|bieu-do
+A|Cách cũ là cho làm bài kiểm tra. Nhưng AI giỏi quá nhanh, nhiều bài vừa ra một hai năm đã bị làm gần hết điểm, không còn phân biệt được.|The old way is tests. But AI improves so fast many tests are nearly maxed within a year or two, losing their usefulness.|Bài kiểm tra mau cũ|trang
+A|Một cách mới: đo độ dài công việc AI tự làm xong được. Nhóm nghiên cứu METR năm 2025 thấy độ dài đó tăng gấp đôi khoảng mỗi bảy tháng.|A newer way: measure how long a task AI can complete on its own. METR found in 2025 that this length doubled roughly every seven months.|Gấp đôi mỗi bảy tháng|dong-ho
+Q|Độ dài công việc là sao anh?|What does task length mean?|Độ dài công việc|dong-ho
+A|Là việc mà một người giỏi mất bao lâu để làm. Việc năm phút, việc một giờ, việc một ngày. AI tự làm trọn được việc càng dài thì càng lên bậc.|How long a skilled person takes. Five minutes, an hour, a day. The longer the task AI completes alone, the higher the rung.|Việc càng dài càng cao|cau-thang
+A|Cách đo này hợp với bậc tác tử, vì nó hỏi đúng câu: giao việc rồi bỏ đi được bao lâu.|This suits the agent rung, asking the right question: how long can you hand off and walk away?|Giao rồi bỏ đi được|tay
+@Các phòng thí nghiệm chia thế nào
+Q|Các hãng lớn có thang riêng không anh?|Do big labs have their own ladders?|Thang của các hãng|toa-nha
+A|Có. Năm 2023, Google DeepMind đề xuất xếp AI theo hai chiều: mức giỏi, từ mới tập tới siêu phàm, và độ rộng, hẹp hay tổng quát.|Yes. In 2023 Google DeepMind proposed two axes: skill, from emerging to superhuman, and breadth, narrow or general.|Thang của DeepMind|trang
+A|Năm 2024, báo chí đưa tin OpenAI dùng thang năm bậc nội bộ: chatbot, người suy luận, tác tử, nhà sáng tạo, rồi cả một tổ chức.|In 2024, reports said OpenAI uses an internal five-level scale: chatbots, reasoners, agents, innovators, organizations.|Thang của OpenAI|bieu-do
+Q|Mỗi hãng một kiểu, nghe rối quá.|Each its own way. Confusing.|Mỗi hãng một kiểu|khien
+A|Rối thật, và có lý do: thang nào cũng có thể được dùng để quảng bá. Tuyên bố đã lên bậc mới giúp gọi vốn, bán hàng.|Confusing, with reason: ladders can serve marketing. Claiming a new level helps raise money and sell.|Thang để quảng bá|tien
+A|Nên khi nghe ai nói đã đạt AGI hay sắp đạt, hãy hỏi lại: theo định nghĩa nào, đo bằng gì, ai kiểm chứng.|So when someone claims AGI is here or near, ask: by what definition, measured how, verified by whom?|Hỏi lại định nghĩa|ghim
+@Một tiệm qua bảy bậc
+Q|Anh tả thử một tiệm bán hàng dùng AI ở từng bậc đi.|Describe a shop using AI at each rung.|Một tiệm bảy bậc|cua-hang
+A|Bậc một: phần mềm tự báo khi hàng tồn dưới mười cái. Bậc hai: nó đoán tuần sau bán bao nhiêu để đặt hàng. Bậc ba: camera đếm khách vào tiệm.|Rung one: software alerts when stock falls under ten. Two: it forecasts next week's sales for ordering. Three: a camera counts visitors.|Bậc một tới ba|bieu-do
+A|Bậc bốn: chatbot trả lời khách, viết bài đăng. Bậc năm: AI phân tích vì sao doanh thu giảm, đưa ba giả thuyết có số liệu.|Rung four: a chatbot answers customers and writes posts. Five: AI analyzes why revenue fell, with three data-backed hypotheses.|Bậc bốn, bậc năm|chip-ai
+A|Bậc sáu: tác tử mỗi sáng tự đọc đơn, đối chiếu kho, soạn đơn đặt hàng nháp, gửi chủ duyệt. Chủ chỉ việc bấm đồng ý.|Rung six: each morning an agent reads orders, checks stock, drafts purchase orders, and sends them for approval. The owner just clicks approve.|Bậc sáu|tay
+Q|Bậc sáu nghe như có thêm một nhân viên.|Rung six sounds like an extra employee.|Như thêm nhân viên|nguoi
+A|Đúng cảm giác đó. Nhưng là nhân viên cần quy trình rõ, quyền hạn rõ, và người duyệt. Thiếu mấy thứ đó thì bậc sáu thành bậc rủi ro.|That's the feel. But one needing clear processes, permissions, and approval. Without them, rung six becomes a risk.|Cần quy trình rõ|khien
+@Doanh nghiệp đang ở bậc nào
+Q|Còn doanh nghiệp nhỏ ở Việt Nam đang dùng AI ở bậc nào anh?|Where are small Vietnamese businesses on the ladder?|Doanh nghiệp ở đâu|cua-hang
+A|Phần lớn mới dùng bậc bốn: hỏi chatbot viết bài, trả lời tin nhắn. Rất ít nơi dùng bậc năm, bậc sáu một cách có hệ thống.|Most use rung four: chatbots for writing posts and replying. Few use rungs five and six systematically.|Phần lớn ở bậc bốn|dien-thoai
+A|Khoảng cách giữa cái AI làm được và cái doanh nghiệp đang dùng lớn hơn nhiều so với khoảng cách tới AGI.|The gap between what AI can do and what businesses use is far bigger than the gap to AGI.|Khoảng cách lớn hơn|bieu-do
+Q|Vậy là chưa cần chờ AGI mới có lợi.|So no need to wait for AGI to benefit.|Chưa cần chờ AGI|tim
+A|Đúng. Lên được bậc năm, bậc sáu cho đúng việc là đủ tạo khác biệt lớn với đối thủ rồi.|Right. Using rungs five and six for the right tasks already sets you far apart from competitors.|Đủ khác biệt lớn|muc-tieu
+@Kết
+Q|Tóm lại: bảy bậc là làm theo luật, học từ dữ liệu, nhìn và nghe, trò chuyện và tạo ra, suy luận, tác tử, rồi AGI.|Recap: seven rungs: rules, learning from data, seeing and hearing, chatting and creating, reasoning, agents, then AGI.|Tóm lại|ghim
+A|Năm 2026 mình đang ở đầu bậc sáu, trí tuệ còn lởm chởm. Thang này là khung giải thích, các hãng chia khác nhau, nên luôn hỏi lại định nghĩa.|In 2026 we're at the start of rung six, with jagged intelligence. This ladder is a frame; labs differ, so always ask for definitions.|Đầu bậc sáu|cau-thang
+Q|Doanh nghiệp muốn leo từ bậc bốn lên bậc năm, bậc sáu thì nhờ ai anh?|Who helps a business climb from rung four to five and six?|Leo lên bậc trên|toa-nha
+A|CoreSol giúp chọn việc hợp với mô hình suy luận và tác tử, dựng quy trình có người kiểm, đo hiệu quả thật. Tìm CoreSol nha.|CoreSol finds tasks suited to reasoning models and agents, builds supervised workflows, and measures real results. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình đối chiếu kịch bản AI 2027 với tin thật: điều gì đã đúng. Hẹn gặp lại.|Next: checking the AI 2027 scenario against real news. See you.|Hẹn tập sau|tay

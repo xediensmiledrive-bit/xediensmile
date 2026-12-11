@@ -1,0 +1,98 @@
+!so_de=10
+!phong_cach=14-the-tu-duy
+!phu=05-ban-ve-ky-thuat,10-chu-dong-ap-phich
+!tren=MÔ HÌNH BIẾT SUY NGHĨ
+!duoi=KHÁC CHATBOT THƯỜNG Ở ĐÂU
+!kiem=OpenAI giới thiệu o1 (09/2024), mô hình nghĩ trước khi trả lời, học bằng học tăng cường|https://openai.com/index/learning-to-reason-with-llms/
+!kiem=DeepSeek-R1 (01/2025) công bố cách huấn luyện suy luận bằng học tăng cường, mã mở|https://arxiv.org/abs/2501.12948
+!kiem=Tới 12/2026 các hãng lớn đều có chế độ suy nghĩ hoặc mô hình suy luận, nhiều nơi gộp vào một mô hình tự chọn mức nghĩ|https://openai.com/index/introducing-gpt-5/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu điểm thi cụ thể của mô hình nào (hay đổi). Ví dụ bài toán trong clip là minh họa.
+@Mở đầu
+Q|Anh ơi, em thấy chatbot giờ có nút suy nghĩ lâu. Bấm vào thì nó chờ cả phút mới trả lời. Nó nghĩ thật hả anh?|Chatbots now have a "think longer" button. It waits a minute before answering. Is it really thinking?|Nó nghĩ thật hả?|chip-ai
+A|Theo một nghĩa nào đó thì có. Nó viết nháp trước, tự kiểm, rồi mới trả lời. Hôm nay mình mổ xẻ chuyện đó.|In a sense, yes. It drafts, checks itself, then answers. Today we dig into that.|Viết nháp trước|trang
+Q|Khác gì chatbot thường anh?|How is that different from a regular chatbot?|Khác gì thường|bong-den
+A|Hình dung hai học sinh. Đứa thứ nhất nghe đề là trả lời ngay. Đứa thứ hai lấy giấy nháp ra tính rồi mới nói.|Picture two students. One answers instantly. The other works it out on scratch paper first.|Hai học sinh|nguoi
+A|Chatbot thường là đứa thứ nhất. Mô hình suy luận là đứa thứ hai. Cả hai đều thông minh, nhưng hợp những bài khác nhau.|A regular chatbot is the first. A reasoning model is the second. Both smart, suited to different problems.|Mỗi đứa hợp một bài|muc-tieu
+@Đứa trả lời ngay
+Q|Đứa trả lời ngay thì có gì không tốt anh?|What's wrong with the instant answerer?|Trả lời ngay sao|dong-ho
+A|Nó viết từng chữ, chữ nào đã viết là không sửa được. Câu hỏi dễ thì ổn. Câu cần nhiều bước thì dễ trượt.|It writes word by word and can't take back a word. Fine for easy questions. Multi-step ones trip it up.|Viết rồi không sửa|khien
+Q|Anh cho ví dụ đi.|Give an example.|Ví dụ đi|ghim
+A|Một tiệm bán ba trăm ly trà sữa, mỗi ly lời tám ngàn, trừ tiền mặt bằng mười hai triệu, rồi chia đôi cho hai chủ. Mỗi người được bao nhiêu?|A shop sells 300 milk teas at 8,000 profit each, pays 12 million rent, and splits the rest between two owners. How much each?|Bài trà sữa|cua-hang
+A|Bài này phải làm ba bước. Trả lời ngay thì dễ quên bước trừ tiền mặt bằng, hoặc chia nhầm chỗ.|It takes three steps. Answering instantly, it may forget the rent or divide wrongly.|Ba bước dễ quên|cau-thang
+Q|Người cũng hay sai vậy, nếu nhẩm vội.|People make that mistake too when rushing.|Người cũng sai|nguoi
+A|Đúng. Và cách người sửa là lấy giấy ra nháp. Máy cũng vậy.|Exactly. People fix it with scratch paper. So do machines.|Lấy giấy nháp|trang
+@Giải bài trà sữa
+Q|Anh giải thử bài trà sữa theo kiểu người nháp đi.|Solve the milk tea problem the scratch-paper way.|Giải bài trà sữa|cua-hang
+A|Bước một: ba trăm ly nhân tám ngàn là hai triệu bốn trăm ngàn đồng tiền lời.|Step one: 300 cups times 8,000 is 2.4 million in profit.|Bước một: tổng lời|bieu-do
+Q|Ủa, mới hai triệu bốn mà tiền mặt bằng tới mười hai triệu?|Wait, only 2.4 million but rent is 12 million?|Lời không đủ tiền nhà|khien
+A|Đúng. Đây là chỗ đứa trả lời ngay hay trượt. Nó cứ trừ rồi chia, ra con số âm mà không thấy lạ.|Right. That's where the instant answerer slips. It subtracts and divides, gets a negative, and doesn't notice.|Ra số âm không thấy lạ|khien
+A|Đứa nháp thì dừng lại hỏi: ba trăm ly là một ngày hay một tháng? Nếu một ngày thì một tháng lời khoảng bảy mươi hai triệu.|The drafter stops to ask: is 300 cups a day or a month? If daily, a month's profit is about 72 million.|Hỏi lại đề|bong-den
+A|Trừ mười hai triệu còn sáu mươi triệu, chia đôi mỗi người ba mươi triệu một tháng. Đề mơ hồ thì phải nêu giả định.|Minus 12 million leaves 60, split is 30 million each a month. When a question is vague, state the assumption.|Nêu giả định|ghim
+Q|Hay quá, cái hơn không nằm ở tính nhanh, mà ở biết nghi ngờ đề.|So the edge isn't fast math, it's questioning the problem.|Biết nghi ngờ đề|sao
+A|Chính xác. Mô hình suy luận tốt hay hỏi lại, hoặc ghi rõ nó hiểu đề thế nào. Đó là dấu hiệu nên tin hơn.|Exactly. Good reasoning models ask back or state how they read the problem. That's a sign to trust them more.|Dấu hiệu đáng tin|tim
+@Mẹo nghĩ từng bước
+Q|Trước khi có mô hình suy luận, người ta làm sao anh?|Before reasoning models, what did people do?|Trước đây làm sao|dong-ho
+A|Người dùng phát hiện một mẹo: thêm câu "hãy suy nghĩ từng bước" vào cuối câu hỏi. Kết quả đúng hơn rõ rệt.|Users found a trick: add "think step by step" to the question. Accuracy jumped.|Suy nghĩ từng bước|bong-den
+Q|Sao một câu đơn giản lại có tác dụng vậy?|Why does one simple phrase work?|Sao có tác dụng|sao
+A|Vì nó khiến máy viết các bước ra trước. Mỗi bước viết ra thành ngữ cảnh cho bước sau. Viết ra là có chỗ dựa.|It makes the model write steps first. Each written step becomes context for the next. Writing gives it footing.|Viết ra là có chỗ dựa|cau-thang
+A|Nhưng mẹo đó còn hên xui. Có khi nó viết các bước rồi vẫn sai, vì chưa ai dạy nó nghĩ cho tốt.|But the trick was hit or miss. It could write steps and still be wrong, never trained to think well.|Còn hên xui|khien
+@Dạy máy cách nghĩ
+Q|Vậy mô hình suy luận được dạy nghĩ kiểu gì?|So how are reasoning models taught to think?|Dạy nghĩ kiểu gì|chip-ai
+A|Bằng học tăng cường. Giao hàng triệu bài có đáp án kiểm được, như toán và lập trình. Máy tự nháp, tự giải.|Through reinforcement learning. Millions of problems with checkable answers, like math and code. It drafts and solves.|Học tăng cường|ten-lua
+A|Đúng thì được thưởng, sai thì không. Không ai dạy cách nháp. Máy tự tìm ra kiểu nháp nào hay dẫn tới đáp án đúng.|Right answers get rewarded. Nobody teaches the drafting. It discovers which drafting leads to right answers.|Đúng thì thưởng|muc-tieu
+Q|Rồi nó tự học được gì anh?|What does it learn on its own?|Tự học được gì|bong-den
+A|Những thói quen rất giống người giỏi: chia bài lớn thành bài nhỏ, thử một cách, thấy sai thì quay lại, kiểm đáp án trước khi nộp.|Habits like a skilled person: break big problems down, try an approach, backtrack when wrong, check before submitting.|Thói quen người giỏi|tay
+A|Nhóm DeepSeek kể rằng mô hình của họ tự xuất hiện những câu như: khoan đã, để mình kiểm lại. Không ai dạy câu đó.|DeepSeek reported their model spontaneously wrote lines like "wait, let me recheck." Nobody taught that.|Khoan, kiểm lại|sao
+@Mốc thời gian
+Q|Mô hình suy luận có từ khi nào anh?|When did reasoning models appear?|Có từ khi nào|dong-ho
+A|Tháng chín năm 2024, OpenAI ra mắt o1, mô hình đầu tiên được giới thiệu rộng rãi là biết nghĩ trước khi trả lời.|September 2024, OpenAI launched o1, the first widely introduced model that thinks before answering.|o1 tháng 9 năm 2024|ten-lua
+A|Tháng một năm 2025, DeepSeek công bố R1 kèm cách huấn luyện, mã mở. Cả ngành học theo rất nhanh.|January 2025, DeepSeek released R1 with its training method, open weights. The industry followed fast.|R1 tháng 1 năm 2025|trang
+Q|Giờ thì sao anh?|And now?|Giờ thì sao|dia-cau
+A|Tới cuối 2026, hãng lớn nào cũng có chế độ suy nghĩ. Nhiều nơi gộp vào một mô hình, tự quyết câu nào cần nghĩ lâu.|By late 2026, every major lab has a thinking mode. Many merge it into one model that decides when to think long.|Gộp vào một mô hình|chip-ai
+@Nghĩ lâu hơn có giỏi hơn
+Q|Vậy cho nó nghĩ càng lâu thì càng giỏi hả anh?|So the longer it thinks, the better?|Càng lâu càng giỏi?|dong-ho
+A|Tới một mức thì đúng. Các hãng thấy rằng cho thêm thời gian nghĩ, điểm toán và mã tăng khá đều.|Up to a point, yes. Labs found more thinking time raises math and coding scores fairly steadily.|Nghĩ thêm, điểm thêm|bieu-do
+A|Đây là một hướng mới: trước kia muốn giỏi hơn phải làm mô hình to hơn. Giờ có thêm cách cho nó nghĩ lâu hơn lúc trả lời.|A new direction: before, getting better meant bigger models. Now you can also let it think longer at answer time.|Hướng mới|ten-lua
+Q|Nhưng tới mức nào thì hết tác dụng?|But where does it stop helping?|Tới đâu thì hết|khien
+A|Tùy bài. Bài vượt quá hiểu biết của nó thì nghĩ bao lâu cũng vậy, như bắt người chưa học hóa giải bài hóa khó.|It depends. Beyond its knowledge, more thinking won't help, like asking someone who never studied chemistry to solve a hard chemistry problem.|Quá sức thì thôi|nguoi
+A|Nên nhiều công cụ cho chọn mức nghĩ: thấp, vừa, cao. Bắt đầu mức vừa, chỉ nâng khi thấy kết quả chưa đạt.|So many tools offer low, medium, high. Start at medium; raise it only when results fall short.|Bắt đầu mức vừa|muc-tieu
+@Giỏi ở đâu
+Q|Mô hình suy luận giỏi hơn hẳn ở việc gì anh?|Where are reasoning models clearly better?|Giỏi ở đâu|muc-tieu
+A|Toán, lập trình, logic, lập kế hoạch nhiều bước. Những việc có đúng sai rõ ràng và cần nối nhiều bước.|Math, coding, logic, multi-step planning. Tasks with clear right answers that chain many steps.|Toán, mã, kế hoạch|bieu-do
+A|Ví dụ: soát hợp đồng tìm điều khoản mâu thuẫn, tính giá vốn qua nhiều tầng chi phí, sửa lỗi phần mềm khó.|Like finding conflicting clauses in contracts, costing through layers of expenses, fixing tough bugs.|Soát hợp đồng, sửa lỗi|trang
+Q|Còn việc nào không cần anh?|Where isn't it needed?|Việc không cần|khien
+A|Hỏi giờ mở cửa, dịch một câu, viết lời chào, đặt tên sản phẩm. Nghĩ lâu không giúp gì, chỉ tốn thời gian và tiền.|Opening hours, a quick translation, a greeting, naming a product. Long thinking adds nothing but time and cost.|Việc dễ không cần|dong-ho
+A|Việc sáng tạo cảm tính như viết thơ, viết quảng cáo cũng không chắc hay hơn. Có khi còn khô cứng hơn.|Creative work like poems or ads isn't reliably better. Sometimes it's stiffer.|Sáng tạo chưa chắc hay|sao
+@Cái giá của suy nghĩ
+Q|Nghĩ lâu thì tốn hơn bao nhiêu anh?|How much more does thinking cost?|Tốn hơn bao nhiêu|tien
+A|Phần nháp cũng là token. Có khi em chỉ thấy năm dòng trả lời, nhưng phía sau máy đã nháp hàng ngàn token.|The draft is tokens too. You may see five lines, but behind them thousands of tokens were drafted.|Nháp cũng là token|ghim
+A|Qua API, phần nháp này thường tính tiền như token đầu ra. Nên một câu hỏi suy luận có thể tốn gấp chục lần câu thường.|On the API, drafts usually bill as output tokens. So a reasoning query can cost ten times a normal one.|Có thể gấp chục lần|bieu-do
+Q|Em có xem được phần nháp không anh?|Can I see the draft?|Xem được nháp?|trang
+A|Tùy hãng. Nhiều hãng chỉ cho xem bản tóm tắt phần nháp, không cho xem nguyên văn.|Depends. Many show only a summary of the reasoning, not the full text.|Chỉ xem tóm tắt|khien
+A|Và phần nháp không phải lúc nào cũng phản ánh đúng lý do máy chọn đáp án. Đừng coi nó là bằng chứng tuyệt đối.|And the draft doesn't always reflect the real reason for its answer. Don't treat it as absolute proof.|Nháp chưa đủ tin|khien
+@Vẫn có thể sai
+Q|Nghĩ kỹ vậy thì hết sai rồi phải không anh?|Thinking that hard, it's never wrong, right?|Hết sai chưa|khien
+A|Không. Nó sai ít hơn ở toán và mã, nhưng vẫn có thể bịa nguồn, bịa số liệu, nhất là chuyện ngoài dữ liệu học.|No. Fewer errors in math and code, but it can still invent sources or figures, especially outside its training.|Vẫn có thể bịa|khien
+A|Có khi nó còn nghĩ quá đà: bài dễ mà vòng vo, tự nghi ngờ đáp án đúng rồi đổi sang sai.|It can overthink too: circling on easy problems, doubting a right answer and switching to a wrong one.|Nghĩ quá đà|dong-ho
+Q|Vậy em vẫn phải kiểm lại kết quả.|So I still need to check results.|Vẫn phải kiểm|muc-tieu
+A|Luôn luôn, với việc quan trọng. Mẹo hay: yêu cầu nó ghi rõ giả định và chỉ ra chỗ nó không chắc.|Always, for important work. Tip: ask it to state assumptions and flag where it's unsure.|Hỏi chỗ không chắc|ghim
+@Chọn chế độ cho đúng việc
+Q|Vậy khi nào em bật nghĩ lâu, khi nào tắt anh?|So when do I turn thinking on or off?|Bật hay tắt|tay
+A|Hỏi mình một câu: việc này có đáp án đúng sai rõ và cần nhiều bước không? Có thì bật. Không thì tắt.|Ask: does it have a clear right answer and need many steps? Yes, turn it on. No, turn it off.|Một câu tự hỏi|bong-den
+A|Việc có số tiền, hợp đồng, kế hoạch nhiều tuần thì bật. Việc trò chuyện, viết nhanh, dịch thì tắt.|Money, contracts, multi-week plans: on. Chatting, quick writing, translation: off.|Có tiền thì bật|tien
+Q|Doanh nghiệp làm chatbot bán hàng thì dùng loại nào anh?|Which kind for a sales chatbot?|Bot bán hàng dùng gì|dien-thoai
+A|Phần lớn là mô hình nhanh, vì khách cần trả lời ngay. Chỉ những bước như tính báo giá phức tạp mới chuyển sang mô hình suy luận.|Mostly fast models, since customers want instant replies. Only steps like complex quotes go to a reasoning model.|Nhanh là chính|ten-lua
+A|Cách chia việc này giúp vừa nhanh, vừa rẻ, mà chỗ cần chính xác vẫn chính xác.|This split keeps it fast and cheap, while precise where it matters.|Vừa nhanh vừa rẻ|muc-tieu
+@Tự làm người nháp
+Q|Nếu em chỉ có bản miễn phí, không có nút nghĩ lâu thì sao anh?|What if my free version has no thinking button?|Không có nút thì sao|dien-thoai
+A|Em tự làm người nháp giúp nó. Chia bài thành từng bước, hỏi từng bước một, kiểm từng kết quả.|Be its scratch paper. Break the problem into steps, ask one at a time, check each result.|Tự chia bước|cau-thang
+A|Ví dụ bài trà sữa: hỏi tổng lời trước, rồi hỏi trừ tiền mặt bằng, rồi mới hỏi chia đôi. Ba câu ngắn đúng hơn một câu dài.|With the milk tea: ask total profit, then subtract rent, then split. Three short questions beat one long one.|Ba câu ngắn|cua-hang
+Q|Như mình dắt tay nó đi từng bậc.|Like walking it up step by step.|Dắt từng bậc|tay
+A|Đúng vậy. Và với tính toán thật, hãy để bảng tính làm. Chatbot lo phần hiểu đề, bảng tính lo phần cộng trừ.|Exactly. And for real math, use a spreadsheet. The bot understands the problem; the spreadsheet does arithmetic.|Bảng tính lo số|bieu-do
+@Kết
+Q|Tóm lại: mô hình suy luận nháp trước rồi mới trả lời, được dạy bằng thưởng phạt trên bài có đáp án.|Recap: reasoning models draft first, trained with rewards on checkable problems.|Tóm lại|ghim
+A|Giỏi toán, mã, kế hoạch nhiều bước. Tốn hơn, chậm hơn, vẫn có thể sai. Bật đúng lúc là khôn, bật mọi lúc là phí.|Great at math, code, planning. Costlier, slower, still fallible. On at the right time is smart; always on is waste.|Bật đúng lúc|bong-den
+Q|Doanh nghiệp muốn chia việc cho đúng loại AI thì nhờ ai anh?|Who helps a business match tasks to the right AI?|Chia việc cho đúng AI|toa-nha
+A|CoreSol giúp rà quy trình, chọn việc nào dùng mô hình nhanh, việc nào cần suy luận, và gắn bước người duyệt. Tìm CoreSol nha.|CoreSol reviews your workflows, picks fast or reasoning models per task, and adds human review. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình tiếp tục khám phá một góc khác của AI. Hẹn gặp lại.|Next time we explore another corner of AI. See you.|Hẹn tập sau|tay

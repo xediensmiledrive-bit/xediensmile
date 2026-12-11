@@ -1,0 +1,753 @@
+{
+ "ten": "Kịch bản AI 2027: một năm sau, điều gì đã đúng",
+ "so_de": 26,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "08-du-lieu-ban-do",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "13-san-dau"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "KỊCH BẢN AI 2027",
+ "dong_duoi": "ĐIỀU GÌ ĐÃ ĐÚNG",
+ "can_cu": [
+  {
+   "tieu_de": "We're Not Ready for Superintelligence (AI 2027)",
+   "kenh": "AI in Context",
+   "link": "",
+   "luot_xem": 8900000,
+   "phut": 33,
+   "nguon_so": "EA Forum, AI in Context tự báo"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "AI 2027 (04/2025, AI Futures Project: Kokotajlo, Lifland, Larsen, Dean; Scott Alexander biên tập): kịch bản tháng theo tháng tới 2027, công ty giả tưởng OpenBrain, hai cái kết",
+   "nguon": "https://ai-2027.com/"
+  },
+  {
+   "y": "AI Futures Project tự chấm (12/02/2026): tốc độ thực tế năm 2025 bằng khoảng 65% tốc độ kịch bản; doanh thu OpenAI cuối 2025 khoảng 20 tỷ USD so với dự báo khoảng 18 tỷ; SWE-bench giữa 2025 tốt nhất 74,5% so với dự báo 85%",
+   "nguon": "https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions"
+  },
+  {
+   "y": "MIT Technology Review (09/12/2026): dự báo về năng lực, doanh thu, điện, chi trung tâm dữ liệu khá sát; dự báo kinh tế xã hội (chứng khoán, năng suất, biểu tình) chưa đúng",
+   "nguon": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+  }
+ ],
+ "ghi_chu": "RỦI RO CAO. Không số điện thoại, không logo Balamat/hoanhi. Mọi số đều ghi nguồn và ngày. Không khẳng định kết cục của kịch bản sẽ xảy ra. OpenBrain là công ty giả tưởng trong kịch bản. Kiểm lại tin mới nhất trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, năm ngoái em thấy một bài dự báo tên AI 2027, nói tới năm 2027 AI sẽ vượt mặt người. Giờ cuối 2026 rồi, nó đúng tới đâu anh?",
+   "loi_en": "Last year I saw a forecast called AI 2027, saying AI would surpass humans by 2027. It's late 2026 now. How accurate has it been?",
+   "tieu_de": "AI 2027 đúng tới đâu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi rất đáng làm. Hôm nay mình đối chiếu từng mốc dự báo với tin thật có nguồn, không đoán mò.",
+   "loi_en": "A worthy question. Today we check each forecast milestone against sourced news, no guesswork.",
+   "tieu_de": "Đối chiếu có nguồn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mình phải công bằng nha anh, không cố chứng minh nó đúng hay sai.",
+   "loi_en": "Let's be fair, not trying to prove it right or wrong.",
+   "tieu_de": "Phải công bằng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mình chia ba nhóm: dự báo đã đúng, dự báo đang chậm, và dự báo chưa thấy. Rồi mới bàn ý nghĩa.",
+   "loi_en": "Right. Three groups: predictions that hit, ones running behind, and ones not seen. Then what it means.",
+   "tieu_de": "Chia ba nhóm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mọi con số hôm nay đều kèm tên nguồn và ngày công bố. Kịch bản nói về tương lai, nên mình càng phải cẩn thận.",
+   "loi_en": "Every number today has a source and date. It's about the future, so we must be extra careful.",
+   "tieu_de": "Số kèm nguồn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước hết, AI 2027 là gì vậy anh?",
+   "loi_en": "First, what is AI 2027?",
+   "tieu_de": "AI 2027 là gì",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là một kịch bản công bố tháng tư năm 2025 bởi nhóm AI Futures Project. Người dẫn đầu là Daniel Kokotajlo, từng làm ở OpenAI.",
+   "loi_en": "A scenario published in April 2025 by the AI Futures Project, led by Daniel Kokotajlo, formerly of OpenAI.",
+   "tieu_de": "Ra tháng 4 năm 2025",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ kể tháng theo tháng chuyện gì có thể xảy ra tới năm 2027, xoay quanh một công ty giả tưởng tên OpenBrain chạy đua với các đối thủ.",
+   "loi_en": "They narrate month by month what might happen through 2027, around a fictional company called OpenBrain racing rivals.",
+   "tieu_de": "Công ty giả tưởng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kết thúc ra sao anh?",
+   "loi_en": "How does it end?",
+   "tieu_de": "Kết thúc ra sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hai cái kết. Một kết các nước chạy đua quá nhanh, con người mất quyền kiểm soát. Một kết mọi người phối hợp chậm lại, tránh được thảm họa.",
+   "loi_en": "Two endings. In one, a reckless race leads to loss of human control. In the other, coordinated slowdown averts disaster.",
+   "tieu_de": "Hai cái kết",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tác giả nói rõ đây là một kịch bản để mọi người suy nghĩ, không phải lời tiên tri chắc chắn.",
+   "loi_en": "The authors stress it's a scenario for reflection, not a certain prophecy.",
+   "tieu_de": "Không phải tiên tri",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 AI 2027 là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cả ngàn bài dự báo AI, sao bài này lại nổi vậy anh?",
+   "loi_en": "There are thousands of AI forecasts. Why did this one blow up?",
+   "tieu_de": "Sao bài này nổi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: nó kể như truyện, có nhân vật, có tình tiết, dễ đọc hơn báo cáo khô khan. Người đọc hình dung được từng tháng.",
+   "loi_en": "One: it reads like a story, with characters and plot, easier than dry reports. Readers can picture each month.",
+   "tieu_de": "Kể như truyện",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: tác giả có uy tín. Kokotajlo từng đưa ra dự báo năm 2021 mà nhiều điểm sau này khá đúng.",
+   "loi_en": "Two: credibility. Kokotajlo's 2021 forecast got many things right.",
+   "tieu_de": "Tác giả có uy tín",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2024 ông rời OpenAI vì lo ngại cách công ty làm an toàn.",
+   "loi_en": "In 2024 he left OpenAI over safety concerns.",
+   "tieu_de": "Tác giả có uy tín",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba là gì anh?",
+   "loi_en": "And three?",
+   "tieu_de": "Thứ ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: nó đưa ra mốc cụ thể, có thể kiểm được. Dự báo mơ hồ thì không ai chấm được.",
+   "loi_en": "Three: concrete, checkable milestones. Vague forecasts can't be graded.",
+   "tieu_de": "Có mốc kiểm được",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dự báo có số thì một năm sau ai cũng đối chiếu được, như mình đang làm.",
+   "loi_en": "Numeric ones can be checked a year later, as we're doing.",
+   "tieu_de": "Có mốc kiểm được",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính vì cụ thể nên nó vừa được khen vừa bị chê nhiều. Người chê nói nó gây hoảng sợ, người khen nói nó giúp bàn chuyện nghiêm túc.",
+   "loi_en": "Being concrete, it drew both praise and criticism. Critics say it spreads fear; supporters say it sparks serious debate.",
+   "tieu_de": "Vừa khen vừa chê",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vì sao nó gây chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cho năm 2025 và 2026, họ dự báo những gì anh?",
+   "loi_en": "What did they predict for 2025 and 2026?",
+   "tieu_de": "Dự báo 2025, 2026",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Họ dự báo gì cho 2025 và 2026"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giữa 2025: tác tử AI còn vụng về, hay vấp, đắt tiền. Cuối 2025: các công ty xây trung tâm dữ liệu khổng lồ, huấn luyện mô hình lớn hơn nhiều.",
+   "loi_en": "Mid-2025: clumsy, error-prone, expensive agents. Late 2025: giant data centers and much bigger training runs.",
+   "tieu_de": "Tác tử vụng về",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Họ dự báo gì cho 2025 và 2026"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2026: AI bắt đầu tự động hóa mạnh việc lập trình, giúp chính các công ty AI nghiên cứu nhanh hơn. Một số việc văn phòng bắt đầu bị ảnh hưởng.",
+   "loi_en": "2026: AI heavily automates coding, speeding up AI labs' own research. Some office jobs start being affected.",
+   "tieu_de": "Tự động lập trình",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Họ dự báo gì cho 2025 và 2026"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn năm 2027 thì sao anh?",
+   "loi_en": "And 2027?",
+   "tieu_de": "Năm 2027",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Họ dự báo gì cho 2025 và 2026"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kịch bản cho rằng đầu 2027 có AI lập trình giỏi hơn người giỏi nhất, rồi AI tự cải tiến AI, mọi thứ tăng tốc rất nhanh. Đây là phần gây tranh cãi nhất.",
+   "loi_en": "It says early 2027 brings a superhuman coder, then AI improving AI, with rapid acceleration. The most contested part.",
+   "tieu_de": "Phần gây tranh cãi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Họ dự báo gì cho 2025 và 2026"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ đối chiếu nha anh. Cái gì đã đúng?",
+   "loi_en": "Let's compare. What came true?",
+   "tieu_de": "Cái gì đã đúng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng hai năm 2026, chính nhóm tác giả tự chấm điểm.",
+   "loi_en": "In February 2026, the authors graded themselves.",
+   "tieu_de": "Doanh thu vượt dự báo",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Doanh thu năm của OpenAI cuối 2025 họ đoán khoảng mười tám tỷ đô, thực tế khoảng hai mươi tỷ. Thực tế còn nhanh hơn.",
+   "loi_en": "They guessed OpenAI's annualized revenue at about 18 billion dollars by end of 2025; it was about 20 billion. Reality ran ahead.",
+   "tieu_de": "Doanh thu vượt dự báo",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng mười hai năm 2026, tạp chí MIT Technology Review cũng rà lại.",
+   "loi_en": "In December 2026, MIT Technology Review also reviewed it, finding forecasts on coding ability, revenue, power use, and data center spending fairly close.",
+   "tieu_de": "Năng lực khá sát",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ thấy dự báo về năng lực lập trình, doanh thu, điện tiêu thụ, chi tiêu trung tâm dữ liệu khá sát.",
+   "loi_en": "In December 2026, MIT Technology Review also reviewed it, finding forecasts on coding ability, revenue, power use, and data center spending fairly close.",
+   "tieu_de": "Năng lực khá sát",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phần công nghệ đi gần đúng kịch bản?",
+   "loi_en": "So the tech part roughly tracked?",
+   "tieu_de": "Công nghệ gần đúng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần năng lực thì khá gần. Tác tử lập trình đúng là bùng lên trong 2025 và 2026, như mình đã kể ở các tập trước.",
+   "loi_en": "Capabilities, fairly close. Coding agents really did surge in 2025 and 2026, as we covered.",
+   "tieu_de": "Tác tử bùng lên",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng theo bài đó, chính Kokotajlo nói cảm giác là gần đúng hướng, có mặt nhanh hơn, có mặt chậm hơn.",
+   "loi_en": "Per that article, Kokotajlo himself said it feels roughly on track, faster in some areas, slower in others.",
+   "tieu_de": "Gần đúng hướng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Điều đã đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cái gì đang chậm hơn kịch bản anh?",
+   "loi_en": "What's running behind?",
+   "tieu_de": "Cái gì chậm hơn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo bản tự chấm tháng hai, giữa 2025 họ đoán AI đạt tám mươi lăm phần trăm trên bài kiểm tra lập trình SWE-bench.",
+   "loi_en": "Per February's self-grade, they predicted 85% on the SWE-bench coding test by mid-2025.",
+   "tieu_de": "Điểm code thấp hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thực tế cao nhất lúc đó khoảng bảy mươi tư phẩy năm.",
+   "loi_en": "The best actual was about 74.5%.",
+   "tieu_de": "Điểm code thấp hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ ước tính nhìn chung tốc độ thật của năm 2025 chỉ bằng khoảng sáu mươi lăm phần trăm tốc độ trong kịch bản.",
+   "loi_en": "Overall they estimated 2025's real pace at about 65% of the scenario's.",
+   "tieu_de": "Khoảng 65% tốc độ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tác giả có dời mốc không anh?",
+   "loi_en": "Did the authors push back dates?",
+   "tieu_de": "Có dời mốc không",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Cuối 2025, họ viết rằng đường tới AI tự nghiên cứu có vẻ chậm hơn dự kiến.",
+   "loi_en": "Yes. Late 2025 they wrote the path to autonomous AI research looked slower.",
+   "tieu_de": "Lùi rồi lại tiến",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi giữa 2026, khi công cụ lập trình tiến nhanh, họ lại thấy tốc độ gần với kịch bản hơn.",
+   "loi_en": "Then in 2026, as coding tools advanced, they saw a pace closer to the scenario again.",
+   "tieu_de": "Lùi rồi lại tiến",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc tác giả tự chấm và tự sửa là điều đáng quý. Dự báo tốt là dự báo chịu cập nhật khi có số liệu mới.",
+   "loi_en": "Authors grading and revising themselves is commendable. Good forecasters update with new data.",
+   "tieu_de": "Chịu cập nhật",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Điều đang chậm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có dự báo nào chưa thấy xảy ra không anh?",
+   "loi_en": "Any predictions not seen at all?",
+   "tieu_de": "Chưa thấy xảy ra",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, chủ yếu ở phần kinh tế xã hội. Bài của MIT Technology Review nêu: thị trường chứng khoán không tăng mạnh như kịch bản tả.",
+   "loi_en": "Yes, mostly socioeconomic. MIT Technology Review noted the stock market didn't surge as described.",
+   "tieu_de": "Chứng khoán không tăng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng chưa có cuộc biểu tình chống AI cả vạn người ở Washington như kịch bản. Và năng suất kinh tế chưa thấy tăng vọt rõ ràng.",
+   "loi_en": "No ten-thousand-person anti-AI protest in Washington either. And no clear productivity surge yet.",
+   "tieu_de": "Chưa có biểu tình lớn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao phần công nghệ gần đúng mà phần xã hội lại lệch anh?",
+   "loi_en": "Why is tech close but society off?",
+   "tieu_de": "Sao lệch phần xã hội",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì công nghệ có thể tiến nhanh trong phòng thí nghiệm, nhưng xã hội, doanh nghiệp, luật pháp thay đổi chậm hơn nhiều. Có AI giỏi chưa có nghĩa là đã dùng rộng.",
+   "loi_en": "Tech can race ahead in labs, but society, business, and law change far slower. Capable AI doesn't mean widespread use.",
+   "tieu_de": "Xã hội đổi chậm hơn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây cũng là điều mình nói ở tập trước: khoảng cách giữa cái AI làm được và cái doanh nghiệp đang dùng còn rất lớn.",
+   "loi_en": "As we said before: the gap between what AI can do and what businesses use is still huge.",
+   "tieu_de": "Khoảng cách còn lớn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Điều chưa thấy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ai theo dõi kịch bản này thường xuyên không anh?",
+   "loi_en": "Does anyone track the scenario regularly?",
+   "tieu_de": "Ai theo dõi",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Theo MIT Technology Review, một người tên Johannes Haus làm bảng theo dõi với sáu mươi sáu giả thuyết kiểm được rút từ kịch bản.",
+   "loi_en": "Yes. Per MIT Technology Review, Johannes Haus built a tracker with sixty-six testable hypotheses from the scenario.",
+   "tieu_de": "66 giả thuyết",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảng đó đánh giá thực tế đạt khoảng bảy mươi phần trăm tốc độ kịch bản, tính tới vài tuần trước khi bài báo ra tháng mười hai năm 2026.",
+   "loi_en": "It rated reality at about 70% of the scenario's pace, as of a few weeks before the December 2026 article.",
+   "tieu_de": "Khoảng 70% tốc độ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sáu mươi lăm, bảy mươi phần trăm, nghĩa là chậm hơn nhưng không chậm nhiều?",
+   "loi_en": "Sixty-five, seventy percent: slower, but not by much?",
+   "tieu_de": "Chậm hơn chút",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể hiểu vậy, với điều kiện cách tính của từng nơi khác nhau. Nếu tốc độ chỉ bằng bảy phần mười, các mốc của năm 2027 có thể lùi thêm vài năm.",
+   "loi_en": "Roughly, though methods differ. At seventy percent pace, 2027's milestones might slip a few years.",
+   "tieu_de": "Mốc có thể lùi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và Haus cũng nhận xét: nếu con người vẫn giữ quyền giám sát, sẽ không có cú tăng tốc trí tuệ nhanh như kịch bản tả.",
+   "loi_en": "Haus also noted: if humans keep oversight, there won't be an intelligence takeoff as fast as the scenario describes.",
+   "tieu_de": "Giữ quyền giám sát",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Bảng theo dõi công khai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mình nên đọc mấy dự báo kiểu này thế nào anh?",
+   "loi_en": "So how should we read forecasts like this?",
+   "tieu_de": "Đọc dự báo sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: tách phần có số đo được với phần kể chuyện. Doanh thu, điểm kiểm tra thì kiểm được. Chuyện ai ra quyết định gì thì là hư cấu.",
+   "loi_en": "One: separate measurable parts from storytelling. Revenue and test scores are checkable. Who decides what is fiction.",
+   "tieu_de": "Tách số và chuyện",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: xem tác giả có tự chấm lại không. Người dám công khai mình sai ở đâu thì đáng nghe hơn người chỉ khoe chỗ đúng.",
+   "loi_en": "Two: see if authors grade themselves. Those who publicly admit misses deserve more trust than those boasting hits.",
+   "tieu_de": "Dám nhận chỗ sai",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì nữa anh?",
+   "loi_en": "Anything else?",
+   "tieu_de": "Còn gì nữa",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: đừng để dự báo làm mình hoảng hoặc làm mình chủ quan. Nó là bản đồ có thể, không phải lịch trình chắc chắn.",
+   "loi_en": "Three: don't let forecasts panic or lull you. It's a map of possibilities, not a fixed schedule.",
+   "tieu_de": "Đừng hoảng, chủ quan",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: nhìn nhiều nguồn. Có những nhóm dự báo khác cho xác suất tăng tốc đột biến tới cuối 2027 thấp hơn nhiều. Ý kiến chuyên gia còn chia rẽ.",
+   "loi_en": "Four: read widely. Other forecasting groups put much lower odds on explosive acceleration by end 2027. Experts remain divided.",
+   "tieu_de": "Chuyên gia còn chia rẽ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc dự báo thế nào cho tỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy năm 2027 có xảy ra như kịch bản không anh?",
+   "loi_en": "Will 2027 unfold as the scenario says?",
+   "tieu_de": "2027 có xảy ra không",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai biết. Phần đáng chú ý nhất của kịch bản, AI tự cải tiến AI rất nhanh, chưa xảy ra.",
+   "loi_en": "Nobody knows. The key part, AI rapidly improving AI, hasn't happened.",
+   "tieu_de": "Chưa xảy ra phần chính",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có tín hiệu các hãng dùng AI tăng tốc nghiên cứu, nhưng mức độ còn tranh luận.",
+   "loi_en": "There are signs labs use AI to speed research, but how much is debated.",
+   "tieu_de": "Chưa xảy ra phần chính",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điều chắc chắn hơn: AI lập trình sẽ còn giỏi hơn trong năm tới, và câu chuyện ai kiểm soát AI sẽ còn nóng.",
+   "loi_en": "What's more certain: coding AI will keep improving next year, and the question of who controls AI will stay hot.",
+   "tieu_de": "Chắc chắn hơn",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mình là người thường thì nên làm gì anh?",
+   "loi_en": "What should ordinary people do?",
+   "tieu_de": "Người thường làm gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học dùng AI cho việc của mình ngay từ giờ, theo dõi tin có nguồn, và quan tâm tới chuyện an toàn AI như quan tâm một vấn đề xã hội chung.",
+   "loi_en": "Learn to use AI for your work now, follow sourced news, and care about AI safety as a shared social issue.",
+   "tieu_de": "Học và theo dõi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Còn năm 2027 thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI 2027 là kịch bản tháng tư năm 2025. Phần năng lực và doanh thu khá sát, có chỗ còn vượt.",
+   "loi_en": "Recap: AI 2027 is an April 2025 scenario. Capabilities and revenue tracked closely, some exceeded.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phần tốc độ năm 2025 chậm hơn, khoảng sáu mươi lăm phần trăm.",
+   "loi_en": "2025's pace was slower, about 65%.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần kinh tế xã hội chưa thấy như kịch bản. Năm 2027 còn mở. Đọc dự báo thì tách số với chuyện, và xem ai dám tự chấm.",
+   "loi_en": "The socioeconomic part hasn't materialized. 2027 is open. Read forecasts by separating numbers from narrative, and trust self-graders.",
+   "tieu_de": "Năm 2027 còn mở",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn chuẩn bị cho AI mà không chạy theo dự báo giật gân thì nhờ ai anh?",
+   "loi_en": "Who helps a business prepare for AI without chasing sensational forecasts?",
+   "tieu_de": "Chuẩn bị tỉnh táo",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp bắt đầu từ việc thật hôm nay, đo hiệu quả bằng số, và cập nhật kế hoạch khi công nghệ đổi. Tìm CoreSol nha.",
+   "loi_en": "CoreSol starts from today's real work, measures results, and updates plans as tech changes. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình xem xe tự lái năm 2026 đã chạy thật tới đâu. Hẹn gặp lại.",
+   "loi_en": "Next: how far self-driving cars really got in 2026. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  }
+ ]
+}

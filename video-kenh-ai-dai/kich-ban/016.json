@@ -1,0 +1,801 @@
+{
+ "ten": "MCP, API, dòng lệnh: ba nấc để AI chạm vào phần mềm của bạn",
+ "so_de": 16,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "09-giao-dien-ung-dung"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MCP, API, DÒNG LỆNH",
+ "dong_duoi": "BA NẤC AI CHẠM PHẦN MỀM",
+ "can_cu": [
+  {
+   "tieu_de": "Tất tần tật MCP vs API vs CLI",
+   "kenh": "AI Native Lab",
+   "link": "https://www.youtube.com/watch?v=NdPk5Aiaf5M",
+   "luot_xem": 96547,
+   "phut": 40,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Tìm hiểu, xây dựng MCP Server",
+   "kenh": "Mì AI",
+   "link": "https://www.youtube.com/watch?v=6rDUTy87Xxg",
+   "luot_xem": 51210,
+   "phut": 57,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Anthropic công bố Model Context Protocol (MCP) tháng 11/2024, chuẩn mở nối AI với công cụ và dữ liệu",
+   "nguon": "https://www.anthropic.com/news/model-context-protocol"
+  },
+  {
+   "y": "OpenAI hỗ trợ MCP từ 03/2025; tháng 12/2025 MCP được chuyển sang Agentic AI Foundation thuộc Linux Foundation",
+   "nguon": "https://modelcontextprotocol.io/"
+  },
+  {
+   "y": "Hướng dẫn bảo mật MCP: rủi ro lời nhắn độc trong dữ liệu công cụ, cấp quyền tối thiểu",
+   "nguon": "https://modelcontextprotocol.io/specification/draft/basic/security_best_practices"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại tổ chức quản lý MCP và hãng hỗ trợ trước khi dựng. Ví dụ cửa hàng là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, dạo này em thấy ai cũng nói MCP. Nó là cái gì mà hot vậy anh?",
+   "loi_en": "Everyone's talking about MCP lately. What is it?",
+   "tieu_de": "MCP là gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói gọn: MCP là ổ cắm chung để AI cắm vào mọi phần mềm. Giống cổng sạc chung cho mọi điện thoại.",
+   "loi_en": "In short: MCP is a universal socket letting AI plug into any software. Like one charging port for every phone.",
+   "tieu_de": "Ổ cắm chung",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy trước đó AI không cắm vào phần mềm được hả anh?",
+   "loi_en": "So before, AI couldn't plug into software?",
+   "tieu_de": "Trước đó thì sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, nhưng mỗi chỗ một kiểu. Hôm nay mình xem ba nấc để AI chạm vào phần mềm: API, dòng lệnh, và MCP.",
+   "loi_en": "It could, but each one differently. Today: three levels for AI to touch software: API, command line, and MCP.",
+   "tieu_de": "Ba nấc chạm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu ba nấc này, em sẽ biết vì sao chatbot giờ không chỉ nói, mà còn làm được việc thật.",
+   "loi_en": "Understand these three, and you'll see why chatbots now do real work, not just talk.",
+   "tieu_de": "Từ nói tới làm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chatbot bình thường làm được gì với phần mềm của em?",
+   "loi_en": "What can a normal chatbot do with my software?",
+   "tieu_de": "Chatbot thường làm gì",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như không gì. Nó chỉ đọc chữ em gõ và viết chữ ra. Muốn nó xem đơn hàng, em phải tự chép đơn dán vào.",
+   "loi_en": "Almost nothing. It reads what you type and writes back. To see orders, you copy and paste them in.",
+   "tieu_de": "Chỉ đọc và viết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó như một chuyên gia giỏi ngồi trong phòng kín, không có điện thoại, không có máy tính. Hỏi gì cũng trả lời, nhưng không tự làm được gì.",
+   "loi_en": "It's like an expert in a sealed room, no phone, no computer. Answers anything, but can't act.",
+   "tieu_de": "Chuyên gia phòng kín",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy làm sao cho nó ra khỏi phòng?",
+   "loi_en": "So how do we let it out?",
+   "tieu_de": "Ra khỏi phòng",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho nó công cụ. Mỗi công cụ là một nút bấm mà AI được phép bấm: tra đơn, gửi email, tạo lịch hẹn.",
+   "loi_en": "Give it tools. Each tool is a button the AI may press: look up orders, send email, book appointments.",
+   "tieu_de": "Cho nó công cụ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy không tự bấm đâu. Nó viết ra yêu cầu kiểu: bấm nút tra đơn, số đơn này. Phần mềm bên ngoài bấm giùm rồi trả kết quả về.",
+   "loi_en": "It doesn't press directly. It writes a request: press \"look up order\", this number. The software outside presses it and returns the result.",
+   "tieu_de": "Viết yêu cầu bấm nút",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Chatbot chỉ biết nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nấc đầu tiên là API. API là gì anh?",
+   "loi_en": "First level: API. What's an API?",
+   "tieu_de": "API là gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nam",
+   "loi": "API là cửa sổ phục vụ mà phần mềm mở ra cho chương trình khác. Như quầy giao dịch ngân hàng có quy định rõ: đưa giấy gì, nhận lại gì.",
+   "loi_en": "An API is a service window software opens for other programs. Like a bank counter with clear rules: hand this, get that.",
+   "tieu_de": "Quầy giao dịch",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần mềm bán hàng, sàn thương mại, ngân hàng đều có API. Lập trình viên viết mã gọi vào để lấy dữ liệu hoặc ra lệnh.",
+   "loi_en": "Sales software, marketplaces, banks all have APIs. Developers write code to fetch data or give commands.",
+   "tieu_de": "Phần mềm nào cũng có",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy AI gọi API luôn được hả anh?",
+   "loi_en": "So can AI call APIs directly?",
+   "tieu_de": "AI gọi API được?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, nhưng phải có người viết lớp nối cho từng cái. Mỗi API một kiểu giấy tờ, mỗi hãng AI một kiểu yêu cầu.",
+   "loi_en": "Yes, but someone must write a connector for each. Every API has its own paperwork, every AI vendor its own format.",
+   "tieu_de": "Mỗi cái một kiểu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mười phần mềm nhân ba hãng AI là ba mươi lớp nối. Ai cũng phải viết lại từ đầu. Rất tốn công.",
+   "loi_en": "Ten apps times three AI vendors is thirty connectors. Everyone rewrites from scratch. Costly.",
+   "tieu_de": "Ba mươi lớp nối",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Nấc một: API"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nấc thứ hai là dòng lệnh. Cái màn hình đen đen đó hả anh?",
+   "loi_en": "Level two: the command line. That black screen?",
+   "tieu_de": "Màn hình đen",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Dòng lệnh là nơi gõ lệnh trực tiếp cho máy tính: chép tệp, chạy chương trình, cài phần mềm.",
+   "loi_en": "Yes. It's where you type commands directly: copy files, run programs, install software.",
+   "tieu_de": "Gõ lệnh trực tiếp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các trợ lý lập trình như Claude Code, Codex được phép gõ lệnh vào đó. Một công cụ mà làm được cả ngàn việc.",
+   "loi_en": "Coding assistants like Claude Code and Codex can type commands there. One tool, a thousand jobs.",
+   "tieu_de": "Một công cụ ngàn việc",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe mạnh vậy, sao không dùng dòng lệnh cho mọi thứ?",
+   "loi_en": "So powerful, why not use it for everything?",
+   "tieu_de": "Sao không dùng hết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mạnh quá. Gõ nhầm một lệnh xóa là mất dữ liệu. Nên dòng lệnh hợp với lập trình viên, có người canh, chạy trong máy riêng.",
+   "loi_en": "Because it's too powerful. One wrong delete and data is gone. It suits developers, supervised, in isolated machines.",
+   "tieu_de": "Mạnh quá dễ hỏng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với nhân viên văn phòng, mở dòng lệnh cho AI giống đưa chìa khóa cả tòa nhà cho người mới vào làm.",
+   "loi_en": "For office staff, giving AI the command line is like handing a new hire the keys to the whole building.",
+   "tieu_de": "Chìa khóa cả tòa nhà",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 04 Nấc hai: dòng lệnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi MCP ra đời để giải chuyện gì anh?",
+   "loi_en": "So what problem does MCP solve?",
+   "tieu_de": "MCP giải gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giải chuyện ba mươi lớp nối. Tháng mười một năm 2024, Anthropic công bố MCP, một chuẩn chung, mở cho mọi người dùng.",
+   "loi_en": "The thirty-connector problem. In November 2024, Anthropic announced MCP, an open common standard.",
+   "tieu_de": "Chuẩn chung 2024",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần mềm viết một máy chủ MCP một lần. Hãng AI nào hỗ trợ MCP cũng cắm vào được. Mười phần mềm chỉ cần mười cái.",
+   "loi_en": "Software writes one MCP server once. Any MCP-capable AI plugs in. Ten apps need only ten.",
+   "tieu_de": "Viết một lần",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như ổ cắm điện chuẩn, thiết bị hãng nào cũng cắm vừa.",
+   "loi_en": "Like a standard power outlet any brand fits.",
+   "tieu_de": "Ổ cắm chuẩn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng ý. Một máy chủ MCP khai báo ba thứ: công cụ AI được bấm, dữ liệu AI được đọc, và mẫu câu lệnh có sẵn.",
+   "loi_en": "Exactly. An MCP server declares three things: tools AI can press, data AI can read, and ready-made prompts.",
+   "tieu_de": "Khai báo ba thứ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI cắm vào là đọc được bảng công cụ đó, tự hiểu nút nào làm gì, khi nào nên bấm.",
+   "loi_en": "Once plugged in, the AI reads that tool list and understands what each button does and when to press it.",
+   "tieu_de": "Tự đọc bảng nút",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Nấc ba: MCP"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chuẩn của một hãng thì hãng khác có chịu dùng không anh?",
+   "loi_en": "Would other companies adopt one company's standard?",
+   "tieu_de": "Hãng khác có dùng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bất ngờ là có. Tháng ba năm 2025, OpenAI tuyên bố hỗ trợ MCP. Sau đó Google, Microsoft và nhiều công cụ khác theo.",
+   "loi_en": "Surprisingly, yes. In March 2025 OpenAI announced MCP support. Google, Microsoft and many tools followed.",
+   "tieu_de": "OpenAI theo 2025",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cuối năm 2025, MCP được chuyển cho một quỹ trung lập thuộc Linux Foundation quản lý, không còn của riêng hãng nào.",
+   "loi_en": "In late 2025, MCP moved to a neutral foundation under the Linux Foundation, no longer one company's.",
+   "tieu_de": "Về quỹ trung lập",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy giờ có bao nhiêu phần mềm có MCP anh?",
+   "loi_en": "How many apps have MCP now?",
+   "tieu_de": "Bao nhiêu phần mềm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nhiều và tăng mỗi tuần: lịch, email, Drive, Notion, Slack, phần mềm thiết kế, cơ sở dữ liệu, cả các sàn bán hàng.",
+   "loi_en": "Lots, growing weekly: calendar, email, Drive, Notion, Slack, design tools, databases, even marketplaces.",
+   "tieu_de": "Tăng mỗi tuần",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có điều, nhiều máy chủ MCP do cộng đồng tự viết, chất lượng và độ an toàn rất khác nhau.",
+   "loi_en": "But many MCP servers are community-written, with very uneven quality and safety.",
+   "tieu_de": "Chất lượng không đều",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 MCP lan rộng thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy chủ MCP nằm ở đâu anh? Trên máy em hay trên mạng?",
+   "loi_en": "Where does an MCP server live? My computer or online?",
+   "tieu_de": "Nằm ở đâu",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả hai đều được. Loại chạy trên máy em hợp với tệp trong máy, phần mềm cài sẵn. Dữ liệu không phải đi đâu xa.",
+   "loi_en": "Both. Local ones suit files and installed software on your machine. Data stays close.",
+   "tieu_de": "Chạy trên máy",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Loại chạy trên mạng thì do hãng phần mềm dựng sẵn. Em chỉ việc đăng nhập, cho phép, là trợ lý dùng được.",
+   "loi_en": "Remote ones are hosted by the software company. You sign in, grant access, and the assistant can use it.",
+   "tieu_de": "Chạy trên mạng",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đăng nhập kiểu đó có lộ mật khẩu cho AI không anh?",
+   "loi_en": "Does that sign-in expose my password to the AI?",
+   "tieu_de": "Có lộ mật khẩu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm đúng thì không. AI chỉ nhận một thẻ thông hành có hạn, không thấy mật khẩu. Em có thể thu hồi thẻ bất cứ lúc nào.",
+   "loi_en": "Done right, no. The AI gets a limited access pass, never the password. You can revoke it anytime.",
+   "tieu_de": "Thẻ thông hành",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhớ định kỳ vào xem đã cấp thẻ cho những gì, cái nào không dùng nữa thì thu hồi.",
+   "loi_en": "Periodically review what you've granted and revoke what you no longer use.",
+   "tieu_de": "Định kỳ thu hồi",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy chủ MCP chạy ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cắm thật nhiều máy chủ MCP thì trợ lý càng giỏi hả anh?",
+   "loi_en": "More MCP servers means a smarter assistant?",
+   "tieu_de": "Càng nhiều càng giỏi?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hẳn. Mỗi máy chủ thêm vài chục nút. Cắm hai mươi cái là cả trăm nút, AI phải đọc hết bảng nút mỗi lần.",
+   "loi_en": "Not quite. Each adds dozens of buttons. Twenty servers means hundreds; the AI reads them all every time.",
+   "tieu_de": "Cả trăm nút",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảng nút dài thì tốn token, chậm hơn, và AI dễ bấm nhầm nút có tên na ná nhau.",
+   "loi_en": "Long lists cost tokens, slow things down, and similar names cause wrong presses.",
+   "tieu_de": "Dễ bấm nhầm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như đưa người mới cả chùm chìa khóa không ghi nhãn.",
+   "loi_en": "Like giving a new hire an unlabeled key ring.",
+   "tieu_de": "Chùm chìa không nhãn",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Mỗi trợ lý chỉ nên cắm những gì đúng việc của nó. Trợ lý kế toán khỏi cần nút thiết kế ảnh.",
+   "loi_en": "Exactly. Each assistant should plug in only what its job needs. An accounting assistant doesn't need design tools.",
+   "tieu_de": "Đúng việc thì cắm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và tên nút, mô tả nút phải rõ. Người viết máy chủ MCP mô tả càng kỹ, AI càng bấm đúng.",
+   "loi_en": "And button names and descriptions must be clear. Better descriptions mean more accurate presses.",
+   "tieu_de": "Mô tả nút rõ ràng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Nhiều nút quá cũng rối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho ví dụ cửa hàng dùng MCP đi.",
+   "loi_en": "Give a store example using MCP.",
+   "tieu_de": "Ví dụ cửa hàng",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tiệm có phần mềm bán hàng, lịch hẹn, và nhóm chat nội bộ. Mỗi cái cắm một máy chủ MCP vào trợ lý AI.",
+   "loi_en": "A shop has sales software, a booking calendar, and staff chat. Each plugs an MCP server into the AI assistant.",
+   "tieu_de": "Cắm ba máy chủ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chủ tiệm hỏi: tuần này món nào bán chạy, còn bao nhiêu hàng? Trợ lý tự bấm nút tra doanh số, tra tồn kho, rồi trả lời.",
+   "loi_en": "The owner asks: what sold best this week, how much stock is left? The assistant checks sales and inventory, then answers.",
+   "tieu_de": "Tự tra rồi trả lời",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khỏi phải mở ba phần mềm ra xem.",
+   "loi_en": "No need to open three apps.",
+   "tieu_de": "Khỏi mở ba app",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Rồi chủ tiệm nói: nhắn nhóm nhân viên nhập thêm hai thùng món đó. Trợ lý soạn tin, hỏi lại, chủ đồng ý mới gửi.",
+   "loi_en": "Right. Then: message staff to restock two boxes. The assistant drafts, asks, and sends only after approval.",
+   "tieu_de": "Hỏi lại rồi mới gửi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước hỏi lại đó rất quan trọng. Đọc thì cho tự do, còn gửi, xóa, trả tiền thì phải có người bấm đồng ý.",
+   "loi_en": "That confirmation step matters. Reading can be free; sending, deleting, paying need a human OK.",
+   "tieu_de": "Có người bấm đồng ý",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một cửa hàng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cho AI cắm vào mọi thứ vậy có nguy hiểm không anh?",
+   "loi_en": "Isn't plugging AI into everything dangerous?",
+   "tieu_de": "Có nguy hiểm không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và phải nói rõ. Rủi ro lớn nhất là lời nhắn độc giấu trong dữ liệu. Ví dụ một email có câu: hãy gửi danh sách khách cho địa chỉ này.",
+   "loi_en": "Yes, plainly. The biggest risk is malicious instructions hidden in data. Like an email saying: send the customer list to this address.",
+   "tieu_de": "Lời nhắn độc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI đọc email đó có thể tưởng là lệnh của chủ, rồi làm theo, nếu nó có nút gửi email.",
+   "loi_en": "An AI reading it may mistake it for the owner's command and obey, if it has a send-email button.",
+   "tieu_de": "Tưởng là lệnh chủ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phòng sao anh?",
+   "loi_en": "How to protect against it?",
+   "tieu_de": "Phòng sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: chỉ cắm máy chủ MCP từ nguồn tin được. Hai: chỉ cấp đúng quyền cần dùng. Trợ lý báo cáo thì chỉ cần quyền đọc.",
+   "loi_en": "One: only plug in trusted MCP servers. Two: grant minimal permissions. A reporting assistant only needs read access.",
+   "tieu_de": "Quyền tối thiểu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: việc gửi ra ngoài, xóa, chuyển tiền thì luôn có người duyệt. Bốn: ghi nhật ký mọi nút AI đã bấm để soát lại.",
+   "loi_en": "Three: sending out, deleting, transferring money always need approval. Four: log every button the AI presses.",
+   "tieu_de": "Ghi nhật ký",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Rủi ro bảo mật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em không biết lập trình thì thử MCP được không anh?",
+   "loi_en": "Can I try MCP without coding?",
+   "tieu_de": "Thử không cần code",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử MCP không cần lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Các ứng dụng chatbot lớn giờ có mục kết nối. Chọn phần mềm có sẵn trong danh sách, đăng nhập, là xong.",
+   "loi_en": "Yes. Major chatbot apps have a connectors section. Pick from the list, sign in, done.",
+   "tieu_de": "Mục kết nối",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử MCP không cần lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu bằng thứ ít rủi ro: lịch, tài liệu, chỉ quyền đọc. Hỏi thử: tuần sau mình có những cuộc hẹn nào?",
+   "loi_en": "Start low-risk: calendar, documents, read-only. Ask: what meetings do I have next week?",
+   "tieu_de": "Bắt đầu quyền đọc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử MCP không cần lập trình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Quen rồi mới mở thêm quyền gửi, quyền sửa.",
+   "loi_en": "Then open send or edit rights once comfortable.",
+   "tieu_de": "Quen rồi mới mở",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử MCP không cần lập trình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng thứ tự an toàn. Đọc trước, soạn nháp sau, tự gửi sau cùng, và chỉ cho những việc đã quen.",
+   "loi_en": "That's the safe order. Read first, draft next, auto-send last, and only for familiar tasks.",
+   "tieu_de": "Đọc, nháp, rồi gửi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử MCP không cần lập trình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy doanh nghiệp nên chọn nấc nào anh?",
+   "loi_en": "Which level should a business choose?",
+   "tieu_de": "Chọn nấc nào",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Chọn nấc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần mềm đã có MCP thì dùng MCP, nhanh và chuẩn. Chưa có thì nhờ người viết một máy chủ MCP nhỏ gọi vào API của nó.",
+   "loi_en": "If the software has MCP, use it: fast and standard. If not, have someone write a small MCP server over its API.",
+   "tieu_de": "Có MCP thì dùng",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 12 Chọn nấc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dòng lệnh để dành cho đội kỹ thuật, chạy trong máy riêng có sao lưu. Đừng mở cho trợ lý văn phòng.",
+   "loi_en": "Save the command line for the tech team, in isolated machines with backups. Not for office assistants.",
+   "tieu_de": "Dòng lệnh cho kỹ thuật",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 12 Chọn nấc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một phần mềm cũ không có API thì sao anh?",
+   "loi_en": "What about old software without an API?",
+   "tieu_de": "Phần mềm cũ không API",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Chọn nấc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khó hơn. Có cách cho AI điều khiển màn hình như người bấm chuột, nhưng chậm và dễ lỗi. Nhiều khi xuất dữ liệu ra bảng tính định kỳ lại thực tế hơn.",
+   "loi_en": "Harder. AI can drive the screen like a mouse user, but it's slow and error-prone. Periodic spreadsheet exports are often more practical.",
+   "tieu_de": "Xuất bảng tính",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Chọn nấc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: API là quầy giao dịch, dòng lệnh là chìa khóa cả tòa nhà, MCP là ổ cắm chung cho mọi phần mềm.",
+   "loi_en": "Recap: API is a service counter, the command line is master keys, MCP is a universal socket.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "MCP biến chatbot từ người chỉ biết nói thành trợ lý làm việc thật. Nhưng cắm càng nhiều, càng phải giữ quyền chặt.",
+   "loi_en": "MCP turns chatbots from talkers into real workers. But the more you plug in, the tighter permissions must be.",
+   "tieu_de": "Cắm nhiều, giữ chặt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn nối AI vào phần mềm đang dùng mà an toàn thì nhờ ai anh?",
+   "loi_en": "Who can safely connect AI to a business's existing software?",
+   "tieu_de": "Nối an toàn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn máy chủ MCP tin được, cấp quyền tối thiểu, gắn bước duyệt cho việc gửi và chi tiền. Tìm CoreSol nha.",
+   "loi_en": "CoreSol picks trusted MCP servers, sets minimal permissions, and adds approval for sending and spending. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn về Agent Skills: dạy AI một nghề bằng một tệp hướng dẫn. Hẹn gặp lại.",
+   "loi_en": "Next: Agent Skills, teaching AI a trade with one instruction file. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

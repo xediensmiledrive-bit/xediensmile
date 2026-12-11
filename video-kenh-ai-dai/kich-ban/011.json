@@ -1,0 +1,928 @@
+{
+ "ten": "AI Agent là gì thật sự, và vì sao năm 2026 ai cũng nói về nó",
+ "so_de": 11,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "06-tro-choi-dien-tu"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI AGENT LÀ GÌ",
+ "dong_duoi": "THẬT SỰ?",
+ "can_cu": [
+  {
+   "tieu_de": "AI Agents, Clearly Explained",
+   "kenh": "Jeff Su",
+   "link": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+   "luot_xem": 5900000,
+   "phut": 10,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Giải Thích AI Agent Là Gì Như Thể Bạn Mới 5 Tuổi",
+   "kenh": "Huy Dao",
+   "link": "https://www.youtube.com/watch?v=fOHD4dmUqWQ",
+   "luot_xem": 81948,
+   "phut": 13,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Định nghĩa tác tử: mô hình tự chọn công cụ và các bước để hoàn thành mục tiêu; khác quy trình định sẵn (Anthropic, 12/2024)",
+   "nguon": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "y": "MCP, chuẩn mở nối AI với công cụ và dữ liệu, Anthropic công bố 11/2024",
+   "nguon": "https://www.anthropic.com/news/model-context-protocol"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu tên phiên bản mô hình; ví dụ là minh họa. Kiểm lại tình hình tác tử 12/2026 trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, năm nay mở mạng ra là thấy agent, tác tử AI. Rốt cuộc nó là cái gì vậy anh?",
+   "loi_en": "Everywhere I look this year: AI agents. What are they really?",
+   "tieu_de": "Agent là gì?",
+   "hinh": [
+    "chip-ai",
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói gọn: chatbot trả lời, tác tử làm việc. Em giao mục tiêu, nó tự đi từng bước tới khi xong.",
+   "loi_en": "In short: chatbots answer, agents act. Give a goal, it works step by step until done.",
+   "tieu_de": "Trả lời và làm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như nhân viên ảo.",
+   "loi_en": "Sounds like a virtual employee.",
+   "tieu_de": "Nhân viên ảo",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng là hình ảnh người ta hay dùng. Hôm nay mình xem nhân viên ảo đó có thật giỏi như quảng cáo không.",
+   "loi_en": "That's the common image. Today: is that virtual employee as good as the ads say.",
+   "tieu_de": "Có giỏi như quảng cáo?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và vì sao năm nay ai cũng nói về nó.",
+   "loi_en": "And why everyone talks about it this year.",
+   "tieu_de": "Vì sao năm nay?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mình đi qua năm phần: định nghĩa, bên trong, vì sao bùng nổ, giỏi và dở ở đâu, và dùng cho đúng.",
+   "loi_en": "Right. Five parts: definition, insides, why the boom, strengths and weaknesses, right use.",
+   "tieu_de": "Năm phần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "5 phần",
+   "nhan_manh": [
+    "5 phần"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em sẵn sàng rồi anh.",
+   "loi_en": "Ready.",
+   "tieu_de": "Sẵn sàng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu bằng một câu chuyện: đặt bàn ăn cho cả nhóm tối thứ Sáu.",
+   "loi_en": "Start with a story: booking a group dinner for Friday night.",
+   "tieu_de": "Đặt bàn tối thứ Sáu",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Với chatbot thường thì em làm sao?",
+   "loi_en": "With a regular chatbot?",
+   "tieu_de": "Với chatbot thường",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em hỏi gợi ý quán. Nó đưa năm quán. Em tự gọi điện, tự hỏi giờ, tự nhắn nhóm, tự chốt.",
+   "loi_en": "You ask for suggestions. It lists five places. You call, check times, message the group, confirm.",
+   "tieu_de": "Em tự làm hết",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chatbot chỉ giúp mỗi bước đầu.",
+   "loi_en": "The chatbot only helped step one.",
+   "tieu_de": "Chỉ bước đầu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Với tác tử, em nói: đặt bàn tám người tối thứ Sáu, gần công ty, có món chay, rồi báo nhóm.",
+   "loi_en": "Right. With an agent: book for eight Friday, near work, vegetarian options, then tell the group.",
+   "tieu_de": "Giao một mục tiêu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "8 người",
+   "nhan_manh": [
+    "8 người"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi nó tự làm hết?",
+   "loi_en": "And it does it all?",
+   "tieu_de": "Tự làm hết?",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu được cấp công cụ: tra quán, xem chỗ trống qua hệ thống đặt bàn, đặt, rồi nhắn nhóm. Gặp quán hết chỗ thì tự tìm quán khác.",
+   "loi_en": "If it has tools: search, check availability, book, message the group. Full? It finds another.",
+   "tieu_de": "Tự xử lý khi vướng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái tự tìm quán khác là chỗ khác chatbot nhỉ.",
+   "loi_en": "Finding another place itself, that's the difference.",
+   "tieu_de": "Tự đổi hướng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Tác tử tự quyết bước tiếp theo dựa trên kết quả bước trước. Đó là cốt lõi.",
+   "loi_en": "Exactly. It decides the next step from the last result. That's the core.",
+   "tieu_de": "Cốt lõi",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Chuyện đặt bàn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có định nghĩa chuẩn không anh, hay mỗi hãng nói một kiểu?",
+   "loi_en": "Is there a standard definition, or does each company differ?",
+   "tieu_de": "Định nghĩa chuẩn?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi hãng nói hơi khác. Một định nghĩa được dùng nhiều: hệ thống mà mô hình tự chọn công cụ và các bước để đạt mục tiêu.",
+   "loi_en": "Each differs a bit. A widely used one: a system where the model picks tools and steps to reach a goal.",
+   "tieu_de": "Tự chọn bước",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cái quy trình tự động mà có AI ở giữa thì sao?",
+   "loi_en": "And automated workflows with AI in the middle?",
+   "tieu_de": "Quy trình có AI?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là quy trình định sẵn. Các bước do người vẽ trước, AI chỉ làm một khâu. Chắc chắn, dễ đoán.",
+   "loi_en": "That's a predefined workflow. People draw the steps; AI does one part. Reliable, predictable.",
+   "tieu_de": "Quy trình định sẵn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn tác tử thì không có đường vẽ sẵn.",
+   "loi_en": "While agents have no drawn path.",
+   "tieu_de": "Không đường vẽ sẵn",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Linh hoạt hơn, xử lý được tình huống lạ, nhưng khó đoán hơn và tốn hơn.",
+   "loi_en": "Right. More flexible, handles surprises, but less predictable and costlier.",
+   "tieu_de": "Linh hoạt mà khó đoán",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy nhiều thứ quảng cáo là tác tử thật ra là quy trình định sẵn?",
+   "loi_en": "So many \"agents\" in ads are really workflows?",
+   "tieu_de": "Quảng cáo nói quá?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khá nhiều. Không sao cả, quy trình định sẵn nhiều khi còn tốt hơn. Chỉ cần mình biết mình đang mua cái gì.",
+   "loi_en": "Quite a few. That's fine; workflows are often better. Just know what you're buying.",
+   "tieu_de": "Biết mình mua gì",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Định nghĩa cho chuẩn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mở bên trong tác tử ra cho em xem với.",
+   "loi_en": "Open one up for me.",
+   "tieu_de": "Mở bên trong",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có bốn thứ. Bộ não: mô hình ngôn ngữ. Tay chân: các công cụ. Trí nhớ: sổ ghi chép. Và vòng lặp.",
+   "loi_en": "Four things. Brain: the language model. Hands: tools. Memory: notes. And the loop.",
+   "tieu_de": "Bốn bộ phận",
+   "hinh": [
+    "ghim"
+   ],
+   "so": "4 phần",
+   "nhan_manh": [
+    "4 phần"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng lặp chạy thế nào anh?",
+   "loi_en": "How does the loop run?",
+   "tieu_de": "Vòng lặp chạy sao?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghĩ xem cần làm gì. Gọi một công cụ. Đọc kết quả. Nghĩ tiếp. Lặp tới khi xong hoặc phải hỏi người.",
+   "loi_en": "Think what's needed. Call a tool. Read the result. Think again. Repeat until done or it must ask.",
+   "tieu_de": "Nghĩ, làm, đọc, lặp",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Công cụ là những gì?",
+   "loi_en": "What are tools?",
+   "tieu_de": "Công cụ là gì?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bất cứ thứ gì nó được phép dùng: tìm trên mạng, đọc tệp, gửi email, tra phần mềm bán hàng, chạy lệnh máy tính.",
+   "loi_en": "Anything it's allowed: web search, reading files, sending email, querying sales software, running commands.",
+   "tieu_de": "Mọi thứ được phép",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai quyết định nó được dùng gì?",
+   "loi_en": "Who decides what it can use?",
+   "tieu_de": "Ai cấp quyền?",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người dựng hệ thống. Cấp càng rộng thì làm được càng nhiều, nhưng sai cũng càng to.",
+   "loi_en": "The builder. Broader access does more, but errors grow too.",
+   "tieu_de": "Quyền rộng, sai to",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trí nhớ để làm gì?",
+   "loi_en": "Memory for what?",
+   "tieu_de": "Trí nhớ để làm gì?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để nhớ đã làm tới đâu, điều gì đã học, sở thích của chủ. Thiếu trí nhớ, việc dài là nó lạc.",
+   "loi_en": "To track progress, lessons, the owner's preferences. Without memory, long tasks get lost.",
+   "tieu_de": "Nhớ để không lạc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bên trong một tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em xem một tác tử làm báo cáo bán hàng tuần từ đầu tới cuối đi.",
+   "loi_en": "Show me an agent doing a weekly sales report end to end.",
+   "tieu_de": "Tác tử làm báo cáo",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mục tiêu: báo cáo doanh thu tuần, so tuần trước, chỉ ra ba sản phẩm tăng mạnh nhất, gửi chủ lúc tám giờ sáng thứ Hai.",
+   "loi_en": "Goal: weekly revenue vs last week, top three risers, sent to the owner at 8 a.m. Monday.",
+   "tieu_de": "Mục tiêu rõ ràng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước đầu nó làm gì?",
+   "loi_en": "First step?",
+   "tieu_de": "Bước đầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó gọi công cụ lấy dữ liệu đơn hàng bảy ngày qua từ phần mềm bán hàng.",
+   "loi_en": "It calls a tool to fetch seven days of orders from the sales software.",
+   "tieu_de": "Lấy dữ liệu đơn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dữ liệu thiếu một ngày vì máy lỗi thì sao?",
+   "loi_en": "If a day is missing due to an outage?",
+   "tieu_de": "Thiếu một ngày",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tác tử tốt sẽ nhận ra số ngày không đủ, ghi chú vào báo cáo, thay vì im lặng tính trung bình sai.",
+   "loi_en": "A good agent notices the gap and flags it, instead of silently averaging wrong.",
+   "tieu_de": "Nhận ra và ghi chú",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi nó tính toán?",
+   "loi_en": "Then it calculates?",
+   "tieu_de": "Rồi tính toán",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó gọi công cụ tính toán, không tự nhẩm. Mô hình ngôn ngữ nhẩm số dễ sai, công cụ thì chính xác.",
+   "loi_en": "It calls a calculator tool, not mental math. Language models slip on arithmetic; tools don't.",
+   "tieu_de": "Dùng công cụ tính",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "À, biết dùng đúng công cụ cũng là thông minh.",
+   "loi_en": "Using the right tool is smart too.",
+   "tieu_de": "Dùng đúng công cụ",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Cuối cùng nó viết năm dòng tóm tắt, đính kèm bảng, gửi chủ, và ghi vào sổ đã gửi tuần này.",
+   "loi_en": "Right. Finally it writes five summary lines, attaches a table, sends, and logs this week as done.",
+   "tieu_de": "Viết và gửi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chủ chỉ việc đọc năm dòng mỗi sáng thứ Hai.",
+   "loi_en": "The owner just reads five lines each Monday.",
+   "tieu_de": "Chủ đọc năm dòng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và nếu tuần nào có số lạ, chủ hỏi lại trong khung chat, tác tử tra tiếp và trả lời. Đó là trợ lý thật sự.",
+   "loi_en": "And if numbers look odd, the owner asks in chat; the agent digs and replies. A real assistant.",
+   "tieu_de": "Trợ lý thật sự",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Đi theo một tác tử làm báo cáo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ý tưởng này có từ lâu chưa anh?",
+   "loi_en": "Is this idea old?",
+   "tieu_de": "Ý tưởng có lâu chưa?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng tác tử có từ lâu trong ngành AI. Nhưng vài năm gần đây mới đủ ba điều kiện để chạy được thật.",
+   "loi_en": "Agents are an old AI idea. Only recently were three conditions met to make them work.",
+   "tieu_de": "Ba điều kiện",
+   "hinh": [
+    "cau-thang"
+   ],
+   "so": "3 điều kiện",
+   "nhan_manh": [
+    "3 điều kiện"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba điều kiện gì anh?",
+   "loi_en": "Which three?",
+   "tieu_de": "Ba điều kiện gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: mô hình đủ giỏi lập kế hoạch nhiều bước và tự sửa sai. Các mô hình biết suy luận ra đời giúp điều này.",
+   "loi_en": "One: models good enough to plan multi-step and self-correct. Reasoning models helped.",
+   "tieu_de": "Một: biết lập kế hoạch",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: có chuẩn chung để nối AI với công cụ. Ví dụ MCP, Anthropic công bố cuối năm 2024, rồi nhiều hãng cùng dùng.",
+   "loi_en": "Two: a shared standard to connect AI to tools. Like MCP, released by Anthropic in late 2024, then widely adopted.",
+   "tieu_de": "Hai: chuẩn nối công cụ",
+   "hinh": [
+    "cua"
+   ],
+   "so": "2024",
+   "nhan_manh": [
+    "2024"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như ổ cắm chung cho mọi thiết bị.",
+   "loi_en": "Like a universal socket.",
+   "tieu_de": "Ổ cắm chung",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hình ảnh đó. Ba: giá chạy mô hình giảm mạnh, nên chạy cả trăm vòng nghĩ cho một việc vẫn chấp nhận được.",
+   "loi_en": "Exactly. Three: model costs fell sharply, so a hundred thinking loops per task became affordable.",
+   "tieu_de": "Ba: giá giảm",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 06 Vì sao bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiện giờ tác tử giỏi thật ở việc gì anh?",
+   "loi_en": "Where are agents truly good now?",
+   "tieu_de": "Giỏi ở đâu?",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết và sửa phần mềm là nơi tiến bộ rõ nhất. Rồi tới nghiên cứu tổng hợp tài liệu, xử lý giấy tờ lặp lại.",
+   "loi_en": "Writing and fixing software shows the clearest progress. Then research synthesis and repetitive paperwork.",
+   "tieu_de": "Code và giấy tờ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vì sao code lại đi đầu?",
+   "loi_en": "Why is code first?",
+   "tieu_de": "Sao code đi đầu?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì code có cách tự kiểm: chạy thử là biết đúng sai. Tác tử sửa tới khi chạy được. Việc có cách tự kiểm thì tác tử mạnh.",
+   "loi_en": "Code self-checks: run it and see. The agent fixes until it works. Self-checkable tasks suit agents.",
+   "tieu_de": "Có cách tự kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chăm sóc khách?",
+   "loi_en": "Customer service?",
+   "tieu_de": "Chăm sóc khách?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trả lời câu quen, tra đơn, đổi lịch hẹn thì làm tốt. Tình huống nhạy cảm thì vẫn cần người.",
+   "loi_en": "Routine questions, order lookups, rescheduling, yes. Sensitive cases still need people.",
+   "tieu_de": "Câu quen thì tốt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn dở ở đâu anh? Nói thật nha.",
+   "loi_en": "And weaknesses? Honestly.",
+   "tieu_de": "Dở ở đâu?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: việc càng dài, khả năng sai một bước càng cao, mà sai một bước là kéo theo cả chuỗi.",
+   "loi_en": "One: the longer the task, the likelier a wrong step, and one error cascades.",
+   "tieu_de": "Việc dài dễ sai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như xếp domino.",
+   "loi_en": "Like dominoes.",
+   "tieu_de": "Như domino",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Hai: dễ bị lừa. Một trang web hay email có thể giấu lời dặn xấu, tác tử đọc vào là làm theo.",
+   "loi_en": "Right. Two: easily tricked. A page or email can hide bad instructions; the agent may follow.",
+   "tieu_de": "Dễ bị lừa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nguy hiểm thật.",
+   "loi_en": "Truly dangerous.",
+   "tieu_de": "Nguy hiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên mới cần giới hạn quyền. Ba: tốn. Một việc tác tử làm có thể tốn gấp nhiều lần một câu hỏi chatbot.",
+   "loi_en": "Hence limited access. Three: cost. One agent task can cost many times a chatbot question.",
+   "tieu_de": "Tốn hơn nhiều",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Bốn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: nó tự tin cả khi sai. Báo xong rồi mà thật ra chưa xong. Nên kết quả phải có người hoặc có bước tự kiểm.",
+   "loi_en": "Four: confident even when wrong, reporting done when it isn't. Results need a human or a check step.",
+   "tieu_de": "Báo xong mà chưa xong",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Dở ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tác tử giỏi lên thì nhân viên có mất việc không anh?",
+   "loi_en": "As agents improve, will staff lose jobs?",
+   "tieu_de": "Mất việc không?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một số việc lặp lại sẽ do tác tử làm. Nhưng cần thêm người giao việc, kiểm việc, và lo phần tác tử không làm được.",
+   "loi_en": "Some repetitive tasks will go to agents. But you need people to assign, review, and do what agents can't.",
+   "tieu_de": "Cần người giao và kiểm",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người giao việc cho AI là nghề mới?",
+   "loi_en": "Assigning work to AI is a new job?",
+   "tieu_de": "Nghề mới",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như vậy. Người hiểu quy trình, biết chia việc, biết kiểm kết quả sẽ có giá hơn.",
+   "loi_en": "Almost. People who know processes, divide work and check results become more valuable.",
+   "tieu_de": "Hiểu quy trình có giá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống quản lý một đội nhân viên ảo.",
+   "loi_en": "Like managing a virtual team.",
+   "tieu_de": "Quản lý đội ảo",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Kỹ năng quản lý người, như giao rõ việc và kiểm đầu ra, giờ dùng cả cho quản lý AI.",
+   "loi_en": "Right. People-management skills, clear tasks and output checks, now apply to AI too.",
+   "tieu_de": "Kỹ năng quản lý",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Tác tử và việc làm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy doanh nghiệp nên dùng tác tử thế nào cho an toàn?",
+   "loi_en": "So how should businesses use agents safely?",
+   "tieu_de": "Dùng an toàn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu bằng việc có cách tự kiểm, ít rủi ro, lặp nhiều. Như soạn báo cáo, phân loại tin nhắn, đối chiếu đơn hàng.",
+   "loi_en": "Start with self-checkable, low-risk, repetitive work: reports, sorting messages, matching orders.",
+   "tieu_de": "Việc ít rủi ro trước",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cấp quyền từ từ.",
+   "loi_en": "Grant access gradually.",
+   "tieu_de": "Cấp quyền từ từ",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đọc trước, soạn nháp sau, làm thật khi đã tin. Việc đụng tiền, đụng khách quan trọng thì người duyệt.",
+   "loi_en": "Yes. Read first, draft next, act once trusted. Money or key customers need human approval.",
+   "tieu_de": "Đọc, nháp, làm thật",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cần đo không anh?",
+   "loi_en": "Measure too?",
+   "tieu_de": "Có cần đo?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cần. Đếm số lần nó làm đúng, số lần phải sửa, thời gian tiết kiệm. Không đo thì chỉ là cảm giác.",
+   "loi_en": "Yes. Count right outcomes, fixes needed, time saved. Without measuring, it's just a feeling.",
+   "tieu_de": "Đếm đúng, đếm sửa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Dùng cho đúng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: tác tử là AI tự chọn bước để đạt mục tiêu, có não, tay chân, trí nhớ và vòng lặp.",
+   "loi_en": "So: an agent picks its own steps to a goal, with brain, hands, memory and a loop.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giỏi ở việc có cách tự kiểm, dở ở việc dài và dễ bị lừa. Dùng thì cấp quyền từng nấc, có người kiểm.",
+   "loi_en": "Good at self-checkable work, weak on long tasks and trickery. Grant access in steps, with review.",
+   "tieu_de": "Giỏi, dở, cách dùng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có nhân viên ảo kiểu này thì bắt đầu sao anh?",
+   "loi_en": "How does a business start with such a virtual employee?",
+   "tieu_de": "Bắt đầu sao?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp chọn việc đáng giao cho tác tử, cấp quyền đúng mức, dựng bước kiểm và đo kết quả.",
+   "loi_en": "CoreSol helps owners pick agent-worthy tasks, set the right access, build checks and measure.",
+   "tieu_de": "CoreSol dựng cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình đặt AI tạo sinh và AI tác tử lên sàn đấu, cùng một việc văn phòng. Hẹn gặp lại.",
+   "loi_en": "Next time: generative versus agentic AI on the same office task. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  }
+ ]
+}

@@ -1,0 +1,1208 @@
+{
+ "ten": "AI, học máy, học sâu, AI tạo sinh: bốn chữ khác nhau thế nào",
+ "so_de": 1,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI, HỌC MÁY, HỌC SÂU",
+ "dong_duoi": "KHÁC NHAU THẾ NÀO?",
+ "can_cu": [
+  {
+   "tieu_de": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+   "luot_xem": 4000000,
+   "phut": 10,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "99% of beginners don't master the AI basics",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=dBzERaXwSco",
+   "luot_xem": 923499,
+   "phut": 73,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Thuật ngữ trí tuệ nhân tạo ra đời ở hội thảo Dartmouth 1956, John McCarthy",
+   "nguon": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth"
+  },
+  {
+   "y": "Arthur Samuel dùng chữ machine learning năm 1959 với chương trình chơi cờ đam",
+   "nguon": "https://ieeexplore.ieee.org/document/5392560"
+  },
+  {
+   "y": "AlexNet thắng ImageNet 2012, lỗi top-5 15,3% so với 26,2%",
+   "nguon": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+  },
+  {
+   "y": "ChatGPT ra mắt 30/11/2022",
+   "nguon": "https://openai.com/index/chatgpt/"
+  },
+  {
+   "y": "Nobel Vật lý 2024 cho Hopfield và Hinton về mạng nơ-ron",
+   "nguon": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Định nghĩa ổn định; ví dụ sản phẩm chỉ nêu tên chung, không nêu phiên bản mô hình.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em nghe AI, học máy, học sâu, AI tạo sinh mà rối hết cả lên.",
+   "loi_en": "I hear AI, machine learning, deep learning, generative AI, and it's all a blur.",
+   "tieu_de": "Bốn chữ, rối",
+   "hinh": [
+    "bong-den",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không riêng em đâu. Nhiều người dùng lẫn bốn chữ này mỗi ngày.",
+   "loi_en": "You're not alone. Many people mix these four up every day.",
+   "tieu_de": "Ai cũng lẫn",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chúng có phải là một không anh?",
+   "loi_en": "So are they the same thing?",
+   "tieu_de": "Là một?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Nhưng chúng lồng vào nhau, giống bốn vòng tròn, vòng nhỏ nằm trong vòng lớn.",
+   "loi_en": "No. But they nest, like four circles, each smaller one inside a bigger one.",
+   "tieu_de": "Bốn vòng lồng nhau",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "4 vòng",
+   "nhan_manh": [
+    "4 vòng"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như búp bê Nga, mở con lớn ra thấy con nhỏ?",
+   "loi_en": "Like Russian dolls, open the big one and find a smaller one?",
+   "tieu_de": "Như búp bê Nga",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Hôm nay mình mở từng con, mỗi con một ví dụ đời thường.",
+   "loi_en": "Exactly. Today we open each one, with an everyday example.",
+   "tieu_de": "Mở từng lớp",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn hiểu để đọc tin công nghệ không bị lừa nữa.",
+   "loi_en": "I want to understand so tech news stops fooling me.",
+   "tieu_de": "Đọc tin không bị lừa",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Xem hết video, em sẽ tự vẽ lại được bản đồ này trên giấy.",
+   "loi_en": "By the end, you'll be able to redraw this map on paper.",
+   "tieu_de": "Tự vẽ bản đồ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu từ vòng to nhất nha anh. AI là gì?",
+   "loi_en": "Let's start with the biggest circle. What is AI?",
+   "tieu_de": "AI là gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI, trí tuệ nhân tạo, là mọi cách làm cho máy làm được việc mà mình nghĩ cần trí khôn.",
+   "loi_en": "AI is any way of getting machines to do tasks we think need intelligence.",
+   "tieu_de": "Việc cần trí khôn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rộng vậy luôn?",
+   "loi_en": "That broad?",
+   "tieu_de": "Rộng vậy?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất rộng. Chữ này có từ năm 1956, ở một hội thảo mùa hè tại trường Dartmouth bên Mỹ.",
+   "loi_en": "Very broad. The term dates to 1956, at a summer workshop at Dartmouth in the US.",
+   "tieu_de": "Năm 1956",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "1956",
+   "nhan_manh": [
+    "1956"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bảy mươi năm rồi! Hồi đó làm AI kiểu gì?",
+   "loi_en": "Seventy years ago! How did they do AI back then?",
+   "tieu_de": "Hồi đó làm sao?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chủ yếu là người viết luật bằng tay: nếu thế này thì làm thế kia.",
+   "loi_en": "Mostly people wrote rules by hand: if this, then do that.",
+   "tieu_de": "Viết luật bằng tay",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ cho em dễ hình dung đi anh.",
+   "loi_en": "Give me an example I can picture.",
+   "tieu_de": "Ví dụ đi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đèn giao thông thông minh: nếu hàng xe dài quá năm mươi mét thì kéo dài đèn xanh.",
+   "loi_en": "A smart traffic light: if the queue is over fifty meters, extend the green.",
+   "tieu_de": "Đèn giao thông",
+   "hinh": [
+    "xe-dap"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cái đó cũng gọi là AI?",
+   "loi_en": "So that counts as AI?",
+   "tieu_de": "Cũng là AI?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo nghĩa rộng thì có. Nó làm việc mà trước đây cần người đứng điều khiển.",
+   "loi_en": "In the broad sense, yes. It does a job that once needed a person.",
+   "tieu_de": "Nghĩa rộng: có",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe chẳng có gì thần bí.",
+   "loi_en": "Doesn't sound mysterious at all.",
+   "tieu_de": "Không thần bí",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Điểm yếu là phải có người nghĩ ra hết mọi luật. Đời thì quá nhiều trường hợp.",
+   "loi_en": "Right. The weakness: someone must think up every rule. Life has too many cases.",
+   "tieu_de": "Luật không đủ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như dạy con nấu ăn bằng cách viết sẵn từng bước cho mọi món?",
+   "loi_en": "Like teaching a kid to cook by writing every step for every dish?",
+   "tieu_de": "Viết sẵn mọi món",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hay lắm. Món mới là con chịu. Từ đó người ta nghĩ ra vòng thứ hai.",
+   "loi_en": "Nice. A new dish and the kid is stuck. That led to the second circle.",
+   "tieu_de": "Sang vòng hai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vòng lớn nhất: AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng hai là học máy?",
+   "loi_en": "The second circle is machine learning?",
+   "tieu_de": "Học máy",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Thay vì viết luật, mình đưa máy thật nhiều ví dụ, để máy tự rút ra luật.",
+   "loi_en": "Yes. Instead of writing rules, we give the machine many examples and it finds the rules.",
+   "tieu_de": "Tự rút ra luật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai nghĩ ra chuyện này anh?",
+   "loi_en": "Who came up with that?",
+   "tieu_de": "Ai nghĩ ra?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 1959, Arthur Samuel ở IBM dùng chữ học máy cho chương trình chơi cờ đam tự giỏi lên.",
+   "loi_en": "In 1959, Arthur Samuel at IBM used the term for a checkers program that improved itself.",
+   "tieu_de": "Năm 1959, cờ đam",
+   "hinh": [
+    "may"
+   ],
+   "so": "1959",
+   "nhan_manh": [
+    "1959"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy tự chơi rồi tự giỏi?",
+   "loi_en": "It played and got better by itself?",
+   "tieu_de": "Tự chơi tự giỏi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó chơi rất nhiều ván, ghi lại nước nào dẫn tới thắng, rồi ưu tiên những nước đó.",
+   "loi_en": "It played many games, noted which moves led to wins, and favored them.",
+   "tieu_de": "Ghi nước thắng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đời thường thì học máy nằm ở đâu?",
+   "loi_en": "Where is machine learning in daily life?",
+   "tieu_de": "Đời thường ở đâu?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hộp thư rác. Máy xem hàng triệu thư người dùng bấm là rác, tự học dấu hiệu của thư rác.",
+   "loi_en": "The spam folder. It sees millions of emails marked spam and learns the signs.",
+   "tieu_de": "Lọc thư rác",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không ai viết luật \"có chữ trúng thưởng là rác\"?",
+   "loi_en": "Nobody wrote a rule like \"contains you won is spam\"?",
+   "tieu_de": "Không ai viết luật?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể có vài luật, nhưng phần lớn máy tự tìm. Kẻ gửi rác đổi chiêu thì máy học lại.",
+   "loi_en": "Maybe a few, but mostly the machine finds them. Spammers change tricks, it relearns.",
+   "tieu_de": "Máy tự tìm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì nữa anh?",
+   "loi_en": "What else?",
+   "tieu_de": "Còn gì nữa?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gợi ý phim, gợi ý hàng khi mua sắm, ngân hàng chặn giao dịch lạ. Đều là học máy.",
+   "loi_en": "Movie picks, shopping suggestions, banks flagging odd payments. All machine learning.",
+   "tieu_de": "Gợi ý, chặn gian lận",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy học máy nằm gọn trong AI?",
+   "loi_en": "So machine learning sits inside AI?",
+   "tieu_de": "Nằm trong AI",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mọi học máy đều là AI, nhưng không phải AI nào cũng là học máy. Cái đèn giao thông kia thì không học gì cả.",
+   "loi_en": "Yes. All machine learning is AI, but not all AI learns. That traffic light learns nothing.",
+   "tieu_de": "Học máy ⊂ AI",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em ghi nhớ: có học từ ví dụ thì mới là học máy.",
+   "loi_en": "Got it: learning from examples makes it machine learning.",
+   "tieu_de": "Học từ ví dụ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Vòng hai: học máy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng ba, học sâu. Sâu là sâu cái gì anh?",
+   "loi_en": "Third circle, deep learning. Deep in what way?",
+   "tieu_de": "Sâu là gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sâu là nhiều tầng. Học sâu dùng mạng nơ-ron, nhiều tầng xếp chồng lên nhau.",
+   "loi_en": "Deep means many layers. It uses neural networks with layers stacked up.",
+   "tieu_de": "Nhiều tầng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mạng nơ-ron là bắt chước não người?",
+   "loi_en": "Neural networks copy the human brain?",
+   "tieu_de": "Bắt chước não?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy cảm hứng thôi. Thật ra là rất nhiều phép nhân cộng, mỗi tầng biến đổi dữ liệu một chút.",
+   "loi_en": "Inspired by it. Really it's lots of multiply and add, each layer reshaping the data a bit.",
+   "tieu_de": "Nhân cộng nhiều tầng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao phải nhiều tầng?",
+   "loi_en": "Why so many layers?",
+   "tieu_de": "Sao nhiều tầng?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy ví dụ nhận ra con mèo. Tầng đầu thấy nét, tầng sau thấy tai, mắt, tầng cuối thấy cả con mèo.",
+   "loi_en": "Take spotting a cat. Early layers see edges, later ones ears and eyes, the last sees a cat.",
+   "tieu_de": "Nét, tai, con mèo",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai dạy nó tai mèo trông ra sao?",
+   "loi_en": "Who teaches it what cat ears look like?",
+   "tieu_de": "Ai dạy tai mèo?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai cả. Đưa đủ nhiều ảnh có nhãn, các tầng tự học ra. Đó là chỗ khác học máy cũ.",
+   "loi_en": "No one. With enough labeled photos, the layers learn it. That's the difference from older methods.",
+   "tieu_de": "Tự học đặc điểm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học máy cũ thì sao?",
+   "loi_en": "And older machine learning?",
+   "tieu_de": "Học máy cũ?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường phải có người chọn sẵn đặc điểm cho máy: độ dài thư, số đường link. Học sâu tự tìm đặc điểm.",
+   "loi_en": "People usually picked features for it: email length, link count. Deep learning finds its own.",
+   "tieu_de": "Người chọn đặc điểm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao tới giờ mới nghe nhiều về học sâu?",
+   "loi_en": "Why do we hear about it only now?",
+   "tieu_de": "Sao giờ mới nổi?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng có từ lâu, nhưng thiếu dữ liệu và máy đủ mạnh. Tới năm 2012 thì bùng nổ.",
+   "loi_en": "The idea is old, but data and computing power were missing. In 2012 it took off.",
+   "tieu_de": "Bùng nổ 2012",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "2012",
+   "nhan_manh": [
+    "2012"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm 2012 có chuyện gì?",
+   "loi_en": "What happened in 2012?",
+   "tieu_de": "2012 có gì?",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một mạng tên AlexNet thắng cuộc thi nhận dạng ảnh ImageNet, sai 15,3 phần trăm, đội nhì sai 26,2.",
+   "loi_en": "A network called AlexNet won the ImageNet contest with 15.3 percent error; second place had 26.2.",
+   "tieu_de": "AlexNet thắng lớn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "15,3%",
+   "nhan_manh": [
+    "15,3%"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cách biệt xa vậy!",
+   "loi_en": "That's a huge gap!",
+   "tieu_de": "Cách biệt xa",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ chạy trên card đồ họa chơi game. Từ đó cả ngành đổ sang học sâu.",
+   "loi_en": "It ran on gaming graphics cards. After that the whole field moved to deep learning.",
+   "tieu_de": "Nhờ card đồ họa",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe năm 2024 có người được Nobel vì chuyện này?",
+   "loi_en": "I heard someone won a Nobel for this in 2024?",
+   "tieu_de": "Nobel 2024",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, Nobel Vật lý 2024 trao cho John Hopfield và Geoffrey Hinton, vì nền móng của mạng nơ-ron.",
+   "loi_en": "Yes, the 2024 Nobel in Physics went to John Hopfield and Geoffrey Hinton for neural network foundations.",
+   "tieu_de": "Hopfield và Hinton",
+   "hinh": [
+    "sao"
+   ],
+   "so": "2024",
+   "nhan_manh": [
+    "2024"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đời thường thì học sâu ở đâu anh?",
+   "loi_en": "Where is deep learning day to day?",
+   "tieu_de": "Đời thường?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mở khóa bằng khuôn mặt, chuyển giọng nói thành chữ, dịch tự động, xe nhận ra người đi bộ.",
+   "loi_en": "Face unlock, speech to text, auto translation, cars spotting pedestrians.",
+   "tieu_de": "Mặt, giọng, dịch",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy học sâu nằm trong học máy?",
+   "loi_en": "So deep learning sits inside machine learning?",
+   "tieu_de": "Nằm trong học máy",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Học sâu là một cách học máy, cách dùng mạng nơ-ron nhiều tầng.",
+   "loi_en": "Yes. It's one kind of machine learning, the many-layer neural network kind.",
+   "tieu_de": "Một kiểu học máy",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng ba: học sâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn vòng trong cùng, AI tạo sinh, cái em dùng hằng ngày?",
+   "loi_en": "And the innermost circle, generative AI, the one I use daily?",
+   "tieu_de": "AI tạo sinh",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các vòng trước chủ yếu phân loại, đoán: thư này rác không, ảnh này là mèo không.",
+   "loi_en": "The earlier circles mostly classify and predict: is this spam, is this a cat.",
+   "tieu_de": "Trước: phân loại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn tạo sinh là tạo ra cái mới?",
+   "loi_en": "And generative means making new things?",
+   "tieu_de": "Tạo cái mới",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nó tạo ra chữ, ảnh, giọng nói, nhạc, video mới, chưa từng có y hệt trước đó.",
+   "loi_en": "Yes. It makes new text, images, voices, music, video that didn't exist exactly before.",
+   "tieu_de": "Chữ, ảnh, giọng",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nó cũng dùng học sâu luôn?",
+   "loi_en": "Does it use deep learning too?",
+   "tieu_de": "Cũng học sâu?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Các mô hình tạo sinh hôm nay đều là mạng học sâu rất lớn, học từ kho dữ liệu khổng lồ.",
+   "loi_en": "Yes. Today's generative models are huge deep networks trained on enormous data.",
+   "tieu_de": "Mạng rất lớn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "ChatGPT ra đời khi nào anh?",
+   "loi_en": "When did ChatGPT come out?",
+   "tieu_de": "ChatGPT ra đời",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngày 30 tháng 11 năm 2022. Từ đó cả thế giới mới gọi chung mọi thứ là AI.",
+   "loi_en": "November 30, 2022. Since then the world calls everything AI.",
+   "tieu_de": "30 tháng 11 năm 2022",
+   "hinh": [
+    "dia-cau"
+   ],
+   "so": "2022",
+   "nhan_manh": [
+    "2022"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là bốn vòng: AI chứa học máy, học máy chứa học sâu, học sâu chứa AI tạo sinh.",
+   "loi_en": "So four circles: AI holds machine learning, which holds deep learning, which holds generative AI.",
+   "tieu_de": "Bốn vòng chốt lại",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn. Em nói một câu là đủ cả bản đồ.",
+   "loi_en": "Exactly. One sentence and you've got the whole map.",
+   "tieu_de": "Chuẩn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng trong cùng: AI tạo sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em đi một ngày, chỉ chỗ nào là vòng nào đi.",
+   "loi_en": "Walk me through a day, showing which circle is which.",
+   "tieu_de": "Một ngày bốn vòng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sáng, máy lạnh hẹn giờ tự tắt lúc sáu giờ. Đó là luật viết sẵn, vòng AI rộng.",
+   "loi_en": "Morning: the AC timer turns off at six. A written rule, the broad AI circle.",
+   "tieu_de": "Sáng: luật hẹn giờ",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không học gì, chỉ làm theo luật.",
+   "loi_en": "No learning, just a rule.",
+   "tieu_de": "Chỉ làm theo luật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tới văn phòng, hộp thư đã gom thư rác sẵn. Vòng học máy.",
+   "loi_en": "Right. At the office, the inbox already sorted spam. Machine learning circle.",
+   "tieu_de": "Hộp thư rác",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trưa em mở điện thoại bằng mặt.",
+   "loi_en": "At noon I unlock my phone with my face.",
+   "tieu_de": "Mở bằng mặt",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vòng học sâu. Mạng nhiều tầng nhận ra mặt em, kể cả khi em đội mũ.",
+   "loi_en": "Deep learning circle. A layered network knows your face, even with a hat.",
+   "tieu_de": "Nhận mặt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chiều em nhờ chatbot viết thư xin nghỉ phép.",
+   "loi_en": "In the afternoon a chatbot writes my leave request.",
+   "tieu_de": "Chatbot viết thư",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vòng AI tạo sinh. Nó viết ra lá thư mới từng chữ một.",
+   "loi_en": "Generative AI. It writes a new letter word by word.",
+   "tieu_de": "AI tạo sinh",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hay thật, một ngày đi đủ bốn vòng.",
+   "loi_en": "Neat, a full day through all four circles.",
+   "tieu_de": "Đủ bốn vòng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Bốn ví dụ một ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có những hiểu lầm nào hay gặp không anh?",
+   "loi_en": "What are the common misconceptions?",
+   "tieu_de": "Hiểu lầm hay gặp",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu lầm một: cái gì gắn nhãn AI cũng thông minh. Nhiều thứ chỉ là vài luật đơn giản.",
+   "loi_en": "One: anything labeled AI is smart. Many are just a few simple rules.",
+   "tieu_de": "Nhãn AI chưa chắc khôn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như nồi cơm điện quảng cáo có AI?",
+   "loi_en": "Like a rice cooker advertised with AI?",
+   "tieu_de": "Nồi cơm có AI?",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có khi chỉ là hẹn giờ và cảm biến nhiệt. Không sai, nhưng đừng nghĩ nó biết suy nghĩ.",
+   "loi_en": "Often just a timer and a heat sensor. Not wrong, but don't think it reasons.",
+   "tieu_de": "Hẹn giờ, cảm biến",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu lầm hai?",
+   "loi_en": "Number two?",
+   "tieu_de": "Hiểu lầm hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI tạo sinh là toàn bộ AI. Thật ra nó chỉ là vòng trong cùng, phần còn lại vẫn chạy khắp nơi.",
+   "loi_en": "That generative AI is all of AI. It's the innermost circle; the rest runs everywhere.",
+   "tieu_de": "Tạo sinh chỉ một vòng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn hiểu lầm ba?",
+   "loi_en": "And three?",
+   "tieu_de": "Hiểu lầm ba",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học máy là máy tự hiểu như người. Nó chỉ tìm quy luật trong dữ liệu. Dữ liệu lệch thì kết quả lệch.",
+   "loi_en": "That machines understand like people. They find patterns in data. Skewed data, skewed results.",
+   "tieu_de": "Dữ liệu lệch",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rác vào thì rác ra.",
+   "loi_en": "Garbage in, garbage out.",
+   "tieu_de": "Rác vào, rác ra",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng câu đó. Cho nên làm AI, phần dữ liệu thường tốn công nhất.",
+   "loi_en": "Exactly. That's why data is usually the hardest part of AI work.",
+   "tieu_de": "Dữ liệu tốn công nhất",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Ba hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu bốn vòng rồi, em dùng vào việc gì?",
+   "loi_en": "Now that I know the circles, how do I use it?",
+   "tieu_de": "Dùng vào việc gì?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi ai chào bán giải pháp AI, em hỏi: nó nằm vòng nào, học từ dữ liệu nào?",
+   "loi_en": "When someone pitches an AI solution, ask: which circle, trained on what data?",
+   "tieu_de": "Hỏi vòng nào",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng nào thì tốt hơn?",
+   "loi_en": "Which circle is better?",
+   "tieu_de": "Vòng nào tốt hơn?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không có vòng nào tốt hơn. Việc nào lặp lại, luật rõ thì viết luật là đủ, rẻ và chắc.",
+   "loi_en": "None is better. Repetitive work with clear rules just needs rules, cheap and reliable.",
+   "tieu_de": "Luật rõ: viết luật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn việc nào cần tới AI tạo sinh?",
+   "loi_en": "And when do you need generative AI?",
+   "tieu_de": "Khi nào cần tạo sinh?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc có chữ, có ngôn ngữ, nhiều trường hợp: trả lời khách, tóm tắt, soạn thảo. Nhưng vẫn phải có người kiểm.",
+   "loi_en": "Language-heavy, varied work: answering customers, summaries, drafting. Still with human review.",
+   "tieu_de": "Có người kiểm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Hiểu để dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ em thử tự vẽ lại bản đồ, anh chấm điểm cho em nha.",
+   "loi_en": "Let me redraw the map myself, you grade me.",
+   "tieu_de": "Em tự vẽ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Em vẽ vòng to nhất trước, ghi chữ gì?",
+   "loi_en": "Sure. Draw the biggest circle first. What label?",
+   "tieu_de": "Vòng to nhất?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ghi AI, kèm ví dụ cái đèn giao thông chạy theo luật viết sẵn.",
+   "loi_en": "AI, with the traffic light running on written rules.",
+   "tieu_de": "AI, đèn giao thông",
+   "hinh": [
+    "xe-dap"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Vòng thứ hai bên trong?",
+   "loi_en": "Right. Second circle inside?",
+   "tieu_de": "Vòng hai?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học máy, ví dụ hộp thư rác tự học từ hàng triệu lá thư người dùng đánh dấu.",
+   "loi_en": "Machine learning, the spam folder learning from millions of flagged emails.",
+   "tieu_de": "Học máy, thư rác",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn. Vòng ba?",
+   "loi_en": "Spot on. Third?",
+   "tieu_de": "Vòng ba?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học sâu, mạng nơ-ron nhiều tầng, ví dụ mở khóa điện thoại bằng khuôn mặt.",
+   "loi_en": "Deep learning, many-layer networks, like face unlock on a phone.",
+   "tieu_de": "Học sâu, khuôn mặt",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và vòng trong cùng?",
+   "loi_en": "And the innermost?",
+   "tieu_de": "Trong cùng?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI tạo sinh, ví dụ chatbot viết thư xin nghỉ phép giùm em.",
+   "loi_en": "Generative AI, like the chatbot writing my leave request.",
+   "tieu_de": "Tạo sinh, viết thư",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mười điểm. Thêm một mẹo nhỏ: mỗi khi đọc tin, em thử đặt sản phẩm đó vào đúng vòng.",
+   "loi_en": "Ten out of ten. A tip: whenever you read news, place the product in the right circle.",
+   "tieu_de": "Mười điểm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là đọc tin có cái khung để soi, không bị chữ AI làm chóa mắt nữa.",
+   "loi_en": "So I have a frame to judge news, no longer dazzled by the word AI.",
+   "tieu_de": "Có khung để soi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng tinh thần của kênh mình: hiểu gốc rễ rồi mới dùng, không chạy theo tiếng ồn.",
+   "loi_en": "That's our channel's spirit: understand the roots before using, don't chase the noise.",
+   "tieu_de": "Hiểu gốc rễ",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự vẽ lại bản đồ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại một câu cho em nha anh.",
+   "loi_en": "Sum it up in one sentence.",
+   "tieu_de": "Một câu tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI là cái ô lớn, học máy học từ ví dụ, học sâu học bằng nhiều tầng, tạo sinh tạo ra cái mới.",
+   "loi_en": "AI is the umbrella, ML learns from examples, deep learning uses layers, generative makes new things.",
+   "tieu_de": "Một câu đủ bốn vòng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Với chủ doanh nghiệp, chọn đúng vòng cho đúng việc cũng là cả một bài toán.",
+   "loi_en": "For business owners, matching the right circle to the right task is a puzzle in itself.",
+   "tieu_de": "Chọn đúng vòng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp làm đúng bài toán đó: việc nào luật là đủ, việc nào mới cần AI.",
+   "loi_en": "CoreSol works on exactly that with owners: which tasks need rules, which truly need AI.",
+   "tieu_de": "CoreSol chọn cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình mở hộp mô hình ngôn ngữ lớn, xem nó thật ra chỉ đoán chữ. Hẹn gặp lại.",
+   "loi_en": "Next time we open a large language model and see it just guesses words. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  }
+ ]
+}

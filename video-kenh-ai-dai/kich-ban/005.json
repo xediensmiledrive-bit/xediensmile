@@ -1,0 +1,1032 @@
+{
+ "ten": "Embedding: AI hiểu nghĩa của chữ bằng tọa độ",
+ "so_de": 5,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "08-du-lieu-ban-do"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI HIỂU NGHĨA",
+ "dong_duoi": "BẰNG TỌA ĐỘ",
+ "can_cu": [
+  {
+   "tieu_de": "LLMs Explained: Tokens, Embeddings, Transformers and More",
+   "kenh": "Syntax",
+   "link": "https://www.youtube.com/watch?v=YmLp8qe87A0",
+   "luot_xem": 1400000,
+   "phut": 52,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "What is a Vector Database?",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=gl1r1XV0SLw",
+   "luot_xem": 1000000,
+   "phut": 10,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "word2vec, Mikolov và cộng sự, Google, 2013; phép vua trừ đàn ông cộng phụ nữ gần nữ hoàng",
+   "nguon": "https://arxiv.org/abs/1301.3781"
+  },
+  {
+   "y": "Định kiến giới trong embedding: man is to computer programmer as woman is to homemaker (Bolukbasi và cộng sự, 2016)",
+   "nguon": "https://arxiv.org/abs/1607.06520"
+  },
+  {
+   "y": "Mô hình embedding phổ biến có 1.536 chiều (OpenAI text-embedding-3-small)",
+   "nguon": "https://platform.openai.com/docs/guides/embeddings"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số chiều chỉ là ví dụ một mô hình phổ biến.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, máy tính chỉ hiểu con số. Vậy sao nó hiểu được chữ \"mẹ\" ấm áp hơn chữ \"bàn\"?",
+   "loi_en": "Computers only understand numbers. How does it get that \"mother\" is warmer than \"table\"?",
+   "tieu_de": "Máy hiểu nghĩa sao?",
+   "hinh": [
+    "chip-ai",
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bằng một mẹo rất đẹp: biến mỗi chữ thành một tọa độ, như một điểm trên bản đồ.",
+   "loi_en": "With a beautiful trick: turn each word into coordinates, like a point on a map.",
+   "tieu_de": "Chữ thành tọa độ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chữ mà có tọa độ?",
+   "loi_en": "Words with coordinates?",
+   "tieu_de": "Chữ có tọa độ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Người ta gọi là embedding, tạm dịch là nhúng. Chữ gần nghĩa thì nằm gần nhau.",
+   "loi_en": "Yes. It's called an embedding. Words with similar meaning sit close together.",
+   "tieu_de": "Gần nghĩa thì gần nhau",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như trên bản đồ, Hà Nội gần Hải Phòng hơn gần Cà Mau?",
+   "loi_en": "Like on a map, Hanoi is closer to Haiphong than to Ca Mau?",
+   "tieu_de": "Như bản đồ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng tinh thần đó. Hôm nay mình xem bản đồ nghĩa này được vẽ ra sao, làm được gì, và chỗ nào nó sai.",
+   "loi_en": "That's the idea. Today: how this meaning map is drawn, what it does, where it fails.",
+   "tieu_de": "Hôm nay xem gì",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em hóng phần vua trừ đàn ông cộng phụ nữ lắm.",
+   "loi_en": "I can't wait for king minus man plus woman.",
+   "tieu_de": "Hóng phép tính",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có ngay, nằm ở giữa video. Nhưng trước tiên phải hiểu vì sao cần tọa độ.",
+   "loi_en": "It's coming, mid-video. But first, why coordinates at all.",
+   "tieu_de": "Trước tiên",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không cho mỗi chữ một số thứ tự cho gọn anh?",
+   "loi_en": "Why not give each word a simple number?",
+   "tieu_de": "Số thứ tự được không?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thử nhé: mèo là số 1, chó số 2, xe máy số 3. Theo số thì mèo gần chó, chó gần xe máy.",
+   "loi_en": "Try it: cat 1, dog 2, motorbike 3. By numbers, dog is as near motorbike as cat.",
+   "tieu_de": "Số thứ tự vô nghĩa",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chó gần xe máy thì vô lý.",
+   "loi_en": "Dog near motorbike makes no sense.",
+   "tieu_de": "Vô lý",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Số thứ tự không chứa nghĩa. Mình cần nhiều con số, mỗi con số đo một khía cạnh.",
+   "loi_en": "Exactly. Numbers carry no meaning. We need many numbers, each measuring an aspect.",
+   "tieu_de": "Nhiều con số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khía cạnh như gì anh?",
+   "loi_en": "Aspects like what?",
+   "tieu_de": "Khía cạnh gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung trục một: là con vật hay đồ vật. Trục hai: dễ thương hay đáng sợ. Trục ba: to hay nhỏ.",
+   "loi_en": "Picture axis one: animal or object. Axis two: cute or scary. Axis three: big or small.",
+   "tieu_de": "Ba trục ví dụ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "so": "3 trục",
+   "nhan_manh": [
+    "3 trục"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mèo là con vật, dễ thương, nhỏ.",
+   "loi_en": "So cat: animal, cute, small.",
+   "tieu_de": "Mèo trên trục",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chó cũng con vật, dễ thương, to hơn chút. Hai điểm nằm sát nhau. Xe máy thì xa tít.",
+   "loi_en": "Dog: animal, cute, a bit bigger. Close together. The motorbike is far away.",
+   "tieu_de": "Mèo gần chó",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "À, giờ khoảng cách mới có ý nghĩa.",
+   "loi_en": "Now distance means something.",
+   "tieu_de": "Khoảng cách có nghĩa",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhưng máy thật không dùng ba trục, mà hàng trăm tới hàng nghìn trục.",
+   "loi_en": "Right. Real systems don't use three axes, but hundreds to thousands.",
+   "tieu_de": "Hàng nghìn trục",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hàng nghìn? Ai mà tưởng tượng nổi.",
+   "loi_en": "Thousands? Who can picture that?",
+   "tieu_de": "Ai tưởng tượng nổi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai cả, kể cả người làm. Ví dụ một mô hình phổ biến của OpenAI dùng 1.536 con số cho mỗi đoạn chữ.",
+   "loi_en": "Nobody, not even builders. One popular OpenAI model uses 1,536 numbers per text.",
+   "tieu_de": "1.536 con số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "1.536",
+   "nhan_manh": [
+    "1.536"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi trục nghĩa là gì?",
+   "loi_en": "What does each axis mean?",
+   "tieu_de": "Mỗi trục là gì?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn không có tên dễ hiểu như dễ thương hay to nhỏ. Máy tự tìm ra các trục hữu ích.",
+   "loi_en": "Mostly no neat names like cute or big. The machine finds useful axes itself.",
+   "tieu_de": "Máy tự tìm trục",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần tọa độ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy tự tìm bằng cách nào anh?",
+   "loi_en": "How does it find them?",
+   "tieu_de": "Tìm bằng cách nào?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dựa trên một ý tưởng cũ của ngôn ngữ học: biết một chữ qua những chữ hay đi cùng nó.",
+   "loi_en": "From an old linguistics idea: know a word by the company it keeps.",
+   "tieu_de": "Biết chữ qua bạn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ cho em đi.",
+   "loi_en": "Example?",
+   "tieu_de": "Ví dụ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu \"con ... kêu meo meo\" và \"con ... vẫy đuôi\". Chó và mèo hay đứng ở những chỗ giống nhau.",
+   "loi_en": "\"The ... meows\" and \"the ... wags its tail\". Cats and dogs fill similar slots.",
+   "tieu_de": "Chỗ trống giống nhau",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn xe máy thì đứng ở chỗ \"đổ xăng\", \"chạy nhanh\".",
+   "loi_en": "Motorbikes fill \"refuel\", \"ride fast\".",
+   "tieu_de": "Xe máy chỗ khác",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Máy đọc hàng tỷ câu, chỉnh tọa độ dần dần để chữ hay đi chung thì nằm gần nhau.",
+   "loi_en": "Right. It reads billions of sentences, nudging coordinates so frequent companions sit close.",
+   "tieu_de": "Đọc hàng tỷ câu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ai làm ra cách này đầu tiên?",
+   "loi_en": "Who first did this?",
+   "tieu_de": "Ai làm đầu tiên?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng có từ lâu, nhưng nổi tiếng nhất là word2vec, nhóm Tomas Mikolov ở Google, năm 2013.",
+   "loi_en": "The idea is old, but the famous one is word2vec, Tomas Mikolov's team at Google, 2013.",
+   "tieu_de": "word2vec 2013",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "2013",
+   "nhan_manh": [
+    "2013"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mười mấy năm rồi mà vẫn dùng?",
+   "loi_en": "Over a decade and still used?",
+   "tieu_de": "Vẫn dùng?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng vẫn dùng, cách làm thì mạnh hơn nhiều. Chatbot hôm nay cũng biến chữ thành tọa độ ngay ở bước đầu.",
+   "loi_en": "The idea, yes; methods are much stronger. Today's chatbots also turn words into coordinates first.",
+   "tieu_de": "Chatbot cũng dùng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Máy học tọa độ thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh nói gần với xa. Máy đo khoảng cách nghĩa bằng thước nào?",
+   "loi_en": "You say near and far. What ruler measures meaning distance?",
+   "tieu_de": "Đo bằng thước nào?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường không đo độ dài đoạn thẳng, mà đo góc giữa hai mũi tên đi từ gốc tới hai điểm.",
+   "loi_en": "Usually not straight-line length, but the angle between two arrows from the origin.",
+   "tieu_de": "Đo bằng góc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao lại đo góc anh?",
+   "loi_en": "Why angles?",
+   "tieu_de": "Sao đo góc?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì hướng nói lên nghĩa. Hai mũi tên chỉ cùng hướng là cùng ý, dù một cái dài một cái ngắn.",
+   "loi_en": "Direction carries meaning. Arrows pointing the same way share meaning, whatever their length.",
+   "tieu_de": "Cùng hướng cùng ý",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống hai người chỉ tay cùng về một ngọn núi.",
+   "loi_en": "Like two people pointing at the same mountain.",
+   "tieu_de": "Cùng chỉ một núi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hay lắm. Góc càng nhỏ thì càng giống nghĩa. Người ta gọi là độ tương đồng cosin.",
+   "loi_en": "Nice. The smaller the angle, the closer the meaning. It's called cosine similarity.",
+   "tieu_de": "Tương đồng cosin",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có ngưỡng nào để nói hai câu là giống không?",
+   "loi_en": "Is there a threshold for \"similar\"?",
+   "tieu_de": "Có ngưỡng không?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không có ngưỡng chung. Mỗi việc phải thử với dữ liệu thật, xem từ mức nào thì kết quả bắt đầu sai.",
+   "loi_en": "No universal one. Test with real data per task, see where results go wrong.",
+   "tieu_de": "Thử với dữ liệu thật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lại quay về chuyện phải thử, phải đo.",
+   "loi_en": "Back to testing and measuring.",
+   "tieu_de": "Lại phải đo",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn luôn. AI không có nút đúng sẵn. Đo trên việc của mình mới biết.",
+   "loi_en": "Always. AI has no built-in correct button. Measure on your own task.",
+   "tieu_de": "Đo trên việc mình",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Đo khoảng cách nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới phần em hóng: vua trừ đàn ông cộng phụ nữ.",
+   "loi_en": "Now the fun part: king minus man plus woman.",
+   "tieu_de": "Phép tính nghĩa",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy tọa độ chữ vua. Trừ tọa độ đàn ông. Cộng tọa độ phụ nữ. Ra một điểm mới.",
+   "loi_en": "Take king's coordinates. Subtract man. Add woman. You get a new point.",
+   "tieu_de": "Vua trừ nam cộng nữ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Điểm mới gần chữ nào nhất?",
+   "loi_en": "Which word is it nearest?",
+   "tieu_de": "Gần chữ nào?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần chữ nữ hoàng. Nhóm word2vec công bố kết quả này năm 2013, cả giới làm AI ồ lên.",
+   "loi_en": "Queen. The word2vec team published it in 2013, and the field was amazed.",
+   "tieu_de": "Ra nữ hoàng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao lại ra được vậy anh?",
+   "loi_en": "How does that work?",
+   "tieu_de": "Sao ra được?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì hướng đi từ đàn ông tới phụ nữ trên bản đồ gần giống hướng đi từ vua tới nữ hoàng.",
+   "loi_en": "Because the direction from man to woman is nearly the same as from king to queen.",
+   "tieu_de": "Cùng một hướng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tức là trên bản đồ có một hướng tên là giới tính?",
+   "loi_en": "So there's a direction called gender?",
+   "tieu_de": "Hướng giới tính",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gần như vậy. Cũng có hướng thủ đô: Pháp tới Paris giống Nhật tới Tokyo.",
+   "loi_en": "Roughly. There's a capital direction too: France to Paris like Japan to Tokyo.",
+   "tieu_de": "Hướng thủ đô",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như phép thuật.",
+   "loi_en": "Sounds like magic.",
+   "tieu_de": "Như phép thuật",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đẹp nhưng không phải lúc nào cũng đúng. Nhiều phép tính ra kết quả lạ, người ta hay chỉ khoe phép đúng.",
+   "loi_en": "Pretty but not always right. Many give odd results; people show off the good ones.",
+   "tieu_de": "Không luôn đúng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Phép tính với nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngoài khoe phép tính, embedding dùng làm gì thật?",
+   "loi_en": "Beyond tricks, what are embeddings used for?",
+   "tieu_de": "Dùng làm gì?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc số một là tìm theo nghĩa. Em gõ \"xe chạy được xa\", nó tìm ra bài viết về \"quãng đường mỗi lần sạc\".",
+   "loi_en": "Number one: meaning search. Type \"bike that goes far\", it finds \"range per charge\".",
+   "tieu_de": "Tìm theo nghĩa",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dù không trùng chữ nào?",
+   "loi_en": "Even without matching words?",
+   "tieu_de": "Không trùng chữ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tìm kiếm cũ phải trùng chữ. Tìm theo nghĩa thì so tọa độ, gần là trúng.",
+   "loi_en": "Yes. Old search needs matching words. Meaning search compares coordinates; close is a hit.",
+   "tieu_de": "So tọa độ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn việc gì nữa?",
+   "loi_en": "What else?",
+   "tieu_de": "Còn gì nữa?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gợi ý sản phẩm giống nhau, gom phản hồi khách thành nhóm, phát hiện câu hỏi trùng trong hộp thư hỗ trợ.",
+   "loi_en": "Similar product suggestions, grouping feedback, spotting duplicate support questions.",
+   "tieu_de": "Gợi ý, gom nhóm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gom phản hồi khách là sao anh?",
+   "loi_en": "Grouping feedback how?",
+   "tieu_de": "Gom phản hồi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một nghìn bình luận, máy xếp gần nhau những câu cùng ý: giao hàng chậm, pin yếu, nhân viên dễ thương.",
+   "loi_en": "A thousand comments; the machine clusters same-meaning ones: slow delivery, weak battery, nice staff.",
+   "tieu_de": "Xếp theo ý",
+   "hinh": [
+    "trang"
+   ],
+   "so": "1.000 câu",
+   "nhan_manh": [
+    "1.000 câu"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đọc tay chắc mất cả ngày.",
+   "loi_en": "By hand that's a whole day.",
+   "tieu_de": "Đọc tay cả ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy làm vài phút. Người chỉ đọc vài câu mẫu mỗi nhóm để đặt tên và quyết định.",
+   "loi_en": "The machine takes minutes. People read a few samples per group to name and decide.",
+   "tieu_de": "Máy vài phút",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và cái này là nền của việc cho AI đọc tài liệu công ty?",
+   "loi_en": "And this underpins letting AI read company documents?",
+   "tieu_de": "Nền của đọc tài liệu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Cách gọi là RAG: biến tài liệu thành tọa độ, câu hỏi tới thì tìm đoạn gần nhất đưa cho AI.",
+   "loi_en": "Yes. It's called RAG: documents become coordinates; a question finds the nearest passages for the AI.",
+   "tieu_de": "Nền của RAG",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Dùng vào việc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Embedding chỉ dùng cho chữ thôi hả anh?",
+   "loi_en": "Are embeddings only for text?",
+   "tieu_de": "Chỉ cho chữ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Ảnh, giọng nói, bài hát, sản phẩm, cả khách hàng cũng biến thành tọa độ được.",
+   "loi_en": "No. Images, voices, songs, products, even customers can become coordinates.",
+   "tieu_de": "Ảnh, giọng, sản phẩm",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ảnh thành tọa độ để làm gì?",
+   "loi_en": "Why turn images into coordinates?",
+   "tieu_de": "Ảnh làm gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để tìm ảnh giống ảnh. Chụp một đôi giày, app tìm ra những đôi dáng tương tự trong kho.",
+   "loi_en": "To find similar images. Snap a shoe, the app finds look-alikes in stock.",
+   "tieu_de": "Tìm ảnh giống",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn có loại đặt chữ và ảnh chung một bản đồ không?",
+   "loi_en": "Any that put text and images on one map?",
+   "tieu_de": "Chữ và ảnh chung?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Khi đó em gõ \"áo khoác màu cam\" là tìm ra ảnh áo cam, dù ảnh không có chữ nào.",
+   "loi_en": "Yes. Type \"orange jacket\" and you get orange jacket photos, with no text in them.",
+   "tieu_de": "Gõ chữ ra ảnh",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đúng là bản đồ nghĩa dùng cho mọi thứ.",
+   "loi_en": "A meaning map for everything.",
+   "tieu_de": "Bản đồ cho mọi thứ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Cứ cái gì so được giống khác, là có thể đặt lên bản đồ.",
+   "loi_en": "Right. Anything you can compare can go on the map.",
+   "tieu_de": "So được là đặt được",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Không chỉ chữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có chỗ nào embedding sai không anh?",
+   "loi_en": "Where do embeddings go wrong?",
+   "tieu_de": "Chỗ sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chỗ lớn nhất: nó học từ chữ người viết, nên học luôn định kiến của người.",
+   "loi_en": "The big one: it learns from human writing, so it learns human bias.",
+   "tieu_de": "Học cả định kiến",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Định kiến kiểu gì?",
+   "loi_en": "What bias?",
+   "tieu_de": "Định kiến gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một nghiên cứu năm 2016 thấy phép tính nói: đàn ông với lập trình viên như phụ nữ với nội trợ.",
+   "loi_en": "A 2016 study found it said: man is to programmer as woman is to homemaker.",
+   "tieu_de": "Nghiên cứu 2016",
+   "hinh": [
+    "trang"
+   ],
+   "so": "2016",
+   "nhan_manh": [
+    "2016"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trời, máy đâu có ý xấu.",
+   "loi_en": "Wow, the machine means no harm.",
+   "tieu_de": "Máy không có ý xấu",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy không có ý gì. Nó phản chiếu dữ liệu. Nên dùng cho tuyển dụng, chấm điểm người thì phải rất cẩn thận.",
+   "loi_en": "It has no intent; it mirrors data. So for hiring or scoring people, be very careful.",
+   "tieu_de": "Cẩn thận chấm người",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chỗ sai nào khác?",
+   "loi_en": "Other failures?",
+   "tieu_de": "Sai khác",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ nhiều nghĩa. \"Đường\" là con đường hay đường ăn? Embedding cũ cho một chữ một điểm, nên lẫn lộn.",
+   "loi_en": "Ambiguous words. \"Đường\" is road or sugar? Old embeddings gave one point per word, so they mixed up.",
+   "tieu_de": "Chữ nhiều nghĩa",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn bây giờ?",
+   "loi_en": "And now?",
+   "tieu_de": "Còn bây giờ?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình mới tạo tọa độ theo cả câu. \"Đường đông xe\" và \"đường hơi ngọt\" ra hai điểm khác nhau.",
+   "loi_en": "New models embed in context. \"Busy road\" and \"sweet sugar\" get different points.",
+   "tieu_de": "Theo cả câu",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tiếng Việt nhiều chữ đồng âm, cái này quan trọng ghê.",
+   "loi_en": "Vietnamese has many homonyms; that matters a lot.",
+   "tieu_de": "Quan trọng tiếng Việt",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và nhớ: gần về nghĩa chưa chắc đúng sự thật. Tìm ra đoạn gần nghĩa, người vẫn phải đọc kiểm.",
+   "loi_en": "Right. And remember: close in meaning isn't the same as true. People still check.",
+   "tieu_de": "Gần chưa chắc đúng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chỗ nó sai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn tự thấy bản đồ nghĩa thì làm sao anh?",
+   "loi_en": "How can I see a meaning map myself?",
+   "tieu_de": "Tự thử",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có những trang cho em gõ chữ và xem các chữ gần nghĩa hiện ra quanh nó trên hình ba chiều.",
+   "loi_en": "Some sites let you type a word and see neighbors around it in 3D.",
+   "tieu_de": "Xem hình ba chiều",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba chiều thôi, trong khi thật có cả nghìn chiều?",
+   "loi_en": "Only 3D, while real ones have thousands?",
+   "tieu_de": "Chỉ ba chiều?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, người ta ép bản đồ nghìn chiều xuống ba để mắt người xem được. Mất chi tiết nhưng thấy được hình dạng.",
+   "loi_en": "Yes, they squash it to three so we can see. Detail is lost, but the shape shows.",
+   "tieu_de": "Ép xuống ba chiều",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em sẽ thử gõ chữ \"phở\" xem gần chữ nào.",
+   "loi_en": "I'll type \"phở\" and see what's near.",
+   "tieu_de": "Thử chữ phở",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chắc sẽ gần bún, hủ tiếu, bánh canh. Nếu ra chữ lạ, em vừa thấy một góc dữ liệu thú vị đó.",
+   "loi_en": "Probably bún, hủ tiếu, bánh canh. If something odd shows up, that's an interesting data quirk.",
+   "tieu_de": "Gần bún, hủ tiếu",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Tự thử ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI hiểu nghĩa bằng cách đặt chữ lên bản đồ, gần nghĩa thì gần nhau.",
+   "loi_en": "So: AI understands meaning by placing words on a map; similar means close.",
+   "tieu_de": "Một câu tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mạnh ở tìm theo nghĩa, gom nhóm, gợi ý. Yếu ở định kiến và chuyện đúng sai.",
+   "loi_en": "Right. Strong at meaning search, clustering, suggestions. Weak on bias and truth.",
+   "tieu_de": "Mạnh và yếu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn khách tìm đúng tài liệu, đúng câu trả lời thì dùng cái này được không anh?",
+   "loi_en": "Can businesses use this so customers find the right answers?",
+   "tieu_de": "Dùng được không?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. CoreSol giúp chủ doanh nghiệp sắp xếp tài liệu, câu trả lời chuẩn để AI tìm đúng đoạn, có người kiểm.",
+   "loi_en": "Yes. CoreSol helps owners organize documents and standard answers so AI finds the right passage, with review.",
+   "tieu_de": "CoreSol sắp cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình đi theo hành trình huấn luyện một chatbot, từ đọc cả internet tới làm trợ lý. Hẹn gặp lại.",
+   "loi_en": "Next time: a chatbot's training journey, from reading the internet to assisting. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Kết"
+  }
+ ]
+}

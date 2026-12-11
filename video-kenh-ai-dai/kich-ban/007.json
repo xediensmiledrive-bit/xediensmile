@@ -1,0 +1,1008 @@
+{
+ "ten": "Vì sao AI bịa chuyện như thật, và cách bắt bài",
+ "so_de": 7,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "13-san-dau"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI BỊA CHUYỆN",
+ "dong_duoi": "VÀ CÁCH BẮT BÀI",
+ "can_cu": [
+  {
+   "tieu_de": "Why Large Language Models Hallucinate",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=cfqtFvWOfg0",
+   "luot_xem": 385000,
+   "phut": 10,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "OpenAI 09/2025: cách chấm điểm thưởng đoán bừa hơn nói không biết làm mô hình ảo giác",
+   "nguon": "https://openai.com/index/why-language-models-hallucinate/"
+  },
+  {
+   "y": "Vụ luật sư nộp án lệ do ChatGPT bịa, Mata v. Avianca, tòa New York phạt 5.000 USD (06/2023)",
+   "nguon": "https://www.nytimes.com/2023/06/22/nyregion/lawyers-chatgpt-schwartz-loduca.html"
+  },
+  {
+   "y": "Air Canada phải bồi thường vì chatbot hứa sai chính sách hoàn tiền (tòa British Columbia, 02/2024)",
+   "nguon": "https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu tỉ lệ ảo giác của mô hình cụ thể (thay đổi nhanh).",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, hôm qua em hỏi AI về một cuốn sách, nó kể tên tác giả, năm xuất bản rành rọt. Mà sách đó không có thật.",
+   "loi_en": "Yesterday AI described a book, author, year, all crisp. The book doesn't exist.",
+   "tieu_de": "Sách không có thật",
+   "hinh": [
+    "trang",
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người ta gọi đó là ảo giác. AI bịa ra thông tin nghe rất thật, giọng rất tự tin.",
+   "loi_en": "That's called hallucination. AI invents real-sounding info with full confidence.",
+   "tieu_de": "Ảo giác",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao nó không nói em không biết cho rồi?",
+   "loi_en": "Why not just say it doesn't know?",
+   "tieu_de": "Sao không nhận?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi hay nhất của tập hôm nay. Câu trả lời nằm ở một bài kiểm tra trắc nghiệm.",
+   "loi_en": "Best question today. The answer lies in a multiple-choice test.",
+   "tieu_de": "Bài trắc nghiệm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trắc nghiệm thì liên quan gì anh?",
+   "loi_en": "What's a test got to do with it?",
+   "tieu_de": "Liên quan gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ từ anh kể. Cuối tập em sẽ có năm cách bắt bài AI bịa, dùng được ngay.",
+   "loi_en": "Bear with me. By the end you'll have five ways to catch it, usable right away.",
+   "tieu_de": "Năm cách bắt bài",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "5 cách",
+   "nhan_manh": [
+    "5 cách"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm cách, em ghi lại liền.",
+   "loi_en": "Five ways, noting them down.",
+   "tieu_de": "Em ghi lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng trước hết phải hiểu nó bịa từ đâu ra. Hiểu gốc thì bắt bài dễ hơn nhiều.",
+   "loi_en": "But first, where it comes from. Knowing the root makes catching it far easier.",
+   "tieu_de": "Hiểu gốc trước",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy gốc rễ là gì anh?",
+   "loi_en": "So what's the root?",
+   "tieu_de": "Gốc rễ",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhớ lại: mô hình ngôn ngữ chỉ đoán chữ tiếp theo nghe hợp lý nhất. Hợp lý chứ không phải đúng.",
+   "loi_en": "Remember: a language model guesses the most plausible next word. Plausible, not true.",
+   "tieu_de": "Hợp lý, chưa chắc đúng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hợp lý với đúng khác nhau dữ vậy sao?",
+   "loi_en": "Is plausible that different from true?",
+   "tieu_de": "Hợp lý khác đúng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một cuốn sách có tên, có tác giả, có năm. Đoán ra một bộ như vậy rất hợp lý, dù cuốn đó chưa từng tồn tại.",
+   "loi_en": "A book has a title, author, year. Guessing such a set is plausible even if it never existed.",
+   "tieu_de": "Đoán ra bộ hợp lý",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy nó không có cái kho sự thật để tra?",
+   "loi_en": "So it has no fact store to look up?",
+   "tieu_de": "Không có kho sự thật?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hẳn như một cuốn từ điển. Kiến thức của nó trộn trong hàng tỷ con số, nhớ mờ như người đọc lướt.",
+   "loi_en": "Not like a dictionary. Knowledge is blended in billions of numbers, fuzzy like a skimmer's memory.",
+   "tieu_de": "Nhớ mờ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chuyện hiếm thì nhớ mờ hơn chuyện phổ biến?",
+   "loi_en": "Rare things fuzzier than common ones?",
+   "tieu_de": "Hiếm thì mờ hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Hỏi thủ đô nước Pháp thì gần như không sai. Hỏi ngày sinh một người ít ai biết thì dễ bịa.",
+   "loi_en": "Yes. France's capital, almost never wrong. A little-known person's birthday, easy to invent.",
+   "tieu_de": "Hiếm thì dễ bịa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao AI bịa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bịa có nhiều kiểu không anh, hay chỉ bịa sách bịa người?",
+   "loi_en": "Are there different kinds of invention, or just fake books and people?",
+   "tieu_de": "Bịa có mấy kiểu?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh chia ba kiểu. Kiểu một: bịa sự vật, như sách, người, án lệ, sản phẩm không có thật.",
+   "loi_en": "Three kinds. One: inventing things, like books, people, cases, products.",
+   "tieu_de": "Kiểu 1: bịa sự vật",
+   "hinh": [
+    "trang"
+   ],
+   "so": "3 kiểu",
+   "nhan_manh": [
+    "3 kiểu"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểu hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Kiểu hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kiểu hai: bịa chi tiết. Sự việc có thật nhưng sai số liệu, sai năm, sai tên người tham gia.",
+   "loi_en": "Two: wrong details. Real events, but wrong numbers, years, or names.",
+   "tieu_de": "Kiểu 2: sai chi tiết",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểu này khó phát hiện hơn nhỉ.",
+   "loi_en": "Harder to spot.",
+   "tieu_de": "Khó phát hiện",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khó nhất. Vì phần lớn đúng nên mình tin luôn phần sai. Cẩn thận nhất với con số.",
+   "loi_en": "The hardest. Mostly right, so we trust the wrong part too. Be careful with numbers.",
+   "tieu_de": "Cẩn thận con số",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểu ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Kiểu ba",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kiểu ba: bịa suy luận. Các bước nghe rất mạch lạc nhưng có một bước nhảy cóc sai.",
+   "loi_en": "Three: invented reasoning. Steps sound coherent but one leap is wrong.",
+   "tieu_de": "Kiểu 3: suy luận sai",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như bài toán giải đẹp mà sai từ dòng thứ hai.",
+   "loi_en": "Like a neat math solution wrong from line two.",
+   "tieu_de": "Sai từ dòng hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Với suy luận, em bắt nó viết ra từng bước, rồi tự soát xem bước nào không có căn cứ.",
+   "loi_en": "Right. Have it show each step, then check which step lacks support.",
+   "tieu_de": "Soát từng bước",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mỗi kiểu bịa có cách soi riêng.",
+   "loi_en": "Each kind has its own check.",
+   "tieu_de": "Mỗi kiểu một cách soi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Sự vật thì tra có tồn tại không, chi tiết thì đối chiếu nguồn, suy luận thì soát bước.",
+   "loi_en": "Right. Things: do they exist. Details: compare sources. Reasoning: check steps.",
+   "tieu_de": "Ba cách soi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba kiểu bịa hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới chuyện bài trắc nghiệm.",
+   "loi_en": "Now the multiple-choice part.",
+   "tieu_de": "Bài trắc nghiệm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em đi thi trắc nghiệm, câu nào không biết, bỏ trống được không điểm. Đoán bừa thì có cơ may đúng.",
+   "loi_en": "On a test, a blank scores zero. A wild guess might score.",
+   "tieu_de": "Bỏ trống hay đoán",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thì đoán chứ anh, bỏ trống là dại.",
+   "loi_en": "Then guess; leaving it blank is silly.",
+   "tieu_de": "Cứ đoán",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Và AI cũng bị chấm điểm theo kiểu đó trong lúc huấn luyện và lúc đo xếp hạng.",
+   "loi_en": "Exactly. And AI gets scored that way during training and benchmarks.",
+   "tieu_de": "AI cũng bị chấm vậy",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tức là nói không biết bị chấm thấp hơn đoán bừa?",
+   "loi_en": "So \"I don't know\" scores worse than guessing?",
+   "tieu_de": "Nhận dốt bị trừ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tháng 9 năm 2025, OpenAI công bố một bài giải thích: cách chấm như vậy dạy mô hình đoán bừa cho tự tin.",
+   "loi_en": "Yes. In September 2025 OpenAI explained: such scoring teaches models to guess confidently.",
+   "tieu_de": "OpenAI giải thích 2025",
+   "hinh": [
+    "trang"
+   ],
+   "so": "2025",
+   "nhan_manh": [
+    "2025"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hóa ra lỗi một phần ở người chấm.",
+   "loi_en": "So it's partly the grader's fault.",
+   "tieu_de": "Lỗi ở người chấm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phần lớn. Họ đề xuất: phạt nặng câu sai tự tin, cho điểm khi mô hình thật thà nói không chắc.",
+   "loi_en": "A big part. They propose penalizing confident errors and rewarding honest uncertainty.",
+   "tieu_de": "Thưởng sự thật thà",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống thi có trừ điểm câu sai, ai không chắc thì không dám đoán bừa.",
+   "loi_en": "Like tests that deduct for wrong answers, so you don't guess blindly.",
+   "tieu_de": "Thi có trừ điểm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hình ảnh đó. Nhưng đổi cả ngành chấm điểm thì cần thời gian. Trong lúc chờ, mình phải tự bắt bài.",
+   "loi_en": "That's it. Changing industry-wide scoring takes time. Meanwhile, we catch it ourselves.",
+   "tieu_de": "Mình tự bắt bài",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bài kiểm tra thưởng đoán bừa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có vụ nào AI bịa gây chuyện thật chưa anh?",
+   "loi_en": "Any real cases where it caused trouble?",
+   "tieu_de": "Vụ thật",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Năm 2023 ở New York, một luật sư nộp lên tòa sáu án lệ do ChatGPT đưa. Cả sáu vụ đều không có thật.",
+   "loi_en": "Yes. In 2023 in New York, a lawyer filed six precedents ChatGPT gave him. None existed.",
+   "tieu_de": "Sáu án lệ bịa",
+   "hinh": [
+    "khien"
+   ],
+   "so": "6 vụ",
+   "nhan_manh": [
+    "6 vụ"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trời, rồi sao anh?",
+   "loi_en": "Oh no, then?",
+   "tieu_de": "Rồi sao?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tòa phạt các luật sư năm nghìn đô la, và vụ này lên báo khắp thế giới.",
+   "loi_en": "The court fined the lawyers five thousand dollars, and it made world news.",
+   "tieu_de": "Phạt 5.000 đô",
+   "hinh": [
+    "tien"
+   ],
+   "so": "5.000 USD",
+   "nhan_manh": [
+    "5.000 USD"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn với doanh nghiệp thì sao?",
+   "loi_en": "And businesses?",
+   "tieu_de": "Doanh nghiệp?",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2024, chatbot của hãng Air Canada hứa với khách một chính sách hoàn tiền không có thật.",
+   "loi_en": "In 2024, Air Canada's chatbot promised a refund policy that didn't exist.",
+   "tieu_de": "Chatbot hứa sai",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "so": "2024",
+   "nhan_manh": [
+    "2024"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hãng có phải chịu không?",
+   "loi_en": "Did the airline have to pay?",
+   "tieu_de": "Hãng có chịu?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Tòa ở Canada buộc hãng bồi thường, nói rằng hãng chịu trách nhiệm cho mọi điều trên trang của mình, kể cả chatbot.",
+   "loi_en": "Yes. A Canadian tribunal made it pay, saying the airline is responsible for everything on its site, chatbot included.",
+   "tieu_de": "Hãng phải chịu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chatbot cửa hàng em hứa bậy thì em chịu.",
+   "loi_en": "So if my shop's bot promises nonsense, I pay.",
+   "tieu_de": "Bot hứa, chủ chịu",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đó là lý do dựng chatbot cho khách phải có luật chặt và nguồn tài liệu rõ.",
+   "loi_en": "Right. That's why customer bots need tight rules and clear sources.",
+   "tieu_de": "Luật chặt, nguồn rõ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bịa ra sao trong đời thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ vào năm cách bắt bài nha anh.",
+   "loi_en": "Now the five ways.",
+   "tieu_de": "Năm cách",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách một: hỏi nguồn. Bảo AI ghi rõ thông tin lấy từ đâu, có đường dẫn.",
+   "loi_en": "One: ask for sources. Have the AI cite where info comes from, with links.",
+   "tieu_de": "Cách 1: hỏi nguồn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lỡ nó bịa luôn cả đường dẫn?",
+   "loi_en": "What if it invents the link too?",
+   "tieu_de": "Bịa luôn link?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể lắm. Nên phải bấm vào xem đường dẫn có thật không, và trang đó có nói đúng điều AI trích không.",
+   "loi_en": "Quite possible. Click it: does it exist, and does it say what the AI claims?",
+   "tieu_de": "Bấm vào kiểm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cách hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Cách hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách hai: cho phép nó nói không biết. Ghi thẳng trong câu lệnh: nếu không chắc, hãy nói không chắc.",
+   "loi_en": "Two: permit \"I don't know\". Write it in: if unsure, say so.",
+   "tieu_de": "Cách 2: cho nhận dốt",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ vậy mà có tác dụng?",
+   "loi_en": "That alone works?",
+   "tieu_de": "Vậy có tác dụng?",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giảm được đáng kể trong nhiều trường hợp, vì mình gỡ bớt áp lực phải trả lời bằng mọi giá.",
+   "loi_en": "It cuts errors notably in many cases, relieving pressure to answer at all costs.",
+   "tieu_de": "Gỡ áp lực",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Cách một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cách ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Cách ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách ba: đưa tài liệu cho nó đọc. Thay vì hỏi trống, dán văn bản vào và bảo chỉ trả lời dựa trên đó.",
+   "loi_en": "Three: give it documents. Instead of asking cold, paste text and say answer only from it.",
+   "tieu_de": "Cách 3: đưa tài liệu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như cho học sinh thi có mở sách.",
+   "loi_en": "Like an open-book exam.",
+   "tieu_de": "Thi mở sách",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Thi mở sách thì ít bịa hơn hẳn. Đây cũng là ý tưởng của RAG, mình sẽ nói riêng một tập.",
+   "loi_en": "Yes. Open-book means far less invention. That's RAG's idea too, its own episode.",
+   "tieu_de": "Ý tưởng RAG",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cách bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Cách bốn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách bốn: hỏi lại theo cách khác. Hỏi hai ba lần, mỗi lần đổi câu chữ. Câu trả lời đổi lung tung là dấu hiệu bịa.",
+   "loi_en": "Four: rephrase and ask again. If answers keep shifting, it's likely invented.",
+   "tieu_de": "Cách 4: hỏi lại",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cách năm?",
+   "loi_en": "And five?",
+   "tieu_de": "Cách năm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách năm: biết vùng nguy hiểm. Tên người, số liệu, ngày tháng, trích dẫn, luật lệ. Gặp mấy thứ này là kiểm.",
+   "loi_en": "Five: know the danger zones. Names, figures, dates, quotes, laws. See these, check.",
+   "tieu_de": "Cách 5: vùng nguy hiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm vùng đó em dán lên màn hình luôn.",
+   "loi_en": "I'll stick those five on my screen.",
+   "tieu_de": "Dán lên màn hình",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý hay. Văn phong, ý tưởng thì AI giúp rất tốt. Con số và sự kiện thì luôn cần người kiểm.",
+   "loi_en": "Good idea. For style and ideas AI helps a lot. Numbers and facts always need checking.",
+   "tieu_de": "Số và sự kiện cần kiểm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Cách ba, bốn, năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy AI mới nhất chắc ít bịa hơn rồi phải không anh?",
+   "loi_en": "The newest AIs must hallucinate less?",
+   "tieu_de": "AI mới ít bịa?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhìn chung có giảm, nhất là khi AI được tra mạng hoặc đọc tài liệu trước khi trả lời. Nhưng chưa về không.",
+   "loi_en": "Generally yes, especially with web search or documents first. But not to zero.",
+   "tieu_de": "Giảm nhưng chưa hết",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao chưa hết được?",
+   "loi_en": "Why not zero?",
+   "tieu_de": "Sao chưa hết?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì gốc rễ vẫn là đoán chữ hợp lý. Mình chỉ làm cho nó đoán có căn cứ hơn, chứ không đổi bản chất.",
+   "loi_en": "The root is still plausible guessing. We make it better grounded, not a different nature.",
+   "tieu_de": "Bản chất vẫn là đoán",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có khi nào AI tra mạng mà vẫn sai không anh?",
+   "loi_en": "Can it search and still be wrong?",
+   "tieu_de": "Tra mạng vẫn sai?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Trang nó đọc có thể sai, hoặc nó hiểu sai trang đó. Nên vẫn phải mở nguồn ra đọc.",
+   "loi_en": "Yes. The page could be wrong, or misread. So still open the source.",
+   "tieu_de": "Nguồn cũng có thể sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mình không nên tin tuyệt đối vào bất kỳ AI nào.",
+   "loi_en": "So never trust any AI absolutely.",
+   "tieu_de": "Không tin tuyệt đối",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Coi AI như một đồng nghiệp rất nhanh, rất rộng, nhưng thỉnh thoảng nói chắc nịch điều sai.",
+   "loi_en": "Right. Treat it as a very fast, broad colleague who sometimes states wrong things firmly.",
+   "tieu_de": "Đồng nghiệp nói chắc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 AI mới có hết bịa chưa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn tự thấy AI bịa thì thử thế nào anh?",
+   "loi_en": "How can I see it invent myself?",
+   "tieu_de": "Tự thử",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi nó về một người ít tên tuổi ở quê em, kèm vài chi tiết sai em tự thêm vào câu hỏi.",
+   "loi_en": "Ask about an obscure local person, slipping in a few false details.",
+   "tieu_de": "Hỏi người ít tên tuổi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi xem nó có sửa em không?",
+   "loi_en": "And see if it corrects me?",
+   "tieu_de": "Xem có sửa em không",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhiều khi nó chiều theo câu hỏi, kể tiếp chi tiết sai như thật. Đó là kiểu chiều lòng người hỏi.",
+   "loi_en": "Yes. Often it goes along and elaborates the false details. That's people-pleasing.",
+   "tieu_de": "Chiều lòng người hỏi",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cách mình hỏi cũng dẫn nó đi sai.",
+   "loi_en": "So how I ask can lead it astray.",
+   "tieu_de": "Câu hỏi dẫn sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất đúng. Câu hỏi có cài sẵn giả định sai thì AI dễ đi theo. Hỏi trung lập thì an toàn hơn.",
+   "loi_en": "Very true. Questions with false assumptions lead it on. Neutral questions are safer.",
+   "tieu_de": "Hỏi trung lập",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ hỏi trung lập là sao anh?",
+   "loi_en": "Example of neutral?",
+   "tieu_de": "Hỏi trung lập là sao?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thay vì vì sao sản phẩm A tốt hơn B, hãy hỏi A và B khác nhau ở đâu, mỗi cái hợp với ai.",
+   "loi_en": "Instead of why A beats B, ask how A and B differ and who each suits.",
+   "tieu_de": "Hỏi khác nhau ở đâu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Thử nghiệm nhỏ ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp dùng AI trả lời khách thì chặn bịa thế nào anh?",
+   "loi_en": "How do businesses stop bots from inventing?",
+   "tieu_de": "Doanh nghiệp chặn bịa",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba lớp. Một: chỉ cho trả lời dựa trên tài liệu công ty. Hai: câu nào ngoài tài liệu thì chuyển người.",
+   "loi_en": "Three layers. One: answer only from company docs. Two: anything outside goes to a person.",
+   "tieu_de": "Lớp 1 và 2",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lớp ba?",
+   "loi_en": "Third?",
+   "tieu_de": "Lớp 3",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: kiểm định kỳ. Mỗi tuần lấy ngẫu nhiên vài chục câu trả lời, người đọc lại, sai thì sửa tài liệu.",
+   "loi_en": "Three: regular audits. Weekly, sample a few dozen replies, review, fix the docs.",
+   "tieu_de": "Lớp 3: kiểm định kỳ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có bộ câu hỏi bẫy để thử không anh?",
+   "loi_en": "Any trap questions to test with?",
+   "tieu_de": "Câu hỏi bẫy",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên có. Ví dụ hỏi giá một món không bán, hỏi chính sách không có. Bot tốt phải trả lời là không có, hoặc chuyển người.",
+   "loi_en": "Should have. Ask about items you don't sell, nonexistent policies. A good bot says no or escalates.",
+   "tieu_de": "Bộ câu bẫy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Với doanh nghiệp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI bịa vì được dạy đoán cho tự tin, và mình bắt bài bằng năm cách.",
+   "loi_en": "So: AI invents because it's taught to guess confidently, and we catch it five ways.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi nguồn, cho nói không biết, đưa tài liệu, hỏi lại, và kiểm vùng nguy hiểm.",
+   "loi_en": "Ask sources, allow \"don't know\", give docs, re-ask, check the danger zones.",
+   "tieu_de": "Năm cách nhớ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp không muốn bot nói bậy với khách thì làm sao anh?",
+   "loi_en": "How do businesses keep bots from misleading customers?",
+   "tieu_de": "Bot không nói bậy",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp dựng bot có tài liệu chuẩn, có luật chuyển người, có bộ câu bẫy kiểm định kỳ.",
+   "loi_en": "CoreSol builds bots with owners: standard docs, handoff rules, and a trap set checked regularly.",
+   "tieu_de": "CoreSol dựng cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình theo một câu hỏi đi từ điện thoại vào trung tâm dữ liệu, xem nó tốn những gì. Hẹn gặp lại.",
+   "loi_en": "Next time we follow one question from your phone into a data center and see its cost. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  }
+ ]
+}

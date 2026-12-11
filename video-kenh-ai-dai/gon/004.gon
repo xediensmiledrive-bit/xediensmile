@@ -1,0 +1,107 @@
+!so_de=4
+!phong_cach=09-giao-dien-ung-dung
+!phu=05-ban-ve-ky-thuat,10-chu-dong-ap-phich
+!tren=TOKEN LÀ GÌ
+!duoi=VÌ SAO TIẾNG VIỆT TỐN HƠN
+!kiem=Đếm thật 11/12/2026 bằng tiktoken: câu Việt 16 chữ = 35 token (bộ cl100k, đời GPT-4) và 20 token (bộ o200k, đời GPT-4o trở đi); câu Anh cùng ý 14 chữ = 16 token cả hai bộ|https://github.com/openai/tiktoken
+!kiem=Chữ "Nguyễn" = 5 token ở cl100k, 2 token ở o200k; " strawberry" = 1 token ở cả hai bộ|https://github.com/openai/tiktoken
+!kiem=Giá API tính theo token đầu vào và đầu ra, giá đầu ra cao hơn đầu vào|https://openai.com/api/pricing/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá cụ thể từng gói (hay đổi). Số token đo trên bộ tách của OpenAI; hãng khác tách khác, chỉ nói xu hướng.
+@Mở đầu
+Q|Anh ơi, em hỏi chatbot chữ "strawberry" có mấy chữ r, nó trả lời sai. Máy giỏi vậy mà đếm chữ dở vậy anh?|I asked a chatbot how many r's are in "strawberry" and it got it wrong. Why can't it count letters?|Đếm chữ sai?|chip-ai
+A|Vì máy không nhìn thấy chữ cái như em. Nó nhìn thấy những mẩu nhỏ gọi là token.|Because it doesn't see letters like you do. It sees small pieces called tokens.|Máy thấy token|ghim
+Q|Token là gì? Em nghe hoài mà chưa hiểu rõ.|What's a token? I hear it all the time.|Token là gì|bong-den
+A|Hôm nay mình làm rõ: token là gì, vì sao máy đếm chữ sai, và vì sao tiếng Việt từng tốn token hơn tiếng Anh nhiều.|Today: what tokens are, why it miscounts letters, and why Vietnamese used to cost far more tokens than English.|Ba câu hỏi hôm nay|muc-tieu
+A|Mình có đếm thật bằng công cụ tách token, nên số trong clip là số đo, không phải đoán.|We counted with a real tokenizer, so the numbers here are measured, not guessed.|Số đo thật|bieu-do
+@Token là mẩu chữ
+Q|Vậy token là một chữ hả anh?|So a token is a word?|Token là một chữ?|trang
+A|Không hẳn. Token là mẩu chữ mà máy hay gặp. Có khi là cả từ, có khi nửa từ, có khi chỉ một dấu.|Not quite. A token is a chunk the machine sees often: a whole word, half a word, or just a mark.|Mẩu chữ hay gặp|ghim
+A|Giống trò xếp chữ bằng con dấu. Từ phổ biến có con dấu riêng. Từ hiếm phải ghép nhiều con dấu nhỏ.|Like stamping words. Common words get their own stamp. Rare words need several small stamps.|Như con dấu|tay
+Q|Ai quyết định con dấu nào có sẵn?|Who decides which stamps exist?|Ai làm con dấu|nguoi
+A|Một chương trình tách token, học từ một kho văn bản khổng lồ. Mẩu nào xuất hiện nhiều thì được làm thành con dấu.|A tokenizer, learned from a huge text corpus. Pieces that appear often become stamps.|Học từ kho văn bản|dia-cau
+A|Bộ con dấu này cố định trước khi mô hình học. Mô hình chỉ biết làm việc với những con dấu đó.|This stamp set is fixed before the model trains. The model only works with those stamps.|Bộ dấu cố định|khien
+@Vì sao đếm chữ sai
+Q|Quay lại chữ strawberry. Vì sao nó đếm sai?|Back to strawberry. Why the miscount?|Vì sao đếm sai|chip-ai
+A|Mình đo thử: cả chữ strawberry, có khoảng trắng phía trước, chỉ là đúng một token.|We measured: the whole word strawberry, with a leading space, is exactly one token.|Strawberry là 1 token|ghim
+A|Với máy, đó là một con dấu nguyên khối. Bên trong có mấy chữ r, nó không trực tiếp nhìn thấy.|To the machine, it's a single stamp. It can't directly see how many r's are inside.|Không thấy bên trong|khien
+Q|Giống em nhìn logo một hãng, biết hãng gì nhưng không đếm từng nét.|Like seeing a brand logo: you know it, but don't count strokes.|Như nhìn logo|sao
+A|Ví dụ hay. Muốn đếm, máy phải nhớ cách đánh vần từ dữ liệu đã học, mà phần đó không phải lúc nào cũng chắc.|Good example. To count, it must recall spelling from training, which isn't always reliable.|Nhớ cách đánh vần|trang
+A|Các mô hình suy luận mới thường tự tách từng chữ ra rồi đếm, nên đúng hơn. Nhưng gốc của lỗi vẫn là token.|Newer reasoning models often spell it out first, so they do better. But tokens remain the root cause.|Mô hình mới đỡ hơn|bong-den
+Q|Vậy việc đếm chữ, đếm ký tự thì em nên làm sao?|So for counting letters or characters, what should I do?|Đếm thì làm sao|muc-tieu
+A|Nhờ nó viết một đoạn mã nhỏ để đếm, hoặc dùng công cụ đếm chữ. Đừng tin đếm nhẩm của chatbot.|Ask it to write a small counting script, or use a counter tool. Don't trust its mental count.|Dùng công cụ đếm|tay
+@Thí nghiệm tiếng Việt và tiếng Anh
+Q|Còn chuyện tiếng Việt tốn token hơn là sao anh?|And why does Vietnamese cost more tokens?|Tiếng Việt tốn hơn?|tien
+A|Mình làm thí nghiệm. Câu tiếng Việt: hôm nay trời đẹp, mình đi uống cà phê với bạn bè ở gần nhà nhé. Mười sáu chữ.|Our test. A Vietnamese sentence about nice weather and coffee with friends near home. Sixteen words.|Câu tiếng Việt|trang
+A|Câu tiếng Anh cùng ý, mười bốn chữ. Mình cho cả hai qua hai bộ tách token của OpenAI.|The English version, fourteen words. We ran both through two OpenAI tokenizers.|Câu tiếng Anh|trang
+A|Bộ đời cũ, dùng cho GPT-4: tiếng Anh mười sáu token, tiếng Việt ba mươi lăm token. Gấp hơn hai lần.|The old one, used by GPT-4: English sixteen tokens, Vietnamese thirty-five. More than double.|Đời cũ: gấp hơn 2 lần|bieu-do
+Q|Gấp đôi luôn! Sao chênh vậy anh?|Double! Why so different?|Sao chênh vậy|khien
+A|Vì kho văn bản để làm con dấu chủ yếu là tiếng Anh. Chữ Việt có dấu bị bẻ vụn ra nhiều mẩu.|Because the stamp-making corpus was mostly English. Accented Vietnamese got broken into many bits.|Chữ có dấu bị bẻ vụn|ghim
+A|Ví dụ chữ "Nguyễn". Ở bộ cũ là năm token. Một cái họ mà tốn năm con dấu.|Take "Nguyễn". Five tokens in the old set. One surname, five stamps.|Nguyễn = 5 token|nguoi
+@Bộ tách token mới
+Q|Bây giờ còn vậy không anh?|Is it still like that?|Giờ còn vậy không|dong-ho
+A|Đỡ nhiều rồi. Bộ tách mới, dùng từ GPT-4o trở đi, có nhiều con dấu cho các ngôn ngữ khác hơn.|Much better. The newer tokenizer, from GPT-4o on, has more stamps for other languages.|Bộ mới đỡ nhiều|ten-lua
+A|Cùng câu đó, bộ mới: tiếng Việt hai mươi token, tiếng Anh vẫn mười sáu. Chỉ còn hơn khoảng một phần tư.|Same sentence, new set: Vietnamese twenty, English still sixteen. Only about a quarter more.|Đời mới: hơn 25%|bieu-do
+A|Chữ "Nguyễn" ở bộ mới còn hai token. Từ năm xuống hai.|"Nguyễn" in the new set: two tokens. Down from five.|Nguyễn còn 2|nguoi
+Q|Vậy là tiếng Việt được đối xử công bằng hơn rồi.|So Vietnamese is treated more fairly now.|Công bằng hơn|tim
+A|Công bằng hơn, nhưng chưa ngang. Và mỗi hãng có bộ tách riêng, nên con số khác nhau giữa các chatbot.|Fairer, not equal. And each company has its own tokenizer, so numbers vary across chatbots.|Mỗi hãng một bộ|toa-nha
+@Token và tiền
+Q|Tốn token thì sao anh? Em dùng bản miễn phí mà.|So what if it uses more tokens? I use the free version.|Tốn token thì sao|tien
+A|Bản miễn phí thì token quyết định em được chat bao lâu trước khi bị giới hạn.|On free plans, tokens decide how long you can chat before hitting a limit.|Giới hạn lượt chat|dong-ho
+A|Còn doanh nghiệp gọi qua API thì trả tiền theo token: token đưa vào và token máy viết ra.|Businesses using the API pay per token: tokens in and tokens out.|API tính theo token|tien
+A|Token máy viết ra thường đắt hơn token đưa vào. Nên câu trả lời dài dòng là tốn tiền thật.|Output tokens usually cost more than input. So wordy answers cost real money.|Viết ra đắt hơn|bieu-do
+Q|Vậy một chatbot bán hàng nói tiếng Việt cả ngày thì tốn hơn bản tiếng Anh?|So a Vietnamese sales bot running all day costs more than an English one?|Bot tiếng Việt tốn hơn|dien-thoai
+A|Hơi hơn, tùy bộ tách. Với mô hình đời cũ thì chênh nhiều. Nên chọn mô hình cũng là chọn chi phí.|Somewhat, depending on the tokenizer. With older models, a lot. Choosing a model is choosing a cost.|Mô hình = chi phí|muc-tieu
+@Token và trí nhớ
+Q|Ngoài tiền, token còn ảnh hưởng gì nữa không anh?|Besides money, what else do tokens affect?|Token ảnh hưởng gì nữa|chip-ai
+A|Ảnh hưởng trí nhớ. Mỗi chatbot chỉ đọc được một số token tối đa cùng lúc, gọi là cửa sổ ngữ cảnh.|Memory. Each chatbot reads a maximum number of tokens at once, the context window.|Cửa sổ ngữ cảnh|cua
+A|Văn bản tốn token nhiều thì cửa sổ đầy nhanh hơn. Cùng một cửa sổ, tài liệu tiếng Anh nhét được nhiều trang hơn.|Token-heavy text fills the window faster. Same window, more pages of English fit.|Đầy cửa sổ nhanh hơn|trang
+Q|Hèn chi dán tài liệu dài vào là nó bỏ sót đoạn cuối.|That's why it misses the end of long documents.|Bỏ sót đoạn cuối|khien
+A|Một phần là vậy. Tài liệu dài nên tóm ý chính trước, hoặc chia từng phần.|Partly. Summarize key points first, or split long docs.|Chia tài liệu dài|cau-thang
+A|Token còn ảnh hưởng tốc độ. Máy viết ra từng token một, nhiều token thì chờ lâu hơn.|Tokens also affect speed. It writes one token at a time; more tokens, longer wait.|Ảnh hưởng tốc độ|dong-ho
+@Những lỗi khác do token
+Q|Còn lỗi nào khác cũng từ token mà ra không anh?|Any other errors caused by tokens?|Lỗi khác từ token|khien
+A|Có. Đảo ngược chữ, ví dụ viết ngược chữ "cà phê", máy hay làm sai vì nó không cầm từng chữ cái.|Yes. Reversing words, like spelling "cà phê" backwards, often fails because it doesn't hold letters.|Viết ngược chữ|trang
+A|Làm thơ đúng số chữ, đúng vần, cũng dễ trượt. Vần nằm ở chữ cái cuối, mà chữ cái lại giấu trong token.|Poems with exact syllable counts and rhymes slip too. Rhymes live in letters hidden inside tokens.|Gieo vần dễ trượt|sao
+A|Phép tính số lớn cũng vậy. Một con số dài bị cắt thành mấy mẩu không theo hàng đơn vị, hàng chục.|Big-number arithmetic too. A long number is chopped into chunks that ignore place value.|Số lớn bị cắt|bieu-do
+Q|Vậy tính tiền, tính lương thì sao anh?|So what about calculating money or payroll?|Tính tiền thì sao|tien
+A|Để máy tính hoặc bảng tính làm. Chatbot giỏi viết công thức, nhưng đừng để nó nhẩm.|Let a calculator or spreadsheet do it. Chatbots write formulas well, but don't let them do mental math.|Để bảng tính làm|bieu-do
+@Token của ảnh và giọng nói
+Q|Em gửi ảnh, gửi giọng nói cho chatbot thì có tính token không anh?|If I send images or voice, are those tokens too?|Ảnh có tính token?|may
+A|Có. Ảnh được cắt thành nhiều ô nhỏ, mỗi ô thành một số token. Ảnh càng to, càng nét thì càng nhiều ô.|Yes. Images are cut into tiles, each becoming tokens. Bigger, sharper images mean more tiles.|Ảnh cắt thành ô|may
+A|Giọng nói cũng được cắt theo từng đoạn thời gian ngắn. Nói càng lâu, token càng nhiều.|Audio is cut into short time slices. The longer you talk, the more tokens.|Giọng cắt theo giây|dong-ho
+Q|Vậy gửi một ảnh chụp màn hình có khi tốn hơn gõ chữ?|So a screenshot might cost more than typing?|Ảnh tốn hơn chữ?|dien-thoai
+A|Nhiều khi đúng vậy. Nếu chỉ cần chữ trong ảnh thì dán chữ vào sẽ rẻ và chính xác hơn.|Often yes. If you only need the text, pasting it is cheaper and more accurate.|Dán chữ rẻ hơn|trang
+A|Còn khi cần máy nhìn bố cục, màu sắc, biểu đồ, thì gửi ảnh là đáng tiền.|When it needs to see layout, colors, or charts, an image is worth it.|Khi nào gửi ảnh|bieu-do
+@Token suy nghĩ
+Q|Em nghe nói mô hình suy luận nghĩ lâu thì tốn nhiều hơn. Có thật không anh?|I heard reasoning models cost more when they think longer. True?|Nghĩ lâu tốn hơn?|chip-ai
+A|Thật. Mô hình suy luận viết ra cả một đoạn suy nghĩ trước khi trả lời. Đoạn đó cũng là token.|True. Reasoning models write out a chain of thought before answering. That's tokens too.|Suy nghĩ cũng là token|bong-den
+A|Có khi em chỉ thấy năm dòng trả lời, nhưng phía sau máy đã nghĩ cả ngàn token.|You might see five lines, but behind them it thought through a thousand tokens.|Nghĩ ngầm ngàn token|sao
+Q|Vậy câu hỏi đơn giản có nên dùng mô hình suy luận không?|Should simple questions use reasoning models?|Hỏi dễ có cần không|muc-tieu
+A|Không cần. Hỏi giờ mở cửa, dịch một câu, thì mô hình nhanh là đủ. Bài toán nhiều bước mới cần nghĩ lâu.|No. Opening hours or a quick translation, a fast model is enough. Multi-step problems need thinking.|Việc dễ, mô hình nhanh|ten-lua
+A|Nhiều công cụ cho chỉnh mức suy nghĩ. Chọn đúng mức là tiết kiệm được kha khá.|Many tools let you set the thinking level. The right level saves a fair amount.|Chỉnh mức suy nghĩ|tay
+@Tự đo token
+Q|Em muốn tự đếm token thì làm sao anh?|How can I count tokens myself?|Tự đếm token|bieu-do
+A|Các hãng lớn đều có trang đếm token miễn phí. Dán chữ vào là thấy nó bị cắt thành mẩu nào.|Major providers offer free token counters. Paste text and see how it's split.|Trang đếm miễn phí|dien-thoai
+A|Mỗi mẩu được tô một màu. Nhìn chữ tiếng Việt bị cắt vụn là hiểu ngay vì sao nó tốn.|Each chunk is colored. Seeing Vietnamese chopped up, you instantly see why it costs more.|Tô màu từng mẩu|sao
+Q|Doanh nghiệp có cần đo kỹ vậy không anh?|Do businesses need to measure that closely?|Có cần đo kỹ|toa-nha
+A|Nếu chatbot trả lời vài ngàn khách mỗi tháng thì nên. Đo một tuần là biết mỗi cuộc chat tốn bao nhiêu.|If the bot serves thousands of customers a month, yes. A week of measuring shows cost per chat.|Đo một tuần|dong-ho
+A|Từ đó mới tính được giá vốn, và biết cắt bớt chỗ nào mà không làm dở câu trả lời.|Then you know the unit cost, and where to trim without hurting answers.|Biết chỗ cắt bớt|muc-tieu
+@Một ví dụ cửa hàng
+Q|Anh cho ví dụ một cửa hàng bị tốn token oan đi.|Give an example of a shop wasting tokens.|Tốn token oan|cua-hang
+A|Một tiệm cho chatbot đọc nguyên bảng giá ba mươi trang trong mỗi lượt khách hỏi.|A shop had its bot read a thirty-page price list on every customer question.|Đọc 30 trang mỗi lượt|trang
+A|Khách chỉ hỏi một món, nhưng máy đọc cả ba mươi trang. Tiền token chủ yếu đổ vào đó.|The customer asked about one item, but it read all thirty pages. Most of the cost went there.|Hỏi 1 món, đọc cả cuốn|tien
+Q|Sửa sao anh?|How to fix it?|Sửa sao|tay
+A|Tra trước món khách hỏi, chỉ đưa đúng vài dòng liên quan cho máy đọc. Tốn ít hẳn mà trả lời còn chuẩn hơn.|Look up the item first and pass only the relevant lines. Far cheaper, and more accurate.|Chỉ đưa dòng cần|muc-tieu
+@Mẹo tiết kiệm token
+Q|Có mẹo nào tiết kiệm token không anh?|Any tips to save tokens?|Mẹo tiết kiệm|tien
+A|Một: hỏi gọn, nói rõ cần gì. Bỏ lời chào hỏi dài, bỏ đoạn dán thừa.|One: ask concisely, say what you need. Skip long greetings and extra pasted text.|Hỏi gọn|ghim
+A|Hai: yêu cầu độ dài câu trả lời. Ví dụ, trả lời trong năm gạch đầu dòng. Vừa rẻ vừa dễ đọc.|Two: set the answer length, like five bullet points. Cheaper and easier to read.|Đặt độ dài|muc-tieu
+A|Ba: việc lặp lại thì viết sẵn một mẫu câu lệnh, đừng giải thích lại từ đầu mỗi lần.|Three: for repeated tasks, keep a prompt template instead of re-explaining each time.|Dùng mẫu sẵn|trang
+A|Bốn: với doanh nghiệp, so giá vài mô hình trên chính dữ liệu tiếng Việt của mình trước khi chọn.|Four: businesses should compare a few models on their own Vietnamese data before choosing.|Thử trên dữ liệu mình|bieu-do
+@Kết
+Q|Tóm lại: máy đọc token chứ không đọc chữ cái, nên đếm chữ, viết ngược, tính số lớn dễ sai.|Recap: machines read tokens, not letters, so counting, reversing, and big math go wrong.|Tóm lại|ghim
+A|Tiếng Việt từng tốn gấp hơn hai lần tiếng Anh, giờ ở bộ mới chỉ hơn khoảng một phần tư. Token là tiền, là trí nhớ, là tốc độ.|Vietnamese once cost over twice as much; now about a quarter more. Tokens mean money, memory, speed.|Token là tiền|tien
+Q|Doanh nghiệp muốn dùng AI tiếng Việt mà không bị đội chi phí thì nhờ ai anh?|Who can help a business use Vietnamese AI without runaway costs?|Không đội chi phí|toa-nha
+A|CoreSol giúp chọn mô hình hợp túi tiền, đo token trên dữ liệu thật, và dựng quy trình gọn. Tìm CoreSol nha.|CoreSol helps pick an affordable model, measures tokens on real data, and builds lean workflows. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hữu ích thì theo dõi Khám Phá AI nha mọi người.|Found it useful? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình nói về chuyện AI bịa thông tin: vì sao nó tự tin mà vẫn sai. Hẹn gặp lại.|Next: why AI makes things up confidently. See you.|Hẹn tập sau|tay

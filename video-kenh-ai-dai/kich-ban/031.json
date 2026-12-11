@@ -1,0 +1,693 @@
+{
+ "ten": "Trí tuệ nhân tạo: thừa mứa và đói khát",
+ "so_de": 31,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "08-du-lieu-ban-do",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "TRÍ TUỆ NHÂN TẠO",
+ "dong_duoi": "THỪA MỨA VÀ ĐÓI KHÁT",
+ "can_cu": [
+  {
+   "tieu_de": "Trí Tuệ Nhân Tạo: Thừa mứa & Đói khát",
+   "kenh": "Duy Thanh Nguyen",
+   "link": "https://www.youtube.com/watch?v=EtWeEoPIJro",
+   "luot_xem": 439662,
+   "phut": 29,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Hugging Face vượt 1 triệu mô hình công khai (09/2024)",
+   "nguon": "https://huggingface.co/blog/1m-models"
+  },
+  {
+   "y": "IEA Energy and AI (04/2025): trung tâm dữ liệu khoảng 415 TWh năm 2024, dự báo khoảng 945 TWh năm 2030",
+   "nguon": "https://www.iea.org/reports/energy-and-ai"
+  },
+  {
+   "y": "Epoch AI: dữ liệu chữ công khai do người viết có thể bị dùng hết trong khoảng 2026-2032 nếu xu hướng giữ nguyên",
+   "nguon": "https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu số chi đầu tư cụ thể của từng hãng (đổi theo quý); chỉ nói hàng trăm tỷ USD mỗi năm cho cả ngành. Kiểm tình hình chip, điện 12/2026 trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em thấy một nghịch lý: mô hình AI ra mỗi tuần, miễn phí đầy rẫy, mà các hãng vẫn kêu thiếu. Thiếu cái gì anh?",
+   "loi_en": "A paradox: new AI models weekly, free ones everywhere, yet companies complain of shortages. Short of what?",
+   "tieu_de": "Nghịch lý thừa thiếu",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi rất hay. AI hôm nay vừa thừa mứa vừa đói khát. Thừa mô hình, nhưng thiếu chip, thiếu điện, và thiếu dữ liệu sạch.",
+   "loi_en": "Great question. AI today is both glutted and starving. Too many models, but short on chips, power, and clean data.",
+   "tieu_de": "Thừa và thiếu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như nhà có cả trăm cái xe mà không có xăng.",
+   "loi_en": "Like owning a hundred cars but no gas.",
+   "tieu_de": "Xe nhiều, thiếu xăng",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ trúng luôn. Hôm nay mình đi qua từng chỗ thừa, từng chỗ thiếu, và xem nghịch lý đó ảnh hưởng gì tới người dùng như em.",
+   "loi_en": "Spot on. Today we walk through each glut and shortage, and how this paradox affects users like you.",
+   "tieu_de": "Đi qua từng chỗ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu chuyện này, em sẽ biết vì sao giá AI lúc rẻ lúc đắt, và vì sao có lúc chatbot báo quá tải.",
+   "loi_en": "Understand this, and you'll see why AI prices swing and why chatbots sometimes say they're overloaded.",
+   "tieu_de": "Giá lúc rẻ lúc đắt",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thừa mô hình là thừa cỡ nào anh?",
+   "loi_en": "How big is the model glut?",
+   "tieu_de": "Thừa cỡ nào",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trang chia sẻ mô hình Hugging Face đã vượt một triệu mô hình công khai từ tháng chín năm 2024, và còn tăng mỗi ngày.",
+   "loi_en": "The model-sharing site Hugging Face passed one million public models in September 2024, still growing daily.",
+   "tieu_de": "Hơn một triệu mô hình",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng lớn ra bản mới vài tháng một lần. Mô hình mở mạnh từ Mỹ, Trung Quốc, châu Âu ai cũng tải về được.",
+   "loi_en": "Big labs release new versions every few months. Strong open models from the US, China, Europe are downloadable by anyone.",
+   "tieu_de": "Ra bản mới liên tục",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiều vậy em chọn sao nổi anh?",
+   "loi_en": "How can I choose among so many?",
+   "tieu_de": "Chọn sao nổi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó chính là vấn đề. Thừa lựa chọn thì người dùng bối rối. Phần lớn một triệu mô hình kia là bản thử, bản sửa nhỏ, ít ai dùng.",
+   "loi_en": "That's the problem. Too many choices confuse users. Most of those million are experiments or tweaks few use.",
+   "tieu_de": "Thừa thì bối rối",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thực tế, với đa số việc, chỉ cần chọn một trong vài mô hình hàng đầu, rồi thử trên đúng việc của mình.",
+   "loi_en": "In practice, for most tasks, pick one of a few top models and test it on your actual work.",
+   "tieu_de": "Chọn vài cái đầu bảng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Thừa mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thừa vậy thì giá có rẻ đi không anh?",
+   "loi_en": "With such glut, are prices falling?",
+   "tieu_de": "Giá có rẻ đi",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Mô hình rẻ dần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, rẻ đi rất nhanh. Cùng một mức thông minh, giá mỗi năm giảm mạnh, có khi giảm nhiều lần, vì cạnh tranh và vì mô hình gọn hơn.",
+   "loi_en": "Yes, fast. The same intelligence gets much cheaper each year, sometimes several-fold, from competition and leaner models.",
+   "tieu_de": "Giảm nhanh mỗi năm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Mô hình rẻ dần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình tầm trung hôm nay có khi giỏi bằng mô hình hàng đầu hai năm trước, mà giá chỉ bằng một phần nhỏ.",
+   "loi_en": "Today's mid-tier model may match the top model of two years ago at a fraction of the price.",
+   "tieu_de": "Tầm trung bằng đỉnh cũ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Mô hình rẻ dần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy sao các hãng vẫn tăng giá gói cao cấp anh?",
+   "loi_en": "Then why do premium plans keep rising?",
+   "tieu_de": "Sao gói cao cấp tăng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Mô hình rẻ dần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mô hình mạnh nhất luôn đắt, và người dùng muốn cái mạnh nhất. Phần rẻ đi là phần đời cũ. Phần đỉnh mới luôn tốn chip, tốn điện.",
+   "loi_en": "The strongest models are always expensive, and users want the best. What gets cheap is the older tier. The new frontier always costs chips and power.",
+   "tieu_de": "Đỉnh mới luôn đắt",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Mô hình rẻ dần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngoài mô hình, em thấy ứng dụng AI cũng mọc lên như nấm.",
+   "loi_en": "Besides models, AI apps are sprouting like mushrooms.",
+   "tieu_de": "Ứng dụng như nấm",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Rất nhiều ứng dụng chỉ là một lớp vỏ: giao diện đẹp bọc quanh mô hình của hãng khác, thêm vài câu dặn sẵn, rồi bán gói tháng.",
+   "loi_en": "Right. Many are just wrappers: a nice interface around someone else's model, some preset prompts, sold monthly.",
+   "tieu_de": "Lớp vỏ bọc",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi mô hình gốc thêm đúng tính năng đó, ứng dụng vỏ bọc mất lý do tồn tại chỉ sau một đêm.",
+   "loi_en": "When the base model adds that feature, the wrapper loses its reason to exist overnight.",
+   "tieu_de": "Mất lý do tồn tại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em có nên mua mấy ứng dụng đó không anh?",
+   "loi_en": "Should I buy those apps?",
+   "tieu_de": "Có nên mua",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi trước: nó có gì mà chatbot gốc không có? Nếu chỉ là câu dặn sẵn, em tự viết được. Nếu nó nối vào dữ liệu, quy trình của em, thì mới đáng tiền.",
+   "loi_en": "Ask: what does it offer beyond the base chatbot? If just preset prompts, write them yourself. If it connects to your data and workflows, it's worth paying.",
+   "tieu_de": "Nối dữ liệu mới đáng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và tránh trả trước cả năm cho ứng dụng nhỏ. Thị trường thừa thì nhiều ứng dụng sẽ đóng cửa.",
+   "loi_en": "And avoid prepaying a year for small apps. In a glut, many will shut down.",
+   "tieu_de": "Đừng trả trước cả năm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Thừa ứng dụng vỏ bọc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn thiếu chip là sao anh?",
+   "loi_en": "And the chip shortage?",
+   "tieu_de": "Thiếu chip",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chip AI tốt nhất chủ yếu đến từ vài hãng thiết kế, và được sản xuất ở rất ít nhà máy tiên tiến trên thế giới. Đơn đặt hàng xếp hàng dài.",
+   "loi_en": "The best AI chips come mostly from a few designers and are made in very few advanced fabs worldwide. Orders queue for long.",
+   "tieu_de": "Rất ít nhà máy",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi con chip AI cao cấp còn cần bộ nhớ băng thông cao, cũng chỉ vài hãng làm được. Một mắt xích nghẽn là cả chuỗi nghẽn.",
+   "loi_en": "Each high-end AI chip also needs high-bandwidth memory that only a few makers produce. One bottleneck stalls the chain.",
+   "tieu_de": "Một mắt xích nghẽn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy ai được chip trước anh?",
+   "loi_en": "So who gets chips first?",
+   "tieu_de": "Ai được chip trước",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ai trả nhiều và đặt sớm. Các hãng công nghệ lớn chi hàng trăm tỷ đô mỗi năm cho hạ tầng AI. Công ty nhỏ, nước nhỏ thì khó giành.",
+   "loi_en": "Those who pay most and order early. Big tech spends hundreds of billions yearly on AI infrastructure. Small firms and countries struggle.",
+   "tieu_de": "Ai giàu được trước",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chip còn là chuyện chính trị: có nước bị hạn chế mua chip tiên tiến. Nên nhiều nơi đua nhau tự làm chip riêng.",
+   "loi_en": "Chips are also political: some countries face export restrictions. So many race to build their own.",
+   "tieu_de": "Chip là chính trị",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Thiếu chip"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thiếu điện thì mình nói ở tập trước rồi.",
+   "loi_en": "We covered power shortages before.",
+   "tieu_de": "Thiếu điện",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Theo Cơ quan Năng lượng Quốc tế, điện cho trung tâm dữ liệu có thể tăng hơn gấp đôi từ năm 2024 tới 2030.",
+   "loi_en": "Yes. Per the International Energy Agency, data center power could more than double from 2024 to 2030.",
+   "tieu_de": "Điện tăng gấp đôi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có chip mà không có điện thì chip nằm im. Nhiều trung tâm dữ liệu mới phải chờ được nối lưới, có nơi chờ vài năm.",
+   "loi_en": "Chips without power sit idle. Many new data centers wait for grid connections, some for years.",
+   "tieu_de": "Có chip, thiếu điện",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi giải quyết sao anh?",
+   "loi_en": "How is it being solved?",
+   "tieu_de": "Giải quyết sao",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng ký mua điện dài hạn, cả điện hạt nhân, điện mặt trời, điện gió.",
+   "loi_en": "Firms sign long-term deals for nuclear, solar, wind.",
+   "tieu_de": "Nhà máy điện xây chậm",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hãng tự xây nhà máy điện riêng. Nhưng nhà máy điện xây chậm hơn trung tâm dữ liệu nhiều.",
+   "loi_en": "Some build their own plants. But power plants take far longer to build than data centers.",
+   "tieu_de": "Nhà máy điện xây chậm",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Thiếu điện"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thiếu dữ liệu là sao anh? Internet mênh mông mà.",
+   "loi_en": "Short of data? The internet is vast.",
+   "tieu_de": "Thiếu dữ liệu?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mênh mông, nhưng chữ chất lượng cao do người viết thì có hạn.",
+   "loi_en": "Vast, but quality human writing is finite.",
+   "tieu_de": "Chữ hay có hạn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm nghiên cứu Epoch AI ước tính dữ liệu chữ công khai có thể bị dùng hết trong khoảng năm 2026 tới 2032, nếu xu hướng giữ nguyên.",
+   "loi_en": "Epoch AI estimated public human text could be exhausted between 2026 and 2032 if trends hold.",
+   "tieu_de": "Chữ hay có hạn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thêm nữa, internet giờ đầy chữ do AI viết. Huấn luyện bằng chữ AI viết mà không lọc thì mô hình có thể nhạt dần, lặp lại lỗi.",
+   "loi_en": "Also, the web is now full of AI-written text. Training on it unfiltered can make models blander and repeat errors.",
+   "tieu_de": "Chữ AI tràn mạng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy các hãng làm gì anh?",
+   "loi_en": "So what are labs doing?",
+   "tieu_de": "Các hãng làm gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mua dữ liệu có bản quyền, thuê chuyên gia viết dữ liệu mẫu, tạo dữ liệu tổng hợp rồi lọc kỹ, và học từ việc giải bài có đáp án kiểm được.",
+   "loi_en": "Licensing data, hiring experts to write examples, generating synthetic data with heavy filtering, and learning from problems with checkable answers.",
+   "tieu_de": "Tìm dữ liệu mới",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dữ liệu sạch, đúng chuyên ngành giờ là tài sản quý. Hồ sơ nội bộ của một doanh nghiệp, sắp xếp gọn gàng, cũng là một mỏ vàng nhỏ.",
+   "loi_en": "Clean, domain-specific data is now precious. A business's tidy internal records are a small gold mine.",
+   "tieu_de": "Dữ liệu sạch là vàng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Thiếu dữ liệu sạch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn người làm AI thì thừa hay thiếu anh?",
+   "loi_en": "Are AI people in surplus or shortage?",
+   "tieu_de": "Người làm AI",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng nghịch lý. Rất nhiều người biết hỏi chatbot, nhưng thiếu người biết đưa AI vào quy trình thật, đo hiệu quả, và giữ cho nó chạy an toàn.",
+   "loi_en": "Also paradoxical. Many can prompt chatbots, but few can embed AI in real workflows, measure results, and keep it safe.",
+   "tieu_de": "Thiếu người làm thật",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở đỉnh ngành, các nhà nghiên cứu hàng đầu được trả lương cực cao, các hãng tranh nhau giành người. Ở dưới, người mới vào nghề lại khó tìm việc.",
+   "loi_en": "At the top, leading researchers command huge pay as labs compete. At the bottom, newcomers struggle to find jobs.",
+   "tieu_de": "Đỉnh thiếu, đáy thừa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp nhỏ thì làm sao có người giỏi anh?",
+   "loi_en": "How can small businesses get skilled people?",
+   "tieu_de": "Doanh nghiệp tìm người",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không cần thuê chuyên gia toàn thời gian. Đào tạo một hai nhân viên hiểu việc của tiệm biết dùng AI, cộng với người hỗ trợ bên ngoài khi cần, thường là đủ.",
+   "loi_en": "No need for full-time experts. Training one or two staff who know the business to use AI, plus outside support when needed, usually suffices.",
+   "tieu_de": "Đào tạo người nhà",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người hiểu việc mà biết AI quý hơn người biết AI mà không hiểu việc.",
+   "loi_en": "Someone who knows the business and AI beats someone who knows AI but not the business.",
+   "tieu_de": "Hiểu việc là quý",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Thiếu người giỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy chuyện thừa thiếu này ảnh hưởng gì tới người dùng như em anh?",
+   "loi_en": "How does this affect users like me?",
+   "tieu_de": "Ảnh hưởng người dùng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: giờ cao điểm chatbot chậm hoặc báo quá tải, vì thiếu chip phục vụ. Hai: tính năng mới nhất thường chỉ cho gói trả tiền, vì tốn tài nguyên.",
+   "loi_en": "One: peak-hour slowdowns or overloads from chip shortages. Two: newest features often paid-only, since they're resource-heavy.",
+   "tieu_de": "Chậm giờ cao điểm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: giá mô hình đời cũ ngày càng rẻ, nên việc đơn giản em làm gần như miễn phí. Bốn: hãng có thể đổi điều khoản, giới hạn khi tài nguyên căng.",
+   "loi_en": "Three: older models keep getting cheaper, so simple tasks are nearly free. Four: providers may change terms or limits when resources tighten.",
+   "tieu_de": "Việc dễ gần miễn phí",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp nhỏ thì nên tận dụng thế nào anh?",
+   "loi_en": "How should small businesses take advantage?",
+   "tieu_de": "Tận dụng thế nào",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dùng mô hình rẻ cho việc thường, để dành mô hình đắt cho việc khó. Đừng phụ thuộc một nhà cung cấp, có phương án dự phòng khi họ quá tải hay tăng giá.",
+   "loi_en": "Use cheap models for routine work, save pricey ones for hard tasks. Don't depend on one provider; have backups for overloads or price hikes.",
+   "tieu_de": "Có phương án dự phòng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và giữ dữ liệu của mình sạch, gọn. Mô hình thì thừa, nhưng dữ liệu riêng của doanh nghiệp thì không ai có thay mình.",
+   "loi_en": "And keep your data clean and organized. Models are plentiful, but nobody else has your business's own data.",
+   "tieu_de": "Lợi thế dữ liệu riêng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ảnh hưởng tới người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghịch lý này rồi sẽ ra sao anh?",
+   "loi_en": "Where's this paradox heading?",
+   "tieu_de": "Đi về đâu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai chắc. Có người lo đầu tư quá đà thành bong bóng: xây hạ tầng quá nhiều so với doanh thu thật. Có người nói nhu cầu sẽ còn vượt cả hạ tầng.",
+   "loi_en": "Nobody knows. Some fear an overinvestment bubble: too much infrastructure versus real revenue. Others say demand will outstrip it.",
+   "tieu_de": "Bong bóng hay thiếu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lịch sử cho thấy những lần bùng nổ hạ tầng như đường sắt, cáp quang đều có lúc thừa, nhiều công ty phá sản.",
+   "loi_en": "History shows booms like railroads and fiber optics overbuilt and bankrupted many, yet the infrastructure stayed and got used later.",
+   "tieu_de": "Bài học đường sắt",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng hạ tầng đó vẫn ở lại và được dùng về sau.",
+   "loi_en": "History shows booms like railroads and fiber optics overbuilt and bankrupted many, yet the infrastructure stayed and got used later.",
+   "tieu_de": "Bài học đường sắt",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người dùng thì cứ học dùng cho giỏi.",
+   "loi_en": "So users should just learn to use it well.",
+   "tieu_de": "Cứ học cho giỏi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Dù bong bóng hay không, công cụ đã ở đây. Người biết dùng sẽ có lợi trong cả hai kịch bản.",
+   "loi_en": "Right. Bubble or not, the tools are here. Skilled users win either way.",
+   "tieu_de": "Lợi cả hai kịch bản",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Thừa thiếu sẽ đi về đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI thừa mô hình, giá đời cũ rẻ dần, nhưng thiếu chip, thiếu điện, thiếu dữ liệu sạch.",
+   "loi_en": "Recap: AI has a model glut and falling older prices, but lacks chips, power, and clean data.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên đỉnh mới luôn đắt, giờ cao điểm hay nghẽn. Lợi thế bền nhất của doanh nghiệp là dữ liệu riêng sạch sẽ và biết chọn đúng mô hình cho đúng việc.",
+   "loi_en": "So the frontier stays pricey and peaks congest. A business's most durable edge is clean proprietary data and matching models to tasks.",
+   "tieu_de": "Dữ liệu sạch",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dọn dữ liệu và chọn mô hình hợp túi tiền thì nhờ ai anh?",
+   "loi_en": "Who helps a business clean data and pick affordable models?",
+   "tieu_de": "Dọn dữ liệu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp sắp xếp dữ liệu nội bộ, chọn mô hình đúng cỡ, và dựng phương án dự phòng nhiều nhà cung cấp. Tìm CoreSol nha.",
+   "loi_en": "CoreSol organizes internal data, picks right-sized models, and sets up multi-provider backups. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình mở hộp một mô hình GPT xem bên trong có gì. Hẹn gặp lại.",
+   "loi_en": "Next: opening a GPT model to see what's inside. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Kết"
+  }
+ ]
+}

@@ -1,0 +1,747 @@
+{
+ "ten": "NotebookLM: trợ lý nghiên cứu chỉ nói điều có trong tài liệu",
+ "so_de": 43,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "NOTEBOOKLM",
+ "dong_duoi": "CHỈ NÓI ĐIỀU CÓ TRONG TÀI LIỆU",
+ "can_cu": [
+  {
+   "tieu_de": "Here's how I use AI for research: NotebookLM",
+   "kenh": "Duy Luân Dễ Thương",
+   "link": "https://www.youtube.com/watch?v=R2wN5-N1a_o",
+   "luot_xem": 207881,
+   "phut": 9,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Làm Chủ Hệ Sinh Thái Google AI",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=8HFRrRdSa94",
+   "luot_xem": 67309,
+   "phut": 119,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Google NotebookLM hỗ trợ: giới hạn theo gói (đọc 10/12/2026): miễn phí 100 sổ, 50 nguồn mỗi sổ; Plus 200 sổ, 100 nguồn; Pro 500 sổ, 300 nguồn; Ultra 500 tới 600 nguồn; hạn mức ngày đặt lại sau 24 giờ",
+   "nguon": "https://support.google.com/notebooklm/answer/16213268?hl=en"
+  },
+  {
+   "y": "NotebookLM 04/2026: ứng dụng di động cho mọi người, video tổng quan kiểu điện ảnh, đồng bộ với Gemini",
+   "nguon": "https://pasqualepillitteri.it/en/news/1697/notebooklm-april-2026-mobile-cinematic-video-gemini-sync"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại hạn mức và tên tính năng (Audio Overview, Video Overview, bản đồ tư duy) trong ứng dụng 12/2026 trước khi dựng. Nói rõ \"ít bịa hơn\" chứ không nói \"không bao giờ sai\". Video căn cứ: Duy Luân Dễ Thương, Thái Vân Linh.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em hỏi ChatGPT về quy định công ty thì nó trả lời nghe rất hay, mà sai bét. Có công cụ nào chỉ nói đúng điều có trong tài liệu không anh?",
+   "loi_en": "I asked ChatGPT about company policy. It sounded great but was totally wrong. Is there a tool that only says what's in the documents?",
+   "tieu_de": "Trả lời hay mà sai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và đây là lúc nên biết NotebookLM của Google. Khác với chatbot thường, nó trả lời dựa trên tài liệu em đưa vào, và gắn trích dẫn tới từng đoạn.",
+   "loi_en": "Yes. This is where Google's NotebookLM helps. Unlike typical chatbots, it answers from documents you add, with citations to specific passages.",
+   "tieu_de": "NotebookLM là gì",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là nó không bịa nữa hả anh?",
+   "loi_en": "So it doesn't make things up?",
+   "tieu_de": "Hết bịa chưa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ít bịa hơn nhiều, nhưng không phải không bao giờ sai. Điểm hay là em bấm vào trích dẫn là thấy ngay đoạn gốc, kiểm lại trong vài giây.",
+   "loi_en": "Far less, but it's not never wrong. The nice part: click a citation and you see the original passage, checking in seconds.",
+   "tieu_de": "Bấm là thấy đoạn gốc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình xem nó hoạt động ra sao, dùng vào việc gì, giới hạn ở đâu, và những cái bẫy cần tránh.",
+   "loi_en": "Today: how it works, what to use it for, its limits, and traps to avoid.",
+   "tieu_de": "Hôm nay xem gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao nó lại bám tài liệu tốt hơn chatbot thường anh?",
+   "loi_en": "Why does it stick to documents better than regular chatbots?",
+   "tieu_de": "Vì sao bám tài liệu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Nó hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chatbot thường trả lời từ trí nhớ học được, nên khi không biết nó dễ đoán. NotebookLM thì mỗi lần trả lời đều tìm đoạn liên quan trong tài liệu của em trước.",
+   "loi_en": "Regular chatbots answer from learned memory, so they guess when unsure. NotebookLM first finds relevant passages in your documents each time.",
+   "tieu_de": "Tìm đoạn trước",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Nó hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi nó viết câu trả lời dựa trên các đoạn tìm được, và gắn số trích dẫn. Cách làm này có tên chung là tạo câu trả lời có truy xuất.",
+   "loi_en": "Then it writes an answer based on those passages, with numbered citations. This approach is broadly called retrieval-augmented generation.",
+   "tieu_de": "Truy xuất rồi trả lời",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Nó hoạt động thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu tài liệu không có câu trả lời thì sao anh?",
+   "loi_en": "What if the documents lack the answer?",
+   "tieu_de": "Không có thì sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Nó hoạt động thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường nó sẽ nói tài liệu không đề cập. Đây là điểm quý. Một trợ lý dám nói không biết thì đáng tin hơn trợ lý trả lời mọi thứ.",
+   "loi_en": "Usually it says the sources don't mention it. That's valuable. An assistant willing to say it doesn't know is more trustworthy.",
+   "tieu_de": "Dám nói không biết",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 02 Nó hoạt động thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đưa được những loại tài liệu nào vào anh?",
+   "loi_en": "What document types can I add?",
+   "tieu_de": "Đưa được gì vào",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tệp PDF, Google Docs, Google Slides, trang web, video YouTube có phụ đề, tệp âm thanh, và chữ em dán vào. Mỗi cuốn sổ chứa nhiều nguồn.",
+   "loi_en": "PDFs, Google Docs, Google Slides, web pages, YouTube videos with captions, audio files, and pasted text. Each notebook holds many sources.",
+   "tieu_de": "PDF, web, YouTube",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bản miễn phí cho tới 100 cuốn sổ, mỗi cuốn 50 nguồn.",
+   "loi_en": "The free version allows up to 100 notebooks, 50 sources each.",
+   "tieu_de": "Giới hạn bản miễn phí",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gói trả tiền cao hơn cho tới vài trăm nguồn mỗi sổ. Đó là số đọc trong trang hỗ trợ tháng 12 năm 2026.",
+   "loi_en": "Higher paid plans allow several hundred sources per notebook. Those are from the help page, December 2026.",
+   "tieu_de": "Giới hạn bản miễn phí",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm mươi nguồn là nhiều hay ít anh?",
+   "loi_en": "Is fifty sources a lot or a little?",
+   "tieu_de": "Năm mươi nguồn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với một người, khá nhiều. Một luận văn tham khảo vài chục bài báo, hay một bộ quy định công ty vài chục tệp, đều vừa một cuốn sổ.",
+   "loi_en": "For one person, quite a lot. A thesis citing a few dozen papers, or a company's policy set of a few dozen files, fits one notebook.",
+   "tieu_de": "Vừa một luận văn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Đưa được những gì vào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dùng vào việc gì hay nhất anh?",
+   "loi_en": "What's it best for?",
+   "tieu_de": "Dùng vào việc gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc đầu tiên là học.",
+   "loi_en": "First, studying.",
+   "tieu_de": "Ôn thi",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em bỏ giáo trình và bài giảng vào, rồi nhờ nó tạo câu hỏi ôn tập, thẻ ghi nhớ, hoặc giải thích lại khái niệm khó bằng ví dụ đơn giản.",
+   "loi_en": "Add textbooks and lectures, then have it create review questions, flashcards, or re-explain hard concepts simply.",
+   "tieu_de": "Ôn thi",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì nó bám giáo trình, câu hỏi ôn sát nội dung thầy cô dạy hơn là chatbot tự nghĩ ra. Mỗi đáp án còn chỉ được trang nào trong sách.",
+   "loi_en": "Because it sticks to the textbook, review questions match what was taught better than a chatbot's inventions. Each answer even points to a page.",
+   "tieu_de": "Sát nội dung thầy dạy",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng nhờ nó trả lời hết thì em học được gì anh?",
+   "loi_en": "But if it answers everything, what do I learn?",
+   "tieu_de": "Học được gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy, nên dùng nó để hỏi em, chứ không phải để em hỏi nó lấy đáp án. Tự trả lời trước, rồi mới mở đáp án kèm trích dẫn để so.",
+   "loi_en": "Right, so use it to quiz you, not to fetch answers. Answer first yourself, then open the cited answer to compare.",
+   "tieu_de": "Để nó hỏi em",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc 1: học và ôn thi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ở công ty thì dùng sao anh?",
+   "loi_en": "How about at work?",
+   "tieu_de": "Dùng ở công ty",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc 2: tài liệu công ty"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tạo một cuốn sổ chứa quy định nhân sự, quy trình bán hàng, chính sách bảo hành. Nhân viên mới hỏi gì cũng có câu trả lời kèm đoạn quy định gốc.",
+   "loi_en": "Make a notebook with HR policies, sales procedures, warranty terms. New staff get answers with the original policy text.",
+   "tieu_de": "Sổ tay nhân viên mới",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc 2: tài liệu công ty"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điều này giảm nhiều câu hỏi lặp lại cho quản lý. Nhưng nhớ cập nhật tài liệu khi quy định đổi, vì nó chỉ biết bản em đưa vào.",
+   "loi_en": "This cuts repetitive questions to managers. But update the documents when policies change; it only knows the version you added.",
+   "tieu_de": "Nhớ cập nhật tài liệu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc 2: tài liệu công ty"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đưa tài liệu công ty lên có an toàn không anh?",
+   "loi_en": "Is uploading company documents safe?",
+   "tieu_de": "Có an toàn không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc 2: tài liệu công ty"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với tài khoản công ty dùng Google Workspace, có điều khoản bảo vệ dữ liệu riêng. Với tài khoản cá nhân, đừng đưa hợp đồng, dữ liệu khách hàng hay thông tin mật lên.",
+   "loi_en": "With a company Google Workspace account, there are specific data protection terms. With a personal account, don't upload contracts, customer data or secrets.",
+   "tieu_de": "Tài khoản công ty",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc 2: tài liệu công ty"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em làm báo cáo thị trường thì dùng được không?",
+   "loi_en": "Can I use it for market reports?",
+   "tieu_de": "Báo cáo thị trường",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc 3: nghiên cứu nhiều nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất hợp. Bỏ vào mười báo cáo ngành, rồi hỏi: các báo cáo đồng ý ở điểm nào, mâu thuẫn ở điểm nào. Nó chỉ ra từng chỗ kèm trích dẫn.",
+   "loi_en": "Very much so. Add ten industry reports, then ask where they agree and where they conflict. It points to each spot with citations.",
+   "tieu_de": "Đồng ý và mâu thuẫn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc 3: nghiên cứu nhiều nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là việc tốn cả ngày nếu đọc tay. Nhưng nhớ, chất lượng câu trả lời phụ thuộc chất lượng nguồn. Nguồn rác vào thì câu trả lời rác ra.",
+   "loi_en": "This takes a full day by hand. But remember, answer quality depends on source quality. Garbage in, garbage out.",
+   "tieu_de": "Nguồn rác, đáp án rác",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc 3: nghiên cứu nhiều nguồn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chọn nguồn cũng là một kỹ năng hả anh?",
+   "loi_en": "So choosing sources is a skill?",
+   "tieu_de": "Chọn nguồn là kỹ năng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc 3: nghiên cứu nhiều nguồn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là kỹ năng quan trọng nhất. Ưu tiên nguồn gốc như báo cáo chính thức, bài báo khoa học, văn bản pháp luật, hơn là bài tổng hợp lại từ chỗ khác.",
+   "loi_en": "The most important one. Prefer primary sources like official reports, papers, legal texts, over articles that rehash others.",
+   "tieu_de": "Ưu tiên nguồn gốc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc 3: nghiên cứu nhiều nguồn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe nói nó còn biến tài liệu thành chương trình nghe như podcast?",
+   "loi_en": "I heard it turns documents into podcast-style audio?",
+   "tieu_de": "Tài liệu thành podcast",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, tính năng tổng quan bằng âm thanh. Hai giọng đọc trò chuyện với nhau về nội dung tài liệu, nghe như một chương trình phát thanh. Có cả tiếng Việt.",
+   "loi_en": "Yes, the audio overview. Two voices discuss your documents like a radio show. Vietnamese is supported.",
+   "tieu_de": "Hai giọng trò chuyện",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất tiện để nghe khi lái xe hay tập thể dục. Gần đây còn có tổng quan bằng video và bản đồ tư duy để nhìn toàn cảnh.",
+   "loi_en": "Great for driving or exercising. Recently there are also video overviews and mind maps for the big picture.",
+   "tieu_de": "Nghe khi lái xe",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có điểm gì cần lưu ý không anh?",
+   "loi_en": "Anything to watch out for?",
+   "tieu_de": "Cần lưu ý gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bản âm thanh là phần tóm tắt có diễn giải, đôi khi nhấn sai trọng tâm hoặc nói quá lên cho hấp dẫn.",
+   "loi_en": "The audio is an interpretive summary, sometimes misplacing emphasis or exaggerating for appeal.",
+   "tieu_de": "Nghe ý, đọc chi tiết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghe để nắm ý, còn chi tiết quan trọng thì quay lại văn bản.",
+   "loi_en": "Listen for the gist; check key details in the text.",
+   "tieu_de": "Nghe ý, đọc chi tiết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Tóm tắt bằng giọng nói"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn bẫy nào khác không anh?",
+   "loi_en": "Any other traps?",
+   "tieu_de": "Còn bẫy nào",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy một: nó hiểu sai bảng biểu, nhất là bảng phức tạp trong PDF quét. Số trong bảng luôn kiểm lại với tài liệu gốc.",
+   "loi_en": "Trap one: it misreads tables, especially complex ones in scanned PDFs. Always verify table numbers against the original.",
+   "tieu_de": "Hiểu sai bảng biểu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy hai: trích dẫn đúng đoạn, nhưng câu trả lời gộp ý từ hai đoạn thành một kết luận mà tài liệu không nói. Đọc kỹ những câu có chữ vì vậy, do đó.",
+   "loi_en": "Trap two: correct citations, but the answer merges two passages into a conclusion the documents never state. Read sentences with therefore carefully.",
+   "tieu_de": "Gộp ý thành kết luận",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bẫy ba: tài liệu cũ. Nếu em bỏ cả bản quy định năm ngoái và năm nay vào chung, nó có thể trích nhầm bản cũ.",
+   "loi_en": "Trap three: outdated documents. If you include last year's and this year's policies together, it may cite the old one.",
+   "tieu_de": "Bản cũ lẫn bản mới",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mỗi cuốn sổ chỉ nên chứa tài liệu đang dùng thôi?",
+   "loi_en": "So each notebook should only hold current documents?",
+   "tieu_de": "Chỉ giữ bản hiện hành",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Một chủ đề một cuốn sổ, chỉ giữ bản hiện hành, ghi rõ ngày trong tên tệp. Gọn gàng thì câu trả lời mới đáng tin.",
+   "loi_en": "Yes. One topic per notebook, current versions only, dates in filenames. Tidiness makes answers trustworthy.",
+   "tieu_de": "Một chủ đề một sổ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Những cái bẫy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em một ví dụ cụ thể từ đầu tới cuối đi.",
+   "loi_en": "Give me a concrete end-to-end example.",
+   "tieu_de": "Ví dụ cụ thể",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một cô giáo cấp ba dạy Sử.",
+   "loi_en": "A high school history teacher.",
+   "tieu_de": "Sổ cho một chương",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cô tạo cuốn sổ cho chương Chiến tranh thế giới thứ hai, bỏ vào sách giáo khoa, hai cuốn sách tham khảo, và vài bài báo đáng tin.",
+   "loi_en": "She creates a notebook for World War Two, adding the textbook, two reference books and a few reliable articles.",
+   "tieu_de": "Sổ cho một chương",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cô hỏi: lập dàn ý bài giảng bốn mươi lăm phút, mỗi phần kèm trang sách. Rồi hỏi tiếp: tạo mười câu trắc nghiệm, đáp án phải có trong sách giáo khoa.",
+   "loi_en": "She asks: outline a forty-five-minute lesson, each part citing pages. Then: create ten multiple-choice questions with answers found in the textbook.",
+   "tieu_de": "Dàn ý và trắc nghiệm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cô bấm kiểm từng trích dẫn, sửa hai câu hỏi diễn đạt chưa rõ. Việc soạn bài vốn mất một buổi tối, giờ còn khoảng một tiếng.",
+   "loi_en": "She checks each citation and fixes two unclear questions. Lesson prep that took an evening now takes about an hour.",
+   "tieu_de": "Một buổi còn một tiếng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học sinh của cô có dùng được không anh?",
+   "loi_en": "Can her students use it?",
+   "tieu_de": "Học sinh dùng được?",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cô có thể chia sẻ cuốn sổ cho học sinh để ôn tập, với điều kiện học sinh đủ tuổi theo quy định và trường cho phép.",
+   "loi_en": "She can share the notebook for review, provided students meet age rules and the school allows it.",
+   "tieu_de": "Chia sẻ để ôn tập",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học sinh hỏi gì cũng được trả lời theo đúng sách.",
+   "loi_en": "Students get answers grounded in the textbook.",
+   "tieu_de": "Chia sẻ để ôn tập",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ: cô giáo soạn bài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em có cần trả tiền cho NotebookLM không anh?",
+   "loi_en": "Do I need to pay for NotebookLM?",
+   "tieu_de": "Có cần trả tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn người dùng cá nhân thấy bản miễn phí là đủ.",
+   "loi_en": "Most individual users find the free version enough.",
+   "tieu_de": "Bản miễn phí đủ dùng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gói trả tiền cho nhiều sổ hơn, nhiều nguồn hơn mỗi sổ, và hạn mức hỏi, tạo âm thanh cao hơn mỗi ngày.",
+   "loi_en": "Paid plans give more notebooks, more sources per notebook, and higher daily quotas for questions and audio.",
+   "tieu_de": "Bản miễn phí đủ dùng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gói trả tiền thường đi kèm gói AI chung của Google, nên nếu em đã trả cho Gemini thì có thể đã có sẵn. Kiểm trong phần cài đặt tài khoản.",
+   "loi_en": "Paid tiers usually come with Google's overall AI plan, so if you already pay for Gemini you may have it. Check your account settings.",
+   "tieu_de": "Đi kèm gói Gemini",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dấu hiệu nào cho biết em nên nâng cấp?",
+   "loi_en": "What signals I should upgrade?",
+   "tieu_de": "Khi nào nâng cấp",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi em thường xuyên chạm giới hạn nguồn, phải chia một chủ đề ra nhiều cuốn sổ, hoặc hết lượt hỏi giữa ngày làm việc. Chưa gặp thì chưa cần.",
+   "loi_en": "When you often hit the source limit, split one topic across notebooks, or run out of questions mid-workday. If not, you don't need it.",
+   "tieu_de": "Hay chạm giới hạn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Gói trả tiền có đáng không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy khi nào dùng NotebookLM, khi nào dùng chatbot thường anh?",
+   "loi_en": "So when NotebookLM, when a regular chatbot?",
+   "tieu_de": "Khi nào dùng cái nào",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 So với chatbot thường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi câu trả lời phải đúng theo tài liệu cụ thể, dùng NotebookLM. Khi cần sáng tạo, viết mới, hay hỏi kiến thức chung, chatbot thường linh hoạt hơn.",
+   "loi_en": "When answers must follow specific documents, use NotebookLM. For creativity, new writing, or general knowledge, regular chatbots are more flexible.",
+   "tieu_de": "Bám tệp hay sáng tác",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 So với chatbot thường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều người dùng cả hai: NotebookLM gom và kiểm ý từ nguồn, rồi đưa phần đã kiểm sang chatbot để viết thành bài.",
+   "loi_en": "Many use both: NotebookLM gathers and checks ideas from sources, then the checked material goes to a chatbot to write it up.",
+   "tieu_de": "Dùng cả hai",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 So với chatbot thường"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn thử ngay thì làm sao anh?",
+   "loi_en": "How do I try it right now?",
+   "tieu_de": "Thử ngay",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu trong năm phút"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đăng nhập bằng tài khoản Google, tạo cuốn sổ mới, kéo vào ba tệp PDF em đang cần đọc. Hỏi câu đầu tiên: tóm tắt năm ý chính, mỗi ý kèm trích dẫn.",
+   "loi_en": "Sign in with Google, create a notebook, drag in three PDFs you need to read. First question: summarize five key points, each with a citation.",
+   "tieu_de": "Năm phút bắt đầu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu trong năm phút"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi bấm thử từng trích dẫn xem có đúng đoạn không. Lần đầu kiểm kỹ, em sẽ biết mức tin được tới đâu với loại tài liệu của mình.",
+   "loi_en": "Then click each citation to check. Check carefully the first time and you'll learn how far to trust it with your document type.",
+   "tieu_de": "Bấm thử từng trích dẫn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu trong năm phút"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: NotebookLM trả lời dựa trên tài liệu em đưa, có trích dẫn, ít bịa hơn chatbot thường. Hợp với học, tài liệu công ty và nghiên cứu nhiều nguồn.",
+   "loi_en": "Recap: NotebookLM answers from your documents, with citations, fabricating less. Good for study, company docs and multi-source research.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng vẫn kiểm bảng số, cảnh giác kết luận gộp, và giữ tài liệu hiện hành. Nguồn tốt thì câu trả lời mới tốt.",
+   "loi_en": "But still verify tables, watch for merged conclusions, and keep documents current. Good sources make good answers.",
+   "tieu_de": "Nguồn tốt, đáp án tốt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có trợ lý trả lời theo đúng tài liệu nội bộ, nối với hệ thống riêng, thì nhờ ai anh?",
+   "loi_en": "Who helps businesses build an assistant that answers from internal documents and connects to their systems?",
+   "tieu_de": "Trợ lý theo tài liệu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp dựng trợ lý AI trả lời theo tài liệu nội bộ, có trích dẫn, cập nhật khi quy định đổi, và nối với hệ thống của doanh nghiệp. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds AI assistants answering from internal documents, with citations, updated when policies change, connected to your systems. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình thử viết phần mềm bằng tiếng Việt với Claude Code. Hẹn gặp lại.",
+   "loi_en": "Next: writing software in Vietnamese with Claude Code. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

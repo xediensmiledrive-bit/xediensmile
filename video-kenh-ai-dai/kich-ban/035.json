@@ -1,0 +1,1044 @@
+{
+ "ten": "Dùng AI mà không làm mụ não: nghiên cứu về 'nợ nhận thức'",
+ "so_de": 35,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "DÙNG AI",
+ "dong_duoi": "MÀ KHÔNG MỤ NÃO",
+ "can_cu": [
+  {
+   "tieu_de": "How I Use AI to Increase Productivity Without Rotting My Brain",
+   "kenh": "Giang Ơi",
+   "link": "https://www.youtube.com/watch?v=re0XophBPXc",
+   "luot_xem": 138498,
+   "phut": 22,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "MIT Media Lab, Your Brain on ChatGPT: Accumulation of Cognitive Debt (Kosmyna và cộng sự, 06/2025), 54 người viết luận, đo điện não",
+   "nguon": "https://arxiv.org/abs/2506.08872"
+  },
+  {
+   "y": "Microsoft Research và Carnegie Mellon (CHI 2025): khảo sát 319 người làm văn phòng, càng tin AI càng ít tư duy phản biện",
+   "nguon": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Nghiên cứu MIT là bản chưa bình duyệt, mẫu nhỏ: lời đã nói rõ. Kiểm lại có bản bình duyệt chưa trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, từ hồi dùng AI viết, em thấy mình lười nghĩ hẳn. Có phải AI làm mình mụ đi không anh?",
+   "loi_en": "Since using AI to write, I think less. Is AI dulling my brain?",
+   "tieu_de": "AI làm mụ não?",
+   "hinh": [
+    "bong-den",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi này giờ có nghiên cứu thật để trả lời. Người ta gọi hiện tượng đó là nợ nhận thức.",
+   "loi_en": "Now there's real research on it. It's called cognitive debt.",
+   "tieu_de": "Nợ nhận thức",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nợ nhận thức là sao anh?",
+   "loi_en": "What's cognitive debt?",
+   "tieu_de": "Nợ là sao?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống nợ tiền: hôm nay để AI nghĩ hộ thì nhàn, nhưng lâu dần trả lãi bằng khả năng tự nghĩ của mình.",
+   "loi_en": "Like money debt: letting AI think today is easy, but you pay interest in your own thinking.",
+   "tieu_de": "Nhàn nay, trả lãi sau",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe đáng sợ.",
+   "loi_en": "Sounds scary.",
+   "tieu_de": "Đáng sợ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đừng sợ, hiểu để dùng khôn. Hôm nay mình xem hai nghiên cứu, rồi rút ra sáu thói quen dùng AI mà não vẫn khỏe.",
+   "loi_en": "Don't fear it; understand it. Two studies today, then six habits to use AI and keep a sharp mind.",
+   "tieu_de": "Sáu thói quen",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "6 thói quen",
+   "nhan_manh": [
+    "6 thói quen"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em cần mấy thói quen đó lắm.",
+   "loi_en": "I really need those.",
+   "tieu_de": "Em cần lắm",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ai cũng cần, kể cả anh. Câu hỏi then chốt của tập này là: ai viết, ai nghĩ.",
+   "loi_en": "Everyone does, me included. The key question: who writes, who thinks.",
+   "tieu_de": "Ai viết, ai nghĩ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghiên cứu đầu tiên là gì anh?",
+   "loi_en": "First study?",
+   "tieu_de": "Nghiên cứu một",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 6 năm 2025, một nhóm ở MIT cho 54 người viết luận trong mấy buổi, chia ba nhóm.",
+   "loi_en": "In June 2025, an MIT team had 54 people write essays over several sessions, in three groups.",
+   "tieu_de": "54 người, ba nhóm",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "54 người",
+   "nhan_manh": [
+    "54 người"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba nhóm khác nhau thế nào?",
+   "loi_en": "How did the groups differ?",
+   "tieu_de": "Ba nhóm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm một dùng ChatGPT. Nhóm hai dùng công cụ tìm kiếm. Nhóm ba chỉ dùng đầu, không công cụ gì.",
+   "loi_en": "Group one used ChatGPT. Group two, a search engine. Group three, brain only.",
+   "tieu_de": "AI, tìm kiếm, tự nghĩ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi đo bằng gì?",
+   "loi_en": "Measured how?",
+   "tieu_de": "Đo bằng gì?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đo điện não lúc viết, chấm bài, và hỏi người viết về chính bài của họ.",
+   "loi_en": "EEG while writing, essay grading, and asking writers about their own essays.",
+   "tieu_de": "Đo điện não",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kết quả ra sao anh?",
+   "loi_en": "Results?",
+   "tieu_de": "Kết quả",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm tự nghĩ có mạng kết nối não mạnh nhất. Nhóm dùng ChatGPT yếu nhất. Nhóm tìm kiếm ở giữa.",
+   "loi_en": "Brain-only showed the strongest connectivity, ChatGPT the weakest, search in between.",
+   "tieu_de": "Tự nghĩ mạnh nhất",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "cot=3,2,1",
+   "nhan_manh": [
+    "cot=3,2,1"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chuyện hỏi về bài của chính mình?",
+   "loi_en": "And asking about their own essay?",
+   "tieu_de": "Nhớ bài mình?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều người nhóm ChatGPT không trích lại được câu nào trong bài mình vừa viết. Họ không thấy bài đó là của mình.",
+   "loi_en": "Many in the ChatGPT group couldn't quote a line they'd just written. It didn't feel like theirs.",
+   "tieu_de": "Không nhớ bài mình",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trời, viết xong mà không nhớ.",
+   "loi_en": "Wrote it and forgot it.",
+   "tieu_de": "Viết xong không nhớ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng phải nói rõ: đây là bản công bố sớm, chưa qua bình duyệt, mẫu chỉ 54 người. Chưa thể kết luận chắc.",
+   "loi_en": "But note: an early preprint, not peer-reviewed, only 54 people. Not conclusive.",
+   "tieu_de": "Mẫu nhỏ, chưa chắc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mình tin tới đâu?",
+   "loi_en": "So how much to trust it?",
+   "tieu_de": "Tin tới đâu?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nam",
+   "loi": "Coi là một tín hiệu đáng chú ý, chưa phải chân lý. Nó khớp với cảm giác nhiều người, nên càng phải nghiên cứu thêm.",
+   "loi_en": "A notable signal, not gospel. It matches many people's feeling, so more research is needed.",
+   "tieu_de": "Tín hiệu đáng chú ý",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 02 Nghiên cứu của MIT"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghiên cứu thứ hai?",
+   "loi_en": "Second study?",
+   "tieu_de": "Nghiên cứu hai",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2025, Microsoft Research và đại học Carnegie Mellon khảo sát 319 người làm văn phòng dùng AI hằng tuần.",
+   "loi_en": "In 2025, Microsoft Research and Carnegie Mellon surveyed 319 office workers using AI weekly.",
+   "tieu_de": "319 người văn phòng",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "319 người",
+   "nhan_manh": [
+    "319 người"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nu",
+   "loi": "Họ phát hiện gì anh?",
+   "loi_en": "What did they find?",
+   "tieu_de": "Phát hiện gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người càng tin AI thì càng ít tư duy phản biện khi dùng. Người tự tin vào nghề của mình thì kiểm AI kỹ hơn.",
+   "loi_en": "The more people trusted AI, the less they thought critically. Those confident in their craft checked it more.",
+   "tieu_de": "Càng tin càng ít nghĩ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tức là người giỏi nghề dùng AI an toàn hơn.",
+   "loi_en": "So skilled people use AI more safely.",
+   "tieu_de": "Giỏi nghề thì an toàn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và có một chuyển dịch: công việc đổi từ tự làm sang kiểm tra, tích hợp, chịu trách nhiệm kết quả của AI.",
+   "loi_en": "Yes. And a shift: work moves from doing to verifying, integrating, and owning AI's output.",
+   "tieu_de": "Từ làm sang kiểm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kiểm cũng là nghĩ mà anh.",
+   "loi_en": "Checking is thinking too.",
+   "tieu_de": "Kiểm cũng là nghĩ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, nếu kiểm thật. Bấm chấp nhận mà không đọc thì không phải kiểm. Đó là chỗ não bị lười.",
+   "loi_en": "Yes, if you really check. Accepting without reading isn't checking. That's where the brain gets lazy.",
+   "tieu_de": "Bấm mà không đọc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghiên cứu của Microsoft"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm sao em biết mình đang mắc nợ nhận thức hả anh?",
+   "loi_en": "How do I know I'm in cognitive debt?",
+   "tieu_de": "Dấu hiệu mắc nợ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dấu hiệu một: không bắt đầu được việc gì nếu chưa mở AI. Trang giấy trắng làm em sợ.",
+   "loi_en": "Sign one: can't start anything without opening AI. A blank page scares you.",
+   "tieu_de": "Sợ trang giấy trắng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em bị cái này rồi.",
+   "loi_en": "I have that one.",
+   "tieu_de": "Em bị rồi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dấu hiệu hai: gửi đi những gì AI viết mà không nhớ nội dung, người ta hỏi lại thì lúng túng.",
+   "loi_en": "Sign two: sending AI text you can't recall, fumbling when asked.",
+   "tieu_de": "Gửi mà không nhớ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dấu hiệu ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Dấu hiệu 3",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: không còn biết mình nghĩ gì về một vấn đề, chỉ biết AI nói gì.",
+   "loi_en": "Three: no longer knowing your own view, only what AI said.",
+   "tieu_de": "Chỉ biết AI nói gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái này nguy hiểm nhất.",
+   "loi_en": "That's the most dangerous.",
+   "tieu_de": "Nguy hiểm nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Vì khi đó người quyết định thật sự là AI, mà AI không chịu trách nhiệm gì.",
+   "loi_en": "Yes. Then AI is really deciding, and it's accountable for nothing.",
+   "tieu_de": "AI quyết thay",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có một trong ba dấu hiệu thì sao anh?",
+   "loi_en": "What if I have one?",
+   "tieu_de": "Có một dấu hiệu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì bắt đầu trả nợ: áp dụng thói quen một và năm trong hai tuần, xem đầu óc có khác không.",
+   "loi_en": "Start repaying: habits one and five for two weeks, and see if your mind feels different.",
+   "tieu_de": "Bắt đầu trả nợ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Dấu hiệu đang mắc nợ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao não mình dễ lười vậy anh?",
+   "loi_en": "Why is the brain so easily lazy?",
+   "tieu_de": "Sao não lười?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nam",
+   "loi": "Não thích tiết kiệm sức. Có đường tắt thì đi đường tắt. Đó là bản năng, không phải lỗi của em.",
+   "loi_en": "The brain saves energy. Given a shortcut, it takes it. Instinct, not your fault.",
+   "tieu_de": "Não thích đường tắt",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như có thang máy thì ai leo thang bộ.",
+   "loi_en": "Like taking the lift over the stairs.",
+   "tieu_de": "Như thang máy",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mà cơ chân không leo thì yếu. Kỹ năng nghĩ cũng vậy, không dùng thì mòn.",
+   "loi_en": "Right. Unused leg muscles weaken. So does thinking.",
+   "tieu_de": "Không dùng thì mòn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng em đâu thể bỏ AI.",
+   "loi_en": "But I can't drop AI.",
+   "tieu_de": "Không thể bỏ AI",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không cần bỏ. Người tập thể hình vẫn đi thang máy, nhưng có giờ leo thang bộ. Mình cần lịch tập cho não.",
+   "loi_en": "No need. Gym-goers take lifts but schedule stairs. Your brain needs a workout plan.",
+   "tieu_de": "Lịch tập cho não",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Vì sao não lười"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vào sáu thói quen nha anh. Một?",
+   "loi_en": "The six habits. One?",
+   "tieu_de": "Thói quen 1",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghĩ trước, hỏi sau. Trước khi hỏi AI, tự viết ba ý của mình ra giấy, dù chỉ ba dòng.",
+   "loi_en": "Think first, ask later. Before asking AI, write your own three points, even three lines.",
+   "tieu_de": "Nghĩ trước, hỏi sau",
+   "hinh": [
+    "trang"
+   ],
+   "so": "3 ý",
+   "nhan_manh": [
+    "3 ý"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi mới so với AI?",
+   "loi_en": "Then compare with AI?",
+   "tieu_de": "So với AI",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Lúc so, em sẽ thấy AI thêm được gì, thiếu gì. Não vẫn là người cầm lái.",
+   "loi_en": "Yes. Comparing shows what AI adds and misses. Your brain still drives.",
+   "tieu_de": "Não cầm lái",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Thói quen 2",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt AI làm thầy chứ không làm thợ. Thay vì viết hộ, bảo nó hỏi em câu hỏi, chỉ chỗ yếu trong bài em.",
+   "loi_en": "Make AI a tutor, not a ghostwriter. Have it question you and point out weak spots.",
+   "tieu_de": "Thầy chứ không thợ",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như có một người thầy kiên nhẫn.",
+   "loi_en": "Like a patient teacher.",
+   "tieu_de": "Thầy kiên nhẫn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Học sinh dùng AI kiểu này thường học tốt hơn, kiểu nhờ làm bài hộ thì học kém đi.",
+   "loi_en": "Right. Students using it this way tend to learn better; those using it to do homework learn worse.",
+   "tieu_de": "Học tốt hơn",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Thói quen một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Thói quen 3",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tự viết phần quan trọng nhất. Mở bài, kết luận, ý chính, quyết định. Phần râu ria thì nhờ AI.",
+   "loi_en": "Write the most important parts yourself: opening, conclusion, key idea, decision. AI does the trimmings.",
+   "tieu_de": "Tự viết phần chính",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vì phần chính là phần thể hiện mình nghĩ gì.",
+   "loi_en": "The core shows what I think.",
+   "tieu_de": "Phần chính là mình",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và vì sau này người ta hỏi em, em phải trả lời được bằng đầu mình, không phải mở lại khung chat.",
+   "loi_en": "Right. And when asked later, you answer from your head, not by reopening the chat.",
+   "tieu_de": "Trả lời bằng đầu mình",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Thói quen 4",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đọc lại và tóm tắt bằng lời mình. Nhận bài AI viết, đọc xong, gấp lại, tự nói lại ba ý chính.",
+   "loi_en": "Reread and summarize in your words. Read AI's text, close it, restate three key points.",
+   "tieu_de": "Tóm bằng lời mình",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nói không được là chưa hiểu.",
+   "loi_en": "If I can't, I haven't understood.",
+   "tieu_de": "Không nói được",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Đó là phép thử đơn giản nhất để biết bài đó thật sự đã vào đầu em chưa.",
+   "loi_en": "Exactly. The simplest test of whether it's in your head.",
+   "tieu_de": "Phép thử đơn giản",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Thói quen ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen năm?",
+   "loi_en": "Five?",
+   "tieu_de": "Thói quen 5",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giữ vài việc không dùng AI. Ví dụ mỗi tuần tự viết một bài ngắn, tự tính một bài toán, tự lên một kế hoạch.",
+   "loi_en": "Keep some AI-free tasks. Each week, write a short piece, solve a problem, plan something yourself.",
+   "tieu_de": "Giữ việc tự làm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như ngày tập không dùng máy.",
+   "loi_en": "Like a no-machine training day.",
+   "tieu_de": "Ngày không dùng máy",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Giữ cho cơ bắp tư duy không teo.",
+   "loi_en": "Right. Keeps the thinking muscles from wasting away.",
+   "tieu_de": "Giữ cơ tư duy",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thói quen sáu?",
+   "loi_en": "Six?",
+   "tieu_de": "Thói quen 6",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn hỏi: mình có đồng ý với AI không, vì sao? Tập nói không với AI khi nó sai, kể cả khi nó nghe rất hay.",
+   "loi_en": "Always ask: do I agree, and why? Practice saying no when it's wrong, even when it sounds great.",
+   "tieu_de": "Tập nói không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe AI tự tin quá nhiều khi em cũng tin luôn.",
+   "loi_en": "Its confidence often convinces me.",
+   "tieu_de": "Tự tin dễ tin",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì vậy mới cần tập. Người dám phản biện AI là người giữ được giá trị của mình.",
+   "loi_en": "That's why practice matters. Those who challenge AI keep their value.",
+   "tieu_de": "Dám phản biện",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Thói quen năm và sáu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ở công ty thì làm sao để cả đội không mắc nợ chung anh?",
+   "loi_en": "At work, how do we keep the whole team out of debt?",
+   "tieu_de": "Cả đội mắc nợ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đưa bước người nghĩ vào quy trình. Ví dụ báo cáo do AI soạn phải có ba dòng nhận xét do người viết tay.",
+   "loi_en": "Build human thinking into the process. AI reports need three handwritten comment lines.",
+   "tieu_de": "Ba dòng người viết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Để người đọc thật mới viết được nhận xét.",
+   "loi_en": "You can only comment if you really read it.",
+   "tieu_de": "Đọc mới nhận xét được",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Họp thì hỏi người trình bày giải thích bằng lời mình, không đọc lại slide AI làm.",
+   "loi_en": "Right. In meetings, presenters explain in their own words, not read AI's slides.",
+   "tieu_de": "Giải thích bằng lời",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hơi khắt khe.",
+   "loi_en": "Sounds strict.",
+   "tieu_de": "Hơi khắt khe",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khắt khe mà lợi. Đội nào giữ được tư duy thì AI làm đòn bẩy, đội nào mất tư duy thì AI làm cái nạng.",
+   "loi_en": "Strict but worth it. Teams that keep thinking use AI as a lever; those that don't use it as a crutch.",
+   "tieu_de": "Đòn bẩy hay cái nạng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khen người phát hiện AI sai cũng là cách hay.",
+   "loi_en": "Rewarding those who catch AI errors works too.",
+   "tieu_de": "Khen người bắt lỗi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất hay. Biến việc kiểm AI thành chuyện đáng tự hào, chứ không phải việc phụ.",
+   "loi_en": "Great. Make checking AI a point of pride, not an afterthought.",
+   "tieu_de": "Kiểm là đáng tự hào",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Ở công ty thì sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trẻ em và nhân viên mới thì sao anh, họ chưa có nền?",
+   "loi_en": "What about kids and new hires without a foundation?",
+   "tieu_de": "Người chưa có nền",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là nhóm dễ bị ảnh hưởng nhất. Chưa có nền mà dựa AI ngay thì không bao giờ xây được nền.",
+   "loi_en": "The most vulnerable. Leaning on AI before building a foundation means never building one.",
+   "tieu_de": "Dễ bị ảnh hưởng nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy nên cho dùng lúc nào?",
+   "loi_en": "When should they start then?",
+   "tieu_de": "Khi nào cho dùng?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học nền bằng tay trước, dùng AI để luyện thêm và kiểm tra. Như học tính nhẩm rồi mới dùng máy tính.",
+   "loi_en": "Learn basics by hand first, then use AI for practice and checks. Like mental math before calculators.",
+   "tieu_de": "Nền trước, AI sau",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhân viên mới ở công ty cũng vậy?",
+   "loi_en": "Same for new staff?",
+   "tieu_de": "Nhân viên mới",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng vậy. Tuần đầu làm tay để hiểu việc, sau đó mới giao AI phần lặp lại. Hiểu rồi mới kiểm được AI.",
+   "loi_en": "Same. First weeks by hand to understand, then AI takes repeats. Understanding enables checking.",
+   "tieu_de": "Hiểu rồi mới kiểm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Cho trẻ em và nhân viên mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em một thử thách nhỏ để bắt đầu đi.",
+   "loi_en": "Give me a small challenge to start.",
+   "tieu_de": "Thử thách nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảy ngày. Mỗi sáng viết tay năm dòng: hôm nay mình nghĩ gì về việc quan trọng nhất. Không mở AI.",
+   "loi_en": "Seven days. Each morning, handwrite five lines on today's key task. No AI.",
+   "tieu_de": "Năm dòng mỗi sáng",
+   "hinh": [
+    "trang"
+   ],
+   "so": "7 ngày",
+   "nhan_manh": [
+    "7 ngày"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ năm dòng thôi?",
+   "loi_en": "Just five lines?",
+   "tieu_de": "Chỉ năm dòng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chỉ năm dòng. Rồi mới mở AI, so ý của mình với ý của nó, ghi lại chỗ khác nhau.",
+   "loi_en": "Just five. Then open AI, compare, note the differences.",
+   "tieu_de": "So và ghi chỗ khác",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hết bảy ngày thì sao?",
+   "loi_en": "After seven days?",
+   "tieu_de": "Hết bảy ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đọc lại cả bảy trang. Thường em sẽ thấy ý mình sắc hơn, và biết rõ AI giỏi chỗ nào, dở chỗ nào.",
+   "loi_en": "Reread all seven. You'll usually find your ideas sharper, and know where AI helps or fails.",
+   "tieu_de": "Ý sắc hơn",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em sẽ thử từ sáng mai.",
+   "loi_en": "I'll try from tomorrow.",
+   "tieu_de": "Thử từ mai",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tốt lắm. Viết xong kể anh nghe ở phần bình luận nha.",
+   "loi_en": "Great. Tell me in the comments how it goes.",
+   "tieu_de": "Kể ở bình luận",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 11 Thử thách bảy ngày"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI là thang máy, não vẫn cần leo thang bộ mỗi ngày.",
+   "loi_en": "So: AI is the lift, but the brain still needs the stairs daily.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghĩ trước, bắt AI làm thầy, tự viết phần chính, tóm bằng lời mình, giữ việc tự làm, dám phản biện.",
+   "loi_en": "Think first, AI as tutor, write the core, summarize yourself, keep AI-free tasks, dare to disagree.",
+   "tieu_de": "Sáu thói quen nhớ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp đưa AI vào mà muốn nhân viên vẫn giỏi lên thì sao anh?",
+   "loi_en": "How can businesses adopt AI and still grow staff skills?",
+   "tieu_de": "Nhân viên vẫn giỏi",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol dựng cách dùng AI cho doanh nghiệp có bước người nghĩ, người kiểm, để đội ngũ giỏi lên chứ không lười đi.",
+   "loi_en": "CoreSol designs AI use with human thinking and review steps, so teams grow sharper, not lazier.",
+   "tieu_de": "CoreSol dựng cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn chuyện thành người không thể thay thế thời AI. Hẹn gặp lại.",
+   "loi_en": "Next time: becoming irreplaceable in the AI era. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

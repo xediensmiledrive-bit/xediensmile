@@ -1,0 +1,835 @@
+{
+ "ten": "ChatGPT, Claude, Gemini: khác nhau ở đâu, chọn cái nào",
+ "so_de": 41,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "08-du-lieu-ban-do"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CHATGPT, CLAUDE, GEMINI",
+ "dong_duoi": "SO BẰNG CÙNG MỘT BỘ VIỆC",
+ "can_cu": [
+  {
+   "tieu_de": "Vì Sao Nhiều Người Bỏ ChatGPT sang dùng Gemini?",
+   "kenh": "Vật Vờ Studio",
+   "link": "https://www.youtube.com/watch?v=cGExijtHUKk",
+   "luot_xem": 285095,
+   "phut": 6,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "I Tested Gemini vs Claude vs ChatGPT",
+   "kenh": "Parker Prompts",
+   "link": "https://www.youtube.com/watch?v=18mkropUvl0",
+   "luot_xem": 218124,
+   "phut": 8,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Linh Đã Thử ChatGPT, Claude, Gemini, DeepSeek",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=sjL5DgO5CT8",
+   "luot_xem": 88238,
+   "phut": 16,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Giá gói tiêu dùng đọc ngày 03/12/2026: ChatGPT Plus 20 USD, Pro 100/200/500 USD; Claude Pro 20 USD (17 USD nếu trả năm), Max 100 USD, Ultra 200 USD; Google AI Plus 4,99 USD, AI Pro 19,99 USD, AI Ultra 99,99/199,99 USD",
+   "nguon": "https://endless.app/blog/ai-subscription-prices"
+  },
+  {
+   "y": "Mô hình đầu bảng 01/12/2026: Claude Fable 5.2 và Opus 5.5, GPT-6.2 Astra, Gemini 4 Carbon và Gemini 4 Neon (nguồn thứ ba, kiểm lại trang hãng)",
+   "nguon": "https://dev.to/noor4tech/ai-model-comparison-december-2026-claude-gpt-and-gemini-with-official-prices-1akp"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. RỦI RO LỖI THỜI CAO: không đọc tên phiên bản trong lời, chỉ nói \"bản mới nhất\"; giá kiểm lại trang hãng ngay trước khi dựng, giá Việt Nam có thể khác do thuế. Điểm mạnh từng bên nói theo xu hướng chung, khuyên người xem tự thử bằng bộ việc. Không chê hãng nào.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em đang trả tiền ChatGPT. Bạn em khen Claude, sếp em dùng Gemini. Rốt cuộc cái nào tốt nhất anh?",
+   "loi_en": "I pay for ChatGPT. My friend praises Claude, my boss uses Gemini. Which is actually best?",
+   "tieu_de": "Cái nào tốt nhất",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu trả lời thật lòng: không có cái tốt nhất cho mọi người. Mỗi bên mạnh ở chỗ khác, và thứ hạng đổi gần như mỗi vài tháng.",
+   "loi_en": "Honest answer: there's no best for everyone. Each is strong in different areas, and rankings shift every few months.",
+   "tieu_de": "Không có tốt nhất",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy làm sao em chọn được?",
+   "loi_en": "Then how do I choose?",
+   "tieu_de": "Chọn thế nào",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình làm như một trận đấu. Mình đưa cả ba cùng một bộ việc thật, chấm theo tiêu chí rõ ràng.",
+   "loi_en": "Today we run a match. Same set of real tasks for all three, judged on clear criteria.",
+   "tieu_de": "Cùng một bộ việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi em tự chạy lại bộ việc đó với công việc của em.",
+   "loi_en": "Then you rerun that set with your own work.",
+   "tieu_de": "Cùng một bộ việc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trên mạng có cả trăm video so sánh rồi, sao không xem đó luôn anh?",
+   "loi_en": "There are hundreds of comparison videos. Why not watch those?",
+   "tieu_de": "Xem video so sánh",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Xem được, nhưng có ba cái bẫy. Một, video quay vài tháng trước thì phiên bản đã khác. Hai, người làm thường thử việc của họ, không phải việc của em.",
+   "loi_en": "You can, but there are three traps. One, a video from months ago tests older versions. Two, they test their tasks, not yours.",
+   "tieu_de": "Ba cái bẫy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, nhiều video chỉ hỏi một hai câu rồi kết luận. Mô hình ngôn ngữ trả lời mỗi lần mỗi khác, nên một câu chưa nói lên gì.",
+   "loi_en": "Three, many ask one or two questions and conclude. Language models answer differently each time, so one question proves little.",
+   "tieu_de": "Một câu chưa đủ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn mấy bảng xếp hạng điểm chuẩn thì sao?",
+   "loi_en": "What about benchmark leaderboards?",
+   "tieu_de": "Bảng xếp hạng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảng xếp hạng đo những bài thi chung như toán, lập trình. Có ích để biết xu hướng.",
+   "loi_en": "Leaderboards measure common tests like math and coding. Useful for trends.",
+   "tieu_de": "Điểm chuẩn và đời thật",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng điểm cao hơn vài phần trăm chưa chắc em thấy khác khi viết email hay làm báo cáo.",
+   "loi_en": "But a few percent higher may not feel different when writing emails or reports.",
+   "tieu_de": "Điểm chuẩn và đời thật",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao so sánh trên mạng hay lệch"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy bộ việc của mình gồm những gì anh?",
+   "loi_en": "So what's in our task set?",
+   "tieu_de": "Bộ việc gồm gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm việc mà dân văn phòng hay làm. Một, viết email khó: từ chối khách mà vẫn giữ quan hệ. Hai, tóm tắt một tài liệu dài hai mươi trang.",
+   "loi_en": "Five common office tasks. One, a tricky email: decline a client while keeping the relationship. Two, summarize a twenty-page document.",
+   "tieu_de": "Năm việc văn phòng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba, phân tích một bảng số liệu bán hàng. Bốn, tìm thông tin mới trên mạng có dẫn nguồn.",
+   "loi_en": "Three, analyze a sales spreadsheet. Four, find recent info online with sources.",
+   "tieu_de": "Bảng, tìm tin, mã",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm, viết một đoạn mã nhỏ, như công thức bảng tính hoặc trang web đơn giản.",
+   "loi_en": "Five, write small code, like a spreadsheet formula or simple webpage.",
+   "tieu_de": "Bảng, tìm tin, mã",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chấm theo tiêu chí gì anh?",
+   "loi_en": "What criteria?",
+   "tieu_de": "Tiêu chí chấm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn tiêu chí. Đúng không. Dùng được ngay không, hay phải sửa nhiều. Văn tiếng Việt có tự nhiên không. Và có bịa thông tin không.",
+   "loi_en": "Four criteria. Is it correct. Usable right away, or needs heavy editing. Is the Vietnamese natural. And does it make things up.",
+   "tieu_de": "Bốn tiêu chí",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Bộ việc để thi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng đầu, viết email từ chối khách. Ai thắng anh?",
+   "loi_en": "Round one, the rejection email. Who wins?",
+   "tieu_de": "Vòng 1: viết email",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều viết được, và đã khá hơn nhiều so với hai năm trước.",
+   "loi_en": "All three can do it, much better than two years ago.",
+   "tieu_de": "Khác ở giọng văn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khác biệt nằm ở giọng văn. Có bản nghe như dịch từ tiếng Anh, có bản nghe như người Việt viết.",
+   "loi_en": "The difference is tone. Some sound translated from English, some sound natively Vietnamese.",
+   "tieu_de": "Khác ở giọng văn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều người dùng nhận xét Claude viết văn dài tự nhiên, ít sáo rỗng. Nhưng em nên tự thử, vì cảm nhận văn phong rất chủ quan.",
+   "loi_en": "Many users say Claude writes long-form naturally, with fewer clichés. But test it yourself; style is very subjective.",
+   "tieu_de": "Tự thử văn phong",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có mẹo gì để cả ba viết hay hơn không anh?",
+   "loi_en": "Any tips to make all three write better?",
+   "tieu_de": "Mẹo viết hay hơn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Đưa một email mẫu em từng viết, nói rõ người nhận là ai, quan hệ ra sao. Mô hình nào cũng viết tốt hơn hẳn khi có bối cảnh.",
+   "loi_en": "Yes. Give a sample email you wrote, say who the recipient is and your relationship. Every model writes much better with context.",
+   "tieu_de": "Đưa email mẫu",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 04 Vòng 1: viết tiếng Việt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng hai, tóm tắt tài liệu hai mươi trang thì sao?",
+   "loi_en": "Round two, summarizing twenty pages?",
+   "tieu_de": "Vòng 2: tóm tắt",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng 2: tóm tắt tài liệu dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều nhận được tài liệu dài. Gemini và Claude thường được khen ở khả năng đọc tài liệu rất dài. ChatGPT cũng làm tốt với tài liệu cỡ này.",
+   "loi_en": "All three handle long documents. Gemini and Claude are often praised for very long documents. ChatGPT also does fine at this size.",
+   "tieu_de": "Cả ba đọc được dài",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng 2: tóm tắt tài liệu dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cái cần kiểm không phải tóm tắt có hay không, mà có bỏ sót ý quan trọng không. Mẹo là hỏi thêm: tài liệu có điều khoản nào bất lợi cho mình không.",
+   "loi_en": "What to check isn't whether the summary reads well, but whether it missed key points. Tip: ask if the document has clauses unfavorable to you.",
+   "tieu_de": "Có bỏ sót ý không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng 2: tóm tắt tài liệu dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em phải đọc lại tài liệu gốc à?",
+   "loi_en": "So I must reread the original?",
+   "tieu_de": "Phải đọc lại gốc?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng 2: tóm tắt tài liệu dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với tài liệu quan trọng như hợp đồng, có. Nhờ AI chỉ ra trang và đoạn, em mở ra đọc đúng chỗ đó. Vẫn nhanh hơn đọc từ đầu nhiều.",
+   "loi_en": "For important ones like contracts, yes. Ask AI to point to page and paragraph, then read that spot. Still much faster than starting over.",
+   "tieu_de": "Chỉ trang, đọc đúng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Vòng 2: tóm tắt tài liệu dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng ba, phân tích bảng bán hàng. Ai mạnh hơn anh?",
+   "loi_en": "Round three, sales analysis. Who's stronger?",
+   "tieu_de": "Vòng 3: bảng số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Vòng 3: bảng số liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều có chỗ chạy mã để tính và vẽ biểu đồ.",
+   "loi_en": "All three can run code to calculate and chart.",
+   "tieu_de": "Chạy mã để tính",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Vòng 3: bảng số liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "ChatGPT làm việc này từ khá sớm nên quen tay. Gemini có lợi thế nếu dữ liệu nằm sẵn trong Google Sheets.",
+   "loi_en": "ChatGPT has done this a long time. Gemini has an edge if data already sits in Google Sheets.",
+   "tieu_de": "Chạy mã để tính",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Vòng 3: bảng số liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điều quan trọng là bắt AI tính bằng mã, không tính nhẩm. Rồi tự kiểm một hai con số tổng. Sai một số tổng là cả báo cáo sai.",
+   "loi_en": "The key is making AI calculate with code, not mentally. Then check one or two totals yourself. One wrong total ruins the report.",
+   "tieu_de": "Kiểm số tổng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Vòng 3: bảng số liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng bốn, tìm tin mới có dẫn nguồn. Kết quả sao anh?",
+   "loi_en": "Round four, recent info with sources?",
+   "tieu_de": "Vòng 4: tìm tin",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Vòng 4: tìm tin mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều tìm web được. Gemini có lợi thế từ cỗ máy tìm kiếm của Google. ChatGPT và Claude cũng tìm và dẫn đường link.",
+   "loi_en": "All three can search the web. Gemini benefits from Google's search engine. ChatGPT and Claude also search and cite links.",
+   "tieu_de": "Cả ba tìm web",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Vòng 4: tìm tin mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng bẫy chung là đường link có thật mà nội dung bị tóm sai. Mở ít nhất hai nguồn ra đọc trước khi tin. Câu hỏi càng mới, càng dễ sai.",
+   "loi_en": "But a common trap is a real link with a misread summary. Open at least two sources before trusting. The newer the topic, the more errors.",
+   "tieu_de": "Link thật, tóm sai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Vòng 4: tìm tin mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vòng cuối, viết mã thì sao anh?",
+   "loi_en": "Final round, coding?",
+   "tieu_de": "Vòng 5: viết mã",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Vòng 5: viết mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là vòng dân lập trình quan tâm nhất. Claude thường được giới lập trình khen nhiều, nhất là việc sửa mã trong dự án lớn.",
+   "loi_en": "Programmers care most about this. Claude is often praised by developers, especially for editing large codebases.",
+   "tieu_de": "Dân lập trình khen",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Vòng 5: viết mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các bản mới của GPT và Gemini cũng rất mạnh.",
+   "loi_en": "New GPT and Gemini versions are also very strong.",
+   "tieu_de": "Dân lập trình khen",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Vòng 5: viết mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với việc nhỏ như công thức bảng tính, cả ba đều làm tốt. Khác biệt chỉ rõ khi việc lớn và dài. Người không làm lập trình gần như không thấy khác.",
+   "loi_en": "For small tasks like spreadsheet formulas, all three are good. Differences only show on big, long work. Non-programmers barely notice.",
+   "tieu_de": "Việc nhỏ thì như nhau",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Vòng 5: viết mã"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe vậy thì ba cái na ná nhau hả anh?",
+   "loi_en": "So they're all similar?",
+   "tieu_de": "Na ná nhau?",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Hệ sinh thái mới là khác biệt lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Về trí thông minh thì khá sát. Khác biệt lớn nhất lại nằm ở hệ sinh thái: nó nối với công cụ nào em đang dùng.",
+   "loi_en": "In intelligence, quite close. The biggest difference is ecosystem: what tools it connects to that you already use.",
+   "tieu_de": "Khác ở hệ sinh thái",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Hệ sinh thái mới là khác biệt lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gemini nằm sẵn trong Gmail, Google Drive, Docs. Nếu công ty em dùng Google, đây là lợi thế lớn. ChatGPT có hệ sinh thái rộng, tạo ảnh, trò chuyện bằng giọng nói phổ biến.",
+   "loi_en": "Gemini lives in Gmail, Drive and Docs. If your company uses Google, that's a big plus. ChatGPT has a broad ecosystem, with popular image and voice features.",
+   "tieu_de": "Google hay ChatGPT",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Hệ sinh thái mới là khác biệt lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Claude mạnh ở làm việc với tệp, dự án dài, và có công cụ lập trình riêng. Nhiều người dùng Claude cho việc viết và phân tích nghiêm túc.",
+   "loi_en": "Claude is strong with files, long projects, and has its own coding tool. Many use Claude for serious writing and analysis.",
+   "tieu_de": "Claude: tệp, dự án",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Hệ sinh thái mới là khác biệt lớn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chuyện dữ liệu thì sao anh? Em đưa tài liệu công ty lên có an toàn không?",
+   "loi_en": "What about data? Is it safe to upload company documents?",
+   "tieu_de": "Dữ liệu đi đâu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là tiêu chí nhiều người quên. Với gói cá nhân, mỗi hãng có cài đặt riêng về việc dùng cuộc trò chuyện để huấn luyện.",
+   "loi_en": "Many forget this criterion. On personal plans, each company has its own setting on using chats for training.",
+   "tieu_de": "Xem cài đặt riêng tư",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em nên vào phần cài đặt quyền riêng tư để xem và tắt nếu muốn.",
+   "loi_en": "Check privacy settings and turn it off if you want.",
+   "tieu_de": "Xem cài đặt riêng tư",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với gói doanh nghiệp, cả ba đều cam kết không dùng dữ liệu để huấn luyện.",
+   "loi_en": "On business plans, all three commit not to train on your data.",
+   "tieu_de": "Gói doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu công ty em xử lý thông tin khách hàng, nên dùng gói này, đừng dùng tài khoản cá nhân.",
+   "loi_en": "If your company handles customer info, use those plans, not personal accounts.",
+   "tieu_de": "Gói doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tiêu chí thứ năm là dữ liệu hả anh?",
+   "loi_en": "So data is the fifth criterion?",
+   "tieu_de": "Tiêu chí thứ năm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Với doanh nghiệp, có khi đây là tiêu chí quan trọng nhất, quan trọng hơn cả việc ai viết hay hơn một chút.",
+   "loi_en": "Yes. For businesses it may be the most important, more than who writes slightly better.",
+   "tieu_de": "Quan trọng nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Dữ liệu của em đi đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nghe nói giờ AI còn tự làm việc thay mình, như tự đặt lịch, tự mở web. Ba bên có khác ở đây không?",
+   "loi_en": "I hear AI now does work for you, like booking or browsing. Do they differ here?",
+   "tieu_de": "AI tự làm việc",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là mặt trận mới, các hãng gọi là tác tử.",
+   "loi_en": "This is the new front; companies call them agents.",
+   "tieu_de": "Mặt trận tác tử",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều có tính năng để AI tự thao tác trình duyệt hay tự chạy nhiều bước. Tên gọi và mức độ đổi rất nhanh.",
+   "loi_en": "All three let AI operate a browser or run multi-step tasks. Names and capabilities change fast.",
+   "tieu_de": "Mặt trận tác tử",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lời khuyên là bắt đầu với việc ít rủi ro, như tìm và so giá. Đừng để AI tự trả tiền hay tự gửi email cho khách khi chưa duyệt lại.",
+   "loi_en": "Start with low-risk tasks, like finding and comparing prices. Don't let AI pay or email customers without your review.",
+   "tieu_de": "Bắt đầu ít rủi ro",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tác tử cũng nên đưa vào bộ thi luôn anh?",
+   "loi_en": "Should agents be in the test set too?",
+   "tieu_de": "Thi cả tác tử",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu em định dùng thì nên.",
+   "loi_en": "If you plan to use them, yes.",
+   "tieu_de": "Một việc nhiều bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho cả ba làm cùng một việc nhiều bước, như lập danh sách nhà cung cấp kèm giá, rồi xem cái nào làm xong mà không cần em sửa.",
+   "loi_en": "Give all three the same multi-step job, like listing suppliers with prices, and see which finishes without fixes.",
+   "tieu_de": "Một việc nhiều bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Trợ lý tự làm việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn giá thì sao anh, cái nào rẻ hơn?",
+   "loi_en": "What about price? Which is cheaper?",
+   "tieu_de": "Giá thì sao",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cả ba đều có bản miễn phí, giới hạn số lần dùng và bản mô hình.",
+   "loi_en": "All three have free tiers with usage and model limits.",
+   "tieu_de": "Khoảng 20 đô một tháng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gói phổ biến nhất của cả ba đều khoảng 20 đô một tháng, theo giá đọc đầu tháng 12 năm 2026.",
+   "loi_en": "The most popular paid plan for each is about 20 dollars a month, per prices read in early December 2026.",
+   "tieu_de": "Khoảng 20 đô một tháng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Google còn có gói rẻ hơn, khoảng 5 đô. Còn các gói cao cấp từ 100 đô trở lên dành cho người dùng rất nhiều, như lập trình cả ngày.",
+   "loi_en": "Google also has a cheaper plan, about 5 dollars. Premium plans from 100 dollars up are for heavy users, like all-day coding.",
+   "tieu_de": "Gói rẻ và gói cao",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giá ở Việt Nam có khác không anh?",
+   "loi_en": "Are Vietnam prices different?",
+   "tieu_de": "Giá ở Việt Nam",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể khác vì thuế và cách thanh toán. Em nên xem giá ngay trong ứng dụng trước khi mua. Giá và tên gói đổi khá thường xuyên.",
+   "loi_en": "They may differ due to taxes and payment methods. Check prices in the app before buying. Prices and plan names change often.",
+   "tieu_de": "Xem giá trong app",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 12 Giá cả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy rốt cuộc em nên chọn sao anh?",
+   "loi_en": "So in the end, how should I choose?",
+   "tieu_de": "Chọn sao đây",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một tuần thử. Dùng bản miễn phí của cả ba, chạy năm việc thật của em, ghi điểm theo bốn tiêu chí. Cuối tuần, trả tiền cái thắng nhiều vòng nhất.",
+   "loi_en": "A one-week trial. Use all three free tiers, run your five real tasks, score on four criteria. At week's end, pay for the one winning most rounds.",
+   "tieu_de": "Thử một tuần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu công ty dùng Google, ưu tiên thử Gemini. Nếu làm lập trình hay viết dài nhiều, ưu tiên thử Claude.",
+   "loi_en": "If your company uses Google, try Gemini first. For coding or long writing, try Claude first.",
+   "tieu_de": "Gợi ý theo nhu cầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu muốn một ứng dụng làm đủ thứ, ChatGPT là điểm khởi đầu dễ.",
+   "loi_en": "For an all-rounder, ChatGPT is an easy start.",
+   "tieu_de": "Gợi ý theo nhu cầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có nên trả tiền cả ba không anh?",
+   "loi_en": "Should I pay for all three?",
+   "tieu_de": "Trả cả ba?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn người dùng không cần. Trả một gói chính, giữ bản miễn phí hai cái còn lại để so chéo câu quan trọng. Vừa tiết kiệm vừa có ý kiến thứ hai.",
+   "loi_en": "Most people don't need to. Pay for one main plan, keep the other two free for cross-checking important questions. Saves money and gives second opinions.",
+   "tieu_de": "Một gói chính",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Nên chọn thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đã quen ChatGPT rồi, đổi có mệt không?",
+   "loi_en": "I'm used to ChatGPT. Is switching tiring?",
+   "tieu_de": "Đổi có mệt không",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 14 Đừng trung thành tuyệt đối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuyển qua lại giữa các ứng dụng giờ khá dễ, vì cách dùng gần giống nhau. Cái mất nhất là lịch sử trò chuyện và chỉ dẫn riêng, nhưng chép sang được.",
+   "loi_en": "Switching is fairly easy now since they work alike. The main loss is chat history and custom instructions, but those can be copied over.",
+   "tieu_de": "Chuyển khá dễ",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 14 Đừng trung thành tuyệt đối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lời khuyên là đừng trung thành tuyệt đối với hãng nào. Thứ hạng thay đổi liên tục. Mỗi sáu tháng, chạy lại bộ năm việc một lần để xem có nên đổi không.",
+   "loi_en": "Advice: don't be loyal to any one company. Rankings change constantly. Every six months, rerun your five tasks to see if you should switch.",
+   "tieu_de": "Sáu tháng thử lại",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 14 Đừng trung thành tuyệt đối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: ba bên khá sát về trí thông minh. Khác biệt chính ở giọng văn, hệ sinh thái và việc em cần làm.",
+   "loi_en": "Recap: the three are close in intelligence. Main differences: writing style, ecosystem, and your needs.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đừng chọn theo video người khác. Chạy năm việc thật của em, chấm bốn tiêu chí, rồi trả tiền một gói chính. Và luôn kiểm lại số liệu, nguồn.",
+   "loi_en": "Don't choose by others' videos. Run your five real tasks, score four criteria, pay for one main plan. And always verify numbers and sources.",
+   "tieu_de": "Chạy bộ việc của em",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng AI mà không bị khóa vào một hãng thì nhờ ai anh?",
+   "loi_en": "Who helps businesses use AI without vendor lock-in?",
+   "tieu_de": "Không khóa một hãng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp dựng trợ lý AI đổi được mô hình bên dưới, chọn hãng hợp từng việc, dữ liệu vẫn nằm trong tay mình. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds business AI assistants with swappable models underneath, picking the best vendor per task, data staying yours. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn vì sao nhiều dân làm việc chuyển sang Claude. Hẹn gặp lại.",
+   "loi_en": "Next: why many professionals are switching to Claude. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  }
+ ]
+}

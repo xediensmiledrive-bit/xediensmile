@@ -1,0 +1,787 @@
+{
+ "ten": "Lịch sử AI 75 năm: từ Turing tới ChatGPT",
+ "so_de": 21,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "01-phim-tu-lieu",
+ "phong_cach_phu": [
+  "08-du-lieu-ban-do",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "LỊCH SỬ AI 75 NĂM",
+ "dong_duoi": "TỪ TURING TỚI CHATGPT",
+ "can_cu": [
+  {
+   "tieu_de": "Lịch sử phát triển của AI trong 13 phút",
+   "kenh": "Vui Vẻ",
+   "link": "https://www.youtube.com/watch?v=5hUSW7sb36w",
+   "luot_xem": 466926,
+   "phut": 13,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Turing, Computing Machinery and Intelligence (1950); hội thảo Dartmouth (1956) đặt tên trí tuệ nhân tạo",
+   "nguon": "https://plato.stanford.edu/entries/artificial-intelligence/"
+  },
+  {
+   "y": "Báo cáo ALPAC (1966) làm cắt tiền dịch máy; báo cáo Lighthill (1973) mở đầu mùa đông AI thứ nhất; sụp thị trường máy Lisp và hệ chuyên gia cuối thập niên 1980 mở đầu mùa đông thứ hai",
+   "nguon": "https://en.wikipedia.org/wiki/AI_winter"
+  },
+  {
+   "y": "Deep Blue thắng Kasparov (1997); AlexNet thắng ImageNet (2012); AlphaGo thắng Lee Sedol (03/2016); Transformer (06/2017); ChatGPT ra mắt 30/11/2022",
+   "nguon": "https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence"
+  },
+  {
+   "y": "Giải Turing 2018 cho Hinton, Bengio, LeCun; Nobel Vật lý 2024 cho Hopfield và Hinton; Nobel Hóa học 2024 một phần cho Hassabis và Jumper (AlphaFold)",
+   "nguon": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Mốc lịch sử ổn định. \"Ba mùa đông\" ở đây gồm cú hụt dịch máy thập niên 1960 và hai mùa đông lớn; nói rõ trong lời thoại.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em tưởng AI mới có mấy năm nay, từ lúc có ChatGPT. Hóa ra không phải hả anh?",
+   "loi_en": "I thought AI is just a few years old, since ChatGPT. Not so?",
+   "tieu_de": "AI mới có?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không đâu. AI đã bảy mươi lăm năm tuổi, gần bằng tuổi máy tính. ChatGPT chỉ là chương mới nhất.",
+   "loi_en": "Not at all. AI is seventy-five years old, almost as old as computers. ChatGPT is just the latest chapter.",
+   "tieu_de": "Bảy mươi lăm tuổi",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bảy mươi lăm năm mà sao giờ mới bùng nổ anh?",
+   "loi_en": "Seventy-five years, so why the boom only now?",
+   "tieu_de": "Sao giờ mới bùng",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì đường đi của AI không thẳng. Nó trải qua ba lần mùa đông, tiền bị cắt, người bỏ nghề. Rồi ba lần hồi sinh.",
+   "loi_en": "Because its path wasn't straight. It went through three winters, funding cut, people leaving. And three revivals.",
+   "tieu_de": "Ba mùa đông",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi qua bảy mươi lăm năm đó như xem một bộ phim tư liệu. Mỗi mốc đều có năm, có tên thật.",
+   "loi_en": "Today we go through those seventy-five years like a documentary. Every milestone has a year and real names.",
+   "tieu_de": "Xem như phim tư liệu",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu từ đâu anh?",
+   "loi_en": "Where does it start?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 1950, nhà toán học người Anh Alan Turing viết một bài báo với câu hỏi: máy móc có thể suy nghĩ không?",
+   "loi_en": "In 1950, British mathematician Alan Turing wrote a paper asking: can machines think?",
+   "tieu_de": "Turing năm 1950",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ông đề xuất một phép thử: một người trò chuyện qua chữ với máy và với người. Nếu không phân biệt được, thì coi như máy biết suy nghĩ.",
+   "loi_en": "He proposed a test: someone chats by text with a machine and a human. If they can't tell which is which, the machine thinks.",
+   "tieu_de": "Phép thử Turing",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hồi đó đã có máy tính chưa anh?",
+   "loi_en": "Were there computers then?",
+   "tieu_de": "Có máy tính chưa",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, nhưng to bằng cả căn phòng, chạy bằng bóng đèn điện tử, yếu hơn chiếc máy tính bỏ túi bây giờ rất nhiều.",
+   "loi_en": "Yes, but room-sized, running on vacuum tubes, far weaker than today's pocket calculators.",
+   "tieu_de": "To bằng căn phòng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vậy mà Turing đã nghĩ tới chuyện máy học như một đứa trẻ, thay vì được dạy sẵn mọi thứ.",
+   "loi_en": "Yet Turing already imagined machines learning like a child, instead of being pre-programmed with everything.",
+   "tieu_de": "Máy học như trẻ con",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Năm 1950: câu hỏi của Turing"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cái tên trí tuệ nhân tạo có từ khi nào anh?",
+   "loi_en": "When did the name artificial intelligence appear?",
+   "tieu_de": "Cái tên ra đời",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mùa hè năm 1956, ở trường Dartmouth bên Mỹ. Một nhóm nhà khoa học, trong đó có John McCarthy và Marvin Minsky, họp suốt mấy tuần.",
+   "loi_en": "Summer 1956, at Dartmouth in the US. A group including John McCarthy and Marvin Minsky met for weeks.",
+   "tieu_de": "Dartmouth 1956",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ đặt tên ngành là trí tuệ nhân tạo, và rất lạc quan. Họ tin chỉ vài năm nữa máy sẽ làm được mọi việc của người.",
+   "loi_en": "They named the field artificial intelligence and were very optimistic, believing machines would do anything humans can within years.",
+   "tieu_de": "Lạc quan quá sớm",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi có làm được không anh?",
+   "loi_en": "Did they?",
+   "tieu_de": "Có làm được không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm được vài thứ ấn tượng: chương trình chứng minh định lý, chơi cờ đam, giải đố logic. Nhưng toàn trong thế giới nhỏ, luật rõ ràng.",
+   "loi_en": "Some impressive things: theorem provers, checkers, logic puzzles. But all in small worlds with clear rules.",
+   "tieu_de": "Thế giới nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ra đời thực, nơi mọi thứ lộn xộn và mơ hồ, các chương trình đó gần như bó tay.",
+   "loi_en": "In the messy, ambiguous real world, those programs were nearly helpless.",
+   "tieu_de": "Đời thực thì bó tay",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Năm 1956: AI có tên"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mùa đông đầu tiên tới khi nào anh?",
+   "loi_en": "When did the first winter come?",
+   "tieu_de": "Mùa đông đầu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Mùa đông thứ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cú lạnh đầu tiên là dịch máy. Năm 1966, một báo cáo ở Mỹ kết luận máy dịch quá kém, đắt hơn thuê người. Tiền bị cắt.",
+   "loi_en": "The first chill was machine translation. In 1966 a US report concluded it was poor and costlier than humans. Funding was cut.",
+   "tieu_de": "Dịch máy thất bại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Mùa đông thứ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 1973, ở Anh có báo cáo Lighthill chê AI hứa nhiều làm ít. Chính phủ Anh, rồi Mỹ, cắt mạnh tiền nghiên cứu.",
+   "loi_en": "In 1973, Britain's Lighthill report said AI overpromised. The UK, then US, slashed research funding.",
+   "tieu_de": "Báo cáo Lighthill",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Mùa đông thứ nhất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người làm AI lúc đó chắc buồn lắm.",
+   "loi_en": "AI researchers must have been gutted.",
+   "tieu_de": "Chắc buồn lắm",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Mùa đông thứ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều người chuyển ngành, nhiều nơi tránh dùng chữ AI khi xin tiền. Mùa đông thứ nhất kéo dài tới khoảng cuối thập niên bảy mươi.",
+   "loi_en": "Many switched fields; many avoided saying AI when seeking funds. The first winter lasted until the late seventies.",
+   "tieu_de": "Tránh chữ AI",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Mùa đông thứ nhất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi AI sống lại bằng cách nào anh?",
+   "loi_en": "How did AI come back?",
+   "tieu_de": "Sống lại thế nào",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 05 Hồi sinh lần một: hệ chuyên gia"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bằng hệ chuyên gia. Ý tưởng: phỏng vấn chuyên gia, ghi kinh nghiệm thành hàng ngàn luật nếu thế này thì thế kia, rồi cho máy làm theo.",
+   "loi_en": "Through expert systems: interview experts, encode their know-how as thousands of if-then rules, and let machines follow.",
+   "tieu_de": "Hệ chuyên gia",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Hồi sinh lần một: hệ chuyên gia"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thập niên tám mươi, nhiều công ty lớn dùng hệ chuyên gia để cấu hình máy tính, chẩn đoán bệnh, duyệt hồ sơ vay. Có nơi tiết kiệm được rất nhiều tiền.",
+   "loi_en": "In the eighties, big firms used them to configure computers, diagnose disease, approve loans. Some saved a lot.",
+   "tieu_de": "Doanh nghiệp đổ tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Hồi sinh lần một: hệ chuyên gia"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe thực tế đó chứ.",
+   "loi_en": "Sounds practical.",
+   "tieu_de": "Nghe thực tế",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Hồi sinh lần một: hệ chuyên gia"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thực tế, nhưng giòn. Luật nhiều quá thì mâu thuẫn nhau. Gặp trường hợp chưa có luật thì sai ngớ ngẩn. Sửa thì phải có người viết luật.",
+   "loi_en": "Practical but brittle. Too many rules contradict. Unseen cases cause silly errors. Fixes need rule writers.",
+   "tieu_de": "Thực tế nhưng giòn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Hồi sinh lần một: hệ chuyên gia"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi mùa đông thứ hai tới?",
+   "loi_en": "Then the second winter?",
+   "tieu_de": "Mùa đông thứ hai",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 06 Mùa đông thứ hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cuối thập niên tám mươi. Máy tính cá nhân rẻ lên, mạnh lên, đè bẹp thị trường máy chuyên chạy AI đắt tiền. Hệ chuyên gia tốn công giữ.",
+   "loi_en": "Late eighties. Cheap, powerful PCs crushed the market for expensive AI machines. Expert systems were costly to maintain.",
+   "tieu_de": "Thị trường sụp",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Mùa đông thứ hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lại cắt tiền, lại chuyển ngành. Tới đầu thập niên chín mươi, chữ AI gần như là chữ xấu trong giới đầu tư.",
+   "loi_en": "Funding cut again, people left again. By the early nineties, AI was almost a dirty word among investors.",
+   "tieu_de": "AI thành chữ xấu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Mùa đông thứ hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai lần hứa rồi hụt, chắc ai cũng nghi.",
+   "loi_en": "Twice overpromised, everyone must be skeptical.",
+   "tieu_de": "Ai cũng nghi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Mùa đông thứ hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhưng trong bóng tối, một nhóm nhỏ vẫn kiên trì với một ý tưởng bị chê: mạng nơ-ron, cho máy tự học từ dữ liệu.",
+   "loi_en": "Right. But in the dark, a small group persisted with an unfashionable idea: neural networks, learning from data.",
+   "tieu_de": "Nhóm nhỏ kiên trì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Mùa đông thứ hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mạng nơ-ron có từ hồi nào anh?",
+   "loi_en": "When did neural networks start?",
+   "tieu_de": "Mạng nơ-ron",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng có từ thập niên bốn mươi, năm mươi. Năm 1986, nhóm của Geoffrey Hinton phổ biến cách dạy mạng nhiều lớp, gọi là lan truyền ngược.",
+   "loi_en": "The idea dates to the forties and fifties. In 1986, Geoffrey Hinton's group popularized training multi-layer nets via backpropagation.",
+   "tieu_de": "Lan truyền ngược 1986",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thập niên chín mươi, máy học thống kê lặng lẽ đi vào đời sống: lọc thư rác, đọc chữ viết tay trên phong bì, gợi ý sản phẩm.",
+   "loi_en": "In the nineties, statistical machine learning quietly entered life: spam filters, reading handwritten envelopes, product recommendations.",
+   "tieu_de": "Lặng lẽ vào đời",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn vụ máy thắng cờ vua thì sao anh?",
+   "loi_en": "What about the chess win?",
+   "tieu_de": "Máy thắng cờ vua",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 1997, máy Deep Blue của IBM thắng nhà vô địch Garry Kasparov. Nhưng Deep Blue chủ yếu tính nước đi bằng sức mạnh, không học như mạng nơ-ron.",
+   "loi_en": "In 1997, IBM's Deep Blue beat champion Garry Kasparov. But it mainly brute-forced moves, not learning like neural nets.",
+   "tieu_de": "Deep Blue 1997",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dù vậy, đó là lần đầu cả thế giới thấy máy vượt người ở một trò từng được coi là đỉnh cao trí tuệ.",
+   "loi_en": "Still, it was the first time the world saw a machine beat humans at a game once seen as the peak of intellect.",
+   "tieu_de": "Máy vượt người",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 07 Hồi sinh lần hai: máy học"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy học sâu bùng nổ khi nào anh?",
+   "loi_en": "When did deep learning explode?",
+   "tieu_de": "Học sâu bùng nổ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm 2012: học sâu bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2012. Một mạng nơ-ron tên AlexNet, của nhóm Hinton ở Toronto, thắng cuộc thi nhận dạng ảnh ImageNet, bỏ xa các đối thủ.",
+   "loi_en": "In 2012. AlexNet, from Hinton's Toronto group, won the ImageNet image recognition contest by a wide margin.",
+   "tieu_de": "AlexNet 2012",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm 2012: học sâu bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bí quyết là ba thứ cùng hội tụ: dữ liệu lớn từ internet, card đồ họa chơi game tính rất nhanh, và cách huấn luyện đã chín.",
+   "loi_en": "The secret: three things converged: big internet data, fast gaming graphics cards, and mature training methods.",
+   "tieu_de": "Ba thứ hội tụ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm 2012: học sâu bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Card chơi game mà làm AI được hả anh?",
+   "loi_en": "Gaming cards for AI?",
+   "tieu_de": "Card chơi game",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm 2012: học sâu bùng nổ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, vì vẽ hình game và tính mạng nơ-ron đều là làm hàng triệu phép nhân cùng lúc. Từ đó công ty làm card đồ họa thành người bán xẻng của cơn sốt AI.",
+   "loi_en": "Yes, both game graphics and neural nets do millions of multiplications at once. GPU makers became the shovel sellers of the AI gold rush.",
+   "tieu_de": "Bán xẻng cơn sốt",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm 2012: học sâu bùng nổ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cờ vây thì sao anh? Nghe nói khó hơn cờ vua nhiều.",
+   "loi_en": "And Go? Supposedly much harder than chess.",
+   "tieu_de": "Cờ vây",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Năm 2016: AlphaGo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khó hơn rất nhiều. Số thế cờ vây nhiều tới mức không thể tính hết. Nhiều người tin phải vài chục năm nữa máy mới thắng người.",
+   "loi_en": "Far harder. Go positions are too many to compute. Many believed machines were decades away from beating humans.",
+   "tieu_de": "Không thể tính hết",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Năm 2016: AlphaGo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng ba năm 2016, AlphaGo của DeepMind thắng kỳ thủ Lee Sedol bốn ván một. Nó học bằng cách tự chơi với chính mình hàng triệu ván.",
+   "loi_en": "March 2016, DeepMind's AlphaGo beat Lee Sedol four games to one. It learned by playing itself millions of times.",
+   "tieu_de": "AlphaGo 2016",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 Năm 2016: AlphaGo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tự chơi với mình mà giỏi lên được?",
+   "loi_en": "Playing itself made it better?",
+   "tieu_de": "Tự chơi mà giỏi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Năm 2016: AlphaGo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Có một nước đi của AlphaGo mà các cao thủ lúc đầu tưởng là sai, sau mới thấy là nước hay chưa ai nghĩ ra.",
+   "loi_en": "Yes. One AlphaGo move experts first thought a mistake turned out brilliant, something no human had conceived.",
+   "tieu_de": "Nước đi chưa ai nghĩ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Năm 2016: AlphaGo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi tới chatbot thì sao anh?",
+   "loi_en": "And then chatbots?",
+   "tieu_de": "Tới chatbot",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2017, nhóm ở Google công bố kiến trúc Transformer. Nó cho máy đọc cả đoạn văn cùng lúc, học được từ lượng chữ khổng lồ.",
+   "loi_en": "In 2017, a Google team published the Transformer. It let machines read whole passages at once and learn from vast text.",
+   "tieu_de": "Transformer 2017",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các mô hình GPT ra đời từ đó, mỗi đời to hơn, giỏi hơn. Nhưng mới chỉ giới nghiên cứu để ý.",
+   "loi_en": "GPT models followed, each bigger and better. But only researchers noticed.",
+   "tieu_de": "GPT lặng lẽ lớn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi tới ngày ChatGPT.",
+   "loi_en": "Then came ChatGPT.",
+   "tieu_de": "Ngày ChatGPT",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngày ba mươi tháng mười một năm 2022, OpenAI mở ChatGPT cho mọi người dùng thử. Chỉ trong vài tháng, nó thành ứng dụng tăng người dùng nhanh nhất lịch sử lúc đó.",
+   "loi_en": "November 30, 2022, OpenAI opened ChatGPT to the public. Within months, it was the fastest-growing app ever at the time.",
+   "tieu_de": "ChatGPT 2022",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lần này khác hẳn: không chỉ giới khoa học, mà bà bán hàng, học sinh, chủ tiệm đều dùng được AI bằng tiếng nói hằng ngày.",
+   "loi_en": "This time was different: not just scientists, but vendors, students, shop owners all used AI in everyday language.",
+   "tieu_de": "Ai cũng dùng được",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Năm 2017 tới 2022: ngôn ngữ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy người kiên trì với mạng nơ-ron lúc bị chê, sau này có được ghi nhận không anh?",
+   "loi_en": "Were the neural network holdouts ever recognized?",
+   "tieu_de": "Có được ghi nhận",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Giải Turing năm 2018, được ví như giải Nobel của ngành máy tính, trao cho ba người: Geoffrey Hinton, Yoshua Bengio và Yann LeCun.",
+   "loi_en": "Yes. The 2018 Turing Award, computing's Nobel, went to Geoffrey Hinton, Yoshua Bengio, and Yann LeCun.",
+   "tieu_de": "Giải Turing 2018",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2024 còn bất ngờ hơn. Giải Nobel Vật lý trao cho John Hopfield và Geoffrey Hinton vì những nền móng của mạng nơ-ron.",
+   "loi_en": "2024 was more surprising. The Nobel Prize in Physics went to John Hopfield and Geoffrey Hinton for neural network foundations.",
+   "tieu_de": "Nobel Vật lý 2024",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nobel luôn hả anh! Còn gì nữa không?",
+   "loi_en": "A Nobel! Anything else?",
+   "tieu_de": "Nobel luôn",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cùng năm đó, Nobel Hóa học có phần cho Demis Hassabis và John Jumper của DeepMind, nhờ AlphaFold đoán hình dạng protein.",
+   "loi_en": "That same year, part of the Chemistry Nobel went to DeepMind's Demis Hassabis and John Jumper for AlphaFold's protein structure prediction.",
+   "tieu_de": "Nobel Hóa học 2024",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lúc AI không còn chỉ là chuyện chơi cờ, nói chuyện. Nó bắt đầu giúp khoa học giải những bài toán khó hàng chục năm.",
+   "loi_en": "AI was no longer just games and chat. It began helping science crack decades-old problems.",
+   "tieu_de": "AI giúp khoa học",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Từ chỗ bị chê thành Nobel, nghe như phim.",
+   "loi_en": "From ridiculed to Nobel, like a movie.",
+   "tieu_de": "Như phim",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và đó là bài học về kiên nhẫn. Hinton làm mạng nơ-ron từ thập niên bảy mươi, gần năm mươi năm sau mới nhận Nobel.",
+   "loi_en": "And a lesson in patience. Hinton worked on neural nets from the seventies, receiving the Nobel nearly fifty years later.",
+   "tieu_de": "Năm mươi năm kiên nhẫn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Phần thưởng cho người kiên trì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhìn lại bảy mươi lăm năm, có bài học gì anh?",
+   "loi_en": "Looking back, any lessons?",
+   "tieu_de": "Bài học 75 năm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: lời hứa quá đà thì dẫn tới mùa đông. Mỗi lần hứa máy sắp làm được mọi thứ, sau đó là thất vọng và cắt tiền.",
+   "loi_en": "One: overpromising brings winters. Each \"machines will do everything soon\" led to disappointment and cuts.",
+   "tieu_de": "Hứa quá đà",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: ý tưởng bị chê hôm nay có thể là lời giải ngày mai. Mạng nơ-ron bị bỏ rơi mấy chục năm rồi mới thắng lớn.",
+   "loi_en": "Two: today's dismissed idea may be tomorrow's answer. Neural nets were neglected for decades before winning.",
+   "tieu_de": "Ý bị chê có thể đúng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: AI bùng nổ khi dữ liệu, sức tính và phương pháp cùng chín. Thiếu một thứ là chưa tới lúc.",
+   "loi_en": "Three: AI booms when data, compute, and methods mature together. Missing one, it's not time yet.",
+   "tieu_de": "Ba thứ cùng chín",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy giờ có mùa đông nữa không anh?",
+   "loi_en": "Will there be another winter?",
+   "tieu_de": "Còn mùa đông nữa?",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai chắc. Lần này AI đã vào việc thật, kiếm tiền thật, nên khó đóng băng hẳn. Nhưng kỳ vọng quá cao thì một đợt lạnh nhẹ vẫn có thể tới.",
+   "loi_en": "Nobody knows. AI now does real work and earns real money, so a full freeze is unlikely. But sky-high expectations could bring a cold spell.",
+   "tieu_de": "Có thể lạnh nhẹ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học từ 75 năm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: 1950 Turing hỏi máy có nghĩ không, 1956 ngành có tên, rồi ba lần lạnh, ba lần hồi sinh, tới 2022 thì ChatGPT.",
+   "loi_en": "Recap: 1950 Turing asked if machines think, 1956 the field was named, three chills, three revivals, then ChatGPT in 2022.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi lần hồi sinh đều đến từ việc giải được bài toán thật, không phải từ lời hứa. Đó cũng là cách dùng AI tỉnh táo hôm nay.",
+   "loi_en": "Each revival came from solving real problems, not promises. That's also how to use AI soberly today.",
+   "tieu_de": "Giải bài toán thật",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng AI tỉnh táo, không chạy theo lời hứa, thì nhờ ai anh?",
+   "loi_en": "Who helps a business use AI soberly, not chase hype?",
+   "tieu_de": "Dùng AI tỉnh táo",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol bắt đầu từ bài toán thật của doanh nghiệp, đo hiệu quả bằng số, rồi mới chọn công cụ AI. Tìm CoreSol nha.",
+   "loi_en": "CoreSol starts from your real problems, measures results in numbers, then picks AI tools. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình tiếp tục với một chương khác của AI. Hẹn gặp lại.",
+   "loi_en": "Next: another chapter of AI. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

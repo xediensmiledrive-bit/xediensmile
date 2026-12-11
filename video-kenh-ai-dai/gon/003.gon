@@ -1,0 +1,109 @@
+!so_de=3
+!phong_cach=05-ban-ve-ky-thuat
+!phu=15-ky-thuat-3d,10-chu-dong-ap-phich
+!tren=CƠ CHẾ CHÚ Ý
+!duoi=BỘ NÃO CỦA CHATBOT
+!kiem=Bài báo Attention Is All You Need, nhóm tác giả Google, công bố tháng 6 năm 2017, giới thiệu kiến trúc Transformer|https://arxiv.org/abs/1706.03762
+!kiem=Mamba (kiến trúc không gian trạng thái, 12/2023) và mô hình lai là hướng thay thế; tới 12/2026 các chatbot lớn vẫn dựa chủ yếu trên Transformer hoặc lai có lớp chú ý|https://arxiv.org/abs/2312.00752
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Ví dụ câu tiếng Việt là minh họa, con số chú ý trong clip là hình dung, không phải số đo thật. Kiểm lại tình hình kiến trúc mới trước khi dựng.
+@Mở đầu
+Q|Anh ơi, câu "con bò kéo xe qua cầu, nó gãy". Cái gì gãy vậy anh?|"The cow pulled the cart over the bridge, and it broke." What broke?|Cái gì gãy?|cau-thang
+A|Em đọc là hiểu ngay: cầu gãy, hoặc xe gãy. Ít ai nghĩ con bò gãy.|You get it instantly: the bridge or the cart broke. Hardly anyone thinks the cow did.|Người hiểu ngay|nguoi
+Q|Dễ mà anh. Nhưng máy làm sao biết chữ "nó" chỉ cái gì?|Easy. But how does a machine know what "it" refers to?|Máy hiểu "nó" sao?|chip-ai
+A|Câu hỏi nhỏ đó chính là chìa khóa của mọi chatbot ngày nay. Câu trả lời có tên: cơ chế chú ý.|That small question is the key to every chatbot today. The answer has a name: attention.|Cơ chế chú ý|bong-den
+A|Hôm nay mình mở cái hộp đen đó ra, không cần một dòng công thức nào.|Today we open that black box, without a single formula.|Mở hộp đen|khien
+Q|Không công thức thì em theo được. Bắt đầu đi anh.|No formulas, I can follow. Let's go.|Bắt đầu|tay
+@Trước Transformer máy đọc thế nào
+Q|Trước khi có cơ chế chú ý thì máy đọc câu kiểu gì?|Before attention, how did machines read sentences?|Trước đây đọc sao|trang
+A|Đọc lần lượt từng chữ, từ trái qua phải, như người cầm đèn pin đi trong hẻm tối.|One word at a time, left to right, like walking a dark alley with a flashlight.|Đèn pin trong hẻm|bong-den
+A|Mỗi chữ đi qua, máy giữ lại một chút trí nhớ, rồi mang theo sang chữ kế tiếp.|At each word, the machine kept a bit of memory and carried it to the next.|Mang trí nhớ theo|cau-thang
+Q|Vậy câu dài thì sao anh?|And long sentences?|Câu dài thì sao|trang
+A|Câu dài là quên. Tới cuối câu, chữ đầu câu đã mờ đi gần hết, như nhớ lại tên người gặp từ sáng.|They forget. By the end, the first words have faded, like recalling a name from this morning.|Câu dài là quên|dong-ho
+A|Thêm nữa, đọc lần lượt thì không chia việc được. Máy có nhiều nhân cũng phải chờ nhau.|Also, reading in order can't be split. Many cores still have to wait in line.|Không chia việc được|chip-ai
+Q|Vừa hay quên, vừa chậm. Khó dạy cho nó đọc cả internet ha.|Forgetful and slow. Hard to train on the whole internet then.|Hay quên lại chậm|dia-cau
+A|Đúng. Đó là bức tường mà ngành AI đứng trước suốt nhiều năm.|Right. That was the wall AI faced for years.|Bức tường nhiều năm|toa-nha
+@Bài báo năm 2017
+Q|Rồi ai phá được bức tường đó anh?|Who broke that wall?|Ai phá tường|ten-lua
+A|Tháng 6 năm 2017, một nhóm nhà nghiên cứu ở Google công bố bài báo tên là: Chú ý là tất cả những gì bạn cần.|In June 2017, a Google research team published a paper titled Attention Is All You Need.|Bài báo 2017|trang
+A|Họ đề xuất một kiến trúc mới, đặt tên là Transformer. Chữ T trong GPT chính là chữ này.|They proposed a new architecture called the Transformer. The T in GPT is that word.|Chữ T trong GPT|chip-ai
+Q|Ý tưởng chính của nó là gì anh?|What's the core idea?|Ý tưởng chính|bong-den
+A|Bỏ đèn pin đi, bật đèn cả phòng. Mọi chữ trong câu nhìn thấy nhau cùng một lúc.|Drop the flashlight, turn on the room lights. Every word sees every other word at once.|Bật đèn cả phòng|mat-troi
+A|Mỗi chữ tự hỏi: trong cả câu này, chữ nào liên quan tới mình nhất? Rồi nó dồn chú ý vào đó.|Each word asks: in this sentence, which words matter most to me? Then it focuses there.|Chữ nào liên quan nhất|muc-tieu
+Q|Nghe giống em đọc lướt tìm chữ quan trọng.|Sounds like me skimming for key words.|Giống đọc lướt|nguoi
+A|Rất giống. Chỉ khác là máy làm điều đó cho từng chữ, với từng chữ khác, cùng một lúc.|Very similar. Except the machine does it for every word, against every other word, simultaneously.|Mọi chữ cùng lúc|sao
+@Giải câu con bò và cây cầu
+Q|Áp vào câu con bò đi anh. Chữ "nó" sẽ nhìn đi đâu?|Apply it to the cow sentence. Where does "it" look?|Chữ "nó" nhìn đâu|cau-thang
+A|Chữ "nó" nhìn khắp câu: con bò, xe, cầu. Rồi nó cân xem chữ nào hợp với chữ "gãy" đi sau.|"It" scans the sentence: cow, cart, bridge. Then weighs which fits with "broke" that follows.|Cân từng chữ|bieu-do
+A|Hình dung thế này: cầu được nhiều chú ý nhất, xe ít hơn, con bò rất ít. Đây là hình dung, không phải số đo thật.|Picture it: bridge gets the most attention, cart less, cow very little. An illustration, not real numbers.|Cầu nhiều, bò ít|bieu-do
+Q|Sao máy biết cầu hay gãy hơn bò?|How does it know bridges break more than cows?|Sao biết cầu gãy|khien
+A|Vì nó đã đọc hàng tỷ câu. Trong đó "cầu gãy" xuất hiện nhiều, "bò gãy" gần như không có.|Because it read billions of sentences. "Bridge broke" appears a lot, "cow broke" almost never.|Đọc hàng tỷ câu|dia-cau
+A|Đổi câu thành "con bò kéo xe qua cầu, nó mệt". Lúc này chữ "nó" sẽ dồn chú ý sang con bò.|Change it to "the cow pulled the cart over the bridge, it was tired." Now "it" shifts to the cow.|Đổi chữ, đổi chú ý|tim
+Q|Hay quá. Chỉ một chữ cuối mà đổi hết ý.|Amazing. One last word changes everything.|Một chữ đổi ý|sao
+A|Đó là sức mạnh của chú ý: nghĩa của mỗi chữ được tính lại theo cả câu, không cố định.|That's attention's power: each word's meaning is recomputed from the whole sentence, not fixed.|Nghĩa theo ngữ cảnh|bong-den
+@Tiếng Việt nhiều nghĩa
+Q|Tiếng Việt mình nhiều chữ nhiều nghĩa lắm. Máy có rối không anh?|Vietnamese has many words with multiple meanings. Does it get confused?|Chữ nhiều nghĩa|trang
+A|Lấy chữ "đường". Ăn đường, đi đường, đường cong. Ba chữ giống nhau, ba nghĩa khác nhau.|Take "đường": sugar, road, curve. Same word, three meanings.|Chữ "đường"|ghim
+A|Cơ chế chú ý cho chữ "đường" nhìn quanh. Thấy chữ "ăn", "ngọt" thì hiểu là đường ăn.|Attention lets "đường" look around. Seeing "eat" or "sweet", it reads as sugar.|Nhìn quanh để hiểu|muc-tieu
+A|Thấy chữ "xe", "kẹt" thì hiểu là đường đi. Thấy "vẽ", "biểu đồ" thì là đường cong.|Seeing "traffic", it's a road. Seeing "draw" or "chart", it's a curve.|Mỗi bối cảnh một nghĩa|bieu-do
+Q|Vậy là máy không tra từ điển, mà đoán theo hàng xóm của chữ.|So it doesn't look up a dictionary; it guesses from a word's neighbors.|Đoán theo hàng xóm|nha
+A|Chính xác. Chữ được định nghĩa bởi những chữ đứng quanh nó. Người làm ngôn ngữ đã nói vậy từ lâu.|Exactly. A word is defined by the company it keeps. Linguists said so long ago.|Chữ theo hàng xóm|sao
+@Nhiều đầu chú ý
+Q|Mỗi chữ chỉ chú ý một kiểu thôi hả anh?|Does each word attend in just one way?|Một kiểu chú ý?|chip-ai
+A|Không. Transformer có nhiều đầu chú ý chạy song song. Mỗi đầu để ý một chuyện khác nhau.|No. A Transformer has many attention heads in parallel, each watching something different.|Nhiều đầu chú ý|sao
+A|Một đầu lo ngữ pháp: chủ ngữ đâu, động từ đâu. Một đầu lo đại từ chỉ ai. Một đầu lo thời gian.|One head tracks grammar: subject, verb. One tracks pronouns. One tracks time.|Mỗi đầu một việc|muc-tieu
+Q|Giống một tổ biên tập, mỗi người soát một lỗi.|Like an editing team, each person checking one kind of error.|Như tổ biên tập|nguoi
+A|Hình ảnh đó khá sát. Có điều không ai giao việc cho từng đầu. Chúng tự chia việc trong lúc học.|Pretty close. But nobody assigns jobs to heads; they divide the work themselves while training.|Tự chia việc|tay
+A|Và người ta chồng nhiều lớp như vậy lên nhau. Lớp dưới hiểu chữ, lớp trên hiểu ý, hiểu giọng điệu.|And many such layers are stacked. Lower layers grasp words, upper layers grasp meaning and tone.|Chồng nhiều lớp|cau-thang
+@Vì sao Transformer thắng lớn
+Q|Rồi vì sao Transformer lại thắng lớn như vậy anh?|Why did Transformers win so big?|Vì sao thắng lớn|ten-lua
+A|Lý do thứ nhất: không còn đọc lần lượt. Cả câu xử lý cùng lúc, nên chia được cho hàng ngàn chip.|First: no more reading in order. The whole sentence is processed at once, so it splits across thousands of chips.|Chia cho nhiều chip|chip-ai
+A|Lý do thứ hai: không còn quên đầu câu. Chữ cuối nhìn thẳng chữ đầu, không phải nhớ qua trung gian.|Second: no forgetting. The last word looks straight at the first, no relay needed.|Không quên đầu câu|dong-ho
+A|Lý do thứ ba: càng cho nhiều dữ liệu, càng nhiều chip, nó càng giỏi lên khá đều đặn.|Third: more data and more chips make it better, fairly steadily.|Càng lớn càng giỏi|bieu-do
+Q|Thế là các công ty đua nhau làm to ra.|So companies raced to make them bigger.|Đua làm to|toa-nha
+A|Đúng. GPT, Claude, Gemini, Llama đều mọc lên trên nền móng đó.|Right. GPT, Claude, Gemini, Llama all grew on that foundation.|Chung một nền móng|toa-nha
+A|Không chỉ chữ. Ảnh, âm thanh, video cũng được cắt nhỏ rồi cho chú ý theo cùng cách.|Not just text. Images, audio, video are chopped up and attended to the same way.|Ảnh, tiếng cũng vậy|may
+@Cái giá của chú ý
+Q|Nghe hoàn hảo quá. Có điểm yếu không anh?|Sounds perfect. Any weakness?|Có điểm yếu không|khien
+A|Có. Mọi chữ nhìn mọi chữ, nghĩa là văn bản dài gấp đôi thì phép so sánh tăng gần gấp bốn.|Yes. Every word looks at every word, so doubling the text nearly quadruples the comparisons.|Dài gấp 2, tốn gấp 4|bieu-do
+A|Đó là lý do chatbot có giới hạn độ dài, và đọc tài liệu dài thì tốn tiền hơn hẳn.|That's why chatbots have length limits, and long documents cost much more.|Giới hạn độ dài|tien
+Q|Vậy người ta có tìm cách khác không?|So are people looking for alternatives?|Có cách khác không|bong-den
+A|Có. Cuối năm 2023 có kiến trúc Mamba, đọc tuần tự nhưng thông minh hơn, tốn ít hơn với văn bản dài.|Yes. In late 2023 came Mamba, reading sequentially but smarter, cheaper on long text.|Kiến trúc Mamba|ten-lua
+A|Nhiều nhóm còn làm mô hình lai: phần lớn là lớp rẻ, xen vài lớp chú ý để giữ độ chính xác.|Many teams build hybrids: mostly cheap layers, with some attention layers for accuracy.|Mô hình lai|cau-thang
+A|Nhưng tới cuối năm 2026, các chatbot lớn vẫn dựa chủ yếu vào chú ý. Nền móng 2017 vẫn đứng vững.|But by late 2026, major chatbots still rely mainly on attention. The 2017 foundation stands.|Nền móng vẫn vững|khien
+@Từ chú ý tới câu trả lời
+Q|Hiểu câu rồi, nhưng máy làm sao viết ra câu trả lời hả anh?|It understands, but how does it write an answer?|Từ hiểu tới viết|trang
+A|Sau khi các lớp chú ý tính xong, máy có một bức tranh về cả đoạn văn. Từ đó nó đoán chữ tiếp theo.|After the attention layers finish, it has a picture of the whole passage. From that it predicts the next word.|Đoán chữ tiếp theo|bong-den
+A|Đoán xong một chữ, nó gắn chữ đó vào cuối, chạy chú ý lại, rồi đoán chữ kế. Cứ thế tới hết câu.|Having picked a word, it appends it, runs attention again, and predicts the next. Until the end.|Từng chữ một|cau-thang
+Q|Vậy mỗi chữ mới viết ra cũng được chú ý luôn?|So each new word gets attended to as well?|Chữ mới cũng được nhìn|sao
+A|Đúng. Chữ nó vừa viết trở thành ngữ cảnh cho chữ sau. Vì vậy câu trả lời liền mạch, không rời rạc.|Yes. What it just wrote becomes context for what's next. That's why answers flow.|Liền mạch|tim
+A|Nhưng cũng vì vậy, nếu đầu câu trả lời đi sai hướng, phần sau dễ sai theo. Như bước lệch từ bậc đầu.|But if the start goes wrong, the rest may follow. Like missing the first stair.|Sai từ đầu, sai theo|cau-thang
+Q|Hèn chi có lúc em bảo nó làm lại là ra kết quả khác hẳn.|No wonder asking it to retry gives totally different results.|Làm lại ra khác|dong-ho
+A|Chính nó. Mỗi lần chọn chữ có chút ngẫu nhiên, chữ đầu khác thì cả đoạn sau rẽ hướng khác.|Exactly. Word choice has some randomness; a different first word sends the rest elsewhere.|Chút ngẫu nhiên|sao
+@Bộ nhớ ngữ cảnh
+Q|Em hay nghe "cửa sổ ngữ cảnh". Nó liên quan gì tới chú ý không anh?|I hear about the "context window". Related to attention?|Cửa sổ ngữ cảnh|cua
+A|Liên quan trực tiếp. Cửa sổ ngữ cảnh là số chữ tối đa mà các lớp chú ý được nhìn cùng một lúc.|Directly. The context window is the most text the attention layers can see at once.|Giới hạn nhìn cùng lúc|cua
+A|Những gì nằm ngoài cửa sổ thì máy không thấy, dù em đã gửi từ đầu cuộc trò chuyện.|What falls outside the window, the machine can't see, even if you sent it at the start.|Ngoài cửa sổ là mất|khien
+Q|Vậy nói chuyện dài quá thì nó quên chuyện đầu?|So in very long chats it forgets the beginning?|Chat dài thì quên|dong-ho
+A|Có thể. Các công cụ mới tự tóm tắt phần cũ để giữ lại, nhưng tóm tắt thì vẫn rơi rớt chi tiết.|It can. Newer tools summarize old parts to keep them, but summaries still drop details.|Tóm tắt vẫn rơi rớt|trang
+A|Mẹo nhỏ: việc quan trọng thì mở cuộc trò chuyện mới, dán lại đúng thông tin cần dùng.|Tip: for important work, start a fresh chat and paste just the info you need.|Mở cuộc mới|tay
+@Hiểu lầm hay gặp
+Q|Có hiểu lầm nào người ta hay mắc khi nói về cơ chế chú ý không anh?|Any common misconceptions about attention?|Hiểu lầm hay gặp|khien
+A|Hiểu lầm một: máy chú ý giống người tập trung. Không phải. Nó chỉ là phép cân trọng số giữa các chữ.|One: machine attention is like human focus. No. It's just weighting between words.|Không như người|nguoi
+A|Hiểu lầm hai: nhìn bản đồ chú ý là biết máy nghĩ gì. Bản đồ chỉ cho một phần, không phải toàn bộ lý do.|Two: an attention map shows what it thinks. It shows only part of the reasoning, not all.|Bản đồ chưa đủ|bieu-do
+A|Hiểu lầm ba: chú ý giỏi là hết bịa. Máy vẫn có thể chú ý đúng chỗ mà vẫn đoán sai sự thật.|Three: good attention means no making things up. It can attend correctly and still guess facts wrong.|Vẫn có thể bịa|khien
+Q|Vậy dùng chatbot vẫn phải kiểm lại thông tin quan trọng.|So we still need to check important info.|Vẫn phải kiểm|muc-tieu
+A|Luôn luôn. Nhất là con số, tên người, và điều luật.|Always. Especially numbers, names, and regulations.|Kiểm số, tên, luật|ghim
+@Áp dụng khi dùng chatbot
+Q|Hiểu chú ý rồi thì em dùng chatbot giỏi hơn chỗ nào anh?|Knowing attention, how do I use chatbots better?|Dùng giỏi hơn|tay
+A|Một: đặt thông tin quan trọng rõ ràng, gần câu hỏi. Đừng chôn nó giữa ba trang dài.|One: put key info clearly, near your question. Don't bury it in three long pages.|Để ý chính gần câu hỏi|muc-tieu
+A|Hai: tránh chữ "nó", "cái đó" mơ hồ. Gọi đúng tên đồ vật, máy đỡ phải đoán.|Two: avoid vague "it" or "that". Name things directly so the machine guesses less.|Gọi đúng tên|ghim
+A|Ba: tài liệu dài thì chia nhỏ, hỏi từng phần. Vừa rẻ hơn, vừa ít sót hơn.|Three: split long docs and ask part by part. Cheaper and fewer misses.|Chia nhỏ tài liệu|cau-thang
+Q|Mấy mẹo này áp cho doanh nghiệp được không anh?|Do these tips work for businesses?|Áp cho doanh nghiệp|toa-nha
+A|Được. Hồ sơ nội bộ viết rõ, gọi đúng tên sản phẩm, chia mục gọn, thì trợ lý AI trả lời đúng hơn hẳn.|Yes. Clear internal docs, exact product names, tidy sections, and AI assistants answer far better.|Hồ sơ viết rõ|trang
+@Kết
+Q|Tóm lại hôm nay: Transformer cho mọi chữ nhìn nhau cùng lúc, và cân xem chữ nào quan trọng.|Recap: Transformers let every word see the others at once and weigh which matter.|Tóm lại|ghim
+A|Nhờ vậy máy hiểu "nó" là cầu hay bò, "đường" là ăn hay đi. Và nhờ vậy mới có chatbot như hôm nay.|That's how it knows "it" is bridge or cow, "đường" is sugar or road. And why today's chatbots exist.|Chú ý sinh chatbot|chip-ai
+Q|Doanh nghiệp muốn trợ lý AI đọc đúng hồ sơ của mình thì bắt đầu từ đâu anh?|Where should a business start to make an AI assistant read its docs correctly?|Bắt đầu từ đâu|toa-nha
+A|CoreSol giúp sắp lại hồ sơ, quy trình cho gọn để AI đọc đúng, rồi dựng trợ lý trên đó. Tìm CoreSol nha.|CoreSol helps tidy your docs and processes so AI reads them right, then builds the assistant. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI để xem tiếp nha mọi người.|If you liked it, follow Khám Phá AI for more.|Khám Phá AI|sao
+A|Tập sau mình bàn về token, và vì sao tiếng Việt tốn token hơn tiếng Anh. Hẹn gặp lại.|Next: tokens, and why Vietnamese costs more tokens than English. See you.|Hẹn tập sau|tay

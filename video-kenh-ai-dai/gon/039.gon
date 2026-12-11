@@ -1,0 +1,91 @@
+!so_de=39
+!phong_cach=09-giao-dien-ung-dung
+!phu=14-the-tu-duy,05-ban-ve-ky-thuat
+!tren=NGƯỜI LÀM AI DÙNG AI THẾ NÀO
+!duoi=HỌC CÁCH CỦA KARPATHY
+!kiem=Andrej Karpathy, "How I use LLMs" (YouTube 02/2025, hơn 2 tiếng): khung hội thoại là bộ nhớ làm việc, mở cuộc mới khi đổi chủ đề; chọn mô hình suy nghĩ cho bài khó; dùng tìm web cho tin mới; tải tài liệu lên để đọc cùng; hỏi nhiều mô hình rồi so|https://www.youtube.com/watch?v=EWvNQjAaOHw
+!kiem=Karpathy: đồng sáng lập OpenAI, từng phụ trách AI ở Tesla; đặt ra cụm "vibe coding" (02/2025)|https://en.wikipedia.org/wiki/Vibe_coding
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Tên tính năng gọi chung (chế độ suy nghĩ, tìm web, nghiên cứu sâu, đọc tệp) vì mỗi hãng đặt tên khác và đổi liên tục; kiểm lại tên gói 12/2026 trước khi dựng. Không trích nguyên văn Karpathy khi chưa nghe lại đoạn đó.
+@Mở đầu
+Q|Anh ơi, em dùng ChatGPT cả năm rồi mà thấy lúc hay lúc dở. Người làm AI chuyên nghiệp họ dùng khác mình chỗ nào?|I've used ChatGPT for a year, sometimes great, sometimes bad. How do AI professionals use it differently?|Lúc hay lúc dở|trang
+A|Câu hỏi này có một video rất hay để trả lời.|There's a great video for this.|Video của Karpathy|nguoi
+A|Andrej Karpathy, một trong những người lập OpenAI và từng phụ trách AI ở Tesla, quay hơn hai tiếng chỉ để kể ông dùng AI hằng ngày ra sao.|Andrej Karpathy, an OpenAI co-founder who once led AI at Tesla, spent over two hours showing how he uses AI daily.|Video của Karpathy|nguoi
+Q|Hai tiếng thì dài quá anh.|Two hours is long.|Hai tiếng thì dài|dong-ho
+A|Nên hôm nay mình rút ra những thói quen đáng học nhất, giải thích vì sao chúng hiệu quả, rồi áp vào việc của em.|So today we pull out the most useful habits, explain why they work, and apply them to your work.|Rút ra thói quen|muc-tieu
+@Thói quen 1: hiểu khung hội thoại
+Q|Thói quen đầu tiên là gì anh?|What's the first habit?|Thói quen đầu tiên|cau-thang
+A|Hiểu rằng khung hội thoại là bộ nhớ làm việc của AI. Mọi thứ em gõ, mọi câu nó trả lời, đều được đọc lại mỗi lần nó viết tiếp.|Understand that the chat window is the AI's working memory. Everything you typed and it replied is re-read each time it writes.|Bộ nhớ làm việc|chip-ai
+A|Bộ nhớ này có giới hạn. Cuộc trò chuyện càng dài, càng nhiều chuyện lạc đề, AI càng dễ rối, nhớ nhầm chi tiết cũ, và chạy chậm hơn.|This memory is limited. The longer and more off-topic the chat, the more AI gets confused, misremembers details, and slows down.|Dài quá thì rối|may
+Q|Vậy em nên làm gì?|So what should I do?|Nên làm gì|bong-den
+A|Đổi chủ đề thì mở cuộc trò chuyện mới. Karpathy làm vậy thường xuyên. Giống như dọn bàn trước khi làm việc mới, đầu óc gọn hơn.|Start a new chat when you change topics. Karpathy does this often. Like clearing your desk before a new task: a tidier mind.|Mở cuộc trò chuyện mới|trang
+A|Nhiều người giữ một cuộc trò chuyện cả tháng cho tiện. Đó chính là lý do AI của họ lúc hay lúc dở.|Many keep one chat for a month for convenience. That's exactly why their AI is sometimes great, sometimes bad.|Một cuộc cả tháng|dong-ho
+@Thói quen 2: chọn đúng mô hình
+Q|Thói quen thứ hai?|Second habit?|Thói quen thứ hai|cau-thang
+A|Chọn đúng loại mô hình cho việc. Hầu hết ứng dụng AI giờ có hai kiểu: kiểu trả lời nhanh, và kiểu suy nghĩ lâu trước khi trả lời.|Pick the right model for the job. Most AI apps now have two kinds: fast responders, and ones that think longer first.|Hai kiểu mô hình|chip-ai
+A|Câu hỏi đơn giản như dịch một câu, gợi ý tên món, thì dùng kiểu nhanh. Bài toán, lập trình, phân tích nhiều bước thì bật chế độ suy nghĩ.|Simple things like translating a sentence or naming a dish: use fast mode. Math, coding, multi-step analysis: turn on thinking mode.|Nhanh hay suy nghĩ|dong-ho
+Q|Sao không bật suy nghĩ cho mọi câu luôn anh?|Why not use thinking mode for everything?|Sao không bật hết|bong-den
+A|Vì nó chậm hơn, tốn lượt dùng hơn, và với câu dễ thì không tốt hơn. Đôi khi còn nghĩ quá lên, trả lời dài dòng.|It's slower, uses more quota, and isn't better on easy questions. Sometimes it overthinks and rambles.|Chậm và tốn hơn|tien
+A|Karpathy cũng để ý gói mình trả tiền. Gói miễn phí thường dùng mô hình nhỏ hơn. Nếu kết quả kém, có khi không phải AI dở mà là đang dùng bản nhẹ.|Karpathy also watches which plan he pays for. Free tiers often use smaller models. Poor results may mean a lighter model, not bad AI.|Gói free dùng bản nhẹ|tien
+@Thói quen 3: cho AI công cụ
+Q|Thói quen thứ ba?|Third habit?|Thói quen thứ ba|cau-thang
+A|Biết khi nào cần cho AI dùng công cụ. Mô hình chỉ biết tới thời điểm nó được huấn luyện. Hỏi tin mới mà không bật tìm web thì nó có thể đoán bừa.|Know when AI needs tools. A model only knows up to its training cutoff. Ask about recent news without web search and it may guess.|Lúc nào cần công cụ|dia-cau
+A|Nên với tin tức, giá cả, lịch thi đấu, phiên bản phần mềm mới, hãy bật tìm web và mở nguồn nó dẫn ra để kiểm.|So for news, prices, schedules, new software versions, turn on web search and open the sources it cites.|Bật tìm web|ghim
+Q|Còn chế độ nghiên cứu sâu thì sao anh?|What about deep research mode?|Nghiên cứu sâu|toa-nha
+A|Đó là khi AI tự tìm hàng chục nguồn, đọc rồi viết báo cáo.|That's when AI searches dozens of sources, reads, and writes a report.|Báo cáo là bản nháp|trang
+A|Karpathy dùng nó cho câu hỏi cần tổng hợp nhiều nơi, nhưng ông vẫn coi báo cáo là bản nháp đầu.|Karpathy uses it for questions needing synthesis, but treats the report as a first draft.|Báo cáo là bản nháp|trang
+A|Lý do là AI vẫn có thể hiểu sai một nguồn, hoặc gán số liệu nhầm chỗ. Báo cáo dài trông chuyên nghiệp lại càng dễ làm mình mất cảnh giác.|Because AI can still misread a source or misattribute numbers. A long, polished report makes it easier to drop your guard.|Đẹp càng phải kiểm|khien
+@Thói quen 4: đưa tài liệu cho AI
+Q|Thói quen thứ tư?|Fourth habit?|Thói quen thứ tư|cau-thang
+A|Đưa tài liệu cho AI đọc thay vì bắt nó nhớ. Karpathy tải cả chương sách, bài báo khoa học lên rồi đọc cùng AI, hỏi từng đoạn khó.|Give AI documents instead of relying on its memory. Karpathy uploads book chapters and papers, then reads along with AI, asking about hard parts.|Đọc cùng AI|trang
+A|Khi có tài liệu trước mặt, AI trả lời dựa trên đó nên ít bịa hơn nhiều. Em cũng kiểm lại dễ, vì biết câu trả lời lấy từ đoạn nào.|With the document in front of it, AI answers from it and makes things up far less. You can check easily, knowing which passage it used.|Ít bịa hơn nhiều|khien
+Q|Em có thể dùng cách này để học không anh?|Can I use this to study?|Dùng để học|nguoi-non
+A|Rất hợp. Đọc một đoạn, nhờ AI giải thích bằng ví dụ đời thường, rồi tự tóm tắt lại để AI chấm. Đó là học chủ động, nhớ lâu hơn đọc lướt.|Perfect for it. Read a passage, ask AI to explain with everyday examples, then summarize it yourself for AI to grade. Active learning sticks better.|Học chủ động|bong-den
+@Thói quen 5: để AI chạy mã
+Q|Thói quen thứ năm?|Fifth habit?|Thói quen thứ năm|cau-thang
+A|Với việc tính toán, nhờ AI viết mã rồi chạy, thay vì nhẩm trong đầu. Mô hình ngôn ngữ đoán chữ, không phải máy tính, nên tính nhẩm số lớn dễ sai.|For calculations, have AI write and run code instead of computing in its head. Language models predict words, not numbers, so mental math often fails.|Tính bằng mã|chip-ai
+A|Nhiều ứng dụng giờ có sẵn chỗ chạy mã. Em đưa bảng số liệu, nhờ nó vẽ biểu đồ hoặc tính trung bình, nó sẽ viết mã rồi đưa kết quả thật.|Many apps now have built-in code execution. Give it a data table, ask for a chart or averages, and it writes code and returns real results.|Vẽ biểu đồ từ bảng|bieu-do
+Q|Vậy em vẫn phải kiểm kết quả chứ anh?|I still need to check the results?|Vẫn phải kiểm|muc-tieu
+A|Vẫn phải. Nhưng kiểm mã dễ hơn kiểm phép nhẩm, vì em thấy từng bước. Thử với vài con số em tự tính được trước.|Yes. But checking code is easier than checking mental math, since you see each step. Test with numbers you can compute yourself first.|Kiểm từng bước|cau-thang
+@Thói quen 6: hỏi nhiều mô hình
+Q|Còn thói quen nào nữa không anh?|Any more habits?|Còn thói quen nào|cau-thang
+A|Có một thói quen hay: với câu hỏi quan trọng, hỏi cùng lúc vài mô hình khác hãng. Karpathy gọi vui đây như một hội đồng các mô hình.|A good one: for important questions, ask several models from different companies. Karpathy jokingly calls this a council of models.|Hội đồng mô hình|nguoi
+A|Nếu các mô hình đều trả lời giống nhau, độ tin tăng lên.|If they agree, confidence goes up.|Cãi nhau là dấu hiệu|bieu-do
+A|Nếu chúng cãi nhau, đó là dấu hiệu câu hỏi khó hoặc thông tin chưa rõ, cần em tự tìm hiểu thêm.|If they disagree, the question is hard or the facts unclear, and you should dig further.|Cãi nhau là dấu hiệu|bieu-do
+Q|Nhưng trả tiền nhiều app thì tốn lắm anh.|Paying for many apps is expensive.|Nhiều app thì tốn|tien
+A|Không cần trả hết. Bản miễn phí của các hãng đủ để so chéo với câu quan trọng. Trả tiền một gói em dùng nhiều nhất là đủ.|You don't need to pay for all. Free tiers are enough to cross-check important questions. Pay for the one you use most.|Trả một gói là đủ|tien
+@Thói quen 7: nói thay vì gõ
+Q|Em thấy Karpathy hay nói chuyện với AI bằng giọng nữa phải không?|Karpathy often talks to AI by voice, right?|Nói bằng giọng|dien-thoai
+A|Đúng. Ông nói rằng phần lớn câu hỏi ông đặt bằng giọng nói vì nhanh hơn gõ nhiều. Giờ nhận giọng tiếng Việt cũng khá tốt.|Yes. He says he asks much by voice because it's far faster than typing. Vietnamese speech recognition is fairly good now too.|Nói nhanh hơn gõ|dien-thoai
+A|Mẹo nhỏ: nói thoải mái như đang kể cho đồng nghiệp, có cả bối cảnh, mục đích, điều mình lo. AI hiểu ý tốt hơn câu lệnh cụt.|Tip: speak freely as if explaining to a colleague, with context, purpose and concerns. AI understands better than terse commands.|Kể như với đồng nghiệp|nguoi
+@Thói quen 8: biết chỗ AI yếu
+Q|Người làm AI có tin AI tuyệt đối không anh?|Do AI insiders trust AI completely?|Tin tuyệt đối?|khien
+A|Không, và đây có lẽ là bài học quan trọng nhất. Karpathy luôn coi AI như một trợ lý giỏi nhưng có thể nói sai một cách rất tự tin.|No, and this may be the most important lesson. Karpathy treats AI as a capable assistant that can be confidently wrong.|Trợ lý tự tin nhầm|chip-ai
+A|Ông đặc biệt cẩn thận với trích dẫn, số liệu, tên người, ngày tháng. Đó là những chỗ AI hay bịa nhất, vì nghe có vẻ hợp lý.|He's especially careful with citations, statistics, names and dates. These are where AI fabricates most, because they sound plausible.|Chỗ AI hay bịa|ghim
+Q|Vậy thì việc nào giao hẳn cho AI được anh?|So which tasks can be fully handed to AI?|Giao hẳn việc gì|tay
+A|Việc mà sai cũng không sao, hoặc em kiểm nhanh được. Như nháp email, gợi ý ý tưởng, sửa câu chữ. Việc liên quan tiền, sức khỏe, pháp lý thì luôn có người kiểm.|Tasks where errors don't matter, or you can check fast. Drafting emails, brainstorming, editing text. Anything about money, health, or law needs human review.|Sai không sao thì giao|tay
+@Thói quen 9: dặn AI một lần
+Q|Mỗi lần hỏi em phải kể lại mình là ai, làm nghề gì, mệt lắm anh.|Every time I ask, I have to explain who I am and my job. Tiring.|Kể lại mỗi lần|nguoi-non
+A|Hầu hết ứng dụng giờ có chỗ ghi chỉ dẫn riêng và bộ nhớ.|Most apps now have custom instructions and memory.|Ghi chỉ dẫn một lần|trang
+A|Em ghi một lần: em làm nghề gì, thích câu trả lời ngắn hay dài, viết tiếng Việt. AI sẽ nhớ cho các cuộc sau.|Write once: your job, short or long answers, Vietnamese. AI remembers for later chats.|Ghi chỉ dẫn một lần|trang
+A|Karpathy cũng dặn AI cách ông muốn nhận câu trả lời. Một dòng chỉ dẫn tốt tiết kiệm cả trăm lần gõ lại.|Karpathy also tells AI how he wants answers. One good instruction saves hundreds of retypes.|Một dòng, đỡ trăm lần|dong-ho
+Q|Nhưng để AI nhớ nhiều về mình có sao không anh?|Is it risky to let AI remember a lot about me?|AI nhớ nhiều có sao|khien
+A|Cần cân nhắc. Đừng đưa mật khẩu, số tài khoản, thông tin sức khỏe hay dữ liệu khách hàng vào bộ nhớ.|Be careful. Don't put passwords, account numbers, health info or customer data in memory.|Không đưa dữ liệu nhạy|khien
+A|Thỉnh thoảng mở phần bộ nhớ ra xem và xóa thứ không cần.|Occasionally review memory and delete what's unneeded.|Không đưa dữ liệu nhạy|khien
+A|Với việc công ty, nên dùng gói dành cho doanh nghiệp, nơi dữ liệu không dùng để huấn luyện. Đọc kỹ điều khoản trước khi đưa tài liệu nội bộ lên.|For work, use business plans where data isn't used for training. Read the terms before uploading internal documents.|Gói doanh nghiệp|toa-nha
+Q|Vậy là dặn một lần, nhưng chọn kỹ thứ để dặn.|So instruct once, but choose carefully what to share.|Dặn một lần, chọn kỹ|muc-tieu
+A|Đúng. Chỉ dẫn càng rõ về cách làm việc thì càng có ích. Còn thông tin riêng tư thì càng ít càng tốt.|Right. The clearer your working instructions, the better. Private info, the less the better.|Riêng tư: càng ít|khien
+@Lập trình bằng cảm hứng
+Q|Em nghe Karpathy đặt ra cụm từ lập trình bằng cảm hứng, là gì vậy anh?|I heard Karpathy coined vibe coding. What is it?|Lập trình cảm hứng|chip-ai
+A|Tháng 2 năm 2025, ông mô tả kiểu làm phần mềm mà mình chỉ nói ý muốn, để AI viết mã, gần như không đọc mã. Cụm từ này lan rất nhanh.|In February 2025 he described building software by just stating what you want, letting AI write the code, barely reading it. The term spread fast.|Nói ý, AI viết mã|bong-den
+A|Nhưng chính ông nói kiểu này hợp với dự án nhỏ, làm chơi cuối tuần. Phần mềm nghiêm túc vẫn cần người hiểu mã và kiểm kỹ.|But he himself said this suits small weekend projects. Serious software still needs people who understand and review the code.|Hợp dự án nhỏ|nha
+@Áp vào việc của em
+Q|Vậy từ mai em nên đổi gì đầu tiên?|So what should I change first, starting tomorrow?|Đổi gì đầu tiên|muc-tieu
+A|Ba việc. Một, mỗi chủ đề một cuộc trò chuyện. Hai, việc khó thì bật chế độ suy nghĩ, tin mới thì bật tìm web.|Three things. One, one chat per topic. Two, thinking mode for hard tasks, web search for recent info.|Ba việc từ mai|cau-thang
+A|Ba, đưa tài liệu cho AI thay vì hỏi suông, và kiểm lại mọi số liệu, trích dẫn. Chỉ ba việc này thôi, kết quả sẽ ổn định hơn rõ.|Three, give AI documents instead of bare questions, and verify all numbers and citations. Just these three will make results noticeably steadier.|Kết quả ổn định hơn|bieu-do
+@Kết
+Q|Tóm lại: người làm AI không có phép màu. Họ hiểu bộ nhớ hội thoại, chọn đúng mô hình, cho AI công cụ và tài liệu, rồi kiểm lại.|Recap: AI pros have no magic. They understand chat memory, pick the right model, give AI tools and documents, then verify.|Tóm lại|trang
+A|Và họ coi AI là trợ lý giỏi nhưng có thể sai tự tin. Thói quen kiểm lại mới là thứ tách người dùng giỏi với người dùng thường.|And they treat AI as a capable assistant that can be confidently wrong. The habit of checking is what separates good users from average ones.|Thói quen kiểm lại|khien
+Q|Doanh nghiệp muốn cả đội dùng AI theo đúng mấy thói quen này thì nhờ ai anh?|Who helps a whole team adopt these AI habits?|Cả đội dùng AI đúng|toa-nha
+A|CoreSol giúp doanh nghiệp dựng trợ lý AI có sẵn tài liệu nội bộ, có bước kiểm, và hướng dẫn cả đội dùng đúng cách. Tìm CoreSol nha.|CoreSol helps businesses build AI assistants with internal documents, review steps, and team training. Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình bàn chuyện ChatGPT, Claude, Gemini khác nhau ở đâu. Hẹn gặp lại.|Next: how ChatGPT, Claude and Gemini differ. See you.|Hẹn tập sau|tay

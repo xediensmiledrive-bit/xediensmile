@@ -1,0 +1,1064 @@
+{
+ "ten": "Tự động hóa quy trình bằng n8n: dây chuyền chạy khi bạn ngủ",
+ "so_de": 45,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "DÂY CHUYỀN CHẠY",
+ "dong_duoi": "KHI BẠN NGỦ",
+ "can_cu": [
+  {
+   "tieu_de": "n8n Tutorial – Zero to Hero Course",
+   "kenh": "freeCodeCamp.org",
+   "link": "https://www.youtube.com/watch?v=UIf-SlmMays",
+   "luot_xem": 1365562,
+   "phut": 215,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "TỰ ĐỘNG HOÁ tất cả MỌI THỨ! AI agent tạo content",
+   "kenh": "AI Native Lab",
+   "link": "https://www.youtube.com/watch?v=7xRRi0GiTh4",
+   "luot_xem": 234438,
+   "phut": 101,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "n8n: công cụ tự động hóa quy trình dạng nút kéo thả, tự cài trên máy chủ riêng được, có nút AI Agent",
+   "nguon": "https://docs.n8n.io/"
+  },
+  {
+   "y": "n8n thành lập năm 2019 tại Berlin, giấy phép fair-code (Sustainable Use License)",
+   "nguon": "https://docs.n8n.io/sustainable-use-license/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá gói (hay đổi). Quy trình trong clip là ví dụ minh họa; kiểm tên nút theo bản n8n 12/2026 trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em nghe dân công nghệ khen n8n hoài. Nó là cái gì vậy anh?",
+   "loi_en": "Tech folks keep praising n8n. What is it?",
+   "tieu_de": "n8n là gì?",
+   "hinh": [
+    "chip-ai",
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là công cụ lắp quy trình tự động bằng cách nối các khối với nhau, như lắp lego. Lắp xong, nó chạy cả khi em ngủ.",
+   "loi_en": "A tool to build automations by connecting blocks, like Lego. Once built, it runs while you sleep.",
+   "tieu_de": "Lắp như lego",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy cả khi em ngủ, nghe sướng ghê.",
+   "loi_en": "Running while I sleep, sounds great.",
+   "tieu_de": "Chạy khi ngủ",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sướng nếu lắp đúng. Lắp sai thì nó cũng sai suốt đêm mà không ai biết.",
+   "loi_en": "Great if built right. Built wrong, it errs all night unnoticed.",
+   "tieu_de": "Sai suốt đêm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hôm nay anh dạy em lắp một dây chuyền thật nha.",
+   "loi_en": "Teach me to build a real one today.",
+   "tieu_de": "Lắp dây chuyền thật",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Mình lắp dây chuyền xử lý đơn hàng cho một cửa hàng online, từng khối một, rồi thêm AI vào giữa.",
+   "loi_en": "Sure. An order-handling line for an online shop, block by block, then add AI in the middle.",
+   "tieu_de": "Dây chuyền đơn hàng",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em không biết code có làm được không?",
+   "loi_en": "Can I do it without coding?",
+   "tieu_de": "Không biết code?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn làm được bằng kéo thả. Chỗ nào khó mới cần vài dòng lệnh, giờ AI cũng viết hộ được.",
+   "loi_en": "Mostly drag and drop. Hard spots need a few lines, which AI can write now.",
+   "tieu_de": "Phần lớn kéo thả",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có nhiều công cụ kiểu này mà, sao người ta thích n8n?",
+   "loi_en": "There are many such tools. Why n8n?",
+   "tieu_de": "Sao chọn n8n?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một điểm lớn: em tự cài được lên máy chủ của mình. Dữ liệu nằm ở nhà mình, không phải đi qua bên khác.",
+   "loi_en": "A big one: you can self-host it. Data stays at home, not passing through others.",
+   "tieu_de": "Tự cài được",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái đó quan trọng với dữ liệu khách hàng.",
+   "loi_en": "That matters for customer data.",
+   "tieu_de": "Quan trọng cho dữ liệu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Điểm thứ hai: có sẵn hàng trăm khối nối với ứng dụng quen như email, bảng tính, nhiều ứng dụng nhắn tin.",
+   "loi_en": "Right. Second: hundreds of ready blocks for familiar apps like email, spreadsheets, messaging.",
+   "tieu_de": "Hàng trăm khối",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn điểm ba?",
+   "loi_en": "Third?",
+   "tieu_de": "Điểm ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có khối tác tử AI, gắn mô hình ngôn ngữ vào giữa quy trình. Người ta dùng nó dựng tác tử khá nhiều.",
+   "loi_en": "An AI agent block that plugs a language model into the flow. Widely used for building agents.",
+   "tieu_de": "Khối tác tử AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "n8n có lâu chưa anh?",
+   "loi_en": "How old is n8n?",
+   "tieu_de": "Có lâu chưa?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ra đời năm 2019 ở Berlin. Giấy phép của nó cho dùng nội bộ thoải mái, nhưng có điều kiện nếu đem bán lại.",
+   "loi_en": "Founded in 2019 in Berlin. Its license allows free internal use, with conditions for resale.",
+   "tieu_de": "Ra đời 2019",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "2019",
+   "nhan_manh": [
+    "2019"
+   ],
+   "chuong": "Khám Phá AI · 02 n8n khác gì công cụ khác"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một quy trình có những loại khối nào anh?",
+   "loi_en": "What kinds of blocks are there?",
+   "tieu_de": "Các loại khối",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba loại chính. Khối kích hoạt: cái gì làm quy trình bắt đầu.",
+   "loi_en": "Three main kinds. Trigger: what starts it.",
+   "tieu_de": "Khối kích hoạt",
+   "hinh": [
+    "ten-lua"
+   ],
+   "so": "3 loại",
+   "nhan_manh": [
+    "3 loại"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như có đơn mới, có email tới?",
+   "loi_en": "Like a new order or email?",
+   "tieu_de": "Đơn mới, email tới",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, hoặc tới giờ hẹn, hoặc ai đó điền form. Loại hai: khối hành động, làm một việc cụ thể.",
+   "loi_en": "Yes, or a schedule, or a form. Type two: action blocks doing one specific thing.",
+   "tieu_de": "Khối hành động",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Loại ba?",
+   "loi_en": "Type three?",
+   "tieu_de": "Loại ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối điều khiển: rẽ nhánh theo điều kiện, lặp qua danh sách, chờ, gộp dữ liệu. Nó là bộ não của dây chuyền.",
+   "loi_en": "Control blocks: branch on conditions, loop lists, wait, merge. The line's brain.",
+   "tieu_de": "Khối điều khiển",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dữ liệu chạy từ khối này sang khối kia?",
+   "loi_en": "Data flows block to block?",
+   "tieu_de": "Dữ liệu chạy qua",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mỗi khối nhận dữ liệu từ khối trước, xử lý, chuyền tiếp. Như băng chuyền trong nhà máy.",
+   "loi_en": "Yes. Each takes the previous block's data, processes it, passes it on. Like a factory belt.",
+   "tieu_de": "Như băng chuyền",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 03 Ba loại khối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu lắp nha anh. Khối đầu tiên?",
+   "loi_en": "Let's build. First block?",
+   "tieu_de": "Khối đầu",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối kích hoạt: khi trang bán hàng có đơn mới. Trang bán hàng gửi thông tin đơn sang n8n.",
+   "loi_en": "Trigger: a new order on the store. The store sends the order data to n8n.",
+   "tieu_de": "Kích hoạt: đơn mới",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thông tin đơn gồm gì?",
+   "loi_en": "What's in the order data?",
+   "tieu_de": "Đơn gồm gì?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tên khách, số điện thoại để giao hàng, món hàng, số lượng, địa chỉ, ghi chú.",
+   "loi_en": "Name, delivery phone, items, quantities, address, notes.",
+   "tieu_de": "Thông tin đơn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khối hai?",
+   "loi_en": "Block two?",
+   "tieu_de": "Khối hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ghi đơn vào bảng tính chung, để cả đội thấy. Một khối hành động là xong.",
+   "loi_en": "Log the order to a shared spreadsheet for the team. One action block.",
+   "tieu_de": "Ghi vào bảng tính",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ vậy đã đỡ được việc chép tay.",
+   "loi_en": "That alone ends manual copying.",
+   "tieu_de": "Đỡ chép tay",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhiều cửa hàng chỉ cần tới đây là đã đỡ mỗi ngày nửa tiếng.",
+   "loi_en": "Right. Many shops save half an hour a day with just this.",
+   "tieu_de": "Đỡ nửa tiếng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Lắp khối một và hai"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khối ba?",
+   "loi_en": "Block three?",
+   "tieu_de": "Khối ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối rẽ nhánh: đơn trên hai triệu thì đi đường riêng, cần người gọi xác nhận. Đơn nhỏ đi thẳng.",
+   "loi_en": "A branch: orders over two million go a separate way with a confirmation call. Small ones go straight.",
+   "tieu_de": "Rẽ nhánh theo giá",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao đơn lớn phải gọi?",
+   "loi_en": "Why call for big orders?",
+   "tieu_de": "Sao gọi đơn lớn?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đơn lớn mà là đơn ảo thì thiệt hại lớn. Một cuộc gọi chặn được phần lớn đơn ảo.",
+   "loi_en": "A fake big order costs a lot. One call stops most fakes.",
+   "tieu_de": "Chặn đơn ảo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khối bốn?",
+   "loi_en": "Block four?",
+   "tieu_de": "Khối bốn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gửi tin nhắn xác nhận cho khách đơn nhỏ: cảm ơn, tóm tắt đơn, thời gian giao dự kiến.",
+   "loi_en": "Send small-order customers a confirmation: thanks, summary, expected delivery.",
+   "tieu_de": "Tin xác nhận",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn đơn lớn thì sao?",
+   "loi_en": "And big orders?",
+   "tieu_de": "Đơn lớn thì sao?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhánh đơn lớn gửi tin cho nhân viên phụ trách: có đơn lớn, gọi xác nhận trong ba mươi phút.",
+   "loi_en": "The big-order branch alerts staff: big order, confirm within thirty minutes.",
+   "tieu_de": "Báo nhân viên gọi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Lắp khối ba và bốn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ thêm AI vào đâu anh?",
+   "loi_en": "Where does AI go?",
+   "tieu_de": "Thêm AI ở đâu?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vào chỗ cần đọc hiểu chữ: phần ghi chú của khách. Có khi khách ghi giao giờ hành chính, có khi ghi đổi màu.",
+   "loi_en": "Where text needs understanding: customer notes. Like office-hours delivery, or a color change.",
+   "tieu_de": "Đọc ghi chú khách",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ghi chú lộn xộn, luật không bắt được.",
+   "loi_en": "Messy notes defeat rules.",
+   "tieu_de": "Luật không bắt được",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Khối AI đọc ghi chú, xếp vào một trong bốn nhãn: giờ giao, đổi hàng, hỏi thêm, không có gì.",
+   "loi_en": "Right. The AI block reads notes and tags one of four labels: delivery time, change, question, nothing.",
+   "tieu_de": "Xếp bốn nhãn",
+   "hinh": [
+    "ghim"
+   ],
+   "so": "4 nhãn",
+   "nhan_manh": [
+    "4 nhãn"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ xếp nhãn, không làm gì khác?",
+   "loi_en": "Only labels, nothing else?",
+   "tieu_de": "Chỉ xếp nhãn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chỉ xếp nhãn. Việc hẹp thì AI ít sai, dễ kiểm. Nhãn đổi hàng thì quy trình báo nhân viên xử lý.",
+   "loi_en": "Only labels. Narrow jobs mean few errors and easy checks. Change requests alert staff.",
+   "tieu_de": "Việc hẹp ít sai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cho AI tự sửa đơn luôn được không?",
+   "loi_en": "Can AI edit the order itself?",
+   "tieu_de": "AI tự sửa đơn?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lúc đầu thì không. Sửa đơn là đụng tiền, đụng hàng. Để người làm, chạy ổn vài tháng rồi tính.",
+   "loi_en": "Not at first. Edits touch money and stock. People do it; reconsider after months of stability.",
+   "tieu_de": "Để người làm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Thêm AI vào giữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lỡ khối nào hỏng giữa đêm thì sao anh?",
+   "loi_en": "What if a block fails at night?",
+   "tieu_de": "Hỏng giữa đêm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là khối mà người mới hay quên nhất: quy trình báo lỗi. Có khối nào hỏng, nó tự nhắn người phụ trách.",
+   "loi_en": "The block beginners forget most: error handling. If anything fails, it messages the owner.",
+   "tieu_de": "Khối báo lỗi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không có khối này thì sao?",
+   "loi_en": "Without it?",
+   "tieu_de": "Không có thì sao?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì sáng ra mới phát hiện cả đêm không đơn nào được xác nhận. Khách gọi hỏi, mình không biết gì.",
+   "loi_en": "You'd find in the morning that no orders were confirmed overnight. Customers call, you know nothing.",
+   "tieu_de": "Sáng mới biết",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy khối báo lỗi phải có từ ngày đầu.",
+   "loi_en": "So error alerts from day one.",
+   "tieu_de": "Có từ ngày đầu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt buộc. Và mỗi tuần mở nhật ký chạy ra xem: bao nhiêu lần chạy, bao nhiêu lần lỗi, lỗi ở đâu.",
+   "loi_en": "Mandatory. And weekly, review run logs: runs, failures, where.",
+   "tieu_de": "Xem nhật ký mỗi tuần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Lắp khối báo lỗi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lắp xong là bật luôn hả anh?",
+   "loi_en": "Switch it on right after building?",
+   "tieu_de": "Bật luôn?",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Chạy thử với mười đơn giả, đủ kiểu: đơn nhỏ, đơn lớn, ghi chú lạ, thiếu địa chỉ.",
+   "loi_en": "Not yet. Test ten fake orders of every kind: small, big, odd notes, missing address.",
+   "tieu_de": "Thử mười đơn giả",
+   "hinh": [
+    "trang"
+   ],
+   "so": "10 đơn",
+   "nhan_manh": [
+    "10 đơn"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thiếu địa chỉ thì quy trình làm gì?",
+   "loi_en": "What happens with no address?",
+   "tieu_de": "Thiếu địa chỉ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là chỗ hay vỡ. Phải có nhánh riêng: thiếu thông tin thì báo người, không gửi xác nhận sai.",
+   "loi_en": "That's where things break. Need a branch: missing info alerts a person, no wrong confirmation.",
+   "tieu_de": "Nhánh thiếu thông tin",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thử đủ kiểu rồi mới bật.",
+   "loi_en": "Test every case, then switch on.",
+   "tieu_de": "Thử đủ rồi bật",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tuần đầu bật song song với cách làm tay, so kết quả mỗi tối. Khớp rồi mới bỏ cách cũ.",
+   "loi_en": "Right. Week one, run alongside the manual way, compare nightly. Drop the old way once they match.",
+   "tieu_de": "Chạy song song",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Chạy thử trước khi chạy thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho một ví dụ thật cụ thể đi, kiểu một tiệm nhỏ thì dùng n8n làm gì?",
+   "loi_en": "Give a concrete example: what would a small shop do with n8n?",
+   "tieu_de": "Ví dụ tiệm nhỏ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy một tiệm bán đồ online. Mỗi ngày có vài chục tin nhắn hỏi giá, hỏi hàng, hỏi giờ mở cửa.",
+   "loi_en": "Take an online shop. Every day dozens of messages ask about price, stock, opening hours.",
+   "tieu_de": "Vài chục tin mỗi ngày",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi dây chuyền sẽ làm gì với mấy tin đó?",
+   "loi_en": "And what does the line do with them?",
+   "tieu_de": "Dây chuyền làm gì",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối kích hoạt bắt tin mới. Khối AI đọc và xếp loại: hỏi giá, khiếu nại, hay đặt hàng.",
+   "loi_en": "The trigger catches new messages. The AI block reads and sorts: price question, complaint, or order.",
+   "tieu_de": "Đọc và xếp loại",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi giá thì tra bảng giá rồi soạn sẵn câu trả lời. Khiếu nại thì báo ngay cho chủ tiệm.",
+   "loi_en": "Price questions get a lookup and a drafted reply. Complaints alert the owner right away.",
+   "tieu_de": "Mỗi loại một đường",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đặt hàng thì ghi vào bảng tính, kèm tên, món, địa chỉ, để người đóng gói làm theo.",
+   "loi_en": "Orders go into a spreadsheet with name, item, address, for the packer to follow.",
+   "tieu_de": "Ghi vào bảng tính",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chủ tiệm còn phải làm gì không anh?",
+   "loi_en": "So what does the owner still do?",
+   "tieu_de": "Chủ tiệm còn làm gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn chứ. Chủ tiệm duyệt câu trả lời nhạy cảm, xử lý khiếu nại, và xem báo cáo cuối ngày.",
+   "loi_en": "Yes. The owner approves sensitive replies, handles complaints, and reads the end-of-day report.",
+   "tieu_de": "Người vẫn quyết",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy làm phần lặp lại, người giữ phần cần phán đoán. Đó là cách chia việc an toàn nhất.",
+   "loi_en": "Machines do the repetition, people keep the judgment. That's the safest split.",
+   "tieu_de": "Máy lặp, người quyết",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ một tiệm nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh nhắc báo cáo cuối ngày. Cái đó n8n làm được luôn hả?",
+   "loi_en": "You mentioned a daily report. n8n can do that too?",
+   "tieu_de": "Báo cáo tự gửi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Kích hoạt theo giờ, ví dụ bảy giờ sáng. Dây chuyền tự chạy dù không ai bấm.",
+   "loi_en": "Yes. A schedule trigger, say 7 a.m. The line runs without anyone pressing a button.",
+   "tieu_de": "Kích hoạt theo giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối đầu đọc số đơn hôm qua, khối sau cộng doanh thu, khối AI viết ba dòng nhận xét.",
+   "loi_en": "The first block reads yesterday's orders, the next sums revenue, the AI block writes three lines of notes.",
+   "tieu_de": "Đọc, cộng, nhận xét",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khối cuối gửi tin nhắn cho chủ tiệm. Uống cà phê là đã biết hôm qua bán ra sao.",
+   "loi_en": "The last block messages the owner. By coffee time they know how yesterday went.",
+   "tieu_de": "Biết số từ sáng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng AI viết nhận xét có sai không anh?",
+   "loi_en": "But can the AI notes be wrong?",
+   "tieu_de": "AI có sai không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể. Nên con số phải lấy thẳng từ dữ liệu, AI chỉ được diễn giải, không được tự đặt ra số.",
+   "loi_en": "It can. So the numbers must come straight from the data; the AI may only interpret, never invent numbers.",
+   "tieu_de": "Số lấy từ dữ liệu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là nguyên tắc quan trọng: tính toán để khối thường làm, AI chỉ làm phần chữ.",
+   "loi_en": "Key principle: let normal blocks calculate, AI handles only the words.",
+   "tieu_de": "Máy tính, AI viết",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Báo cáo tự gửi mỗi sáng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chi phí thì sao anh? Chạy cái này có tốn nhiều không?",
+   "loi_en": "What about cost? Is running this expensive?",
+   "tieu_de": "Chi phí bao nhiêu",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hai cách dùng. Một là thuê bản đám mây của n8n, trả theo tháng, tính theo số lần chạy.",
+   "loi_en": "Two ways. One is n8n's cloud version, paid monthly, priced by number of executions.",
+   "tieu_de": "Bản đám mây",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai là tự cài trên máy chủ riêng. Bản cộng đồng miễn phí, chỉ tốn tiền thuê máy.",
+   "loi_en": "Two is self-hosting on your own server. The community edition is free; you pay for the server.",
+   "tieu_de": "Tự cài máy riêng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tự cài là rẻ nhất rồi?",
+   "loi_en": "So self-hosting is cheapest?",
+   "tieu_de": "Tự cài rẻ nhất",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rẻ về tiền, nhưng tốn công. Phải cập nhật, sao lưu, giữ bảo mật. Không ai lo là rủi ro.",
+   "loi_en": "Cheaper in money, costlier in effort: updates, backups, security. If nobody owns it, it's a risk.",
+   "tieu_de": "Rẻ tiền, tốn công",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngoài ra còn tiền gọi AI. Mỗi lần khối AI đọc tin là tốn một ít, nhiều tin thì cộng lại đáng kể.",
+   "loi_en": "There's also the AI cost. Each AI read costs a little, and it adds up with volume.",
+   "tieu_de": "Tiền gọi AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mẹo là chỉ gọi AI khi cần. Tin nào lọc được bằng từ khóa thì để khối thường lọc trước.",
+   "loi_en": "Tip: only call AI when needed. Filter what keywords can catch with normal blocks first.",
+   "tieu_de": "Gọi AI khi cần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Chi phí chạy dây chuyền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dây chuyền chạy rồi thì làm sao biết nó vẫn khỏe hả anh?",
+   "loi_en": "Once it runs, how do you know it's healthy?",
+   "tieu_de": "Biết nó còn khỏe",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 12 Theo dõi dây chuyền đang chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "n8n lưu lại từng lần chạy: chạy lúc nào, khối nào xong, khối nào lỗi. Nên xem mỗi tuần.",
+   "loi_en": "n8n logs each execution: when, which blocks passed, which failed. Review it weekly.",
+   "tieu_de": "Nhật ký từng lần chạy",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Theo dõi dây chuyền đang chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thêm một dây chuyền nhỏ đếm số lần lỗi trong ngày. Vượt ngưỡng thì báo cho người giữ.",
+   "loi_en": "Add a small line that counts daily errors. Past a threshold, it alerts the owner.",
+   "tieu_de": "Đếm lỗi mỗi ngày",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Theo dõi dây chuyền đang chạy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như dây chuyền canh dây chuyền vậy.",
+   "loi_en": "Sounds like a line watching a line.",
+   "tieu_de": "Máy canh máy",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Theo dõi dây chuyền đang chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Tự động hóa tốt là tự động hóa biết tự kêu cứu khi hỏng.",
+   "loi_en": "Exactly. Good automation knows how to call for help when it breaks.",
+   "tieu_de": "Biết tự kêu cứu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Theo dõi dây chuyền đang chạy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người mới dùng n8n hay vấp gì anh?",
+   "loi_en": "Common beginner stumbles?",
+   "tieu_de": "Hay vấp gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: lắp một dây chuyền khổng lồ làm mọi thứ. Hỏng một chỗ là đứng cả dây.",
+   "loi_en": "One: building a giant do-everything line. One break stops it all.",
+   "tieu_de": "Dây chuyền khổng lồ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nên chia nhỏ ra.",
+   "loi_en": "Split it then.",
+   "tieu_de": "Chia nhỏ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Hai: để mật khẩu, khóa ứng dụng lung tung. Phải cất trong chỗ quản lý khóa của n8n, phân quyền người xem.",
+   "loi_en": "Right. Two: scattering passwords and keys. Store them in n8n's credential manager with permissions.",
+   "tieu_de": "Cất khóa cẩn thận",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: không ai giữ. Người dựng nghỉ việc, dây chuyền hỏng không ai biết sửa. Phải ghi chú từng khối làm gì.",
+   "loi_en": "Three: no owner. The builder leaves, it breaks, nobody can fix it. Document each block.",
+   "tieu_de": "Ghi chú từng khối",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Những chỗ hay vấp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: n8n là lego tự động hóa, có kích hoạt, hành động, điều khiển, và AI ở chỗ cần đọc chữ.",
+   "loi_en": "So: n8n is automation Lego, with triggers, actions, control, and AI where text needs reading.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và ba điều sống còn: khối báo lỗi, chạy thử đủ kiểu, có người giữ. Thiếu một là dây chuyền thành bom hẹn giờ.",
+   "loi_en": "And three essentials: error alerts, thorough testing, an owner. Miss one and it's a time bomb.",
+   "tieu_de": "Ba điều sống còn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có dây chuyền như vậy mà không có người kỹ thuật thì sao anh?",
+   "loi_en": "What if a business has no technical staff?",
+   "tieu_de": "Không có kỹ thuật",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol dựng dây chuyền theo đúng quy trình của doanh nghiệp, có báo lỗi, có ghi chú, và kèm người giữ tới khi quen.",
+   "loi_en": "CoreSol builds lines matching the business's process, with alerts and docs, coaching an owner until fluent.",
+   "tieu_de": "CoreSol dựng cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn tự động hóa không code là gì, và khi nào không nên dùng. Hẹn gặp lại.",
+   "loi_en": "Next time: what no-code automation is, and when not to use it. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 14 Kết"
+  }
+ ]
+}

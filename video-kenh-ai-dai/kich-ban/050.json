@@ -1,0 +1,1092 @@
+{
+ "ten": "Đội nhân viên AI cho doanh nghiệp: chia việc cho nhiều tác tử",
+ "so_de": 50,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "ĐỘI NHÂN VIÊN AI",
+ "dong_duoi": "CHO DOANH NGHIỆP",
+ "can_cu": [
+  {
+   "tieu_de": "A Beginner's Guide to Building AI Agents",
+   "kenh": "Trương Phương",
+   "link": "https://www.youtube.com/watch?v=Kml4bT44fS4",
+   "luot_xem": 247762,
+   "phut": 119,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Xây Dựng Đội Quân 6 AI Agents Trong 30 Phút",
+   "kenh": "Thanh Trần - 5 Phút",
+   "link": "https://www.youtube.com/watch?v=TVdWp6Q-cjw",
+   "luot_xem": 69771,
+   "phut": 33,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Học được gì từ cách Lauren Tan xây dựng đội AI Agents",
+   "kenh": "Under30",
+   "link": "https://www.youtube.com/watch?v=awXIOPfptsA",
+   "luot_xem": 148336,
+   "phut": 31,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Kiến trúc điều phối và tác tử con (orchestrator-workers), nhiều tác tử chia việc (Anthropic, 12/2024 và How we built our multi-agent research system, 06/2025)",
+   "nguon": "https://www.anthropic.com/engineering/multi-agent-research-system"
+  },
+  {
+   "y": "Hệ nhiều tác tử tốn token gấp nhiều lần một cuộc trò chuyện thường (Anthropic 06/2025: khoảng 15 lần)",
+   "nguon": "https://www.anthropic.com/engineering/multi-agent-research-system"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Đội sáu nhân viên ảo là ví dụ minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em thấy người ta khoe dựng cả đội nhân viên AI, mỗi con một việc. Làm được thật không anh?",
+   "loi_en": "People show off whole AI teams, each agent with a job. Is that real?",
+   "tieu_de": "Đội nhân viên AI",
+   "hinh": [
+    "nguoi",
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm được, và đang có công ty dùng thật. Nhưng đội AI cũng như đội người: chia việc dở là loạn.",
+   "loi_en": "Yes, companies use it. But AI teams are like human ones: bad division means chaos.",
+   "tieu_de": "Chia dở là loạn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chia việc thế nào cho đúng?",
+   "loi_en": "So how to divide work well?",
+   "tieu_de": "Chia sao cho đúng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình dựng thử một đội: một trưởng nhóm và sáu nhân viên ảo, cho một cửa hàng bán online.",
+   "loi_en": "Today we build one: a team lead and six virtual staff, for an online shop.",
+   "tieu_de": "Một trưởng, sáu người",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "6 người",
+   "nhan_manh": [
+    "6 người"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như phim khoa học viễn tưởng.",
+   "loi_en": "Like science fiction.",
+   "tieu_de": "Như phim viễn tưởng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thực tế hơn em nghĩ. Mỗi nhân viên ảo chỉ là một tác tử có vai trò, công cụ và giới hạn rõ ràng.",
+   "loi_en": "More real than you think. Each is just an agent with a clear role, tools and limits.",
+   "tieu_de": "Vai, công cụ, giới hạn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cuối tập em muốn biết khi nào nên có cả đội, khi nào một con là đủ.",
+   "loi_en": "By the end I want to know when a team beats a single agent.",
+   "tieu_de": "Đội hay một con?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có ngay. Và cả cái giá phải trả, vì đội AI không hề rẻ.",
+   "loi_en": "Coming. And the price, because AI teams aren't cheap.",
+   "tieu_de": "Cái giá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không để một tác tử làm hết cho gọn?",
+   "loi_en": "Why not one agent for everything?",
+   "tieu_de": "Một con làm hết?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một người ôm mười việc thì việc nào cũng làm nửa vời. Tác tử cũng vậy: ôm nhiều thì rối ngữ cảnh.",
+   "loi_en": "One person juggling ten jobs does all half-way. Agents too: too much muddles the context.",
+   "tieu_de": "Ôm nhiều thì rối",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rối ngữ cảnh là sao anh?",
+   "loi_en": "Muddled context?",
+   "tieu_de": "Rối ngữ cảnh",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đầu nó phải chứa cả chính sách đổi trả, cả bảng giá, cả lịch đăng bài, cả công nợ. Nhiều quá thì dễ lẫn.",
+   "loi_en": "It holds returns policy, prices, posting schedule, debts all at once. Too much, it mixes up.",
+   "tieu_de": "Chứa quá nhiều",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chia ra thì mỗi con chỉ nhớ phần mình.",
+   "loi_en": "Split up, each remembers its part.",
+   "tieu_de": "Mỗi con một phần",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mỗi nhân viên ảo có hồ sơ gọn, làm sâu một việc. Và có thể làm song song cùng lúc.",
+   "loi_en": "Right. Each has a lean file, goes deep on one job, and they can work in parallel.",
+   "tieu_de": "Gọn và song song",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu với trưởng nhóm nha anh.",
+   "loi_en": "Start with the team lead.",
+   "tieu_de": "Trưởng nhóm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trưởng nhóm nhận yêu cầu từ chủ, chia nhỏ thành việc, giao cho đúng người, rồi gom kết quả lại.",
+   "loi_en": "The lead takes the owner's request, splits it, assigns it, then gathers results.",
+   "tieu_de": "Nhận, chia, giao, gom",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trưởng nhóm có tự làm không?",
+   "loi_en": "Does the lead do work?",
+   "tieu_de": "Trưởng có làm?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ít thôi. Việc chính là điều phối và kiểm. Người ta gọi kiểu này là một điều phối viên với các tác tử con.",
+   "loi_en": "Little. Mainly coordinating and checking. It's called an orchestrator with sub-agents.",
+   "tieu_de": "Điều phối và kiểm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như quản lý ca ở cửa hàng.",
+   "loi_en": "Like a shift manager.",
+   "tieu_de": "Như quản lý ca",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hình ảnh đó. Và trưởng nhóm cũng là người báo lên chủ khi có việc vượt quyền.",
+   "loi_en": "Exactly. And the lead escalates to the owner when something exceeds authority.",
+   "tieu_de": "Báo lên chủ",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 03 Trưởng nhóm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới sáu nhân viên. Người thứ nhất?",
+   "loi_en": "Now the six. First?",
+   "tieu_de": "Sáu nhân viên",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: nhân viên trực tin nhắn. Trả lời câu quen, ghi đơn, chuyển câu khó lên trưởng nhóm.",
+   "loi_en": "One: message desk. Routine replies, logs orders, escalates hard ones.",
+   "tieu_de": "1: trực tin nhắn",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: nhân viên kho. Tra tồn kho, báo hàng sắp hết, đề xuất số lượng nhập.",
+   "loi_en": "Two: inventory. Checks stock, flags low items, suggests reorder quantities.",
+   "tieu_de": "2: kho",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: nhân viên nội dung. Viết nháp bài đăng, mô tả sản phẩm, theo giọng thương hiệu.",
+   "loi_en": "Three: content. Drafts posts and product descriptions in the brand voice.",
+   "tieu_de": "3: nội dung",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Bốn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: nhân viên số liệu. Tổng hợp doanh thu, so tuần trước, viết năm dòng tóm tắt mỗi sáng.",
+   "loi_en": "Four: data. Compiles sales, compares to last week, writes a five-line morning summary.",
+   "tieu_de": "4: số liệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm?",
+   "loi_en": "Five?",
+   "tieu_de": "Năm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm: nhân viên công nợ. Theo dõi khách nợ, soạn tin nhắc lịch sự đúng hạn.",
+   "loi_en": "Five: receivables. Tracks debts, drafts polite timely reminders.",
+   "tieu_de": "5: công nợ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sáu?",
+   "loi_en": "Six?",
+   "tieu_de": "Sáu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sáu: nhân viên kiểm. Đọc lại việc của năm người kia, đối chiếu với luật công ty, bắt lỗi trước khi ra ngoài.",
+   "loi_en": "Six: reviewer. Rereads the others' work against company rules, catching errors before release.",
+   "tieu_de": "6: kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cả nhân viên kiểm, hay thật.",
+   "loi_en": "A reviewer too, nice.",
+   "tieu_de": "Có người kiểm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất quan trọng. Tác tử tự kiểm bài mình hay bỏ sót. Một con khác kiểm thì khách quan hơn.",
+   "loi_en": "Crucial. Agents miss their own errors. Another one checking is more objective.",
+   "tieu_de": "Kiểm chéo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Sáu nhân viên ảo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn xưởng sản xuất thì đội AI trông thế nào anh?",
+   "loi_en": "What about a factory?",
+   "tieu_de": "Đội cho xưởng",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khác hẳn cửa hàng. Nhân viên ảo một theo dõi tiến độ từng đơn qua từng công đoạn.",
+   "loi_en": "Very different. Agent one tracks each order through each stage.",
+   "tieu_de": "Theo dõi tiến độ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai lo vật tư: so định mức với tồn kho, báo trước thứ gì sắp thiếu cho đơn tuần sau.",
+   "loi_en": "Two handles materials: compares requirements to stock, warns of shortages for next week.",
+   "tieu_de": "Lo vật tư",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba ghi nhận lỗi sản phẩm từ báo cáo của tổ trưởng, gom nhóm lỗi hay gặp mỗi tuần.",
+   "loi_en": "Three logs defects from team leads' reports and groups recurring ones weekly.",
+   "tieu_de": "Gom nhóm lỗi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ai trả lời khách hỏi đơn tới đâu rồi?",
+   "loi_en": "Who answers customers asking about order status?",
+   "tieu_de": "Trả lời khách",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhân viên bốn, đọc dữ liệu từ nhân viên một để trả lời đúng tiến độ, không hứa ngày giao khi chưa chắc.",
+   "loi_en": "Agent four, using agent one's data for accurate status, never promising dates it isn't sure of.",
+   "tieu_de": "Không hứa bừa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy các nhân viên ảo dùng chung dữ liệu.",
+   "loi_en": "So agents share data.",
+   "tieu_de": "Dùng chung dữ liệu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Một nguồn số liệu chung, mỗi người được xem phần mình cần. Nguồn chung sai thì cả đội sai, nên phải giữ sạch.",
+   "loi_en": "Right. One shared source, each sees what it needs. If it's wrong, all are wrong, so keep it clean.",
+   "tieu_de": "Một nguồn chung",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Đội AI cho xưởng sản xuất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho em xem cả đội chạy một buổi sáng.",
+   "loi_en": "Show me the team running one morning.",
+   "tieu_de": "Một buổi sáng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảy giờ, nhân viên số liệu gửi tóm tắt: doanh thu hôm qua giảm, một mẫu áo bán chạy sắp hết hàng.",
+   "loi_en": "At seven, data sends the summary: sales dipped, a best-selling shirt is running low.",
+   "tieu_de": "Bảy giờ: tóm tắt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi ai làm gì tiếp?",
+   "loi_en": "Then who does what?",
+   "tieu_de": "Ai làm tiếp?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trưởng nhóm giao nhân viên kho tính số lượng nhập, giao nhân viên nội dung tạm ngừng quảng bá mẫu đó.",
+   "loi_en": "The lead tasks inventory with reorder math, and content with pausing that shirt's promotion.",
+   "tieu_de": "Trưởng nhóm giao việc",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thông minh ghê.",
+   "loi_en": "Clever.",
+   "tieu_de": "Thông minh",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhân viên kho đề xuất nhập hai trăm cái. Nhưng đặt hàng là chuyện tiền, nên trưởng nhóm gửi chủ duyệt.",
+   "loi_en": "Inventory suggests 200 units. Ordering is money, so the lead sends it for owner approval.",
+   "tieu_de": "Tiền thì chủ duyệt",
+   "hinh": [
+    "tien"
+   ],
+   "so": "200 cái",
+   "nhan_manh": [
+    "200 cái"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chủ chỉ bấm duyệt trên điện thoại.",
+   "loi_en": "The owner just approves on the phone.",
+   "tieu_de": "Chủ bấm duyệt",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Trong lúc đó nhân viên tin nhắn đã trả lời ba mươi khách, chuyển hai khách khó lên.",
+   "loi_en": "Right. Meanwhile the message desk answered thirty customers and escalated two.",
+   "tieu_de": "Trả lời 30 khách",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "30 khách",
+   "nhan_manh": [
+    "30 khách"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và nhân viên kiểm đọc hết trước khi gửi?",
+   "loi_en": "And the reviewer read it all first?",
+   "tieu_de": "Kiểm trước khi gửi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Những thứ ra ngoài như bài đăng, tin nhắc nợ thì có. Câu trả lời quen thì kiểm ngẫu nhiên.",
+   "loi_en": "Outgoing things like posts and debt reminders, yes. Routine replies get spot checks.",
+   "tieu_de": "Kiểm ngẫu nhiên",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Một buổi sáng của đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiều nhân viên ảo như vậy, lộ dữ liệu thì sao anh?",
+   "loi_en": "With so many agents, what about data leaks?",
+   "tieu_de": "Lộ dữ liệu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nguyên tắc: mỗi nhân viên chỉ được quyền tối thiểu cho việc của mình. Nhân viên nội dung không cần xem công nợ.",
+   "loi_en": "Least privilege: each gets only what its job needs. Content doesn't need receivables.",
+   "tieu_de": "Quyền tối thiểu",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như phân quyền cho người thật.",
+   "loi_en": "Like permissions for people.",
+   "tieu_de": "Như người thật",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Thêm nữa, nhân viên đọc tin nhắn từ ngoài vào dễ bị lừa bằng lời dặn giấu trong tin. Không cho nó quyền làm việc nguy hiểm.",
+   "loi_en": "Right. Also, agents reading outside messages can be tricked by hidden instructions. Deny them dangerous powers.",
+   "tieu_de": "Dễ bị lừa qua tin",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy nhân viên trực tin nhắn không được chuyển tiền, không được xóa đơn.",
+   "loi_en": "So the message agent can't move money or delete orders.",
+   "tieu_de": "Không chuyển tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Nó chỉ trả lời và ghi đơn. Mọi thứ lớn hơn phải qua trưởng nhóm và chủ.",
+   "loi_en": "Exactly. It only replies and logs. Anything bigger goes through the lead and owner.",
+   "tieu_de": "Việc lớn qua chủ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Bảo mật trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hay quá. Có gì dở không anh?",
+   "loi_en": "Sounds great. Downsides?",
+   "tieu_de": "Có gì dở?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tốn. Một hãng làm AI từng công bố hệ nhiều tác tử của họ dùng khoảng mười lăm lần lượng chữ so với trò chuyện thường.",
+   "loi_en": "Cost. One AI maker reported their multi-agent system used about fifteen times the tokens of normal chat.",
+   "tieu_de": "Tốn gấp 15 lần",
+   "hinh": [
+    "tien"
+   ],
+   "so": "15 lần",
+   "nhan_manh": [
+    "15 lần"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mười lăm lần!",
+   "loi_en": "Fifteen times!",
+   "tieu_de": "Mười lăm lần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mỗi con đều phải đọc, nghĩ, báo cáo, và trưởng nhóm lại đọc hết báo cáo. Nhiều người thì nhiều giấy tờ.",
+   "loi_en": "Each reads, thinks, reports, and the lead reads all reports. More people, more paperwork.",
+   "tieu_de": "Nhiều người nhiều giấy",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì nữa?",
+   "loi_en": "Anything else?",
+   "tieu_de": "Còn gì?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khó tìm lỗi. Kết quả sai thì phải lần xem sai từ nhân viên nào, ở bước nào. Cần ghi nhật ký đầy đủ.",
+   "loi_en": "Hard to debug. Wrong output means tracing which agent and step. You need full logs.",
+   "tieu_de": "Khó tìm lỗi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và nếu hai nhân viên làm trái nhau?",
+   "loi_en": "And if two agents conflict?",
+   "tieu_de": "Làm trái nhau",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có xảy ra. Nên chia việc không chồng lấn, mỗi việc chỉ một người chịu trách nhiệm.",
+   "loi_en": "It happens. Split work without overlap; one owner per task.",
+   "tieu_de": "Không chồng lấn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá phải trả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy khi nào mới nên có cả đội anh?",
+   "loi_en": "So when is a team worth it?",
+   "tieu_de": "Khi nào cần đội?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi việc đủ nhiều và đủ khác nhau. Một cửa hàng nhỏ, một tác tử trả lời khách là đủ.",
+   "loi_en": "When work is large and varied enough. A small shop needs just one reply agent.",
+   "tieu_de": "Việc nhiều và khác",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn công ty vừa?",
+   "loi_en": "And mid-sized firms?",
+   "tieu_de": "Công ty vừa",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể hai ba nhân viên ảo: tin nhắn, số liệu, nội dung. Thêm dần khi một người đã chạy ổn.",
+   "loi_en": "Maybe two or three: messages, data, content. Add more once each is stable.",
+   "tieu_de": "Thêm dần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không dựng một lúc cả sáu.",
+   "loi_en": "Not all six at once.",
+   "tieu_de": "Không dựng một lúc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Dựng một lúc cả sáu là cách nhanh nhất để không biết hỏng ở đâu.",
+   "loi_en": "No. Building six at once is the fastest way to not know what broke.",
+   "tieu_de": "Dựng một lúc là rối",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Khi nào cần đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có đội AI rồi thì nhân viên thật làm gì anh?",
+   "loi_en": "With an AI team, what do real staff do?",
+   "tieu_de": "Người thật làm gì?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ thành người giao việc, người duyệt, và người xử lý phần khó. Giống từ thợ lên tổ trưởng.",
+   "loi_en": "They assign, approve and handle hard cases. Like going from worker to team lead.",
+   "tieu_de": "Từ thợ lên tổ trưởng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như được thăng chức.",
+   "loi_en": "Sounds like a promotion.",
+   "tieu_de": "Như thăng chức",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với người chịu học thì đúng vậy. Họ cần hiểu việc sâu hơn để kiểm được việc của AI.",
+   "loi_en": "For learners, yes. They need deeper understanding to check AI's work.",
+   "tieu_de": "Hiểu sâu để kiểm",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ai không muốn học?",
+   "loi_en": "And those who won't learn?",
+   "tieu_de": "Không muốn học",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì phần việc lặp lại của họ sẽ dần ít đi. Nên chủ doanh nghiệp cần đào tạo sớm, nói rõ lộ trình.",
+   "loi_en": "Their repetitive work will shrink. Owners should train early and explain the path.",
+   "tieu_de": "Đào tạo sớm",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có nên cho nhân viên tự đặt tên nhân viên ảo không anh, cho vui?",
+   "loi_en": "Should staff name the agents, for fun?",
+   "tieu_de": "Đặt tên cho vui",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên lắm. Gọi tên quen thì dễ giao việc, dễ nói chuyện, đỡ cảm giác bị máy thay thế.",
+   "loi_en": "Yes. Familiar names make delegating easier and ease the fear of replacement.",
+   "tieu_de": "Gọi tên quen",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Con người trong đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người mới dựng đội AI hay sai gì anh?",
+   "loi_en": "Common beginner mistakes?",
+   "tieu_de": "Sai lầm hay gặp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: đặt quá nhiều nhân viên cho việc ít. Tốn tiền chạy mà chẳng nhanh hơn một con.",
+   "loi_en": "One: too many agents for little work. Costs more, no faster than one.",
+   "tieu_de": "Quá nhiều người",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: không có nhân viên kiểm, tin luôn kết quả. Một lỗi nhỏ chạy qua cả đội thành lỗi lớn.",
+   "loi_en": "Two: no reviewer, trusting output. A small error grows across the team.",
+   "tieu_de": "Không có người kiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: không ghi nhật ký. Khi khách phàn nàn, không biết ai đã nói gì, làm gì, lúc nào.",
+   "loi_en": "Three: no logs. When customers complain, nobody knows who said or did what, when.",
+   "tieu_de": "Không ghi nhật ký",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhật ký như sổ giao ca của đội.",
+   "loi_en": "Logs are the team's handover book.",
+   "tieu_de": "Sổ giao ca",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Có nhật ký thì sửa được, không có thì chỉ đoán.",
+   "loi_en": "Right. With logs you can fix; without, you guess.",
+   "tieu_de": "Có sổ mới sửa được",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi dựng đội"
+  },
+  {
+   "giong": "nu",
+   "loi": "Quản lý đội AI có giống quản lý người không anh?",
+   "loi_en": "Is managing AI like managing people?",
+   "tieu_de": "Quản lý giống người?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống nhiều. Mô tả công việc rõ, cấp đúng quyền, có người kiểm, xem kết quả hằng tuần.",
+   "loi_en": "Very. Clear job descriptions, right access, reviewers, weekly results.",
+   "tieu_de": "Mô tả việc rõ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô tả công việc cho AI là gì anh?",
+   "loi_en": "A job description for AI?",
+   "tieu_de": "Mô tả cho AI",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là hồ sơ ngữ cảnh: vai trò, tài liệu được dùng, luật cấm, mẫu đầu ra. Viết càng rõ, làm càng đúng.",
+   "loi_en": "The context file: role, allowed docs, prohibitions, output samples. Clearer means better.",
+   "tieu_de": "Hồ sơ ngữ cảnh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn đánh giá thì sao?",
+   "loi_en": "And evaluation?",
+   "tieu_de": "Đánh giá",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi tuần đếm: bao nhiêu việc đúng, bao nhiêu phải sửa, tốn bao nhiêu tiền chạy. Nhân viên ảo nào kém thì sửa hồ sơ.",
+   "loi_en": "Weekly: tasks right, tasks fixed, run cost. Weak agents get their files revised.",
+   "tieu_de": "Đếm đúng, sửa, tiền",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Quản lý đội AI như đội người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: đội AI có trưởng nhóm chia việc, nhân viên chuyên một việc, và một người kiểm.",
+   "loi_en": "So: a lead dividing work, specialists, and a reviewer.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dựng dần từng người, chia việc không chồng lấn, việc tiền và khách quan trọng thì chủ duyệt.",
+   "loi_en": "Build one at a time, no overlap, owner approves money and key customers.",
+   "tieu_de": "Dựng dần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có đội nhân viên ảo như vậy thì bắt đầu từ đâu anh?",
+   "loi_en": "Where should a business start?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp chọn nhân viên ảo đầu tiên đáng dựng, viết hồ sơ cho từng vai, và giữ bước chủ duyệt.",
+   "loi_en": "CoreSol helps owners choose the first agent, write each role's file, and keep owner approval.",
+   "tieu_de": "CoreSol dựng cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem các tập khác nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for more episodes.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là tập cuối của loạt năm mươi tập. Cảm ơn mọi người đã đi cùng. Hẹn gặp lại ở loạt sau.",
+   "loi_en": "This is the last of fifty episodes. Thanks for coming along. See you next series.",
+   "tieu_de": "Hẹn loạt sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

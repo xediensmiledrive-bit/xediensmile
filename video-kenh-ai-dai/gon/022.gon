@@ -1,0 +1,93 @@
+!so_de=22
+!phong_cach=15-ky-thuat-3d
+!phu=01-phim-tu-lieu,05-ban-ve-ky-thuat
+!tren=ALPHAFOLD
+!duoi=VIỆC HỮU ÍCH NHẤT CỦA AI
+!kiem=Nobel Hóa học 2024: một nửa cho David Baker (thiết kế protein bằng máy tính), một nửa cho Demis Hassabis và John Jumper (dự đoán cấu trúc protein)|https://www.nobelprize.org/prizes/chemistry/2024/summary/
+!kiem=AlphaFold 2 đạt độ chính xác gần thực nghiệm ở CASP14 (11/2020); cơ sở dữ liệu AlphaFold có hơn 200 triệu cấu trúc dự đoán (07/2022)|https://alphafold.ebi.ac.uk/
+!kiem=AlphaFold 3 (05/2024) dự đoán cả tương tác protein với ADN, ARN, phân tử thuốc|https://www.nature.com/articles/s41586-024-07487-w
+!kiem=Foldit (2008, Đại học Washington, phòng Baker); 2011 người chơi giải cấu trúc protease virus khỉ Mason-Pfizer trong khoảng 3 tuần|https://www.nature.com/articles/nsmb.2119
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. KHÔNG nói đã có thuốc do AlphaFold tạo ra được duyệt; kiểm tình trạng thử nghiệm lâm sàng 12/2026 trước khi thêm. Hình protein là minh họa.
+@Mở đầu
+Q|Anh ơi, người ta hay nói AI làm thơ, làm ảnh. Có việc nào AI làm mà thật sự giúp loài người không anh?|People say AI writes poems and makes images. Has AI done anything that truly helps humanity?|AI giúp gì thật|tim
+A|Có, và nhiều nhà khoa học coi đây là việc hữu ích nhất AI từng làm: giải bài toán gấp protein, một câu đố kéo dài năm mươi năm.|Yes, and many scientists call it AI's most useful feat: solving protein folding, a fifty-year puzzle.|Bài toán năm mươi năm|dong-ho
+Q|Gấp protein? Nghe như gấp giấy.|Folding proteins? Sounds like origami.|Như gấp giấy|trang
+A|Đúng là giống gấp giấy, mà là gấp giấy siêu nhỏ bên trong mọi tế bào của em. Và nó đã mang về một giải Nobel năm 2024.|It is like origami, ultra-tiny origami inside every cell of yours. And it won a Nobel Prize in 2024.|Nobel 2024|sao
+A|Hôm nay mình đi từ protein là gì, vì sao gấp khó, AlphaFold giải thế nào, tới việc nó đang giúp gì cho y học.|Today: what proteins are, why folding is hard, how AlphaFold solved it, and how it's helping medicine.|Hành trình hôm nay|cau-thang
+@Protein là gì
+Q|Protein là gì vậy anh? Em chỉ biết là có trong thịt cá.|What's a protein? I only know it's in meat and fish.|Protein là gì|nguoi
+A|Protein là những cỗ máy tí hon trong cơ thể. Có cái chở oxy trong máu, có cái tiêu hóa thức ăn, có cái chống vi khuẩn.|Proteins are tiny machines in your body. Some carry oxygen in blood, some digest food, some fight bacteria.|Cỗ máy tí hon|chip-ai
+A|Mỗi protein là một chuỗi dài, xâu từ hai mươi loại hạt nhỏ gọi là axit amin. Như chuỗi hạt cườm có hai mươi màu.|Each is a long chain strung from twenty kinds of small beads called amino acids. Like a twenty-color bead necklace.|Chuỗi hạt cườm|ghim
+Q|Vậy cái chuỗi đó làm việc kiểu gì anh?|So how does the chain work?|Chuỗi làm việc sao|bong-den
+A|Chuỗi không nằm thẳng. Nó tự gấp lại thành một hình ba chiều rất cụ thể. Chính hình dạng đó quyết định protein làm được việc gì.|It doesn't stay straight. It folds into a specific 3D shape. That shape determines what the protein does.|Hình dạng quyết định|tay
+A|Như chìa khóa: cùng một miếng kim loại, gọt khác hình thì mở ổ khác. Gấp sai hình là protein hỏng việc, có khi gây bệnh.|Like a key: same metal, different cut, different lock. Misfolded, it fails, sometimes causing disease.|Như chìa khóa|cua
+@Vì sao gấp khó đoán
+Q|Biết chuỗi hạt rồi thì đoán hình dạng chắc dễ?|Knowing the beads, isn't the shape easy to predict?|Đoán có dễ không|khien
+A|Cực khó. Một chuỗi vài trăm hạt có số cách gấp nhiều hơn số nguyên tử trong vũ trụ. Thử từng cách thì tới tận thế cũng chưa xong.|Extremely hard. A few hundred beads have more possible folds than atoms in the universe. Trying each would never finish.|Nhiều hơn số nguyên tử|dia-cau
+A|Vậy mà trong tế bào, protein tự gấp đúng chỉ trong tích tắc. Làm sao nó biết, đó là câu hỏi lớn từ những năm sáu mươi.|Yet in cells, proteins fold correctly in a blink. How they know has been a big question since the sixties.|Tự gấp trong tích tắc|dong-ho
+Q|Vậy trước đây các nhà khoa học tìm hình dạng bằng cách nào?|So how did scientists find shapes before?|Trước đây tìm sao|may
+A|Bằng thí nghiệm rất công phu: kết tinh protein, chiếu tia X, rồi giải ảnh. Một cấu trúc có khi mất cả năm, tốn rất nhiều tiền.|Painstaking experiments: crystallize the protein, shoot X-rays, decode images. One structure could take a year and lots of money.|Một cấu trúc một năm|toa-nha
+A|Sau mấy chục năm, cả thế giới mới giải được khoảng hơn hai trăm ngàn cấu trúc. Trong khi số protein đã biết chuỗi là hàng trăm triệu.|After decades, the world had solved around two hundred thousand structures, while known sequences numbered hundreds of millions.|Giải được rất ít|bieu-do
+@Khi game thủ giải đố protein
+Q|Trước AlphaFold, có cách nào khác ngoài thí nghiệm không anh?|Before AlphaFold, any other approach besides experiments?|Cách khác trước đây|may
+A|Có một cách rất lạ: biến nó thành trò chơi. Năm 2008, đại học Washington ra game Foldit, cho người chơi tự xoay, gấp protein trên màn hình.|A strange one: make it a game. In 2008, the University of Washington launched Foldit, letting players twist and fold proteins on screen.|Game Foldit|tay
+A|Năm 2011, game thủ Foldit giải được cấu trúc một enzym của virus gây bệnh ở khỉ mà giới khoa học bế tắc hơn chục năm, chỉ trong khoảng ba tuần.|In 2011, Foldit players solved a monkey virus enzyme structure that stumped scientists for over a decade, in about three weeks.|Ba tuần, mười năm|dong-ho
+Q|Người chơi game mà giỏi hơn nhà khoa học?|Gamers beat scientists?|Game thủ giỏi hơn|sao
+A|Ở bài đó thì có, nhờ trực giác không gian của con người. Câu chuyện này cho thấy giải đố protein cần cả máy lẫn người.|On that one, yes, thanks to human spatial intuition. It shows protein puzzles need both machines and people.|Cần cả máy lẫn người|nguoi
+A|Và thú vị là Foldit đến từ phòng thí nghiệm của David Baker, người sau này cùng nhận Nobel năm 2024.|And interestingly, Foldit came from David Baker's lab, who later shared the 2024 Nobel.|Từ phòng của Baker|ghim
+@Cuộc thi CASP
+Q|Có ai thi đoán hình dạng protein không anh?|Is there a protein-guessing competition?|Có cuộc thi không|muc-tieu
+A|Có. Từ năm 1994, cứ hai năm có cuộc thi tên CASP. Ban tổ chức đưa chuỗi của những protein vừa giải bằng thí nghiệm nhưng chưa công bố.|Yes. Since 1994, every two years, CASP gives teams sequences of freshly solved but unpublished proteins.|Cuộc thi CASP|trang
+A|Các đội đoán hình dạng, rồi so với đáp án thật. Suốt hơn hai mươi năm, điểm số nhích lên rất chậm.|Teams predict shapes, then compare to the real answer. For over twenty years, scores crept up slowly.|Điểm nhích chậm|bieu-do
+Q|Rồi DeepMind tham gia?|Then DeepMind joined?|DeepMind tham gia|ten-lua
+A|Năm 2018, DeepMind mang AlphaFold bản đầu tới và đứng nhất, nhưng còn xa mới đủ dùng. Tới năm 2020, AlphaFold 2 làm cả ngành sững sờ.|In 2018, DeepMind's first AlphaFold won but wasn't good enough. In 2020, AlphaFold 2 stunned the field.|Sững sờ năm 2020|sao
+A|Ở nhiều protein, hình nó đoán sát gần như kết quả thí nghiệm. Ban tổ chức tuyên bố bài toán năm mươi năm về cơ bản đã được giải.|For many proteins, its predictions nearly matched experiments. Organizers declared the fifty-year problem essentially solved.|Coi như đã giải|ghim
+@AlphaFold hoạt động thế nào
+Q|AlphaFold làm sao đoán giỏi vậy anh?|How does AlphaFold predict so well?|Đoán giỏi sao|chip-ai
+A|Nó học từ hơn trăm ngàn cấu trúc đã giải bằng thí nghiệm. Học xem chuỗi hạt kiểu nào thường gấp thành hình kiểu nào.|It learned from over a hundred thousand experimentally solved structures: which bead patterns fold into which shapes.|Học từ cấu trúc cũ|trang
+A|Nó còn dùng một mẹo của tiến hóa: so cùng một protein ở nhiều loài. Hai hạt hay đổi cùng lúc qua các loài thì thường nằm sát nhau khi gấp.|It also uses an evolutionary trick: compare one protein across species. Beads that change together usually sit close when folded.|Mẹo tiến hóa|cay
+Q|Hay vậy. Như đoán ai ngồi cạnh ai nhờ thấy họ hay đổi áo cùng lúc.|Clever. Like guessing who sits together because they change outfits together.|Đổi áo cùng lúc|nguoi
+A|Ví dụ dễ thương mà đúng ý. Rồi một mạng nơ-ron có cơ chế chú ý ghép mọi manh mối lại, sửa đi sửa lại nhiều vòng tới khi ra hình ba chiều.|Cute and accurate. Then an attention-based network combines all clues, refining over many rounds into a 3D shape.|Ghép manh mối|cau-thang
+A|Nó còn tự chấm độ tin cậy cho từng phần. Phần nào chắc thì tô một màu, phần nào không chắc thì tô màu khác. Đây là điểm rất quý.|It also scores its own confidence for each part, coloring certain and uncertain regions differently. That's very valuable.|Tự chấm độ tin|khien
+@Hai trăm triệu cấu trúc
+Q|Giải được rồi thì họ làm gì tiếp anh?|After solving it, what did they do?|Làm gì tiếp|toa-nha
+A|Năm 2022, DeepMind cùng Viện Tin sinh học châu Âu công bố miễn phí hơn hai trăm triệu cấu trúc dự đoán, gần như mọi protein khoa học đã biết chuỗi.|In 2022, DeepMind and the European Bioinformatics Institute released over 200 million predicted structures free, nearly every known protein.|Hơn 200 triệu cấu trúc|dia-cau
+A|Từ hai trăm ngàn lên hai trăm triệu. Việc trước đây mất một năm cho một cấu trúc, giờ tra trên mạng trong vài giây.|From two hundred thousand to two hundred million. What took a year per structure is now a few seconds' lookup.|Một năm thành vài giây|dong-ho
+Q|Miễn phí luôn hả anh?|Free?|Miễn phí luôn|tim
+A|Miễn phí cho mọi người. Hàng triệu nhà nghiên cứu ở hàng trăm nước đã dùng, kể cả phòng thí nghiệm nhỏ không có tiền làm thí nghiệm tia X.|Free for all. Millions of researchers in hundreds of countries use it, including small labs that can't afford X-ray work.|Ai cũng tra được|nguoi
+@Ai cũng dùng được
+Q|Sinh viên Việt Nam có dùng được kho AlphaFold không anh?|Can Vietnamese students use the AlphaFold database?|Sinh viên dùng được|nguoi
+A|Được, miễn phí, chỉ cần vào trang web, gõ tên protein là xem được hình ba chiều, xoay qua xoay lại.|Yes, free. Visit the site, type a protein name, and view a rotatable 3D model.|Gõ tên là xem|dien-thoai
+A|Điều này rất quan trọng với những nơi ít tiền cho nghiên cứu. Trước đây muốn có cấu trúc phải có máy móc đắt tiền.|This matters hugely for underfunded places. Before, structures required expensive equipment.|Công bằng hơn|tim
+Q|Như từ chỗ phải tự in sách, giờ có thư viện miễn phí.|Like going from printing your own books to a free library.|Thư viện miễn phí|trang
+A|Đúng vậy. Một công cụ AI tốt, mở cho mọi người, có thể làm cả ngành khoa học tiến nhanh ở khắp nơi, không chỉ ở nước giàu.|Exactly. A good AI tool open to all can speed up science everywhere, not just in rich countries.|Mở cho mọi người|dia-cau
+@Giải Nobel 2024
+Q|Rồi tới giải Nobel.|Then the Nobel.|Giải Nobel|sao
+A|Tháng mười năm 2024, Nobel Hóa học chia đôi. Một nửa cho Demis Hassabis và John Jumper của DeepMind vì AlphaFold.|October 2024, the Chemistry Nobel was split. Half to DeepMind's Demis Hassabis and John Jumper for AlphaFold.|Hassabis và Jumper|ghim
+A|Nửa còn lại cho David Baker ở Mỹ, người dùng máy tính để thiết kế protein hoàn toàn mới, chưa từng có trong tự nhiên.|The other half to David Baker in the US, who uses computers to design entirely new proteins never seen in nature.|David Baker|chip-ai
+Q|Thiết kế protein mới để làm gì anh?|Why design new proteins?|Thiết kế để làm gì|bong-den
+A|Để làm những cỗ máy tí hon theo ý mình: protein chặn virus, protein làm vắc-xin, protein phân hủy nhựa. Đoán hình và thiết kế hình là hai mặt một đồng xu.|To build custom tiny machines: proteins that block viruses, vaccine proteins, plastic-eating proteins. Predicting and designing are two sides of one coin.|Hai mặt đồng xu|tien
+@Giúp y học thế nào
+Q|AlphaFold đã giúp chữa bệnh chưa anh?|Has AlphaFold helped cure anything yet?|Chữa bệnh chưa|tim
+A|Phải nói thật: tới giờ mình chưa kiểm được thuốc nào do AlphaFold tạo ra mà đã được duyệt bán. Làm thuốc mất cả chục năm thử nghiệm.|Honestly: we haven't verified any AlphaFold-derived drug approved for sale. Drugs take a decade of trials.|Chưa có thuốc duyệt|khien
+A|Nhưng nó đã giúp rất nhiều bước đầu: hiểu cấu trúc protein của ký sinh trùng sốt rét, tìm chỗ bám cho thuốc mới, nghiên cứu enzym phân hủy nhựa.|But it's helped many early steps: understanding malaria parasite proteins, finding drug binding sites, studying plastic-degrading enzymes.|Giúp nhiều bước đầu|cay
+Q|Vậy là rút ngắn đường đi, chứ chưa phải về đích.|So it shortens the path, not finishes it.|Rút ngắn đường|cau-thang
+A|Chính xác. Và năm 2024 có AlphaFold 3, đoán cả cách protein ôm lấy ADN, ARN và phân tử thuốc. Đó là thứ các nhà làm thuốc cần nhất.|Exactly. And 2024's AlphaFold 3 predicts how proteins bind DNA, RNA, and drug molecules. That's what drug makers need most.|AlphaFold 3|ten-lua
+@Giới hạn của AlphaFold
+Q|AlphaFold có chỗ nào chưa giỏi không anh?|Where does AlphaFold fall short?|Chưa giỏi chỗ nào|khien
+A|Có. Protein trong cơ thể chuyển động, đổi hình khi làm việc. AlphaFold chủ yếu cho một tấm ảnh tĩnh, chưa phải cả đoạn phim.|Yes. Real proteins move and change shape at work. AlphaFold mostly gives a still photo, not the whole movie.|Ảnh tĩnh, chưa là phim|may
+A|Có những đoạn protein vốn lỏng lẻo, không có hình cố định. Ở đó nó tự báo độ tin thấp, và người dùng phải biết đọc cảnh báo đó.|Some protein regions are naturally floppy, with no fixed shape. There it reports low confidence, and users must heed that.|Đọc cảnh báo độ tin|khien
+Q|Vậy kết quả của nó vẫn cần thí nghiệm kiểm lại?|So its results still need lab checks?|Vẫn cần thí nghiệm|muc-tieu
+A|Với việc quan trọng như làm thuốc thì luôn cần. AI rút ngắn chỗ phải thử, phòng thí nghiệm xác nhận chỗ đã chọn.|For high stakes like drugs, always. AI narrows what to test; the lab confirms what's chosen.|AI lọc, người xác nhận|tay
+@Bài học cho người dùng AI
+Q|Câu chuyện AlphaFold dạy mình điều gì khi dùng AI hằng ngày anh?|What does AlphaFold teach us about everyday AI use?|Bài học hằng ngày|bong-den
+A|Một: AI mạnh nhất khi có bài toán rõ, có đáp án kiểm được, có dữ liệu tốt. AlphaFold có đủ cả ba.|One: AI is strongest with a clear problem, checkable answers, and good data. AlphaFold had all three.|Bài rõ, đáp án rõ|muc-tieu
+A|Hai: AI tốt biết nói chỗ nào nó không chắc. Hãy đòi công cụ AI của mình làm điều đó.|Two: good AI says where it's unsure. Demand that of your AI tools.|Biết nói không chắc|khien
+A|Ba: AI không thay người, mà làm người đi nhanh hơn. Nhà khoa học vẫn đặt câu hỏi, vẫn kiểm chứng, vẫn chịu trách nhiệm.|Three: AI doesn't replace people; it speeds them up. Scientists still ask, verify, and own results.|Người chịu trách nhiệm|nguoi
+@Kết
+Q|Tóm lại: protein gấp thành hình quyết định việc nó làm, đoán hình là bài toán năm mươi năm, AlphaFold giải được và mở miễn phí hơn hai trăm triệu cấu trúc.|Recap: a protein's shape decides its job; predicting it was a fifty-year problem; AlphaFold solved it and freely released over 200 million structures.|Tóm lại|ghim
+A|Nó mang về Nobel 2024, rút ngắn đường làm thuốc, nhưng chưa thay được thí nghiệm. Đó là AI hữu ích đúng nghĩa.|It earned a 2024 Nobel and speeds drug discovery, but doesn't replace experiments. That's truly useful AI.|AI hữu ích đúng nghĩa|tim
+Q|Doanh nghiệp muốn tìm bài toán rõ ràng để AI giúp thật thì nhờ ai anh?|Who helps a business find clear problems where AI truly helps?|Tìm bài toán rõ|toa-nha
+A|CoreSol giúp tìm việc có đầu ra kiểm được, đủ dữ liệu, để AI làm nhanh mà người vẫn kiểm soát. Tìm CoreSol nha.|CoreSol finds tasks with checkable outputs and enough data, so AI speeds them up while people stay in control. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình kể chuyện DeepMind và giấc mơ AGI, từ cờ vây tới protein. Hẹn gặp lại.|Next: DeepMind and the AGI dream, from Go to proteins. See you.|Hẹn tập sau|tay

@@ -1,0 +1,92 @@
+!so_de=44
+!phong_cach=06-tro-choi-dien-tu
+!phu=09-giao-dien-ung-dung,14-the-tu-duy
+!tren=VIẾT PHẦN MỀM BẰNG TIẾNG VIỆT
+!duoi=CLAUDE CODE VÀ LẬP TRÌNH BẰNG LỜI
+!kiem=Claude Code có trong gói Pro 20 USD, Max 100 USD, Ultra 200 USD; giới hạn theo phiên 5 giờ và theo tuần|https://www.morphllm.com/claude-code-pro
+!kiem=Anthropic hỗ trợ: giới hạn tuần Claude Code, đợt nới 05-08/2026|https://support.claude.com/en/articles/15910845-claude-code-mayaugust-2026-weekly-limits-promotion
+!kiem=Karpathy đặt cụm "vibe coding" 02/2025: tả ý, để AI viết mã, gần như không đọc mã; hợp dự án nhỏ|https://en.wikipedia.org/wiki/Vibe_coding
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Giá và giới hạn đổi thường xuyên, kiểm lại trang hỗ trợ 12/2026. Không hứa người không biết code làm được phần mềm lớn. Nhắc bảo mật: không dán khoá API, mật khẩu vào mã. Video căn cứ: Tech With Tim, Thanh Trần 5 Phút.
+@Mở đầu
+Q|Anh ơi, em không biết lập trình. Mà em thấy người ta nói giờ chỉ cần gõ tiếng Việt là AI viết phần mềm cho mình. Thật không anh?|I can't code. People say you just type Vietnamese and AI writes software for you. True?|Gõ lời ra phần mềm|chip-ai
+A|Thật một phần. Với công cụ như Claude Code, em mô tả bằng lời, AI viết mã, chạy thử, sửa lỗi. Người không biết lập trình làm được công cụ nhỏ trong vài giờ.|Partly true. With tools like Claude Code, you describe in words, AI writes code, tests, fixes bugs. Non-coders can build small tools in hours.|Thật một phần|tay
+Q|Một phần là sao anh?|Partly how?|Một phần là sao|bong-den
+A|Là làm công cụ nhỏ thì được, làm phần mềm lớn, nhiều người dùng, có tiền bạc thì vẫn cần người hiểu mã.|Small tools, yes. Large software with many users and money involved still needs people who understand code.|Đi qua từng màn|muc-tieu
+A|Hôm nay mình đi như một trò chơi, qua từng màn, để thấy giới hạn ở đâu.|Today we go level by level, like a game, to find the limits.|Đi qua từng màn|muc-tieu
+@Màn 1: Claude Code là gì
+Q|Màn đầu tiên: Claude Code là gì vậy anh?|Level one: what is Claude Code?|Màn 1: là gì|sao
+A|Là trợ lý lập trình của Anthropic.|Anthropic's coding assistant.|Làm trong thư mục|may
+A|Khác với khung chat, nó làm việc ngay trong thư mục dự án trên máy em hoặc trên mây, đọc được mọi tệp, tạo tệp mới, chạy lệnh.|Unlike a chat window, it works directly in your project folder, on your machine or in the cloud, reading files, creating files, running commands.|Làm trong thư mục|may
+A|Em nói: làm cho anh trang web ghi chi tiêu gia đình. Nó tự lên kế hoạch, viết mã, mở trang thử, thấy lỗi thì sửa, rồi báo lại cho em.|You say: build me a family expense tracker web page. It plans, writes code, opens the page to test, fixes errors, then reports back.|Ví dụ ghi chi tiêu|tien
+Q|Nghe như có một lập trình viên ngồi cạnh hả anh?|Like a programmer sitting next to me?|Như có người ngồi cạnh|nguoi
+A|Gần như vậy, nhưng là một lập trình viên rất nhanh, đôi khi tự tin quá mức. Em vẫn là người nói muốn gì và kiểm xem nó làm đúng chưa.|Close, but a very fast programmer who's sometimes overconfident. You still say what you want and check whether it's right.|Nhanh nhưng tự tin quá|chip-ai
+@Màn 2: cài đặt và giá
+Q|Màn hai: muốn dùng thì cần gì anh?|Level two: what do I need?|Màn 2: cần gì|sao
+A|Cần một gói trả tiền của Claude. Theo giá đọc tháng 12 năm 2026, Claude Code có trong gói Pro khoảng 20 đô một tháng, gói cao hơn thì dùng được nhiều hơn.|You need a paid Claude plan. Per December 2026 prices, Claude Code is included in Pro at about 20 dollars a month; higher plans allow more use.|Có trong gói Pro|tien
+A|Giới hạn tính theo phiên vài giờ và theo tuần. Dự án nhỏ thì gói thường đủ, người làm cả ngày hay chạm giới hạn.|Limits apply per few-hour session and per week. Small projects fit the standard plan; all-day users often hit the limit.|Giới hạn phiên, tuần|dong-ho
+Q|Có phải cài phức tạp không anh?|Is setup complicated?|Cài có khó không|cau-thang
+A|Giờ có bản chạy trong ứng dụng máy tính và trên web, không cần gõ lệnh nhiều.|There are desktop app and web versions now, with little command typing.|Khó là mô tả cho rõ|bong-den
+A|Bản dòng lệnh cũng chỉ cần một câu cài. Phần khó không phải cài, mà là biết mô tả cho rõ.|The command-line version installs in one line. The hard part isn't setup, it's describing clearly.|Khó là mô tả cho rõ|bong-den
+@Màn 3: mô tả cho rõ
+Q|Màn ba: mô tả sao cho AI hiểu anh?|Level three: how to describe so AI understands?|Màn 3: mô tả|sao
+A|Nói như giao việc cho người mới. Ai dùng, dùng để làm gì, cần những nút nào, dữ liệu lưu ở đâu.|Speak like briefing a new hire. Who uses it, for what, which buttons, where data is stored.|Nói như giao việc|nguoi
+A|Mô tả mơ hồ thì AI đoán, mà đoán thì hay sai ý.|Vague descriptions make AI guess, and guesses miss.|Nói như giao việc|nguoi
+A|Ví dụ, đừng chỉ nói làm app bán hàng. Hãy nói: trang web một trang cho tiệm bánh, có danh sách bánh kèm giá.|For example, don't just say make a sales app. Say: a one-page bakery site listing cakes with prices.|Mô tả cụ thể|cua-hang
+A|Khách bấm chọn bánh thì hiện tổng tiền, chưa cần thanh toán. Càng cụ thể, AI càng ít phải đoán.|Customers tap cakes to see the total; no payment yet. The more specific, the less AI guesses.|Càng cụ thể càng tốt|muc-tieu
+Q|Phải viết dài vậy mỗi lần hả anh?|Must I write that much every time?|Phải viết dài?|trang
+A|Chỉ lần đầu. Sau đó em sửa từng chút: đổi màu nút, thêm ô ghi chú. Làm từng bước nhỏ thì dễ kiểm hơn đòi một lần ra hết.|Only the first time. Then tweak bit by bit: change button color, add a notes field. Small steps are easier to check than one big ask.|Sửa từng bước nhỏ|cau-thang
+@Màn 4: những thứ làm được
+Q|Màn bốn: người không biết code thực sự làm được gì anh?|Level four: what can non-coders really build?|Màn 4: làm được gì|sao
+A|Công cụ cá nhân và nội bộ nhỏ. Trang ghi chi tiêu, bảng theo dõi đơn hàng cho tiệm nhỏ, máy tính giá vật liệu, công cụ gộp nhiều tệp bảng tính thành một.|Personal and small internal tools. Expense trackers, order trackers for small shops, material cost calculators, tools merging spreadsheets.|Công cụ nhỏ nội bộ|cua-hang
+A|Hoặc tự động hoá việc lặp lại: đổi tên hàng trăm tệp ảnh theo quy tắc, rút số liệu từ nhiều tệp PDF ra bảng. Mấy việc này tiết kiệm hàng giờ mỗi tuần.|Or automating repetitive work: renaming hundreds of photos by rule, extracting data from PDFs into a table. These save hours weekly.|Tự động hoá việc lặp|may
+Q|Còn trò chơi nhỏ thì sao anh?|What about small games?|Trò chơi nhỏ|sao
+A|Làm được và rất vui để học. Nhiều người bắt đầu bằng một trò chơi đơn giản cho con, rồi dần hiểu mã hoạt động ra sao.|Yes, and great for learning. Many start with a simple game for their kids, then gradually understand how code works.|Làm trò chơi cho con|nguoi-non
+@Màn 5: những thứ chưa nên làm
+Q|Màn năm: cái gì chưa nên tự làm anh?|Level five: what shouldn't I build alone?|Màn 5: chưa nên làm|sao
+A|Ba loại. Một, phần mềm xử lý tiền thật, như thanh toán. Hai, phần mềm giữ dữ liệu cá nhân của khách. Ba, phần mềm cho nhiều người dùng cùng lúc qua mạng.|Three kinds. One, software handling real money, like payments. Two, software storing customers' personal data. Three, software many people use at once online.|Ba loại chưa nên|khien
+A|Lý do là lỗi bảo mật trong mã AI viết không hiện ra khi em bấm thử. Trang vẫn chạy đẹp, nhưng có thể để lộ dữ liệu cho người ngoài.|Because security flaws in AI-written code don't show when you click around. The page works fine but may expose data to outsiders.|Lỗi bảo mật không hiện|khien
+Q|Vậy làm sao biết mã có an toàn không anh?|So how do I know if code is secure?|Biết an toàn không|bong-den
+A|Với người không biết mã, cách an toàn là nhờ người có chuyên môn xem lại trước khi đưa ra ngoài.|For non-coders, the safe way is having an expert review before going public.|Nhờ người xem lại|nguoi
+A|Em cũng có thể nhờ chính AI rà bảo mật, nhưng đó chỉ là lớp đầu.|You can also ask AI to audit security, but that's only a first layer.|Nhờ người xem lại|nguoi
+@Màn 6: bẫy hay gặp
+Q|Màn sáu: người mới hay vấp chỗ nào anh?|Level six: where do beginners stumble?|Màn 6: bẫy hay gặp|sao
+A|Bẫy một: dán mật khẩu hay khoá dịch vụ thẳng vào mã, rồi đưa mã lên mạng. Người xấu quét được trong vài phút.|Trap one: pasting passwords or service keys into code, then putting it online. Bad actors find them in minutes.|Dán mật khẩu vào mã|khien
+A|Bẫy hai: để AI sửa liên tục mà không lưu bản cũ. Tới lúc hỏng thì không quay lại được. Học dùng công cụ lưu phiên bản như Git từ sớm.|Trap two: letting AI edit endlessly without saving old versions. When it breaks, there's no going back. Learn version control like Git early.|Lưu bản cũ|cau-thang
+A|Bẫy ba: AI nói xong rồi, em tin luôn. Hãy tự bấm thử từng chức năng, nhập dữ liệu lạ, để trống ô, xem nó có vỡ không.|Trap three: AI says done, you believe it. Test every feature yourself, enter odd data, leave fields blank, see if it breaks.|Tự bấm thử|tay
+@Khi AI bí
+Q|Nếu AI sửa mãi mà lỗi vẫn còn thì em làm sao anh?|What if AI keeps fixing but the bug stays?|Sửa mãi không xong|cua
+A|Chuyện này hay gặp. AI có thể đi vòng tròn, sửa chỗ này hỏng chỗ kia. Lúc đó đừng bảo nó thử tiếp, mà dừng lại.|This is common. AI can go in circles, fixing one thing and breaking another. Then don't tell it to keep trying; stop.|AI đi vòng tròn|dong-ho
+A|Mở cuộc trò chuyện mới, tả lại lỗi thật rõ: bấm nút nào, mong thấy gì, thực tế thấy gì. Đầu óc mới thường tìm ra cách mà cuộc cũ bị kẹt.|Start a fresh session and describe the bug clearly: which button, what you expected, what you got. A fresh start often finds what the old session missed.|Mở phiên mới|trang
+Q|Còn nếu vẫn không được nữa?|And if it still fails?|Vẫn không được|bong-den
+A|Quay về bản cũ còn chạy được, rồi làm lại thay đổi đó theo bước nhỏ hơn. Đây là lúc em thấy giá trị của việc lưu từng phiên bản.|Roll back to the last working version, then redo the change in smaller steps. That's when saving versions pays off.|Quay về bản chạy được|cau-thang
+@Màn 7: học được gì
+Q|Màn bảy: làm vậy em có học được lập trình không anh?|Level seven: will I actually learn to code this way?|Màn 7: có học được|sao
+A|Có nếu em chịu hỏi. Mỗi lần AI viết xong, hỏi nó: giải thích đoạn này làm gì, vì sao chọn cách này. Sau vài dự án, em đọc được mã cơ bản.|Yes, if you ask. After each piece, ask: explain what this does, why this approach. After a few projects, you'll read basic code.|Hỏi để học|nguoi-non
+A|Còn nếu chỉ bấm chấp nhận mà không đọc, em sẽ phụ thuộc hoàn toàn. Khi AI bí, em cũng bí theo.|But if you just click accept without reading, you'll be fully dependent. When AI is stuck, so are you.|Chỉ bấm thì phụ thuộc|khien
+Q|Người ta gọi kiểu bấm chấp nhận đó là gì anh?|What do people call that accept-everything style?|Gọi là gì|bong-den
+A|Tháng 2 năm 2025, Karpathy gọi vui là lập trình theo cảm hứng: nói ý, để AI viết, gần như không đọc mã.|In February 2025 Karpathy jokingly called it vibe coding: state the idea, let AI write, barely read code.|Lập trình cảm hứng|chip-ai
+A|Chính ông nói nó hợp dự án cuối tuần, không hợp phần mềm nghiêm túc.|He said it suits weekend projects, not serious software.|Lập trình cảm hứng|chip-ai
+@Ví dụ: tiệm sửa xe nhỏ
+Q|Anh kể một ví dụ thật từ đầu tới cuối đi.|Walk me through a real example end to end.|Ví dụ thật|nguoi
+A|Một chủ tiệm sửa xe nhỏ ghi lịch hẹn khách trên giấy, hay quên. Anh ấy nói với Claude Code: làm trang ghi lịch hẹn chạy trên máy tính của tiệm.|A small repair shop owner logs appointments on paper and often forgets. He tells Claude Code: build an appointment page that runs on the shop computer.|Lịch hẹn trên giấy|cua-hang
+A|Anh mô tả thêm: mỗi lịch có tên khách, loại xe, việc cần làm, giờ hẹn. Sáng mở lên thấy danh sách hôm nay, xếp theo giờ.|He adds: each booking has customer name, vehicle type, job, time. In the morning it shows today's list, sorted by time.|Mô tả thêm chi tiết|trang
+A|Lần đầu, trang hiện đúng nhưng chọn giờ khó dùng. Anh nhờ đổi sang nút chọn giờ lớn. Lần hai, anh nhờ thêm ô đánh dấu đã xong. Tổng cộng chừng hai tiếng.|First version works but the time picker is awkward. He asks for big time buttons. Second round, a done checkbox. About two hours total.|Hai tiếng là xong|dong-ho
+Q|Dữ liệu khách lưu ở đâu anh?|Where is customer data stored?|Dữ liệu lưu đâu|khien
+A|Anh ấy yêu cầu lưu ngay trên máy của tiệm, không đưa lên mạng.|He asked to store it on the shop computer, not online.|Lưu trên máy tiệm|may
+A|Vì chỉ một máy dùng, cách này đơn giản và an toàn hơn. Anh còn nhờ thêm nút sao lưu ra ổ ngoài mỗi tuần.|With one machine, that's simpler and safer. He also added a weekly backup button to an external drive.|Lưu trên máy tiệm|may
+A|Đây đúng là loại việc người không biết code làm tốt: nhỏ, một người dùng, không dính tiền, giải quyết đúng một chuyện phiền mỗi ngày.|This is exactly what non-coders do well: small, one user, no money involved, solving one daily annoyance.|Đúng loại việc hợp|muc-tieu
+@Màn 8: dân lập trình dùng ra sao
+Q|Còn dân lập trình thật thì dùng Claude Code sao anh?|How do real programmers use Claude Code?|Dân lập trình dùng sao|chip-ai
+A|Họ giao những việc tốn sức: viết phần kiểm thử, sửa lỗi lặt vặt, đổi tên hàng loạt, đọc dự án lạ để hiểu nhanh. Họ giữ phần thiết kế và quyết định.|They delegate grunt work: writing tests, fixing small bugs, mass renaming, quickly understanding unfamiliar projects. They keep design and decisions.|Giao việc tốn sức|may
+A|Và họ đọc kỹ mọi thay đổi trước khi chấp nhận. Đó là khác biệt lớn nhất với người mới: họ coi AI như đồng nghiệp cần duyệt, không phải cỗ máy luôn đúng.|And they review every change before accepting. That's the biggest difference from beginners: AI is a colleague to review, not an infallible machine.|Duyệt mọi thay đổi|khien
+@Bắt đầu thế nào
+Q|Vậy em bắt đầu từ đâu anh?|So where do I start?|Bắt đầu từ đâu|cau-thang
+A|Chọn một việc lặp lại em ghét nhất trong tuần. Mô tả nó cho Claude Code, nhờ làm một công cụ nhỏ chạy trên máy em, không đưa lên mạng.|Pick the repetitive task you hate most each week. Describe it to Claude Code; ask for a small tool running on your computer, not online.|Việc em ghét nhất|muc-tieu
+A|Làm xong, dùng thử một tuần, ghi lại chỗ chưa tiện rồi nhờ sửa. Sau dự án đầu, em sẽ biết mình làm được tới đâu.|When done, use it for a week, note what's awkward, ask for fixes. After the first project, you'll know how far you can go.|Dùng thử một tuần|dong-ho
+@Kết
+Q|Tóm lại: người không biết code giờ làm được công cụ nhỏ bằng lời, nhất là việc cá nhân và tự động hoá việc lặp.|Recap: non-coders can now build small tools by describing them, especially personal tools and automation.|Tóm lại|trang
+A|Nhưng phần mềm có tiền, dữ liệu khách hay nhiều người dùng thì cần người hiểu mã. Mô tả rõ, sửa từng bước, lưu bản cũ, tự bấm thử, và hỏi để học.|But software with money, customer data or many users needs people who understand code. Describe clearly, iterate, save versions, test yourself, and ask to learn.|Năm thói quen|cau-thang
+Q|Doanh nghiệp muốn có phần mềm làm bằng AI nhưng chắc chắn, an toàn thì nhờ ai anh?|Who helps businesses get AI-built software that's solid and secure?|Phần mềm an toàn|toa-nha
+A|CoreSol giúp doanh nghiệp làm công cụ bằng AI có người chuyên môn rà mã, kiểm bảo mật và bảo trì về sau. Tìm CoreSol nha.|CoreSol helps businesses build AI-made tools with expert code review, security checks and ongoing maintenance. Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình xem máy tạo video AI hoạt động thế nào, từ nhiễu tới phim. Hẹn gặp lại.|Next: how AI video generators work, from noise to film. See you.|Hẹn tập sau|tay

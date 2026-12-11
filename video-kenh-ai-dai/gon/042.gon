@@ -1,0 +1,91 @@
+!so_de=42
+!phong_cach=09-giao-dien-ung-dung
+!phu=14-the-tu-duy,13-san-dau
+!tren=VÌ SAO DÂN LÀM VIỆC
+!duoi=CHUYỂN SANG CLAUDE
+!kiem=VentureBeat 16/09/2026: Anthropic gộp Cowork vào Claude chat (Pro, Max trước; Team, Free sau); ra mắt Claude Docs và Claude Slides (beta); Claude Code vẫn tách riêng; Claude đọc tệp, dùng connector, duyệt web, chạy việc nhiều bước, mặc định xin phép trước khi làm|https://venturebeat.com/technology/anthropic-is-killing-off-cowork-and-folding-it-into-claude-launching-claude-docs-and-claude-slides
+!kiem=Giá gói Claude đọc ngày 03/12/2026: Pro 20 USD (17 USD nếu trả năm), Max 100 USD, Ultra 200 USD|https://endless.app/blog/ai-subscription-prices
+!kiem=Claude: quản lý bộ nhớ (memory) trong ứng dụng|https://support.claude.com/en/articles/12138966-managing-memory
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không quảng cáo một chiều: nêu cả điểm yếu (giới hạn lượt dùng, tạo ảnh không phải thế mạnh). Tên tính năng đổi nhanh, kiểm lại trong ứng dụng 12/2026 trước khi dựng. Video căn cứ: Nhật Anh AI, Metics Media.
+@Mở đầu
+Q|Anh ơi, mấy tháng nay em thấy nhiều người làm nội dung, làm lập trình, làm văn phòng nói bỏ ChatGPT sang Claude. Có gì đặc biệt vậy anh?|Lately many content creators, programmers and office workers say they're leaving ChatGPT for Claude. What's special?|Vì sao chuyển|trang
+A|Câu hỏi hay, và mình sẽ trả lời công bằng. Claude có những điểm mạnh rõ ràng với một số kiểu việc, nhưng cũng có điểm yếu. Không phải ai chuyển cũng đúng.|Good question; let's be fair. Claude has clear strengths for some kinds of work, but also weaknesses. Not everyone who switches is right.|Trả lời công bằng|bieu-do
+Q|Claude là của hãng nào vậy anh?|Who makes Claude?|Claude của ai|toa-nha
+A|Claude do Anthropic làm, một công ty AI ở Mỹ, lập năm 2021 bởi một nhóm từng làm ở OpenAI. Hãng tập trung vào an toàn AI và khách doanh nghiệp.|Claude is made by Anthropic, a US AI company founded in 2021 by people who previously worked at OpenAI. It focuses on AI safety and business customers.|Hãng Anthropic|toa-nha
+A|Hôm nay mình xem năm lý do người ta hay nhắc khi chuyển, mỗi lý do kèm một ví dụ, và một phần nói thật về điểm yếu.|Today: five reasons people cite for switching, each with an example, plus an honest section on weaknesses.|Năm lý do, điểm yếu|cau-thang
+@Lý do 1: viết dài tự nhiên
+Q|Lý do đầu tiên là gì anh?|First reason?|Lý do thứ nhất|cau-thang
+A|Viết dài tự nhiên. Nhiều người dùng nhận xét văn Claude ít sáo rỗng, ít câu kiểu tóm lại, tóm lại, và giữ được giọng văn qua một bài dài.|Natural long-form writing. Many users say Claude's prose has fewer clichés, less filler, and keeps a consistent voice across a long piece.|Văn ít sáo rỗng|trang
+A|Ví dụ, em đưa ba bài em từng viết, nhờ viết bài thứ tư cùng giọng. Claude thường bắt giọng khá sát, kể cả cách xưng hô tiếng Việt.|Example: give three pieces you wrote, ask for a fourth in the same voice. Claude often matches closely, even Vietnamese address forms.|Bắt giọng người viết|nguoi
+Q|Nhưng cái này chủ quan quá anh?|Isn't that too subjective?|Có chủ quan không|bong-den
+A|Đúng, văn phong là chủ quan. Có người lại thích văn ChatGPT hơn. Nên cách đúng là đưa cùng một yêu cầu cho cả hai rồi tự chọn.|Yes, style is subjective. Some prefer ChatGPT's. The right way is giving both the same prompt and choosing yourself.|Đưa cùng yêu cầu|bieu-do
+@Lý do 2: lập trình
+Q|Lý do thứ hai?|Second reason?|Lý do thứ hai|cau-thang
+A|Lập trình. Claude được giới lập trình dùng rất nhiều, nhất là công cụ Claude Code chạy ngay trong máy tính, đọc cả dự án rồi sửa nhiều tệp một lúc.|Coding. Programmers use Claude heavily, especially Claude Code, which runs on your computer, reads the whole project and edits many files at once.|Claude Code|chip-ai
+A|Khác với dán từng đoạn mã vào khung chat, công cụ này hiểu cả cấu trúc dự án, chạy thử, thấy lỗi rồi tự sửa tiếp.|Unlike pasting snippets into chat, it understands the project structure, runs tests, sees errors and keeps fixing.|Hiểu cả dự án|may
+Q|Người không biết lập trình có dùng được không anh?|Can non-programmers use it?|Không biết code?|nguoi-non
+A|Dùng được cho việc nhỏ, và tập sau mình sẽ bàn kỹ. Nhưng với phần mềm nghiêm túc, vẫn cần người hiểu mã kiểm lại.|For small things, yes, and we'll cover it next time. But serious software still needs someone who understands code to review it.|Việc nhỏ thì được|tay
+@Lý do 3: làm việc với tệp
+Q|Lý do thứ ba?|Third reason?|Lý do thứ ba|cau-thang
+A|Làm việc với tệp và dự án. Em tạo một dự án, bỏ vào tài liệu công ty, quy định, mẫu báo cáo.|Working with files and projects. Create a project, add company docs, policies, report templates.|Kho tài liệu chung|trang
+A|Mọi cuộc trò chuyện trong dự án đó đều dùng chung kho tài liệu.|Every chat in that project shares the library.|Kho tài liệu chung|trang
+A|Ví dụ, phòng kinh doanh tạo dự án chứa bảng giá và câu hỏi thường gặp. Ai trong nhóm hỏi cũng nhận câu trả lời theo đúng tài liệu đó.|Example: sales creates a project with the price list and FAQs. Anyone on the team gets answers based on those documents.|Ví dụ phòng kinh doanh|cua-hang
+Q|ChatGPT cũng có dự án mà anh?|ChatGPT has projects too.|ChatGPT cũng có|bieu-do
+A|Đúng, các hãng học nhau rất nhanh. Khác biệt nằm ở chi tiết: đọc được tài liệu dài tới đâu, trả lời có bám tài liệu không.|Right, companies copy each other fast. The difference is in details: how long a document it reads, how closely it sticks to it.|Các hãng học nhau|bieu-do
+A|Em nên thử với tài liệu thật của mình.|Test with your real files.|Các hãng học nhau|bieu-do
+@Lý do 4: một Claude làm nhiều việc
+Q|Lý do thứ tư?|Fourth reason?|Lý do thứ tư|cau-thang
+A|Từ tháng 9 năm 2026, Anthropic gộp chế độ làm việc nhiều bước vào thẳng Claude.|Since September 2026, Anthropic merged its multi-step work mode into Claude itself.|Một khung, nhiều việc|may
+A|Giờ trong một khung chat, Claude có thể đọc tệp, nối với các dịch vụ khác, duyệt web và chạy việc dài.|In one chat, Claude can read files, connect to services, browse and run long tasks.|Một khung, nhiều việc|may
+A|Hãng cũng ra mắt Claude Docs để viết tài liệu cùng nhau và Claude Slides để làm bài trình chiếu, đều đang ở bản thử nghiệm.|They also launched Claude Docs for collaborative documents and Claude Slides for presentations, both in beta.|Docs và Slides|trang
+A|Mặc định, Claude xin phép trước khi làm việc gì có tác động thật. Em có thể cho nó làm tiếp, chỉ dừng lại khi cần em xem kỹ.|By default Claude asks permission before taking real actions. You can let it continue, stopping only when you need to review closely.|Xin phép trước khi làm|khien
+Q|Nghe giống có thêm một trợ lý văn phòng hả anh?|Sounds like an extra office assistant?|Trợ lý văn phòng|nguoi
+A|Gần như vậy, với việc như gom số liệu từ nhiều tệp thành báo cáo, hay soạn bài trình chiếu từ ghi chú. Nhưng em vẫn là người duyệt cuối.|Pretty much, for things like pulling data from many files into a report, or turning notes into slides. But you're still the final reviewer.|Em duyệt cuối|tay
+@Lý do 5: nối với công cụ khác
+Q|Lý do thứ năm?|Fifth reason?|Lý do thứ năm|cau-thang
+A|Kết nối. Claude nối được với nhiều dịch vụ như lịch, email, ổ lưu trữ, công cụ quản lý công việc, qua một chuẩn mở tên MCP do chính Anthropic khởi xướng.|Connections. Claude connects to services like calendar, email, storage, task tools, via an open standard called MCP that Anthropic started.|Chuẩn kết nối MCP|dia-cau
+A|Chuẩn này giờ nhiều hãng khác cũng dùng. Lợi ích là một công cụ viết theo chuẩn có thể nối với nhiều trợ lý AI khác nhau.|Many other companies now use this standard too. The benefit: one tool built to the standard connects to many AI assistants.|Nhiều hãng cùng dùng|tay
+Q|Nối nhiều vậy có sợ lộ dữ liệu không anh?|Isn't connecting so much a data risk?|Có sợ lộ dữ liệu|khien
+A|Có, và em nên cẩn thận. Chỉ nối những gì cần, xem kỹ quyền nó xin, và với tài khoản công ty thì hỏi người quản trị trước.|Yes, be careful. Connect only what you need, review the permissions, and ask your admin first for company accounts.|Chỉ nối thứ cần|khien
+@Một ngày làm việc với Claude
+Q|Anh kể thử một ngày làm việc thật dùng Claude xem nó ra sao.|Walk me through a real workday with Claude.|Một ngày làm việc|dong-ho
+A|Sáng, chị trưởng phòng mở dự án của phòng, nhờ Claude đọc ba email khách gửi đêm qua và soạn nháp trả lời theo bảng giá trong dự án.|Morning: the manager opens her team project, asks Claude to read three overnight client emails and draft replies using the price list.|Buổi sáng: email|trang
+A|Chị sửa vài chữ rồi gửi.|She edits a few words and sends.|Buổi sáng: email|trang
+A|Trưa, chị đưa bảng doanh số tháng, nhờ Claude tính tăng giảm từng mặt hàng và vẽ biểu đồ. Chị kiểm lại hai con số tổng bằng bảng tính gốc.|Noon: she uploads monthly sales, asks Claude for item-level changes and a chart. She checks two totals against the original spreadsheet.|Buổi trưa: số liệu|bieu-do
+A|Chiều, chị nhờ Claude biến ghi chú cuộc họp thành bài trình chiếu mười trang để báo cáo sếp. Chị sắp lại thứ tự, thêm hai ý của mình.|Afternoon: she turns meeting notes into a ten-slide deck for her boss. She reorders slides and adds two of her own points.|Chiều: trình chiếu|trang
+Q|Nghe thì nhanh, nhưng chị ấy vẫn sửa và kiểm mỗi bước.|Sounds fast, but she still edits and checks each step.|Vẫn sửa và kiểm|khien
+A|Chính xác, và đó là cách dùng đúng. AI làm phần nháp tốn sức, người làm phần quyết định và chịu trách nhiệm. Thời gian tiết kiệm nằm ở phần nháp.|Exactly, and that's the right way. AI does the laborious drafting; the human decides and is accountable. Time is saved on the drafts.|Người quyết định|nguoi
+@Bộ nhớ và chỉ dẫn riêng
+Q|Claude có nhớ em là ai qua các lần chat không anh?|Does Claude remember me across chats?|Claude có nhớ không|chip-ai
+A|Có phần bộ nhớ em bật hoặc tắt được, và xem, sửa, xóa từng thứ nó nhớ.|There's memory you can turn on or off, and view, edit, delete.|Bộ nhớ bật tắt được|trang
+A|Ngoài ra có chỉ dẫn riêng để dặn cách trả lời, như ngắn gọn, xưng em gọi anh.|There are also custom instructions for answer style, like brevity or Vietnamese address forms.|Bộ nhớ bật tắt được|trang
+A|Mẹo hay là để thông tin chung trong chỉ dẫn, còn tài liệu theo việc thì để trong dự án. Như vậy không bị lẫn chuyện công ty với chuyện riêng.|A good tip: general info in instructions, task documents in projects. That keeps work and personal matters separate.|Chung và theo việc|cau-thang
+Q|Thế có nên để nó nhớ thông tin khách hàng không anh?|Should it remember customer information?|Nhớ thông tin khách?|khien
+A|Không nên với tài khoản cá nhân. Thông tin khách để trong gói doanh nghiệp có quản trị, và chỉ đưa phần cần cho việc đang làm.|Not on personal accounts. Keep customer info in a managed business plan, and only share what the current task needs.|Không để ở nick riêng|khien
+@Điểm yếu nói thật
+Q|Vậy Claude có điểm yếu gì anh?|So what are Claude's weaknesses?|Điểm yếu|bieu-do
+A|Thứ nhất là giới hạn lượt dùng. Người dùng nhiều, nhất là lập trình cả ngày, hay than chạm giới hạn của gói thường và phải lên gói đắt hơn.|First, usage limits. Heavy users, especially all-day coders, often complain about hitting limits on the standard plan and upgrading.|Giới hạn lượt dùng|dong-ho
+A|Thứ hai, tạo ảnh không phải thế mạnh của Claude. Nếu việc của em là làm hình nhiều, ChatGPT hay Gemini có công cụ tạo ảnh mạnh hơn.|Second, image generation isn't Claude's strength. If you make lots of images, ChatGPT or Gemini have stronger image tools.|Tạo ảnh chưa mạnh|cua
+A|Thứ ba, nếu công ty em sống trong Gmail và Google Drive, Gemini nằm sẵn ở đó, tiện hơn. Chuyển hãng chỉ vì người khác chuyển là sai lý do.|Third, if your company lives in Gmail and Google Drive, Gemini is already there and more convenient. Switching because others did is the wrong reason.|Đừng theo phong trào|nguoi
+@Giá các gói
+Q|Giá Claude bao nhiêu anh?|How much is Claude?|Giá Claude|tien
+A|Có bản miễn phí giới hạn. Gói Pro khoảng 20 đô một tháng, rẻ hơn chút nếu trả theo năm.|There's a limited free tier. Pro is about 20 dollars a month, slightly less yearly.|Các gói từ miễn phí|tien
+A|Gói Max khoảng 100 đô và Ultra khoảng 200 đô cho người dùng rất nhiều.|Max is about 100 and Ultra about 200 for heavy users.|Các gói từ miễn phí|tien
+A|Đó là giá đọc đầu tháng 12 năm 2026, ở Việt Nam có thể khác do thuế. Lời khuyên: dùng bản miễn phí một tuần với việc thật rồi mới trả tiền.|Those are early December 2026 prices; Vietnam may differ due to tax. Advice: use the free tier for a week on real work before paying.|Thử một tuần rồi trả|dong-ho
+@Chuyển sang thế nào cho êm
+Q|Nếu em quyết chuyển thì làm sao cho êm anh?|If I decide to switch, how do I do it smoothly?|Chuyển cho êm|cua
+A|Bước một, chép chỉ dẫn riêng em từng ghi bên ChatGPT sang phần cài đặt của Claude. Bước hai, gom tài liệu hay dùng vào một dự án.|Step one, copy your custom instructions from ChatGPT into Claude's settings. Step two, gather frequently used documents into a project.|Chép dặn, gom tệp|trang
+A|Bước ba, đừng hủy gói cũ ngay. Dùng song song một tháng, việc nào bên nào làm tốt hơn thì ghi lại. Cuối tháng mới quyết.|Step three, don't cancel your old plan right away. Run both for a month, note which does each task better. Decide at month's end.|Song song một tháng|dong-ho
+Q|Có khi nào em nên giữ cả hai không?|Should I ever keep both?|Giữ cả hai?|tay
+A|Có, nếu việc của em vừa viết vừa làm hình nhiều. Nhưng phần lớn người dùng chỉ cần một gói chính, bản miễn phí bên còn lại để so chéo.|Yes, if you both write and make lots of images. But most need one main plan, with the other's free tier for cross-checking.|Một gói chính đủ|tien
+@Dùng cho doanh nghiệp
+Q|Công ty nhỏ có nên dùng Claude cho cả nhóm không anh?|Should a small company use Claude for the whole team?|Cả nhóm dùng Claude|toa-nha
+A|Có gói nhóm và doanh nghiệp, với cam kết không dùng dữ liệu để huấn luyện và có trang quản trị. Hợp với công ty có nhiều tài liệu, quy trình cần làm theo.|There are team and enterprise plans, with a no-training commitment and admin controls. Good for companies with many documents and processes.|Gói nhóm, doanh nghiệp|toa-nha
+A|Nhưng mua gói chỉ là bước đầu. Cái khó là dạy nhân viên dùng đúng, dựng sẵn dự án cho từng phòng, và có người chịu trách nhiệm kiểm kết quả.|But buying is just step one. The hard part is training staff, setting up projects per department, and having someone accountable for checking output.|Mua gói mới là đầu|cau-thang
+@Kết
+Q|Tóm lại: người ta chuyển sang Claude vì viết dài tự nhiên, lập trình mạnh, làm việc với tệp và dự án tốt, giờ làm được nhiều việc trong một khung chat.|Recap: people switch for natural long writing, strong coding, good file and project work, and now multi-step work in one chat.|Tóm lại|trang
+A|Nhưng nó có giới hạn lượt dùng và tạo ảnh chưa mạnh. Chọn theo việc của em, dùng song song một tháng rồi mới quyết.|But it has usage limits and weaker image generation. Choose by your work, run both for a month, then decide.|Chọn theo việc của em|muc-tieu
+Q|Doanh nghiệp muốn dựng sẵn dự án AI cho từng phòng ban thì nhờ ai anh?|Who helps businesses set up AI projects per department?|Dựng AI cho phòng ban|toa-nha
+A|CoreSol giúp doanh nghiệp dựng trợ lý AI cho từng phòng, gom tài liệu đúng chỗ, dạy nhân viên dùng và có bước kiểm kết quả. Tìm CoreSol nha.|CoreSol builds per-department AI assistants, organizes documents, trains staff and adds review steps. Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình thử NotebookLM, trợ lý nghiên cứu chỉ nói điều có trong tài liệu. Hẹn gặp lại.|Next: NotebookLM, the research assistant that only says what's in your documents. See you.|Hẹn tập sau|tay

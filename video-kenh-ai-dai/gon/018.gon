@@ -1,0 +1,103 @@
+!so_de=18
+!phong_cach=06-tro-choi-dien-tu
+!phu=05-ban-ve-ky-thuat,09-giao-dien-ung-dung
+!tren=TRỢ LÝ AI CHẠY 24/7
+!duoi=BÊN TRONG VÒNG LẶP TÁC TỬ
+!kiem=ReAct (Yao và cộng sự, 10/2022): mô hình xen kẽ suy nghĩ và hành động, đọc kết quả rồi làm tiếp|https://arxiv.org/abs/2210.03629
+!kiem=Anthropic, Building effective agents (12/2024): tác tử là mô hình dùng công cụ trong vòng lặp, dựa vào phản hồi từ môi trường; khuyên bắt đầu từ quy trình đơn giản|https://www.anthropic.com/engineering/building-effective-agents
+!kiem=Báo cáo bảo mật 2026 về trợ lý cá nhân mã mở bị lộ cổng điều khiển và kỹ năng độc (kiểm nguồn cụ thể trước khi dựng)|https://genai.owasp.org/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu tên dự án trợ lý mã mở cụ thể (OpenClaw, Hermes...) trong lời thoại vì tình trạng và lỗ hổng thay đổi nhanh; kiểm lại 12/2026 nếu muốn thêm. Ví dụ là minh họa.
+@Mở đầu
+Q|Anh ơi, em thấy người ta khoe trợ lý AI tự làm việc suốt đêm: trả lời tin nhắn, dọn hộp thư, sáng ra báo cáo. Thật không anh?|People brag about AI assistants working all night: replying, cleaning inboxes, reporting in the morning. Real?|Làm suốt đêm thật?|dong-ho
+A|Thật, nhưng không thần kỳ như quảng cáo. Bên trong chỉ là một vòng lặp rất đơn giản, lặp đi lặp lại.|Real, but less magical than advertised. Inside is a very simple loop, repeated.|Một vòng lặp|cau-thang
+Q|Vòng lặp gì anh?|What loop?|Vòng lặp gì|bong-den
+A|Bốn bước: nghĩ, làm, kiểm, rồi làm tiếp. Hôm nay mình mở một vòng ra xem từng bước, và xem nó hỏng ở đâu.|Four steps: think, act, check, continue. Today we open one loop, step by step, and see where it breaks.|Nghĩ, làm, kiểm, tiếp|muc-tieu
+A|Hiểu vòng lặp này, em sẽ biết nên giao cho trợ lý việc gì, và việc gì tuyệt đối đừng giao.|Understand this loop and you'll know what to hand an assistant, and what never to.|Giao gì, cấm gì|khien
+@Chatbot và tác tử
+Q|Tác tử khác chatbot chỗ nào anh?|How is an agent different from a chatbot?|Khác chatbot|chip-ai
+A|Chatbot hỏi một câu, đáp một câu, rồi đứng chờ em. Tác tử nhận một mục tiêu, rồi tự đi nhiều bước cho tới khi xong.|A chatbot answers one question and waits. An agent takes a goal and goes through many steps until done.|Nhận mục tiêu|muc-tieu
+A|Ví dụ: chatbot giúp em viết một email. Tác tử thì tự đọc hộp thư, chọn email cần trả lời, soạn, xếp lịch, rồi báo em.|A chatbot helps write one email. An agent reads the inbox, picks what needs replies, drafts, schedules, then reports.|Tự đi nhiều bước|dien-thoai
+Q|Như khác nhau giữa người tư vấn và người làm thuê trọn gói.|Like a consultant versus a full-service contractor.|Tư vấn và làm trọn|nguoi
+A|Ví dụ hay. Nhưng người làm trọn gói cần được giao việc rõ, cần đồ nghề, và cần người nghiệm thu.|Good analogy. But a contractor needs a clear brief, tools, and someone to sign off.|Giao rõ, nghiệm thu|ghim
+@Bước một: nghĩ
+Q|Vòng lặp bắt đầu bằng nghĩ. Nghĩ cái gì anh?|The loop starts with thinking. About what?|Nghĩ cái gì|bong-den
+A|Mô hình đọc mục tiêu, đọc những gì đã làm, rồi tự hỏi: bước tiếp theo nên làm gì?|The model reads the goal and what's been done, then asks: what's the next step?|Bước tiếp là gì|trang
+A|Ví dụ mục tiêu: dọn hộp thư sáng nay. Nó nghĩ: trước hết phải lấy danh sách email chưa đọc.|Say the goal is clean up this morning's inbox. It thinks: first, get the unread list.|Lấy danh sách trước|ghim
+Q|Nó có lập kế hoạch cả buổi luôn không anh?|Does it plan the whole session?|Lập kế hoạch cả buổi?|cau-thang
+A|Nhiều tác tử viết kế hoạch ngắn trước, rồi sửa dần khi gặp chuyện bất ngờ. Kế hoạch cứng quá thì hỏng khi thực tế khác dự kiến.|Many write a short plan first, then adjust when surprises come. Rigid plans break when reality differs.|Kế hoạch mềm|bieu-do
+@Bước hai: làm
+Q|Rồi tới bước làm.|Then act.|Bước làm|tay
+A|Mô hình chọn một công cụ và viết yêu cầu: lấy hai mươi email chưa đọc mới nhất. Phần mềm bên ngoài thực hiện giùm.|The model picks a tool and writes a request: fetch the twenty newest unread emails. Outside software carries it out.|Chọn công cụ|chip-ai
+A|Công cụ có thể là đọc email, tìm web, mở tệp, chạy mã, gửi tin nhắn. Mỗi lần chỉ làm một việc nhỏ.|Tools can read email, search the web, open files, run code, send messages. One small action at a time.|Mỗi lần một việc|pin
+Q|Sao không làm một phát hết luôn anh?|Why not do it all at once?|Sao không làm một phát|ten-lua
+A|Vì mỗi bước phải nhìn kết quả bước trước mới biết làm gì tiếp. Như nấu ăn phải nếm rồi mới nêm.|Each step needs the previous result to decide the next. Like cooking: taste before seasoning.|Nếm rồi mới nêm|tim
+@Bước ba: kiểm
+Q|Kiểm là kiểm cái gì anh?|What does checking mean?|Kiểm cái gì|khien
+A|Kết quả công cụ quay về, mô hình đọc nó. Có hai mươi email đây. Có cái lỗi không? Có cái lạ không? Đã gần mục tiêu chưa?|The tool result returns and the model reads it. Twenty emails here. Any errors? Anything odd? Closer to the goal?|Đọc kết quả|trang
+A|Đây là bước quan trọng nhất và hay bị làm ẩu nhất. Tác tử tốt kiểm kỹ. Tác tử dở thấy có kết quả là tưởng xong.|This is the most important step and the most often rushed. Good agents check carefully; bad ones assume success.|Bước hay ẩu nhất|khien
+Q|Kiểm bằng cách nào cho chắc anh?|How to check reliably?|Kiểm cho chắc|muc-tieu
+A|Tốt nhất là có tiêu chí rõ từ đầu. Ví dụ: mỗi email phải được gắn đúng một nhãn. Đếm thử là biết xong chưa.|Best is clear criteria upfront. Like: every email gets exactly one label. Count to verify.|Tiêu chí rõ|bieu-do
+@Bước bốn: làm tiếp
+Q|Rồi làm tiếp là quay lại bước một?|And continue means back to step one?|Quay lại bước một|cau-thang
+A|Đúng. Mô hình nghĩ tiếp: email này là khách hỏi giá, cần soạn trả lời. Rồi làm, rồi kiểm, cứ thế từng vòng.|Yes. It thinks: this one's a price question, needs a reply. Act, check, loop again.|Từng vòng|cau-thang
+A|Một việc vừa phải có thể mất vài chục vòng. Mỗi vòng là một lần gọi mô hình, tốn token và thời gian.|A moderate task may take dozens of loops. Each is a model call, costing tokens and time.|Vài chục vòng|tien
+Q|Khi nào thì nó dừng anh?|When does it stop?|Khi nào dừng|dong-ho
+A|Khi nó tự thấy đạt mục tiêu, khi hết số vòng cho phép, hoặc khi gặp chuyện cần hỏi người. Ba cái phanh này phải có đủ.|When it judges the goal met, when it hits the loop limit, or when it needs a human. All three brakes are required.|Ba cái phanh|khien
+@Trí nhớ của tác tử
+Q|Chạy cả đêm vài trăm vòng thì nó có nhớ hết không anh?|Hundreds of loops overnight, does it remember everything?|Nhớ hết không|chip-ai
+A|Không nhớ hết được. Mỗi vòng thêm kết quả vào ngữ cảnh. Tới lúc đầy cửa sổ thì phải tóm tắt hoặc bỏ bớt.|It can't. Each loop adds results to context. When the window fills, it must summarize or drop things.|Đầy thì tóm tắt|cua
+A|Tác tử tốt ghi sổ tay riêng: đã làm gì, còn gì, lưu ý gì. Vòng sau đọc sổ tay thay vì đọc lại mọi thứ.|Good agents keep a notebook: done, remaining, caveats. The next loop reads it instead of everything.|Ghi sổ tay riêng|trang
+Q|Như ca đêm bàn giao cho ca sáng.|Like a night shift handing over to the morning shift.|Bàn giao ca|nguoi
+A|Đúng vậy. Sổ bàn giao viết rõ thì ca sau làm tiếp trơn tru. Viết ẩu thì ca sau làm lại từ đầu hoặc làm trùng.|Exactly. A clear handover lets the next shift continue smoothly. A sloppy one means redoing or duplicating work.|Sổ bàn giao rõ|ghim
+@Chạy suốt đêm thì sao
+Q|Vậy chạy hai mươi tư trên bảy là sao anh?|So how does 24/7 work?|Chạy 24/7|dong-ho
+A|Là đặt lịch cho vòng lặp tự thức dậy. Mỗi giờ một lần, hoặc khi có email mới, khi có đơn hàng mới thì chạy.|Schedule the loop to wake up: hourly, or when a new email or order arrives.|Đặt lịch thức dậy|dong-ho
+A|Nó cần một máy chạy liên tục, trên máy chủ thuê hoặc máy để ở nhà, cùng quyền truy cập các công cụ.|It needs an always-on machine, rented server or home computer, with tool access.|Máy chạy liên tục|may
+Q|Ngủ dậy có kết quả, nghe sướng thật.|Waking up to results sounds great.|Ngủ dậy có kết quả|mat-troi
+A|Sướng nếu làm đúng. Nhưng không ai canh nghĩa là sai cũng không ai thấy. Một lỗi nhỏ lặp lại cả đêm thành lỗi to.|Great if done right. But unsupervised means mistakes go unseen. A small error repeated all night becomes a big one.|Sai cả đêm|khien
+@Tiền một đêm
+Q|Chạy một đêm tốn bao nhiêu tiền anh?|How much does one night cost?|Tốn bao nhiêu|tien
+A|Tùy số vòng và mô hình. Mỗi vòng đọc lại cả ngữ cảnh, nên càng về cuối đêm mỗi vòng càng đắt.|Depends on loops and model. Each loop rereads context, so later loops cost more.|Càng về cuối càng đắt|bieu-do
+A|Luôn đặt trần chi phí: hết hạn mức thì dừng và báo. Đừng để sáng ra mới thấy hóa đơn.|Always set a spending cap: stop and alert at the limit. Don't discover the bill in the morning.|Đặt trần chi phí|khien
+Q|Có cách nào giảm không anh?|Any way to reduce it?|Giảm chi phí|muc-tieu
+A|Dùng mô hình nhỏ cho bước dễ như phân loại, mô hình lớn chỉ cho bước khó. Và giữ sổ tay gọn để mỗi vòng đọc ít hơn.|Use small models for easy steps like sorting, big ones only for hard steps. Keep the notebook lean.|Nhỏ dễ, lớn khó|chip-ai
+@Những kiểu hỏng hay gặp
+Q|Tác tử hay hỏng kiểu gì anh?|How do agents typically fail?|Hỏng kiểu gì|khien
+A|Một: lặp vô tận. Cứ thử một cách sai, lỗi, rồi thử lại y vậy, cả trăm lần, đốt tiền token.|One: infinite loops. Trying the same wrong approach a hundred times, burning tokens.|Lặp vô tận|tien
+A|Hai: lạc đề. Đang dọn hộp thư, thấy một email thú vị, rồi đi làm việc khác không ai giao.|Two: drifting. Cleaning the inbox, spots an interesting email, wanders off to unassigned work.|Lạc đề|sao
+A|Ba: tưởng xong. Báo cáo đã xử lý hết trong khi mới làm được một nửa.|Three: false completion. Reports everything done when only half is.|Tưởng xong|khien
+Q|Nghe giống nhân viên mới quá anh.|Sounds just like a new hire.|Như nhân viên mới|nguoi
+A|Rất giống. Nên cách quản cũng giống: giao rõ, giới hạn quyền, kiểm kết quả, đọc nhật ký làm việc.|Very. So manage it the same: clear briefs, limited permissions, check results, read the work log.|Quản như nhân viên|tay
+@Bảo mật khi chạy một mình
+Q|Chạy một mình suốt đêm thì có nguy hiểm gì về bảo mật không anh?|Any security risks running alone overnight?|Nguy hiểm bảo mật|khien
+A|Có, và đây là chỗ nhiều người bỏ qua. Tác tử đọc email lạ, trang web lạ. Trong đó có thể giấu lời nhắn dụ nó làm bậy.|Yes, often ignored. Agents read unknown emails and pages that may hide instructions luring them astray.|Lời nhắn giấu|khien
+A|Năm 2026 đã có báo cáo về trợ lý mã mở chạy trên máy cá nhân bị để lộ ra mạng, hoặc cài phải kỹ năng độc.|This year saw many cases of open-source personal assistants exposed to the internet or installing malicious skills.|Đã có vụ thật|khien
+Q|Vậy phải làm sao anh?|So what to do?|Phải làm sao|muc-tieu
+A|Chạy trong máy riêng, tách khỏi dữ liệu quan trọng. Chỉ cấp quyền đúng việc. Việc gửi ra ngoài, chi tiền, xóa thì để người duyệt sáng hôm sau.|Run it on a separate machine, away from critical data. Minimal permissions. Sending out, spending, deleting wait for morning approval.|Để người duyệt|khien
+A|Và đừng bao giờ mở cổng điều khiển tác tử ra internet mà không khóa. Đó là cửa sau cho kẻ xấu.|And never expose the agent's control panel to the internet unlocked. That's a back door for attackers.|Khóa cổng điều khiển|cua
+@Nhiều tác tử phối hợp
+Q|Có khi nào người ta cho nhiều tác tử làm chung không anh?|Do people run several agents together?|Nhiều tác tử|toa-nha
+A|Có. Một tác tử trưởng chia việc, mấy tác tử con làm từng phần song song, rồi trưởng gom lại.|Yes. A lead agent splits the work, sub-agents handle parts in parallel, and the lead merges results.|Trưởng và con|cau-thang
+A|Hợp với việc chia được, như nghiên cứu nhiều nguồn cùng lúc. Nhanh hơn, nhưng tốn token gấp nhiều lần.|Good for divisible work, like researching many sources at once. Faster, but many times the tokens.|Nhanh mà tốn|tien
+Q|Có rủi ro gì thêm không anh?|Any extra risks?|Rủi ro thêm|khien
+A|Bàn giao giữa các tác tử dễ rơi rớt thông tin. Tác tử con hiểu sai đề thì trưởng gom lại một đống sai.|Handoffs between agents drop information. If a sub-agent misreads the brief, the lead merges a pile of errors.|Rơi rớt khi bàn giao|khien
+A|Nên bắt đầu với một tác tử làm tốt đã. Chỉ chia nhiều khi một mình thật sự quá chậm.|Start with one agent doing well. Split only when one is genuinely too slow.|Một tác tử trước|muc-tieu
+@Giao việc gì cho tác tử
+Q|Vậy việc nào nên giao cho tác tử chạy đêm anh?|So what jobs suit overnight agents?|Giao việc gì|muc-tieu
+A|Việc lặp lại, có tiêu chí rõ, làm sai không mất tiền ngay. Ví dụ: gắn nhãn email, tóm tắt báo cáo, soạn nháp trả lời, kiểm tồn kho.|Repetitive, clear criteria, mistakes not instantly costly. Like labeling email, summarizing reports, drafting replies, checking stock.|Lặp lại, tiêu chí rõ|bieu-do
+A|Đầu ra là bản nháp để người xem buổi sáng, chứ không phải hành động đã gửi đi.|Output is drafts for morning review, not actions already sent.|Đầu ra là bản nháp|trang
+Q|Còn việc nào tuyệt đối đừng giao?|And what never to hand over?|Tuyệt đối đừng giao|khien
+A|Chuyển tiền, ký hợp đồng, đăng bài thay thương hiệu, trả lời khiếu nại nặng, xóa dữ liệu. Sai một lần là khó gỡ.|Transferring money, signing contracts, posting as the brand, handling serious complaints, deleting data. One mistake is hard to undo.|Sai là khó gỡ|tien
+@Bắt đầu từ nhỏ
+Q|Doanh nghiệp nhỏ muốn thử thì bắt đầu sao anh?|How should a small business start?|Bắt đầu sao|cua-hang
+A|Đừng dựng tác tử làm mọi thứ. Chọn một việc, chạy ban ngày có người ngồi xem một tuần. Ổn rồi mới cho chạy đêm.|Don't build an everything-agent. Pick one task, run it by day with someone watching for a week. Then go overnight.|Một việc, một tuần|dong-ho
+A|Nhiều khi một quy trình cố định, các bước định sẵn, lại tốt hơn tác tử tự do. Rẻ hơn, dễ đoán hơn, dễ sửa hơn.|Often a fixed workflow with set steps beats a free agent. Cheaper, more predictable, easier to fix.|Quy trình cố định|cau-thang
+Q|Tức là đừng thấy tác tử hot mà dùng cho mọi thứ.|So don't use agents for everything just because they're hot.|Đừng chạy trào lưu|sao
+A|Đúng. Chỉ dùng tác tử khi các bước thật sự không đoán trước được. Còn lại, quy trình cố định là đủ.|Right. Use agents only when steps truly can't be predicted. Otherwise, a fixed workflow is enough.|Khi nào cần tác tử|bong-den
+@Kết
+Q|Tóm lại: tác tử là vòng lặp nghĩ, làm, kiểm, làm tiếp, có ba cái phanh, và có thể đặt lịch chạy suốt đêm.|Recap: an agent loops think, act, check, continue, has three brakes, and can be scheduled overnight.|Tóm lại|ghim
+A|Hay hỏng kiểu lặp vô tận, lạc đề, tưởng xong. Chạy một mình thì giữ quyền chặt, đầu ra là bản nháp, việc chi tiền phải có người duyệt.|Fails by looping, drifting, false completion. Alone, keep permissions tight, output drafts, and approve spending.|Quyền chặt, bản nháp|khien
+Q|Doanh nghiệp muốn có trợ lý chạy đêm mà an toàn thì nhờ ai anh?|Who helps a business run a safe overnight assistant?|Trợ lý đêm an toàn|toa-nha
+A|CoreSol giúp chọn việc hợp để giao, dựng vòng lặp có phanh, cấp quyền tối thiểu, và gắn bước duyệt buổi sáng. Tìm CoreSol nha.|CoreSol picks suitable tasks, builds loops with brakes, minimal permissions, and a morning review step. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình kể mười cách kẻ xấu tấn công chatbot, để em biết đường phòng. Hẹn gặp lại.|Next: ten ways attackers hit chatbots, so you can defend. See you.|Hẹn tập sau|tay

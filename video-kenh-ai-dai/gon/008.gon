@@ -1,0 +1,95 @@
+!so_de=8
+!phong_cach=15-ky-thuat-3d
+!phu=05-ban-ve-ky-thuat,08-du-lieu-ban-do
+!tren=MỘT CÂU TRẢ LỜI
+!duoi=TỐN NHỮNG GÌ
+!kiem=Google 08/2025: một câu nhắc văn bản trung vị trong ứng dụng Gemini tốn khoảng 0,24 Wh điện và 0,26 ml nước|https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference
+!kiem=OpenAI (Sam Altman, 06/2025): một câu hỏi ChatGPT trung bình khoảng 0,34 Wh|https://blog.samaltman.com/the-gentle-singularity
+!kiem=Bộ nhớ đệm khóa và giá trị (KV cache), gom lô (batching), và giảm giá đầu vào được lưu đệm (prompt caching) là kỹ thuật phục vụ phổ biến; giá đầu vào lưu đệm rẻ hơn đầu vào thường|https://platform.openai.com/docs/guides/prompt-caching
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Số điện là số hãng tự công bố, trung vị hoặc trung bình, không áp cho mọi loại câu hỏi. Đường đi của câu hỏi là mô tả đơn giản hóa. Không nêu giá cụ thể.
+@Mở đầu
+Q|Anh ơi, em gõ một câu hỏi trên điện thoại, vài giây là có câu trả lời. Trong mấy giây đó có chuyện gì xảy ra vậy anh?|I type a question on my phone and get an answer in seconds. What happens in those seconds?|Mấy giây đó ra sao|dien-thoai
+A|Nhiều chuyện lắm. Câu hỏi của em bay qua nửa vòng trái đất, vào một tòa nhà đầy chip, rồi được viết trả lời từng mẩu một.|A lot. Your question flies across the globe into a building full of chips, and an answer is written piece by piece.|Bay vào tòa nhà chip|dia-cau
+Q|Nghe như phim khoa học viễn tưởng.|Sounds like science fiction.|Như phim viễn tưởng|ten-lua
+A|Hôm nay mình đi theo đúng một câu hỏi, từ ngón tay em tới trung tâm dữ liệu rồi quay về. Xem nó tốn những gì: thời gian, bộ nhớ, và tiền điện.|Today we follow one question from your finger to a data center and back, and see what it costs: time, memory, power.|Theo một câu hỏi|cau-thang
+@Chặng một: rời điện thoại
+Q|Bắt đầu từ lúc em bấm gửi nha anh.|Start from when I hit send.|Bấm gửi|tay
+A|Câu hỏi được mã hóa, gửi qua mạng tới máy chủ của hãng. Chặng này thường chỉ tốn vài phần mười giây.|The question is encrypted and sent to the provider's servers. Usually a few tenths of a second.|Mã hóa và gửi|khien
+A|Máy chủ đầu tiên không trả lời. Nó kiểm em là ai, gói gì, còn lượt không, câu hỏi có vi phạm gì không.|The first server doesn't answer. It checks who you are, your plan, your quota, and safety.|Kiểm trước khi vào|khien
+Q|Như bảo vệ ở cổng.|Like a security guard at the gate.|Bảo vệ cổng|nguoi
+A|Đúng. Qua cổng rồi, câu hỏi được gắn thêm hướng dẫn hệ thống của hãng, lịch sử trò chuyện, tài liệu em đính kèm.|Right. Past the gate, it's bundled with the system instructions, chat history, and your attachments.|Gắn thêm ngữ cảnh|trang
+A|Rồi tất cả được cắt thành token. Câu hỏi ba dòng của em có khi thành vài ngàn token, vì kèm cả lịch sử phía trước.|Then everything becomes tokens. Your three-line question may be thousands of tokens, with history included.|Thành vài ngàn token|ghim
+@Tòa nhà chip trông ra sao
+Q|Cái tòa nhà đầy chip đó trông thế nào anh?|What does that chip building look like?|Tòa nhà chip|toa-nha
+A|Là những dãy tủ máy dài hun hút. Mỗi tủ chứa nhiều máy chủ, mỗi máy chủ gắn vài con chip AI nối chặt với nhau.|Long rows of racks. Each holds servers, each server has several tightly linked AI chips.|Dãy tủ máy|toa-nha
+A|Một mô hình lớn thường không vừa một chip. Nó được chia ra chạy trên nhiều chip cùng lúc, chip này chuyền kết quả cho chip kia.|A big model rarely fits one chip. It's split across many, passing results to each other.|Chia trên nhiều chip|chip-ai
+Q|Chạy vậy chắc nóng lắm.|That must get hot.|Chắc nóng lắm|mat-troi
+A|Rất nóng. Nên tòa nhà tốn thêm điện và nước để làm mát. Nhiều nơi giờ dùng nước chảy sát chip thay vì quạt gió.|Very. So buildings use extra power and water for cooling. Many now run liquid right against the chips.|Làm mát bằng nước|khien
+A|Các hãng hay đặt tòa nhà gần nguồn điện rẻ và ổn định. Vì điện là khoản chi lớn nhất sau tiền mua chip.|Firms site them near cheap, stable power. Power is the biggest cost after the chips.|Gần nguồn điện rẻ|bong-den
+@Vì sao lúc nhanh lúc chậm
+Q|Sao có hôm chatbot trả lời nhanh, có hôm chậm rì vậy anh?|Why is it fast some days and crawling others?|Lúc nhanh lúc chậm|dong-ho
+A|Ba lý do hay gặp. Một: giờ cao điểm, lô đông người, mỗi người được chia ít sức chip hơn.|Three common reasons. One: rush hour, crowded batches, less chip per person.|Giờ cao điểm|nguoi
+A|Hai: em đang ở cuộc trò chuyện rất dài, đầu vào nặng. Ba: em đang dùng mô hình lớn hoặc chế độ suy nghĩ lâu.|Two: a very long chat, heavy input. Three: a big model or long-thinking mode.|Chat dài, mô hình lớn|trang
+Q|Vậy em có cách nào cho nhanh hơn không?|Any way to speed it up?|Cho nhanh hơn|ten-lua
+A|Mở cuộc mới, chọn mô hình nhanh cho việc dễ, và tránh giờ mọi người cùng dùng nếu việc không gấp.|Start fresh, pick a fast model for easy tasks, and avoid peak hours if it's not urgent.|Ba cách cho nhanh|tay
+A|Với doanh nghiệp, việc không gấp như tóm tắt cả ngàn tài liệu, có thể gửi theo kiểu xử lý lô qua đêm. Nhiều hãng giảm giá cho kiểu này.|For businesses, non-urgent jobs like summarizing thousands of docs can go as overnight batches. Many providers discount this.|Xử lý lô qua đêm|dong-ho
+@Chặng hai: xếp hàng vào chip
+Q|Rồi nó vào chip luôn hả anh?|Then straight into the chip?|Vào chip luôn?|chip-ai
+A|Phải xếp hàng chút. Một bộ chip phục vụ cùng lúc rất nhiều người. Bộ điều phối gom nhiều câu hỏi vào chung một lô.|It queues a bit. One chip group serves many people at once. A scheduler batches many questions together.|Gom thành lô|toa-nha
+Q|Sao không làm từng người cho nhanh anh?|Why not one at a time, faster?|Sao không làm lẻ|dong-ho
+A|Vì chip AI tính rất nhanh, nhưng lấy dữ liệu từ bộ nhớ thì chậm hơn. Làm một người thì chip ngồi chờ nhiều.|AI chips compute fast but fetch memory slower. With one person, the chip mostly waits.|Chip ngồi chờ|chip-ai
+A|Gom lô giống xe buýt: chạy một chuyến chở bốn mươi người thay vì bốn mươi chuyến taxi. Rẻ hơn rất nhiều.|Batching is like a bus: one trip for forty instead of forty taxis. Far cheaper.|Như xe buýt|xe-dien
+Q|Vậy giờ cao điểm thì phải chờ lâu hơn?|So rush hour means longer waits?|Giờ cao điểm|dong-ho
+A|Có. Đó là lúc em thấy chatbot chậm, hoặc báo quá tải. Hãng phải cân giữa chi phí và tốc độ.|Yes. That's when it's slow or says overloaded. Providers balance cost and speed.|Cân tiền và tốc độ|bieu-do
+@Chặng ba: đọc câu hỏi
+Q|Vào chip rồi thì làm gì trước anh?|What happens first in the chip?|Vào chip làm gì|chip-ai
+A|Đọc toàn bộ đầu vào một lượt. Mọi token của em đi qua hàng chục lớp chú ý cùng lúc. Bước này gọi là nạp trước.|It reads all input at once. Every token goes through dozens of attention layers in parallel. This is called prefill.|Nạp trước|cau-thang
+A|Nạp trước tốn sức tính nhiều, nhưng chạy song song nên khá nhanh. Đầu vào càng dài, bước này càng lâu.|Prefill is compute-heavy but parallel, so fairly fast. Longer input takes longer.|Đầu vào dài thì lâu|dong-ho
+Q|Đó là lý do dán tài liệu dài thì phải chờ chữ đầu tiên lâu?|That's why long documents delay the first word?|Chờ chữ đầu tiên|trang
+A|Chính xác. Thời gian tới chữ đầu tiên phụ thuộc phần lớn vào độ dài đầu vào.|Exactly. Time to the first word depends mostly on input length.|Thời gian chữ đầu|dong-ho
+@Bộ nhớ đệm
+Q|Đọc xong thì nó nhớ cái đã đọc ở đâu anh?|Where does it keep what it read?|Nhớ ở đâu|chip-ai
+A|Ở một vùng gọi là bộ nhớ đệm khóa và giá trị. Mỗi token đã đọc để lại một dấu vết tính sẵn trong đó.|In the key-value cache. Each token read leaves a precomputed trace there.|Bộ nhớ đệm|ghim
+A|Khi viết chữ mới, máy không phải đọc lại từ đầu. Nó chỉ tra dấu vết cũ trong bộ nhớ đệm. Tiết kiệm cực nhiều.|When writing a new word, it doesn't reread everything. It checks the cached traces. A huge saving.|Không đọc lại từ đầu|bong-den
+Q|Như ghi chú bên lề sách, khỏi đọc lại cả chương.|Like margin notes, no need to reread the chapter.|Ghi chú bên lề|trang
+A|Đúng ý. Nhưng ghi chú chiếm chỗ. Cuộc trò chuyện dài thì bộ nhớ đệm phình to, chiếm bộ nhớ quý của chip.|Right. But notes take space. Long chats bloat the cache, eating precious chip memory.|Ghi chú chiếm chỗ|khien
+A|Bộ nhớ trên chip AI rất đắt. Nhiều khi giới hạn số người phục vụ cùng lúc không phải do sức tính, mà do chỗ chứa bộ nhớ đệm.|Chip memory is expensive. Often the limit on concurrent users isn't compute, but cache space.|Bộ nhớ là nút thắt|bieu-do
+@Lưu đệm giữa các lần hỏi
+Q|Em hỏi tiếp câu thứ hai thì nó có nhớ bộ nhớ đệm cũ không anh?|When I ask a second question, does it reuse the old cache?|Câu thứ hai thì sao|dien-thoai
+A|Nhiều hãng có giữ lại một lúc. Phần đầu giống y lần trước, như hướng dẫn hệ thống, tài liệu dài, thì khỏi tính lại.|Many keep it briefly. Identical leading parts, like system instructions or long docs, don't need recomputing.|Giữ lại một lúc|dong-ho
+A|Doanh nghiệp gọi qua API được giảm giá cho phần đầu vào đã lưu đệm. Phần này rẻ hơn đầu vào thường khá nhiều.|API customers get discounts on cached input. It's considerably cheaper than regular input.|Giảm giá phần lưu đệm|tien
+Q|Vậy làm sao tận dụng được anh?|How do you take advantage?|Tận dụng sao|muc-tieu
+A|Đặt phần cố định lên đầu: hướng dẫn, bảng giá, quy trình. Phần thay đổi như câu hỏi của khách để cuối. Đầu giống nhau thì được lưu đệm.|Put fixed parts first: instructions, price list, procedures. Put changing parts, like the question, last.|Cố định để đầu|cau-thang
+@Chặng bốn: viết từng mẩu
+Q|Rồi tới lúc viết câu trả lời.|Then it writes the answer.|Viết câu trả lời|trang
+A|Bước này gọi là giải mã. Máy viết từng token một: đoán, chọn, gắn vào cuối, rồi đoán tiếp. Không làm song song được.|This is decoding. One token at a time: predict, pick, append, repeat. It can't run in parallel.|Viết từng token|cau-thang
+A|Mỗi token mới phải lấy toàn bộ trọng số mô hình ra khỏi bộ nhớ một lượt. Nên tốc độ viết bị giới hạn bởi tốc độ bộ nhớ.|Each new token pulls the model's weights through memory once. So writing speed is capped by memory speed.|Bị giới hạn bởi bộ nhớ|chip-ai
+Q|Hèn chi chữ hiện ra từng chút một.|That's why text appears bit by bit.|Chữ hiện từng chút|dien-thoai
+A|Đúng. Hãng gửi từng mẩu về ngay khi viết xong để em đọc trước, đỡ cảm giác chờ.|Yes. Pieces are sent as soon as they're written, so you can start reading.|Gửi từng mẩu về|tay
+A|Có kỹ thuật cho mô hình nhỏ đoán trước vài chữ, mô hình lớn chỉ việc duyệt. Đúng thì nhận luôn, nhanh hơn hẳn.|One trick: a small model drafts a few words ahead, the big one just verifies. Correct guesses are accepted, much faster.|Mô hình nhỏ đoán trước|ten-lua
+@Tiền điện của một câu
+Q|Cả chuyến đi đó tốn bao nhiêu điện anh?|How much power does the whole trip use?|Tốn bao nhiêu điện|bong-den
+A|Theo số hãng tự công bố năm 2025: Google nói một câu nhắc trung vị của Gemini khoảng 0,24 Wh. OpenAI nói câu ChatGPT trung bình khoảng 0,34 Wh.|Per company figures from 2025: Google says a median Gemini prompt is about 0.24 Wh. OpenAI says an average ChatGPT query is about 0.34 Wh.|0,24 tới 0,34 Wh|bieu-do
+A|Cỡ một bóng đèn LED nhỏ sáng vài phút. Mình đã phân tích kỹ điện và nước ở một tập riêng.|About a small LED bulb for a few minutes. We covered power and water in detail in another episode.|Cỡ bóng LED vài phút|bong-den
+Q|Câu nào cũng tốn vậy hả anh?|Does every question cost that?|Câu nào cũng vậy?|khien
+A|Không. Đó là câu chữ ngắn điển hình. Câu có ảnh, có tài liệu dài, hay bật chế độ suy nghĩ lâu thì tốn gấp nhiều lần.|No. That's a typical short text prompt. Images, long docs, or long-thinking mode cost many times more.|Câu dài tốn gấp nhiều|bieu-do
+@Chặng cuối: quay về
+Q|Viết xong thì sao anh?|After writing, what next?|Viết xong rồi sao|trang
+A|Câu trả lời đi qua một lớp lọc an toàn nữa, rồi về điện thoại của em. Bộ nhớ đệm được giữ một lúc hoặc xóa đi.|The answer passes another safety filter, then returns to your phone. The cache is kept briefly or cleared.|Lọc rồi quay về|khien
+A|Hãng cũng ghi lại số token vào, token ra để tính lượt dùng của em, hoặc tính tiền nếu em dùng qua API.|The provider logs input and output tokens to track your quota, or bill you on the API.|Ghi số token|tien
+Q|Nhiều bước vậy mà chỉ vài giây.|So many steps in a few seconds.|Chỉ vài giây|dong-ho
+A|Đó là kết quả của hàng ngàn kỹ sư tối ưu từng phần nghìn giây. Cộng dồn cả năm, chi phí phục vụ có thể vượt cả chi phí huấn luyện.|That's thousands of engineers optimizing every millisecond. Over a year, serving can cost more than training.|Phục vụ cũng rất tốn|toa-nha
+@Bài học khi dùng
+Q|Biết vậy rồi thì em dùng chatbot sao cho đỡ tốn anh?|Knowing this, how can I use chatbots more efficiently?|Dùng đỡ tốn|tay
+A|Một: cuộc trò chuyện dài quá thì mở mới. Lịch sử dài làm đầu vào phình to mỗi lượt.|One: start a new chat when it gets long. Long history bloats input every turn.|Mở cuộc mới|ghim
+A|Hai: việc đơn giản thì tắt chế độ suy nghĩ lâu. Nhanh hơn và tốn ít hơn.|Two: turn off long-thinking for simple tasks. Faster and cheaper.|Tắt suy nghĩ khi dễ|muc-tieu
+A|Ba: với doanh nghiệp, đặt phần cố định lên đầu để được lưu đệm, và đo token mỗi cuộc chat để biết giá vốn.|Three: businesses should put fixed parts first for caching, and measure tokens per chat for unit cost.|Đo giá vốn mỗi chat|bieu-do
+Q|Có cần tự dựng máy chủ không anh?|Should we run our own servers?|Tự dựng máy chủ?|toa-nha
+A|Phần lớn doanh nghiệp nhỏ thì chưa cần. Thuê qua API rẻ và ít rủi ro hơn. Chỉ khi dữ liệu thật nhạy cảm hoặc dùng rất nhiều mới tính chuyện tự chạy.|Most small businesses don't need to. APIs are cheaper and less risky. Self-hosting fits only very sensitive data or huge volume.|API là đủ|may
+@Kết
+Q|Tóm lại: một câu hỏi qua cổng kiểm, xếp hàng vào lô, được đọc một lượt, rồi viết từng token với bộ nhớ đệm.|Recap: a question passes the gate, joins a batch, is read in one pass, then written token by token with a cache.|Tóm lại|ghim
+A|Câu chữ ngắn tốn cỡ vài phần mười Wh. Câu dài, có ảnh, nghĩ lâu thì tốn hơn nhiều. Biết đường đi là biết chỗ tiết kiệm.|A short text prompt costs a few tenths of a Wh. Longer ones far more. Knowing the path shows where to save.|Biết đường đi|cau-thang
+Q|Doanh nghiệp muốn dùng AI mà kiểm soát được chi phí thì nhờ ai anh?|Who helps a business use AI with costs under control?|Kiểm soát chi phí|toa-nha
+A|CoreSol giúp sắp câu lệnh để được lưu đệm, chọn mô hình hợp việc, và đo chi phí mỗi cuộc chat. Tìm CoreSol nha.|CoreSol structures prompts for caching, picks the right models, and tracks cost per chat. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình bàn chuyện chạy AI ngay trên máy nhà, và lượng tử hóa là gì. Hẹn gặp lại.|Next: running AI on your home computer, and what quantization is. See you.|Hẹn tập sau|tay

@@ -1,0 +1,1052 @@
+{
+ "ten": "Doanh nghiệp nhỏ dùng AI thật: chỗ nào lời, chỗ nào phí",
+ "so_de": 40,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "08-du-lieu-ban-do"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "DOANH NGHIỆP NHỎ DÙNG AI",
+ "dong_duoi": "CHỖ NÀO LỜI, CHỖ NÀO PHÍ",
+ "can_cu": [
+  {
+   "tieu_de": "Cách Mình Dùng Claude Cowork Tự Động Hóa 80% Công Việc",
+   "kenh": "Trương Phương",
+   "link": "https://www.youtube.com/watch?v=0ccYWyAIdMs",
+   "luot_xem": 376685,
+   "phut": 27,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Tạo AI Agent Đầu Tiên trong 20 Phút",
+   "kenh": "Metics Media",
+   "link": "https://www.youtube.com/watch?v=rCkYVxOX-dI",
+   "luot_xem": 1082746,
+   "phut": 21,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Nguyên tắc bắt đầu một việc nhỏ, đo trước sau, có người kiểm (tổng hợp hướng dẫn triển khai của các hãng AI)",
+   "nguon": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  {
+   "y": "Vụ Air Canada phải bồi thường vì chatbot hứa sai (02/2024): doanh nghiệp chịu trách nhiệm lời chatbot",
+   "nguon": "https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Mọi con số giờ/tiền là ví dụ minh họa, đã nói rõ trong lời.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, ai cũng bảo doanh nghiệp nhỏ phải dùng AI ngay kẻo tụt hậu. Có đúng không anh?",
+   "loi_en": "Everyone says small businesses must adopt AI now or fall behind. True?",
+   "tieu_de": "Phải dùng ngay?",
+   "hinh": [
+    "toa-nha",
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng một nửa. Dùng đúng chỗ thì lời thật. Dùng sai chỗ thì tốn tiền, tốn công, còn mất khách.",
+   "loi_en": "Half true. In the right place it pays. In the wrong place it wastes money and loses customers.",
+   "tieu_de": "Đúng một nửa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy chỗ nào lời, chỗ nào phí anh?",
+   "loi_en": "So where does it pay and where does it waste?",
+   "tieu_de": "Lời hay phí?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình cho sáu việc lên sàn đấu: ba việc nên giao AI, ba việc chưa nên.",
+   "loi_en": "Today six tasks enter the ring: three to give AI, three not yet.",
+   "tieu_de": "Sáu việc lên sàn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "6 việc",
+   "nhan_manh": [
+    "6 việc"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em lấy giấy ghi liền.",
+   "loi_en": "Getting paper.",
+   "tieu_de": "Em ghi liền",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ghi thêm một cột: việc đó ở công ty em tốn bao nhiêu giờ mỗi tuần. Cuối video mình tính lời lỗ.",
+   "loi_en": "Add a column: hours per week at your company. We'll do the math at the end.",
+   "tieu_de": "Thêm cột số giờ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có tính toán luôn, nghe thực tế.",
+   "loi_en": "With math, very practical.",
+   "tieu_de": "Có tính toán",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phải thực tế. Doanh nghiệp nhỏ không có tiền để thử cho vui.",
+   "loi_en": "Must be. Small businesses can't afford experiments for fun.",
+   "tieu_de": "Không thử cho vui",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc nên giao đầu tiên là gì anh?",
+   "loi_en": "First task to hand over?",
+   "tieu_de": "Việc nên 1",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trả lời câu hỏi lặp lại của khách: giá, giờ mở cửa, địa chỉ, cách đặt hàng, bảo hành.",
+   "loi_en": "Answering repeat customer questions: price, hours, address, ordering, warranty.",
+   "tieu_de": "Câu hỏi lặp lại",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao việc này hợp với AI?",
+   "loi_en": "Why does it suit AI?",
+   "tieu_de": "Sao hợp?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì câu trả lời đã có sẵn, chỉ cần tra đúng. Khách nhắn lúc nửa đêm cũng được trả lời ngay.",
+   "loi_en": "The answers exist, it just needs to look up. Midnight messages get instant replies.",
+   "tieu_de": "Nửa đêm vẫn trả lời",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn rủi ro?",
+   "loi_en": "And risk?",
+   "tieu_de": "Rủi ro",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rủi ro là bot hứa bậy. Năm 2024 một hãng bay ở Canada phải bồi thường vì chatbot hứa sai chính sách hoàn tiền.",
+   "loi_en": "The bot promising nonsense. In 2024 a Canadian airline paid out over a chatbot's wrong refund promise.",
+   "tieu_de": "Bot hứa bậy",
+   "hinh": [
+    "khien"
+   ],
+   "so": "2024",
+   "nhan_manh": [
+    "2024"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phải chặn thế nào?",
+   "loi_en": "How to prevent it?",
+   "tieu_de": "Chặn thế nào?",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chỉ cho trả lời từ bộ câu trả lời chuẩn. Câu nào ngoài bộ thì chuyển người. Kiểm lại mỗi tuần.",
+   "loi_en": "Answer only from approved responses. Anything else goes to a person. Review weekly.",
+   "tieu_de": "Bộ trả lời chuẩn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lời ở đâu anh?",
+   "loi_en": "Where's the gain?",
+   "tieu_de": "Lời ở đâu?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ một tiệm mỗi ngày mất hai tiếng trả lời tin nhắn giống nhau. Giao AI bảy phần, người còn đọc phần khó.",
+   "loi_en": "Say a shop spends two hours daily on identical messages. AI takes most; people handle hard ones.",
+   "tieu_de": "Đỡ phần lớn giờ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Việc nên giao một: trả lời câu hỏi lặp lại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc nên giao thứ hai?",
+   "loi_en": "Second task?",
+   "tieu_de": "Việc nên 2",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tóm tắt và soạn nháp: biên bản họp, email trả lời, bài đăng, mô tả sản phẩm.",
+   "loi_en": "Summaries and drafts: meeting notes, email replies, posts, product descriptions.",
+   "tieu_de": "Tóm tắt, soạn nháp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Viết thì AI giỏi rồi.",
+   "loi_en": "AI is good at writing.",
+   "tieu_de": "AI viết giỏi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giỏi phần nháp. Người vẫn sửa lần cuối cho đúng giọng, đúng số liệu, đúng điều được hứa.",
+   "loi_en": "Good at drafts. People still do the final edit for voice, numbers, promises.",
+   "tieu_de": "Người sửa lần cuối",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô tả sản phẩm cả trăm món thì đỡ ghê.",
+   "loi_en": "A hundred product descriptions would be a relief.",
+   "tieu_de": "Trăm mô tả",
+   "hinh": [
+    "cua-hang"
+   ],
+   "so": "100 món",
+   "nhan_manh": [
+    "100 món"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đưa AI thông số thật của từng món và hai bài mẫu đạt chuẩn. Nó viết, người duyệt nhanh.",
+   "loi_en": "Right. Give real specs and two good samples. It writes, people approve fast.",
+   "tieu_de": "Thông số thật, bài mẫu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không đưa thông số thì sao?",
+   "loi_en": "Without specs?",
+   "tieu_de": "Thiếu thông số",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó bịa thông số nghe rất hợp lý. Khách mua về thấy khác là mất uy tín.",
+   "loi_en": "It invents plausible specs. Customers notice the mismatch, trust is gone.",
+   "tieu_de": "Bịa thông số",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Việc nên giao hai: tóm tắt và soạn nháp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc nên giao thứ ba?",
+   "loi_en": "Third?",
+   "tieu_de": "Việc nên 3",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Báo cáo định kỳ và nhắc việc: doanh thu hôm qua, đơn sắp trễ, công nợ đến hạn, lịch hẹn ngày mai.",
+   "loi_en": "Routine reports and reminders: yesterday's sales, late orders, due debts, tomorrow's appointments.",
+   "tieu_de": "Báo cáo, nhắc việc",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái này có cần AI không, hay chỉ cần phần mềm?",
+   "loi_en": "Does this need AI or just software?",
+   "tieu_de": "Cần AI không?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi rất hay. Phần lớn chỉ cần quy trình tự động, rẻ và chắc. AI thêm vào phần viết tóm tắt dễ đọc.",
+   "loi_en": "Great question. Mostly just automation, cheap and reliable. AI adds a readable summary.",
+   "tieu_de": "Phần lớn là tự động",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy không phải cái gì cũng gắn AI cho oai.",
+   "loi_en": "So no need to slap AI on everything.",
+   "tieu_de": "Không gắn cho oai",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chủ doanh nghiệp mỗi sáng đọc năm dòng tóm tắt là biết công ty đang ra sao, đó mới là cái lời.",
+   "loi_en": "Right. An owner reading five summary lines each morning to know the company's state, that's the gain.",
+   "tieu_de": "Năm dòng mỗi sáng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhắc công nợ có lời gì không anh?",
+   "loi_en": "Does debt reminding pay off?",
+   "tieu_de": "Nhắc nợ có lời?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường lời rõ. Nhắc đều đặn, lịch sự, đúng hạn thì tiền về sớm hơn, đỡ cảnh quên rồi ngại đòi.",
+   "loi_en": "Usually clearly. Regular, polite, timely reminders bring cash in sooner, no awkward chasing.",
+   "tieu_de": "Tiền về sớm hơn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Việc nên giao ba: báo cáo và nhắc việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ sang ba việc chưa nên. Việc một?",
+   "loi_en": "Now the three not-yet tasks. One?",
+   "tieu_de": "Việc chưa nên 1",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quyết định về tiền: duyệt giảm giá, duyệt chi, chuyển khoản. AI gom số và đề xuất được, nhưng người bấm nút.",
+   "loi_en": "Money decisions: discounts, spending, transfers. AI gathers and suggests; people press the button.",
+   "tieu_de": "Quyết định tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lỡ AI đề xuất sai thì sao?",
+   "loi_en": "If AI suggests wrong?",
+   "tieu_de": "Đề xuất sai",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì người phát hiện. Vì vậy phải để người duyệt. Sai về tiền thì không lấy lại được.",
+   "loi_en": "Then a person catches it. That's why people approve. Money mistakes don't come back.",
+   "tieu_de": "Tiền không quay lại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có công ty cho AI tự chi tiền không anh?",
+   "loi_en": "Do companies let AI spend on its own?",
+   "tieu_de": "AI tự chi?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thử nghiệm, nhưng với doanh nghiệp nhỏ thì chưa nên. Lời ít mà rủi ro lớn.",
+   "loi_en": "Some experiment, but small businesses shouldn't yet. Little gain, big risk.",
+   "tieu_de": "Lời ít, rủi ro lớn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Việc chưa nên một: quyết định về tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc chưa nên thứ hai?",
+   "loi_en": "Second not-yet?",
+   "tieu_de": "Việc chưa nên 2",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để AI một mình xử lý khách đang giận. AI soạn nháp được, nhưng người phải gửi.",
+   "loi_en": "Letting AI alone handle angry customers. It can draft, a person must send.",
+   "tieu_de": "Khách đang giận",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vì sao anh?",
+   "loi_en": "Why?",
+   "tieu_de": "Vì sao?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khách giận cần cảm giác có người thật lắng nghe. Một câu trả lời đúng mà lạnh là mất khách.",
+   "loi_en": "Angry customers need to feel a real person listening. A correct but cold reply loses them.",
+   "tieu_de": "Cần người thật",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mà khách nhận ra là bot thì càng giận.",
+   "loi_en": "And noticing it's a bot makes them angrier.",
+   "tieu_de": "Nhận ra bot càng giận",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. AI giúp người phát hiện sớm khách nào đang bực, để người xử lý ngay. Đó là cách dùng đúng.",
+   "loi_en": "Right. AI helps spot upset customers early so a person steps in. That's the right use.",
+   "tieu_de": "Phát hiện sớm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Việc chưa nên hai: chăm khách đang giận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc chưa nên thứ ba?",
+   "loi_en": "Third not-yet?",
+   "tieu_de": "Việc chưa nên 3",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tự động một quy trình còn rối. Mỗi người làm một kiểu thì AI cũng làm lung tung.",
+   "loi_en": "Automating a messy process. If everyone does it differently, AI will too.",
+   "tieu_de": "Quy trình còn rối",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy phải làm gì trước?",
+   "loi_en": "Then what first?",
+   "tieu_de": "Làm gì trước?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết quy trình ra giấy, thống nhất một cách làm, chạy tay vài tuần cho trơn. Rồi mới tự động.",
+   "loi_en": "Write it down, agree on one way, run it manually a few weeks. Then automate.",
+   "tieu_de": "Viết ra trước",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe chậm mà chắc.",
+   "loi_en": "Slow but sure.",
+   "tieu_de": "Chậm mà chắc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tự động hóa cái rối chỉ làm rối nhanh hơn, mà còn khó gỡ hơn.",
+   "loi_en": "Right. Automating a mess just makes it messier faster, and harder to undo.",
+   "tieu_de": "Rối nhanh hơn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Việc chưa nên ba: tự động quy trình còn rối"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh kể em nghe hai cách làm khác nhau đi, cho dễ thấy.",
+   "loi_en": "Tell me two contrasting approaches.",
+   "tieu_de": "Chuyện hai tiệm",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung hai tiệm mỹ phẩm cùng phố. Tiệm A mua một lúc năm công cụ AI vì nghe quảng cáo.",
+   "loi_en": "Picture two cosmetics shops on one street. Shop A buys five AI tools at once after ads.",
+   "tieu_de": "Tiệm A mua năm món",
+   "hinh": [
+    "tien"
+   ],
+   "so": "5 công cụ",
+   "nhan_manh": [
+    "5 công cụ"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi sao anh?",
+   "loi_en": "Then?",
+   "tieu_de": "Rồi sao?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai trong tiệm rành, mỗi công cụ dùng được vài ngày rồi bỏ. Cuối tháng chỉ thấy hóa đơn.",
+   "loi_en": "No one knows them well; each gets a few days' use, then dropped. Month end, only bills.",
+   "tieu_de": "Chỉ thấy hóa đơn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn tiệm B?",
+   "loi_en": "And Shop B?",
+   "tieu_de": "Tiệm B",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tiệm B ghi một tuần xem mất giờ vào đâu. Thấy trả lời tin nhắn tốn nhất, nên chỉ làm đúng việc đó.",
+   "loi_en": "Shop B logs a week, sees messaging costs most, and tackles only that.",
+   "tieu_de": "Tiệm B chọn một việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một việc thôi?",
+   "loi_en": "Just one?",
+   "tieu_de": "Một việc thôi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một việc, có bộ câu trả lời chuẩn, có người duyệt tuần đầu. Ba tháng sau mới thêm việc thứ hai.",
+   "loi_en": "One, with standard answers and approval the first week. A second task three months later.",
+   "tieu_de": "Chậm mà chắc",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đoán tiệm B lời hơn.",
+   "loi_en": "I'd guess Shop B wins.",
+   "tieu_de": "Tiệm B lời hơn",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường là vậy. Không phải vì công cụ xịn hơn, mà vì chọn đúng việc và có người lo tới nơi.",
+   "loi_en": "Usually. Not better tools, but the right task and someone seeing it through.",
+   "tieu_de": "Chọn đúng việc",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Chuyện hai tiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tính lời lỗ cho em đi anh.",
+   "loi_en": "Now do the math.",
+   "tieu_de": "Tính lời lỗ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ minh họa: tiệm tốn hai tiếng mỗi ngày trả lời khách, một tiếng làm báo cáo, một tiếng nhắc việc.",
+   "loi_en": "Illustration: a shop spends two hours a day on replies, one on reports, one on reminders.",
+   "tieu_de": "Bốn tiếng mỗi ngày",
+   "hinh": [
+    "dong-ho"
+   ],
+   "so": "4 giờ",
+   "nhan_manh": [
+    "4 giờ"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bốn tiếng mỗi ngày là nhiều thật.",
+   "loi_en": "Four hours a day is a lot.",
+   "tieu_de": "Bốn tiếng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giả sử AI và tự động hóa đỡ được một nửa. Hai tiếng mỗi ngày, gần năm mươi tiếng mỗi tháng.",
+   "loi_en": "Say AI and automation save half. Two hours a day, nearly fifty a month.",
+   "tieu_de": "Gần 50 giờ/tháng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "cot=4,2",
+   "nhan_manh": [
+    "cot=4,2"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm mươi tiếng đó đáng bao nhiêu tiền?",
+   "loi_en": "What are those fifty hours worth?",
+   "tieu_de": "Đáng bao nhiêu?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhân với giá một giờ công của người đang làm. Rồi so với chi phí dùng công cụ và công dựng.",
+   "loi_en": "Multiply by that person's hourly cost. Compare with tool and setup costs.",
+   "tieu_de": "Nhân giá giờ công",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cái lời không đo bằng tiền?",
+   "loi_en": "And gains not measured in money?",
+   "tieu_de": "Lời không ra tiền",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khách được trả lời nhanh hơn, chủ đỡ mệt hơn, nhân viên làm việc có ích hơn. Cũng nên ghi lại.",
+   "loi_en": "Faster replies, a less tired owner, staff doing more useful work. Note those too.",
+   "tieu_de": "Nhanh hơn, đỡ mệt",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Tính lời lỗ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước khi mua giải pháp AI, em nên hỏi gì anh?",
+   "loi_en": "Before buying an AI solution, what should I ask?",
+   "tieu_de": "Hỏi trước khi mua",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: giải quyết đúng việc nào, đo bằng con số nào? Không trả lời được là chưa nên mua.",
+   "loi_en": "One: which task exactly, measured how? No answer, don't buy.",
+   "tieu_de": "Câu 1: đo bằng gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: dữ liệu của em nằm ở đâu, ngưng dùng có lấy lại được không? Ghi vào hợp đồng.",
+   "loi_en": "Two: where is your data, can you take it back if you stop? Put it in the contract.",
+   "tieu_de": "Câu 2: dữ liệu ở đâu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: ai trong công ty em phụ trách, có người kèm tuần đầu không? Công cụ không ai lo thì bỏ xó.",
+   "loi_en": "Three: who owns it internally, is there coaching the first weeks? Unowned tools gather dust.",
+   "tieu_de": "Câu 3: ai phụ trách",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 10 Ba câu hỏi trước khi chi tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhân viên em nghe nói dùng AI là lo bị thay. Em nói sao với họ anh?",
+   "loi_en": "My staff fear AI replacing them. What do I tell them?",
+   "tieu_de": "Nhân viên lo",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói thật mục tiêu: AI làm phần lặp lại nhàm chán, người làm phần cần con người.",
+   "loi_en": "Be honest about the goal: AI does the dull repeats, people do the human part.",
+   "tieu_de": "Nói thật mục tiêu",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phần cần con người là gì anh?",
+   "loi_en": "What's the human part?",
+   "tieu_de": "Phần của người",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chăm khách quen, tư vấn khách khó, xử lý sự cố, nghĩ cách bán tốt hơn. AI không làm thay được những việc đó.",
+   "loi_en": "Caring for regulars, advising tough customers, handling incidents, improving sales. AI can't do those.",
+   "tieu_de": "Việc AI không thay",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cho họ tham gia chọn việc giao AI luôn được không?",
+   "loi_en": "Can they help choose what AI takes?",
+   "tieu_de": "Cho nhân viên chọn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nên. Người làm hằng ngày biết rõ việc nào nhàm nhất. Họ chọn thì họ ủng hộ, không chống.",
+   "loi_en": "Absolutely. Daily doers know the dullest work. If they choose, they support it.",
+   "tieu_de": "Họ chọn, họ ủng hộ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn ai giỏi dùng AI thì khen thưởng?",
+   "loi_en": "And reward those good with AI?",
+   "tieu_de": "Khen người dùng giỏi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Người dùng giỏi sẽ dạy lại người khác. Văn hóa đó quý hơn mọi công cụ.",
+   "loi_en": "Yes. Good users teach others. That culture beats any tool.",
+   "tieu_de": "Văn hóa quý hơn",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là AI về mà không ai mất việc.",
+   "loi_en": "So AI arrives and no one loses a job.",
+   "tieu_de": "Không ai mất việc",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với doanh nghiệp nhỏ, thường là vậy: cùng số người, làm được nhiều việc có giá trị hơn.",
+   "loi_en": "For small businesses, usually: same people, more valuable work.",
+   "tieu_de": "Giá trị hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Nhân viên lo mất việc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu bắt đầu thì đi lộ trình thế nào anh?",
+   "loi_en": "If we start, what's the path?",
+   "tieu_de": "Lộ trình",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng một: chọn một việc nên giao, đo số giờ trước, chạy thử có người duyệt.",
+   "loi_en": "Month one: pick one task, measure hours first, trial with approval.",
+   "tieu_de": "Tháng 1",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tháng hai?",
+   "loi_en": "Month two?",
+   "tieu_de": "Tháng 2",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng hai: sửa theo lỗi thật, dạy cả nhóm dùng, bắt đầu cho chạy tự động phần ít rủi ro.",
+   "loi_en": "Month two: fix real errors, train the team, let low-risk parts run on their own.",
+   "tieu_de": "Tháng 2: sửa, dạy",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tháng ba?",
+   "loi_en": "Month three?",
+   "tieu_de": "Tháng 3",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng ba: đo lại số giờ, tính lời lỗ thật. Lời thì làm việc thứ hai, không lời thì dừng, không tiếc.",
+   "loi_en": "Month three: remeasure, compute real gains. Pays, do a second task; doesn't, stop, no regrets.",
+   "tieu_de": "Tháng 3: đo lại",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Lộ trình ba tháng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: nên giao trả lời lặp lại, soạn nháp, báo cáo nhắc việc. Chưa nên giao tiền, khách giận, quy trình rối.",
+   "loi_en": "So: give repeat replies, drafts, reports; not money, angry customers, messy processes.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và luôn đo trước, đo sau. Không có số thì không biết lời hay phí.",
+   "loi_en": "And always measure before and after. No numbers, no idea if it pays.",
+   "tieu_de": "Đo trước, đo sau",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chủ doanh nghiệp bận quá, không có thời gian tự đo, tự chọn thì sao anh?",
+   "loi_en": "Owners too busy to measure and choose?",
+   "tieu_de": "Chủ quá bận",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol làm đúng việc đó: buổi khám vận hành đầu miễn phí, chỉ ra việc nào lời, việc nào phí, rồi cùng làm và đo.",
+   "loi_en": "That's CoreSol's job: a free first check-up, showing what pays and what wastes, then building and measuring together.",
+   "tieu_de": "CoreSol khám cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình so ChatGPT, Claude và Gemini bằng cùng một bộ việc. Hẹn gặp lại.",
+   "loi_en": "Next time: ChatGPT, Claude and Gemini on the same set of tasks. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

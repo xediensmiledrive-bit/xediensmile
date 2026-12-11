@@ -1,0 +1,976 @@
+{
+ "ten": "Thành người không thể thay thế thời AI",
+ "so_de": 36,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "10-chu-dong-ap-phich",
+  "13-san-dau"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "KHÔNG THỂ THAY THẾ",
+ "dong_duoi": "THỜI AI",
+ "can_cu": [
+  {
+   "tieu_de": "Self-Learning: How to Become Irreplaceable (Even by AI)",
+   "kenh": "Namanhsuit",
+   "link": "https://www.youtube.com/watch?v=GGVD-AevRoA",
+   "luot_xem": 244711,
+   "phut": 15,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Đừng để AI giới hạn sự nghiệp",
+   "kenh": "VietnamWorks",
+   "link": "https://www.youtube.com/watch?v=ULswdDZfU3Q",
+   "luot_xem": 2089557,
+   "phut": 62,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Báo cáo Tương lai việc làm 2025 của Diễn đàn Kinh tế Thế giới: tư duy phân tích, khả năng thích ứng, lãnh đạo nằm trong nhóm kỹ năng được coi trọng nhất",
+   "nguon": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu tỉ lệ nghề mất/tăng (đã có ở tập 29).",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em đọc tin AI viết được, vẽ được, code được. Em lo mình bị thay thế quá.",
+   "loi_en": "AI writes, draws, codes. I'm worried about being replaced.",
+   "tieu_de": "Lo bị thay",
+   "hinh": [
+    "nguoi",
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lo là bình thường. Nhưng câu hỏi đúng không phải AI làm được gì, mà là việc nào AI làm không thay được em.",
+   "loi_en": "Worry is normal. But the right question isn't what AI can do, it's what it can't do in your place.",
+   "tieu_de": "Câu hỏi đúng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có việc đó thật sao anh?",
+   "loi_en": "Do such tasks exist?",
+   "tieu_de": "Có thật không?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và nhiều hơn em nghĩ. Hôm nay mình đi qua sáu kỹ năng AI không làm hộ được.",
+   "loi_en": "Yes, more than you think. Today: six skills AI can't do for you.",
+   "tieu_de": "Sáu kỹ năng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "so": "6 kỹ năng",
+   "nhan_manh": [
+    "6 kỹ năng"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sáu kỹ năng, em muốn biết cái nào học được ngay.",
+   "loi_en": "Which can I start learning now?",
+   "tieu_de": "Cái nào học ngay",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cái nào cũng tập được từ tuần này. Không cần bằng cấp, chỉ cần thói quen.",
+   "loi_en": "All of them, starting this week. No degree needed, just habits.",
+   "tieu_de": "Tập từ tuần này",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe có hy vọng rồi.",
+   "loi_en": "That sounds hopeful.",
+   "tieu_de": "Có hy vọng",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng trước hết phải hiểu AI giỏi ở đâu, để không cạnh tranh với nó ở chỗ đó.",
+   "loi_en": "But first, know where AI excels so you don't compete there.",
+   "tieu_de": "Đừng đấu chỗ AI giỏi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI giỏi ở đâu anh?",
+   "loi_en": "Where does AI excel?",
+   "tieu_de": "AI giỏi gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở việc có khuôn mẫu: viết theo mẫu, tóm tắt, dịch, tra cứu, tính toán, làm nháp. Nhanh và không mệt.",
+   "loi_en": "At patterned work: templated writing, summaries, translation, lookup, calculation, drafts. Fast, tireless.",
+   "tieu_de": "Việc có khuôn mẫu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy việc đó nhiều người đang làm hằng ngày.",
+   "loi_en": "Many people do that daily.",
+   "tieu_de": "Nhiều người đang làm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Phần đó của công việc sẽ thay đổi nhiều. Nhưng hiếm nghề nào chỉ toàn việc có khuôn mẫu.",
+   "loi_en": "Right. That part of jobs will change a lot. But few jobs are only patterned work.",
+   "tieu_de": "Ít nghề chỉ có khuôn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mỗi nghề là một bó việc, AI lấy bớt vài việc.",
+   "loi_en": "So each job is a bundle of tasks; AI takes some.",
+   "tieu_de": "Nghề là bó việc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình ảnh rất đúng. Người không thể thay là người giỏi phần việc còn lại trong bó, và biết dùng AI cho phần kia.",
+   "loi_en": "Exactly. The irreplaceable are great at the remaining tasks and use AI for the rest.",
+   "tieu_de": "Giỏi phần còn lại",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phần còn lại đó là gì anh?",
+   "loi_en": "What's the rest?",
+   "tieu_de": "Phần còn lại?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính là sáu kỹ năng. Báo cáo việc làm năm 2025 của Diễn đàn Kinh tế Thế giới cũng xếp nhiều kỹ năng này lên đầu.",
+   "loi_en": "The six skills. The World Economic Forum's 2025 jobs report ranks many of them at the top.",
+   "tieu_de": "Báo cáo 2025",
+   "hinh": [
+    "bieu-do"
+   ],
+   "so": "2025",
+   "nhan_manh": [
+    "2025"
+   ],
+   "chuong": "Khám Phá AI · 02 AI giỏi ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngày xưa có công nghệ nào làm người ta lo y như vậy không anh?",
+   "loi_en": "Has any past tech caused the same fear?",
+   "tieu_de": "Ngày xưa có lo?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều lắm. Máy tính bỏ túi ra đời, người ta lo kế toán mất việc, học sinh không biết tính.",
+   "loi_en": "Plenty. When calculators arrived, people feared for accountants and students' math.",
+   "tieu_de": "Máy tính bỏ túi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi kế toán có mất việc không?",
+   "loi_en": "Did accountants lose jobs?",
+   "tieu_de": "Kế toán mất việc?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần bấm số thì máy làm. Kế toán chuyển sang phân tích, tư vấn, kiểm soát. Nghề đổi hình chứ không biến mất.",
+   "loi_en": "The number crunching went to machines. Accountants moved to analysis, advice, control. The job changed shape.",
+   "tieu_de": "Nghề đổi hình",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bảng tính điện tử cũng vậy?",
+   "loi_en": "Spreadsheets too?",
+   "tieu_de": "Bảng tính cũng vậy",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng vậy. Người giỏi bảng tính làm được việc của cả phòng ngày xưa, và được trả cao hơn.",
+   "loi_en": "Same. Spreadsheet experts did a whole old department's work and earned more.",
+   "tieu_de": "Giỏi công cụ hơn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng AI làm được nhiều thứ hơn máy tính bỏ túi nhiều.",
+   "loi_en": "But AI does far more than a calculator.",
+   "tieu_de": "AI làm nhiều hơn",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, nên lần này đổi nhanh và rộng hơn. Bài học vẫn giữ: người dùng công cụ giỏi đi trước người né công cụ.",
+   "loi_en": "True, so change is faster and wider. The lesson holds: tool masters outpace tool avoiders.",
+   "tieu_de": "Bài học vẫn giữ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và người hiểu nghề sâu vẫn cần.",
+   "loi_en": "And deep expertise is still needed.",
+   "tieu_de": "Hiểu sâu vẫn cần",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Càng cần. Vì phải có người hiểu sâu mới biết AI trả lời sai ở đâu.",
+   "loi_en": "Even more, since only experts can tell where AI is wrong.",
+   "tieu_de": "Biết AI sai ở đâu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài học từ máy tính bỏ túi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng một là gì anh?",
+   "loi_en": "Skill one?",
+   "tieu_de": "Kỹ năng 1",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đặt đúng câu hỏi. AI trả lời rất giỏi, nhưng hỏi gì là do người.",
+   "loi_en": "Asking the right question. AI answers well, but what to ask is human.",
+   "tieu_de": "Đặt đúng câu hỏi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hỏi thì ai mà không hỏi được?",
+   "loi_en": "Anyone can ask.",
+   "tieu_de": "Ai cũng hỏi được?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi thì dễ, hỏi đúng thì khó. Khách phàn nàn giao chậm. Hỏi sao giao nhanh hơn, hay hỏi vì sao khách cần nhanh?",
+   "loi_en": "Asking is easy, asking right is hard. A delivery complaint: how to go faster, or why do they need it fast?",
+   "tieu_de": "Hỏi đúng thì khó",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu thứ hai mở ra hướng khác hẳn.",
+   "loi_en": "The second opens a whole new direction.",
+   "tieu_de": "Hướng khác hẳn",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Có khi khách chỉ cần biết chính xác giờ giao, chứ không cần giao nhanh hơn. Câu hỏi đúng tiết kiệm cả đống tiền.",
+   "loi_en": "Right. Maybe they just need an exact time, not faster. The right question saves a fortune.",
+   "tieu_de": "Tiết kiệm cả đống",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tập kỹ năng này thế nào anh?",
+   "loi_en": "How to practice?",
+   "tieu_de": "Tập thế nào?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi khi có vấn đề, viết ra ba câu hỏi khác nhau về nó trước khi tìm cách giải. Chọn câu hay nhất.",
+   "loi_en": "For each problem, write three different questions before solving. Pick the best.",
+   "tieu_de": "Viết ba câu hỏi",
+   "hinh": [
+    "trang"
+   ],
+   "so": "3 câu",
+   "nhan_manh": [
+    "3 câu"
+   ],
+   "chuong": "Khám Phá AI · 04 Một: đặt đúng câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng hai?",
+   "loi_en": "Skill two?",
+   "tieu_de": "Kỹ năng 2",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phán đoán và chịu trách nhiệm. AI đưa năm phương án. Chọn cái nào, chịu hậu quả ra sao, là người.",
+   "loi_en": "Judgment and accountability. AI gives five options; choosing and owning the outcome is human.",
+   "tieu_de": "Phán đoán, nhận lỗi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI không chịu trách nhiệm được hả anh?",
+   "loi_en": "AI can't be accountable?",
+   "tieu_de": "AI không chịu?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai kiện được AI. Khách, sếp, đối tác đều tìm người. Người dám quyết và dám nhận là người có giá.",
+   "loi_en": "No one sues an AI. Customers, bosses, partners look for a person. Those who decide and own it are valuable.",
+   "tieu_de": "Người dám nhận",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phán đoán thì cần kinh nghiệm.",
+   "loi_en": "Judgment needs experience.",
+   "tieu_de": "Cần kinh nghiệm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cần kinh nghiệm và hiểu bối cảnh: hiểu khách này, đối tác này, công ty mình lúc này. AI không sống trong bối cảnh đó.",
+   "loi_en": "Experience and context: this customer, this partner, our company now. AI doesn't live in that context.",
+   "tieu_de": "Hiểu bối cảnh",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tập thế nào?",
+   "loi_en": "How to practice?",
+   "tieu_de": "Tập thế nào?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi lần quyết định, ghi lại lý do. Vài tháng sau đọc lại xem đúng sai ra sao. Đó là cách mài phán đoán.",
+   "loi_en": "For each decision, write the reason. Months later, review right and wrong. That's how judgment sharpens.",
+   "tieu_de": "Ghi lý do quyết định",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Hai: phán đoán và chịu trách nhiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng ba?",
+   "loi_en": "Skill three?",
+   "tieu_de": "Kỹ năng 3",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu người: lắng nghe, đọc cảm xúc, tạo lòng tin, thuyết phục. Đặc biệt là khi người kia đang khó chịu.",
+   "loi_en": "Understanding people: listening, reading emotions, building trust, persuading. Especially when they're upset.",
+   "tieu_de": "Hiểu người",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI cũng viết được lời an ủi mà anh.",
+   "loi_en": "AI writes comforting words too.",
+   "tieu_de": "AI cũng an ủi được?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết được chữ. Nhưng ngồi trước một khách đang giận, nhìn ánh mắt, chọn lúc im lặng, lúc xin lỗi, đó là người.",
+   "loi_en": "It writes words. But facing an angry customer, reading their eyes, choosing silence or apology, that's human.",
+   "tieu_de": "Đọc ánh mắt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Người bán hàng giỏi chính là vậy.",
+   "loi_en": "That's what great salespeople do.",
+   "tieu_de": "Bán hàng giỏi",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Khi AI lo phần giấy tờ, người có kỹ năng hiểu người còn quý hơn trước.",
+   "loi_en": "Right. With AI on paperwork, people skills become even more precious.",
+   "tieu_de": "Quý hơn trước",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tập thế nào anh?",
+   "loi_en": "Practice?",
+   "tieu_de": "Tập thế nào?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi ngày nói chuyện với một khách, chỉ hỏi và nghe, không bán. Ghi lại một điều mới học về họ.",
+   "loi_en": "Each day talk to one customer: ask and listen, don't sell. Note one new thing about them.",
+   "tieu_de": "Hỏi và nghe",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Ba: hiểu người"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng bốn?",
+   "loi_en": "Skill four?",
+   "tieu_de": "Kỹ năng 4",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kết nối nhiều lĩnh vực. Người hiểu cả xe điện, cả bán hàng, cả số liệu sẽ thấy cơ hội mà người chỉ biết một mảng không thấy.",
+   "loi_en": "Connecting fields. Someone who knows EVs, sales and data sees opportunities single-field people miss.",
+   "tieu_de": "Kết nối lĩnh vực",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI biết mọi lĩnh vực mà anh.",
+   "loi_en": "AI knows every field.",
+   "tieu_de": "AI biết hết",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nam",
+   "loi": "Biết nhiều, nhưng không tự đặt chúng cạnh nhau cho đúng vấn đề của em, trừ khi em hỏi đúng.",
+   "loi_en": "It knows a lot, but won't connect them for your problem unless you ask right.",
+   "tieu_de": "Không tự kết nối",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy kỹ năng bốn dựa vào kỹ năng một.",
+   "loi_en": "So skill four leans on skill one.",
+   "tieu_de": "Bốn dựa vào một",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Biết rộng giúp em hỏi những câu mà người khác không nghĩ ra. Tập bằng cách mỗi tháng học sơ một mảng mới.",
+   "loi_en": "Yes. Breadth helps you ask what others don't. Practice by learning a new area each month.",
+   "tieu_de": "Mỗi tháng một mảng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Bốn: kết nối nhiều lĩnh vực"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng năm?",
+   "loi_en": "Skill five?",
+   "tieu_de": "Kỹ năng 5",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm việc với AI cho khéo. Biết giao việc gì, đưa hồ sơ gì, kiểm chỗ nào.",
+   "loi_en": "Working with AI well. Knowing what to delegate, what context to give, where to check.",
+   "tieu_de": "Làm việc với AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái này là kỹ năng mới hoàn toàn.",
+   "loi_en": "That's brand new.",
+   "tieu_de": "Kỹ năng mới",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mới mà quan trọng. Người không bị thay thường không phải người chống AI, mà là người dùng AI giỏi nhất trong nhóm.",
+   "loi_en": "New and vital. The irreplaceable usually aren't AI resisters, but the team's best AI users.",
+   "tieu_de": "Dùng AI giỏi nhất",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tập thế nào anh?",
+   "loi_en": "Practice?",
+   "tieu_de": "Tập thế nào?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi tuần giao AI một việc mới, đo xem đỡ bao nhiêu thời gian, ghi lại chỗ nó hay sai.",
+   "loi_en": "Each week give AI a new task, measure time saved, note where it errs.",
+   "tieu_de": "Mỗi tuần một việc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ghi chỗ nó hay sai để làm gì?",
+   "loi_en": "Why note errors?",
+   "tieu_de": "Ghi chỗ sai",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để biết vùng nguy hiểm. Người biết AI hay sai ở đâu là người kiểm giỏi. Mà người kiểm giỏi thì luôn cần.",
+   "loi_en": "To know the danger zones. Those who know where AI errs are great reviewers, always in demand.",
+   "tieu_de": "Người kiểm luôn cần",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Năm: làm việc với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng sáu?",
+   "loi_en": "Skill six?",
+   "tieu_de": "Kỹ năng 6",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học nhanh và thích nghi. Công cụ đổi mỗi vài tháng. Người học nhanh không sợ đổi.",
+   "loi_en": "Fast learning and adapting. Tools change every few months. Fast learners don't fear change.",
+   "tieu_de": "Học nhanh",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học nhanh có bí quyết không anh?",
+   "loi_en": "Any secret?",
+   "tieu_de": "Bí quyết?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học bằng cách làm một việc thật nhỏ, ngay lập tức. Đọc mười bài hướng dẫn không bằng làm thử một lần.",
+   "loi_en": "Learn by doing something tiny, right away. Ten tutorials don't beat one try.",
+   "tieu_de": "Làm thử ngay",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mà AI cũng có thể dạy mình.",
+   "loi_en": "And AI can teach us too.",
+   "tieu_de": "AI dạy mình",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhờ AI giải thích, ra bài tập, chấm bài. Nhưng tự làm bài, đừng để nó làm hộ, kẻo học không vào.",
+   "loi_en": "Yes. Have it explain, set and grade exercises. But do them yourself, or nothing sticks.",
+   "tieu_de": "Đừng để làm hộ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Sáu: học nhanh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh tả một ngày của người làm việc giỏi với AI đi.",
+   "loi_en": "Describe a day for someone great at working with AI.",
+   "tieu_de": "Một ngày kiểu mới",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sáng, AI tóm tắt sẵn email và tin nhắn. Người đó đọc năm phút, chọn ba việc quan trọng nhất trong ngày.",
+   "loi_en": "Morning: AI summarizes email and messages. Five minutes of reading, three priorities chosen.",
+   "tieu_de": "Sáng: chọn ba việc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không phải đọc từng email nữa.",
+   "loi_en": "No more reading every email.",
+   "tieu_de": "Không đọc từng email",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Trưa, AI soạn nháp báo giá và bài đăng. Người đó sửa giọng, kiểm số, gửi.",
+   "loi_en": "Right. Midday, AI drafts quotes and posts. They fix tone, check numbers, send.",
+   "tieu_de": "Trưa: sửa và gửi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chiều thì sao anh?",
+   "loi_en": "Afternoon?",
+   "tieu_de": "Chiều",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chiều, người đó gặp khách, nghe khách kể khó khăn, nghĩ cách giải. Phần này không giao ai được.",
+   "loi_en": "Afternoon: meeting customers, hearing problems, solving them. Nobody else can do this part.",
+   "tieu_de": "Chiều: gặp khách",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy thời gian cho con người nhiều hơn.",
+   "loi_en": "So more time for humans.",
+   "tieu_de": "Nhiều giờ cho người",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là điều đáng mong nhất. AI không lấy công việc, mà trả lại thời gian cho phần đáng làm nhất.",
+   "loi_en": "That's the best part. AI doesn't take the job; it gives time back for the work that matters.",
+   "tieu_de": "Trả lại thời gian",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 10 Một ngày làm việc kiểu mới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi lo bị thay thế, người ta hay làm sai gì anh?",
+   "loi_en": "What mistakes do worried people make?",
+   "tieu_de": "Sai lầm khi lo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sai lầm một: chống hẳn, không đụng tới AI. Trong khi đồng nghiệp đã dùng giỏi.",
+   "loi_en": "One: refusing AI entirely while colleagues master it.",
+   "tieu_de": "Sai lầm 1: chống hẳn",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: dựa hẳn, để AI làm hết, kể cả phần cần suy nghĩ. Lâu dần mất luôn kỹ năng của mình.",
+   "loi_en": "Two: total reliance, letting AI think too. Over time you lose your own skills.",
+   "tieu_de": "Sai lầm 2: dựa hẳn",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: chạy theo mọi công cụ mới, học mỗi thứ một chút mà không giỏi thứ gì.",
+   "loi_en": "Three: chasing every new tool, a little of each, mastering nothing.",
+   "tieu_de": "Sai lầm 3: chạy theo",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy đường giữa là gì anh?",
+   "loi_en": "So the middle path?",
+   "tieu_de": "Đường giữa",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giỏi sâu nghề của mình, dùng AI làm đòn bẩy cho nghề đó. Đòn bẩy chứ không phải cái nạng.",
+   "loi_en": "Go deep in your craft, use AI as its lever. A lever, not a crutch.",
+   "tieu_de": "Đòn bẩy, không nạng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba sai lầm khi lo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại sáu kỹ năng: hỏi đúng, phán đoán, hiểu người, kết nối, làm với AI, học nhanh.",
+   "loi_en": "So six skills: ask right, judge, understand people, connect, work with AI, learn fast.",
+   "tieu_de": "Sáu kỹ năng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và nhớ: AI lấy bớt việc, không lấy được người biết làm phần còn lại cho giỏi.",
+   "loi_en": "Right. AI takes tasks, not people great at the rest.",
+   "tieu_de": "Lấy việc, không người",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn doanh nghiệp muốn đội của mình mạnh lên nhờ AI thì sao anh?",
+   "loi_en": "And businesses wanting their teams stronger with AI?",
+   "tieu_de": "Đội mạnh lên",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chủ doanh nghiệp giao phần lặp lại cho AI, và kèm nhân viên giỏi lên ở phần con người làm tốt nhất.",
+   "loi_en": "CoreSol helps owners hand repeats to AI and coaches staff in the human part.",
+   "tieu_de": "CoreSol kèm cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình nói về rủi ro AI: Elon Musk, Hinton và cuộc tranh luận chưa ngã ngũ. Hẹn gặp lại.",
+   "loi_en": "Next time: AI risk, Musk, Hinton and an unsettled debate. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

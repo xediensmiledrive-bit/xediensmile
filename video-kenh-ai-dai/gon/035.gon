@@ -1,0 +1,118 @@
+!so_de=35
+!phong_cach=14-the-tu-duy
+!phu=05-ban-ve-ky-thuat,10-chu-dong-ap-phich
+!tren=DÙNG AI
+!duoi=MÀ KHÔNG MỤ NÃO
+!kiem=MIT Media Lab, Your Brain on ChatGPT: Accumulation of Cognitive Debt (Kosmyna và cộng sự, 06/2025), 54 người viết luận, đo điện não|https://arxiv.org/abs/2506.08872
+!kiem=Microsoft Research và Carnegie Mellon (CHI 2025): khảo sát 319 người làm văn phòng, càng tin AI càng ít tư duy phản biện|https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Nghiên cứu MIT là bản chưa bình duyệt, mẫu nhỏ: lời đã nói rõ. Kiểm lại có bản bình duyệt chưa trước khi dựng.
+@Mở đầu
+Q|Anh ơi, từ hồi dùng AI viết, em thấy mình lười nghĩ hẳn. Có phải AI làm mình mụ đi không anh?|Since using AI to write, I think less. Is AI dulling my brain?|AI làm mụ não?|bong-den,nguoi
+A|Câu hỏi này giờ có nghiên cứu thật để trả lời. Người ta gọi hiện tượng đó là nợ nhận thức.|Now there's real research on it. It's called cognitive debt.|Nợ nhận thức|trang
+Q|Nợ nhận thức là sao anh?|What's cognitive debt?|Nợ là sao?|tien
+A|Giống nợ tiền: hôm nay để AI nghĩ hộ thì nhàn, nhưng lâu dần trả lãi bằng khả năng tự nghĩ của mình.|Like money debt: letting AI think today is easy, but you pay interest in your own thinking.|Nhàn nay, trả lãi sau|dong-ho
+Q|Nghe đáng sợ.|Sounds scary.|Đáng sợ|khien
+A|Đừng sợ, hiểu để dùng khôn. Hôm nay mình xem hai nghiên cứu, rồi rút ra sáu thói quen dùng AI mà não vẫn khỏe.|Don't fear it; understand it. Two studies today, then six habits to use AI and keep a sharp mind.|Sáu thói quen|muc-tieu|6 thói quen
+Q|Em cần mấy thói quen đó lắm.|I really need those.|Em cần lắm|tim
+A|Ai cũng cần, kể cả anh. Câu hỏi then chốt của tập này là: ai viết, ai nghĩ.|Everyone does, me included. The key question: who writes, who thinks.|Ai viết, ai nghĩ|ghim
+@Nghiên cứu của MIT
+Q|Nghiên cứu đầu tiên là gì anh?|First study?|Nghiên cứu một|toa-nha
+A|Tháng 6 năm 2025, một nhóm ở MIT cho 54 người viết luận trong mấy buổi, chia ba nhóm.|In June 2025, an MIT team had 54 people write essays over several sessions, in three groups.|54 người, ba nhóm|nguoi|54 người
+Q|Ba nhóm khác nhau thế nào?|How did the groups differ?|Ba nhóm|bieu-do
+A|Nhóm một dùng ChatGPT. Nhóm hai dùng công cụ tìm kiếm. Nhóm ba chỉ dùng đầu, không công cụ gì.|Group one used ChatGPT. Group two, a search engine. Group three, brain only.|AI, tìm kiếm, tự nghĩ|chip-ai
+Q|Rồi đo bằng gì?|Measured how?|Đo bằng gì?|bieu-do
+A|Đo điện não lúc viết, chấm bài, và hỏi người viết về chính bài của họ.|EEG while writing, essay grading, and asking writers about their own essays.|Đo điện não|chip-ai
+Q|Kết quả ra sao anh?|Results?|Kết quả|muc-tieu
+A|Nhóm tự nghĩ có mạng kết nối não mạnh nhất. Nhóm dùng ChatGPT yếu nhất. Nhóm tìm kiếm ở giữa.|Brain-only showed the strongest connectivity, ChatGPT the weakest, search in between.|Tự nghĩ mạnh nhất|bieu-do|cot=3,2,1
+Q|Còn chuyện hỏi về bài của chính mình?|And asking about their own essay?|Nhớ bài mình?|trang
+A|Nhiều người nhóm ChatGPT không trích lại được câu nào trong bài mình vừa viết. Họ không thấy bài đó là của mình.|Many in the ChatGPT group couldn't quote a line they'd just written. It didn't feel like theirs.|Không nhớ bài mình|khien
+Q|Trời, viết xong mà không nhớ.|Wrote it and forgot it.|Viết xong không nhớ|bong-den
+A|Nhưng phải nói rõ: đây là bản công bố sớm, chưa qua bình duyệt, mẫu chỉ 54 người. Chưa thể kết luận chắc.|But note: an early preprint, not peer-reviewed, only 54 people. Not conclusive.|Mẫu nhỏ, chưa chắc|khien
+Q|Vậy mình tin tới đâu?|So how much to trust it?|Tin tới đâu?|bong-den
+A|Coi là một tín hiệu đáng chú ý, chưa phải chân lý. Nó khớp với cảm giác nhiều người, nên càng phải nghiên cứu thêm.|A notable signal, not gospel. It matches many people's feeling, so more research is needed.|Tín hiệu đáng chú ý|sao
+@Nghiên cứu của Microsoft
+Q|Nghiên cứu thứ hai?|Second study?|Nghiên cứu hai|toa-nha
+A|Năm 2025, Microsoft Research và đại học Carnegie Mellon khảo sát 319 người làm văn phòng dùng AI hằng tuần.|In 2025, Microsoft Research and Carnegie Mellon surveyed 319 office workers using AI weekly.|319 người văn phòng|nguoi|319 người
+Q|Họ phát hiện gì anh?|What did they find?|Phát hiện gì?|bong-den
+A|Người càng tin AI thì càng ít tư duy phản biện khi dùng. Người tự tin vào nghề của mình thì kiểm AI kỹ hơn.|The more people trusted AI, the less they thought critically. Those confident in their craft checked it more.|Càng tin càng ít nghĩ|bieu-do
+Q|Tức là người giỏi nghề dùng AI an toàn hơn.|So skilled people use AI more safely.|Giỏi nghề thì an toàn|khien
+A|Đúng. Và có một chuyển dịch: công việc đổi từ tự làm sang kiểm tra, tích hợp, chịu trách nhiệm kết quả của AI.|Yes. And a shift: work moves from doing to verifying, integrating, and owning AI's output.|Từ làm sang kiểm|tay
+Q|Kiểm cũng là nghĩ mà anh.|Checking is thinking too.|Kiểm cũng là nghĩ|bong-den
+A|Đúng, nếu kiểm thật. Bấm chấp nhận mà không đọc thì không phải kiểm. Đó là chỗ não bị lười.|Yes, if you really check. Accepting without reading isn't checking. That's where the brain gets lazy.|Bấm mà không đọc|khien
+@Dấu hiệu đang mắc nợ
+Q|Làm sao em biết mình đang mắc nợ nhận thức hả anh?|How do I know I'm in cognitive debt?|Dấu hiệu mắc nợ|bong-den
+A|Dấu hiệu một: không bắt đầu được việc gì nếu chưa mở AI. Trang giấy trắng làm em sợ.|Sign one: can't start anything without opening AI. A blank page scares you.|Sợ trang giấy trắng|trang
+Q|Em bị cái này rồi.|I have that one.|Em bị rồi|nguoi
+A|Dấu hiệu hai: gửi đi những gì AI viết mà không nhớ nội dung, người ta hỏi lại thì lúng túng.|Sign two: sending AI text you can't recall, fumbling when asked.|Gửi mà không nhớ|dien-thoai
+Q|Dấu hiệu ba?|Three?|Dấu hiệu 3|ghim
+A|Ba: không còn biết mình nghĩ gì về một vấn đề, chỉ biết AI nói gì.|Three: no longer knowing your own view, only what AI said.|Chỉ biết AI nói gì|chip-ai
+Q|Cái này nguy hiểm nhất.|That's the most dangerous.|Nguy hiểm nhất|khien
+A|Đúng. Vì khi đó người quyết định thật sự là AI, mà AI không chịu trách nhiệm gì.|Yes. Then AI is really deciding, and it's accountable for nothing.|AI quyết thay|khien
+Q|Có một trong ba dấu hiệu thì sao anh?|What if I have one?|Có một dấu hiệu|bong-den
+A|Thì bắt đầu trả nợ: áp dụng thói quen một và năm trong hai tuần, xem đầu óc có khác không.|Start repaying: habits one and five for two weeks, and see if your mind feels different.|Bắt đầu trả nợ|muc-tieu
+@Vì sao não lười
+Q|Sao não mình dễ lười vậy anh?|Why is the brain so easily lazy?|Sao não lười?|chip-ai
+A|Não thích tiết kiệm sức. Có đường tắt thì đi đường tắt. Đó là bản năng, không phải lỗi của em.|The brain saves energy. Given a shortcut, it takes it. Instinct, not your fault.|Não thích đường tắt|cau-thang
+Q|Như có thang máy thì ai leo thang bộ.|Like taking the lift over the stairs.|Như thang máy|toa-nha
+A|Đúng. Mà cơ chân không leo thì yếu. Kỹ năng nghĩ cũng vậy, không dùng thì mòn.|Right. Unused leg muscles weaken. So does thinking.|Không dùng thì mòn|dong-ho
+Q|Nhưng em đâu thể bỏ AI.|But I can't drop AI.|Không thể bỏ AI|nguoi
+A|Không cần bỏ. Người tập thể hình vẫn đi thang máy, nhưng có giờ leo thang bộ. Mình cần lịch tập cho não.|No need. Gym-goers take lifts but schedule stairs. Your brain needs a workout plan.|Lịch tập cho não|muc-tieu
+@Thói quen một và hai
+Q|Vào sáu thói quen nha anh. Một?|The six habits. One?|Thói quen 1|ghim
+A|Nghĩ trước, hỏi sau. Trước khi hỏi AI, tự viết ba ý của mình ra giấy, dù chỉ ba dòng.|Think first, ask later. Before asking AI, write your own three points, even three lines.|Nghĩ trước, hỏi sau|trang|3 ý
+Q|Rồi mới so với AI?|Then compare with AI?|So với AI|bieu-do
+A|Đúng. Lúc so, em sẽ thấy AI thêm được gì, thiếu gì. Não vẫn là người cầm lái.|Yes. Comparing shows what AI adds and misses. Your brain still drives.|Não cầm lái|tay
+Q|Thói quen hai?|Two?|Thói quen 2|ghim
+A|Bắt AI làm thầy chứ không làm thợ. Thay vì viết hộ, bảo nó hỏi em câu hỏi, chỉ chỗ yếu trong bài em.|Make AI a tutor, not a ghostwriter. Have it question you and point out weak spots.|Thầy chứ không thợ|nguoi-non
+Q|Như có một người thầy kiên nhẫn.|Like a patient teacher.|Thầy kiên nhẫn|tim
+A|Đúng. Học sinh dùng AI kiểu này thường học tốt hơn, kiểu nhờ làm bài hộ thì học kém đi.|Right. Students using it this way tend to learn better; those using it to do homework learn worse.|Học tốt hơn|sao
+@Thói quen ba và bốn
+Q|Thói quen ba?|Three?|Thói quen 3|ghim
+A|Tự viết phần quan trọng nhất. Mở bài, kết luận, ý chính, quyết định. Phần râu ria thì nhờ AI.|Write the most important parts yourself: opening, conclusion, key idea, decision. AI does the trimmings.|Tự viết phần chính|trang
+Q|Vì phần chính là phần thể hiện mình nghĩ gì.|The core shows what I think.|Phần chính là mình|nguoi
+A|Đúng. Và vì sau này người ta hỏi em, em phải trả lời được bằng đầu mình, không phải mở lại khung chat.|Right. And when asked later, you answer from your head, not by reopening the chat.|Trả lời bằng đầu mình|bong-den
+Q|Thói quen bốn?|Four?|Thói quen 4|ghim
+A|Đọc lại và tóm tắt bằng lời mình. Nhận bài AI viết, đọc xong, gấp lại, tự nói lại ba ý chính.|Reread and summarize in your words. Read AI's text, close it, restate three key points.|Tóm bằng lời mình|dien-thoai
+Q|Nói không được là chưa hiểu.|If I can't, I haven't understood.|Không nói được|khien
+A|Chính xác. Đó là phép thử đơn giản nhất để biết bài đó thật sự đã vào đầu em chưa.|Exactly. The simplest test of whether it's in your head.|Phép thử đơn giản|muc-tieu
+@Thói quen năm và sáu
+Q|Thói quen năm?|Five?|Thói quen 5|ghim
+A|Giữ vài việc không dùng AI. Ví dụ mỗi tuần tự viết một bài ngắn, tự tính một bài toán, tự lên một kế hoạch.|Keep some AI-free tasks. Each week, write a short piece, solve a problem, plan something yourself.|Giữ việc tự làm|trang
+Q|Như ngày tập không dùng máy.|Like a no-machine training day.|Ngày không dùng máy|dong-ho
+A|Đúng. Giữ cho cơ bắp tư duy không teo.|Right. Keeps the thinking muscles from wasting away.|Giữ cơ tư duy|tim
+Q|Thói quen sáu?|Six?|Thói quen 6|ghim
+A|Luôn hỏi: mình có đồng ý với AI không, vì sao? Tập nói không với AI khi nó sai, kể cả khi nó nghe rất hay.|Always ask: do I agree, and why? Practice saying no when it's wrong, even when it sounds great.|Tập nói không|khien
+Q|Nghe AI tự tin quá nhiều khi em cũng tin luôn.|Its confidence often convinces me.|Tự tin dễ tin|bong-den
+A|Vì vậy mới cần tập. Người dám phản biện AI là người giữ được giá trị của mình.|That's why practice matters. Those who challenge AI keep their value.|Dám phản biện|sao
+@Ở công ty thì sao
+Q|Ở công ty thì làm sao để cả đội không mắc nợ chung anh?|At work, how do we keep the whole team out of debt?|Cả đội mắc nợ|toa-nha
+A|Đưa bước người nghĩ vào quy trình. Ví dụ báo cáo do AI soạn phải có ba dòng nhận xét do người viết tay.|Build human thinking into the process. AI reports need three handwritten comment lines.|Ba dòng người viết|trang
+Q|Để người đọc thật mới viết được nhận xét.|You can only comment if you really read it.|Đọc mới nhận xét được|bong-den
+A|Đúng. Họp thì hỏi người trình bày giải thích bằng lời mình, không đọc lại slide AI làm.|Right. In meetings, presenters explain in their own words, not read AI's slides.|Giải thích bằng lời|nguoi
+Q|Nghe hơi khắt khe.|Sounds strict.|Hơi khắt khe|khien
+A|Khắt khe mà lợi. Đội nào giữ được tư duy thì AI làm đòn bẩy, đội nào mất tư duy thì AI làm cái nạng.|Strict but worth it. Teams that keep thinking use AI as a lever; those that don't use it as a crutch.|Đòn bẩy hay cái nạng|cau-thang
+Q|Khen người phát hiện AI sai cũng là cách hay.|Rewarding those who catch AI errors works too.|Khen người bắt lỗi|sao
+A|Rất hay. Biến việc kiểm AI thành chuyện đáng tự hào, chứ không phải việc phụ.|Great. Make checking AI a point of pride, not an afterthought.|Kiểm là đáng tự hào|tim
+@Cho trẻ em và nhân viên mới
+Q|Trẻ em và nhân viên mới thì sao anh, họ chưa có nền?|What about kids and new hires without a foundation?|Người chưa có nền|nguoi-non
+A|Đó là nhóm dễ bị ảnh hưởng nhất. Chưa có nền mà dựa AI ngay thì không bao giờ xây được nền.|The most vulnerable. Leaning on AI before building a foundation means never building one.|Dễ bị ảnh hưởng nhất|khien
+Q|Vậy nên cho dùng lúc nào?|When should they start then?|Khi nào cho dùng?|dong-ho
+A|Học nền bằng tay trước, dùng AI để luyện thêm và kiểm tra. Như học tính nhẩm rồi mới dùng máy tính.|Learn basics by hand first, then use AI for practice and checks. Like mental math before calculators.|Nền trước, AI sau|cau-thang
+Q|Nhân viên mới ở công ty cũng vậy?|Same for new staff?|Nhân viên mới|toa-nha
+A|Cũng vậy. Tuần đầu làm tay để hiểu việc, sau đó mới giao AI phần lặp lại. Hiểu rồi mới kiểm được AI.|Same. First weeks by hand to understand, then AI takes repeats. Understanding enables checking.|Hiểu rồi mới kiểm|tay
+@Thử thách bảy ngày
+Q|Anh cho em một thử thách nhỏ để bắt đầu đi.|Give me a small challenge to start.|Thử thách nhỏ|muc-tieu
+A|Bảy ngày. Mỗi sáng viết tay năm dòng: hôm nay mình nghĩ gì về việc quan trọng nhất. Không mở AI.|Seven days. Each morning, handwrite five lines on today's key task. No AI.|Năm dòng mỗi sáng|trang|7 ngày
+Q|Chỉ năm dòng thôi?|Just five lines?|Chỉ năm dòng|ghim
+A|Chỉ năm dòng. Rồi mới mở AI, so ý của mình với ý của nó, ghi lại chỗ khác nhau.|Just five. Then open AI, compare, note the differences.|So và ghi chỗ khác|bieu-do
+Q|Hết bảy ngày thì sao?|After seven days?|Hết bảy ngày|dong-ho
+A|Đọc lại cả bảy trang. Thường em sẽ thấy ý mình sắc hơn, và biết rõ AI giỏi chỗ nào, dở chỗ nào.|Reread all seven. You'll usually find your ideas sharper, and know where AI helps or fails.|Ý sắc hơn|sao
+Q|Em sẽ thử từ sáng mai.|I'll try from tomorrow.|Thử từ mai|mat-troi
+A|Tốt lắm. Viết xong kể anh nghe ở phần bình luận nha.|Great. Tell me in the comments how it goes.|Kể ở bình luận|dien-thoai
+@Kết
+Q|Tóm lại: AI là thang máy, não vẫn cần leo thang bộ mỗi ngày.|So: AI is the lift, but the brain still needs the stairs daily.|Tóm lại|ghim
+A|Nghĩ trước, bắt AI làm thầy, tự viết phần chính, tóm bằng lời mình, giữ việc tự làm, dám phản biện.|Think first, AI as tutor, write the core, summarize yourself, keep AI-free tasks, dare to disagree.|Sáu thói quen nhớ|muc-tieu
+Q|Doanh nghiệp đưa AI vào mà muốn nhân viên vẫn giỏi lên thì sao anh?|How can businesses adopt AI and still grow staff skills?|Nhân viên vẫn giỏi|toa-nha
+A|CoreSol dựng cách dùng AI cho doanh nghiệp có bước người nghĩ, người kiểm, để đội ngũ giỏi lên chứ không lười đi.|CoreSol designs AI use with human thinking and review steps, so teams grow sharper, not lazier.|CoreSol dựng cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình bàn chuyện thành người không thể thay thế thời AI. Hẹn gặp lại.|Next time: becoming irreplaceable in the AI era. See you.|Hẹn tập sau|tay

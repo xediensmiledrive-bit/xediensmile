@@ -1,0 +1,120 @@
+!so_de=13
+!phong_cach=05-ban-ve-ky-thuat
+!phu=15-ky-thuat-3d,09-giao-dien-ung-dung
+!tren=CHO AI ĐỌC
+!duoi=TÀI LIỆU CÔNG TY
+!kiem=RAG: Lewis và cộng sự, Facebook AI, 2020|https://arxiv.org/abs/2005.11401
+!kiem=Tìm kiếm lai (từ khóa + nghĩa) và xếp hạng lại thường tốt hơn chỉ tìm theo nghĩa (Anthropic, Contextual Retrieval, 09/2024)|https://www.anthropic.com/news/contextual-retrieval
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Công ty trong clip là ví dụ minh họa.
+@Mở đầu
+Q|Anh ơi, em muốn AI trả lời khách đúng theo tài liệu công ty em, không trả lời chung chung trên mạng.|I want AI to answer customers from my company docs, not generic web stuff.|Theo tài liệu công ty|toa-nha,trang
+A|Thì em cần một thủ thư. Một người biết tra đúng cuốn sách trước khi trả lời.|Then you need a librarian. Someone who finds the right book before answering.|Cần một thủ thư|nguoi
+Q|Thủ thư là AI luôn hả anh?|Is the librarian the AI?|Thủ thư là AI?|chip-ai
+A|Là một hệ thống gọi là RAG. Tra cứu trước, viết câu trả lời sau.|It's a system called RAG. Look up first, write the answer after.|Tra trước, viết sau|ghim
+Q|Nghe đơn giản vậy sao nhiều người làm hỏng?|If it's simple, why do so many get it wrong?|Sao hay hỏng?|bong-den
+A|Vì cái khó không nằm ở AI, mà nằm ở tủ sách: sắp xếp, dọn dẹp, cập nhật.|Because the hard part isn't AI, it's the bookshelf: organizing, cleaning, updating.|Khó ở tủ sách|khien
+Q|Hôm nay anh dắt em đi một vòng thư viện nha.|Take me on a library tour today.|Đi một vòng thư viện|cau-thang
+A|Được. Mình đi từ lúc nhận tài liệu tới lúc khách nhận câu trả lời, rồi xem những chỗ hay hỏng.|Sure. From receiving documents to the customer's answer, then the usual failure points.|Từ đầu tới cuối|muc-tieu
+@Vì sao không hỏi thẳng
+Q|Sao không hỏi thẳng chatbot cho nhanh anh?|Why not ask the chatbot directly?|Hỏi thẳng được không?|dien-thoai
+A|Chatbot không biết chính sách đổi trả của em, không biết bảng giá hôm nay. Hỏi thẳng là nó đoán.|It doesn't know your return policy or today's prices. Ask directly and it guesses.|Hỏi thẳng là đoán|khien
+Q|Đoán thì dễ bịa.|Guessing invites invention.|Đoán là bịa|bong-den
+A|Đúng. Còn nếu dán cả tài liệu vào mỗi câu hỏi thì dài quá, tốn quá, mà nhiều chỗ không liên quan.|Right. Pasting all docs every time is too long, too costly, mostly irrelevant.|Dán hết thì tốn|tien
+Q|Vậy RAG là đứng giữa: chỉ đưa đúng đoạn cần.|So RAG sits between: give only the needed passage.|Chỉ đưa đoạn cần|muc-tieu
+A|Đúng. Như thủ thư đưa em đúng ba trang cần đọc, thay vì cả kệ sách.|Exactly. Like a librarian handing you the three pages you need, not the whole shelf.|Đúng ba trang|trang|3 trang
+Q|Tên RAG có từ bao giờ anh?|When did the name appear?|RAG có từ khi nào?|dong-ho
+A|Từ một nghiên cứu của Facebook AI năm 2020. Giờ là cách phổ biến nhất để AI dùng kiến thức riêng.|From a 2020 Facebook AI paper. Now the most common way for AI to use private knowledge.|Năm 2020|toa-nha|2020
+@Bước một: nhận và dọn sách
+Q|Bước đầu tiên ở thư viện là gì anh?|First step in the library?|Bước 1|cau-thang
+A|Gom tài liệu: chính sách, bảng giá, hướng dẫn sử dụng, câu hỏi thường gặp, email mẫu.|Gather documents: policies, prices, manuals, FAQs, sample emails.|Gom tài liệu|trang
+Q|Gom hết những gì công ty có?|Everything the company has?|Gom hết?|toa-nha
+A|Không. Gom những gì khách thật sự hỏi tới. Tài liệu nội bộ lặt vặt bỏ ra ngoài.|No. Only what customers actually ask about. Leave internal odds and ends out.|Chỉ gom cái khách hỏi|khien
+Q|Rồi dọn là dọn gì anh?|And cleaning means?|Dọn là gì?|tay
+A|Bỏ bản cũ, bản trùng. Hai tài liệu nói hai giá khác nhau thì phải chốt một.|Remove old and duplicate versions. Two docs with different prices must be settled.|Bỏ bản cũ, bản trùng|khien
+Q|Nghe giống dọn kho hàng.|Sounds like cleaning a warehouse.|Như dọn kho|cua-hang
+A|Rất giống. Và bước này quyết định một nửa chất lượng. Tủ sách rối thì thủ thư giỏi mấy cũng đưa nhầm.|Very. And it decides half the quality. A messy shelf trips even a great librarian.|Quyết định một nửa|muc-tieu
+Q|Mỗi tài liệu có cần ghi ngày cập nhật không?|Should each doc have an update date?|Ghi ngày cập nhật?|dong-ho
+A|Nên ghi. Và ghi ai chịu trách nhiệm. Đổi giá thì biết ai sửa, sửa ở đâu.|Yes, plus an owner. When prices change, you know who updates what.|Ghi người giữ|nguoi
+@Bước hai: xé sách thành phiếu
+Q|Bước hai là gì anh?|Step two?|Bước 2|cau-thang
+A|Cắt tài liệu thành đoạn nhỏ, gọi là phiếu. Mỗi phiếu vài trăm chữ, nói trọn một ý.|Cut documents into small chunks, cards of a few hundred words, each one idea.|Cắt thành phiếu|trang
+Q|Sao phải cắt nhỏ?|Why cut small?|Sao cắt nhỏ?|bong-den
+A|Để tra cho trúng. Câu hỏi về bảo hành pin chỉ cần đúng đoạn bảo hành pin, không cần cả cuốn hướng dẫn.|For precise lookup. A battery warranty question needs only that section, not the whole manual.|Tra cho trúng|muc-tieu
+Q|Cắt sai thì sao?|What if cut badly?|Cắt sai thì sao?|khien
+A|Cắt giữa chừng một bảng giá thì nửa trên một phiếu, nửa dưới một phiếu. AI đọc nửa vời, trả lời sai.|Split a price table and half lands on each card. AI reads half, answers wrong.|Cắt giữa bảng|bieu-do
+Q|Có mẹo cắt không anh?|Any tips?|Mẹo cắt|ghim
+A|Cắt theo đề mục có sẵn, giữ nguyên bảng, và ghi tên tài liệu gốc lên đầu mỗi phiếu để phiếu không lạc nhà.|Cut by headings, keep tables whole, label each card with its source so it's never orphaned.|Cắt theo đề mục|trang
+@Bước ba: lập mục lục theo nghĩa
+Q|Bước ba?|Step three?|Bước 3|cau-thang
+A|Biến mỗi phiếu thành tọa độ nghĩa, như mình nói ở tập embedding. Cất vào kho tìm kiếm.|Turn each card into meaning coordinates, like in the embedding episode. Store them in a search index.|Phiếu thành tọa độ|dia-cau
+Q|Kho đó gọi là gì anh?|What's it called?|Kho gọi là gì?|toa-nha
+A|Người ta hay gọi là cơ sở dữ liệu véc-tơ. Em cứ hiểu là mục lục sắp theo nghĩa thay vì theo vần.|Usually a vector database. Think of an index sorted by meaning, not alphabet.|Mục lục theo nghĩa|trang
+Q|Chỉ tìm theo nghĩa là đủ hả anh?|Is meaning search alone enough?|Chỉ theo nghĩa đủ?|bong-den
+A|Chưa đủ. Mã sản phẩm, tên riêng thì tìm theo đúng chữ lại tốt hơn. Nên kết hợp cả hai, gọi là tìm lai.|Not quite. Product codes and names do better with exact words. Combine both: hybrid search.|Tìm lai|cau-thang
+Q|Vừa theo nghĩa vừa theo chữ.|Meaning plus words.|Nghĩa cộng chữ|muc-tieu
+A|Đúng. Nhiều thử nghiệm cho thấy tìm lai, rồi xếp hạng lại, cho kết quả trúng hơn hẳn chỉ tìm theo nghĩa.|Right. Tests show hybrid plus re-ranking beats meaning-only clearly.|Trúng hơn hẳn|bieu-do
+@Bước bốn: khách hỏi, thủ thư tra
+Q|Giờ khách hỏi: pin xe này bảo hành bao lâu?|Now a customer asks: how long is the battery warranty?|Khách hỏi|dien-thoai
+A|Hệ thống tìm ra năm phiếu gần nhất, xếp hạng lại, giữ ba phiếu liên quan nhất.|The system finds the five nearest cards, re-ranks, keeps the top three.|Tìm năm, giữ ba|ghim|3 phiếu
+Q|Rồi đưa ba phiếu cho AI?|Then hands them to the AI?|Đưa cho AI|chip-ai
+A|Kèm lời dặn: chỉ trả lời dựa trên các phiếu này, ghi nguồn, không có thông tin thì nói chưa có.|With instructions: answer only from these, cite, say unknown if missing.|Chỉ dựa trên phiếu|khien
+Q|Và AI viết câu trả lời có trích nguồn.|And AI writes an answer with citations.|Trả lời có nguồn|trang
+A|Đúng. Pin bảo hành bao lâu, theo tài liệu chính sách bảo hành bản cập nhật ngày nào. Người kiểm bấm vào là thấy.|Yes. The warranty length, per the policy doc dated so-and-so. Reviewers click and see.|Bấm vào là thấy|tay
+Q|Cả quá trình mất bao lâu anh?|How long does all that take?|Mất bao lâu?|dong-ho
+A|Thường chỉ vài giây. Khách không thấy thủ thư chạy đi chạy lại, chỉ thấy câu trả lời.|Usually seconds. Customers don't see the librarian running, only the answer.|Vài giây|ten-lua
+@Năm chỗ hay hỏng
+Q|Giờ tới phần quan trọng: hay hỏng ở đâu anh?|Now the key part: where does it break?|Hay hỏng ở đâu|khien
+A|Một: tài liệu cũ chưa xóa. Khách hỏi giá, AI tra ra giá năm ngoái.|One: old docs not removed. Ask a price, get last year's.|Hỏng 1: tài liệu cũ|dong-ho
+Q|Hai?|Two?|Hai|ghim
+A|Hai: câu hỏi dùng chữ khác tài liệu. Khách hỏi xe đi được bao xa, tài liệu ghi quãng đường mỗi lần sạc.|Two: different wording. Customers ask how far; docs say range per charge.|Hỏng 2: lệch chữ|bong-den
+Q|Cái này tìm theo nghĩa giúp được mà?|Meaning search helps there?|Theo nghĩa giúp được|dia-cau
+A|Giúp nhiều, nhưng không hoàn hảo. Nên thêm cách gọi quen của khách vào tài liệu.|A lot, not perfectly. Add customers' usual phrasing into the docs.|Thêm chữ của khách|nguoi
+Q|Ba?|Three?|Ba|khien
+A|Ba: câu hỏi cần ghép nhiều tài liệu. Ví dụ giá sau khuyến mãi cần cả bảng giá lẫn chương trình khuyến mãi.|Three: multi-doc questions. Price after promotion needs both price list and promo.|Hỏng 3: cần ghép|cau-thang
+Q|Bốn?|Four?|Bốn|bieu-do
+A|Bốn: bảng biểu, hình ảnh. Nhiều hệ thống đọc chữ tốt mà đọc bảng kém. Nên chuyển bảng quan trọng thành chữ rõ ràng.|Four: tables and images. Many read text well, tables poorly. Rewrite key tables as clear text.|Hỏng 4: bảng biểu|trang
+Q|Năm?|Five?|Năm|khien
+A|Năm: không ai kiểm. Hệ thống chạy, không ai đọc lại câu trả lời, sai cả tháng mới biết.|Five: no reviewer. It runs, no one rereads, errors found a month later.|Hỏng 5: không ai kiểm|nguoi
+@Đo chất lượng
+Q|Làm sao biết thủ thư của em giỏi hay dở?|How do I know if my librarian is good?|Đo chất lượng|bieu-do
+A|Lập bộ câu hỏi kiểm: vài chục câu khách thật hay hỏi, kèm đáp án đúng và tài liệu gốc.|Build a test set: a few dozen real customer questions, correct answers, source docs.|Bộ câu hỏi kiểm|trang
+Q|Rồi chạy thử, chấm điểm?|Then run and grade?|Chạy và chấm|muc-tieu
+A|Chấm hai thứ: tra có ra đúng phiếu không, và trả lời có đúng ý không. Sai ở đâu sửa ở đó.|Grade two things: right cards retrieved, right answer given. Fix where it fails.|Chấm hai thứ|ghim
+Q|Mỗi lần sửa tài liệu lại chạy lại?|Rerun after every doc change?|Sửa là chạy lại|dong-ho
+A|Đúng. Vài phút chạy lại mà tránh được cả tháng trả lời sai cho khách.|Yes. Minutes of rerun saves a month of wrong answers.|Chạy lại vài phút|tay
+Q|Thêm câu bẫy nữa nha anh, như hỏi món không bán.|Add trap questions too, like items you don't sell.|Thêm câu bẫy|khien
+A|Rất nên. Hệ thống tốt phải biết nói chưa có thông tin, thay vì cố tìm phiếu gần gần rồi bịa.|Definitely. A good system says it doesn't know, instead of stretching a near card into fiction.|Biết nói chưa có|bong-den
+@Không chỉ cho khách
+Q|RAG chỉ dùng trả lời khách thôi hả anh?|Is RAG only for customers?|Chỉ cho khách?|nguoi
+A|Không. Dùng cho nhân viên còn lợi hơn: hỏi quy trình, mẫu hợp đồng, cách xử lý tình huống.|No. For staff it's even better: processes, contract templates, how to handle cases.|Cho nhân viên|nguoi-non
+Q|Như sổ tay công ty biết trả lời.|Like a company handbook that answers back.|Sổ tay biết trả lời|trang
+A|Đúng. Nhân viên mới khỏi phải hỏi người cũ cả ngày. Người cũ đỡ bị làm phiền.|Right. New hires stop asking veterans all day. Veterans get fewer interruptions.|Đỡ hỏi người cũ|tim
+Q|Nhưng có tài liệu nhân viên này xem được, nhân viên kia không.|But some docs are for some staff only.|Quyền xem khác nhau|cua
+A|Đúng, phải phân quyền. Kế toán tra được bảng lương, nhân viên bán hàng thì không. Thủ thư phải biết ai đang hỏi.|Yes, permissions. Accounting sees payroll, sales doesn't. The librarian must know who's asking.|Phân quyền|khien
+Q|Lỡ phân quyền sai thì lộ hết.|Wrong permissions and everything leaks.|Sai là lộ|khien
+A|Vì vậy làm phân quyền từ đầu, và thử bằng tài khoản nhân viên thường trước khi mở cho cả công ty.|So set permissions from the start and test with a regular staff account before company-wide.|Thử tài khoản thường|tay
+Q|Còn dữ liệu có gửi ra ngoài công ty không anh?|Does data leave the company?|Dữ liệu ra ngoài?|dia-cau
+A|Tùy cách dựng. Phải hỏi rõ tài liệu lưu ở đâu, phiếu gửi cho mô hình nào, có dùng để huấn luyện không.|Depends on setup. Ask where docs live, which model gets the cards, and whether it's used for training.|Hỏi rõ lưu ở đâu|ghim
+Q|Ghi những điều đó vào hợp đồng luôn.|Put that in the contract.|Ghi hợp đồng|trang
+A|Đúng. Lời hứa miệng không đủ, phải có giấy trắng mực đen.|Right. Verbal promises aren't enough; get it in writing.|Giấy trắng mực đen|khien
+@Khi RAG chưa đủ
+Q|Có khi nào RAG không giải quyết được không anh?|When does RAG fall short?|RAG chưa đủ|bong-den
+A|Khi câu hỏi cần tính toán trên dữ liệu sống, như hôm nay còn bao nhiêu hàng trong kho.|When questions need live data calculations, like stock left today.|Cần dữ liệu sống|bieu-do
+Q|Tồn kho đổi từng phút, tài liệu đâu kịp.|Stock changes by the minute.|Đổi từng phút|dong-ho
+A|Đúng. Lúc đó AI cần công cụ gọi thẳng phần mềm kho, chứ không tra tài liệu. Ghép cả hai mới đủ.|Right. Then AI needs a tool calling the inventory system, not docs. Combine both.|Gọi thẳng phần mềm|chip-ai
+Q|Tài liệu cho kiến thức, công cụ cho số liệu sống.|Docs for knowledge, tools for live data.|Tài liệu và công cụ|muc-tieu
+A|Chuẩn. Đó là bước lên tác tử, mình sẽ nói ở các tập sau.|Exactly. That's the step toward agents, coming in later episodes.|Bước lên tác tử|cau-thang
+@Bắt đầu nhỏ
+Q|Cửa hàng nhỏ như em bắt đầu RAG thế nào anh?|How does a small shop like mine start?|Bắt đầu nhỏ|cua-hang
+A|Bắt đầu với một tệp câu hỏi thường gặp thật tốt: năm mươi câu, mỗi câu một câu trả lời chuẩn.|Start with one excellent FAQ: fifty questions, each with a standard answer.|50 câu chuẩn|trang|50 câu
+Q|Chưa cần kho to?|No big store yet?|Chưa cần kho to|toa-nha
+A|Chưa. Năm mươi câu tốt đã trả lời được phần lớn tin nhắn khách. Chạy ổn rồi mới thêm tài liệu.|Not yet. Fifty good answers cover most messages. Expand once it runs well.|Ổn rồi mới thêm|cau-thang
+Q|Câu khách hỏi mà chưa có trong tệp thì sao?|And questions not in the file?|Câu chưa có|bong-den
+A|Chuyển người trả lời, rồi người bổ sung câu đó vào tệp. Tủ sách lớn dần theo câu hỏi thật.|Hand to a person, who then adds it. The shelf grows from real questions.|Lớn dần theo câu thật|cay
+@Kết
+Q|Tóm lại: RAG là thủ thư, tra trước viết sau, và cái khó nằm ở tủ sách.|So: RAG is a librarian, look up then write, and the hard part is the shelf.|Tóm lại|ghim
+A|Gom đúng, dọn sạch, cắt khéo, tìm lai, có nguồn, có bộ câu hỏi kiểm. Thiếu một bước là hỏng một chỗ.|Gather right, clean, chunk well, hybrid search, cite, test. Skip one and something breaks.|Sáu bước nhớ|muc-tieu
+Q|Doanh nghiệp muốn có thủ thư AI như vậy thì bắt đầu từ đâu anh?|Where should a business start for an AI librarian?|Doanh nghiệp bắt đầu|toa-nha
+A|CoreSol cùng chủ doanh nghiệp dọn tủ tài liệu, soạn bộ câu hỏi chuẩn, dựng thủ thư AI có nguồn và có người kiểm.|CoreSol helps owners clean the shelf, write standard Q and A, and build a cited, reviewed AI librarian.|CoreSol dọn cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình đặt câu lệnh, RAG và tinh chỉnh lên sàn đấu, xem chọn cách nào cho đúng việc. Hẹn gặp lại.|Next time: prompts, RAG and fine-tuning in the ring. See you.|Hẹn tập sau|tay

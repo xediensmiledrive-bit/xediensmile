@@ -1,0 +1,119 @@
+!so_de=46
+!phong_cach=14-the-tu-duy
+!phu=12-so-ke,09-giao-dien-ung-dung
+!tren=TỰ ĐỘNG HÓA KHÔNG CODE
+!duoi=KHI NÀO KHÔNG NÊN?
+!kiem=Công cụ tự động hóa không code nối ứng dụng bằng kéo thả: kích hoạt, hành động (ví dụ n8n, Make, Zapier)|https://docs.n8n.io/workflows/
+!kiem=Nguyên tắc chọn cách đơn giản nhất trước, chỉ thêm AI tự quyết khi cần|https://www.anthropic.com/engineering/building-effective-agents
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá gói công cụ (hay đổi). Số giờ trong clip là ví dụ minh họa.
+@Mở đầu
+Q|Anh ơi, em thấy người ta khoe tự động hóa không cần code, nối app này với app kia. Thật vậy không anh?|People brag about no-code automation, connecting app to app. Is that real?|Không code thật không?|chip-ai,bong-den
+A|Thật. Nhưng câu hỏi quan trọng hơn là: việc nào nên tự động, việc nào không nên.|Real. But the bigger question: which tasks should be automated, which shouldn't.|Nên hay không nên|khien
+Q|Em tưởng cái gì tự động được thì cứ tự động cho khỏe.|I thought anything that can be automated should be.|Cứ tự động cho khỏe?|nguoi
+A|Đó là cái bẫy. Tự động hóa sai việc thì mình chỉ làm sai nhanh hơn.|That's the trap. Automate the wrong thing and you just do it wrong faster.|Sai nhanh hơn|khien
+Q|Hôm nay anh cho em một cái bảng quyết định nha.|Give me a decision table today.|Bảng quyết định|trang
+A|Được. Cuối video em sẽ có bảng ba ô: tự động, bán tự động, và làm tay.|Sure. By the end you'll have three boxes: automate, semi-automate, do by hand.|Ba ô|muc-tieu|3 ô
+@Không code là gì
+Q|Trước hết, không code nghĩa là sao anh?|First, what does no-code mean?|Không code là gì?|chip-ai
+A|Là mình lắp quy trình bằng cách kéo thả các khối trên màn hình, thay vì viết lệnh.|You build a process by dragging blocks on screen instead of writing commands.|Kéo thả khối|tay
+Q|Giống chơi lego?|Like Lego?|Như lego|sao
+A|Rất giống. Mỗi khối là một bước. Có khối kích hoạt, có khối hành động.|Very. Each block is a step. Trigger blocks and action blocks.|Kích hoạt, hành động|cau-thang
+Q|Kích hoạt là gì?|What's a trigger?|Kích hoạt là gì?|bong-den
+A|Là sự kiện làm quy trình bắt đầu: có đơn mới, có email tới, tới bảy giờ sáng.|The event that starts it: a new order, an incoming email, seven a.m.|Sự kiện bắt đầu|dong-ho
+Q|Còn hành động?|And actions?|Hành động|tay
+A|Là việc làm sau đó: ghi vào bảng tính, gửi tin nhắn, tạo hóa đơn, nhắc người phụ trách.|What follows: log to a spreadsheet, send a message, create an invoice, notify someone.|Việc làm sau đó|trang
+Q|Ví dụ một quy trình hoàn chỉnh đi anh.|Give me a full example.|Ví dụ đầy đủ|ghim
+A|Khách điền form đặt lịch. Kích hoạt. Hệ thống ghi vào lịch, gửi tin xác nhận, và nhắc trước một ngày.|A customer fills a booking form. Trigger. It logs the calendar, confirms, and reminds a day before.|Đặt lịch tự động|dien-thoai
+Q|Nghe tiện ghê. Có AI trong đó không?|Convenient. Is there AI in it?|Có AI không?|chip-ai
+A|Không nhất thiết. Nhiều quy trình chỉ là luật: nếu có A thì làm B. Đơn giản mà chắc.|Not necessarily. Many are just rules: if A, do B. Simple and reliable.|Chỉ là luật|khien
+Q|Khi nào mới cần AI chen vào?|When does AI come in?|Khi nào cần AI?|bong-den
+A|Khi có bước phải đọc hiểu chữ: phân loại email khách, tóm tắt, soạn câu trả lời.|When a step needs reading text: sorting emails, summarizing, drafting replies.|Bước đọc hiểu chữ|trang
+@Khi AI chen vào quy trình
+Q|Nếu quy trình có AI ở giữa thì có gì phải để ý thêm không anh?|If AI sits in the middle of a workflow, what else to watch?|AI ở giữa quy trình|chip-ai
+A|Có. Luật thì lần nào cũng ra giống nhau. AI thì mỗi lần có thể trả lời hơi khác.|Yes. Rules give the same result every time. AI may answer a bit differently each time.|AI mỗi lần mỗi khác|bong-den
+Q|Vậy sao tin được?|Then how to trust it?|Sao tin được?|khien
+A|Giới hạn việc của nó thật hẹp. Ví dụ chỉ được chọn một trong ba nhãn: hỏi giá, khiếu nại, khác.|Keep its job narrow, like picking one of three labels: price, complaint, other.|Việc thật hẹp|trang|3 nhãn
+Q|Chỉ chọn nhãn thôi, không viết tự do?|Just labels, no free writing?|Chỉ chọn nhãn|ghim
+A|Đúng. Việc hẹp thì dễ kiểm, dễ đo tỉ lệ đúng. Viết tự do thì để ô hai, có người duyệt.|Yes. Narrow jobs are easy to check and measure. Free writing goes to box two with review.|Hẹp thì dễ kiểm|bieu-do
+Q|Còn chi phí AI trong quy trình có đáng lo không?|Is AI cost in the workflow a worry?|Chi phí AI|tien
+A|Mỗi lần gọi AI có tốn tiền theo lượng chữ. Việc nào luật làm được thì đừng gọi AI cho tốn.|Each AI call costs by text volume. If a rule can do it, don't pay for AI.|Luật được thì khỏi AI|khien
+Q|Hóa ra luật đơn giản vẫn là người hùng thầm lặng.|So simple rules are the quiet heroes.|Luật là người hùng|sao
+A|Đúng vậy. AI là gia vị, đúng liều thì ngon, nêm quá tay thì hỏng món.|Exactly. AI is seasoning: the right dose is tasty, too much ruins the dish.|AI là gia vị|nha
+@Ô một: tự động hoàn toàn
+Q|Giờ vào bảng nha. Ô thứ nhất, tự động hoàn toàn.|Now the table. Box one, fully automated.|Ô 1: tự động|ten-lua
+A|Việc vào ô này cần đủ ba điều: lặp lại thường xuyên, luật rõ ràng, sai thì hậu quả nhỏ.|It needs three things: frequent repetition, clear rules, small cost of error.|Ba điều kiện|muc-tieu|3 điều
+Q|Ví dụ?|Examples?|Ví dụ|ghim
+A|Gửi tin xác nhận đơn hàng. Ghi đơn từ web vào bảng tính. Nhắc lịch hẹn trước một ngày.|Order confirmations. Logging web orders to a sheet. Appointment reminders a day ahead.|Xác nhận, nhắc lịch|dien-thoai
+Q|Sai thì sao anh?|What if it errs?|Sai thì sao?|khien
+A|Sai thì khách nhận tin hơi lệch, mình sửa được. Không mất tiền lớn, không mất khách.|A slightly off message, fixable. No big money or customers lost.|Sai nhỏ, sửa được|tay
+Q|Mỗi ngày làm tay chắc cũng mất cả tiếng.|Doing it by hand probably takes an hour a day.|Mất cả tiếng|dong-ho
+A|Ví dụ một tiệm làm tay hết một tiếng mỗi ngày, tự động xong là mỗi tháng thêm gần ba mươi tiếng.|Say a shop spends an hour a day; automated, that's nearly thirty hours a month back.|Gần 30 giờ/tháng|bieu-do|30 giờ
+@Ô hai: bán tự động
+Q|Ô hai, bán tự động là sao?|Box two, semi-automated?|Ô 2: bán tự động|cau-thang
+A|Máy làm phần nặng, người duyệt trước khi chốt. Dùng cho việc lặp lại nhưng sai thì hơi đau.|Machine does the heavy part, a person approves. For repetitive work where errors sting.|Máy làm, người duyệt|nguoi
+Q|Ví dụ như?|Like what?|Như gì?|ghim
+A|Báo giá cho khách. Máy soạn theo bảng giá, người xem lại số lượng, chiết khấu rồi mới gửi.|Customer quotes. Machine drafts from the price list; a person checks quantities and discounts.|Báo giá|tien
+Q|Còn trả lời khách phàn nàn?|Replying to complaints?|Khách phàn nàn|khien
+A|Cũng ô hai. AI đọc, phân loại, soạn câu xin lỗi và hướng xử lý. Người đọc lại, chỉnh giọng, gửi.|Box two too. AI reads, sorts, drafts an apology and fix. A person edits the tone and sends.|AI soạn, người gửi|tim
+Q|Sao không cho AI gửi luôn?|Why not let AI send?|Sao không gửi luôn?|bong-den
+A|Vì khách đang bực. Một câu sai giọng là mất khách. Nên để người giữ cửa cuối.|The customer is upset. One wrong tone loses them. A person keeps the last gate.|Người giữ cửa cuối|cua
+Q|Vậy ô hai vẫn tiết kiệm nhiều giờ chứ?|Box two still saves lots of time?|Vẫn đỡ nhiều giờ|dong-ho
+A|Thường đỡ phần lớn thời gian soạn. Người chỉ còn đọc và bấm duyệt.|Usually most of the drafting time. People just read and approve.|Chỉ đọc và duyệt|tay
+@Ô ba: làm tay
+Q|Ô ba là làm tay. Có việc nào không nên tự động thật hả anh?|Box three, by hand. Some tasks really shouldn't be automated?|Ô 3: làm tay|nguoi
+A|Có. Việc hiếm khi xảy ra, việc cần phán đoán, việc sai thì rất đắt.|Yes. Rare tasks, judgment calls, tasks where errors are very costly.|Ba loại việc|khien|3 loại
+Q|Việc hiếm thì sao không tự động?|Why not automate rare tasks?|Việc hiếm|dong-ho
+A|Vì công dựng và bảo trì quy trình có khi còn lâu hơn làm tay mấy lần mỗi năm.|Building and maintaining it may take longer than doing it by hand a few times a year.|Dựng lâu hơn làm|cau-thang
+Q|Việc cần phán đoán thì sao?|And judgment calls?|Việc phán đoán|bong-den
+A|Như chọn nhà cung cấp mới, quyết định giảm giá cho khách lớn, xử lý nhân viên. Máy giúp gom số, người quyết.|Picking a supplier, big-client discounts, staff issues. Machines gather data, people decide.|Người quyết|nguoi
+Q|Còn việc sai rất đắt?|And costly errors?|Sai rất đắt|tien
+A|Chuyển khoản, xóa dữ liệu, ký hợp đồng. Có thể tự động phần chuẩn bị, nhưng bấm nút cuối là người.|Transfers, deleting data, signing contracts. Automate the prep, but a person presses the button.|Nút cuối là người|khien
+@Bảng quyết định
+Q|Anh gom lại thành bảng cho em đi.|Put it all in a table.|Gom thành bảng|trang
+A|Hỏi ba câu cho mỗi việc. Một: việc này lặp lại ít nhất mỗi tuần không?|Three questions per task. One: does it repeat at least weekly?|Câu 1: lặp mỗi tuần?|dong-ho
+Q|Không thì sao?|If not?|Không thì sao?|bong-den
+A|Không thì làm tay, khỏi nghĩ thêm. Có thì sang câu hai: luật có rõ ràng không, ai làm cũng ra một kết quả?|Then by hand, done. If yes, question two: are the rules clear, same result whoever does it?|Câu 2: luật rõ?|trang
+Q|Luật chưa rõ thì sao?|If unclear?|Luật chưa rõ|khien
+A|Thì viết rõ quy trình trước, chưa tự động vội. Rõ rồi thì sang câu ba: sai thì đắt không?|Write the process first, don't automate yet. If clear, question three: are errors costly?|Câu 3: sai có đắt?|tien
+Q|Sai rẻ thì ô một, sai đắt thì ô hai.|Cheap errors, box one; costly, box two.|Rẻ ô 1, đắt ô 2|muc-tieu
+A|Chuẩn. Ba câu, mười giây cho mỗi việc. Em làm thử với danh sách việc của em tuần này.|Exactly. Three questions, ten seconds each. Try it on your task list this week.|10 giây mỗi việc|ghim
+@Ví dụ một tiệm sửa xe
+Q|Anh lấy một tiệm cụ thể, chạy bảng từ đầu tới cuối cho em xem đi.|Take a real shop and run the table end to end.|Chạy thử một tiệm|cua-hang
+A|Lấy một tiệm sửa xe nhỏ. Chủ tiệm liệt kê mười việc làm trong tuần.|A small repair shop. The owner lists ten weekly tasks.|Tiệm sửa xe|xe-dap|10 việc
+Q|Việc đầu tiên là gì anh?|First task?|Việc đầu|ghim
+A|Nhắn khách khi xe sửa xong. Ngày nào cũng có, luật rõ, sai thì nhắn lại. Ô một.|Texting customers when the bike is ready. Daily, clear rules, fixable. Box one.|Nhắn xe xong: ô 1|dien-thoai
+Q|Việc thứ hai?|Second?|Việc hai|trang
+A|Nhắc khách bảo dưỡng định kỳ sau ba tháng. Cũng ô một, mà còn kéo khách quay lại.|Reminding service every three months. Box one, and it brings customers back.|Nhắc bảo dưỡng: ô 1|dong-ho
+Q|Báo giá thay phụ tùng thì sao?|Quotes for parts?|Báo giá phụ tùng|tien
+A|Ô hai. Máy soạn theo bảng giá, thợ chính xem lại xe thật rồi mới chốt với khách.|Box two. The machine drafts; the mechanic checks the actual bike before confirming.|Báo giá: ô 2|nguoi
+Q|Còn chọn mua lô phụ tùng mới?|Buying a new batch of parts?|Mua lô phụ tùng|cua-hang
+A|Ô ba. Vài tháng mới làm một lần, lại cần so chất lượng, uy tín nhà cung cấp. Người quyết.|Box three. Every few months, needs judging quality and supplier trust. A person decides.|Mua hàng: ô 3|khien
+Q|Vậy mười việc, chia ra sao anh?|So how do the ten split?|Mười việc chia sao|bieu-do
+A|Thường thì bốn việc ô một, ba việc ô hai, ba việc ô ba. Chủ tiệm bắt đầu với việc nhắn xe xong.|Typically four in box one, three in two, three in three. Start with ready texts.|4, 3, 3|bieu-do|4-3-3
+Q|Nghe hợp lý, không phải tự động hết mới gọi là hiện đại.|Makes sense; modern doesn't mean automating everything.|Không cần tự động hết|tim
+A|Đúng. Hiện đại là làm đúng chỗ. Chỗ cần người thì người làm tốt hơn.|Right. Modern means the right place. Where people are needed, people do better.|Đúng chỗ|muc-tieu
+@Năm lỗi hay gặp
+Q|Người mới làm tự động hóa hay vấp gì anh?|What do beginners stumble on?|Lỗi hay gặp|khien
+A|Lỗi một: tự động cả chục việc cùng lúc. Hỏng một chỗ là không biết hỏng ở đâu.|One: automating a dozen things at once. When one breaks, you can't tell where.|Lỗi 1: làm nhiều|cau-thang
+Q|Nên làm từng cái một.|One at a time then.|Từng cái một|muc-tieu
+A|Lỗi hai: không ai chịu trách nhiệm quy trình. App đổi giao diện, quy trình gãy, không ai hay.|Two: no one owns the workflow. An app changes, it breaks, nobody notices.|Lỗi 2: không ai giữ|nguoi
+Q|Lỗi ba?|Three?|Lỗi 3|trang
+A|Không có báo lỗi. Quy trình nên tự nhắn người phụ trách khi chạy hỏng.|No error alerts. A workflow should message its owner when it fails.|Lỗi 3: không báo lỗi|dien-thoai
+Q|Lỗi bốn?|Four?|Lỗi 4|bong-den
+A|Đưa dữ liệu nhạy cảm qua công cụ chưa rõ nguồn gốc. Thông tin khách là tài sản, phải giữ.|Sending sensitive data through unknown tools. Customer data is an asset to protect.|Lỗi 4: lộ dữ liệu|khien
+Q|Và lỗi năm?|And five?|Lỗi 5|dong-ho
+A|Không đo trước và sau. Không biết tự động xong đỡ bao nhiêu giờ thì không biết có đáng không.|Not measuring before and after. Without hours saved, you can't tell if it was worth it.|Lỗi 5: không đo|bieu-do
+@Bắt đầu tuần này
+Q|Em muốn bắt đầu ngay tuần này thì làm sao?|How do I start this week?|Bắt đầu tuần này|mat-troi
+A|Ghi lại mọi việc em làm trong ba ngày. Đánh dấu việc nào làm từ ba lần trở lên.|Log everything you do for three days. Mark what you did three times or more.|Ghi 3 ngày|trang
+Q|Rồi đưa qua bảng ba câu hỏi.|Then run them through the three questions.|Qua bảng 3 câu|muc-tieu
+A|Đúng. Chọn một việc ô một, tốn giờ nhất. Tự động nó trước, đo hai tuần.|Yes. Pick the most time-consuming box-one task. Automate it, measure two weeks.|Chọn một việc|tay
+Q|Thấy hiệu quả rồi mới làm việc thứ hai.|Then a second task once it works.|Rồi việc thứ hai|cau-thang
+A|Chính xác. Chậm mà chắc. Một quy trình chạy ổn tốt hơn mười quy trình chạy nửa vời.|Exactly. Slow and sure. One solid workflow beats ten half-working ones.|Chậm mà chắc|khien
+@Kết
+Q|Tóm lại: không phải việc gì cũng nên tự động, hỏi ba câu trước khi làm.|So: not everything should be automated; ask three questions first.|Hỏi ba câu|ghim
+A|Lặp lại không, luật rõ không, sai có đắt không. Ba câu đó cứu em khỏi nhiều công sức phí.|Repeats? Clear rules? Costly errors? Those three save a lot of wasted effort.|Ba câu cứu công|sao
+Q|Chủ doanh nghiệp bận quá, không có thời gian ngồi vẽ bảng thì sao anh?|What if owners are too busy to make the table?|Chủ quá bận|toa-nha
+A|CoreSol ngồi cùng chủ doanh nghiệp vẽ đúng bảng đó, chọn việc đáng tự động trước, rồi dựng và đo cùng.|CoreSol sits with owners to make that table, picks what to automate first, then builds and measures.|CoreSol vẽ cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình xem nguyên lý viết câu lệnh theo hướng dẫn của chính các hãng AI. Hẹn gặp lại.|Next time: prompting principles from the AI makers' own guides. See you.|Hẹn tập sau|tay

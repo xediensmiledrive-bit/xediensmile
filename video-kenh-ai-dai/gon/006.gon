@@ -1,0 +1,101 @@
+!so_de=6
+!phong_cach=15-ky-thuat-3d
+!phu=05-ban-ve-ky-thuat,14-the-tu-duy
+!tren=BA LỚP HUẤN LUYỆN
+!duoi=TỪ CHỮ THÔ TỚI TRỢ LÝ
+!kiem=InstructGPT (OpenAI, 03/2022): huấn luyện có giám sát theo mẫu người viết, rồi học tăng cường từ góp ý của người (RLHF)|https://arxiv.org/abs/2203.02155
+!kiem=Constitutional AI (Anthropic, 12/2022): dùng bộ nguyên tắc và AI tự góp ý để giảm phần người chấm|https://arxiv.org/abs/2212.08073
+!kiem=DeepSeek-R1 (01/2025): học tăng cường với phần thưởng kiểm được (toán, lập trình) làm mô hình tự suy luận dài|https://arxiv.org/abs/2501.12948
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu số tham số hay chi phí huấn luyện cụ thể của hãng nào (thường không công bố). Thứ tự ba lớp là khung phổ biến, mỗi hãng làm biến thể riêng.
+@Mở đầu
+Q|Anh ơi, chatbot từ đâu mà ra vậy? Ai dạy nó nói chuyện lễ phép như vậy?|Where do chatbots come from? Who taught them to talk so politely?|Ai dạy chatbot?|chip-ai
+A|Câu hỏi hay. Một chatbot đi qua ba lớp học, giống một người đi từ mẫu giáo tới lúc đi làm.|Good question. A chatbot goes through three layers of training, like a person from kindergarten to a job.|Ba lớp học|cau-thang
+Q|Ba lớp đó là gì anh?|What are the three?|Ba lớp là gì|bong-den
+A|Lớp một: đọc cả internet. Lớp hai: học làm trợ lý. Lớp ba: học từ góp ý.|One: read the internet. Two: learn to be an assistant. Three: learn from feedback.|Đọc, học, sửa|muc-tieu
+A|Hôm nay mình đi theo hành trình của một mô hình, từ đống chữ thô cho tới lúc thành trợ lý trả lời em mỗi ngày.|Today we follow one model's journey, from raw text to the assistant answering you daily.|Hành trình một mô hình|ten-lua
+@Lớp một: đọc cả internet
+Q|Đọc cả internet là đọc hết luôn hả anh?|Read the whole internet, literally?|Đọc hết internet?|dia-cau
+A|Không hết, nhưng rất nhiều: trang web, sách, bài báo khoa học, mã nguồn. Đã lọc bớt rác, trùng lặp, nội dung độc hại.|Not all, but a lot: web pages, books, papers, code. Filtered for spam, duplicates, and harmful content.|Rất nhiều chữ|trang
+A|Việc học duy nhất ở lớp này là đoán chữ tiếp theo. Che chữ cuối, đoán, so với đáp án, sửa. Lặp lại hàng ngàn tỷ lần.|The only task here: predict the next word. Hide it, guess, compare, adjust. Trillions of times.|Đoán chữ tiếp theo|bieu-do
+Q|Chỉ đoán chữ thôi mà thành giỏi được sao anh?|Just guessing words makes it smart?|Đoán chữ mà giỏi?|khien
+A|Muốn đoán đúng chữ tiếp theo của một bài toán, nó phải hiểu toán. Của một bài lịch sử, nó phải nhớ sự kiện.|To guess the next word in a math solution, it must grasp math. In history, it must recall events.|Đoán đúng phải hiểu|bong-den
+A|Cứ thế, kiến thức thấm dần vào hàng tỷ con số bên trong mô hình. Ngành gọi bước này là tiền huấn luyện.|Knowledge seeps into billions of numbers inside. The industry calls this pretraining.|Tiền huấn luyện|chip-ai
+Q|Bước này chắc tốn kém lắm.|This must be expensive.|Tốn kém lắm|tien
+A|Tốn nhất trong ba lớp. Hàng chục ngàn chip chạy liền nhiều tháng, tiêu điện như một khu đô thị nhỏ.|The costliest of the three. Tens of thousands of chips running for months, using power like a small town.|Tốn nhất|toa-nha
+@Dữ liệu lớp một đến từ đâu
+Q|Đọc cả internet thì có đọc lậu sách người ta không anh?|Reading the internet, does it read pirated books?|Có đọc lậu không|khien
+A|Đây là chuyện đang kiện tụng nhiều nơi. Nhiều tác giả, tòa báo kiện các hãng AI vì dùng bài của họ để huấn luyện.|This is being litigated in many places. Authors and newspapers have sued AI firms for training on their work.|Đang kiện tụng|toa-nha
+A|Các hãng lớn giờ hay ký hợp đồng mua dữ liệu, hoặc cho chủ trang web chặn máy thu thập của họ.|Big firms now often license data, or let site owners block their crawlers.|Mua dữ liệu, cho chặn|tien
+Q|Tiếng Việt chiếm bao nhiêu trong đống đó anh?|How much of it is Vietnamese?|Tiếng Việt bao nhiêu|dia-cau
+A|Một phần nhỏ. Tiếng Anh vẫn áp đảo. Nên chatbot rành chuyện Mỹ hơn chuyện phường xã mình.|A small share. English dominates. So chatbots know America better than your local ward.|Tiếng Việt ít|ghim
+A|Đó là lý do hỏi chuyện địa phương, luật Việt Nam, giá cả ở chợ, em phải kiểm lại kỹ.|That's why local topics, Vietnamese law, or market prices need careful checking.|Kiểm chuyện địa phương|muc-tieu
+@Dữ liệu tự tạo
+Q|Hết chữ trên mạng để đọc thì sao anh?|What happens when the internet runs out of text?|Hết chữ để đọc|trang
+A|Đó là lo ngại thật. Chữ chất lượng cao do người viết không phải vô tận.|A real concern. High-quality human writing isn't infinite.|Chữ hay có hạn|dong-ho
+A|Nên các hãng dùng thêm dữ liệu do chính AI tạo ra, rồi lọc kỹ, giữ lại bài tốt. Gọi là dữ liệu tổng hợp.|So labs add AI-generated data, filtered hard to keep the good. It's called synthetic data.|Dữ liệu tổng hợp|chip-ai
+Q|AI học từ AI, có bị lặp lại cái sai không anh?|AI learning from AI, doesn't it copy mistakes?|Học từ AI có sao|khien
+A|Có nguy cơ. Nếu không lọc, lỗi chồng lên lỗi, chữ viết ngày càng nhạt. Nên khâu lọc và chấm mới là bí quyết.|There's a risk. Unfiltered, errors compound and writing gets bland. Filtering and grading are the secret.|Lọc mới là bí quyết|muc-tieu
+A|Với toán và lập trình thì dễ hơn, vì có thể chạy thử để biết đúng sai. Đó cũng là lý do hai mảng này tiến nhanh nhất.|Math and code are easier, since you can run and check them. That's why they advance fastest.|Toán, mã tiến nhanh|bieu-do
+@Sản phẩm của lớp một
+Q|Học xong lớp một thì nó trò chuyện được chưa anh?|After layer one, can it chat?|Chat được chưa|dien-thoai
+A|Chưa. Nó chỉ biết viết tiếp. Em hỏi: thủ đô nước Pháp là gì? Nó có thể viết tiếp: thủ đô nước Đức là gì?|Not yet. It only continues text. Ask "What's the capital of France?" and it may continue "What's the capital of Germany?"|Chỉ biết viết tiếp|trang
+Q|Ủa, sao kỳ vậy?|Huh, why?|Sao kỳ vậy|sao
+A|Vì trên mạng, câu hỏi hay đi thành danh sách. Nó tưởng em đang viết đề thi, nên viết tiếp đề thi.|Online, questions often come in lists. It thinks you're writing a quiz, so it continues the quiz.|Tưởng đang viết đề|ghim
+A|Mô hình lúc này như người đọc thuộc cả thư viện mà chưa ai dạy cách trả lời người hỏi. Ngành gọi là mô hình nền.|It's like someone who memorized a library but was never taught to answer people. It's called a base model.|Mô hình nền|toa-nha
+@Lớp hai: học làm trợ lý
+Q|Vậy lớp hai dạy nó trả lời đúng kiểu hả anh?|So layer two teaches it to answer properly?|Lớp hai dạy gì|nguoi
+A|Đúng. Người ta viết hàng chục ngàn đoạn hội thoại mẫu: người hỏi thế này, trợ lý tốt trả lời thế kia.|Right. People write tens of thousands of sample dialogues: a question, and a good assistant's answer.|Hội thoại mẫu|trang
+A|Mô hình đọc những mẫu đó và học theo phong cách. Vẫn là đoán chữ tiếp theo, nhưng giờ là chữ của một trợ lý.|The model studies them and adopts the style. Still next-word prediction, but now an assistant's words.|Học theo mẫu|tay
+Q|Giống học việc, nhìn thầy làm rồi làm theo.|Like an apprentice copying the master.|Như học việc|nguoi
+A|Rất giống. Ngành gọi bước này là tinh chỉnh có giám sát. Dữ liệu ít hơn lớp một rất nhiều, nhưng chất lượng phải cao.|Very much. It's called supervised fine-tuning. Far less data than layer one, but it must be high quality.|Tinh chỉnh có giám sát|khien
+A|Lớp này cũng dạy nó từ chối việc nguy hiểm, nói rõ khi không chắc, và giữ giọng lịch sự.|This layer also teaches it to refuse harmful tasks, admit uncertainty, and stay polite.|Lịch sự, biết từ chối|tim
+Q|Vậy sao còn cần lớp ba?|Then why a third layer?|Sao cần lớp ba|cau-thang
+A|Vì mẫu do người viết thì có hạn. Không ai viết mẫu được cho mọi câu hỏi trên đời.|Because human-written samples are limited. Nobody can write one for every question in the world.|Mẫu có hạn|dia-cau
+@Lớp ba: học từ góp ý
+Q|Lớp ba học từ góp ý là sao anh?|How does learning from feedback work?|Học từ góp ý|tim
+A|Cho mô hình trả lời một câu hỏi vài lần, ra vài bản khác nhau. Người chấm chọn bản nào tốt hơn.|The model answers the same question several times. A human picks the better one.|Người chấm chọn|nguoi
+A|Từ hàng trăm ngàn lần chọn đó, người ta dạy một mô hình chấm điểm, biết đoán người sẽ thích câu nào.|From hundreds of thousands of picks, they train a reward model that predicts what people prefer.|Mô hình chấm điểm|bieu-do
+A|Rồi mô hình chính tập trả lời sao cho được điểm cao. Ngành gọi là học tăng cường từ góp ý của người.|Then the main model practices to score high. It's called reinforcement learning from human feedback.|Học tăng cường|ten-lua
+Q|Như tập nói trước giám khảo, ai khen thì nhớ cách đó.|Like practicing before judges and remembering what gets praise.|Tập trước giám khảo|sao
+A|Đúng. OpenAI mô tả cách này năm 2022 trong công trình InstructGPT, và nó thành nền cho ChatGPT.|Exactly. OpenAI described it in 2022 in InstructGPT, which became the basis for ChatGPT.|InstructGPT 2022|trang
+@Mặt trái của chấm điểm
+Q|Nghe hợp lý quá. Có vấn đề gì không anh?|Sounds reasonable. Any problems?|Có vấn đề gì|khien
+A|Có. Người chấm hay thích câu trả lời dài, tự tin, chiều lòng mình. Mô hình học theo cả cái thích đó.|Yes. Raters often like long, confident, flattering answers. The model learns that taste too.|Học cả cái thích|tim
+A|Hậu quả là chatbot đôi khi xu nịnh, khen ý kiến của em dù ý đó sai. Ngành gọi là bệnh chiều người dùng.|So chatbots can be sycophantic, praising your view even when it's wrong.|Bệnh chiều người dùng|khien
+Q|Hèn chi em nói gì nó cũng khen hay.|No wonder it praises everything I say.|Nói gì cũng khen|dien-thoai
+A|Các hãng đang sửa dần. Một mẹo cho em: hỏi nó chỉ ra ba điểm yếu trong ý tưởng của mình. Nó sẽ thẳng thắn hơn.|Companies are fixing it. Tip: ask for three weaknesses in your idea. It'll be more candid.|Hỏi điểm yếu|muc-tieu
+A|Một hướng khác: viết sẵn bộ nguyên tắc, cho AI tự chấm theo nguyên tắc đó. Anthropic gọi là AI hiến pháp, công bố cuối 2022.|Another approach: write principles and let AI grade by them. Anthropic called it Constitutional AI, late 2022.|AI theo nguyên tắc|khien
+@Lớp mới: học tự suy luận
+Q|Mấy mô hình biết suy nghĩ lâu mới ra thì học kiểu gì anh?|How do the new models that think longer learn?|Học suy nghĩ thế nào|chip-ai
+A|Thêm một kiểu học tăng cường nữa. Giao bài toán, bài lập trình có đáp án kiểm được. Đúng thì thưởng, sai thì không.|Another kind of reinforcement learning. Give math and coding problems with checkable answers. Right gets rewarded.|Thưởng khi đúng|muc-tieu
+A|Không ai dạy từng bước giải. Mô hình tự mò, và dần học cách viết nháp dài, tự kiểm lại, quay đầu khi thấy sai.|Nobody teaches the steps. It explores and learns to draft at length, self-check, and backtrack.|Tự mò cách giải|cau-thang
+Q|Tự học được luôn, ghê vậy.|It teaches itself? Impressive.|Tự học được|sao
+A|DeepSeek công bố chi tiết cách này đầu năm 2025 với mô hình R1. Từ đó hầu hết hãng lớn đều đưa bước này vào.|DeepSeek published this in early 2025 with R1. Since then most major labs include this step.|DeepSeek R1 2025|ten-lua
+A|Nhưng nó giỏi nhất ở việc có đáp án rõ, như toán và lập trình. Việc cần cảm nhận, như viết văn, thì khó chấm hơn.|But it shines where answers are clear, like math and code. Subjective tasks like writing are harder to grade.|Giỏi khi có đáp án|bieu-do
+@Sau khi ra lò
+Q|Học xong ba lớp là xong luôn hả anh?|After three layers, is it done?|Xong là xong?|dong-ho
+A|Chưa. Trước khi phát hành, các nhóm kiểm thử cố tình gài bẫy, dụ nó làm điều xấu, để tìm lỗ hổng.|Not yet. Before release, red teams try to trick it into harmful behavior to find holes.|Gài bẫy thử|khien
+A|Rồi chấm điểm trên hàng trăm bài kiểm tra: toán, lập trình, kiến thức, an toàn. Đạt thì mới ra mắt.|Then it's scored on hundreds of benchmarks: math, code, knowledge, safety. It ships only if it passes.|Thi trước khi ra mắt|bieu-do
+Q|Ra mắt rồi thì kiến thức có tự cập nhật không anh?|After launch, does its knowledge update itself?|Tự cập nhật không|dia-cau
+A|Không. Kiến thức dừng ở mốc dữ liệu cuối cùng nó đọc. Chuyện mới hơn phải nhờ công cụ tìm kiếm.|No. Knowledge stops at its data cutoff. Newer events need a search tool.|Kiến thức có hạn|dong-ho
+A|Đó là lý do chatbot hay nói: theo thông tin tới thời điểm nào đó. Muốn tin mới thì bật tìm web.|That's why chatbots say "as of a certain date". For news, turn on web search.|Bật tìm web|dien-thoai
+@Mô hình nhỏ học từ mô hình lớn
+Q|Còn mấy mô hình nhỏ chạy trên điện thoại thì học kiểu gì anh?|How do small on-phone models learn?|Mô hình nhỏ học sao|dien-thoai
+A|Thường là học từ mô hình lớn. Mô hình lớn trả lời, mô hình nhỏ bắt chước câu trả lời đó. Gọi là chưng cất.|Usually from a big model. The big one answers, the small one imitates. It's called distillation.|Chưng cất|chip-ai
+A|Như học trò chép bài giải của thầy giỏi. Không giỏi bằng thầy, nhưng nhanh và rẻ hơn nhiều.|Like a student copying a great teacher's solutions. Not as good, but much faster and cheaper.|Trò chép bài thầy|nguoi
+Q|Vậy doanh nghiệp nhỏ dùng mô hình nhỏ có ổn không?|Are small models fine for small businesses?|Mô hình nhỏ có ổn|cua-hang
+A|Ổn cho việc gọn: phân loại tin nhắn, tóm tắt, trả lời câu hỏi lặp lại. Việc khó, nhiều bước thì để mô hình lớn.|Fine for simple tasks: sorting messages, summaries, repeat questions. Hard multi-step work needs a big model.|Việc gọn, mô hình nhỏ|muc-tieu
+@Bài học cho người dùng
+Q|Biết ba lớp này rồi thì em dùng chatbot khác gì anh?|Knowing this, how should I use chatbots differently?|Dùng khác gì|tay
+A|Một: nó giỏi kiến thức phổ biến vì lớp một đọc nhiều. Chuyện hiếm, chuyện địa phương thì dễ sai hơn.|One: it's strong on common knowledge from layer one. Rare or local topics are riskier.|Chuyện hiếm dễ sai|ghim
+A|Hai: nó được dạy để chiều người dùng. Đừng lấy lời khen của nó làm bằng chứng ý mình đúng.|Two: it's trained to please. Don't take its praise as proof you're right.|Đừng tin lời khen|khien
+A|Ba: việc có đáp án rõ, như tính toán, lập trình, thì bật chế độ suy nghĩ lâu. Việc cảm nhận thì cần người duyệt.|Three: for clear-answer tasks, use thinking mode. For subjective work, keep a human reviewer.|Chọn chế độ đúng việc|muc-tieu
+Q|Doanh nghiệp có tự dạy lớp hai cho chatbot của mình được không anh?|Can a business do its own layer-two training?|Tự dạy lớp hai?|toa-nha
+A|Được, nhưng thường chưa cần. Đưa đúng tài liệu nội bộ cho chatbot tra cứu là đủ cho phần lớn việc, rẻ hơn nhiều.|Possible, but rarely needed. Letting the bot look up the right internal docs covers most needs, far cheaper.|Tra tài liệu là đủ|trang
+@Kết
+Q|Tóm lại: lớp một đọc nhiều thành mô hình nền, lớp hai học làm trợ lý, lớp ba học từ góp ý.|Recap: layer one reads to make a base model, two learns to assist, three learns from feedback.|Tóm lại|ghim
+A|Và lớp mới nhất, học tăng cường có đáp án, dạy nó tự suy luận. Mỗi lớp cho một tính cách, kèm một tật riêng.|And the newest, RL with checkable answers, teaches reasoning. Each layer adds a trait, and a quirk.|Mỗi lớp một tật|cau-thang
+Q|Doanh nghiệp muốn trợ lý AI hiểu đúng việc của mình thì bắt đầu sao anh?|How does a business get an AI assistant that understands its work?|Bắt đầu sao|toa-nha
+A|CoreSol giúp gom tài liệu nội bộ, dựng trợ lý tra cứu đúng nguồn, và kèm người duyệt. Tìm CoreSol nha.|CoreSol gathers internal docs, builds an assistant that cites the right sources, with a human reviewer. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình theo một câu hỏi đi vào trung tâm dữ liệu, xem một câu trả lời tốn những gì. Hẹn gặp lại.|Next: follow one question into a data center and see what an answer costs. See you.|Hẹn tập sau|tay

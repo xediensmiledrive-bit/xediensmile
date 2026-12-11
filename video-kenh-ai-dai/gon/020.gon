@@ -1,0 +1,99 @@
+!so_de=20
+!phong_cach=13-san-dau
+!phu=08-du-lieu-ban-do,10-chu-dong-ap-phich
+!tren=LẬP TRÌNH CÓ CHẾT KHÔNG
+!duoi=KHI AI TỰ VIẾT CODE
+!kiem=DX (04/2026, hơn 500 tổ chức, quý 1/2026): tỷ lệ code đã gộp do AI viết trung bình 27,4%, tăng từ 22% quý trước|https://newsletter.getdx.com/p/ai-generated-merged-code-holds-steady
+!kiem=Indeed Hiring Lab (08/07/2026, dữ liệu Mỹ tới 06/2026): tin tuyển lập trình vẫn thấp hơn mức 02/2020 27,5%; 37% phần tăng từ 05/2025 tới 05/2026 là việc có chữ AI trong tên, 71% phần tăng là vị trí cấp cao|https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Số tuyển dụng là của Mỹ, không suy ra Việt Nam. Không nêu tên công ty sa thải cụ thể. Kiểm lại số liệu mới hơn trước khi dựng.
+@Mở đầu
+Q|Anh ơi, em đang tính học lập trình, mà ai cũng nói AI viết code hết rồi, học làm gì nữa. Có đúng không anh?|I'm thinking of learning to code, but everyone says AI writes all the code now. Is that true?|Học code còn kịp?|nguoi
+A|Câu hỏi này cãi nhau suốt ba năm nay. Hôm nay mình làm một trận tranh luận: một bên nói lập trình sắp chết, một bên nói không.|This has been debated for three years. Today, a debate: one side says programming is dying, the other says no.|Trận tranh luận|khien
+Q|Em đứng bên nói sắp chết nha, cho có không khí.|I'll argue it's dying, for drama.|Em bên sắp chết|ten-lua
+A|Được. Anh đứng bên kia. Nhưng cả hai phải dùng số liệu thật, không nói cảm tính.|Fine. I'll take the other side. But both of us use real data, no gut feelings.|Dùng số thật|bieu-do
+A|Cuối trận, mình xem số liệu nghiêng về đâu, và người mới vào nghề nên làm gì.|At the end, we'll see where the data leans, and what newcomers should do.|Số nghiêng về đâu|muc-tieu
+@Lời tiên tri năm 2023
+Q|Em mở màn: năm 2023 đã có nhiều người nổi tiếng nói chẳng mấy chốc không ai cần học lập trình nữa.|Opening: in 2023 famous people said soon nobody would need to learn programming.|Lời tiên tri 2023|trang
+A|Đúng, hồi đó nhiều lời như vậy lắm. Có người nói ngôn ngữ lập trình mới là tiếng Anh, ai biết nói là lập trình được.|True, plenty of that. Some said the new programming language is English; anyone who can talk can code.|Nói là lập trình|chip-ai
+Q|Rồi ba năm sau thì sao anh?|And three years later?|Ba năm sau|dong-ho
+A|Ba năm sau, ai cũng nhờ AI viết code được thật. Nhưng nghề lập trình chưa biến mất. Nó đổi hình dạng.|Three years on, anyone can get AI to write code. But programming hasn't vanished. It changed shape.|Nghề đổi hình dạng|cau-thang
+A|Mình sẽ xem nó đổi ra sao bằng hai loại số: bao nhiêu code do AI viết, và tuyển dụng lập trình viên ra sao.|We'll see how with two kinds of data: how much code AI writes, and how hiring has fared.|Hai loại số|bieu-do
+@AI viết bao nhiêu code
+Q|Em ra đòn: AI giờ viết gần hết code rồi phải không anh?|My attack: AI writes nearly all code now, right?|AI viết gần hết?|chip-ai
+A|Chưa gần hết. DX khảo sát hơn năm trăm tổ chức trong quý một năm 2026.|Not nearly all. DX surveyed over 500 organizations in Q1 2026.|Khảo sát DX|trang
+A|Kết quả: trung bình khoảng hai mươi bảy phần trăm code đã vào sản phẩm là do AI viết.|Result: on average about 27% of shipped code was AI-written.|Khoảng 27 phần trăm|bieu-do
+A|Quý trước đó là hai mươi hai phần trăm. Tức là tăng nhanh, nhưng vẫn còn khoảng ba phần tư do người viết hoặc người sửa lại.|The prior quarter was 22%. Rising fast, but about three quarters is still human-written or human-edited.|Tăng nhanh, chưa hết|bieu-do
+Q|Nhưng em thấy có công ty khoe AI viết quá nửa code.|But some companies boast AI writes over half their code.|Có nơi quá nửa|toa-nha
+A|Có, ở từng nơi, từng đội. Trung bình chung thì thấp hơn. Và cách đếm khác nhau: đếm dòng AI gợi ý, hay đếm dòng thật sự vào sản phẩm.|Yes, at some teams. The overall average is lower. And counting differs: lines suggested versus lines actually shipped.|Cách đếm khác nhau|trang
+A|Một điểm nữa: số dòng code không phải là giá trị. Viết nhiều dòng hơn không có nghĩa là làm ra phần mềm tốt hơn.|Also: lines of code aren't value. More lines don't mean better software.|Nhiều code chưa tốt|khien
+@Tuyển dụng ra sao
+Q|Em đánh tiếp: tuyển lập trình viên giảm mạnh rồi còn gì.|Next attack: programmer hiring has dropped sharply.|Tuyển dụng giảm|toa-nha
+A|Cái này em đúng một phần. Theo Indeed Hiring Lab công bố tháng bảy năm 2026, tin tuyển lập trình ở Mỹ vẫn còn thấp.|You are partly right. Per Indeed Hiring Lab, July 2026, US software postings are still low.|Số liệu Indeed|trang
+A|So với tháng hai năm 2020, số tin tuyển thấp hơn khoảng hai mươi bảy phẩy năm phần trăm.|Compared with February 2020, postings are about 27.5% lower.|Thấp hơn 2020|bieu-do
+A|Nhưng phải nói rõ: giảm mạnh nhất là từ năm 2022, khi lãi suất tăng và các công ty công nghệ cắt giảm, trước khi AI viết code giỏi.|But note: the steepest drop began in 2022, with rising rates and tech cuts, before AI coded well.|Giảm từ trước AI|dong-ho
+Q|Vậy không phải tại AI hết?|So it's not all AI?|Không phải tại AI hết|khien
+A|Không phải tại AI hết, nhưng AI có góp phần, nhất là ở vị trí mới ra trường. Nhiều việc đơn giản trước giao cho người mới, giờ AI làm.|Not all, but AI contributes, especially for entry-level roles. Simple tasks once given to juniors now go to AI.|Người mới bị ảnh hưởng|nguoi
+@Phần tăng lại nằm ở đâu
+Q|Có chỗ nào tuyển tăng không anh?|Is hiring growing anywhere?|Chỗ nào tăng|ten-lua
+A|Có. Cũng theo Indeed, từ tháng năm 2025 tới tháng năm 2026, ba mươi bảy phần trăm phần tin tuyển tăng thêm là việc có chữ AI trong tên vị trí.|Yes. Also per Indeed, 37% of the posting increase from May 2025 to May 2026 was roles with AI in the title.|37 phần trăm có chữ AI|bieu-do
+A|Và bảy mươi mốt phần trăm phần tăng là vị trí cấp cao. Tức là thị trường đang cần người giỏi, biết dùng AI, hơn là người mới.|And 71% of the increase was senior roles. The market wants skilled people who use AI, more than newcomers.|Cần người giỏi|muc-tieu
+Q|Vậy là nghề không chết, mà khó vào hơn.|So the profession isn't dying, just harder to enter.|Khó vào hơn|cua
+A|Đó là cách đọc hợp lý nhất. Cửa vào hẹp lại, nhưng người đã vào và biết dùng AI thì làm được nhiều hơn trước.|That's the most reasonable reading. The entrance narrowed, but those inside using AI do more than before.|Cửa vào hẹp lại|cua
+@Lập trình viên giờ làm gì
+Q|Nếu AI viết code, thì lập trình viên ngồi làm gì cả ngày anh?|If AI writes code, what do programmers do all day?|Làm gì cả ngày|may
+A|Ít gõ hơn, nghĩ và đọc nhiều hơn. Hiểu khách cần gì, chia việc cho AI, đọc lại code AI viết, kiểm tra, sửa chỗ sai.|Less typing, more thinking and reading. Understand needs, delegate to AI, review its code, test, fix.|Ít gõ, nghĩ nhiều|bong-den
+A|Nhiều khảo sát năm 2026 cho thấy thời gian tiết kiệm từ AI phần lớn chuyển sang đọc và kiểm code. Viết nhanh hơn thì phải soát nhiều hơn.|Many 2026 surveys show time saved by AI mostly shifts to reviewing. Faster writing means more checking.|Chuyển sang soát code|trang
+Q|Như từ thợ xây thành giám sát công trình.|Like going from bricklayer to site supervisor.|Thợ thành giám sát|toa-nha
+A|Hình ảnh khá sát. Nhưng giám sát giỏi phải từng biết xây. Không hiểu code thì không biết AI viết sai ở đâu.|Pretty close. But good supervisors once laid bricks. Without understanding code, you can't spot AI's mistakes.|Phải từng biết xây|tay
+@Một ngày làm việc kiểu mới
+Q|Anh tả một ngày làm việc của lập trình viên năm 2026 đi.|Describe a programmer's day in 2026.|Một ngày làm việc|dong-ho
+A|Sáng đọc yêu cầu, hỏi lại khách cho rõ. Rồi viết bản mô tả việc thật kỹ, giao cho trợ lý AI viết bản đầu.|Morning: read requirements, clarify with the client. Then write a detailed task spec and have the AI draft it.|Viết mô tả việc|trang
+A|Trong lúc AI viết, người đó soát code AI viết hôm qua, chạy kiểm thử, ghi chỗ cần sửa.|While AI writes, they review yesterday's AI code, run tests, note fixes.|Soát code hôm qua|khien
+Q|Nghe như quản lý một nhóm nhân viên ảo.|Sounds like managing a virtual team.|Quản nhóm ảo|nguoi
+A|Rất giống. Và kỹ năng quan trọng nhất trở thành giao việc rõ và kiểm kết quả kỹ, đúng như quản lý người.|Very. The key skills become clear delegation and careful checking, just like managing people.|Giao rõ, kiểm kỹ|tay
+A|Người không viết mô tả rõ thì AI làm sai, rồi mất thời gian sửa còn nhiều hơn tự viết.|Unclear specs mean AI gets it wrong, and fixing takes longer than writing it yourself.|Mô tả mờ là mất công|dong-ho
+@Cái giá của code AI
+Q|Code AI viết có chất lượng không anh?|Is AI-written code good quality?|Chất lượng code AI|khien
+A|Chạy được thì thường chạy được. Nhưng hay có lỗi khó thấy: lỗ hổng bảo mật, xử lý thiếu trường hợp lạ, viết trùng lặp.|It usually runs. But often has subtle flaws: security holes, missed edge cases, duplication.|Lỗi khó thấy|khien
+A|Nhiều khảo sát cho thấy phần lớn lập trình viên chưa hoàn toàn tin code AI viết. Họ vẫn đọc lại trước khi gộp.|Surveys show most developers don't fully trust AI code. They still review before merging.|Chưa hoàn toàn tin|trang
+Q|Vậy tốc độ có thật sự nhanh hơn không anh?|So is it actually faster?|Có nhanh hơn thật|ten-lua
+A|Nhanh hơn ở phần viết. Nhưng nếu không có quy trình soát tốt, lỗi dồn lại, sau này sửa tốn hơn. Nhanh ẩu là nợ.|Faster at writing. But without good review, bugs pile up and cost more later. Rushed speed is debt.|Nhanh ẩu là nợ|tien
+A|Đội làm tốt là đội vừa dùng AI viết, vừa siết khâu kiểm thử tự động. Hai cái đi cùng nhau.|Strong teams pair AI writing with tighter automated testing. The two go together.|Viết và kiểm đi cùng|cau-thang
+@Vì sao AI chưa thay hẳn
+Q|Em vẫn chưa phục. Sao AI chưa thay hẳn được?|Not convinced. Why can't AI fully replace them?|Sao chưa thay hẳn|khien
+A|Một: AI viết đoạn ngắn rất giỏi, nhưng hệ thống lớn có hàng trăm phần nối nhau. Nó dễ sửa chỗ này làm hỏng chỗ kia.|One: AI writes short code well, but large systems have hundreds of connected parts. Fixing one breaks another.|Hệ thống lớn khó|cau-thang
+A|Hai: đề bài thật luôn mơ hồ. Khách nói muốn một cái app, nhưng không biết mình cần gì. Phải có người hỏi đúng câu.|Two: real requirements are vague. Clients want an app but don't know what they need. Someone must ask the right questions.|Đề bài mơ hồ|nguoi
+A|Ba: ai chịu trách nhiệm khi phần mềm làm mất tiền khách? Vẫn phải là một con người ký tên.|Three: who's accountable when software loses customer money? Still a human who signs off.|Ai chịu trách nhiệm|khien
+Q|Nhưng AI tiến bộ nhanh lắm, năm sau thì sao?|But AI improves fast. What about next year?|Năm sau thì sao|dong-ho
+A|Chắc chắn nó còn giỏi hơn. Phần việc của người sẽ dịch lên cao hơn nữa. Nhưng chưa có số liệu nào cho thấy nghề biến mất trong vài năm tới.|It'll surely improve. Human work will shift higher still. But no data shows the profession vanishing in the next few years.|Dịch lên cao hơn|ten-lua
+@Người không biết code
+Q|Còn người không biết code như em, giờ tự làm app được không anh?|Can non-coders like me build apps now?|Không code vẫn làm app|dien-thoai
+A|Được, ở mức nhỏ. Công cụ làm app bằng lời nói cho em dựng trang đặt lịch, bảng quản lý đơn giản trong một buổi chiều.|Yes, small ones. Talk-to-build tools let you make a booking page or a simple tracker in an afternoon.|App nhỏ một buổi|cua-hang
+A|Nhưng app lớn, có tiền, có dữ liệu khách, thì vẫn cần người hiểu kỹ thuật soát bảo mật và sao lưu.|But big apps with money or customer data still need technical people to check security and backups.|App lớn cần người soát|khien
+Q|Vậy là lập trình không chết, mà lan ra cho nhiều người hơn.|So programming isn't dying, it's spreading to more people.|Lan ra nhiều người|dia-cau
+A|Đúng. Ai cũng làm được phần mềm nhỏ. Người chuyên thì lo phần khó, phần lớn, phần phải chịu trách nhiệm.|Right. Anyone can build small software. Specialists handle the hard, large, accountable parts.|Ai cũng làm được nhỏ|tay
+@Lập trình ở Việt Nam
+Q|Mấy số liệu đó là của Mỹ. Ở Việt Nam thì sao anh?|Those numbers are American. What about Vietnam?|Ở Việt Nam thì sao|dia-cau
+A|Mình chưa có số đo tương tự cho Việt Nam, nên không suy ra được. Nhưng nhiều công ty Việt làm gia công cho nước ngoài, nên chịu ảnh hưởng theo.|We lack comparable Vietnamese data, so we can't infer. But many Vietnamese firms do outsourcing abroad, so trends carry over.|Chưa có số đo|bieu-do
+A|Việc gia công đơn giản, viết theo đặc tả có sẵn, là phần dễ bị AI làm thay nhất. Việc hiểu khách, thiết kế hệ thống thì ít hơn.|Simple outsourced work from fixed specs is most exposed to AI. Client understanding and system design less so.|Gia công dễ bị thay|toa-nha
+Q|Vậy người Việt học lập trình nên nhắm tới đâu?|So where should Vietnamese learners aim?|Nên nhắm tới đâu|muc-tieu
+A|Nhắm tới phần hiểu việc và thiết kế. Và tiếng Anh vẫn rất quan trọng, vì công cụ, tài liệu, khách hàng phần lớn dùng tiếng Anh.|Aim at understanding and design. And English still matters a lot, since tools, docs, and clients mostly use it.|Vẫn cần tiếng Anh|trang
+@Người mới nên học gì
+Q|Vậy em có nên học lập trình nữa không anh?|So should I still learn programming?|Có nên học không|muc-tieu
+A|Nên, nhưng học khác đi. Học nền tảng để đọc hiểu code: dữ liệu chạy ra sao, lỗi từ đâu, bảo mật là gì. Đừng chỉ học thuộc cú pháp.|Yes, but differently. Learn fundamentals to read code: how data flows, where bugs come from, what security means. Not just syntax.|Học nền tảng|trang
+A|Học dùng AI ngay từ đầu, nhưng tự làm lại bằng tay vài lần để hiểu. Không hiểu mà chỉ chép thì mãi không biết AI sai chỗ nào.|Use AI from day one, but redo things by hand sometimes to understand. Copying without understanding means never spotting its errors.|Tự làm lại bằng tay|tay
+Q|Còn gì nữa anh?|Anything else?|Còn gì nữa|bong-den
+A|Học một ngành cụ thể. Lập trình viên hiểu bán lẻ, hiểu kế toán, hiểu y tế sẽ khó bị thay hơn người chỉ biết code chung chung.|Learn a domain. Programmers who understand retail, accounting, or healthcare are harder to replace than generalists.|Hiểu một ngành|toa-nha
+@Phán quyết
+Q|Vậy trận này ai thắng anh?|So who won the debate?|Ai thắng|sao
+A|Số liệu nghiêng về phía nghề không chết, nhưng đang đổi mạnh. Em thắng ở chỗ: cửa vào cho người mới hẹp hơn thật.|Data says the profession isn't dying but changing fast. You win one point: the door for newcomers really narrowed.|Nghề đổi mạnh|khien
+A|Anh thắng ở chỗ: nhu cầu người giỏi, biết dùng AI vẫn tăng, và phần việc cần người chịu trách nhiệm vẫn còn đó.|I win this: demand for skilled AI-using people is rising, and accountable work remains.|Người giỏi vẫn cần|muc-tieu
+Q|Hòa nhưng có bài học.|A draw, with a lesson.|Hòa có bài học|tim
+A|Đúng. Bài học là đừng hỏi AI có thay mình không. Hãy hỏi mình dùng AI giỏi tới đâu.|Right. The lesson: don't ask if AI will replace you. Ask how well you use AI.|Dùng AI giỏi tới đâu|bong-den
+@Kết
+Q|Tóm lại: AI viết khoảng một phần tư tới một phần ba code ở nhiều nơi, tuyển dụng người mới khó hơn, người giỏi biết dùng AI vẫn được săn.|Recap: AI writes about a quarter to a third of code in many places, entry hiring is harder, skilled AI users are in demand.|Tóm lại|ghim
+A|Lập trình không chết. Nó dịch từ gõ code sang hiểu việc, giao việc cho AI, và chịu trách nhiệm cho kết quả.|Programming isn't dead. It shifts from typing to understanding, delegating to AI, and owning results.|Không chết, đổi dạng|cau-thang
+Q|Doanh nghiệp muốn đội ngũ của mình dùng AI làm phần mềm cho đúng cách thì nhờ ai anh?|Who helps a business's team build software with AI properly?|Dùng AI đúng cách|toa-nha
+A|CoreSol giúp chọn công cụ, dựng quy trình AI viết người soát, và đào tạo đội ngũ tới khi tự làm được. Tìm CoreSol nha.|CoreSol picks tools, sets up AI-writes, human-reviews workflows, and trains your team until self-sufficient. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình kể lịch sử bảy mươi lăm năm của AI, từ Turing tới ChatGPT. Hẹn gặp lại.|Next: 75 years of AI history, from Turing to ChatGPT. See you.|Hẹn tập sau|tay

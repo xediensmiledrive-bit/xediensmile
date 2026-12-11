@@ -1,0 +1,120 @@
+!so_de=47
+!phong_cach=12-so-ke
+!phu=14-the-tu-duy,09-giao-dien-ung-dung
+!tren=VIẾT CÂU LỆNH
+!duoi=THEO CHÍNH CÁC HÃNG AI
+!kiem=Hướng dẫn viết câu lệnh của Anthropic: rõ ràng, đưa ví dụ, cho nghĩ từng bước, dùng thẻ phân đoạn, giao vai trò|https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
+!kiem=Hướng dẫn của OpenAI: viết chỉ dẫn rõ, đưa văn bản tham khảo, chia việc phức tạp thành việc nhỏ, cho mô hình thời gian suy nghĩ|https://platform.openai.com/docs/guides/prompt-engineering
+!kiem=Hướng dẫn của Google cho Gemini: nêu rõ việc, đưa ví dụ, thêm ngữ cảnh, quy định định dạng|https://ai.google.dev/gemini-api/docs/prompting-strategies
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Mỗi bước có ví dụ trước/sau minh họa.
+@Mở đầu
+Q|Anh ơi, mạng đầy khóa học câu lệnh thần thánh. Em nên học theo ai?|The web is full of magic prompt courses. Whom should I follow?|Học theo ai?|bong-den,trang
+A|Theo chính người làm ra AI. OpenAI, Anthropic, Google đều có tài liệu hướng dẫn công khai, miễn phí.|The makers. OpenAI, Anthropic and Google all publish free guides.|Theo chính các hãng|toa-nha
+Q|Họ nói giống nhau không anh?|Do they say the same thing?|Họ nói giống nhau?|chip-ai
+A|Giống nhau tới bất ngờ. Anh gom lại thành sáu bước, mỗi bước một ví dụ trước và sau.|Surprisingly similar. I've condensed them into six steps, each with a before and after.|Sáu bước|muc-tieu|6 bước
+Q|Trước và sau là sửa câu lệnh xấu thành câu lệnh tốt?|Before and after means fixing a bad prompt?|Trước và sau|cau-thang
+A|Đúng. Mình dùng chung một việc cho dễ so: nhờ AI viết tin nhắn chào hàng cho khách cũ.|Yes. Same task throughout: a message to past customers about a new product.|Một việc xuyên suốt|dien-thoai
+Q|Câu lệnh ban đầu là gì anh?|What's the starting prompt?|Câu ban đầu|trang
+A|Viết tin nhắn chào hàng. Chỉ vậy thôi. Đa số người dùng hỏi kiểu này.|Write a sales message. That's it. Most people ask like this.|Viết tin chào hàng|khien
+Q|Và nó ra một tin nhắn chung chung, kiểu dùng cho ai cũng được.|And it returns something generic.|Ra kiểu chung chung|bong-den
+A|Chính xác. Giờ mình sửa qua từng bước, xem tin nhắn tốt lên ra sao.|Exactly. Now we improve it step by step.|Sửa từng bước|tay
+@Bước một: nói rõ như với người mới
+Q|Bước một là gì anh?|Step one?|Bước 1|ghim
+A|Nói rõ như dặn một nhân viên giỏi nhưng mới vào. Các hãng đều nhấn điều này đầu tiên.|Be as clear as with a bright new hire. Every maker stresses this first.|Nói rõ như với người|nguoi-non
+Q|Rõ là phải có những gì?|Clear means including what?|Rõ gồm gì?|trang
+A|Ai đọc, để làm gì, dài bao nhiêu, giọng thế nào. Bốn điều đó thôi đã khác hẳn.|Who reads it, why, how long, what tone. Those four alone change everything.|Bốn điều|muc-tieu|4 điều
+Q|Câu sau khi sửa?|The revised prompt?|Câu sau khi sửa|trang
+A|Viết tin nhắn Zalo cho khách đã mua máy lọc nước năm ngoái, báo có lõi lọc mới, dưới năm mươi chữ, giọng thân thiện.|Write a Zalo message to last year's water purifier buyers about a new filter, under fifty words, friendly.|Đủ bốn điều|dien-thoai
+Q|Nghe đã ra dáng hẳn.|Much better already.|Ra dáng|sao
+A|Có một phép thử của Anthropic: đưa câu lệnh cho một đồng nghiệp đọc. Họ hiểu sai thì AI cũng hiểu sai.|Anthropic's test: show the prompt to a colleague. If they'd misread it, so will AI.|Phép thử đồng nghiệp|nguoi
+@Bước hai: đưa tư liệu thật
+Q|Bước hai?|Step two?|Bước 2|ghim
+A|Đưa tư liệu thật. OpenAI gọi là đưa văn bản tham khảo. Thiếu tư liệu, AI tự bịa cho đủ.|Give real material. OpenAI calls it reference text. Without it, AI fills gaps by inventing.|Đưa tư liệu thật|trang
+Q|Tư liệu cho tin nhắn này là gì?|For this message?|Tư liệu gì?|bong-den
+A|Tên lõi lọc mới, nó tốt hơn cũ ở điểm nào, giá, thời gian ưu đãi. Toàn số thật.|The new filter's name, how it beats the old one, price, offer period. All real data.|Toàn số thật|bieu-do
+Q|Không đưa giá thì sao?|Without the price?|Không đưa giá|tien
+A|Nó có thể bịa ra một con số nghe hợp lý. Gửi đi là rắc rối.|It may invent a plausible number. Send that, and trouble follows.|Bịa giá là rắc rối|khien
+Q|Vậy bước hai chặn bịa.|So step two prevents invention.|Chặn bịa|khien
+A|Đúng. Và nói thêm: chỉ dùng thông tin được đưa, thiếu thì để trống và báo lại.|Right. Add: use only given info; if missing, leave blank and flag it.|Thiếu thì báo|ghim
+@Bước ba: đưa ví dụ mẫu
+Q|Bước ba?|Step three?|Bước 3|ghim
+A|Đưa ví dụ mẫu. Cả ba hãng đều nói: một hai ví dụ tốt giúp AI bắt đúng kiểu hơn mọi lời mô tả.|Give examples. All three say one or two good ones beat any description.|Đưa ví dụ mẫu|trang
+Q|Ví dụ lấy ở đâu anh?|Where do examples come from?|Ví dụ ở đâu?|bong-den
+A|Tin nhắn cũ nào khách phản hồi tốt nhất. Dán vào, ghi rõ: đây là mẫu, hãy viết theo giọng này.|Your past messages with the best responses. Paste them: this is the model, match its tone.|Tin cũ hiệu quả|dien-thoai
+Q|Một ví dụ hay nhiều ví dụ?|One or several?|Một hay nhiều?|bieu-do
+A|Hai ba ví dụ hơi khác nhau là tốt nhất. Một ví dụ thì AI dễ chép y chang.|Two or three varied ones work best. With one, AI tends to copy it.|Hai ba ví dụ|ghim
+Q|Ra là vậy, đưa một mẫu thì nó bắt chước quá sát.|So one sample makes it mimic too closely.|Một mẫu dễ chép|khien
+A|Đúng. Nhiều mẫu giúp nó hiểu cái chung, chứ không sao chép cái riêng.|Right. Several help it grasp the pattern, not copy the specifics.|Hiểu cái chung|muc-tieu
+@Bước bốn: chia phần cho gọn
+Q|Bước bốn?|Step four?|Bước 4|ghim
+A|Chia câu lệnh thành phần rõ ràng: phần nhiệm vụ, phần tư liệu, phần mẫu, phần luật. Anthropic khuyên dùng thẻ đánh dấu từng phần.|Structure it: task, material, examples, rules. Anthropic recommends tagging each part.|Chia phần rõ ràng|trang
+Q|Thẻ đánh dấu là gì anh?|What are tags?|Thẻ là gì?|bong-den
+A|Như ghi nhãn ngăn kéo. Bắt đầu phần tư liệu, kết thúc phần tư liệu. AI biết đâu là lời dặn, đâu là dữ liệu.|Like labeling drawers: start of material, end of material. AI knows instructions from data.|Ghi nhãn ngăn kéo|ghim
+Q|Không chia thì sao?|Without structure?|Không chia thì sao?|khien
+A|Câu lệnh dài trộn lẫn, AI dễ hiểu nhầm một câu trong tư liệu là lời dặn của em.|In a long mixed prompt, AI may take a line of data as your instruction.|Dễ hiểu nhầm|khien
+Q|Như email dài không xuống dòng, đọc mệt.|Like an email with no paragraphs.|Như email dài|trang
+A|Đúng. Người đọc mệt thì AI cũng đọc kém. Gọn gàng là tôn trọng người đọc, kể cả máy.|Right. Hard for people, hard for AI. Tidiness respects any reader.|Gọn gàng|tay
+@Bước năm: cho thời gian suy nghĩ
+Q|Bước năm?|Step five?|Bước 5|ghim
+A|Cho AI thời gian suy nghĩ. OpenAI và Anthropic đều khuyên: với việc khó, bảo nó nghĩ từng bước trước khi trả lời.|Let it think. OpenAI and Anthropic both advise: for hard tasks, reason step by step first.|Nghĩ từng bước|chip-ai
+Q|Tin nhắn chào hàng có cần nghĩ nhiều không?|Does a sales message need that?|Tin nhắn cần nghĩ?|bong-den
+A|Việc này đơn giản nên không cần lắm. Nhưng nếu là chọn khách nào nên nhắn trước, thì nên bảo nó lý giải.|Not much here. But choosing which customers to message first, ask it to reason.|Việc khó thì nghĩ|bieu-do
+Q|Câu sửa ra sao?|What's the revised line?|Câu sửa|trang
+A|Trước khi viết, hãy liệt kê ba điều khách cũ quan tâm nhất, rồi chọn một điều làm câu mở đầu.|Before writing, list three things past customers care about most, then open with one.|Nghĩ rồi mới viết|ghim
+Q|Bước này làm tin nhắn sâu hơn.|That makes the message deeper.|Sâu hơn|sao
+A|Đúng. Mô hình biết suy luận ngày nay tự nghĩ sẵn, nhưng nói rõ nghĩ về điều gì vẫn giúp ích.|Yes. Today's reasoning models think on their own, but saying what to think about still helps.|Nói nghĩ về gì|chip-ai
+@Bước sáu: thử, đo, sửa
+Q|Bước sáu, bước cuối?|Step six, the last?|Bước 6|ghim
+A|Thử, đo, sửa. Không ai viết câu lệnh hoàn hảo lần đầu, kể cả kỹ sư của chính các hãng.|Test, measure, revise. Nobody gets it perfect first try, not even the makers' engineers.|Thử, đo, sửa|cau-thang
+Q|Đo câu lệnh bằng gì anh?|How to measure a prompt?|Đo bằng gì?|bieu-do
+A|Chạy câu lệnh với mười trường hợp khác nhau, đếm mấy lần ra kết quả dùng được ngay.|Run it on ten different cases and count how many results are usable as is.|Chạy mười lần|bieu-do|10 lần
+Q|Sửa xong thì chạy lại mười lần đó?|After revising, rerun those ten?|Chạy lại|dong-ho
+A|Đúng. Có số để so, khỏi tranh cãi câu nào hay hơn bằng cảm giác.|Right. Numbers to compare, no arguing by feel.|Có số để so|muc-tieu
+@Áp vào ba loại việc khác
+Q|Sáu bước này áp vào việc khác được không anh, như tóm tắt hay phân tích số?|Do the six steps apply to summaries or data analysis?|Áp vào việc khác|trang
+A|Được. Tóm tắt biên bản họp: nói rõ ai đọc, đưa biên bản, đưa một bản tóm tắt mẫu, bảo liệt kê việc cần làm và người phụ trách.|Yes. Meeting notes: say who reads, give the transcript, a sample summary, ask for actions and owners.|Tóm tắt biên bản|trang
+Q|Phân tích số thì sao?|Data analysis?|Phân tích số|bieu-do
+A|Đưa bảng số thật, nói rõ câu hỏi cần trả lời, bảo nó nêu cách tính trước khi kết luận, và đừng tự nhẩm.|Give real tables, state the question, ask for the method before conclusions, no mental math.|Nêu cách tính trước|bieu-do
+Q|Còn viết bài đăng mạng xã hội?|Social posts?|Bài đăng|dien-thoai
+A|Đưa ba bài cũ nhiều tương tác nhất làm mẫu, nói rõ nền tảng nào, độ dài, có cần câu kêu gọi hay không.|Give your three best past posts, the platform, length, and whether to add a call to action.|Ba bài cũ làm mẫu|sao
+Q|Hóa ra công thức chung, chỉ đổi nội dung từng ngăn.|Same formula, different contents.|Công thức chung|muc-tieu
+A|Đúng. Học một lần dùng cho mọi việc. Đó là lý do nên học từ nguồn gốc thay vì học mẹo.|Right. Learn once, use everywhere. That's why learn principles, not tricks.|Học gốc, không học mẹo|cay
+@Khi kết quả vẫn chưa ưng
+Q|Làm đủ sáu bước mà vẫn chưa ưng thì sao anh?|What if it's still not right after six steps?|Vẫn chưa ưng|bong-den
+A|Hỏi ngược lại AI: câu lệnh của tôi chỗ nào chưa rõ, bạn cần thêm thông tin gì? Nó thường chỉ ra chỗ thiếu.|Ask the AI back: what's unclear, what info do you need? It often finds the gaps.|Hỏi ngược lại AI|chip-ai
+Q|Nhờ AI sửa câu lệnh cho AI.|Using AI to fix prompts for AI.|AI sửa câu lệnh|tay
+A|Các hãng cũng có công cụ làm việc đó. Nhưng em vẫn phải đọc lại, vì chỉ em biết mình thật sự cần gì.|Makers have tools for that too. But reread it, only you know what you need.|Em vẫn đọc lại|nguoi
+Q|Còn đổi sang mô hình khác thì sao?|What about switching models?|Đổi mô hình|cau-thang
+A|Có khi giúp. Nhưng thường lỗi nằm ở thiếu tư liệu, chứ không phải ở mô hình. Kiểm bước hai trước.|Sometimes. But usually the gap is material, not the model. Check step two first.|Kiểm bước hai trước|trang
+@Ba điều các hãng không khuyên
+Q|Có mẹo nào trên mạng mà các hãng không khuyên không anh?|Any popular tricks the makers don't recommend?|Mẹo không nên|khien
+A|Một: dọa nạt hoặc hứa thưởng tiền cho AI. Ngày trước có người thấy hiệu quả, nay tác dụng rất nhỏ hoặc không có.|One: threatening or promising AI money. Some saw effects before; now it's tiny or none.|Dọa và hứa thưởng|tien
+Q|Hai?|Two?|Hai|ghim
+A|Hai: viết hoa toàn bộ, la hét kiểu QUAN TRỌNG. Với mô hình mới, nhấn quá tay có khi làm nó cứng nhắc.|Two: ALL CAPS shouting like IMPORTANT. With newer models, overemphasis can make them rigid.|Viết hoa la hét|khien
+Q|Ba?|Three?|Ba|bong-den
+A|Ba: câu lệnh dài cả trang toàn lời khen như bạn là thiên tài. Tốn chữ mà không thêm thông tin.|Three: page-long prompts full of you're a genius. Words without information.|Khen suông|sao
+Q|Vậy rõ ràng và đủ thông tin là đủ.|So clarity and information are enough.|Rõ và đủ|muc-tieu
+A|Đúng. Câu lệnh tốt nhìn rất bình thường, như một lời dặn cẩn thận của người quản lý giỏi.|Right. Good prompts look ordinary, like a careful manager's briefing.|Bình thường mà hay|tay
+@Câu lệnh nền cho bot
+Q|Còn chatbot trả lời khách thì câu lệnh khác gì anh?|What about a customer chatbot's prompt?|Câu lệnh cho bot|chip-ai
+A|Bot cần một câu lệnh nền, viết một lần, chạy cho mọi cuộc trò chuyện. Gọi là lời dặn hệ thống.|A bot needs a base prompt written once for all chats. It's called a system prompt.|Lời dặn hệ thống|trang
+Q|Lời dặn hệ thống có gì?|What's in it?|Có gì trong đó?|ghim
+A|Vai trò, giọng, tư liệu được dùng, điều cấm, khi nào chuyển người, và cách xưng hô với khách.|Role, tone, allowed material, prohibitions, when to escalate, how to address customers.|Sáu thành phần|ghim
+Q|Sửa lời dặn này có cần cẩn thận không anh?|Do edits need care?|Sửa có cần cẩn thận?|khien
+A|Rất cần. Một chữ đổi ở đây ảnh hưởng mọi cuộc trò chuyện. Có hãng đã gặp sự cố chỉ vì sửa một dòng.|Very. One word here affects every chat. Companies have had incidents from a one-line change.|Một chữ, mọi cuộc chat|khien
+Q|Vậy sửa xong phải chạy bộ câu hỏi kiểm.|So rerun the test set after edits.|Chạy bộ kiểm|bieu-do
+A|Bắt buộc. Và giữ bản cũ để quay lại khi bản mới tệ hơn.|Mandatory. And keep the old version to roll back.|Giữ bản cũ|trang
+@So kết quả trước và sau
+Q|Giờ so tin nhắn trước và sau sáu bước đi anh.|Compare the message before and after.|So trước và sau|bieu-do
+A|Trước: một tin chung chung, giá bịa, giọng quảng cáo, khách đọc lướt rồi bỏ.|Before: generic, invented price, ad tone, skimmed and ignored.|Trước: chung chung|khien
+Q|Sau thì sao?|After?|Sau|sao
+A|Sau: gọi đúng tên sản phẩm khách đã mua, nói đúng một lợi ích họ quan tâm, giá thật, hạn ưu đãi rõ, dưới năm mươi chữ.|After: names their product, one benefit they care about, real price, clear deadline, under fifty words.|Sau: đúng và gọn|muc-tieu
+Q|Khác một trời một vực.|Night and day.|Khác một trời|sao
+A|Mà AI vẫn là AI đó. Chỉ có cách mình nói chuyện với nó là khác.|Same AI. Only how we talk to it changed.|Cùng một AI|chip-ai
+@Kết
+Q|Tóm lại sáu bước: nói rõ, đưa tư liệu, đưa mẫu, chia phần, cho nghĩ, thử đo sửa.|So: be clear, give material, examples, structure, thinking time, test and revise.|Sáu bước nhớ|ghim
+A|Và nhớ: các hãng làm AI đều nói gần như cùng một điều. Không có câu thần chú, chỉ có làm việc cẩn thận.|And remember: the makers say nearly the same. No spell, just careful work.|Không có thần chú|muc-tieu
+Q|Doanh nghiệp muốn cả đội viết câu lệnh chuẩn thì làm sao anh?|How can a whole team write good prompts?|Cả đội viết chuẩn|toa-nha
+A|CoreSol cùng chủ doanh nghiệp soạn sẵn bộ câu lệnh mẫu và hồ sơ tư liệu cho từng việc, để ai dùng cũng ra kết quả đều tay.|CoreSol builds template prompts and material files per task with owners, so results are consistent for everyone.|CoreSol soạn cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình xem máy tạo video AI hoạt động thế nào, từ nhiễu tới thành phim. Hẹn gặp lại.|Next time: how AI video generators turn noise into film. See you.|Hẹn tập sau|tay

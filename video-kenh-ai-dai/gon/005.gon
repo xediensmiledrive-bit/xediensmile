@@ -1,0 +1,115 @@
+!so_de=5
+!phong_cach=15-ky-thuat-3d
+!phu=05-ban-ve-ky-thuat,08-du-lieu-ban-do
+!tren=AI HIỂU NGHĨA
+!duoi=BẰNG TỌA ĐỘ
+!kiem=word2vec, Mikolov và cộng sự, Google, 2013; phép vua trừ đàn ông cộng phụ nữ gần nữ hoàng|https://arxiv.org/abs/1301.3781
+!kiem=Định kiến giới trong embedding: man is to computer programmer as woman is to homemaker (Bolukbasi và cộng sự, 2016)|https://arxiv.org/abs/1607.06520
+!kiem=Mô hình embedding phổ biến có 1.536 chiều (OpenAI text-embedding-3-small)|https://platform.openai.com/docs/guides/embeddings
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Số chiều chỉ là ví dụ một mô hình phổ biến.
+@Mở đầu
+Q|Anh ơi, máy tính chỉ hiểu con số. Vậy sao nó hiểu được chữ "mẹ" ấm áp hơn chữ "bàn"?|Computers only understand numbers. How does it get that "mother" is warmer than "table"?|Máy hiểu nghĩa sao?|chip-ai,tim
+A|Bằng một mẹo rất đẹp: biến mỗi chữ thành một tọa độ, như một điểm trên bản đồ.|With a beautiful trick: turn each word into coordinates, like a point on a map.|Chữ thành tọa độ|dia-cau
+Q|Chữ mà có tọa độ?|Words with coordinates?|Chữ có tọa độ?|bong-den
+A|Đúng. Người ta gọi là embedding, tạm dịch là nhúng. Chữ gần nghĩa thì nằm gần nhau.|Yes. It's called an embedding. Words with similar meaning sit close together.|Gần nghĩa thì gần nhau|ghim
+Q|Như trên bản đồ, Hà Nội gần Hải Phòng hơn gần Cà Mau?|Like on a map, Hanoi is closer to Haiphong than to Ca Mau?|Như bản đồ|dia-cau
+A|Đúng tinh thần đó. Hôm nay mình xem bản đồ nghĩa này được vẽ ra sao, làm được gì, và chỗ nào nó sai.|That's the idea. Today: how this meaning map is drawn, what it does, where it fails.|Hôm nay xem gì|trang
+Q|Em hóng phần vua trừ đàn ông cộng phụ nữ lắm.|I can't wait for king minus man plus woman.|Hóng phép tính|sao
+A|Có ngay, nằm ở giữa video. Nhưng trước tiên phải hiểu vì sao cần tọa độ.|It's coming, mid-video. But first, why coordinates at all.|Trước tiên|cau-thang
+@Vì sao cần tọa độ
+Q|Sao không cho mỗi chữ một số thứ tự cho gọn anh?|Why not give each word a simple number?|Số thứ tự được không?|trang
+A|Thử nhé: mèo là số 1, chó số 2, xe máy số 3. Theo số thì mèo gần chó, chó gần xe máy.|Try it: cat 1, dog 2, motorbike 3. By numbers, dog is as near motorbike as cat.|Số thứ tự vô nghĩa|xe-dien
+Q|Chó gần xe máy thì vô lý.|Dog near motorbike makes no sense.|Vô lý|khien
+A|Chính xác. Số thứ tự không chứa nghĩa. Mình cần nhiều con số, mỗi con số đo một khía cạnh.|Exactly. Numbers carry no meaning. We need many numbers, each measuring an aspect.|Nhiều con số|bieu-do
+Q|Khía cạnh như gì anh?|Aspects like what?|Khía cạnh gì?|bong-den
+A|Hình dung trục một: là con vật hay đồ vật. Trục hai: dễ thương hay đáng sợ. Trục ba: to hay nhỏ.|Picture axis one: animal or object. Axis two: cute or scary. Axis three: big or small.|Ba trục ví dụ|cau-thang|3 trục
+Q|Vậy mèo là con vật, dễ thương, nhỏ.|So cat: animal, cute, small.|Mèo trên trục|tim
+A|Chó cũng con vật, dễ thương, to hơn chút. Hai điểm nằm sát nhau. Xe máy thì xa tít.|Dog: animal, cute, a bit bigger. Close together. The motorbike is far away.|Mèo gần chó|nha
+Q|À, giờ khoảng cách mới có ý nghĩa.|Now distance means something.|Khoảng cách có nghĩa|muc-tieu
+A|Đúng. Nhưng máy thật không dùng ba trục, mà hàng trăm tới hàng nghìn trục.|Right. Real systems don't use three axes, but hundreds to thousands.|Hàng nghìn trục|chip-ai
+Q|Hàng nghìn? Ai mà tưởng tượng nổi.|Thousands? Who can picture that?|Ai tưởng tượng nổi|bong-den
+A|Không ai cả, kể cả người làm. Ví dụ một mô hình phổ biến của OpenAI dùng 1.536 con số cho mỗi đoạn chữ.|Nobody, not even builders. One popular OpenAI model uses 1,536 numbers per text.|1.536 con số|bieu-do|1.536
+Q|Mỗi trục nghĩa là gì?|What does each axis mean?|Mỗi trục là gì?|ghim
+A|Phần lớn không có tên dễ hiểu như dễ thương hay to nhỏ. Máy tự tìm ra các trục hữu ích.|Mostly no neat names like cute or big. The machine finds useful axes itself.|Máy tự tìm trục|chip-ai
+@Máy học tọa độ thế nào
+Q|Máy tự tìm bằng cách nào anh?|How does it find them?|Tìm bằng cách nào?|chip-ai
+A|Dựa trên một ý tưởng cũ của ngôn ngữ học: biết một chữ qua những chữ hay đi cùng nó.|From an old linguistics idea: know a word by the company it keeps.|Biết chữ qua bạn|nguoi
+Q|Ví dụ cho em đi.|Example?|Ví dụ|ghim
+A|Câu "con ... kêu meo meo" và "con ... vẫy đuôi". Chó và mèo hay đứng ở những chỗ giống nhau.|"The ... meows" and "the ... wags its tail". Cats and dogs fill similar slots.|Chỗ trống giống nhau|tim
+Q|Còn xe máy thì đứng ở chỗ "đổ xăng", "chạy nhanh".|Motorbikes fill "refuel", "ride fast".|Xe máy chỗ khác|xe-dien
+A|Đúng. Máy đọc hàng tỷ câu, chỉnh tọa độ dần dần để chữ hay đi chung thì nằm gần nhau.|Right. It reads billions of sentences, nudging coordinates so frequent companions sit close.|Đọc hàng tỷ câu|trang
+Q|Ai làm ra cách này đầu tiên?|Who first did this?|Ai làm đầu tiên?|nguoi
+A|Ý tưởng có từ lâu, nhưng nổi tiếng nhất là word2vec, nhóm Tomas Mikolov ở Google, năm 2013.|The idea is old, but the famous one is word2vec, Tomas Mikolov's team at Google, 2013.|word2vec 2013|toa-nha|2013
+Q|Mười mấy năm rồi mà vẫn dùng?|Over a decade and still used?|Vẫn dùng?|dong-ho
+A|Ý tưởng vẫn dùng, cách làm thì mạnh hơn nhiều. Chatbot hôm nay cũng biến chữ thành tọa độ ngay ở bước đầu.|The idea, yes; methods are much stronger. Today's chatbots also turn words into coordinates first.|Chatbot cũng dùng|chip-ai
+@Đo khoảng cách nghĩa
+Q|Anh nói gần với xa. Máy đo khoảng cách nghĩa bằng thước nào?|You say near and far. What ruler measures meaning distance?|Đo bằng thước nào?|bieu-do
+A|Thường không đo độ dài đoạn thẳng, mà đo góc giữa hai mũi tên đi từ gốc tới hai điểm.|Usually not straight-line length, but the angle between two arrows from the origin.|Đo bằng góc|cau-thang
+Q|Sao lại đo góc anh?|Why angles?|Sao đo góc?|bong-den
+A|Vì hướng nói lên nghĩa. Hai mũi tên chỉ cùng hướng là cùng ý, dù một cái dài một cái ngắn.|Direction carries meaning. Arrows pointing the same way share meaning, whatever their length.|Cùng hướng cùng ý|muc-tieu
+Q|Giống hai người chỉ tay cùng về một ngọn núi.|Like two people pointing at the same mountain.|Cùng chỉ một núi|tay
+A|Hay lắm. Góc càng nhỏ thì càng giống nghĩa. Người ta gọi là độ tương đồng cosin.|Nice. The smaller the angle, the closer the meaning. It's called cosine similarity.|Tương đồng cosin|bieu-do
+Q|Có ngưỡng nào để nói hai câu là giống không?|Is there a threshold for "similar"?|Có ngưỡng không?|khien
+A|Không có ngưỡng chung. Mỗi việc phải thử với dữ liệu thật, xem từ mức nào thì kết quả bắt đầu sai.|No universal one. Test with real data per task, see where results go wrong.|Thử với dữ liệu thật|trang
+Q|Lại quay về chuyện phải thử, phải đo.|Back to testing and measuring.|Lại phải đo|dong-ho
+A|Luôn luôn. AI không có nút đúng sẵn. Đo trên việc của mình mới biết.|Always. AI has no built-in correct button. Measure on your own task.|Đo trên việc mình|ghim
+@Phép tính với nghĩa
+Q|Giờ tới phần em hóng: vua trừ đàn ông cộng phụ nữ.|Now the fun part: king minus man plus woman.|Phép tính nghĩa|sao
+A|Lấy tọa độ chữ vua. Trừ tọa độ đàn ông. Cộng tọa độ phụ nữ. Ra một điểm mới.|Take king's coordinates. Subtract man. Add woman. You get a new point.|Vua trừ nam cộng nữ|bieu-do
+Q|Điểm mới gần chữ nào nhất?|Which word is it nearest?|Gần chữ nào?|muc-tieu
+A|Gần chữ nữ hoàng. Nhóm word2vec công bố kết quả này năm 2013, cả giới làm AI ồ lên.|Queen. The word2vec team published it in 2013, and the field was amazed.|Ra nữ hoàng|sao
+Q|Sao lại ra được vậy anh?|How does that work?|Sao ra được?|bong-den
+A|Vì hướng đi từ đàn ông tới phụ nữ trên bản đồ gần giống hướng đi từ vua tới nữ hoàng.|Because the direction from man to woman is nearly the same as from king to queen.|Cùng một hướng|cau-thang
+Q|Tức là trên bản đồ có một hướng tên là giới tính?|So there's a direction called gender?|Hướng giới tính|nguoi
+A|Gần như vậy. Cũng có hướng thủ đô: Pháp tới Paris giống Nhật tới Tokyo.|Roughly. There's a capital direction too: France to Paris like Japan to Tokyo.|Hướng thủ đô|dia-cau
+Q|Nghe như phép thuật.|Sounds like magic.|Như phép thuật|sao
+A|Đẹp nhưng không phải lúc nào cũng đúng. Nhiều phép tính ra kết quả lạ, người ta hay chỉ khoe phép đúng.|Pretty but not always right. Many give odd results; people show off the good ones.|Không luôn đúng|khien
+@Dùng vào việc gì
+Q|Ngoài khoe phép tính, embedding dùng làm gì thật?|Beyond tricks, what are embeddings used for?|Dùng làm gì?|tay
+A|Việc số một là tìm theo nghĩa. Em gõ "xe chạy được xa", nó tìm ra bài viết về "quãng đường mỗi lần sạc".|Number one: meaning search. Type "bike that goes far", it finds "range per charge".|Tìm theo nghĩa|dien-thoai
+Q|Dù không trùng chữ nào?|Even without matching words?|Không trùng chữ|bong-den
+A|Đúng. Tìm kiếm cũ phải trùng chữ. Tìm theo nghĩa thì so tọa độ, gần là trúng.|Yes. Old search needs matching words. Meaning search compares coordinates; close is a hit.|So tọa độ|muc-tieu
+Q|Còn việc gì nữa?|What else?|Còn gì nữa?|ghim
+A|Gợi ý sản phẩm giống nhau, gom phản hồi khách thành nhóm, phát hiện câu hỏi trùng trong hộp thư hỗ trợ.|Similar product suggestions, grouping feedback, spotting duplicate support questions.|Gợi ý, gom nhóm|bieu-do
+Q|Gom phản hồi khách là sao anh?|Grouping feedback how?|Gom phản hồi|nguoi
+A|Một nghìn bình luận, máy xếp gần nhau những câu cùng ý: giao hàng chậm, pin yếu, nhân viên dễ thương.|A thousand comments; the machine clusters same-meaning ones: slow delivery, weak battery, nice staff.|Xếp theo ý|trang|1.000 câu
+Q|Đọc tay chắc mất cả ngày.|By hand that's a whole day.|Đọc tay cả ngày|dong-ho
+A|Máy làm vài phút. Người chỉ đọc vài câu mẫu mỗi nhóm để đặt tên và quyết định.|The machine takes minutes. People read a few samples per group to name and decide.|Máy vài phút|ten-lua
+Q|Và cái này là nền của việc cho AI đọc tài liệu công ty?|And this underpins letting AI read company documents?|Nền của đọc tài liệu|toa-nha
+A|Đúng. Cách gọi là RAG: biến tài liệu thành tọa độ, câu hỏi tới thì tìm đoạn gần nhất đưa cho AI.|Yes. It's called RAG: documents become coordinates; a question finds the nearest passages for the AI.|Nền của RAG|chip-ai
+@Không chỉ chữ
+Q|Embedding chỉ dùng cho chữ thôi hả anh?|Are embeddings only for text?|Chỉ cho chữ?|bong-den
+A|Không. Ảnh, giọng nói, bài hát, sản phẩm, cả khách hàng cũng biến thành tọa độ được.|No. Images, voices, songs, products, even customers can become coordinates.|Ảnh, giọng, sản phẩm|dien-thoai
+Q|Ảnh thành tọa độ để làm gì?|Why turn images into coordinates?|Ảnh làm gì?|bong-den
+A|Để tìm ảnh giống ảnh. Chụp một đôi giày, app tìm ra những đôi dáng tương tự trong kho.|To find similar images. Snap a shoe, the app finds look-alikes in stock.|Tìm ảnh giống|cua-hang
+Q|Còn có loại đặt chữ và ảnh chung một bản đồ không?|Any that put text and images on one map?|Chữ và ảnh chung?|dia-cau
+A|Có. Khi đó em gõ "áo khoác màu cam" là tìm ra ảnh áo cam, dù ảnh không có chữ nào.|Yes. Type "orange jacket" and you get orange jacket photos, with no text in them.|Gõ chữ ra ảnh|sao
+Q|Đúng là bản đồ nghĩa dùng cho mọi thứ.|A meaning map for everything.|Bản đồ cho mọi thứ|muc-tieu
+A|Đúng. Cứ cái gì so được giống khác, là có thể đặt lên bản đồ.|Right. Anything you can compare can go on the map.|So được là đặt được|ghim
+@Chỗ nó sai
+Q|Có chỗ nào embedding sai không anh?|Where do embeddings go wrong?|Chỗ sai|khien
+A|Chỗ lớn nhất: nó học từ chữ người viết, nên học luôn định kiến của người.|The big one: it learns from human writing, so it learns human bias.|Học cả định kiến|nguoi
+Q|Định kiến kiểu gì?|What bias?|Định kiến gì?|bong-den
+A|Một nghiên cứu năm 2016 thấy phép tính nói: đàn ông với lập trình viên như phụ nữ với nội trợ.|A 2016 study found it said: man is to programmer as woman is to homemaker.|Nghiên cứu 2016|trang|2016
+Q|Trời, máy đâu có ý xấu.|Wow, the machine means no harm.|Máy không có ý xấu|tim
+A|Máy không có ý gì. Nó phản chiếu dữ liệu. Nên dùng cho tuyển dụng, chấm điểm người thì phải rất cẩn thận.|It has no intent; it mirrors data. So for hiring or scoring people, be very careful.|Cẩn thận chấm người|khien
+Q|Còn chỗ sai nào khác?|Other failures?|Sai khác|bong-den
+A|Chữ nhiều nghĩa. "Đường" là con đường hay đường ăn? Embedding cũ cho một chữ một điểm, nên lẫn lộn.|Ambiguous words. "Đường" is road or sugar? Old embeddings gave one point per word, so they mixed up.|Chữ nhiều nghĩa|cau-thang
+Q|Còn bây giờ?|And now?|Còn bây giờ?|dong-ho
+A|Mô hình mới tạo tọa độ theo cả câu. "Đường đông xe" và "đường hơi ngọt" ra hai điểm khác nhau.|New models embed in context. "Busy road" and "sweet sugar" get different points.|Theo cả câu|chip-ai
+Q|Tiếng Việt nhiều chữ đồng âm, cái này quan trọng ghê.|Vietnamese has many homonyms; that matters a lot.|Quan trọng tiếng Việt|tim
+A|Đúng. Và nhớ: gần về nghĩa chưa chắc đúng sự thật. Tìm ra đoạn gần nghĩa, người vẫn phải đọc kiểm.|Right. And remember: close in meaning isn't the same as true. People still check.|Gần chưa chắc đúng|khien
+@Tự thử ở nhà
+Q|Em muốn tự thấy bản đồ nghĩa thì làm sao anh?|How can I see a meaning map myself?|Tự thử|tay
+A|Có những trang cho em gõ chữ và xem các chữ gần nghĩa hiện ra quanh nó trên hình ba chiều.|Some sites let you type a word and see neighbors around it in 3D.|Xem hình ba chiều|dia-cau
+Q|Ba chiều thôi, trong khi thật có cả nghìn chiều?|Only 3D, while real ones have thousands?|Chỉ ba chiều?|bong-den
+A|Đúng, người ta ép bản đồ nghìn chiều xuống ba để mắt người xem được. Mất chi tiết nhưng thấy được hình dạng.|Yes, they squash it to three so we can see. Detail is lost, but the shape shows.|Ép xuống ba chiều|cau-thang
+Q|Em sẽ thử gõ chữ "phở" xem gần chữ nào.|I'll type "phở" and see what's near.|Thử chữ phở|nha
+A|Chắc sẽ gần bún, hủ tiếu, bánh canh. Nếu ra chữ lạ, em vừa thấy một góc dữ liệu thú vị đó.|Probably bún, hủ tiếu, bánh canh. If something odd shows up, that's an interesting data quirk.|Gần bún, hủ tiếu|tim
+@Kết
+Q|Tóm lại: AI hiểu nghĩa bằng cách đặt chữ lên bản đồ, gần nghĩa thì gần nhau.|So: AI understands meaning by placing words on a map; similar means close.|Một câu tóm lại|ghim
+A|Đúng. Mạnh ở tìm theo nghĩa, gom nhóm, gợi ý. Yếu ở định kiến và chuyện đúng sai.|Right. Strong at meaning search, clustering, suggestions. Weak on bias and truth.|Mạnh và yếu|muc-tieu
+Q|Doanh nghiệp muốn khách tìm đúng tài liệu, đúng câu trả lời thì dùng cái này được không anh?|Can businesses use this so customers find the right answers?|Dùng được không?|toa-nha
+A|Được. CoreSol giúp chủ doanh nghiệp sắp xếp tài liệu, câu trả lời chuẩn để AI tìm đúng đoạn, có người kiểm.|Yes. CoreSol helps owners organize documents and standard answers so AI finds the right passage, with review.|CoreSol sắp cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình đi theo hành trình huấn luyện một chatbot, từ đọc cả internet tới làm trợ lý. Hẹn gặp lại.|Next time: a chatbot's training journey, from reading the internet to assisting. See you.|Hẹn tập sau|tay

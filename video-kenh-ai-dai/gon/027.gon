@@ -1,0 +1,92 @@
+!so_de=27
+!phong_cach=07-mo-hinh-3d
+!phu=08-du-lieu-ban-do,05-ban-ve-ky-thuat
+!tren=XE TỰ LÁI NĂM 2026
+!duoi=ĐÃ CHẠY THẬT TỚI ĐÂU
+!kiem=TechCrunch (27/03/2026): Waymo chở khoảng 500.000 chuyến trả tiền mỗi tuần ở 10 thành phố Mỹ|https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/
+!kiem=Electrek (08/07/2026): Waymo chạy không người lái ở 11 thành phố sau Las Vegas, tổng hơn 20 triệu chuyến, khoảng 3.500 xe, mục tiêu 1 triệu chuyến mỗi tuần cuối 2026|https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/
+!kiem=Baidu (báo cáo quý 4/2025): Apollo Go 3,4 triệu chuyến hoàn toàn không người lái trong quý, tổng hơn 20 triệu chuyến, 26 thành phố|https://www.prnewswire.com/
+!kiem=Tesla robotaxi ra mắt Austin 06/2025 có người giám sát trong xe; đầu 2026 một số xe bỏ người trong xe nhưng có xe theo sau (Electrek 22/01/2026)|https://electrek.co/
+!kiem=SAE J3016: 6 cấp tự lái 0-5; cấp 4 tự lái hoàn toàn trong vùng định sẵn|https://www.sae.org/blog/sae-j3016-update
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Số liệu thay đổi từng tháng: kiểm lại số chuyến, số thành phố, tình trạng Tesla cuối 12/2026 trước khi dựng. Không nói xe tự lái đã có ở Việt Nam.
+@Mở đầu
+Q|Anh ơi, hồi nhỏ em xem video người ta nói chỉ vài năm nữa ai cũng đi xe tự lái. Giờ năm 2026 rồi, xe tự lái đã chạy thật chưa anh?|As a kid I watched videos saying everyone would ride self-driving cars in a few years. It's 2026. Are they real yet?|Xe tự lái thật chưa|xe-dien
+A|Có, và quy mô lớn hơn nhiều người nghĩ. Nhưng chỉ ở một số thành phố, và không phải hãng nào cũng làm được như quảng cáo.|Yes, and at bigger scale than many think. But only in some cities, and not every company delivers as advertised.|Có nhưng chưa khắp|dia-cau
+Q|Ở đâu có vậy anh?|Where?|Ở đâu có|ghim
+A|Hôm nay mình đi một vòng ba nơi dẫn đầu: Waymo ở Mỹ, Baidu ở Trung Quốc, và Tesla. Số nào cũng kèm nguồn và ngày.|Today a tour of three leaders: Waymo in the US, Baidu in China, and Tesla. Every number with source and date.|Ba nơi dẫn đầu|muc-tieu
+A|Rồi mình xem vì sao xe tự lái khó hơn chatbot nhiều, và bao giờ mới tới Việt Nam.|Then why self-driving is far harder than chatbots, and when it might reach Vietnam.|Khó hơn chatbot|khien
+@Lời hứa ngày xưa
+Q|Hồi đó ai hứa vậy anh?|Who made those promises?|Ai đã hứa|nguoi
+A|Rất nhiều hãng. Khoảng năm 2015 tới 2019, nhiều nơi nói sẽ có xe hoàn toàn tự lái trong vài năm. Có người hứa gần như mỗi năm.|Many. Around 2015 to 2019, many said fully self-driving cars were a few years away. Some promised almost yearly.|Hứa từ 2015|dong-ho
+A|Rồi hàng loạt dự án đóng cửa hoặc thu nhỏ. Tiền đổ vào hàng chục tỷ đô mà xe vẫn chưa tự chạy được ngoài đường.|Then many projects shut down or shrank. Tens of billions spent, cars still couldn't drive themselves on real roads.|Nhiều dự án đóng cửa|toa-nha
+Q|Sao khó vậy anh?|Why so hard?|Sao khó vậy|khien
+A|Vì lái xe chín mươi chín phần trăm thời gian là dễ. Cái khó là một phần trăm còn lại: người băng qua bất ngờ, công trình chắn đường, cảnh sát ra hiệu tay.|Because driving is easy ninety-nine percent of the time. The hard part is the last one percent: sudden pedestrians, construction, police hand signals.|Một phần trăm khó|cau-thang
+A|Chatbot sai thì em đọc lại sửa. Xe sai thì có thể chết người. Nên tiêu chuẩn phải cao hơn rất nhiều.|A chatbot's mistake you can fix. A car's can kill. So the bar is far higher.|Sai là chết người|khien
+@Waymo ở Mỹ
+Q|Vậy Waymo giờ chạy tới đâu anh?|So where is Waymo now?|Waymo tới đâu|xe-dien
+A|Theo TechCrunch tháng ba năm 2026, Waymo chở khoảng năm trăm ngàn chuyến trả tiền mỗi tuần, ở mười thành phố Mỹ, không có tài xế trên xe.|Per TechCrunch, March 2026, Waymo gave about 500,000 paid rides weekly in ten US cities, no driver on board.|500 ngàn chuyến tuần|bieu-do
+A|Tháng bảy năm 2026 có thêm Las Vegas thành mười một thành phố, tổng cộng hơn hai mươi triệu chuyến, đội xe khoảng ba ngàn rưỡi chiếc.|In July 2026 Las Vegas made eleven cities, over twenty million trips total, about 3,500 vehicles.|11 thành phố|dia-cau
+Q|Waymo đặt mục tiêu gì cho cuối năm anh?|What's Waymo's year-end goal?|Mục tiêu cuối năm|muc-tieu
+A|Theo Electrek, mục tiêu là một triệu chuyến mỗi tuần vào cuối năm 2026. Đạt hay không thì mình kiểm lại số mới nhất trước khi chiếu.|Per Electrek, one million weekly rides by end of 2026. We'll check the latest figures before airing.|Một triệu mỗi tuần|bieu-do
+A|Waymo là dự án xe tự lái của Google, bắt đầu từ năm 2009. Gần hai chục năm mới tới mức này.|Waymo is Google's self-driving project, started in 2009. Nearly two decades to get here.|Gần hai chục năm|dong-ho
+@Baidu ở Trung Quốc
+Q|Còn ở Trung Quốc thì sao anh?|And China?|Ở Trung Quốc|dia-cau
+A|Baidu có dịch vụ Apollo Go. Theo báo cáo kết quả quý bốn năm 2025 của Baidu, họ chở ba phẩy bốn triệu chuyến hoàn toàn không người lái trong quý đó.|Baidu runs Apollo Go. Its Q4 2025 results reported 3.4 million fully driverless rides that quarter.|3,4 triệu một quý|bieu-do
+A|Tổng cộng hơn hai mươi triệu chuyến, ở hai mươi sáu thành phố trên thế giới, chủ yếu ở Trung Quốc, và đang mở sang Trung Đông.|Over twenty million total rides, in twenty-six cities, mostly in China, expanding to the Middle East.|26 thành phố|dia-cau
+Q|Vậy là Mỹ và Trung Quốc ngang ngửa nhau?|So the US and China are neck and neck?|Ngang ngửa|sao
+A|Về số chuyến thì khá gần. Hai bên đi hai đường: Waymo xe đắt, cảm biến nhiều. Baidu cố làm xe rẻ để mở rộng nhanh.|In ride counts, fairly close. Different paths: Waymo uses pricey, sensor-heavy cars; Baidu pushes cheaper cars to scale fast.|Hai con đường|xe-dien
+A|Ngoài ra còn nhiều hãng Trung Quốc khác như Pony.ai, WeRide cũng chạy taxi tự lái ở nhiều thành phố.|Other Chinese firms like Pony.ai and WeRide also run robotaxis in several cities.|Nhiều hãng khác|toa-nha
+@Tesla
+Q|Còn Tesla, hãng hay nói về tự lái nhất?|And Tesla, the loudest about self-driving?|Còn Tesla|xe-dien
+A|Tesla ra mắt dịch vụ robotaxi ở Austin tháng sáu năm 2025, nhưng mỗi xe có một người giám sát ngồi trong.|Tesla launched robotaxi in Austin in June 2025, but each car had an onboard safety monitor.|Austin năm 2025|ghim
+A|Đầu năm 2026, theo Electrek, một số xe bỏ người ngồi trong nhưng có xe khác chạy theo sau để giám sát. Tức là chưa hoàn toàn không người lái.|In early 2026, per Electrek, some cars removed the onboard monitor but had a chase car following. So not fully driverless yet.|Có xe chạy theo|khien
+Q|Vì sao Tesla chậm hơn anh?|Why is Tesla slower?|Sao Tesla chậm|bong-den
+A|Tesla chọn chỉ dùng camera, không dùng cảm biến laser đắt tiền. Rẻ hơn, dễ bán đại trà hơn, nhưng khó đạt độ an toàn cao hơn trong điều kiện khó.|Tesla relies on cameras only, skipping expensive laser sensors. Cheaper and easier to mass-produce, but harder to reach top safety in tough conditions.|Chỉ dùng camera|may
+A|Tesla có lợi thế khác: hàng triệu xe của khách đang chạy, cung cấp dữ liệu khổng lồ.|Tesla's edge: millions of customer cars supplying huge data.|Thời gian trả lời|dong-ho
+A|Ai đúng thì thời gian sẽ trả lời. Mình sẽ kiểm tình trạng mới nhất trước khi đăng.|Time will tell who's right. We'll check the latest status before publishing.|Thời gian trả lời|dong-ho
+@Các cấp tự lái
+Q|Em nghe xe hơi giờ quảng cáo tự lái cấp hai, cấp ba. Là sao anh?|Cars advertise level two or three self-driving. What does that mean?|Các cấp tự lái|xe-dien
+A|Hiệp hội kỹ sư ô tô SAE chia sáu cấp, từ không tới năm. Cấp không là người lái hết. Cấp năm là xe tự lái mọi nơi, mọi lúc.|The SAE engineering society defines six levels, zero to five. Zero is all human. Five drives anywhere, anytime.|Sáu cấp SAE|bieu-do
+A|Cấp hai là xe tự giữ làn, giữ khoảng cách, nhưng người phải nhìn đường và chịu trách nhiệm. Phần lớn xe đang bán thuộc cấp này.|Level two keeps lanes and distance, but the human must watch and is responsible. Most cars sold are here.|Cấp hai, người chịu|nguoi
+Q|Còn taxi Waymo là cấp mấy anh?|And Waymo taxis?|Waymo cấp mấy|ghim
+A|Cấp bốn: hoàn toàn tự lái, nhưng chỉ trong khu vực và điều kiện đã định. Ra ngoài vùng đó thì không chạy.|Level four: fully self-driving, but only within defined areas and conditions. Outside that zone, it won't run.|Cấp bốn trong vùng|dia-cau
+A|Cấp năm thì chưa ai có. Nên khi thấy quảng cáo xe tự lái hoàn toàn, nhớ hỏi: cấp mấy, chạy ở đâu, ai chịu trách nhiệm khi có chuyện.|Nobody has level five. So when you see "fully self-driving" ads, ask: what level, where, and who's liable?|Ai chịu trách nhiệm|khien
+@Xe nhìn đường thế nào
+Q|Xe tự lái nhìn đường bằng gì anh?|How do self-driving cars see the road?|Nhìn bằng gì|may
+A|Ba loại mắt chính: camera thấy màu, biển báo, đèn. Radar đo khoảng cách và tốc độ, nhìn được trong mưa sương. Lidar bắn tia laser vẽ bản đồ ba chiều.|Three main eyes: cameras for colors, signs, lights. Radar for distance and speed, works in rain and fog. Lidar fires lasers to map in 3D.|Ba loại mắt|chip-ai
+A|Rồi một bộ não AI ghép tất cả lại, đoán từng người, từng xe sắp đi đâu trong vài giây tới, và chọn cách lái an toàn.|Then an AI brain fuses it all, predicts where each person and car will go in the next seconds, and picks a safe path.|Đoán vài giây tới|bong-den
+Q|Giống người lái phải đoán ý xe khác.|Like a driver anticipating other cars.|Đoán ý xe khác|nguoi
+A|Đúng vậy. Và AI ở đây cũng dùng mạng nơ-ron lớn, học từ hàng tỷ cây số chạy thật và chạy mô phỏng.|Exactly. And it uses large neural nets trained on billions of real and simulated kilometers.|Học từ tỷ cây số|bieu-do
+@Đi một chuyến taxi không tài xế
+Q|Đi taxi không tài xế cảm giác ra sao anh?|What's it like riding a driverless taxi?|Cảm giác đi thử|xe-dien
+A|Theo nhiều người kể lại, mở ứng dụng gọi xe như thường, xe tới, cửa mở, ghế lái trống không. Vài phút đầu hồi hộp, rồi quen rất nhanh.|Per many riders: hail via app as usual, the car arrives, door opens, empty driver's seat. Nervous at first, then quickly used to it.|Ghế lái trống|ghim
+A|Màn hình trong xe vẽ lại những gì xe đang thấy: người đi bộ, xe đạp, đèn giao thông. Thấy vậy hành khách yên tâm hơn.|An in-car screen shows what the car sees: pedestrians, bikes, lights. It reassures passengers.|Màn hình cho yên tâm|may
+Q|Có gì bất tiện không anh?|Any downsides?|Bất tiện gì|khien
+A|Xe lái rất cẩn thận, có khi chậm hơn người. Gặp tình huống lạ thì đứng chờ trung tâm hỗ trợ từ xa. Và không có ai giúp xách hành lý.|It drives very cautiously, sometimes slower than humans. In odd situations it waits for remote support. And nobody helps with luggage.|Cẩn thận tới chậm|dong-ho
+@An toàn tới đâu
+Q|Xe tự lái có an toàn hơn người lái không anh?|Are they safer than human drivers?|An toàn hơn người?|khien
+A|Waymo công bố dữ liệu so sánh cho thấy xe họ ít va chạm gây thương tích hơn người lái ở cùng khu vực.|Waymo publishes data showing fewer injury crashes than human drivers in the same areas.|Số của chính hãng|bieu-do
+A|Nhưng đó là số do chính hãng công bố, cần kiểm độc lập thêm.|But that's company data; more independent review is needed.|Số của chính hãng|bieu-do
+A|Vẫn có sự cố: xe đứng khựng giữa đường, chắn xe cứu thương, đi nhầm làn. Mỗi lần như vậy đều thành tin lớn.|Incidents still happen: freezing mid-road, blocking ambulances, wrong lanes. Each becomes big news.|Vẫn có sự cố|khien
+Q|Người lái gây tai nạn đâu thành tin lớn vậy.|Human crashes don't make headlines like that.|Người gây ít thành tin|nguoi
+A|Đúng. Xã hội đòi xe tự lái an toàn hơn người nhiều mới chấp nhận, không chỉ bằng người. Điều đó cũng hợp lý.|Right. Society demands self-driving be far safer than humans, not just equal. That's reasonable.|Phải hơn người nhiều|khien
+@Bao giờ tới Việt Nam
+Q|Bao giờ Việt Nam có xe tự lái anh?|When will Vietnam get self-driving cars?|Bao giờ tới Việt Nam|dia-cau
+A|Mình chưa thấy tin chắc chắn về dịch vụ taxi không người lái thương mại ở Việt Nam. Đường phố mình là bài thi khó nhất thế giới cho xe tự lái.|We haven't seen confirmed commercial driverless taxis in Vietnam. Our streets are among the world's hardest tests for self-driving.|Bài thi khó nhất|xe-dap
+A|Xe máy đông, đi đủ hướng, luật được hiểu linh hoạt. Xe tự lái học ở Mỹ mang sang đây có thể đứng khựng suốt.|Dense motorbikes from every direction, flexible rule interpretation. A US-trained car might freeze constantly here.|Xe máy đi đủ hướng|xe-dien
+Q|Vậy là còn lâu?|So a long way off?|Còn lâu|dong-ho
+A|Có lẽ sẽ bắt đầu ở khu riêng trước: khu công nghiệp, sân bay, khu đô thị khép kín, xe chạy chậm trên tuyến cố định. Đường phố đông thì cần thêm nhiều năm.|Likely starting in closed areas: industrial parks, airports, gated districts, slow fixed routes. Busy streets need many more years.|Bắt đầu ở khu riêng|toa-nha
+@Bài học từ xe tự lái
+Q|Câu chuyện xe tự lái dạy mình gì về AI nói chung anh?|What does self-driving teach about AI in general?|Bài học chung|ghim
+A|Một: phần chín mươi chín phần trăm dễ thì làm nhanh, phần một phần trăm cuối có thể mất cả chục năm. Đừng tin lời hứa vài năm nữa.|One: the easy ninety-nine percent comes fast; the last one percent can take a decade. Distrust "in a few years."|Phần cuối mất lâu|dong-ho
+A|Hai: việc sai là gây hại lớn thì phải mở rộng từ từ, từng khu, từng thành phố, có số liệu an toàn công khai.|Two: where errors cause serious harm, expand gradually, area by area, with public safety data.|Mở rộng từ từ|cau-thang
+Q|Doanh nghiệp áp được không anh?|Can businesses apply this?|Doanh nghiệp áp được|cua-hang
+A|Được. Đưa AI vào việc từ chỗ ít rủi ro trước, có người giám sát, đo kết quả, rồi mới mở rộng.|Yes. Start AI where risk is low, supervised, measured, then expand.|Có người theo sát|tay
+A|Như Tesla còn để xe chạy theo, mình cũng nên để người theo sát lúc đầu.|Like Tesla's chase cars, keep a human close at first.|Có người theo sát|tay
+@Kết
+Q|Tóm lại: năm 2026 Waymo khoảng năm trăm ngàn chuyến mỗi tuần ở hơn mười thành phố Mỹ, Baidu ba phẩy bốn triệu chuyến một quý, Tesla vẫn còn người giám sát.|Recap: in 2026 Waymo did about 500,000 weekly rides in over ten US cities, Baidu 3.4 million a quarter, Tesla still supervised.|Tóm lại|ghim
+A|Xe tự lái đã thật, nhưng chậm hơn lời hứa cả chục năm. Bài học: phần khó nhất là phần cuối, và an toàn phải được chứng minh bằng số.|Self-driving is real, but a decade behind the promises. Lesson: the last part is hardest, and safety must be proven with data.|Chậm hơn lời hứa|khien
+Q|Doanh nghiệp muốn đưa AI vào từ từ, chắc chắn thì nhờ ai anh?|Who helps a business adopt AI gradually and safely?|Đưa AI vào từ từ|toa-nha
+A|CoreSol giúp chọn việc ít rủi ro để làm trước, gắn người giám sát, đo số liệu, rồi mới mở rộng. Tìm CoreSol nha.|CoreSol picks low-risk tasks first, adds supervision, measures, then expands. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình kể một sự cố thật: khi chatbot nói lời thù hằn, và bài học an toàn AI. Hẹn gặp lại.|Next: a real incident when a chatbot spewed hate, and the AI safety lesson. See you.|Hẹn tập sau|tay

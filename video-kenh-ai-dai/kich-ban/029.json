@@ -1,0 +1,765 @@
+{
+ "ten": "AI và việc làm: nghề nào giảm, nghề nào tăng, số liệu thật",
+ "so_de": 29,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "08-du-lieu-ban-do",
+ "phong_cach_phu": [
+  "13-san-dau",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AI VÀ VIỆC LÀM",
+ "dong_duoi": "SỐ LIỆU THẬT, KHÔNG TÍT GIẬT GÂN",
+ "can_cu": [
+  {
+   "tieu_de": "15 nghề này có nguy cơ bị xóa sổ vĩnh viễn",
+   "kenh": "CHẮC CHẮN THÀNH CÔNG",
+   "link": "https://www.youtube.com/watch?v=dXZXxw0efNg",
+   "luot_xem": 340509,
+   "phut": 22,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Đừng để AI giới hạn sự nghiệp",
+   "kenh": "VietnamWorks",
+   "link": "https://www.youtube.com/watch?v=ULswdDZfU3Q",
+   "luot_xem": 2089557,
+   "phut": 62,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "WEF Future of Jobs 2025 (01/2025): tới 2030 dự kiến tạo 170 triệu việc, mất 92 triệu, ròng tăng 78 triệu; khoảng 39% kỹ năng cốt lõi thay đổi; tăng nhanh: chuyên gia dữ liệu lớn, kỹ sư công nghệ tài chính, chuyên gia AI; giảm: thu ngân, thư ký, nhập liệu",
+   "nguon": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+  },
+  {
+   "y": "ILO (20/05/2025): cứ 4 người lao động trên thế giới có 1 người làm nghề có mức tiếp xúc nhất định với AI tạo sinh",
+   "nguon": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update"
+  },
+  {
+   "y": "Anthropic Economic Index (24/03/2026, mẫu 5-12/02/2026): việc máy tính và toán chiếm 35% hội thoại Claude.ai, lập trình vẫn phổ biến nhất; nhân viên chăm sóc khách hàng có thể chịu thay đổi nhiều hơn vì nhiều việc chạy tự động qua API",
+   "nguon": "https://www.anthropic.com/research/economic-index-march-2026-report"
+  },
+  {
+   "y": "James Bessen (2015, Learning by Doing): số giao dịch viên ngân hàng Mỹ không giảm khi máy ATM phổ biến vì chi nhánh tăng",
+   "nguon": "https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. WEF là khảo sát doanh nghiệp, là dự báo không phải số đã xảy ra; nói rõ. Không suy diễn số cho Việt Nam khi không có nguồn. Kiểm báo cáo mới hơn trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, mở mạng ra là thấy tít AI sẽ cướp hết việc làm. Em đọc mà lo quá. Thật không anh?",
+   "loi_en": "Every headline says AI will steal all jobs. I'm worried. True?",
+   "tieu_de": "AI cướp việc làm?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình bỏ tít báo sang một bên, đọc thẳng vào các báo cáo gốc.",
+   "loi_en": "Today we skip headlines and read the original reports.",
+   "tieu_de": "Đọc báo cáo gốc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba nguồn lớn: Diễn đàn Kinh tế Thế giới, Tổ chức Lao động Quốc tế, và dữ liệu dùng AI thật từ Anthropic.",
+   "loi_en": "Three big sources: the World Economic Forum, the International Labour Organization, and real usage data from Anthropic.",
+   "tieu_de": "Đọc báo cáo gốc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đọc báo cáo khô lắm anh ơi.",
+   "loi_en": "Reports are so dry.",
+   "tieu_de": "Báo cáo khô lắm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình đọc giùm, chỉ lấy số quan trọng, nói rõ số nào là dự báo, số nào là đo thật. Đó là chỗ tít báo hay lẫn lộn nhất.",
+   "loi_en": "We'll read for you, keep the key numbers, and say which are forecasts and which are measured. That's where headlines blur most.",
+   "tieu_de": "Dự báo hay đo thật",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cuối clip mình bàn: người đi làm, chủ tiệm nhỏ nên làm gì với những con số này.",
+   "loi_en": "At the end: what workers and small shop owners should do with these numbers.",
+   "tieu_de": "Nên làm gì",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu với Diễn đàn Kinh tế Thế giới nha anh.",
+   "loi_en": "Start with the World Economic Forum.",
+   "tieu_de": "Báo cáo WEF",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng một năm 2025, WEF công bố báo cáo Tương lai việc làm. Họ hỏi hơn một ngàn doanh nghiệp lớn trên thế giới về kế hoạch tới năm 2030.",
+   "loi_en": "In January 2025, the WEF released its Future of Jobs report, surveying over a thousand major employers about plans to 2030.",
+   "tieu_de": "Khảo sát doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kết quả: dự kiến tạo ra một trăm bảy mươi triệu việc mới, mất đi chín mươi hai triệu việc. Ròng là tăng bảy mươi tám triệu.",
+   "loi_en": "Result: 170 million new jobs expected, 92 million lost. Net gain of 78 million.",
+   "tieu_de": "Tạo 170, mất 92 triệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là tăng chứ đâu phải giảm?",
+   "loi_en": "So it's growth, not loss?",
+   "tieu_de": "Tăng chứ không giảm",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tổng thì tăng, nhưng chín mươi hai triệu người mất việc là con số thật lớn. Người mất việc và người có việc mới thường không phải cùng một người.",
+   "loi_en": "Net growth, but 92 million losing jobs is huge. Those losing jobs and those gaining them often aren't the same people.",
+   "tieu_de": "Không cùng một người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và nhớ: đây là dự báo của doanh nghiệp về kế hoạch, không phải số đã xảy ra.",
+   "loi_en": "And remember: these are employer forecasts, not outcomes.",
+   "tieu_de": "Chỉ là dự báo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI cũng chỉ là một trong nhiều nguyên nhân, cạnh kinh tế, già hóa dân số, chuyển đổi xanh.",
+   "loi_en": "AI is one cause among many, alongside economics, aging, and the green transition.",
+   "tieu_de": "Chỉ là dự báo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Báo cáo của WEF"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghề nào tăng, nghề nào giảm anh?",
+   "loi_en": "Which jobs grow and which shrink?",
+   "tieu_de": "Nghề tăng, nghề giảm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo WEF, tăng nhanh nhất là chuyên gia dữ liệu lớn, kỹ sư công nghệ tài chính, chuyên gia AI và máy học. Toàn nghề công nghệ.",
+   "loi_en": "Per WEF, fastest-growing: big data specialists, fintech engineers, AI and machine learning specialists. All tech.",
+   "tieu_de": "Nghề công nghệ tăng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng tăng nhiều nhất về số lượng lại là nghề bình thường: tài xế giao hàng, công nhân nông nghiệp, nhân viên bán hàng, người chăm sóc.",
+   "loi_en": "But the biggest growth in numbers is ordinary work: delivery drivers, farmworkers, salespeople, caregivers.",
+   "tieu_de": "Nghề thường tăng nhiều",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn nghề giảm?",
+   "loi_en": "And shrinking ones?",
+   "tieu_de": "Nghề giảm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giảm nhiều là thu ngân, thư ký hành chính, nhân viên nhập liệu, kế toán sổ sách. Điểm chung: việc lặp lại, làm trên máy tính, theo quy trình cố định.",
+   "loi_en": "Shrinking: cashiers, admin assistants, data entry clerks, bookkeepers. Common thread: repetitive, computer-based, fixed procedures.",
+   "tieu_de": "Việc lặp lại giảm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Còn nghề cần tay chân khéo léo, cần chăm sóc con người, thì AI ít đụng tới hơn. Ít nhất là trong vài năm tới.",
+   "loi_en": "Jobs needing manual dexterity or human care are less touched by AI, at least for the next few years.",
+   "tieu_de": "Tay chân ít bị đụng",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Nghề tăng và nghề giảm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Báo cáo có nói gì về kỹ năng không anh?",
+   "loi_en": "Does the report cover skills?",
+   "tieu_de": "Kỹ năng thay đổi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Kỹ năng thay đổi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Doanh nghiệp dự kiến khoảng ba mươi chín phần trăm kỹ năng cốt lõi của người lao động sẽ thay đổi tới năm 2030. Gần bốn phần mười.",
+   "loi_en": "Yes. Employers expect about 39% of workers' core skills to change by 2030. Nearly four in ten.",
+   "tieu_de": "39% kỹ năng đổi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Kỹ năng thay đổi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kỹ năng được cần nhiều nhất là tư duy phân tích, khả năng thích nghi, hiểu biết về AI và dữ liệu, cùng khả năng tự học suốt đời.",
+   "loi_en": "Most in demand: analytical thinking, adaptability, AI and data literacy, and lifelong learning.",
+   "tieu_de": "Kỹ năng được cần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Kỹ năng thay đổi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như ai cũng phải học thêm.",
+   "loi_en": "Sounds like everyone must keep learning.",
+   "tieu_de": "Ai cũng phải học",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Kỹ năng thay đổi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Việc của em có thể không mất, nhưng cách làm việc đó sẽ đổi. Người biết dùng công cụ mới sẽ thay người không biết.",
+   "loi_en": "Right. Your job may not vanish, but how it's done will change. Those using new tools will replace those who don't.",
+   "tieu_de": "Biết AI sẽ thay thế",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Kỹ năng thay đổi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngày xưa có công nghệ nào bị lo cướp việc rồi hóa ra không anh?",
+   "loi_en": "Has any past technology been feared as a job-killer but wasn't?",
+   "tieu_de": "Lo cũ có đúng không",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ hay được nhắc là máy rút tiền tự động ở Mỹ. Khi máy phổ biến, nhiều người tưởng giao dịch viên ngân hàng sẽ mất việc hết.",
+   "loi_en": "A common example is ATMs in the US. As they spread, many thought bank tellers would vanish.",
+   "tieu_de": "Máy rút tiền",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhà kinh tế James Bessen chỉ ra số giao dịch viên không giảm ngay.",
+   "loi_en": "Economist James Bessen showed teller numbers didn't drop right away.",
+   "tieu_de": "Đổi việc, không mất",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mở chi nhánh rẻ hơn nên ngân hàng mở thêm nhiều chi nhánh, và giao dịch viên chuyển sang tư vấn, bán sản phẩm.",
+   "loi_en": "Cheaper branches meant more branches, and tellers shifted to advising and sales.",
+   "tieu_de": "Đổi việc, không mất",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy AI cũng sẽ vậy hả anh?",
+   "loi_en": "So AI will be the same?",
+   "tieu_de": "AI cũng vậy?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa chắc. Máy rút tiền chỉ làm một việc.",
+   "loi_en": "Not necessarily. ATMs did one thing.",
+   "tieu_de": "Lịch sử chỉ là gợi ý",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "AI làm được rất nhiều việc trí óc cùng lúc, nên tác động có thể rộng và nhanh hơn. Lịch sử là gợi ý, không phải bảo đảm.",
+   "loi_en": "AI does many mental tasks at once, so impact could be broader and faster. History is a hint, not a guarantee.",
+   "tieu_de": "Lịch sử chỉ là gợi ý",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và về sau, khi ngân hàng chuyển sang điện thoại, số giao dịch viên mới giảm thật. Công nghệ đổi việc theo từng đợt, không một lần.",
+   "loi_en": "Later, as banking moved to phones, teller numbers did fall. Technology reshapes work in waves, not all at once.",
+   "tieu_de": "Đổi theo từng đợt",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bài học từ máy rút tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn Tổ chức Lao động Quốc tế nói gì anh?",
+   "loi_en": "What does the ILO say?",
+   "tieu_de": "Báo cáo ILO",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Báo cáo của ILO"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng năm năm 2025, ILO công bố bản cập nhật: cứ bốn người lao động trên thế giới thì có một người làm nghề có tiếp xúc nhất định với AI tạo sinh.",
+   "loi_en": "In May 2025, the ILO's update found one in four workers worldwide is in an occupation with some exposure to generative AI.",
+   "tieu_de": "Một trên bốn người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Báo cáo của ILO"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tiếp xúc nghĩa là sẽ mất việc hả anh?",
+   "loi_en": "Does exposure mean losing the job?",
+   "tieu_de": "Tiếp xúc là mất việc?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Báo cáo của ILO"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Tiếp xúc nghĩa là một phần công việc AI có thể làm hoặc hỗ trợ. ILO nhấn mạnh phần lớn là thay đổi cách làm, chứ không thay hẳn người.",
+   "loi_en": "No. Exposure means AI can do or assist part of the job. The ILO stresses most of it transforms work rather than replacing people.",
+   "tieu_de": "Đổi cách làm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Báo cáo của ILO"
+  },
+  {
+   "giong": "nam",
+   "loi": "ILO cũng thấy nghề văn phòng, hành chính tiếp xúc nhiều nhất. Và ở nước giàu tỷ lệ tiếp xúc cao hơn nước nghèo, vì nhiều việc văn phòng hơn.",
+   "loi_en": "The ILO also found clerical work most exposed, and higher exposure in richer countries, with more office jobs.",
+   "tieu_de": "Văn phòng tiếp xúc",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Báo cáo của ILO"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn dữ liệu dùng AI thật thì sao anh? Nghe hấp dẫn hơn dự báo.",
+   "loi_en": "And real usage data? More compelling than forecasts.",
+   "tieu_de": "Dữ liệu dùng thật",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, đây là số đo, không phải dự báo. Anthropic định kỳ công bố Chỉ số Kinh tế, phân tích ẩn danh người ta dùng Claude để làm việc gì.",
+   "loi_en": "Right, measured, not forecast. Anthropic periodically publishes an Economic Index, anonymously analyzing what people use Claude for.",
+   "tieu_de": "Chỉ số Kinh tế",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Báo cáo tháng ba năm 2026 cho thấy việc liên quan máy tính và toán chiếm khoảng ba mươi lăm phần trăm cuộc trò chuyện. Lập trình vẫn là việc phổ biến nhất.",
+   "loi_en": "The March 2026 report showed computer and math tasks at about 35% of conversations. Coding remains the most common use.",
+   "tieu_de": "Lập trình nhiều nhất",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có nghề nào được nêu là sẽ đổi nhiều không anh?",
+   "loi_en": "Any jobs flagged for big change?",
+   "tieu_de": "Nghề đổi nhiều",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Báo cáo nêu nhân viên chăm sóc khách hàng có thể chịu thay đổi nhiều hơn, vì nhiều việc của họ đang được doanh nghiệp tự động hóa qua phần mềm.",
+   "loi_en": "It flagged customer service reps, since many of their tasks are being automated by businesses via software.",
+   "tieu_de": "Chăm sóc khách hàng",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhớ là đây chỉ là dữ liệu của một hãng AI, phản ánh người dùng của hãng đó. Muốn bức tranh đủ thì phải ghép nhiều nguồn.",
+   "loi_en": "Remember it's one AI company's data, reflecting its users. A full picture needs many sources.",
+   "tieu_de": "Một nguồn chưa đủ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Dữ liệu dùng AI thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có số tuyển dụng thật nào không anh, ngoài dự báo?",
+   "loi_en": "Any actual hiring data beyond forecasts?",
+   "tieu_de": "Số tuyển dụng thật",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Như mình kể ở tập lập trình, Indeed thấy tin tuyển lập trình ở Mỹ giữa năm 2026 vẫn thấp hơn mức đầu năm 2020 khoảng hai mươi bảy phẩy năm phần trăm.",
+   "loi_en": "As in our programming episode, Indeed found US software postings in mid-2026 still about 27.5% below early 2020.",
+   "tieu_de": "Lập trình còn thấp",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng phần tăng lại nghiêng về vị trí có chữ AI và vị trí cấp cao. Người mới vào nghề đang chịu thiệt nhất.",
+   "loi_en": "But the rebound leans toward AI-titled and senior roles. Entry-level workers are hit hardest.",
+   "tieu_de": "Người mới chịu thiệt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người trẻ mới ra trường khó khăn hơn?",
+   "loi_en": "So new graduates have it harder?",
+   "tieu_de": "Người trẻ khó hơn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở một số ngành văn phòng và công nghệ thì có dấu hiệu vậy.",
+   "loi_en": "In some office and tech fields, there are signs.",
+   "tieu_de": "Đáng lo nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc đơn giản trước đây giao cho người mới giờ AI làm được. Đây là điều đáng lo nhất cần theo dõi.",
+   "loi_en": "Simple tasks once given to juniors now go to AI. This is the most worrying trend to watch.",
+   "tieu_de": "Đáng lo nhất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Số tuyển dụng thật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy đọc tít báo về AI và việc làm thế nào cho tỉnh anh?",
+   "loi_en": "So how to read AI-jobs headlines sensibly?",
+   "tieu_de": "Đọc tít cho tỉnh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc tít báo cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: hỏi số đó là dự báo hay đã xảy ra. Hai: hỏi tiếp xúc hay thay thế. Hai chữ này khác nhau rất xa mà tít báo hay đánh đồng.",
+   "loi_en": "One: is it forecast or fact? Two: exposure or replacement? Very different, yet headlines conflate them.",
+   "tieu_de": "Dự báo hay sự thật",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc tít báo cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: hỏi nguồn là ai, khảo sát bao nhiêu người, ở nước nào. Số của Mỹ không tự động đúng cho Việt Nam.",
+   "loi_en": "Three: who's the source, how many surveyed, which country? US data doesn't automatically apply to Vietnam.",
+   "tieu_de": "Hỏi nguồn và nước",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc tít báo cho tỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ở Việt Nam có số liệu riêng không anh?",
+   "loi_en": "Is there Vietnam-specific data?",
+   "tieu_de": "Số liệu Việt Nam",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc tít báo cho tỉnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mình chưa thấy nghiên cứu đủ lớn, đủ mới để dẫn. Nên hôm nay mình không đưa số cho Việt Nam. Tốt hơn là nói chưa biết, còn hơn bịa ra.",
+   "loi_en": "We haven't found large, recent studies to cite. So no Vietnam numbers today. Better to say unknown than invent.",
+   "tieu_de": "Chưa biết thì nói chưa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Đọc tít báo cho tỉnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh lấy ví dụ một tiệm nhỏ trước và sau khi dùng AI đi.",
+   "loi_en": "Give a small shop example before and after AI.",
+   "tieu_de": "Trước và sau AI",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 10 Một tiệm trước và sau AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trước: một nhân viên dành nửa ngày trả lời tin nhắn hỏi giá, nửa ngày nhập đơn vào sổ. Khách nhắn tối thì sáng hôm sau mới có trả lời.",
+   "loi_en": "Before: an employee spends half a day answering price messages, half entering orders. Evening messages wait until morning.",
+   "tieu_de": "Trước khi có AI",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Một tiệm trước và sau AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sau: AI trả lời câu hỏi lặp lại ngay cả ban đêm, tự nhập đơn. Nhân viên đó chuyển sang gọi lại khách cũ, chăm khách lớn, chụp ảnh sản phẩm.",
+   "loi_en": "After: AI answers repeat questions overnight and logs orders. That employee shifts to calling past customers, serving big clients, product photos.",
+   "tieu_de": "Sau khi có AI",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Một tiệm trước và sau AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người đó không mất việc, mà làm việc khác có giá hơn.",
+   "loi_en": "So they didn't lose the job, they did higher-value work.",
+   "tieu_de": "Làm việc có giá hơn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 10 Một tiệm trước và sau AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, nếu chủ tiệm chọn hướng đó. Cùng công cụ, chủ khác có thể chọn cắt người. Cách dùng AI là lựa chọn của con người.",
+   "loi_en": "Yes, if the owner chooses so. Another owner might cut staff. How AI is used is a human choice.",
+   "tieu_de": "Lựa chọn của người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Một tiệm trước và sau AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người đi làm như em nên làm gì anh?",
+   "loi_en": "So what should workers like me do?",
+   "tieu_de": "Người đi làm làm gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Người đi làm nên làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: liệt kê việc mình làm mỗi tuần. Đánh dấu việc nào lặp lại, theo mẫu. Đó là phần AI dễ làm thay nhất. Hãy là người dùng AI làm phần đó trước.",
+   "loi_en": "One: list your weekly tasks. Mark repetitive, templated ones. Those are most automatable. Be the one who uses AI for them first.",
+   "tieu_de": "Tự dùng AI trước",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Người đi làm nên làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: đầu tư vào phần AI khó làm: hiểu khách, phán đoán, chịu trách nhiệm, làm việc với người. Phần đó sẽ có giá hơn.",
+   "loi_en": "Two: invest in what AI struggles with: understanding customers, judgment, accountability, people skills. Those gain value.",
+   "tieu_de": "Đầu tư phần khó",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Người đi làm nên làm gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chủ tiệm nhỏ thì sao anh?",
+   "loi_en": "And small shop owners?",
+   "tieu_de": "Chủ tiệm làm gì",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Người đi làm nên làm gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đừng dùng AI chỉ để cắt người. Dùng AI để mỗi nhân viên làm được nhiều hơn, phục vụ khách tốt hơn. Nhân viên biết dùng AI là tài sản, không phải chi phí.",
+   "loi_en": "Don't use AI just to cut staff. Use it so each employee does more and serves customers better. AI-skilled staff are assets, not costs.",
+   "tieu_de": "Nhân viên là tài sản",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Người đi làm nên làm gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: WEF dự báo tới 2030 tạo một trăm bảy mươi triệu việc, mất chín mươi hai triệu, ròng tăng.",
+   "loi_en": "Recap: WEF forecasts 170 million jobs created and 92 million lost by 2030, net positive.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "ILO thấy một phần tư người lao động có tiếp xúc với AI tạo sinh.",
+   "loi_en": "ILO finds a quarter of workers exposed to generative AI.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc lặp lại văn phòng giảm, người mới vào nghề chịu thiệt nhất. Phần lớn là đổi cách làm. Ai dùng AI giỏi sẽ có lợi.",
+   "loi_en": "Repetitive office work shrinks, entry-level workers suffer most. Mostly, work changes form. Skilled AI users benefit.",
+   "tieu_de": "Ai dùng giỏi có lợi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn đào tạo nhân viên dùng AI thay vì cắt người thì nhờ ai anh?",
+   "loi_en": "Who helps a business train staff on AI instead of cutting them?",
+   "tieu_de": "Đào tạo nhân viên",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp rà việc lặp lại, dựng quy trình có AI, và kèm nhân viên tới khi tự làm được. Tìm CoreSol nha.",
+   "loi_en": "CoreSol maps repetitive work, builds AI-assisted workflows, and coaches staff until self-sufficient. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình tiếp tục khám phá một góc khác của AI. Hẹn gặp lại.",
+   "loi_en": "Next time, another corner of AI. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

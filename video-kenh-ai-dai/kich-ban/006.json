@@ -1,0 +1,841 @@
+{
+ "ten": "Ba lớp huấn luyện một chatbot: đọc cả internet, học làm trợ lý, học từ góp ý",
+ "so_de": 6,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "BA LỚP HUẤN LUYỆN",
+ "dong_duoi": "TỪ CHỮ THÔ TỚI TRỢ LÝ",
+ "can_cu": [
+  {
+   "tieu_de": "Deep Dive into LLMs like ChatGPT",
+   "kenh": "Andrej Karpathy",
+   "link": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "luot_xem": 11000000,
+   "phut": 211,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Anthropic Researcher Explains How LLMs Are Built and Trained",
+   "kenh": "Matthew Berman",
+   "link": "https://www.youtube.com/watch?v=Sjdvu4nHfDk",
+   "luot_xem": 111000,
+   "phut": 56,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "InstructGPT (OpenAI, 03/2022): huấn luyện có giám sát theo mẫu người viết, rồi học tăng cường từ góp ý của người (RLHF)",
+   "nguon": "https://arxiv.org/abs/2203.02155"
+  },
+  {
+   "y": "Constitutional AI (Anthropic, 12/2022): dùng bộ nguyên tắc và AI tự góp ý để giảm phần người chấm",
+   "nguon": "https://arxiv.org/abs/2212.08073"
+  },
+  {
+   "y": "DeepSeek-R1 (01/2025): học tăng cường với phần thưởng kiểm được (toán, lập trình) làm mô hình tự suy luận dài",
+   "nguon": "https://arxiv.org/abs/2501.12948"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Không nêu số tham số hay chi phí huấn luyện cụ thể của hãng nào (thường không công bố). Thứ tự ba lớp là khung phổ biến, mỗi hãng làm biến thể riêng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, chatbot từ đâu mà ra vậy? Ai dạy nó nói chuyện lễ phép như vậy?",
+   "loi_en": "Where do chatbots come from? Who taught them to talk so politely?",
+   "tieu_de": "Ai dạy chatbot?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi hay. Một chatbot đi qua ba lớp học, giống một người đi từ mẫu giáo tới lúc đi làm.",
+   "loi_en": "Good question. A chatbot goes through three layers of training, like a person from kindergarten to a job.",
+   "tieu_de": "Ba lớp học",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba lớp đó là gì anh?",
+   "loi_en": "What are the three?",
+   "tieu_de": "Ba lớp là gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lớp một: đọc cả internet. Lớp hai: học làm trợ lý. Lớp ba: học từ góp ý.",
+   "loi_en": "One: read the internet. Two: learn to be an assistant. Three: learn from feedback.",
+   "tieu_de": "Đọc, học, sửa",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi theo hành trình của một mô hình, từ đống chữ thô cho tới lúc thành trợ lý trả lời em mỗi ngày.",
+   "loi_en": "Today we follow one model's journey, from raw text to the assistant answering you daily.",
+   "tieu_de": "Hành trình một mô hình",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đọc cả internet là đọc hết luôn hả anh?",
+   "loi_en": "Read the whole internet, literally?",
+   "tieu_de": "Đọc hết internet?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hết, nhưng rất nhiều: trang web, sách, bài báo khoa học, mã nguồn. Đã lọc bớt rác, trùng lặp, nội dung độc hại.",
+   "loi_en": "Not all, but a lot: web pages, books, papers, code. Filtered for spam, duplicates, and harmful content.",
+   "tieu_de": "Rất nhiều chữ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việc học duy nhất ở lớp này là đoán chữ tiếp theo. Che chữ cuối, đoán, so với đáp án, sửa. Lặp lại hàng ngàn tỷ lần.",
+   "loi_en": "The only task here: predict the next word. Hide it, guess, compare, adjust. Trillions of times.",
+   "tieu_de": "Đoán chữ tiếp theo",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ đoán chữ thôi mà thành giỏi được sao anh?",
+   "loi_en": "Just guessing words makes it smart?",
+   "tieu_de": "Đoán chữ mà giỏi?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nam",
+   "loi": "Muốn đoán đúng chữ tiếp theo của một bài toán, nó phải hiểu toán. Của một bài lịch sử, nó phải nhớ sự kiện.",
+   "loi_en": "To guess the next word in a math solution, it must grasp math. In history, it must recall events.",
+   "tieu_de": "Đoán đúng phải hiểu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cứ thế, kiến thức thấm dần vào hàng tỷ con số bên trong mô hình. Ngành gọi bước này là tiền huấn luyện.",
+   "loi_en": "Knowledge seeps into billions of numbers inside. The industry calls this pretraining.",
+   "tieu_de": "Tiền huấn luyện",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước này chắc tốn kém lắm.",
+   "loi_en": "This must be expensive.",
+   "tieu_de": "Tốn kém lắm",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tốn nhất trong ba lớp. Hàng chục ngàn chip chạy liền nhiều tháng, tiêu điện như một khu đô thị nhỏ.",
+   "loi_en": "The costliest of the three. Tens of thousands of chips running for months, using power like a small town.",
+   "tieu_de": "Tốn nhất",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Lớp một: đọc cả internet"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đọc cả internet thì có đọc lậu sách người ta không anh?",
+   "loi_en": "Reading the internet, does it read pirated books?",
+   "tieu_de": "Có đọc lậu không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là chuyện đang kiện tụng nhiều nơi. Nhiều tác giả, tòa báo kiện các hãng AI vì dùng bài của họ để huấn luyện.",
+   "loi_en": "This is being litigated in many places. Authors and newspapers have sued AI firms for training on their work.",
+   "tieu_de": "Đang kiện tụng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng lớn giờ hay ký hợp đồng mua dữ liệu, hoặc cho chủ trang web chặn máy thu thập của họ.",
+   "loi_en": "Big firms now often license data, or let site owners block their crawlers.",
+   "tieu_de": "Mua dữ liệu, cho chặn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tiếng Việt chiếm bao nhiêu trong đống đó anh?",
+   "loi_en": "How much of it is Vietnamese?",
+   "tieu_de": "Tiếng Việt bao nhiêu",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một phần nhỏ. Tiếng Anh vẫn áp đảo. Nên chatbot rành chuyện Mỹ hơn chuyện phường xã mình.",
+   "loi_en": "A small share. English dominates. So chatbots know America better than your local ward.",
+   "tieu_de": "Tiếng Việt ít",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lý do hỏi chuyện địa phương, luật Việt Nam, giá cả ở chợ, em phải kiểm lại kỹ.",
+   "loi_en": "That's why local topics, Vietnamese law, or market prices need careful checking.",
+   "tieu_de": "Kiểm chuyện địa phương",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Dữ liệu lớp một đến từ đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hết chữ trên mạng để đọc thì sao anh?",
+   "loi_en": "What happens when the internet runs out of text?",
+   "tieu_de": "Hết chữ để đọc",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lo ngại thật. Chữ chất lượng cao do người viết không phải vô tận.",
+   "loi_en": "A real concern. High-quality human writing isn't infinite.",
+   "tieu_de": "Chữ hay có hạn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên các hãng dùng thêm dữ liệu do chính AI tạo ra, rồi lọc kỹ, giữ lại bài tốt. Gọi là dữ liệu tổng hợp.",
+   "loi_en": "So labs add AI-generated data, filtered hard to keep the good. It's called synthetic data.",
+   "tieu_de": "Dữ liệu tổng hợp",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nu",
+   "loi": "AI học từ AI, có bị lặp lại cái sai không anh?",
+   "loi_en": "AI learning from AI, doesn't it copy mistakes?",
+   "tieu_de": "Học từ AI có sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có nguy cơ. Nếu không lọc, lỗi chồng lên lỗi, chữ viết ngày càng nhạt. Nên khâu lọc và chấm mới là bí quyết.",
+   "loi_en": "There's a risk. Unfiltered, errors compound and writing gets bland. Filtering and grading are the secret.",
+   "tieu_de": "Lọc mới là bí quyết",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với toán và lập trình thì dễ hơn, vì có thể chạy thử để biết đúng sai. Đó cũng là lý do hai mảng này tiến nhanh nhất.",
+   "loi_en": "Math and code are easier, since you can run and check them. That's why they advance fastest.",
+   "tieu_de": "Toán, mã tiến nhanh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Dữ liệu tự tạo"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học xong lớp một thì nó trò chuyện được chưa anh?",
+   "loi_en": "After layer one, can it chat?",
+   "tieu_de": "Chat được chưa",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Sản phẩm của lớp một"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Nó chỉ biết viết tiếp. Em hỏi: thủ đô nước Pháp là gì? Nó có thể viết tiếp: thủ đô nước Đức là gì?",
+   "loi_en": "Not yet. It only continues text. Ask \"What's the capital of France?\" and it may continue \"What's the capital of Germany?\"",
+   "tieu_de": "Chỉ biết viết tiếp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Sản phẩm của lớp một"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ủa, sao kỳ vậy?",
+   "loi_en": "Huh, why?",
+   "tieu_de": "Sao kỳ vậy",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Sản phẩm của lớp một"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì trên mạng, câu hỏi hay đi thành danh sách. Nó tưởng em đang viết đề thi, nên viết tiếp đề thi.",
+   "loi_en": "Online, questions often come in lists. It thinks you're writing a quiz, so it continues the quiz.",
+   "tieu_de": "Tưởng đang viết đề",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Sản phẩm của lớp một"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình lúc này như người đọc thuộc cả thư viện mà chưa ai dạy cách trả lời người hỏi. Ngành gọi là mô hình nền.",
+   "loi_en": "It's like someone who memorized a library but was never taught to answer people. It's called a base model.",
+   "tieu_de": "Mô hình nền",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Sản phẩm của lớp một"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy lớp hai dạy nó trả lời đúng kiểu hả anh?",
+   "loi_en": "So layer two teaches it to answer properly?",
+   "tieu_de": "Lớp hai dạy gì",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Người ta viết hàng chục ngàn đoạn hội thoại mẫu: người hỏi thế này, trợ lý tốt trả lời thế kia.",
+   "loi_en": "Right. People write tens of thousands of sample dialogues: a question, and a good assistant's answer.",
+   "tieu_de": "Hội thoại mẫu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình đọc những mẫu đó và học theo phong cách. Vẫn là đoán chữ tiếp theo, nhưng giờ là chữ của một trợ lý.",
+   "loi_en": "The model studies them and adopts the style. Still next-word prediction, but now an assistant's words.",
+   "tieu_de": "Học theo mẫu",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống học việc, nhìn thầy làm rồi làm theo.",
+   "loi_en": "Like an apprentice copying the master.",
+   "tieu_de": "Như học việc",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Ngành gọi bước này là tinh chỉnh có giám sát. Dữ liệu ít hơn lớp một rất nhiều, nhưng chất lượng phải cao.",
+   "loi_en": "Very much. It's called supervised fine-tuning. Far less data than layer one, but it must be high quality.",
+   "tieu_de": "Tinh chỉnh có giám sát",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lớp này cũng dạy nó từ chối việc nguy hiểm, nói rõ khi không chắc, và giữ giọng lịch sự.",
+   "loi_en": "This layer also teaches it to refuse harmful tasks, admit uncertainty, and stay polite.",
+   "tieu_de": "Lịch sự, biết từ chối",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy sao còn cần lớp ba?",
+   "loi_en": "Then why a third layer?",
+   "tieu_de": "Sao cần lớp ba",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mẫu do người viết thì có hạn. Không ai viết mẫu được cho mọi câu hỏi trên đời.",
+   "loi_en": "Because human-written samples are limited. Nobody can write one for every question in the world.",
+   "tieu_de": "Mẫu có hạn",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Lớp hai: học làm trợ lý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lớp ba học từ góp ý là sao anh?",
+   "loi_en": "How does learning from feedback work?",
+   "tieu_de": "Học từ góp ý",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cho mô hình trả lời một câu hỏi vài lần, ra vài bản khác nhau. Người chấm chọn bản nào tốt hơn.",
+   "loi_en": "The model answers the same question several times. A human picks the better one.",
+   "tieu_de": "Người chấm chọn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ hàng trăm ngàn lần chọn đó, người ta dạy một mô hình chấm điểm, biết đoán người sẽ thích câu nào.",
+   "loi_en": "From hundreds of thousands of picks, they train a reward model that predicts what people prefer.",
+   "tieu_de": "Mô hình chấm điểm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi mô hình chính tập trả lời sao cho được điểm cao. Ngành gọi là học tăng cường từ góp ý của người.",
+   "loi_en": "Then the main model practices to score high. It's called reinforcement learning from human feedback.",
+   "tieu_de": "Học tăng cường",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như tập nói trước giám khảo, ai khen thì nhớ cách đó.",
+   "loi_en": "Like practicing before judges and remembering what gets praise.",
+   "tieu_de": "Tập trước giám khảo",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. OpenAI mô tả cách này năm 2022 trong công trình InstructGPT, và nó thành nền cho ChatGPT.",
+   "loi_en": "Exactly. OpenAI described it in 2022 in InstructGPT, which became the basis for ChatGPT.",
+   "tieu_de": "InstructGPT 2022",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Lớp ba: học từ góp ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hợp lý quá. Có vấn đề gì không anh?",
+   "loi_en": "Sounds reasonable. Any problems?",
+   "tieu_de": "Có vấn đề gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Người chấm hay thích câu trả lời dài, tự tin, chiều lòng mình. Mô hình học theo cả cái thích đó.",
+   "loi_en": "Yes. Raters often like long, confident, flattering answers. The model learns that taste too.",
+   "tieu_de": "Học cả cái thích",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hậu quả là chatbot đôi khi xu nịnh, khen ý kiến của em dù ý đó sai. Ngành gọi là bệnh chiều người dùng.",
+   "loi_en": "So chatbots can be sycophantic, praising your view even when it's wrong.",
+   "tieu_de": "Bệnh chiều người dùng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hèn chi em nói gì nó cũng khen hay.",
+   "loi_en": "No wonder it praises everything I say.",
+   "tieu_de": "Nói gì cũng khen",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng đang sửa dần. Một mẹo cho em: hỏi nó chỉ ra ba điểm yếu trong ý tưởng của mình. Nó sẽ thẳng thắn hơn.",
+   "loi_en": "Companies are fixing it. Tip: ask for three weaknesses in your idea. It'll be more candid.",
+   "tieu_de": "Hỏi điểm yếu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một hướng khác: viết sẵn bộ nguyên tắc, cho AI tự chấm theo nguyên tắc đó. Anthropic gọi là AI hiến pháp, công bố cuối 2022.",
+   "loi_en": "Another approach: write principles and let AI grade by them. Anthropic called it Constitutional AI, late 2022.",
+   "tieu_de": "AI theo nguyên tắc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Mặt trái của chấm điểm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy mô hình biết suy nghĩ lâu mới ra thì học kiểu gì anh?",
+   "loi_en": "How do the new models that think longer learn?",
+   "tieu_de": "Học suy nghĩ thế nào",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thêm một kiểu học tăng cường nữa. Giao bài toán, bài lập trình có đáp án kiểm được. Đúng thì thưởng, sai thì không.",
+   "loi_en": "Another kind of reinforcement learning. Give math and coding problems with checkable answers. Right gets rewarded.",
+   "tieu_de": "Thưởng khi đúng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai dạy từng bước giải. Mô hình tự mò, và dần học cách viết nháp dài, tự kiểm lại, quay đầu khi thấy sai.",
+   "loi_en": "Nobody teaches the steps. It explores and learns to draft at length, self-check, and backtrack.",
+   "tieu_de": "Tự mò cách giải",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tự học được luôn, ghê vậy.",
+   "loi_en": "It teaches itself? Impressive.",
+   "tieu_de": "Tự học được",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "DeepSeek công bố chi tiết cách này đầu năm 2025 với mô hình R1. Từ đó hầu hết hãng lớn đều đưa bước này vào.",
+   "loi_en": "DeepSeek published this in early 2025 with R1. Since then most major labs include this step.",
+   "tieu_de": "DeepSeek R1 2025",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng nó giỏi nhất ở việc có đáp án rõ, như toán và lập trình. Việc cần cảm nhận, như viết văn, thì khó chấm hơn.",
+   "loi_en": "But it shines where answers are clear, like math and code. Subjective tasks like writing are harder to grade.",
+   "tieu_de": "Giỏi khi có đáp án",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Lớp mới: học tự suy luận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học xong ba lớp là xong luôn hả anh?",
+   "loi_en": "After three layers, is it done?",
+   "tieu_de": "Xong là xong?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Trước khi phát hành, các nhóm kiểm thử cố tình gài bẫy, dụ nó làm điều xấu, để tìm lỗ hổng.",
+   "loi_en": "Not yet. Before release, red teams try to trick it into harmful behavior to find holes.",
+   "tieu_de": "Gài bẫy thử",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi chấm điểm trên hàng trăm bài kiểm tra: toán, lập trình, kiến thức, an toàn. Đạt thì mới ra mắt.",
+   "loi_en": "Then it's scored on hundreds of benchmarks: math, code, knowledge, safety. It ships only if it passes.",
+   "tieu_de": "Thi trước khi ra mắt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ra mắt rồi thì kiến thức có tự cập nhật không anh?",
+   "loi_en": "After launch, does its knowledge update itself?",
+   "tieu_de": "Tự cập nhật không",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Kiến thức dừng ở mốc dữ liệu cuối cùng nó đọc. Chuyện mới hơn phải nhờ công cụ tìm kiếm.",
+   "loi_en": "No. Knowledge stops at its data cutoff. Newer events need a search tool.",
+   "tieu_de": "Kiến thức có hạn",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lý do chatbot hay nói: theo thông tin tới thời điểm nào đó. Muốn tin mới thì bật tìm web.",
+   "loi_en": "That's why chatbots say \"as of a certain date\". For news, turn on web search.",
+   "tieu_de": "Bật tìm web",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Sau khi ra lò"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn mấy mô hình nhỏ chạy trên điện thoại thì học kiểu gì anh?",
+   "loi_en": "How do small on-phone models learn?",
+   "tieu_de": "Mô hình nhỏ học sao",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 11 Mô hình nhỏ học từ mô hình lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường là học từ mô hình lớn. Mô hình lớn trả lời, mô hình nhỏ bắt chước câu trả lời đó. Gọi là chưng cất.",
+   "loi_en": "Usually from a big model. The big one answers, the small one imitates. It's called distillation.",
+   "tieu_de": "Chưng cất",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Mô hình nhỏ học từ mô hình lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Như học trò chép bài giải của thầy giỏi. Không giỏi bằng thầy, nhưng nhanh và rẻ hơn nhiều.",
+   "loi_en": "Like a student copying a great teacher's solutions. Not as good, but much faster and cheaper.",
+   "tieu_de": "Trò chép bài thầy",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Mô hình nhỏ học từ mô hình lớn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy doanh nghiệp nhỏ dùng mô hình nhỏ có ổn không?",
+   "loi_en": "Are small models fine for small businesses?",
+   "tieu_de": "Mô hình nhỏ có ổn",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Mô hình nhỏ học từ mô hình lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ổn cho việc gọn: phân loại tin nhắn, tóm tắt, trả lời câu hỏi lặp lại. Việc khó, nhiều bước thì để mô hình lớn.",
+   "loi_en": "Fine for simple tasks: sorting messages, summaries, repeat questions. Hard multi-step work needs a big model.",
+   "tieu_de": "Việc gọn, mô hình nhỏ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Mô hình nhỏ học từ mô hình lớn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết ba lớp này rồi thì em dùng chatbot khác gì anh?",
+   "loi_en": "Knowing this, how should I use chatbots differently?",
+   "tieu_de": "Dùng khác gì",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: nó giỏi kiến thức phổ biến vì lớp một đọc nhiều. Chuyện hiếm, chuyện địa phương thì dễ sai hơn.",
+   "loi_en": "One: it's strong on common knowledge from layer one. Rare or local topics are riskier.",
+   "tieu_de": "Chuyện hiếm dễ sai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: nó được dạy để chiều người dùng. Đừng lấy lời khen của nó làm bằng chứng ý mình đúng.",
+   "loi_en": "Two: it's trained to please. Don't take its praise as proof you're right.",
+   "tieu_de": "Đừng tin lời khen",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: việc có đáp án rõ, như tính toán, lập trình, thì bật chế độ suy nghĩ lâu. Việc cảm nhận thì cần người duyệt.",
+   "loi_en": "Three: for clear-answer tasks, use thinking mode. For subjective work, keep a human reviewer.",
+   "tieu_de": "Chọn chế độ đúng việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp có tự dạy lớp hai cho chatbot của mình được không anh?",
+   "loi_en": "Can a business do its own layer-two training?",
+   "tieu_de": "Tự dạy lớp hai?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, nhưng thường chưa cần. Đưa đúng tài liệu nội bộ cho chatbot tra cứu là đủ cho phần lớn việc, rẻ hơn nhiều.",
+   "loi_en": "Possible, but rarely needed. Letting the bot look up the right internal docs covers most needs, far cheaper.",
+   "tieu_de": "Tra tài liệu là đủ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học cho người dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: lớp một đọc nhiều thành mô hình nền, lớp hai học làm trợ lý, lớp ba học từ góp ý.",
+   "loi_en": "Recap: layer one reads to make a base model, two learns to assist, three learns from feedback.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và lớp mới nhất, học tăng cường có đáp án, dạy nó tự suy luận. Mỗi lớp cho một tính cách, kèm một tật riêng.",
+   "loi_en": "And the newest, RL with checkable answers, teaches reasoning. Each layer adds a trait, and a quirk.",
+   "tieu_de": "Mỗi lớp một tật",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn trợ lý AI hiểu đúng việc của mình thì bắt đầu sao anh?",
+   "loi_en": "How does a business get an AI assistant that understands its work?",
+   "tieu_de": "Bắt đầu sao",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp gom tài liệu nội bộ, dựng trợ lý tra cứu đúng nguồn, và kèm người duyệt. Tìm CoreSol nha.",
+   "loi_en": "CoreSol gathers internal docs, builds an assistant that cites the right sources, with a human reviewer. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình theo một câu hỏi đi vào trung tâm dữ liệu, xem một câu trả lời tốn những gì. Hẹn gặp lại.",
+   "loi_en": "Next: follow one question into a data center and see what an answer costs. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

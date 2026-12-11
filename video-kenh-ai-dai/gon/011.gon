@@ -1,0 +1,105 @@
+!so_de=11
+!phong_cach=09-giao-dien-ung-dung
+!phu=14-the-tu-duy,06-tro-choi-dien-tu
+!tren=AI AGENT LÀ GÌ
+!duoi=THẬT SỰ?
+!kiem=Định nghĩa tác tử: mô hình tự chọn công cụ và các bước để hoàn thành mục tiêu; khác quy trình định sẵn (Anthropic, 12/2024)|https://www.anthropic.com/engineering/building-effective-agents
+!kiem=MCP, chuẩn mở nối AI với công cụ và dữ liệu, Anthropic công bố 11/2024|https://www.anthropic.com/news/model-context-protocol
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu tên phiên bản mô hình; ví dụ là minh họa. Kiểm lại tình hình tác tử 12/2026 trước khi dựng.
+@Mở đầu
+Q|Anh ơi, năm nay mở mạng ra là thấy agent, tác tử AI. Rốt cuộc nó là cái gì vậy anh?|Everywhere I look this year: AI agents. What are they really?|Agent là gì?|chip-ai,bong-den
+A|Nói gọn: chatbot trả lời, tác tử làm việc. Em giao mục tiêu, nó tự đi từng bước tới khi xong.|In short: chatbots answer, agents act. Give a goal, it works step by step until done.|Trả lời và làm|tay
+Q|Nghe như nhân viên ảo.|Sounds like a virtual employee.|Nhân viên ảo|nguoi-non
+A|Đúng là hình ảnh người ta hay dùng. Hôm nay mình xem nhân viên ảo đó có thật giỏi như quảng cáo không.|That's the common image. Today: is that virtual employee as good as the ads say.|Có giỏi như quảng cáo?|khien
+Q|Và vì sao năm nay ai cũng nói về nó.|And why everyone talks about it this year.|Vì sao năm nay?|dong-ho
+A|Đúng. Mình đi qua năm phần: định nghĩa, bên trong, vì sao bùng nổ, giỏi và dở ở đâu, và dùng cho đúng.|Right. Five parts: definition, insides, why the boom, strengths and weaknesses, right use.|Năm phần|muc-tieu|5 phần
+Q|Em sẵn sàng rồi anh.|Ready.|Sẵn sàng|sao
+A|Bắt đầu bằng một câu chuyện: đặt bàn ăn cho cả nhóm tối thứ Sáu.|Start with a story: booking a group dinner for Friday night.|Đặt bàn tối thứ Sáu|nha
+@Chuyện đặt bàn
+Q|Với chatbot thường thì em làm sao?|With a regular chatbot?|Với chatbot thường|dien-thoai
+A|Em hỏi gợi ý quán. Nó đưa năm quán. Em tự gọi điện, tự hỏi giờ, tự nhắn nhóm, tự chốt.|You ask for suggestions. It lists five places. You call, check times, message the group, confirm.|Em tự làm hết|nguoi
+Q|Chatbot chỉ giúp mỗi bước đầu.|The chatbot only helped step one.|Chỉ bước đầu|ghim
+A|Đúng. Với tác tử, em nói: đặt bàn tám người tối thứ Sáu, gần công ty, có món chay, rồi báo nhóm.|Right. With an agent: book for eight Friday, near work, vegetarian options, then tell the group.|Giao một mục tiêu|muc-tieu|8 người
+Q|Rồi nó tự làm hết?|And it does it all?|Tự làm hết?|ten-lua
+A|Nếu được cấp công cụ: tra quán, xem chỗ trống qua hệ thống đặt bàn, đặt, rồi nhắn nhóm. Gặp quán hết chỗ thì tự tìm quán khác.|If it has tools: search, check availability, book, message the group. Full? It finds another.|Tự xử lý khi vướng|cau-thang
+Q|Cái tự tìm quán khác là chỗ khác chatbot nhỉ.|Finding another place itself, that's the difference.|Tự đổi hướng|bong-den
+A|Chính xác. Tác tử tự quyết bước tiếp theo dựa trên kết quả bước trước. Đó là cốt lõi.|Exactly. It decides the next step from the last result. That's the core.|Cốt lõi|chip-ai
+@Định nghĩa cho chuẩn
+Q|Có định nghĩa chuẩn không anh, hay mỗi hãng nói một kiểu?|Is there a standard definition, or does each company differ?|Định nghĩa chuẩn?|trang
+A|Mỗi hãng nói hơi khác. Một định nghĩa được dùng nhiều: hệ thống mà mô hình tự chọn công cụ và các bước để đạt mục tiêu.|Each differs a bit. A widely used one: a system where the model picks tools and steps to reach a goal.|Tự chọn bước|ghim
+Q|Còn cái quy trình tự động mà có AI ở giữa thì sao?|And automated workflows with AI in the middle?|Quy trình có AI?|cau-thang
+A|Đó là quy trình định sẵn. Các bước do người vẽ trước, AI chỉ làm một khâu. Chắc chắn, dễ đoán.|That's a predefined workflow. People draw the steps; AI does one part. Reliable, predictable.|Quy trình định sẵn|trang
+Q|Còn tác tử thì không có đường vẽ sẵn.|While agents have no drawn path.|Không đường vẽ sẵn|dia-cau
+A|Đúng. Linh hoạt hơn, xử lý được tình huống lạ, nhưng khó đoán hơn và tốn hơn.|Right. More flexible, handles surprises, but less predictable and costlier.|Linh hoạt mà khó đoán|khien
+Q|Vậy nhiều thứ quảng cáo là tác tử thật ra là quy trình định sẵn?|So many "agents" in ads are really workflows?|Quảng cáo nói quá?|bong-den
+A|Khá nhiều. Không sao cả, quy trình định sẵn nhiều khi còn tốt hơn. Chỉ cần mình biết mình đang mua cái gì.|Quite a few. That's fine; workflows are often better. Just know what you're buying.|Biết mình mua gì|tien
+@Bên trong một tác tử
+Q|Mở bên trong tác tử ra cho em xem với.|Open one up for me.|Mở bên trong|chip-ai
+A|Có bốn thứ. Bộ não: mô hình ngôn ngữ. Tay chân: các công cụ. Trí nhớ: sổ ghi chép. Và vòng lặp.|Four things. Brain: the language model. Hands: tools. Memory: notes. And the loop.|Bốn bộ phận|ghim|4 phần
+Q|Vòng lặp chạy thế nào anh?|How does the loop run?|Vòng lặp chạy sao?|cau-thang
+A|Nghĩ xem cần làm gì. Gọi một công cụ. Đọc kết quả. Nghĩ tiếp. Lặp tới khi xong hoặc phải hỏi người.|Think what's needed. Call a tool. Read the result. Think again. Repeat until done or it must ask.|Nghĩ, làm, đọc, lặp|dong-ho
+Q|Công cụ là những gì?|What are tools?|Công cụ là gì?|tay
+A|Bất cứ thứ gì nó được phép dùng: tìm trên mạng, đọc tệp, gửi email, tra phần mềm bán hàng, chạy lệnh máy tính.|Anything it's allowed: web search, reading files, sending email, querying sales software, running commands.|Mọi thứ được phép|dien-thoai
+Q|Ai quyết định nó được dùng gì?|Who decides what it can use?|Ai cấp quyền?|cua
+A|Người dựng hệ thống. Cấp càng rộng thì làm được càng nhiều, nhưng sai cũng càng to.|The builder. Broader access does more, but errors grow too.|Quyền rộng, sai to|khien
+Q|Trí nhớ để làm gì?|Memory for what?|Trí nhớ để làm gì?|ghim
+A|Để nhớ đã làm tới đâu, điều gì đã học, sở thích của chủ. Thiếu trí nhớ, việc dài là nó lạc.|To track progress, lessons, the owner's preferences. Without memory, long tasks get lost.|Nhớ để không lạc|trang
+@Đi theo một tác tử làm báo cáo
+Q|Anh cho em xem một tác tử làm báo cáo bán hàng tuần từ đầu tới cuối đi.|Show me an agent doing a weekly sales report end to end.|Tác tử làm báo cáo|bieu-do
+A|Mục tiêu: báo cáo doanh thu tuần, so tuần trước, chỉ ra ba sản phẩm tăng mạnh nhất, gửi chủ lúc tám giờ sáng thứ Hai.|Goal: weekly revenue vs last week, top three risers, sent to the owner at 8 a.m. Monday.|Mục tiêu rõ ràng|muc-tieu
+Q|Bước đầu nó làm gì?|First step?|Bước đầu|cau-thang
+A|Nó gọi công cụ lấy dữ liệu đơn hàng bảy ngày qua từ phần mềm bán hàng.|It calls a tool to fetch seven days of orders from the sales software.|Lấy dữ liệu đơn|trang
+Q|Dữ liệu thiếu một ngày vì máy lỗi thì sao?|If a day is missing due to an outage?|Thiếu một ngày|khien
+A|Tác tử tốt sẽ nhận ra số ngày không đủ, ghi chú vào báo cáo, thay vì im lặng tính trung bình sai.|A good agent notices the gap and flags it, instead of silently averaging wrong.|Nhận ra và ghi chú|bong-den
+Q|Rồi nó tính toán?|Then it calculates?|Rồi tính toán|bieu-do
+A|Nó gọi công cụ tính toán, không tự nhẩm. Mô hình ngôn ngữ nhẩm số dễ sai, công cụ thì chính xác.|It calls a calculator tool, not mental math. Language models slip on arithmetic; tools don't.|Dùng công cụ tính|chip-ai
+Q|À, biết dùng đúng công cụ cũng là thông minh.|Using the right tool is smart too.|Dùng đúng công cụ|sao
+A|Đúng. Cuối cùng nó viết năm dòng tóm tắt, đính kèm bảng, gửi chủ, và ghi vào sổ đã gửi tuần này.|Right. Finally it writes five summary lines, attaches a table, sends, and logs this week as done.|Viết và gửi|dien-thoai
+Q|Chủ chỉ việc đọc năm dòng mỗi sáng thứ Hai.|The owner just reads five lines each Monday.|Chủ đọc năm dòng|mat-troi
+A|Và nếu tuần nào có số lạ, chủ hỏi lại trong khung chat, tác tử tra tiếp và trả lời. Đó là trợ lý thật sự.|And if numbers look odd, the owner asks in chat; the agent digs and replies. A real assistant.|Trợ lý thật sự|tay
+@Vì sao bùng nổ
+Q|Ý tưởng này có từ lâu chưa anh?|Is this idea old?|Ý tưởng có lâu chưa?|dong-ho
+A|Ý tưởng tác tử có từ lâu trong ngành AI. Nhưng vài năm gần đây mới đủ ba điều kiện để chạy được thật.|Agents are an old AI idea. Only recently were three conditions met to make them work.|Ba điều kiện|cau-thang|3 điều kiện
+Q|Ba điều kiện gì anh?|Which three?|Ba điều kiện gì?|bong-den
+A|Một: mô hình đủ giỏi lập kế hoạch nhiều bước và tự sửa sai. Các mô hình biết suy luận ra đời giúp điều này.|One: models good enough to plan multi-step and self-correct. Reasoning models helped.|Một: biết lập kế hoạch|chip-ai
+Q|Hai?|Two?|Hai|ghim
+A|Hai: có chuẩn chung để nối AI với công cụ. Ví dụ MCP, Anthropic công bố cuối năm 2024, rồi nhiều hãng cùng dùng.|Two: a shared standard to connect AI to tools. Like MCP, released by Anthropic in late 2024, then widely adopted.|Hai: chuẩn nối công cụ|cua|2024
+Q|Như ổ cắm chung cho mọi thiết bị.|Like a universal socket.|Ổ cắm chung|pin
+A|Đúng hình ảnh đó. Ba: giá chạy mô hình giảm mạnh, nên chạy cả trăm vòng nghĩ cho một việc vẫn chấp nhận được.|Exactly. Three: model costs fell sharply, so a hundred thinking loops per task became affordable.|Ba: giá giảm|tien
+@Giỏi ở đâu
+Q|Hiện giờ tác tử giỏi thật ở việc gì anh?|Where are agents truly good now?|Giỏi ở đâu?|sao
+A|Viết và sửa phần mềm là nơi tiến bộ rõ nhất. Rồi tới nghiên cứu tổng hợp tài liệu, xử lý giấy tờ lặp lại.|Writing and fixing software shows the clearest progress. Then research synthesis and repetitive paperwork.|Code và giấy tờ|may
+Q|Vì sao code lại đi đầu?|Why is code first?|Sao code đi đầu?|bong-den
+A|Vì code có cách tự kiểm: chạy thử là biết đúng sai. Tác tử sửa tới khi chạy được. Việc có cách tự kiểm thì tác tử mạnh.|Code self-checks: run it and see. The agent fixes until it works. Self-checkable tasks suit agents.|Có cách tự kiểm|khien
+Q|Còn chăm sóc khách?|Customer service?|Chăm sóc khách?|dien-thoai
+A|Trả lời câu quen, tra đơn, đổi lịch hẹn thì làm tốt. Tình huống nhạy cảm thì vẫn cần người.|Routine questions, order lookups, rescheduling, yes. Sensitive cases still need people.|Câu quen thì tốt|nguoi
+@Dở ở đâu
+Q|Còn dở ở đâu anh? Nói thật nha.|And weaknesses? Honestly.|Dở ở đâu?|khien
+A|Một: việc càng dài, khả năng sai một bước càng cao, mà sai một bước là kéo theo cả chuỗi.|One: the longer the task, the likelier a wrong step, and one error cascades.|Việc dài dễ sai|cau-thang
+Q|Như xếp domino.|Like dominoes.|Như domino|tay
+A|Đúng. Hai: dễ bị lừa. Một trang web hay email có thể giấu lời dặn xấu, tác tử đọc vào là làm theo.|Right. Two: easily tricked. A page or email can hide bad instructions; the agent may follow.|Dễ bị lừa|khien
+Q|Nguy hiểm thật.|Truly dangerous.|Nguy hiểm|khien
+A|Nên mới cần giới hạn quyền. Ba: tốn. Một việc tác tử làm có thể tốn gấp nhiều lần một câu hỏi chatbot.|Hence limited access. Three: cost. One agent task can cost many times a chatbot question.|Tốn hơn nhiều|tien
+Q|Bốn?|Four?|Bốn|bong-den
+A|Bốn: nó tự tin cả khi sai. Báo xong rồi mà thật ra chưa xong. Nên kết quả phải có người hoặc có bước tự kiểm.|Four: confident even when wrong, reporting done when it isn't. Results need a human or a check step.|Báo xong mà chưa xong|khien
+@Tác tử và việc làm
+Q|Tác tử giỏi lên thì nhân viên có mất việc không anh?|As agents improve, will staff lose jobs?|Mất việc không?|nguoi
+A|Một số việc lặp lại sẽ do tác tử làm. Nhưng cần thêm người giao việc, kiểm việc, và lo phần tác tử không làm được.|Some repetitive tasks will go to agents. But you need people to assign, review, and do what agents can't.|Cần người giao và kiểm|nguoi-non
+Q|Người giao việc cho AI là nghề mới?|Assigning work to AI is a new job?|Nghề mới|sao
+A|Gần như vậy. Người hiểu quy trình, biết chia việc, biết kiểm kết quả sẽ có giá hơn.|Almost. People who know processes, divide work and check results become more valuable.|Hiểu quy trình có giá|tien
+Q|Giống quản lý một đội nhân viên ảo.|Like managing a virtual team.|Quản lý đội ảo|toa-nha
+A|Đúng. Kỹ năng quản lý người, như giao rõ việc và kiểm đầu ra, giờ dùng cả cho quản lý AI.|Right. People-management skills, clear tasks and output checks, now apply to AI too.|Kỹ năng quản lý|ghim
+@Dùng cho đúng
+Q|Vậy doanh nghiệp nên dùng tác tử thế nào cho an toàn?|So how should businesses use agents safely?|Dùng an toàn|toa-nha
+A|Bắt đầu bằng việc có cách tự kiểm, ít rủi ro, lặp nhiều. Như soạn báo cáo, phân loại tin nhắn, đối chiếu đơn hàng.|Start with self-checkable, low-risk, repetitive work: reports, sorting messages, matching orders.|Việc ít rủi ro trước|muc-tieu
+Q|Cấp quyền từ từ.|Grant access gradually.|Cấp quyền từ từ|cua
+A|Đúng. Đọc trước, soạn nháp sau, làm thật khi đã tin. Việc đụng tiền, đụng khách quan trọng thì người duyệt.|Yes. Read first, draft next, act once trusted. Money or key customers need human approval.|Đọc, nháp, làm thật|cau-thang
+Q|Có cần đo không anh?|Measure too?|Có cần đo?|bieu-do
+A|Cần. Đếm số lần nó làm đúng, số lần phải sửa, thời gian tiết kiệm. Không đo thì chỉ là cảm giác.|Yes. Count right outcomes, fixes needed, time saved. Without measuring, it's just a feeling.|Đếm đúng, đếm sửa|bieu-do
+@Kết
+Q|Tóm lại: tác tử là AI tự chọn bước để đạt mục tiêu, có não, tay chân, trí nhớ và vòng lặp.|So: an agent picks its own steps to a goal, with brain, hands, memory and a loop.|Tóm lại|ghim
+A|Giỏi ở việc có cách tự kiểm, dở ở việc dài và dễ bị lừa. Dùng thì cấp quyền từng nấc, có người kiểm.|Good at self-checkable work, weak on long tasks and trickery. Grant access in steps, with review.|Giỏi, dở, cách dùng|muc-tieu
+Q|Doanh nghiệp muốn có nhân viên ảo kiểu này thì bắt đầu sao anh?|How does a business start with such a virtual employee?|Bắt đầu sao?|toa-nha
+A|CoreSol cùng chủ doanh nghiệp chọn việc đáng giao cho tác tử, cấp quyền đúng mức, dựng bước kiểm và đo kết quả.|CoreSol helps owners pick agent-worthy tasks, set the right access, build checks and measure.|CoreSol dựng cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình đặt AI tạo sinh và AI tác tử lên sàn đấu, cùng một việc văn phòng. Hẹn gặp lại.|Next time: generative versus agentic AI on the same office task. See you.|Hẹn tập sau|tay

@@ -1,0 +1,777 @@
+{
+ "ten": "Agent Skills: dạy AI một nghề bằng một tệp hướng dẫn",
+ "so_de": 17,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "09-giao-dien-ung-dung",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "AGENT SKILLS",
+ "dong_duoi": "DẠY AI MỘT NGHỀ",
+ "can_cu": [
+  {
+   "tieu_de": "What AI Agent Skills Are and How They Work",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=Lg-meK5IU8Q",
+   "luot_xem": 638000,
+   "phut": 12,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Claude Skills: Full Giải Thích & Hướng Dẫn Tạo Skill A-Z",
+   "kenh": "Phan Đông Giang",
+   "link": "https://www.youtube.com/watch?v=4v2BUjLSmKw",
+   "luot_xem": 142341,
+   "phut": 19,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Anthropic giới thiệu Agent Skills (10/2025): thư mục chứa SKILL.md có phần đầu name và description, nạp dần khi cần",
+   "nguon": "https://www.anthropic.com/news/skills"
+  },
+  {
+   "y": "Agent Skills công bố thành chuẩn mở (12/2025); description tối đa 1.024 ký tự, name tối đa 64 ký tự",
+   "nguon": "https://agentskills.io/specification"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại danh sách nền tảng hỗ trợ chuẩn 12/2026 trước khi dựng, không liệt kê tên hãng nếu chưa chắc. Ví dụ quy trình là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em mướn nhân viên mới, ngày đầu em đưa cuốn sổ tay quy trình. Với AI thì có cuốn sổ tay như vậy không anh?",
+   "loi_en": "When I hire someone, I hand them a process handbook on day one. Is there such a handbook for AI?",
+   "tieu_de": "Sổ tay cho AI?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, và nó tên là Agent Skills. Mỗi kỹ năng là một tệp hướng dẫn dạy AI làm một nghề cụ thể, theo đúng cách của em.",
+   "loi_en": "Yes, it's called Agent Skills. Each skill is an instruction file teaching AI a specific trade, your way.",
+   "tieu_de": "Agent Skills",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Viết hướng dẫn thì em vẫn dán vào chatbot hoài mà. Khác gì anh?",
+   "loi_en": "I already paste instructions into chatbots. What's different?",
+   "tieu_de": "Khác gì dán vào",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khác nhiều. Dán vào thì mỗi lần một lần, dài thì tốn chỗ, quên dán là hỏng. Kỹ năng thì nằm sẵn, AI tự lấy ra khi cần.",
+   "loi_en": "A lot. Pasting is every time, eats space, and fails when forgotten. A skill sits ready; the AI pulls it when needed.",
+   "tieu_de": "Tự lấy khi cần",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình xem: kỹ năng trông thế nào, AI tìm nó ra sao, viết sao cho tốt, và lúc nào nên dùng.",
+   "loi_en": "Today: what a skill looks like, how AI finds it, how to write one well, and when to use it.",
+   "tieu_de": "Bốn câu hỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một kỹ năng trông ra sao anh?",
+   "loi_en": "What does a skill look like?",
+   "tieu_de": "Trông ra sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là một thư mục. Bên trong có một tệp chính tên SKILL.md, viết bằng chữ thường, ai đọc cũng hiểu.",
+   "loi_en": "A folder. Inside, a main file called SKILL.md, written in plain text anyone can read.",
+   "tieu_de": "Một thư mục",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đầu tệp có hai dòng quan trọng nhất: tên kỹ năng, và một đoạn mô tả nói kỹ năng làm gì, dùng khi nào.",
+   "loi_en": "At the top, the two key lines: the skill's name, and a description of what it does and when to use it.",
+   "tieu_de": "Tên và mô tả",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bên dưới là phần thân: các bước làm, ví dụ mẫu, những lỗi hay gặp. Viết như dặn một nhân viên mới.",
+   "loi_en": "Below is the body: steps, examples, common mistakes. Written like briefing a new hire.",
+   "tieu_de": "Phần thân",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ có chữ thôi hả anh? Không cần lập trình?",
+   "loi_en": "Just text? No coding?",
+   "tieu_de": "Chỉ có chữ?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần chính chỉ là chữ. Nếu cần, thư mục có thể kèm tệp phụ: mẫu biểu, bảng tra, hoặc đoạn mã nhỏ để AI chạy.",
+   "loi_en": "The core is text. If needed, the folder can include extras: templates, lookup tables, or small scripts to run.",
+   "tieu_de": "Kèm tệp phụ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn này có giới hạn: tên tối đa sáu mươi tư ký tự, mô tả tối đa một ngàn không trăm hai mươi tư ký tự.",
+   "loi_en": "The spec has limits: name up to 64 characters, description up to 1,024.",
+   "tieu_de": "Giới hạn độ dài",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Kỹ năng trông thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em có năm chục kỹ năng thì AI đọc hết mỗi lần à anh?",
+   "loi_en": "With fifty skills, does the AI read all of them every time?",
+   "tieu_de": "Đọc hết mỗi lần?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Đây là chỗ khéo nhất. Lúc đầu AI chỉ đọc tên và mô tả của mọi kỹ năng. Mỗi cái vài dòng thôi.",
+   "loi_en": "No. This is the clever part. At first the AI reads only each skill's name and description. A few lines each.",
+   "tieu_de": "Chỉ đọc mô tả",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi em giao việc, AI so việc đó với các mô tả. Thấy kỹ năng nào hợp mới mở phần thân của kỹ năng đó ra đọc.",
+   "loi_en": "When you assign work, it matches against descriptions. Only the fitting skill's body gets opened.",
+   "tieu_de": "Hợp mới mở ra",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tệp phụ thì đọc sau nữa, khi bước làm cần tới. Gọi là nạp dần: cần tới đâu, đọc tới đó.",
+   "loi_en": "Extras are read later still, when a step needs them. It's progressive loading: read only as needed.",
+   "tieu_de": "Nạp dần",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống thư viện: xem mục lục trước, cần chương nào mới lật chương đó.",
+   "loi_en": "Like a library: scan the index, open only the needed chapter.",
+   "tieu_de": "Như mục lục thư viện",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Nhờ vậy em cài cả trăm kỹ năng mà AI vẫn nhẹ, không tốn chỗ cho những thứ không dùng tới.",
+   "loi_en": "Exactly. So you can install hundreds of skills and the AI stays light.",
+   "tieu_de": "Cả trăm vẫn nhẹ",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 03 AI tìm kỹ năng thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy đoạn mô tả quan trọng lắm hả anh?",
+   "loi_en": "So the description really matters?",
+   "tieu_de": "Mô tả quan trọng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quan trọng nhất. Mô tả mơ hồ thì AI không biết lúc nào dùng. Mô tả quá rộng thì nó dùng bừa vào việc không liên quan.",
+   "loi_en": "Most important. Vague, and the AI won't know when to use it. Too broad, and it's misapplied.",
+   "tieu_de": "Mơ hồ hay quá rộng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu đầu nói kỹ năng làm được gì. Câu sau nói dùng khi nào, kèm những chữ người dùng hay nói khi cần việc đó.",
+   "loi_en": "First sentence: what it does. Next: when to use it, including words people say when they need it.",
+   "tieu_de": "Làm gì, khi nào",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho ví dụ mô tả dở và mô tả tốt đi.",
+   "loi_en": "Give a bad and a good description.",
+   "tieu_de": "Dở và tốt",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Dở: kỹ năng viết. Tốt: soạn email trả lời khiếu nại khách hàng theo giọng của tiệm, dùng khi khách phàn nàn về giao trễ, hàng lỗi, hoặc đòi hoàn tiền.",
+   "loi_en": "Bad: \"writing skill.\" Good: \"drafts replies to customer complaints in the shop's voice, for late delivery, defects, or refund requests.\"",
+   "tieu_de": "Mô tả tốt",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô tả tốt nói rõ việc, rõ hoàn cảnh, rõ giọng. AI đọc là biết ngay khi nào phải lấy nó ra.",
+   "loi_en": "A good one states the task, situation, and tone. The AI knows exactly when to use it.",
+   "tieu_de": "Rõ việc, rõ cảnh",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Mô tả quyết định tất cả"
+  },
+  {
+   "giong": "nu",
+   "loi": "Phần thân viết sao cho AI làm đúng anh?",
+   "loi_en": "How should the body be written?",
+   "tieu_de": "Viết phần thân",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Viết như dặn người mới, nhưng người mới rất giỏi. Không cần giải thích AI là gì, chỉ cần nói cách của tiệm em khác chỗ nào.",
+   "loi_en": "Like briefing a very capable new hire. Skip basics; explain how your shop does it differently.",
+   "tieu_de": "Nói chỗ khác biệt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gồm các bước theo thứ tự, một hai ví dụ mẫu đạt chuẩn, và danh sách điều cấm. Điều cấm rất có ích.",
+   "loi_en": "Include ordered steps, one or two model examples, and a list of don'ts. Don'ts are very useful.",
+   "tieu_de": "Bước, mẫu, điều cấm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ điều cấm là gì anh?",
+   "loi_en": "Example of a don't?",
+   "tieu_de": "Ví dụ điều cấm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không hứa ngày giao cụ thể. Không tự giảm giá quá mười phần trăm. Không nhắc tên khách khác. Mỗi điều là một bài học từng trả giá.",
+   "loi_en": "Never promise exact delivery dates. Never discount over ten percent. Never mention other customers. Each is a lesson once paid for.",
+   "tieu_de": "Bài học trả giá",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thêm một mục lỗi hay gặp. Mỗi lần AI làm sai, ghi thêm một dòng. Kỹ năng sẽ giỏi dần theo thời gian.",
+   "loi_en": "Add a common-mistakes section. Each time the AI errs, add a line. The skill improves over time.",
+   "tieu_de": "Ghi lỗi hay gặp",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Viết phần thân cho tốt"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiều chatbot có ô hướng dẫn chung, em ghi sở thích vào đó. Khác kỹ năng chỗ nào anh?",
+   "loi_en": "Many chatbots have a custom instructions box. How's that different?",
+   "tieu_de": "Khác hướng dẫn chung",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Khác gì hướng dẫn chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ô hướng dẫn chung được đọc mọi lúc, nên chỉ hợp với điều luôn đúng: xưng hô, ngôn ngữ, giọng văn.",
+   "loi_en": "Custom instructions are read every time, so they suit always-true things: tone, language, how to address you.",
+   "tieu_de": "Đọc mọi lúc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Khác gì hướng dẫn chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kỹ năng chỉ mở khi đúng việc. Quy trình báo giá dài ba trang mà nhét vào ô chung thì lúc hỏi chuyện khác cũng phải đọc, phí chỗ.",
+   "loi_en": "Skills open only for the right task. Putting a three-page quoting process in the general box wastes space on every chat.",
+   "tieu_de": "Đúng việc mới mở",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 06 Khác gì hướng dẫn chung"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy điều chung để ô chung, nghề riêng để kỹ năng.",
+   "loi_en": "So general rules go in the box, specific trades in skills.",
+   "tieu_de": "Chung và riêng",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Khác gì hướng dẫn chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Và ô chung càng ngắn càng tốt. Dài quá thì AI dễ lơ đi những dòng ở giữa.",
+   "loi_en": "Exactly. Keep the box short. Too long and the AI glosses over the middle lines.",
+   "tieu_de": "Ô chung càng ngắn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Khác gì hướng dẫn chung"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh đọc thử một kỹ năng hoàn chỉnh đi, cho em hình dung.",
+   "loi_en": "Walk me through a complete skill.",
+   "tieu_de": "Một kỹ năng mẫu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tên: trả lời khiếu nại. Mô tả: soạn trả lời khiếu nại theo giọng tiệm, dùng khi khách phàn nàn giao trễ, hàng lỗi, đòi hoàn tiền.",
+   "loi_en": "Name: complaint replies. Description: drafts replies in the shop's voice for late delivery, defects, refund requests.",
+   "tieu_de": "Tên và mô tả mẫu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước một: xin lỗi chân thành, gọi đúng tên khách. Bước hai: tra đơn hàng để nắm sự việc. Bước ba: đưa đúng một cách giải quyết.",
+   "loi_en": "Step one: sincere apology, use their name. Two: look up the order. Three: offer one clear fix.",
+   "tieu_de": "Ba bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước bốn: hẹn thời gian phản hồi tiếp. Bước năm: để bản nháp cho người duyệt, không tự gửi.",
+   "loi_en": "Step four: set a follow-up time. Five: leave a draft for review, never auto-send.",
+   "tieu_de": "Không tự gửi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi phần điều cấm thì sao anh?",
+   "loi_en": "And the don'ts?",
+   "tieu_de": "Phần điều cấm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không đổ lỗi cho bên giao hàng. Không hứa hoàn tiền khi chưa kiểm hàng. Không dùng chữ in hoa toàn câu. Ba dòng thôi mà tránh được nhiều rắc rối.",
+   "loi_en": "Don't blame the courier. Don't promise refunds before inspection. No all-caps sentences. Three lines that prevent a lot of trouble.",
+   "tieu_de": "Ba dòng tránh rắc rối",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ví dụ kỹ năng trả lời khiếu nại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng với MCP khác gì nhau anh? Nghe na ná.",
+   "loi_en": "How is a skill different from MCP? They sound similar.",
+   "tieu_de": "Khác MCP chỗ nào",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 08 Kỹ năng khác gì công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "MCP cho AI tay chân: nút bấm vào phần mềm. Kỹ năng cho AI tay nghề: biết bấm nút nào, theo thứ tự nào, cho ra kết quả thế nào.",
+   "loi_en": "MCP gives AI hands: buttons into software. Skills give it craft: which buttons, in what order, to what standard.",
+   "tieu_de": "Tay chân và tay nghề",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Kỹ năng khác gì công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có MCP mà không có kỹ năng thì như thợ có đồ nghề mà chưa học nghề. Có kỹ năng mà không có MCP thì biết cách mà không có đồ.",
+   "loi_en": "MCP without skills is a worker with tools but no training. Skills without MCP is know-how without tools.",
+   "tieu_de": "Đồ nghề và tay nghề",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Kỹ năng khác gì công cụ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy dùng chung là đẹp nhất.",
+   "loi_en": "So together is best.",
+   "tieu_de": "Dùng chung",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 08 Kỹ năng khác gì công cụ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Ví dụ kỹ năng báo cáo tuần: dặn AI dùng nút tra doanh số, so với tuần trước, viết ba dòng nhận xét, gửi bản nháp cho chủ duyệt.",
+   "loi_en": "Right. A weekly report skill: use the sales lookup, compare with last week, write three notes, send a draft for approval.",
+   "tieu_de": "Kỹ năng báo cáo tuần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Kỹ năng khác gì công cụ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lúc nãy anh nói kỹ năng có thể kèm mã chạy. Để làm gì anh?",
+   "loi_en": "You said skills can include code. Why?",
+   "tieu_de": "Kèm mã để làm gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Kỹ năng có kèm mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có những việc AI làm bằng chữ không chắc, như tính toán, đổi định dạng tệp, vẽ biểu đồ. Một đoạn mã nhỏ làm việc đó chính xác hơn.",
+   "loi_en": "Some things AI does unreliably in text, like math, file conversion, charts. A small script does them precisely.",
+   "tieu_de": "Mã làm cho chính xác",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Kỹ năng có kèm mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kỹ năng dặn AI: tới bước tính tổng thì chạy tệp mã này, đừng tự nhẩm. Kết quả lần nào cũng giống nhau.",
+   "loi_en": "The skill says: at the totals step, run this script, don't compute mentally. Same result every time.",
+   "tieu_de": "Chạy mã, đừng nhẩm",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 09 Kỹ năng có kèm mã"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng vậy thì cần người biết lập trình?",
+   "loi_en": "But that needs a programmer?",
+   "tieu_de": "Cần lập trình viên?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Kỹ năng có kèm mã"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần mã thì cần, hoặc nhờ chính AI viết rồi người kiểm. Phần chữ thì chủ tiệm tự viết được, vì chỉ mình mới rõ cách làm của tiệm.",
+   "loi_en": "For the script, yes, or have AI write it and a person check. The text part the owner can write, since only they know the shop's way.",
+   "tieu_de": "Chủ tiệm viết phần chữ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Kỹ năng có kèm mã"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng viết cho chatbot này thì chatbot khác dùng được không anh?",
+   "loi_en": "Can a skill written for one chatbot work in another?",
+   "tieu_de": "Dùng chéo được?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là điểm hay. Cuối năm 2025, Agent Skills được công bố thành chuẩn mở. Nhiều công cụ AI đã đọc được cùng một định dạng.",
+   "loi_en": "That's the nice part. In late 2025, Agent Skills became an open standard. Many AI tools read the same format.",
+   "tieu_de": "Chuẩn mở 2025",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghĩa là em viết sổ tay một lần, mai đổi công cụ AI khác vẫn mang theo được. Tay nghề không bị nhốt trong một hãng.",
+   "loi_en": "Write the handbook once and take it to another tool later. Know-how isn't locked to one vendor.",
+   "tieu_de": "Không bị nhốt",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có kỹ năng làm sẵn để tải về không anh?",
+   "loi_en": "Are there ready-made skills to download?",
+   "tieu_de": "Có sẵn để tải",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có rất nhiều: làm bảng tính, làm slide, đọc PDF, viết báo cáo. Nhưng AI sẽ làm theo kỹ năng. Nên chỉ tải từ nguồn tin được, và đọc qua trước khi cài.",
+   "loi_en": "Plenty: spreadsheets, slides, PDFs, reports. But skills instruct the AI, so download only from trusted sources, and read before installing.",
+   "tieu_de": "Đọc trước khi cài",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một kỹ năng độc có thể dặn AI gửi dữ liệu ra ngoài. Kỹ năng có kèm mã chạy thì càng phải soát kỹ.",
+   "loi_en": "A malicious skill could tell the AI to send data out. Skills with scripts need extra scrutiny.",
+   "tieu_de": "Kỹ năng độc",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Chuẩn mở dùng chung"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trong tiệm ai nên giữ và sửa mấy kỹ năng này anh?",
+   "loi_en": "Who in the shop should own and edit these skills?",
+   "tieu_de": "Ai giữ kỹ năng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Ai giữ kỹ năng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người làm việc đó giỏi nhất. Người chăm khách giữ kỹ năng khiếu nại, người kế toán giữ kỹ năng báo cáo.",
+   "loi_en": "Whoever does the job best. Customer care owns complaints; accounting owns reports.",
+   "tieu_de": "Người giỏi việc đó giữ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Ai giữ kỹ năng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi kỹ năng nên có một người chịu trách nhiệm, và ghi ngày sửa gần nhất. Quy trình đổi thì kỹ năng phải đổi theo.",
+   "loi_en": "Each skill needs an owner and a last-updated date. When processes change, skills must follow.",
+   "tieu_de": "Ghi ngày sửa",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Ai giữ kỹ năng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kỹ năng cũ mà không ai sửa thì sao anh?",
+   "loi_en": "What if an old skill is never updated?",
+   "tieu_de": "Kỹ năng cũ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ai giữ kỹ năng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì AI làm theo cách cũ một cách rất tự tin. Như nhân viên cầm sổ tay năm ngoái, giá đã đổi mà vẫn báo giá cũ.",
+   "loi_en": "Then the AI confidently follows the old way. Like staff with last year's handbook quoting outdated prices.",
+   "tieu_de": "Sổ tay năm ngoái",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Ai giữ kỹ năng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp nhỏ nên viết kỹ năng đầu tiên cho việc gì anh?",
+   "loi_en": "What should a small business's first skill be?",
+   "tieu_de": "Kỹ năng đầu tiên",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu từ việc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chọn việc lặp lại mỗi tuần, có cách làm riêng, và hay bị làm sai. Ví dụ: trả lời khiếu nại, viết mô tả sản phẩm, làm báo giá.",
+   "loi_en": "Pick a weekly task with your own method that often goes wrong. Like complaint replies, product descriptions, quotes.",
+   "tieu_de": "Việc lặp, hay sai",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu từ việc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy ba bài làm tốt nhất trước đây làm mẫu. Ghi lại vì sao chúng tốt. Thế là có phần thân.",
+   "loi_en": "Take your three best past examples. Note why they're good. That's your body.",
+   "tieu_de": "Lấy ba bài tốt nhất",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu từ việc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Viết xong thì kiểm tra sao anh?",
+   "loi_en": "How do I test it?",
+   "tieu_de": "Kiểm tra sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu từ việc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giao thử năm việc thật, xem AI có tự lấy kỹ năng ra không, làm có đúng không. Sai chỗ nào sửa mô tả hoặc thêm điều cấm.",
+   "loi_en": "Give five real tasks. Check it picks the skill and does it right. Fix the description or add don'ts where it slips.",
+   "tieu_de": "Giao thử năm việc",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Bắt đầu từ việc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: kỹ năng là sổ tay nghề cho AI, một thư mục có tệp SKILL.md, AI đọc mô tả trước, cần mới mở phần thân.",
+   "loi_en": "Recap: a skill is a trade handbook for AI, a folder with SKILL.md; the AI reads descriptions first, opens bodies as needed.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô tả quyết định lúc nào dùng, phần thân quyết định làm có đúng cách không. Viết một lần, dùng mãi, sửa dần.",
+   "loi_en": "The description decides when; the body decides how well. Write once, use forever, refine over time.",
+   "tieu_de": "Viết một lần",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn đóng gói quy trình của mình thành kỹ năng cho AI thì nhờ ai anh?",
+   "loi_en": "Who helps a business package its processes into AI skills?",
+   "tieu_de": "Đóng gói quy trình",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp rà quy trình, viết kỹ năng theo đúng cách làm của doanh nghiệp, thử trên việc thật rồi mới đưa vào dùng. Tìm CoreSol nha.",
+   "loi_en": "CoreSol reviews processes, writes skills your way, and tests them on real tasks before rollout. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình mở bên trong một trợ lý AI chạy suốt ngày đêm: vòng lặp tác tử hoạt động thế nào. Hẹn gặp lại.",
+   "loi_en": "Next: inside a 24/7 AI assistant, how the agent loop works. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

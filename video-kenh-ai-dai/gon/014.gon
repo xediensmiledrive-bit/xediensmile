@@ -1,0 +1,119 @@
+!so_de=14
+!phong_cach=13-san-dau
+!phu=14-the-tu-duy,05-ban-ve-ky-thuat
+!tren=CÂU LỆNH, RAG
+!duoi=HAY TINH CHỈNH?
+!kiem=Hướng dẫn chọn giữa prompt, RAG và fine-tuning: thử prompt trước, RAG cho kiến thức, tinh chỉnh cho hành vi/định dạng|https://platform.openai.com/docs/guides/optimizing-llm-accuracy
+!kiem=RAG: Lewis và cộng sự, Facebook AI, 2020|https://arxiv.org/abs/2005.11401
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu giá tinh chỉnh (hay đổi).
+@Mở đầu
+Q|Anh ơi, em muốn AI hiểu đúng chuyện công ty em. Người thì bảo viết câu lệnh, người bảo RAG, người bảo tinh chỉnh.|I want AI to understand my company. Some say prompts, some RAG, some fine-tuning.|Ba lời khuyên|bong-den,nguoi
+A|Cả ba đều đúng, mỗi cái hợp một việc. Hôm nay mình cho ba cách lên sàn đấu.|All three are right for different jobs. Today they enter the ring.|Ba cách lên sàn|muc-tieu|3 cách
+Q|Em cần một hình ảnh dễ nhớ.|I need an easy picture.|Hình ảnh dễ nhớ|sao
+A|Hình dung em nhận một nhân viên mới. Có ba cách dạy họ.|Imagine a new hire. Three ways to teach them.|Dạy nhân viên mới|nguoi-non
+Q|Ba cách là gì anh?|What are they?|Ba cách dạy|trang
+A|Một: dặn kỹ trước mỗi việc. Hai: đưa họ tủ hồ sơ để tra. Ba: cho đi học một khóa dài để đổi thói quen.|One: brief them before each job. Two: give them a filing cabinet. Three: send them on a long course.|Dặn, tủ, khóa học|ghim
+Q|À, dặn là câu lệnh, tủ hồ sơ là RAG, khóa học là tinh chỉnh.|Ah: briefing is prompting, the cabinet is RAG, the course is fine-tuning.|Ba hình ảnh|muc-tieu
+A|Chuẩn. Mỗi cách tốn công khác nhau, hiệu quả khác nhau. Mình chấm từng hiệp.|Exactly. Each costs and delivers differently. Let's score each round.|Chấm từng hiệp|bieu-do
+@Góc một: câu lệnh
+Q|Góc thứ nhất: câu lệnh. Nó làm được gì?|Corner one: prompting. What can it do?|Góc 1: câu lệnh|trang
+A|Câu lệnh là lời dặn em gửi kèm mỗi lần hỏi: vai trò, giọng văn, luật, ví dụ mẫu.|The instructions you send each time: role, tone, rules, examples.|Lời dặn mỗi lần|dien-thoai
+Q|Ưu điểm lớn nhất?|Biggest strength?|Ưu điểm|sao
+A|Nhanh và rẻ. Sửa trong năm phút, thấy kết quả ngay, không cần kỹ sư.|Fast and cheap. Edit in five minutes, see results right away, no engineer needed.|Nhanh và rẻ|ten-lua
+Q|Nhược điểm thì sao?|Weakness?|Nhược điểm|khien
+A|Lời dặn có giới hạn độ dài. Không thể dán cả trăm trang tài liệu vào mỗi câu hỏi.|Instructions have length limits. You can't paste a hundred pages every time.|Giới hạn độ dài|trang
+Q|Với lại dán nhiều thì tốn tiền mỗi lần hỏi.|And pasting a lot costs money each time.|Tốn tiền mỗi lần|tien
+A|Đúng. Câu lệnh hợp với việc định hình cách trả lời, chứ không hợp chứa cả kho kiến thức.|Right. Prompts shape how it answers, not hold a whole knowledge base.|Định hình cách trả lời|muc-tieu
+Q|Khi nào chọn câu lệnh?|When to choose it?|Khi nào chọn?|bong-den
+A|Luôn bắt đầu từ đây. Các hãng AI đều khuyên: thử câu lệnh tốt trước, chưa đủ mới tính tiếp.|Always start here. AI makers advise: try a good prompt first, add more only if needed.|Luôn bắt đầu ở đây|cau-thang
+@Góc hai: RAG
+Q|Góc thứ hai: RAG. Chữ này dài dòng quá anh.|Corner two: RAG. Long acronym.|Góc 2: RAG|chip-ai
+A|Viết tắt của tạo sinh có tra cứu. Trước khi trả lời, AI tra tài liệu của em, lấy đoạn liên quan, rồi mới viết.|Retrieval augmented generation. Before answering, it searches your docs, pulls relevant bits, then writes.|Tra rồi mới viết|trang
+Q|Ai nghĩ ra cách này?|Who came up with it?|Ai nghĩ ra?|nguoi
+A|Tên RAG xuất hiện trong một nghiên cứu của Facebook AI năm 2020. Giờ thành cách phổ biến nhất ở doanh nghiệp.|The name comes from a 2020 Facebook AI paper. Now it's the most common approach in business.|Ra đời 2020|toa-nha|2020
+Q|Ưu điểm?|Strengths?|Ưu điểm|sao
+A|Kiến thức cập nhật được ngay. Đổi bảng giá hôm nay, chiều nay AI trả lời giá mới.|Knowledge updates instantly. Change prices today, AI answers with them this afternoon.|Cập nhật ngay|dong-ho
+Q|Còn gì nữa?|More?|Còn gì?|ghim
+A|Trả lời có nguồn: AI chỉ ra đoạn nào trong tài liệu nào. Người kiểm dễ, ít bịa hơn.|Answers with sources: which passage, which document. Easy to check, less invention.|Có nguồn|khien
+Q|Nhược điểm?|Weakness?|Nhược điểm|khien
+A|Tra sai đoạn thì trả lời sai. Tài liệu lộn xộn, cũ mới lẫn nhau thì AI cũng lộn xộn.|Wrong passage, wrong answer. Messy, mixed old and new docs make a messy AI.|Tra sai thì sai|bong-den
+Q|Vậy phần dọn tài liệu quan trọng lắm.|So cleaning docs matters a lot.|Dọn tài liệu|trang
+A|Quan trọng nhất. Tám phần công sức làm RAG là sắp xếp, dọn dẹp, cập nhật tài liệu.|Most important. Most of RAG work is organizing, cleaning, updating documents.|Phần lớn là dọn|tay
+Q|Khi nào chọn RAG?|When to pick RAG?|Khi nào chọn RAG?|muc-tieu
+A|Khi AI cần biết kiến thức riêng, nhiều, hay thay đổi: sản phẩm, chính sách, quy trình, hồ sơ khách.|When AI needs private, large, changing knowledge: products, policies, processes, records.|Kiến thức hay đổi|toa-nha
+@Bên trong RAG
+Q|Anh mở nắp RAG cho em xem nó chạy thế nào đi.|Open up RAG and show me how it runs.|Mở nắp RAG|chip-ai
+A|Bước một, cắt tài liệu thành đoạn nhỏ, mỗi đoạn vài trăm chữ, như xé sách thành từng phiếu.|Step one: cut documents into small chunks, like tearing a book into index cards.|Cắt thành phiếu|trang
+Q|Bước hai?|Two?|Bước 2|ghim
+A|Biến mỗi phiếu thành tọa độ nghĩa, cất vào một kho có thể tìm theo nghĩa.|Turn each card into meaning coordinates and store them in a searchable index.|Phiếu thành tọa độ|dia-cau
+Q|Bước ba là lúc khách hỏi?|Step three is when someone asks?|Bước 3: khách hỏi|dien-thoai
+A|Đúng. Câu hỏi cũng thành tọa độ, kho tìm ra vài phiếu gần nghĩa nhất.|Yes. The question becomes coordinates; the index finds the nearest cards.|Tìm phiếu gần nhất|muc-tieu
+Q|Rồi bước bốn, AI đọc mấy phiếu đó và viết câu trả lời.|Then step four, AI reads them and answers.|Bước 4: đọc và viết|tay
+A|Chuẩn. Và kèm luôn phiếu nào làm nguồn, để người kiểm bấm vào xem.|Exactly. Plus which cards were the source, for checking.|Kèm nguồn|khien
+Q|Phiếu cắt to quá hay nhỏ quá thì sao?|What if cards are too big or small?|Phiếu to hay nhỏ?|bong-den
+A|Nhỏ quá thì mất ý, to quá thì loãng. Phải thử với tài liệu thật để tìm cỡ vừa.|Too small loses meaning, too big dilutes. Test on real docs to find the size.|Thử cỡ vừa|bieu-do
+Q|Lại phải thử, phải đo.|Testing again.|Lại phải đo|dong-ho
+A|Luôn luôn. RAG là nghề thủ công nhiều hơn người ta nghĩ.|Always. RAG is more craft than people think.|Nghề thủ công|tay
+@Góc ba: tinh chỉnh
+Q|Góc ba: tinh chỉnh. Nghe nặng ký nhất.|Corner three: fine-tuning. Sounds heaviest.|Góc 3: tinh chỉnh|may
+A|Tinh chỉnh là huấn luyện thêm mô hình bằng hàng trăm, hàng nghìn ví dụ mẫu của em, để đổi thói quen trả lời.|Training the model further on hundreds or thousands of your examples to change its habits.|Huấn luyện thêm|chip-ai
+Q|Đổi thói quen là sao anh?|Change habits how?|Đổi thói quen|bong-den
+A|Như luôn trả lời đúng một định dạng, đúng một giọng rất riêng, hoặc làm giỏi một việc hẹp lặp đi lặp lại.|Like always using one format, one distinctive voice, or excelling at one narrow repeated task.|Định dạng, giọng riêng|trang
+Q|Vậy tinh chỉnh không dùng để nhồi kiến thức?|So not for stuffing in knowledge?|Không nhồi kiến thức?|khien
+A|Đây là hiểu lầm phổ biến nhất. Tinh chỉnh dạy cách làm, kém ở việc nhớ sự thật hay thay đổi như giá cả.|The most common myth. It teaches how, but is poor at remembering changing facts like prices.|Dạy cách, không dạy số|khien
+Q|Đổi giá thì phải huấn luyện lại?|Price changes mean retraining?|Đổi giá phải dạy lại|tien
+A|Đúng. Tốn thời gian, tốn tiền, cần người có chuyên môn. Đó là nhược điểm lớn.|Yes. Time, money, expertise. That's the big downside.|Tốn công dạy lại|tien
+Q|Khi nào mới nên chọn tinh chỉnh?|When to choose it then?|Khi nào chọn?|muc-tieu
+A|Khi đã thử câu lệnh tốt và RAG mà vẫn không ra đúng kiểu mình cần, và việc đó lặp lại rất nhiều.|When good prompts and RAG still miss the style, and the task repeats massively.|Đã thử hai cách kia|cau-thang
+@Chấm điểm sàn đấu
+Q|Giờ chấm điểm đi anh. Hiệp một: chi phí bắt đầu.|Score it. Round one: startup cost.|Hiệp 1: chi phí|tien
+A|Câu lệnh gần như miễn phí. RAG tốn công dọn tài liệu và dựng hệ thống tra. Tinh chỉnh tốn nhất.|Prompting is nearly free. RAG costs doc cleanup and search setup. Fine-tuning costs most.|Câu lệnh rẻ nhất|bieu-do|cot=1,4,8
+Q|Hiệp hai: cập nhật kiến thức.|Round two: updating knowledge.|Hiệp 2: cập nhật|dong-ho
+A|RAG thắng rõ. Sửa tài liệu là xong. Tinh chỉnh thua vì phải dạy lại.|RAG wins clearly. Edit the doc, done. Fine-tuning loses, needs retraining.|RAG thắng|trang
+Q|Hiệp ba: giọng riêng, định dạng chuẩn.|Round three: distinctive voice, strict format.|Hiệp 3: giọng riêng|nguoi
+A|Tinh chỉnh thắng, nhất là khi cần hàng triệu câu trả lời cùng một kiểu. Câu lệnh tốt về nhì.|Fine-tuning wins, especially for millions of same-style answers. Good prompts come second.|Tinh chỉnh thắng|sao
+Q|Hiệp bốn: có nguồn để kiểm.|Round four: verifiable sources.|Hiệp 4: có nguồn|khien
+A|RAG thắng. Mỗi câu trả lời chỉ ra đoạn tài liệu gốc. Hai cách kia khó chỉ nguồn.|RAG wins. Each answer points to its passage. The others struggle to cite.|RAG có nguồn|ghim
+Q|Vậy tổng điểm RAG dẫn đầu?|So RAG leads overall?|RAG dẫn đầu?|bieu-do
+A|Với doanh nghiệp nhỏ, câu lệnh tốt cộng RAG giải quyết phần lớn nhu cầu. Tinh chỉnh để dành cho trường hợp đặc biệt.|For small businesses, good prompts plus RAG cover most needs. Fine-tuning is for special cases.|Câu lệnh cộng RAG|muc-tieu
+@Kết hợp cả ba
+Q|Có ai dùng cả ba cách cùng lúc không anh?|Does anyone combine all three?|Dùng cả ba?|muc-tieu
+A|Có, ở hệ thống lớn. Câu lệnh đặt vai trò, RAG đưa kiến thức, tinh chỉnh giữ giọng và định dạng.|Yes, in big systems. Prompts set the role, RAG adds knowledge, fine-tuning keeps voice and format.|Ba lớp chồng nhau|cau-thang
+Q|Như nhân viên vừa được dặn, vừa có tủ hồ sơ, vừa học xong khóa đào tạo.|Like a hire who's briefed, has the cabinet, and finished training.|Đủ cả ba|nguoi-non
+A|Đúng. Nhưng doanh nghiệp nhỏ thường chỉ cần hai lớp đầu. Lớp ba để sau khi đã lớn.|Right. But small businesses usually need only the first two. The third comes later.|Nhỏ thì hai lớp|cua-hang
+Q|Có lộ trình nào để đi dần không anh?|A path to go step by step?|Lộ trình đi dần|cau-thang
+A|Tháng một: câu lệnh tốt và bộ câu hỏi kiểm. Tháng hai, ba: dọn tài liệu, dựng RAG. Sau đó đo rồi mới tính tiếp.|Month one: good prompts and a test set. Months two and three: clean docs, build RAG. Then measure.|Tháng 1 đến 3|dong-ho
+Q|Nghe rất thực tế, không vội.|Very practical, no rush.|Thực tế|tim
+A|Vội là tốn. Mỗi bước có số đo rồi hãy bước tiếp.|Rushing costs. Measure each step before the next.|Có số rồi bước|bieu-do
+@Ba tình huống thật
+Q|Anh cho em ba tình huống, em tự chọn thử nha.|Give me three cases to pick myself.|Ba tình huống|ghim
+A|Một: cửa hàng muốn bot trả lời giá và tồn kho mỗi ngày.|One: a shop wants a bot answering daily prices and stock.|Tình huống 1|cua-hang
+Q|Giá đổi hoài, cần kiến thức mới. RAG.|Prices change, need fresh knowledge. RAG.|Chọn RAG|trang
+A|Đúng. Hai: công ty muốn mọi email gửi khách viết đúng giọng thân thiện, ngắn gọn.|Right. Two: a company wants every email in one friendly, short voice.|Tình huống 2|dien-thoai
+Q|Cái này câu lệnh tốt kèm vài email mẫu là đủ?|A good prompt with sample emails is enough?|Chọn câu lệnh|tay
+A|Đủ trong phần lớn trường hợp. Ba: một sàn thương mại cần phân loại hàng triệu mô tả sản phẩm theo đúng mã ngành.|Usually. Three: a marketplace must classify millions of product descriptions into exact codes.|Tình huống 3|toa-nha
+Q|Việc hẹp, lặp cực nhiều, cần cực chuẩn. Tinh chỉnh?|Narrow, massive, strict. Fine-tuning?|Chọn tinh chỉnh|may
+A|Mười điểm. Em vừa làm đúng việc của một cố vấn AI đó.|Ten out of ten. You just did an AI advisor's job.|Mười điểm|sao
+@Dữ liệu công ty đi đâu
+Q|Đưa tài liệu công ty cho AI tra, em lo bị lộ quá anh.|I'm worried company docs leak if AI searches them.|Lo lộ dữ liệu|khien
+A|Lo là đúng. Hỏi rõ ba điều: tài liệu lưu ở đâu, ai xem được, có dùng để huấn luyện mô hình không.|Right to worry. Ask: where it's stored, who sees it, is it used for training.|Hỏi ba điều|ghim
+Q|Với RAG thì tài liệu có bị đưa vào huấn luyện không?|Does RAG put docs into training?|RAG có huấn luyện?|bong-den
+A|Bản thân RAG không huấn luyện gì, chỉ tra rồi đưa vào câu hỏi. Nhưng còn tùy điều khoản của dịch vụ em dùng.|RAG itself trains nothing; it just looks up. But it depends on the service's terms.|Tùy điều khoản|trang
+Q|Còn phân quyền, nhân viên này không được xem lương nhân viên kia?|And permissions, so staff can't see each other's salaries?|Phân quyền|cua
+A|Phải làm. Kho tài liệu cần phân quyền, AI chỉ tra trong phần người hỏi được phép xem.|Must do. The store needs permissions; AI searches only what the asker may see.|Chỉ tra phần được xem|khien
+@Những cái bẫy
+Q|Có bẫy nào hay gặp không anh?|Common traps?|Bẫy hay gặp|khien
+A|Bẫy một: nhảy ngay vào tinh chỉnh vì nghe oai, trong khi câu lệnh tốt đã đủ.|One: jumping to fine-tuning because it sounds impressive, when a prompt would do.|Bẫy 1: ham oai|khien
+Q|Bẫy hai?|Two?|Bẫy 2|bong-den
+A|Làm RAG với tài liệu cũ, mâu thuẫn nhau. AI tra ra hai đáp án khác nhau, khách hoang mang.|RAG on outdated, conflicting docs. Two different answers, confused customers.|Bẫy 2: tài liệu cũ|trang
+Q|Bẫy ba?|Three?|Bẫy 3|dong-ho
+A|Không đo. Phải có bộ câu hỏi kiểm cố định, mỗi lần sửa thì chạy lại để biết tốt lên hay xấu đi.|No measurement. Keep a fixed test set; rerun after every change.|Bẫy 3: không đo|bieu-do
+Q|Bộ câu hỏi kiểm khoảng bao nhiêu câu anh?|How many test questions?|Bao nhiêu câu kiểm?|ghim
+A|Bắt đầu vài chục câu thật khách hay hỏi, kèm đáp án đúng. Dần dần thêm câu khó, câu bẫy.|Start with a few dozen real customer questions and correct answers, then add hard and trap ones.|Vài chục câu thật|trang
+@Kết
+Q|Tóm lại: câu lệnh để dặn, RAG để tra, tinh chỉnh để đổi thói quen.|So: prompts brief, RAG looks up, fine-tuning changes habits.|Tóm lại|ghim
+A|Và thứ tự là: câu lệnh trước, RAG sau, tinh chỉnh khi thật cần. Đo ở mọi bước.|Order: prompts first, then RAG, fine-tune only if needed. Measure every step.|Thứ tự ba bước|cau-thang
+Q|Chủ doanh nghiệp không rành mấy cái này thì sao anh?|What if owners don't know this stuff?|Chủ không rành|toa-nha
+A|CoreSol cùng chủ doanh nghiệp chọn đúng cách cho đúng việc, dọn tài liệu, dựng bộ câu hỏi kiểm trước khi chi tiền lớn.|CoreSol helps owners choose the right method, clean docs, and build test sets before big spending.|CoreSol chọn cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình nói chuyện thiết kế ngữ cảnh, kỹ năng mới khi làm việc với AI. Hẹn gặp lại.|Next time: context engineering, the new skill for working with AI. See you.|Hẹn tập sau|tay

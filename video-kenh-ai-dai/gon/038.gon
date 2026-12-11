@@ -1,0 +1,96 @@
+!so_de=38
+!phong_cach=10-chu-dong-ap-phich
+!phu=09-giao-dien-ung-dung,14-the-tu-duy
+!tren=VIDEO AI TRÀN MẠNG
+!duoi=CÁCH NHẬN RA VÀ LUẬT YOUTUBE
+!kiem=YouTube Partner Program 15/07/2025: đổi tên "nội dung lặp lại" thành "nội dung không chân thực" (mass-produced, repetitive); không bật kiếm tiền cho nội dung sản xuất hàng loạt|https://techcrunch.com/2025/07/09/youtube-prepares-crackdown-on-mass-produced-and-repetitive-videos-as-concern-over-ai-slop-grows
+!kiem=YouTube làm rõ: video phản ứng, bình luận có góp ý riêng không bị nhắm|https://www.searchenginejournal.com/youtube-clarifies-monetization-update-targeting-spam-not-reaction-channels/550123/
+!kiem=Công cụ phát hiện khuôn mặt (likeness detection) ra mắt 21/10/2025 cho đối tác YPP; 18/05/2026 mở cho mọi người dùng đủ điều kiện từ 18 tuổi, xác minh giấy tờ + video selfie, chỉ khuôn mặt chưa có giọng|https://www.androidauthority.com/youtube-likeness-detection-expansion-3667840/
+!kiem=TechCrunch 21/10/2025: likeness detection chính thức ra mắt|https://techcrunch.com/2025/10/21/youtubes-likeness-detection-technology-has-officially-launched
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại tên mục trong YouTube Studio (nhãn "nội dung bị thay đổi hoặc tổng hợp") và chính sách YPP 12/2026 trước khi dựng. Không khẳng định mắt thường luôn phân biệt được.
+@Mở đầu
+Q|Anh ơi, dạo này em lướt mạng thấy toàn video kỳ lạ: mèo nấu ăn, ông cụ kể chuyện cảm động, tin nóng không rõ nguồn. Nhiều cái là AI làm phải không anh?|Lately my feed is full of strange videos: cats cooking, touching stories from old men, unsourced breaking news. Many are AI, right?|Video lạ khắp nơi|dien-thoai
+A|Đúng vậy. Công cụ tạo video bằng AI giờ rẻ và nhanh, nên có những kênh làm hàng trăm video mỗi ngày chỉ để câu lượt xem.|Yes. AI video tools are now cheap and fast, so some channels churn out hundreds of videos a day just to farm views.|Trăm video mỗi ngày|may
+Q|Hôm nay mình bàn gì anh?|What are we covering today?|Hôm nay bàn gì|muc-tieu
+A|Ba chuyện. Một, nhận ra video AI bằng mắt và bằng công cụ. Hai, luật mới của YouTube. Ba, người làm nội dung nên dùng AI sao cho không bị phạt.|Three things. One, spotting AI videos by eye and by tool. Two, YouTube's new rules. Three, how creators can use AI without penalties.|Ba chuyện|cau-thang
+@Vì sao video AI bùng nổ
+Q|Sao tự nhiên video AI nhiều vậy anh?|Why so many AI videos all of a sudden?|Vì sao bùng nổ|ten-lua
+A|Vì ba thứ cùng lúc. Mô hình tạo video đẹp hơn hẳn, có cả tiếng. Giá rẻ đi. Và nền tảng trả tiền theo lượt xem, nên có người coi đây là mỏ vàng.|Three things at once. Video models got much better, with sound. Prices dropped. And platforms pay per view, so some see a gold mine.|Ba thứ cùng lúc|tien
+A|Kiểu làm phổ biến là lấy một khuôn, thay vài chữ, cho máy đọc, rồi đăng hàng loạt. Nội dung na ná nhau, không có góc nhìn riêng.|A common method: take a template, swap a few words, add machine narration, post in bulk. Content looks alike, with no point of view.|Một khuôn, đăng loạt|may
+Q|Người xem có thấy phiền không anh?|Do viewers mind?|Người xem phiền không|nguoi
+A|Có, nhiều người phàn nàn. Trên mạng còn có tên gọi riêng cho loại này, tạm hiểu là rác AI. Đó cũng là lý do các nền tảng phải ra tay.|Yes, many complain. There's even a name for it online, roughly AI slop. That's partly why platforms had to act.|Rác AI|cua
+@Nhìn bằng mắt: khuôn mặt và tay
+Q|Vậy em nhìn bằng mắt thì nhận ra được không?|Can I spot them by eye?|Nhìn bằng mắt|tim
+A|Một phần thôi, và càng ngày càng khó. Nhưng vẫn có vài dấu hiệu nên để ý. Đầu tiên là tay và ngón tay.|Only partly, and it's getting harder. But some signs are still worth watching. First, hands and fingers.|Nhìn tay trước|tay
+A|Video AI hay làm ngón tay dính vào nhau, đổi số ngón giữa chừng, hoặc tay cầm đồ vật mà đồ vật trôi qua tay.|AI video often fuses fingers, changes finger counts mid-clip, or has objects slipping through hands.|Ngón tay kỳ lạ|tay
+A|Thứ hai là khuôn mặt khi quay ngang. Nhìn thẳng thì rất thật, nhưng lúc nghiêng đầu, tai, tóc và kính hay bị méo.|Second, faces turning sideways. Head-on they look real, but when turning, ears, hair and glasses often warp.|Mặt khi quay ngang|nguoi
+Q|Còn miệng nói có khớp tiếng không anh?|What about lip sync?|Miệng có khớp không|nguoi-non
+A|Đó là dấu hiệu thứ ba. Miệng hơi trễ tiếng, răng thay đổi hình dạng, hoặc giọng quá đều, không thở, không vấp.|That's the third sign. Lips lag slightly, teeth change shape, or the voice is too even, no breaths, no stumbles.|Giọng quá đều|dien-thoai
+@Nhìn bằng mắt: cảnh và chữ
+Q|Ngoài người ra thì nhìn cảnh vật có thấy gì không?|Anything in the scenery?|Nhìn cảnh vật|nha
+A|Có. Chữ trên biển hiệu thường bị lỗi, chữ vô nghĩa hoặc đổi giữa các khung hình. Bóng đổ có khi ngược hướng nguồn sáng.|Yes. Text on signs is often garbled or changes between frames. Shadows sometimes point the wrong way.|Chữ trên biển hiệu|cua-hang
+A|Vật thể cũng hay biến mất hoặc nhân đôi khi máy quay lia qua. Một chiếc xe đi sau cột điện rồi biến thành chiếc khác.|Objects also vanish or duplicate as the camera pans. A car passes behind a pole and becomes a different car.|Vật thể biến hình|xe-dien
+A|Một mẹo nữa là xem độ dài cảnh. Nhiều công cụ chỉ tạo đoạn ngắn vài giây, nên video AI hay cắt cảnh liên tục, cảnh nào cũng dài gần bằng nhau.|Another tip: scene length. Many tools only make clips a few seconds long, so AI videos cut constantly, each shot about the same length.|Cảnh dài đều nhau|dong-ho
+Q|Nhưng nếu người làm sửa hết mấy lỗi đó thì sao anh?|But what if creators fix all those flaws?|Sửa hết lỗi thì sao|bong-den
+A|Thì mắt thường gần như chịu. Đó là lý do mình không nên chỉ dựa vào mắt. Phải hỏi thêm: video này từ đâu ra, ai đăng đầu tiên.|Then the naked eye mostly fails. That's why we shouldn't rely on eyes alone. Ask: where did this come from, who posted it first.|Mắt thường chịu thua|khien
+@Kiểm bằng nguồn
+Q|Kiểm nguồn thì làm sao anh?|How do I check the source?|Kiểm nguồn|ghim
+A|Bước một, xem kênh đăng có lịch sử không, hay mới lập mà đã đăng cả trăm video. Bước hai, tìm xem báo chính thống có đưa tin đó không.|Step one, check if the channel has history, or is new with hundreds of uploads. Step two, see if mainstream news reports it.|Xem lịch sử kênh|trang
+A|Bước ba, chụp một khung hình rồi tìm ngược bằng hình ảnh. Nếu ảnh gốc xuất hiện ở nơi khác với nội dung khác, video có thể đã bị chế.|Step three, screenshot a frame and do a reverse image search. If the original appears elsewhere with other content, it may be fabricated.|Tìm ngược bằng ảnh|dia-cau
+A|Với tin nóng như thiên tai, tai nạn, chiến sự, càng phải cẩn thận. Đây là loại dễ bị làm giả nhất vì người xem chia sẻ rất nhanh.|With breaking news like disasters, accidents or war, be extra careful. These are the easiest to fake, because people share fast.|Tin nóng dễ giả nhất|ten-lua
+@Dấu ẩn trong video
+Q|Có cách nào máy tự nhận ra video AI không anh, khỏi phải soi bằng mắt?|Is there a way machines can detect AI video, so we needn't squint?|Máy tự nhận ra|chip-ai
+A|Có hướng đó, gọi là dấu ẩn. Một số công ty gắn tín hiệu vô hình vào hình và tiếng do AI của họ tạo ra. Google gọi công cụ của mình là SynthID.|There's that approach, called watermarking. Some companies embed invisible signals in images and audio their AI makes. Google calls its tool SynthID.|Dấu ẩn vô hình|ghim
+A|Hướng ngược lại là gắn chứng nhận cho video quay thật. Có tiêu chuẩn chung tên C2PA, ghi lại máy nào quay, ai chỉnh, chỉnh gì.|The reverse approach certifies real footage. A shared standard called C2PA records which camera shot it, who edited it, and how.|Chứng nhận video thật|khien
+Q|Vậy là giải quyết xong rồi hả anh?|So that solves it?|Xong rồi chứ?|bong-den
+A|Chưa. Dấu ẩn chỉ có khi công ty làm AI chịu gắn. Công cụ mã nguồn mở thì có thể không gắn gì.|Not yet. Watermarks exist only if the AI company adds them. Open-source tools may add nothing.|Chưa giải quyết xong|cua
+A|Và nhiều mạng xã hội xóa thông tin kèm theo khi nén video.|And many platforms strip metadata when compressing video.|Chưa giải quyết xong|cua
+A|Nên dấu ẩn là một lớp giúp đỡ, không phải tấm khiên hoàn hảo. Thói quen kiểm nguồn vẫn là lớp quan trọng nhất.|So watermarks are a helpful layer, not a perfect shield. The habit of checking sources is still the most important layer.|Một lớp, chưa là khiên|khien
+@Giọng nói AI
+Q|Còn video chỉ có giọng đọc AI với hình minh họa thì sao anh?|What about videos with just AI narration and stock visuals?|Video giọng AI|dien-thoai
+A|Loại này rất phổ biến. Giọng AI bây giờ khá tự nhiên, nhưng hay đọc sai tên riêng, ngắt câu lạ, và cảm xúc đều đều từ đầu tới cuối.|Very common. AI voices are fairly natural now, but often mispronounce names, pause oddly, and keep one emotional tone throughout.|Đọc sai tên riêng|nguoi-non
+A|Giọng AI không có lỗi gì, nhiều kênh tử tế cũng dùng. Vấn đề là nội dung phía sau: có nguồn không, có ý riêng không, hay chỉ ghép từ chỗ khác.|AI voice isn't wrong in itself; many good channels use it. The question is the content behind it: sourced, original, or just stitched together.|Giọng không có lỗi|tim
+Q|Vậy em nên đánh giá video bằng nội dung, không phải bằng việc có AI hay không.|So judge videos by content, not by whether AI was used.|Đánh giá bằng nội dung|muc-tieu
+A|Chính xác. Câu hỏi đúng là video này có trung thực với người xem không, chứ không phải nó được làm bằng công cụ gì.|Exactly. The right question is whether the video is honest with viewers, not what tool made it.|Trung thực là chính|tim
+@Nhãn AI trên YouTube
+Q|YouTube có gắn nhãn video AI không anh?|Does YouTube label AI videos?|Nhãn AI trên YouTube|ghim
+A|Có. Khi đăng video, người làm phải khai nếu nội dung trông như thật mà được tạo hoặc chỉnh bằng AI. Khi đó YouTube hiện nhãn cho người xem.|Yes. When uploading, creators must disclose if realistic-looking content was made or altered with AI. YouTube then shows a label to viewers.|Người đăng phải khai|trang
+A|Phải khai khi video làm người thật nói điều họ không nói, sửa cảnh quay sự kiện thật, hoặc tạo cảnh thật mà chưa từng xảy ra.|You must disclose when a video makes real people say things they didn't, alters footage of real events, or creates realistic scenes that never happened.|Ba trường hợp khai|cau-thang
+Q|Còn dùng AI để viết kịch bản hay chỉnh màu thì sao anh?|What about using AI for scripts or color grading?|Viết kịch bản bằng AI|chip-ai
+A|Những việc đó thường không cần khai. Hoạt hình rõ ràng là tưởng tượng cũng vậy. Điểm mấu chốt là người xem có thể bị lừa là thật hay không.|Those usually don't need disclosure, nor does clearly fantastical animation. The key is whether viewers could be fooled into thinking it's real.|Mấu chốt: có lừa không|bong-den
+@Luật tháng 7 năm 2025
+Q|Em nghe nói YouTube đổi luật kiếm tiền, đúng không anh?|I heard YouTube changed its monetization rules?|Luật kiếm tiền mới|tien
+A|Đúng. Từ ngày 15 tháng 7 năm 2025, YouTube đổi tên mục nội dung lặp lại thành nội dung không chân thực trong chương trình đối tác.|Yes. From July 15, 2025, YouTube renamed repetitious content to inauthentic content in its Partner Program.|Từ 15 tháng 7 năm 2025|dong-ho
+A|Nội dung không chân thực là loại sản xuất hàng loạt, lặp lại, na ná nhau như làm theo khuôn. Loại này không được bật kiếm tiền.|Inauthentic content means mass-produced, repetitive, template-like videos. These can't be monetized.|Sản xuất hàng loạt|may
+Q|Vậy dùng AI là bị cấm kiếm tiền hả anh?|So using AI means no monetization?|Dùng AI là bị cấm?|khien
+A|Không. YouTube nói rõ AI vẫn dùng được. Cái bị nhắm là nội dung hàng loạt, không có giá trị riêng, dù làm bằng AI hay không.|No. YouTube says AI is still fine. The target is mass-produced content with no unique value, whether AI-made or not.|AI vẫn dùng được|chip-ai
+A|YouTube cũng làm rõ: video phản ứng, video bình luận có góp ý riêng của người làm thì không bị ảnh hưởng.|YouTube also clarified: reaction and commentary videos with the creator's own input aren't affected.|Có góp ý riêng thì ổn|nguoi
+@Công cụ chống giả mặt
+Q|Nếu ai đó dùng AI giả mặt em để đăng video thì sao anh?|What if someone uses AI to fake my face in videos?|Bị giả mặt thì sao|nguoi
+A|YouTube có công cụ phát hiện khuôn mặt, ra mắt tháng 10 năm 2025, ban đầu cho người làm nội dung trong chương trình đối tác.|YouTube has a likeness detection tool, launched October 2025, first for creators in its Partner Program.|Công cụ phát hiện mặt|khien
+A|Tháng 5 năm 2026, YouTube mở rộng cho mọi người dùng đủ điều kiện từ 18 tuổi. Đăng ký trong YouTube Studio, xác minh bằng giấy tờ và một đoạn video tự quay.|In May 2026 it expanded to all eligible users 18 and up. Enroll in YouTube Studio, verifying with ID and a short selfie video.|Mở cho mọi người từ 18|dien-thoai
+A|Công cụ sẽ tìm video có mặt mình do AI tạo, rồi mình có thể yêu cầu gỡ. Lưu ý là hiện chỉ dò khuôn mặt, chưa dò giọng nói.|The tool finds AI videos with your face, and you can request removal. Note: it only detects faces for now, not voices.|Dò mặt, chưa dò giọng|nguoi-non
+@Hậu quả khi vi phạm
+Q|Kênh vi phạm thì bị gì anh?|What happens to violating channels?|Vi phạm thì sao|khien
+A|Nhẹ thì bị tắt kiếm tiền. Nếu cố tình không khai nhãn nhiều lần, video có thể bị gỡ hoặc kênh bị phạt thêm.|Minor cases lose monetization. Repeatedly failing to disclose can lead to removed videos or further penalties.|Tắt kiếm tiền|tien
+A|Video giả mạo người thật để lừa đảo thì còn nặng hơn, vì đụng tới luật pháp, không chỉ luật nền tảng.|Videos impersonating real people for scams are worse, because they break the law, not just platform rules.|Giả mạo là phạm luật|toa-nha
+Q|Vậy những kênh đăng cả trăm video AI mỗi ngày sẽ chết hết hả anh?|So channels posting hundreds of AI videos daily will all die?|Kênh đăng loạt chết?|bieu-do
+A|Chưa chắc chết hết, nhưng con đường kiếm tiền hẹp lại nhiều. Kênh sống lâu là kênh có góc nhìn riêng, người xem quay lại vì tin họ.|Not necessarily all, but the monetization path narrows a lot. Channels that last have their own perspective; viewers return because they trust them.|Kênh có góc nhìn riêng|tim
+@Người làm nội dung dùng AI đúng
+Q|Nếu em làm kênh và dùng AI thì làm sao cho đúng anh?|If I run a channel with AI, how do I do it right?|Dùng AI cho đúng|bong-den
+A|Có năm nguyên tắc. Một, nội dung phải có ý riêng của mình, không chép khuôn. Hai, khai nhãn khi cảnh trông như thật.|Five principles. One, content must carry your own ideas, not template copies. Two, label realistic-looking scenes.|Năm nguyên tắc|cau-thang
+A|Ba, kiểm sự thật mọi con số trước khi đăng. Bốn, không dùng mặt hay giọng người thật khi chưa xin phép. Năm, đăng vừa sức, đừng đua số lượng.|Three, fact-check every number before posting. Four, never use real faces or voices without permission. Five, post at a sustainable pace; don't race on volume.|Kiểm số, xin phép|khien
+Q|Kênh mình cũng dùng AI vẽ hình đó anh?|Our channel uses AI-assisted visuals too, right?|Kênh mình cũng dùng AI|sao
+A|Đúng, và mình theo đúng mấy nguyên tắc trên: mỗi tập có nghiên cứu, có nguồn kiểm, có góc nhìn riêng. AI là công cụ, không phải người làm thay.|Yes, and we follow those principles: each episode has research, checked sources and our own angle. AI is a tool, not a replacement.|AI là công cụ|tay
+@Dạy người thân nhận ra
+Q|Ba mẹ em lớn tuổi hay tin video trên mạng lắm. Em nên dặn gì?|My older parents believe online videos easily. What should I tell them?|Dặn ba mẹ|nha
+A|Dặn một câu dễ nhớ: video càng gây sốc, càng giục chia sẻ hay chuyển tiền, càng phải dừng lại kiểm.|One easy rule: the more shocking a video, the more it urges sharing or sending money, the more you should stop and check.|Càng sốc càng kiểm|tim
+A|Và đừng chuyển tiền chỉ vì thấy mặt hay nghe giọng người quen trong video. Gọi lại số quen để hỏi trực tiếp.|And never send money just because you see or hear someone familiar in a video. Call a known number and ask directly.|Gọi lại số quen|dien-thoai
+@Kết
+Q|Tóm lại: mắt thường còn nhận ra một phần qua tay, mặt, chữ, cảnh. Nhưng chắc nhất là kiểm nguồn.|Recap: the eye still catches some by hands, faces, text and scenes. But checking sources is most reliable.|Tóm lại|trang
+A|YouTube bắt khai nhãn video trông như thật, tắt kiếm tiền nội dung hàng loạt từ tháng 7 năm 2025, và có công cụ chống giả mặt.|YouTube requires labels on realistic content, demonetized mass-produced content from July 2025, and has a tool against face fakes.|AI có giá trị riêng|khien
+A|AI vẫn dùng được, miễn có giá trị riêng.|AI is fine with unique value.|AI có giá trị riêng|khien
+Q|Doanh nghiệp muốn làm nội dung bằng AI mà không thành rác thì nhờ ai anh?|Who helps businesses make AI content that isn't slop?|Nội dung AI tử tế|toa-nha
+A|CoreSol giúp doanh nghiệp dựng quy trình làm nội dung có AI hỗ trợ, có bước kiểm sự thật và giữ giọng riêng của thương hiệu. Tìm CoreSol nha.|CoreSol helps businesses build AI-assisted content workflows with fact-checks and their own brand voice. Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình học cách một người làm AI hàng đầu dùng AI mỗi ngày. Hẹn gặp lại.|Next: how a leading AI researcher uses AI every day. See you.|Hẹn tập sau|tay

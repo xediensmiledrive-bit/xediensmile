@@ -1,0 +1,727 @@
+{
+ "ten": "Mở hộp một mô hình GPT: bên trong có gì",
+ "so_de": 32,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "09-giao-dien-ung-dung"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MỞ HỘP MỘT MÔ HÌNH GPT",
+ "dong_duoi": "BÊN TRONG CÓ GÌ",
+ "can_cu": [
+  {
+   "tieu_de": "Let's build GPT: from scratch, in code, spelled out",
+   "kenh": "Andrej Karpathy",
+   "link": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+   "luot_xem": 8500000,
+   "phut": 116,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "[1hr Talk] Intro to Large Language Models",
+   "kenh": "Andrej Karpathy",
+   "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+   "luot_xem": 4500000,
+   "phut": 60,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Karpathy, Intro to Large Language Models (11/2023): Llama 2 70B gồm 2 tệp, tệp tham số khoảng 140 GB (70 tỷ x 2 byte) và tệp chạy khoảng 500 dòng C; huấn luyện ước khoảng 10 TB chữ, 6.000 GPU, 12 ngày, khoảng 2 triệu USD",
+   "nguon": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+  },
+  {
+   "y": "Mô hình mở mới (Llama 3, Qwen, gpt-oss...) vẫn phát hành dạng tệp trọng số kèm mã chạy, định dạng phổ biến safetensors, GGUF",
+   "nguon": "https://huggingface.co/docs/safetensors/index"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Con số huấn luyện là ước lượng Karpathy nêu năm 2023 cho Llama 2 70B, ghi rõ. Hình bên trong là minh họa đơn giản hóa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, nếu em tải một mô hình AI về máy, mở ra thì bên trong có gì vậy anh?",
+   "loi_en": "If I download an AI model and open it, what's inside?",
+   "tieu_de": "Bên trong có gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bất ngờ lắm: chỉ có hai tệp. Một tệp toàn số, rất to. Một tệp chạy, rất nhỏ. Hết.",
+   "loi_en": "Surprisingly: just two files. One huge file of numbers. One tiny file to run it. That's it.",
+   "tieu_de": "Chỉ hai tệp",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ hai tệp mà biết làm thơ, viết code, trò chuyện?",
+   "loi_en": "Two files that write poems, code, and chat?",
+   "tieu_de": "Hai tệp mà giỏi vậy",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Cách giải thích này anh mượn từ Andrej Karpathy, một nhà nghiên cứu AI nổi tiếng, trong bài giảng năm 2023 có hàng triệu lượt xem.",
+   "loi_en": "Yes. This explanation comes from Andrej Karpathy, a well-known AI researcher, in a 2023 talk with millions of views.",
+   "tieu_de": "Theo Karpathy",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình mở từng tệp ra xem, rồi xem tệp số đó được làm ra thế nào, và nó giữ kiến thức kiểu gì.",
+   "loi_en": "Today we open each file, see how the number file is made, and how it holds knowledge.",
+   "tieu_de": "Mở từng tệp",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tệp số là tệp gì anh?",
+   "loi_en": "What's the number file?",
+   "tieu_de": "Tệp số",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy ví dụ Karpathy dùng: mô hình mở Llama 2 bảy mươi tỷ tham số của Meta. Tệp số chứa đúng bảy mươi tỷ con số.",
+   "loi_en": "Take Karpathy's example: Meta's open Llama 2 with 70 billion parameters. The number file holds exactly 70 billion numbers.",
+   "tieu_de": "Bảy mươi tỷ con số",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi số lưu bằng hai byte, nên cả tệp nặng khoảng một trăm bốn mươi GB. Gần bằng vài chục bộ phim chất lượng cao.",
+   "loi_en": "Each number is two bytes, so the file is about 140 GB. Roughly a few dozen high-quality movies.",
+   "tieu_de": "Nặng 140 GB",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mở tệp đó ra đọc được không anh?",
+   "loi_en": "Can you open and read it?",
+   "tieu_de": "Đọc được không",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mở được, nhưng chỉ thấy hàng tỷ con số lẻ kiểu không phẩy không ba, âm không phẩy một hai. Không có chữ nào, không có câu nào, không có quy tắc nào.",
+   "loi_en": "You can, but you'll see billions of odd numbers like 0.03, minus 0.12. No words, no sentences, no rules.",
+   "tieu_de": "Toàn số lẻ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nam",
+   "loi": "Toàn bộ kiến thức, cách nói chuyện, cách viết code đều nằm trong cách sắp xếp những con số đó. Nhìn bằng mắt thì không hiểu được.",
+   "loi_en": "All knowledge, conversational style, coding ability lives in how those numbers are arranged. Unreadable by eye.",
+   "tieu_de": "Kiến thức ở cách xếp",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Tệp thứ nhất: tệp số"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn tệp chạy thì sao anh?",
+   "loi_en": "And the run file?",
+   "tieu_de": "Tệp chạy",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo Karpathy, tệp chạy có thể viết chỉ khoảng năm trăm dòng code. Nó làm một việc: đọc chữ em gõ, nhân với tệp số, đoán chữ tiếp theo.",
+   "loi_en": "Per Karpathy, the run file can be about 500 lines of code. It does one thing: read your input, multiply through the numbers, predict the next word.",
+   "tieu_de": "Năm trăm dòng code",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đoán xong một chữ, gắn vào, rồi đoán tiếp. Cứ thế lặp lại cho tới hết câu trả lời.",
+   "loi_en": "Predict one word, append it, predict again. Repeat until the answer is done.",
+   "tieu_de": "Đoán rồi lặp lại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm trăm dòng thôi hả anh? Em tưởng phải hàng triệu dòng.",
+   "loi_en": "Only 500 lines? I thought millions.",
+   "tieu_de": "Chỉ năm trăm dòng",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần chạy đơn giản đến bất ngờ. Toàn bộ sự phức tạp nằm ở tệp số. Giống bản nhạc thì phức tạp, còn máy phát nhạc thì đơn giản.",
+   "loi_en": "The running part is surprisingly simple. All complexity lives in the numbers. Like a complex song on a simple player.",
+   "tieu_de": "Máy phát đơn giản",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hai tệp đó trên máy tính đủ mạnh, em chạy được mô hình mà không cần mạng. Không ai biết em hỏi gì.",
+   "loi_en": "With both files on a strong enough computer, you can run the model offline. Nobody knows what you ask.",
+   "tieu_de": "Chạy không cần mạng",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Tệp thứ hai: tệp chạy"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy tệp số đó ai làm ra anh?",
+   "loi_en": "Who makes the number file?",
+   "tieu_de": "Ai làm tệp số",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là phần đắt nhất. Karpathy ước tính cho Llama 2: lấy khoảng mười TB chữ từ internet, dùng khoảng sáu ngàn card đồ họa, chạy liền mười hai ngày.",
+   "loi_en": "This is the expensive part. Karpathy's estimate for Llama 2: about 10 TB of internet text, about 6,000 GPUs, running for twelve days.",
+   "tieu_de": "6.000 card, 12 ngày",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chi phí ước khoảng hai triệu đô. Và đó là mô hình năm 2023. Mô hình hàng đầu bây giờ tốn gấp nhiều lần.",
+   "loi_en": "Cost roughly two million dollars. And that's a 2023 model. Today's top models cost many times more.",
+   "tieu_de": "Khoảng hai triệu đô",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mười TB chữ ép thành một trăm bốn mươi GB số. Vậy là nén lại?",
+   "loi_en": "10 TB of text squeezed into 140 GB of numbers. So it's compression?",
+   "tieu_de": "Ép chữ thành số",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Karpathy ví đúng như vậy: như nén cả internet thành một tệp zip, nhưng là nén có mất mát. Nó không nhớ nguyên văn, mà nhớ đại ý, quy luật.",
+   "loi_en": "Karpathy compares it exactly: like zipping the internet, but lossy. It doesn't memorize verbatim, it keeps gist and patterns.",
+   "tieu_de": "Nén có mất mát",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì nén có mất mát nên nó có thể nhớ sai chi tiết, trộn hai chuyện với nhau. Đó là một gốc của chuyện AI bịa.",
+   "loi_en": "Lossy means it can misremember details or blend stories. That's one root of AI hallucinations.",
+   "tieu_de": "Gốc của chuyện bịa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Tệp số được làm ra thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh tả thử một chữ đi qua mô hình như thế nào đi.",
+   "loi_en": "Walk me through one word passing through the model.",
+   "tieu_de": "Một chữ đi qua",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em gõ: thủ đô Việt Nam là. Câu đó được cắt thành token, mỗi token đổi thành một dãy vài ngàn con số, như tọa độ của nó trong một không gian ý nghĩa.",
+   "loi_en": "You type: \"The capital of Vietnam is\". It's split into tokens, each turned into a list of thousands of numbers, like coordinates in a space of meaning.",
+   "tieu_de": "Chữ thành tọa độ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Trong không gian đó, chữ có nghĩa gần nhau thì nằm gần nhau. Hà Nội nằm gần thủ đô, gần Việt Nam. Mèo nằm gần chó hơn gần xe hơi.",
+   "loi_en": "In that space, similar meanings sit close. Hanoi near capital and Vietnam. Cat nearer dog than car.",
+   "tieu_de": "Nghĩa gần, nằm gần",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi qua các lớp thì sao anh?",
+   "loi_en": "Then through the layers?",
+   "tieu_de": "Qua các lớp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi lớp nhân các tọa độ đó với một phần của tệp số, trộn thông tin giữa các chữ, rồi chuyển lên lớp trên. Tọa độ dịch chuyển dần về phía câu trả lời.",
+   "loi_en": "Each layer multiplies the coordinates by part of the number file, mixes information across words, and passes it up. The coordinates drift toward the answer.",
+   "tieu_de": "Tọa độ dịch dần",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tới lớp cuối, mô hình chấm điểm mọi token có thể có. Hà Nội được điểm cao nhất. Nó chọn Hà Nội, gắn vào, rồi lặp lại cho chữ kế.",
+   "loi_en": "At the last layer, every possible token is scored. Hanoi scores highest. It picks Hanoi, appends it, and repeats.",
+   "tieu_de": "Chấm điểm và chọn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Một chữ đi qua mô hình"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bảy mươi tỷ số đó xếp lộn xộn hay có trật tự anh?",
+   "loi_en": "Are those 70 billion numbers random or organized?",
+   "tieu_de": "Xếp có trật tự",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có trật tự. Chúng chia thành nhiều lớp chồng lên nhau, vài chục tới hơn trăm lớp. Mỗi lớp có phần chú ý và phần xử lý.",
+   "loi_en": "Organized. They're split into stacked layers, dozens to over a hundred. Each has an attention part and a processing part.",
+   "tieu_de": "Nhiều lớp chồng nhau",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ đi vào từ lớp dưới, đi qua từng lớp, mỗi lớp hiểu thêm một chút. Tới lớp trên cùng thì ra dự đoán chữ tiếp theo.",
+   "loi_en": "Text enters at the bottom, passes up through layers, each adding understanding. The top layer outputs the next-word prediction.",
+   "tieu_de": "Đi qua từng lớp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lớp nào giữ kiến thức gì anh?",
+   "loi_en": "Which layer holds what knowledge?",
+   "tieu_de": "Lớp nào giữ gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai biết hết. Các nhà nghiên cứu đang mò từng chút: thấy lớp dưới hay xử lý chữ và ngữ pháp, lớp giữa và trên hay giữ ý nghĩa, kiến thức.",
+   "loi_en": "Nobody fully knows. Researchers are probing: lower layers tend to handle words and grammar, middle and upper ones meaning and knowledge.",
+   "tieu_de": "Còn đang mò",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có cả một ngành nghiên cứu chỉ để mở hộp đen này, gọi là diễn giải cơ chế.",
+   "loi_en": "A whole field, mechanistic interpretability, tries to open this black box.",
+   "tieu_de": "Ngành mở hộp đen",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ đã tìm ra một số khái niệm cụ thể nằm ở đâu, nhưng còn rất xa mới hiểu hết.",
+   "loi_en": "They've located some specific concepts, but full understanding is far off.",
+   "tieu_de": "Ngành mở hộp đen",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bên trong tệp số có cấu trúc gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tệp số vừa huấn luyện xong là thành trợ lý luôn chưa anh?",
+   "loi_en": "Is the freshly trained file already an assistant?",
+   "tieu_de": "Thành trợ lý chưa",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Từ tệp số tới trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Như mình kể ở tập ba lớp huấn luyện, lúc đầu nó chỉ là mô hình nền, biết viết tiếp văn bản. Phải học thêm cách làm trợ lý.",
+   "loi_en": "Not yet. As in our training episode, it's first a base model that continues text. It must learn to be an assistant.",
+   "tieu_de": "Mới là mô hình nền",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Từ tệp số tới trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần học thêm này rẻ hơn nhiều, chỉ sửa nhẹ tệp số. Vẫn là bảy mươi tỷ số đó, chỉ chỉnh lại một chút.",
+   "loi_en": "This extra training is much cheaper, lightly adjusting the numbers. Still those 70 billion numbers, slightly tuned.",
+   "tieu_de": "Chỉnh nhẹ tệp số",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Từ tệp số tới trợ lý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy hai bản trợ lý và mô hình nền nặng như nhau?",
+   "loi_en": "So base and assistant versions weigh the same?",
+   "tieu_de": "Nặng như nhau",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Từ tệp số tới trợ lý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Cùng kích cỡ, chỉ khác giá trị các con số. Giống cùng một cây đàn, chỉnh dây khác nhau thì ra âm thanh khác nhau.",
+   "loi_en": "Yes. Same size, different values. Like the same guitar tuned differently, producing different sounds.",
+   "tieu_de": "Cùng đàn, khác dây",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Từ tệp số tới trợ lý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu mô hình nhớ sai một chuyện, mở tệp số ra sửa được không anh?",
+   "loi_en": "If the model remembers something wrong, can you edit the number file?",
+   "tieu_de": "Sửa tệp được không",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Sửa kiến thức có dễ không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất khó. Không có con số nào ghi riêng chuyện đó. Kiến thức trải khắp hàng tỷ số, sửa chỗ này có thể làm lệch chỗ khác.",
+   "loi_en": "Very hard. No single number stores that fact. Knowledge is spread across billions; changing one spot can disturb others.",
+   "tieu_de": "Kiến thức trải khắp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Sửa kiến thức có dễ không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên cách phổ biến là không sửa tệp, mà đưa thêm tài liệu đúng cho mô hình đọc lúc trả lời. Gọi là tra cứu kèm theo.",
+   "loi_en": "So the common approach is not editing, but feeding correct documents at answer time. It's called retrieval.",
+   "tieu_de": "Tra cứu kèm theo",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Sửa kiến thức có dễ không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như sửa sách giáo khoa khó, nên phát thêm tờ đính chính.",
+   "loi_en": "Like issuing an erratum sheet instead of reprinting the textbook.",
+   "tieu_de": "Tờ đính chính",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Sửa kiến thức có dễ không"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng ý. Với doanh nghiệp, đây là cách chính để AI nói đúng giá, đúng chính sách của mình: cho nó tra tài liệu đã duyệt, không cần huấn luyện lại.",
+   "loi_en": "Exactly. For businesses, it's the main way to get AI to state your prices and policies correctly: let it look up approved documents, no retraining.",
+   "tieu_de": "Cách cho doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 08 Sửa kiến thức có dễ không"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình bảy tỷ với bảy mươi tỷ khác nhau nhiều không anh?",
+   "loi_en": "How different are 7-billion and 70-billion models?",
+   "tieu_de": "Nhỏ và to khác gì",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 To hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cùng cấu trúc, chỉ khác số lớp và độ rộng mỗi lớp. Mô hình to nhớ nhiều hơn, suy luận tốt hơn, nhưng chạy chậm và tốn hơn.",
+   "loi_en": "Same structure, fewer or more layers and width. Bigger remembers more and reasons better, but runs slower and costs more.",
+   "tieu_de": "Cùng cấu trúc",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 To hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có điều, nhờ dữ liệu tốt hơn và cách huấn luyện tốt hơn, mô hình nhỏ đời mới đôi khi giỏi ngang mô hình to đời cũ.",
+   "loi_en": "Though with better data and training, new small models sometimes match old big ones.",
+   "tieu_de": "Nhỏ mới bằng to cũ",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 To hơn có giỏi hơn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy không phải cứ to là thắng.",
+   "loi_en": "So bigger isn't always better.",
+   "tieu_de": "To chưa chắc thắng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 To hơn có giỏi hơn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chọn mô hình cũng như chọn xe: chở hàng nặng mới cần xe tải, đi chợ thì xe máy là đủ.",
+   "loi_en": "Right. Choosing a model is like choosing a vehicle: trucks for heavy loads, a scooter for the market.",
+   "tieu_de": "Như chọn xe",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 09 To hơn có giỏi hơn"
+  },
+  {
+   "giong": "nu",
+   "loi": "ChatGPT có cho tải hai tệp đó về không anh?",
+   "loi_en": "Can you download ChatGPT's two files?",
+   "tieu_de": "Tải ChatGPT được không",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình chính của ChatGPT, Claude, Gemini thì không. Đó là mô hình đóng, hai tệp nằm trên máy chủ của hãng. Em chỉ gửi câu hỏi và nhận câu trả lời.",
+   "loi_en": "ChatGPT, Claude, and Gemini's main models, no. They're closed; the files stay on company servers. You send questions and get answers.",
+   "tieu_de": "Mô hình đóng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình mở như Llama, Qwen, Mistral, DeepSeek, gpt-oss thì công bố tệp số. Ai cũng tải về, chạy, chỉnh sửa được, theo điều khoản của từng hãng.",
+   "loi_en": "Open models like Llama, Qwen, Mistral, DeepSeek, gpt-oss publish their weights. Anyone can download, run, and modify them, per each license.",
+   "tieu_de": "Mô hình mở",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mở vậy có nguy hiểm không anh?",
+   "loi_en": "Isn't openness risky?",
+   "tieu_de": "Mở có nguy hiểm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là tranh luận lớn. Mở giúp nghiên cứu, cạnh tranh, giữ dữ liệu riêng tư.",
+   "loi_en": "A big debate. Openness aids research, competition, privacy.",
+   "tieu_de": "Tranh luận lớn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng cũng có thể bị gỡ bỏ phần an toàn để làm điều xấu. Mỗi phía đều có lý.",
+   "loi_en": "But safety features can be stripped for misuse. Both sides have points.",
+   "tieu_de": "Tranh luận lớn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình đóng và mô hình mở"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết bên trong mô hình chỉ là hai tệp thì giúp gì cho em anh?",
+   "loi_en": "How does knowing it's two files help me?",
+   "tieu_de": "Biết để làm gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Vì sao biết điều này có ích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: em hiểu AI không có phép màu. Nó là con số học từ chữ người viết. Nó giỏi ở những gì có nhiều trong dữ liệu, yếu ở chỗ hiếm.",
+   "loi_en": "One: AI isn't magic. It's numbers learned from human text. Strong where data is plentiful, weak where it's rare.",
+   "tieu_de": "Không có phép màu",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Vì sao biết điều này có ích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: em hiểu vì sao nó bịa: nén có mất mát. Ba: em hiểu vì sao có thể chạy AI riêng trong máy, giữ dữ liệu không ra ngoài.",
+   "loi_en": "Two: why it hallucinates: lossy compression. Three: why private, offline AI is possible, keeping data in-house.",
+   "tieu_de": "Hiểu vì sao bịa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Vì sao biết điều này có ích"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp có nên tự giữ hai tệp riêng không anh?",
+   "loi_en": "Should a business host its own two files?",
+   "tieu_de": "Tự giữ hai tệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Vì sao biết điều này có ích"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi dữ liệu thật nhạy cảm thì đáng tính. Còn phần lớn việc thường thì dùng mô hình đóng qua API vẫn rẻ và tiện hơn. Chọn theo việc, không theo trào lưu.",
+   "loi_en": "Worth it for truly sensitive data. For most routine work, closed models via API are cheaper and easier. Choose by task, not trend.",
+   "tieu_de": "Chọn theo việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Vì sao biết điều này có ích"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: mô hình GPT là hai tệp, một tệp số khổng lồ và một tệp chạy nhỏ. Tệp số là internet được nén có mất mát.",
+   "loi_en": "Recap: a GPT model is two files, a giant number file and a small run file. The numbers are lossy-compressed internet.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm ra tệp số tốn hàng triệu đô, chạy nó thì đơn giản. Kiến thức nằm trong cách xếp số, và con người vẫn đang học cách đọc nó.",
+   "loi_en": "Making the numbers costs millions; running them is simple. Knowledge lives in their arrangement, and we're still learning to read it.",
+   "tieu_de": "Còn học cách đọc",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn chọn giữa mô hình đóng và mô hình mở tự chạy thì nhờ ai anh?",
+   "loi_en": "Who helps a business choose between closed and self-hosted open models?",
+   "tieu_de": "Chọn đóng hay mở",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp so chi phí, độ riêng tư, chất lượng trên dữ liệu thật của doanh nghiệp, rồi mới chọn cách chạy. Tìm CoreSol nha.",
+   "loi_en": "CoreSol compares cost, privacy, and quality on your real data before choosing how to run. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn: học sinh có nên dùng ChatGPT, nghiên cứu nói gì. Hẹn gặp lại.",
+   "loi_en": "Next: should students use ChatGPT? What research says. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

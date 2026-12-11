@@ -1,0 +1,1064 @@
+{
+ "ten": "RAG: cách cho AI đọc tài liệu riêng của công ty",
+ "so_de": 13,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "15-ky-thuat-3d",
+  "09-giao-dien-ung-dung"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CHO AI ĐỌC",
+ "dong_duoi": "TÀI LIỆU CÔNG TY",
+ "can_cu": [
+  {
+   "tieu_de": "What is Retrieval-Augmented Generation (RAG)?",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+   "luot_xem": 2100000,
+   "phut": 7,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "RAG Explained For Beginners",
+   "kenh": "KodeKloud",
+   "link": "https://www.youtube.com/watch?v=_HQ2H_0Ayy0",
+   "luot_xem": 1000000,
+   "phut": 10,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "RAG: Lewis và cộng sự, Facebook AI, 2020",
+   "nguon": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+   "y": "Tìm kiếm lai (từ khóa + nghĩa) và xếp hạng lại thường tốt hơn chỉ tìm theo nghĩa (Anthropic, Contextual Retrieval, 09/2024)",
+   "nguon": "https://www.anthropic.com/news/contextual-retrieval"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Công ty trong clip là ví dụ minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em muốn AI trả lời khách đúng theo tài liệu công ty em, không trả lời chung chung trên mạng.",
+   "loi_en": "I want AI to answer customers from my company docs, not generic web stuff.",
+   "tieu_de": "Theo tài liệu công ty",
+   "hinh": [
+    "toa-nha",
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thì em cần một thủ thư. Một người biết tra đúng cuốn sách trước khi trả lời.",
+   "loi_en": "Then you need a librarian. Someone who finds the right book before answering.",
+   "tieu_de": "Cần một thủ thư",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thủ thư là AI luôn hả anh?",
+   "loi_en": "Is the librarian the AI?",
+   "tieu_de": "Thủ thư là AI?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là một hệ thống gọi là RAG. Tra cứu trước, viết câu trả lời sau.",
+   "loi_en": "It's a system called RAG. Look up first, write the answer after.",
+   "tieu_de": "Tra trước, viết sau",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe đơn giản vậy sao nhiều người làm hỏng?",
+   "loi_en": "If it's simple, why do so many get it wrong?",
+   "tieu_de": "Sao hay hỏng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì cái khó không nằm ở AI, mà nằm ở tủ sách: sắp xếp, dọn dẹp, cập nhật.",
+   "loi_en": "Because the hard part isn't AI, it's the bookshelf: organizing, cleaning, updating.",
+   "tieu_de": "Khó ở tủ sách",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hôm nay anh dắt em đi một vòng thư viện nha.",
+   "loi_en": "Take me on a library tour today.",
+   "tieu_de": "Đi một vòng thư viện",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Mình đi từ lúc nhận tài liệu tới lúc khách nhận câu trả lời, rồi xem những chỗ hay hỏng.",
+   "loi_en": "Sure. From receiving documents to the customer's answer, then the usual failure points.",
+   "tieu_de": "Từ đầu tới cuối",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không hỏi thẳng chatbot cho nhanh anh?",
+   "loi_en": "Why not ask the chatbot directly?",
+   "tieu_de": "Hỏi thẳng được không?",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chatbot không biết chính sách đổi trả của em, không biết bảng giá hôm nay. Hỏi thẳng là nó đoán.",
+   "loi_en": "It doesn't know your return policy or today's prices. Ask directly and it guesses.",
+   "tieu_de": "Hỏi thẳng là đoán",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đoán thì dễ bịa.",
+   "loi_en": "Guessing invites invention.",
+   "tieu_de": "Đoán là bịa",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Còn nếu dán cả tài liệu vào mỗi câu hỏi thì dài quá, tốn quá, mà nhiều chỗ không liên quan.",
+   "loi_en": "Right. Pasting all docs every time is too long, too costly, mostly irrelevant.",
+   "tieu_de": "Dán hết thì tốn",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy RAG là đứng giữa: chỉ đưa đúng đoạn cần.",
+   "loi_en": "So RAG sits between: give only the needed passage.",
+   "tieu_de": "Chỉ đưa đoạn cần",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Như thủ thư đưa em đúng ba trang cần đọc, thay vì cả kệ sách.",
+   "loi_en": "Exactly. Like a librarian handing you the three pages you need, not the whole shelf.",
+   "tieu_de": "Đúng ba trang",
+   "hinh": [
+    "trang"
+   ],
+   "so": "3 trang",
+   "nhan_manh": [
+    "3 trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tên RAG có từ bao giờ anh?",
+   "loi_en": "When did the name appear?",
+   "tieu_de": "RAG có từ khi nào?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ một nghiên cứu của Facebook AI năm 2020. Giờ là cách phổ biến nhất để AI dùng kiến thức riêng.",
+   "loi_en": "From a 2020 Facebook AI paper. Now the most common way for AI to use private knowledge.",
+   "tieu_de": "Năm 2020",
+   "hinh": [
+    "toa-nha"
+   ],
+   "so": "2020",
+   "nhan_manh": [
+    "2020"
+   ],
+   "chuong": "Khám Phá AI · 02 Vì sao không hỏi thẳng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước đầu tiên ở thư viện là gì anh?",
+   "loi_en": "First step in the library?",
+   "tieu_de": "Bước 1",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gom tài liệu: chính sách, bảng giá, hướng dẫn sử dụng, câu hỏi thường gặp, email mẫu.",
+   "loi_en": "Gather documents: policies, prices, manuals, FAQs, sample emails.",
+   "tieu_de": "Gom tài liệu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Gom hết những gì công ty có?",
+   "loi_en": "Everything the company has?",
+   "tieu_de": "Gom hết?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Gom những gì khách thật sự hỏi tới. Tài liệu nội bộ lặt vặt bỏ ra ngoài.",
+   "loi_en": "No. Only what customers actually ask about. Leave internal odds and ends out.",
+   "tieu_de": "Chỉ gom cái khách hỏi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi dọn là dọn gì anh?",
+   "loi_en": "And cleaning means?",
+   "tieu_de": "Dọn là gì?",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bỏ bản cũ, bản trùng. Hai tài liệu nói hai giá khác nhau thì phải chốt một.",
+   "loi_en": "Remove old and duplicate versions. Two docs with different prices must be settled.",
+   "tieu_de": "Bỏ bản cũ, bản trùng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe giống dọn kho hàng.",
+   "loi_en": "Sounds like cleaning a warehouse.",
+   "tieu_de": "Như dọn kho",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Và bước này quyết định một nửa chất lượng. Tủ sách rối thì thủ thư giỏi mấy cũng đưa nhầm.",
+   "loi_en": "Very. And it decides half the quality. A messy shelf trips even a great librarian.",
+   "tieu_de": "Quyết định một nửa",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi tài liệu có cần ghi ngày cập nhật không?",
+   "loi_en": "Should each doc have an update date?",
+   "tieu_de": "Ghi ngày cập nhật?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên ghi. Và ghi ai chịu trách nhiệm. Đổi giá thì biết ai sửa, sửa ở đâu.",
+   "loi_en": "Yes, plus an owner. When prices change, you know who updates what.",
+   "tieu_de": "Ghi người giữ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước một: nhận và dọn sách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước hai là gì anh?",
+   "loi_en": "Step two?",
+   "tieu_de": "Bước 2",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cắt tài liệu thành đoạn nhỏ, gọi là phiếu. Mỗi phiếu vài trăm chữ, nói trọn một ý.",
+   "loi_en": "Cut documents into small chunks, cards of a few hundred words, each one idea.",
+   "tieu_de": "Cắt thành phiếu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao phải cắt nhỏ?",
+   "loi_en": "Why cut small?",
+   "tieu_de": "Sao cắt nhỏ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để tra cho trúng. Câu hỏi về bảo hành pin chỉ cần đúng đoạn bảo hành pin, không cần cả cuốn hướng dẫn.",
+   "loi_en": "For precise lookup. A battery warranty question needs only that section, not the whole manual.",
+   "tieu_de": "Tra cho trúng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cắt sai thì sao?",
+   "loi_en": "What if cut badly?",
+   "tieu_de": "Cắt sai thì sao?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cắt giữa chừng một bảng giá thì nửa trên một phiếu, nửa dưới một phiếu. AI đọc nửa vời, trả lời sai.",
+   "loi_en": "Split a price table and half lands on each card. AI reads half, answers wrong.",
+   "tieu_de": "Cắt giữa bảng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có mẹo cắt không anh?",
+   "loi_en": "Any tips?",
+   "tieu_de": "Mẹo cắt",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cắt theo đề mục có sẵn, giữ nguyên bảng, và ghi tên tài liệu gốc lên đầu mỗi phiếu để phiếu không lạc nhà.",
+   "loi_en": "Cut by headings, keep tables whole, label each card with its source so it's never orphaned.",
+   "tieu_de": "Cắt theo đề mục",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước hai: xé sách thành phiếu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bước ba?",
+   "loi_en": "Step three?",
+   "tieu_de": "Bước 3",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Biến mỗi phiếu thành tọa độ nghĩa, như mình nói ở tập embedding. Cất vào kho tìm kiếm.",
+   "loi_en": "Turn each card into meaning coordinates, like in the embedding episode. Store them in a search index.",
+   "tieu_de": "Phiếu thành tọa độ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Kho đó gọi là gì anh?",
+   "loi_en": "What's it called?",
+   "tieu_de": "Kho gọi là gì?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người ta hay gọi là cơ sở dữ liệu véc-tơ. Em cứ hiểu là mục lục sắp theo nghĩa thay vì theo vần.",
+   "loi_en": "Usually a vector database. Think of an index sorted by meaning, not alphabet.",
+   "tieu_de": "Mục lục theo nghĩa",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chỉ tìm theo nghĩa là đủ hả anh?",
+   "loi_en": "Is meaning search alone enough?",
+   "tieu_de": "Chỉ theo nghĩa đủ?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa đủ. Mã sản phẩm, tên riêng thì tìm theo đúng chữ lại tốt hơn. Nên kết hợp cả hai, gọi là tìm lai.",
+   "loi_en": "Not quite. Product codes and names do better with exact words. Combine both: hybrid search.",
+   "tieu_de": "Tìm lai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vừa theo nghĩa vừa theo chữ.",
+   "loi_en": "Meaning plus words.",
+   "tieu_de": "Nghĩa cộng chữ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhiều thử nghiệm cho thấy tìm lai, rồi xếp hạng lại, cho kết quả trúng hơn hẳn chỉ tìm theo nghĩa.",
+   "loi_en": "Right. Tests show hybrid plus re-ranking beats meaning-only clearly.",
+   "tieu_de": "Trúng hơn hẳn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước ba: lập mục lục theo nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ khách hỏi: pin xe này bảo hành bao lâu?",
+   "loi_en": "Now a customer asks: how long is the battery warranty?",
+   "tieu_de": "Khách hỏi",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hệ thống tìm ra năm phiếu gần nhất, xếp hạng lại, giữ ba phiếu liên quan nhất.",
+   "loi_en": "The system finds the five nearest cards, re-ranks, keeps the top three.",
+   "tieu_de": "Tìm năm, giữ ba",
+   "hinh": [
+    "ghim"
+   ],
+   "so": "3 phiếu",
+   "nhan_manh": [
+    "3 phiếu"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi đưa ba phiếu cho AI?",
+   "loi_en": "Then hands them to the AI?",
+   "tieu_de": "Đưa cho AI",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Kèm lời dặn: chỉ trả lời dựa trên các phiếu này, ghi nguồn, không có thông tin thì nói chưa có.",
+   "loi_en": "With instructions: answer only from these, cite, say unknown if missing.",
+   "tieu_de": "Chỉ dựa trên phiếu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Và AI viết câu trả lời có trích nguồn.",
+   "loi_en": "And AI writes an answer with citations.",
+   "tieu_de": "Trả lời có nguồn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Pin bảo hành bao lâu, theo tài liệu chính sách bảo hành bản cập nhật ngày nào. Người kiểm bấm vào là thấy.",
+   "loi_en": "Yes. The warranty length, per the policy doc dated so-and-so. Reviewers click and see.",
+   "tieu_de": "Bấm vào là thấy",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cả quá trình mất bao lâu anh?",
+   "loi_en": "How long does all that take?",
+   "tieu_de": "Mất bao lâu?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường chỉ vài giây. Khách không thấy thủ thư chạy đi chạy lại, chỉ thấy câu trả lời.",
+   "loi_en": "Usually seconds. Customers don't see the librarian running, only the answer.",
+   "tieu_de": "Vài giây",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước bốn: khách hỏi, thủ thư tra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ tới phần quan trọng: hay hỏng ở đâu anh?",
+   "loi_en": "Now the key part: where does it break?",
+   "tieu_de": "Hay hỏng ở đâu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: tài liệu cũ chưa xóa. Khách hỏi giá, AI tra ra giá năm ngoái.",
+   "loi_en": "One: old docs not removed. Ask a price, get last year's.",
+   "tieu_de": "Hỏng 1: tài liệu cũ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: câu hỏi dùng chữ khác tài liệu. Khách hỏi xe đi được bao xa, tài liệu ghi quãng đường mỗi lần sạc.",
+   "loi_en": "Two: different wording. Customers ask how far; docs say range per charge.",
+   "tieu_de": "Hỏng 2: lệch chữ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái này tìm theo nghĩa giúp được mà?",
+   "loi_en": "Meaning search helps there?",
+   "tieu_de": "Theo nghĩa giúp được",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giúp nhiều, nhưng không hoàn hảo. Nên thêm cách gọi quen của khách vào tài liệu.",
+   "loi_en": "A lot, not perfectly. Add customers' usual phrasing into the docs.",
+   "tieu_de": "Thêm chữ của khách",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: câu hỏi cần ghép nhiều tài liệu. Ví dụ giá sau khuyến mãi cần cả bảng giá lẫn chương trình khuyến mãi.",
+   "loi_en": "Three: multi-doc questions. Price after promotion needs both price list and promo.",
+   "tieu_de": "Hỏng 3: cần ghép",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Bốn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bốn: bảng biểu, hình ảnh. Nhiều hệ thống đọc chữ tốt mà đọc bảng kém. Nên chuyển bảng quan trọng thành chữ rõ ràng.",
+   "loi_en": "Four: tables and images. Many read text well, tables poorly. Rewrite key tables as clear text.",
+   "tieu_de": "Hỏng 4: bảng biểu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Năm?",
+   "loi_en": "Five?",
+   "tieu_de": "Năm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm: không ai kiểm. Hệ thống chạy, không ai đọc lại câu trả lời, sai cả tháng mới biết.",
+   "loi_en": "Five: no reviewer. It runs, no one rereads, errors found a month later.",
+   "tieu_de": "Hỏng 5: không ai kiểm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Năm chỗ hay hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm sao biết thủ thư của em giỏi hay dở?",
+   "loi_en": "How do I know if my librarian is good?",
+   "tieu_de": "Đo chất lượng",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lập bộ câu hỏi kiểm: vài chục câu khách thật hay hỏi, kèm đáp án đúng và tài liệu gốc.",
+   "loi_en": "Build a test set: a few dozen real customer questions, correct answers, source docs.",
+   "tieu_de": "Bộ câu hỏi kiểm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi chạy thử, chấm điểm?",
+   "loi_en": "Then run and grade?",
+   "tieu_de": "Chạy và chấm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chấm hai thứ: tra có ra đúng phiếu không, và trả lời có đúng ý không. Sai ở đâu sửa ở đó.",
+   "loi_en": "Grade two things: right cards retrieved, right answer given. Fix where it fails.",
+   "tieu_de": "Chấm hai thứ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi lần sửa tài liệu lại chạy lại?",
+   "loi_en": "Rerun after every doc change?",
+   "tieu_de": "Sửa là chạy lại",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Vài phút chạy lại mà tránh được cả tháng trả lời sai cho khách.",
+   "loi_en": "Yes. Minutes of rerun saves a month of wrong answers.",
+   "tieu_de": "Chạy lại vài phút",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thêm câu bẫy nữa nha anh, như hỏi món không bán.",
+   "loi_en": "Add trap questions too, like items you don't sell.",
+   "tieu_de": "Thêm câu bẫy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nên. Hệ thống tốt phải biết nói chưa có thông tin, thay vì cố tìm phiếu gần gần rồi bịa.",
+   "loi_en": "Definitely. A good system says it doesn't know, instead of stretching a near card into fiction.",
+   "tieu_de": "Biết nói chưa có",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Đo chất lượng"
+  },
+  {
+   "giong": "nu",
+   "loi": "RAG chỉ dùng trả lời khách thôi hả anh?",
+   "loi_en": "Is RAG only for customers?",
+   "tieu_de": "Chỉ cho khách?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Dùng cho nhân viên còn lợi hơn: hỏi quy trình, mẫu hợp đồng, cách xử lý tình huống.",
+   "loi_en": "No. For staff it's even better: processes, contract templates, how to handle cases.",
+   "tieu_de": "Cho nhân viên",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như sổ tay công ty biết trả lời.",
+   "loi_en": "Like a company handbook that answers back.",
+   "tieu_de": "Sổ tay biết trả lời",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Nhân viên mới khỏi phải hỏi người cũ cả ngày. Người cũ đỡ bị làm phiền.",
+   "loi_en": "Right. New hires stop asking veterans all day. Veterans get fewer interruptions.",
+   "tieu_de": "Đỡ hỏi người cũ",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng có tài liệu nhân viên này xem được, nhân viên kia không.",
+   "loi_en": "But some docs are for some staff only.",
+   "tieu_de": "Quyền xem khác nhau",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng, phải phân quyền. Kế toán tra được bảng lương, nhân viên bán hàng thì không. Thủ thư phải biết ai đang hỏi.",
+   "loi_en": "Yes, permissions. Accounting sees payroll, sales doesn't. The librarian must know who's asking.",
+   "tieu_de": "Phân quyền",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lỡ phân quyền sai thì lộ hết.",
+   "loi_en": "Wrong permissions and everything leaks.",
+   "tieu_de": "Sai là lộ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì vậy làm phân quyền từ đầu, và thử bằng tài khoản nhân viên thường trước khi mở cho cả công ty.",
+   "loi_en": "So set permissions from the start and test with a regular staff account before company-wide.",
+   "tieu_de": "Thử tài khoản thường",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn dữ liệu có gửi ra ngoài công ty không anh?",
+   "loi_en": "Does data leave the company?",
+   "tieu_de": "Dữ liệu ra ngoài?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tùy cách dựng. Phải hỏi rõ tài liệu lưu ở đâu, phiếu gửi cho mô hình nào, có dùng để huấn luyện không.",
+   "loi_en": "Depends on setup. Ask where docs live, which model gets the cards, and whether it's used for training.",
+   "tieu_de": "Hỏi rõ lưu ở đâu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ghi những điều đó vào hợp đồng luôn.",
+   "loi_en": "Put that in the contract.",
+   "tieu_de": "Ghi hợp đồng",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Lời hứa miệng không đủ, phải có giấy trắng mực đen.",
+   "loi_en": "Right. Verbal promises aren't enough; get it in writing.",
+   "tieu_de": "Giấy trắng mực đen",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Không chỉ cho khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có khi nào RAG không giải quyết được không anh?",
+   "loi_en": "When does RAG fall short?",
+   "tieu_de": "RAG chưa đủ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi câu hỏi cần tính toán trên dữ liệu sống, như hôm nay còn bao nhiêu hàng trong kho.",
+   "loi_en": "When questions need live data calculations, like stock left today.",
+   "tieu_de": "Cần dữ liệu sống",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tồn kho đổi từng phút, tài liệu đâu kịp.",
+   "loi_en": "Stock changes by the minute.",
+   "tieu_de": "Đổi từng phút",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Lúc đó AI cần công cụ gọi thẳng phần mềm kho, chứ không tra tài liệu. Ghép cả hai mới đủ.",
+   "loi_en": "Right. Then AI needs a tool calling the inventory system, not docs. Combine both.",
+   "tieu_de": "Gọi thẳng phần mềm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tài liệu cho kiến thức, công cụ cho số liệu sống.",
+   "loi_en": "Docs for knowledge, tools for live data.",
+   "tieu_de": "Tài liệu và công cụ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuẩn. Đó là bước lên tác tử, mình sẽ nói ở các tập sau.",
+   "loi_en": "Exactly. That's the step toward agents, coming in later episodes.",
+   "tieu_de": "Bước lên tác tử",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Khi RAG chưa đủ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cửa hàng nhỏ như em bắt đầu RAG thế nào anh?",
+   "loi_en": "How does a small shop like mine start?",
+   "tieu_de": "Bắt đầu nhỏ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu với một tệp câu hỏi thường gặp thật tốt: năm mươi câu, mỗi câu một câu trả lời chuẩn.",
+   "loi_en": "Start with one excellent FAQ: fifty questions, each with a standard answer.",
+   "tieu_de": "50 câu chuẩn",
+   "hinh": [
+    "trang"
+   ],
+   "so": "50 câu",
+   "nhan_manh": [
+    "50 câu"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chưa cần kho to?",
+   "loi_en": "No big store yet?",
+   "tieu_de": "Chưa cần kho to",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa. Năm mươi câu tốt đã trả lời được phần lớn tin nhắn khách. Chạy ổn rồi mới thêm tài liệu.",
+   "loi_en": "Not yet. Fifty good answers cover most messages. Expand once it runs well.",
+   "tieu_de": "Ổn rồi mới thêm",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu khách hỏi mà chưa có trong tệp thì sao?",
+   "loi_en": "And questions not in the file?",
+   "tieu_de": "Câu chưa có",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chuyển người trả lời, rồi người bổ sung câu đó vào tệp. Tủ sách lớn dần theo câu hỏi thật.",
+   "loi_en": "Hand to a person, who then adds it. The shelf grows from real questions.",
+   "tieu_de": "Lớn dần theo câu thật",
+   "hinh": [
+    "cay"
+   ],
+   "chuong": "Khám Phá AI · 11 Bắt đầu nhỏ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: RAG là thủ thư, tra trước viết sau, và cái khó nằm ở tủ sách.",
+   "loi_en": "So: RAG is a librarian, look up then write, and the hard part is the shelf.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gom đúng, dọn sạch, cắt khéo, tìm lai, có nguồn, có bộ câu hỏi kiểm. Thiếu một bước là hỏng một chỗ.",
+   "loi_en": "Gather right, clean, chunk well, hybrid search, cite, test. Skip one and something breaks.",
+   "tieu_de": "Sáu bước nhớ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có thủ thư AI như vậy thì bắt đầu từ đâu anh?",
+   "loi_en": "Where should a business start for an AI librarian?",
+   "tieu_de": "Doanh nghiệp bắt đầu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp dọn tủ tài liệu, soạn bộ câu hỏi chuẩn, dựng thủ thư AI có nguồn và có người kiểm.",
+   "loi_en": "CoreSol helps owners clean the shelf, write standard Q and A, and build a cited, reviewed AI librarian.",
+   "tieu_de": "CoreSol dọn cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình đặt câu lệnh, RAG và tinh chỉnh lên sàn đấu, xem chọn cách nào cho đúng việc. Hẹn gặp lại.",
+   "loi_en": "Next time: prompts, RAG and fine-tuning in the ring. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "ten": "Transformer và cơ chế chú ý: bộ não của mọi chatbot",
+ "so_de": 3,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "15-ky-thuat-3d",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CƠ CHẾ CHÚ Ý",
+ "dong_duoi": "BỘ NÃO CỦA CHATBOT",
+ "can_cu": [
+  {
+   "tieu_de": "Transformers, the tech behind LLMs",
+   "kenh": "3Blue1Brown",
+   "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+   "luot_xem": 12000000,
+   "phut": 27,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "What is generative AI and how does it work? Turing Lectures",
+   "kenh": "The Royal Institution",
+   "link": "https://www.youtube.com/watch?v=_6R7Ym6Vy_I",
+   "luot_xem": 1600000,
+   "phut": 46,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Bài báo Attention Is All You Need, nhóm tác giả Google, công bố tháng 6 năm 2017, giới thiệu kiến trúc Transformer",
+   "nguon": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+   "y": "Mamba (kiến trúc không gian trạng thái, 12/2023) và mô hình lai là hướng thay thế; tới 12/2026 các chatbot lớn vẫn dựa chủ yếu trên Transformer hoặc lai có lớp chú ý",
+   "nguon": "https://arxiv.org/abs/2312.00752"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Ví dụ câu tiếng Việt là minh họa, con số chú ý trong clip là hình dung, không phải số đo thật. Kiểm lại tình hình kiến trúc mới trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, câu \"con bò kéo xe qua cầu, nó gãy\". Cái gì gãy vậy anh?",
+   "loi_en": "\"The cow pulled the cart over the bridge, and it broke.\" What broke?",
+   "tieu_de": "Cái gì gãy?",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Em đọc là hiểu ngay: cầu gãy, hoặc xe gãy. Ít ai nghĩ con bò gãy.",
+   "loi_en": "You get it instantly: the bridge or the cart broke. Hardly anyone thinks the cow did.",
+   "tieu_de": "Người hiểu ngay",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Dễ mà anh. Nhưng máy làm sao biết chữ \"nó\" chỉ cái gì?",
+   "loi_en": "Easy. But how does a machine know what \"it\" refers to?",
+   "tieu_de": "Máy hiểu \"nó\" sao?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi nhỏ đó chính là chìa khóa của mọi chatbot ngày nay. Câu trả lời có tên: cơ chế chú ý.",
+   "loi_en": "That small question is the key to every chatbot today. The answer has a name: attention.",
+   "tieu_de": "Cơ chế chú ý",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình mở cái hộp đen đó ra, không cần một dòng công thức nào.",
+   "loi_en": "Today we open that black box, without a single formula.",
+   "tieu_de": "Mở hộp đen",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không công thức thì em theo được. Bắt đầu đi anh.",
+   "loi_en": "No formulas, I can follow. Let's go.",
+   "tieu_de": "Bắt đầu",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trước khi có cơ chế chú ý thì máy đọc câu kiểu gì?",
+   "loi_en": "Before attention, how did machines read sentences?",
+   "tieu_de": "Trước đây đọc sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đọc lần lượt từng chữ, từ trái qua phải, như người cầm đèn pin đi trong hẻm tối.",
+   "loi_en": "One word at a time, left to right, like walking a dark alley with a flashlight.",
+   "tieu_de": "Đèn pin trong hẻm",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi chữ đi qua, máy giữ lại một chút trí nhớ, rồi mang theo sang chữ kế tiếp.",
+   "loi_en": "At each word, the machine kept a bit of memory and carried it to the next.",
+   "tieu_de": "Mang trí nhớ theo",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy câu dài thì sao anh?",
+   "loi_en": "And long sentences?",
+   "tieu_de": "Câu dài thì sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu dài là quên. Tới cuối câu, chữ đầu câu đã mờ đi gần hết, như nhớ lại tên người gặp từ sáng.",
+   "loi_en": "They forget. By the end, the first words have faded, like recalling a name from this morning.",
+   "tieu_de": "Câu dài là quên",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thêm nữa, đọc lần lượt thì không chia việc được. Máy có nhiều nhân cũng phải chờ nhau.",
+   "loi_en": "Also, reading in order can't be split. Many cores still have to wait in line.",
+   "tieu_de": "Không chia việc được",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vừa hay quên, vừa chậm. Khó dạy cho nó đọc cả internet ha.",
+   "loi_en": "Forgetful and slow. Hard to train on the whole internet then.",
+   "tieu_de": "Hay quên lại chậm",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đó là bức tường mà ngành AI đứng trước suốt nhiều năm.",
+   "loi_en": "Right. That was the wall AI faced for years.",
+   "tieu_de": "Bức tường nhiều năm",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Trước Transformer máy đọc thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi ai phá được bức tường đó anh?",
+   "loi_en": "Who broke that wall?",
+   "tieu_de": "Ai phá tường",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng 6 năm 2017, một nhóm nhà nghiên cứu ở Google công bố bài báo tên là: Chú ý là tất cả những gì bạn cần.",
+   "loi_en": "In June 2017, a Google research team published a paper titled Attention Is All You Need.",
+   "tieu_de": "Bài báo 2017",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ đề xuất một kiến trúc mới, đặt tên là Transformer. Chữ T trong GPT chính là chữ này.",
+   "loi_en": "They proposed a new architecture called the Transformer. The T in GPT is that word.",
+   "tieu_de": "Chữ T trong GPT",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ý tưởng chính của nó là gì anh?",
+   "loi_en": "What's the core idea?",
+   "tieu_de": "Ý tưởng chính",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bỏ đèn pin đi, bật đèn cả phòng. Mọi chữ trong câu nhìn thấy nhau cùng một lúc.",
+   "loi_en": "Drop the flashlight, turn on the room lights. Every word sees every other word at once.",
+   "tieu_de": "Bật đèn cả phòng",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi chữ tự hỏi: trong cả câu này, chữ nào liên quan tới mình nhất? Rồi nó dồn chú ý vào đó.",
+   "loi_en": "Each word asks: in this sentence, which words matter most to me? Then it focuses there.",
+   "tieu_de": "Chữ nào liên quan nhất",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe giống em đọc lướt tìm chữ quan trọng.",
+   "loi_en": "Sounds like me skimming for key words.",
+   "tieu_de": "Giống đọc lướt",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất giống. Chỉ khác là máy làm điều đó cho từng chữ, với từng chữ khác, cùng một lúc.",
+   "loi_en": "Very similar. Except the machine does it for every word, against every other word, simultaneously.",
+   "tieu_de": "Mọi chữ cùng lúc",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 03 Bài báo năm 2017"
+  },
+  {
+   "giong": "nu",
+   "loi": "Áp vào câu con bò đi anh. Chữ \"nó\" sẽ nhìn đi đâu?",
+   "loi_en": "Apply it to the cow sentence. Where does \"it\" look?",
+   "tieu_de": "Chữ \"nó\" nhìn đâu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ \"nó\" nhìn khắp câu: con bò, xe, cầu. Rồi nó cân xem chữ nào hợp với chữ \"gãy\" đi sau.",
+   "loi_en": "\"It\" scans the sentence: cow, cart, bridge. Then weighs which fits with \"broke\" that follows.",
+   "tieu_de": "Cân từng chữ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung thế này: cầu được nhiều chú ý nhất, xe ít hơn, con bò rất ít. Đây là hình dung, không phải số đo thật.",
+   "loi_en": "Picture it: bridge gets the most attention, cart less, cow very little. An illustration, not real numbers.",
+   "tieu_de": "Cầu nhiều, bò ít",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao máy biết cầu hay gãy hơn bò?",
+   "loi_en": "How does it know bridges break more than cows?",
+   "tieu_de": "Sao biết cầu gãy",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì nó đã đọc hàng tỷ câu. Trong đó \"cầu gãy\" xuất hiện nhiều, \"bò gãy\" gần như không có.",
+   "loi_en": "Because it read billions of sentences. \"Bridge broke\" appears a lot, \"cow broke\" almost never.",
+   "tieu_de": "Đọc hàng tỷ câu",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đổi câu thành \"con bò kéo xe qua cầu, nó mệt\". Lúc này chữ \"nó\" sẽ dồn chú ý sang con bò.",
+   "loi_en": "Change it to \"the cow pulled the cart over the bridge, it was tired.\" Now \"it\" shifts to the cow.",
+   "tieu_de": "Đổi chữ, đổi chú ý",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hay quá. Chỉ một chữ cuối mà đổi hết ý.",
+   "loi_en": "Amazing. One last word changes everything.",
+   "tieu_de": "Một chữ đổi ý",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là sức mạnh của chú ý: nghĩa của mỗi chữ được tính lại theo cả câu, không cố định.",
+   "loi_en": "That's attention's power: each word's meaning is recomputed from the whole sentence, not fixed.",
+   "tieu_de": "Nghĩa theo ngữ cảnh",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Giải câu con bò và cây cầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tiếng Việt mình nhiều chữ nhiều nghĩa lắm. Máy có rối không anh?",
+   "loi_en": "Vietnamese has many words with multiple meanings. Does it get confused?",
+   "tieu_de": "Chữ nhiều nghĩa",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy chữ \"đường\". Ăn đường, đi đường, đường cong. Ba chữ giống nhau, ba nghĩa khác nhau.",
+   "loi_en": "Take \"đường\": sugar, road, curve. Same word, three meanings.",
+   "tieu_de": "Chữ \"đường\"",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cơ chế chú ý cho chữ \"đường\" nhìn quanh. Thấy chữ \"ăn\", \"ngọt\" thì hiểu là đường ăn.",
+   "loi_en": "Attention lets \"đường\" look around. Seeing \"eat\" or \"sweet\", it reads as sugar.",
+   "tieu_de": "Nhìn quanh để hiểu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thấy chữ \"xe\", \"kẹt\" thì hiểu là đường đi. Thấy \"vẽ\", \"biểu đồ\" thì là đường cong.",
+   "loi_en": "Seeing \"traffic\", it's a road. Seeing \"draw\" or \"chart\", it's a curve.",
+   "tieu_de": "Mỗi bối cảnh một nghĩa",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là máy không tra từ điển, mà đoán theo hàng xóm của chữ.",
+   "loi_en": "So it doesn't look up a dictionary; it guesses from a word's neighbors.",
+   "tieu_de": "Đoán theo hàng xóm",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Chữ được định nghĩa bởi những chữ đứng quanh nó. Người làm ngôn ngữ đã nói vậy từ lâu.",
+   "loi_en": "Exactly. A word is defined by the company it keeps. Linguists said so long ago.",
+   "tieu_de": "Chữ theo hàng xóm",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 05 Tiếng Việt nhiều nghĩa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi chữ chỉ chú ý một kiểu thôi hả anh?",
+   "loi_en": "Does each word attend in just one way?",
+   "tieu_de": "Một kiểu chú ý?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Transformer có nhiều đầu chú ý chạy song song. Mỗi đầu để ý một chuyện khác nhau.",
+   "loi_en": "No. A Transformer has many attention heads in parallel, each watching something different.",
+   "tieu_de": "Nhiều đầu chú ý",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một đầu lo ngữ pháp: chủ ngữ đâu, động từ đâu. Một đầu lo đại từ chỉ ai. Một đầu lo thời gian.",
+   "loi_en": "One head tracks grammar: subject, verb. One tracks pronouns. One tracks time.",
+   "tieu_de": "Mỗi đầu một việc",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống một tổ biên tập, mỗi người soát một lỗi.",
+   "loi_en": "Like an editing team, each person checking one kind of error.",
+   "tieu_de": "Như tổ biên tập",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình ảnh đó khá sát. Có điều không ai giao việc cho từng đầu. Chúng tự chia việc trong lúc học.",
+   "loi_en": "Pretty close. But nobody assigns jobs to heads; they divide the work themselves while training.",
+   "tieu_de": "Tự chia việc",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và người ta chồng nhiều lớp như vậy lên nhau. Lớp dưới hiểu chữ, lớp trên hiểu ý, hiểu giọng điệu.",
+   "loi_en": "And many such layers are stacked. Lower layers grasp words, upper layers grasp meaning and tone.",
+   "tieu_de": "Chồng nhiều lớp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều đầu chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi vì sao Transformer lại thắng lớn như vậy anh?",
+   "loi_en": "Why did Transformers win so big?",
+   "tieu_de": "Vì sao thắng lớn",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lý do thứ nhất: không còn đọc lần lượt. Cả câu xử lý cùng lúc, nên chia được cho hàng ngàn chip.",
+   "loi_en": "First: no more reading in order. The whole sentence is processed at once, so it splits across thousands of chips.",
+   "tieu_de": "Chia cho nhiều chip",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lý do thứ hai: không còn quên đầu câu. Chữ cuối nhìn thẳng chữ đầu, không phải nhớ qua trung gian.",
+   "loi_en": "Second: no forgetting. The last word looks straight at the first, no relay needed.",
+   "tieu_de": "Không quên đầu câu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lý do thứ ba: càng cho nhiều dữ liệu, càng nhiều chip, nó càng giỏi lên khá đều đặn.",
+   "loi_en": "Third: more data and more chips make it better, fairly steadily.",
+   "tieu_de": "Càng lớn càng giỏi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thế là các công ty đua nhau làm to ra.",
+   "loi_en": "So companies raced to make them bigger.",
+   "tieu_de": "Đua làm to",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. GPT, Claude, Gemini, Llama đều mọc lên trên nền móng đó.",
+   "loi_en": "Right. GPT, Claude, Gemini, Llama all grew on that foundation.",
+   "tieu_de": "Chung một nền móng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không chỉ chữ. Ảnh, âm thanh, video cũng được cắt nhỏ rồi cho chú ý theo cùng cách.",
+   "loi_en": "Not just text. Images, audio, video are chopped up and attended to the same way.",
+   "tieu_de": "Ảnh, tiếng cũng vậy",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 07 Vì sao Transformer thắng lớn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe hoàn hảo quá. Có điểm yếu không anh?",
+   "loi_en": "Sounds perfect. Any weakness?",
+   "tieu_de": "Có điểm yếu không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Mọi chữ nhìn mọi chữ, nghĩa là văn bản dài gấp đôi thì phép so sánh tăng gần gấp bốn.",
+   "loi_en": "Yes. Every word looks at every word, so doubling the text nearly quadruples the comparisons.",
+   "tieu_de": "Dài gấp 2, tốn gấp 4",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lý do chatbot có giới hạn độ dài, và đọc tài liệu dài thì tốn tiền hơn hẳn.",
+   "loi_en": "That's why chatbots have length limits, and long documents cost much more.",
+   "tieu_de": "Giới hạn độ dài",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy người ta có tìm cách khác không?",
+   "loi_en": "So are people looking for alternatives?",
+   "tieu_de": "Có cách khác không",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Cuối năm 2023 có kiến trúc Mamba, đọc tuần tự nhưng thông minh hơn, tốn ít hơn với văn bản dài.",
+   "loi_en": "Yes. In late 2023 came Mamba, reading sequentially but smarter, cheaper on long text.",
+   "tieu_de": "Kiến trúc Mamba",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều nhóm còn làm mô hình lai: phần lớn là lớp rẻ, xen vài lớp chú ý để giữ độ chính xác.",
+   "loi_en": "Many teams build hybrids: mostly cheap layers, with some attention layers for accuracy.",
+   "tieu_de": "Mô hình lai",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng tới cuối năm 2026, các chatbot lớn vẫn dựa chủ yếu vào chú ý. Nền móng 2017 vẫn đứng vững.",
+   "loi_en": "But by late 2026, major chatbots still rely mainly on attention. The 2017 foundation stands.",
+   "tieu_de": "Nền móng vẫn vững",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Cái giá của chú ý"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu câu rồi, nhưng máy làm sao viết ra câu trả lời hả anh?",
+   "loi_en": "It understands, but how does it write an answer?",
+   "tieu_de": "Từ hiểu tới viết",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Sau khi các lớp chú ý tính xong, máy có một bức tranh về cả đoạn văn. Từ đó nó đoán chữ tiếp theo.",
+   "loi_en": "After the attention layers finish, it has a picture of the whole passage. From that it predicts the next word.",
+   "tieu_de": "Đoán chữ tiếp theo",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đoán xong một chữ, nó gắn chữ đó vào cuối, chạy chú ý lại, rồi đoán chữ kế. Cứ thế tới hết câu.",
+   "loi_en": "Having picked a word, it appends it, runs attention again, and predicts the next. Until the end.",
+   "tieu_de": "Từng chữ một",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mỗi chữ mới viết ra cũng được chú ý luôn?",
+   "loi_en": "So each new word gets attended to as well?",
+   "tieu_de": "Chữ mới cũng được nhìn",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Chữ nó vừa viết trở thành ngữ cảnh cho chữ sau. Vì vậy câu trả lời liền mạch, không rời rạc.",
+   "loi_en": "Yes. What it just wrote becomes context for what's next. That's why answers flow.",
+   "tieu_de": "Liền mạch",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng cũng vì vậy, nếu đầu câu trả lời đi sai hướng, phần sau dễ sai theo. Như bước lệch từ bậc đầu.",
+   "loi_en": "But if the start goes wrong, the rest may follow. Like missing the first stair.",
+   "tieu_de": "Sai từ đầu, sai theo",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hèn chi có lúc em bảo nó làm lại là ra kết quả khác hẳn.",
+   "loi_en": "No wonder asking it to retry gives totally different results.",
+   "tieu_de": "Làm lại ra khác",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính nó. Mỗi lần chọn chữ có chút ngẫu nhiên, chữ đầu khác thì cả đoạn sau rẽ hướng khác.",
+   "loi_en": "Exactly. Word choice has some randomness; a different first word sends the rest elsewhere.",
+   "tieu_de": "Chút ngẫu nhiên",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Từ chú ý tới câu trả lời"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em hay nghe \"cửa sổ ngữ cảnh\". Nó liên quan gì tới chú ý không anh?",
+   "loi_en": "I hear about the \"context window\". Related to attention?",
+   "tieu_de": "Cửa sổ ngữ cảnh",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Liên quan trực tiếp. Cửa sổ ngữ cảnh là số chữ tối đa mà các lớp chú ý được nhìn cùng một lúc.",
+   "loi_en": "Directly. The context window is the most text the attention layers can see at once.",
+   "tieu_de": "Giới hạn nhìn cùng lúc",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Những gì nằm ngoài cửa sổ thì máy không thấy, dù em đã gửi từ đầu cuộc trò chuyện.",
+   "loi_en": "What falls outside the window, the machine can't see, even if you sent it at the start.",
+   "tieu_de": "Ngoài cửa sổ là mất",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy nói chuyện dài quá thì nó quên chuyện đầu?",
+   "loi_en": "So in very long chats it forgets the beginning?",
+   "tieu_de": "Chat dài thì quên",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể. Các công cụ mới tự tóm tắt phần cũ để giữ lại, nhưng tóm tắt thì vẫn rơi rớt chi tiết.",
+   "loi_en": "It can. Newer tools summarize old parts to keep them, but summaries still drop details.",
+   "tieu_de": "Tóm tắt vẫn rơi rớt",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mẹo nhỏ: việc quan trọng thì mở cuộc trò chuyện mới, dán lại đúng thông tin cần dùng.",
+   "loi_en": "Tip: for important work, start a fresh chat and paste just the info you need.",
+   "tieu_de": "Mở cuộc mới",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Bộ nhớ ngữ cảnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có hiểu lầm nào người ta hay mắc khi nói về cơ chế chú ý không anh?",
+   "loi_en": "Any common misconceptions about attention?",
+   "tieu_de": "Hiểu lầm hay gặp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu lầm một: máy chú ý giống người tập trung. Không phải. Nó chỉ là phép cân trọng số giữa các chữ.",
+   "loi_en": "One: machine attention is like human focus. No. It's just weighting between words.",
+   "tieu_de": "Không như người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu lầm hai: nhìn bản đồ chú ý là biết máy nghĩ gì. Bản đồ chỉ cho một phần, không phải toàn bộ lý do.",
+   "loi_en": "Two: an attention map shows what it thinks. It shows only part of the reasoning, not all.",
+   "tieu_de": "Bản đồ chưa đủ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hiểu lầm ba: chú ý giỏi là hết bịa. Máy vẫn có thể chú ý đúng chỗ mà vẫn đoán sai sự thật.",
+   "loi_en": "Three: good attention means no making things up. It can attend correctly and still guess facts wrong.",
+   "tieu_de": "Vẫn có thể bịa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy dùng chatbot vẫn phải kiểm lại thông tin quan trọng.",
+   "loi_en": "So we still need to check important info.",
+   "tieu_de": "Vẫn phải kiểm",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nam",
+   "loi": "Luôn luôn. Nhất là con số, tên người, và điều luật.",
+   "loi_en": "Always. Especially numbers, names, and regulations.",
+   "tieu_de": "Kiểm số, tên, luật",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 11 Hiểu lầm hay gặp"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu chú ý rồi thì em dùng chatbot giỏi hơn chỗ nào anh?",
+   "loi_en": "Knowing attention, how do I use chatbots better?",
+   "tieu_de": "Dùng giỏi hơn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: đặt thông tin quan trọng rõ ràng, gần câu hỏi. Đừng chôn nó giữa ba trang dài.",
+   "loi_en": "One: put key info clearly, near your question. Don't bury it in three long pages.",
+   "tieu_de": "Để ý chính gần câu hỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: tránh chữ \"nó\", \"cái đó\" mơ hồ. Gọi đúng tên đồ vật, máy đỡ phải đoán.",
+   "loi_en": "Two: avoid vague \"it\" or \"that\". Name things directly so the machine guesses less.",
+   "tieu_de": "Gọi đúng tên",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: tài liệu dài thì chia nhỏ, hỏi từng phần. Vừa rẻ hơn, vừa ít sót hơn.",
+   "loi_en": "Three: split long docs and ask part by part. Cheaper and fewer misses.",
+   "tieu_de": "Chia nhỏ tài liệu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy mẹo này áp cho doanh nghiệp được không anh?",
+   "loi_en": "Do these tips work for businesses?",
+   "tieu_de": "Áp cho doanh nghiệp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Hồ sơ nội bộ viết rõ, gọi đúng tên sản phẩm, chia mục gọn, thì trợ lý AI trả lời đúng hơn hẳn.",
+   "loi_en": "Yes. Clear internal docs, exact product names, tidy sections, and AI assistants answer far better.",
+   "tieu_de": "Hồ sơ viết rõ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 12 Áp dụng khi dùng chatbot"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại hôm nay: Transformer cho mọi chữ nhìn nhau cùng lúc, và cân xem chữ nào quan trọng.",
+   "loi_en": "Recap: Transformers let every word see the others at once and weigh which matter.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ vậy máy hiểu \"nó\" là cầu hay bò, \"đường\" là ăn hay đi. Và nhờ vậy mới có chatbot như hôm nay.",
+   "loi_en": "That's how it knows \"it\" is bridge or cow, \"đường\" is sugar or road. And why today's chatbots exist.",
+   "tieu_de": "Chú ý sinh chatbot",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn trợ lý AI đọc đúng hồ sơ của mình thì bắt đầu từ đâu anh?",
+   "loi_en": "Where should a business start to make an AI assistant read its docs correctly?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp sắp lại hồ sơ, quy trình cho gọn để AI đọc đúng, rồi dựng trợ lý trên đó. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps tidy your docs and processes so AI reads them right, then builds the assistant. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI để xem tiếp nha mọi người.",
+   "loi_en": "If you liked it, follow Khám Phá AI for more.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn về token, và vì sao tiếng Việt tốn token hơn tiếng Anh. Hẹn gặp lại.",
+   "loi_en": "Next: tokens, and why Vietnamese costs more tokens than English. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

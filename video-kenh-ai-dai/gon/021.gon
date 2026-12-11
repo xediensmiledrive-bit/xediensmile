@@ -1,0 +1,97 @@
+!so_de=21
+!phong_cach=01-phim-tu-lieu
+!phu=08-du-lieu-ban-do,10-chu-dong-ap-phich
+!tren=LỊCH SỬ AI 75 NĂM
+!duoi=TỪ TURING TỚI CHATGPT
+!kiem=Turing, Computing Machinery and Intelligence (1950); hội thảo Dartmouth (1956) đặt tên trí tuệ nhân tạo|https://plato.stanford.edu/entries/artificial-intelligence/
+!kiem=Báo cáo ALPAC (1966) làm cắt tiền dịch máy; báo cáo Lighthill (1973) mở đầu mùa đông AI thứ nhất; sụp thị trường máy Lisp và hệ chuyên gia cuối thập niên 1980 mở đầu mùa đông thứ hai|https://en.wikipedia.org/wiki/AI_winter
+!kiem=Deep Blue thắng Kasparov (1997); AlexNet thắng ImageNet (2012); AlphaGo thắng Lee Sedol (03/2016); Transformer (06/2017); ChatGPT ra mắt 30/11/2022|https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence
+!kiem=Giải Turing 2018 cho Hinton, Bengio, LeCun; Nobel Vật lý 2024 cho Hopfield và Hinton; Nobel Hóa học 2024 một phần cho Hassabis và Jumper (AlphaFold)|https://www.nobelprize.org/prizes/physics/2024/summary/
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Mốc lịch sử ổn định. "Ba mùa đông" ở đây gồm cú hụt dịch máy thập niên 1960 và hai mùa đông lớn; nói rõ trong lời thoại.
+@Mở đầu
+Q|Anh ơi, em tưởng AI mới có mấy năm nay, từ lúc có ChatGPT. Hóa ra không phải hả anh?|I thought AI is just a few years old, since ChatGPT. Not so?|AI mới có?|chip-ai
+A|Không đâu. AI đã bảy mươi lăm năm tuổi, gần bằng tuổi máy tính. ChatGPT chỉ là chương mới nhất.|Not at all. AI is seventy-five years old, almost as old as computers. ChatGPT is just the latest chapter.|Bảy mươi lăm tuổi|dong-ho
+Q|Bảy mươi lăm năm mà sao giờ mới bùng nổ anh?|Seventy-five years, so why the boom only now?|Sao giờ mới bùng|ten-lua
+A|Vì đường đi của AI không thẳng. Nó trải qua ba lần mùa đông, tiền bị cắt, người bỏ nghề. Rồi ba lần hồi sinh.|Because its path wasn't straight. It went through three winters, funding cut, people leaving. And three revivals.|Ba mùa đông|mat-troi
+A|Hôm nay mình đi qua bảy mươi lăm năm đó như xem một bộ phim tư liệu. Mỗi mốc đều có năm, có tên thật.|Today we go through those seventy-five years like a documentary. Every milestone has a year and real names.|Xem như phim tư liệu|may
+@Năm 1950: câu hỏi của Turing
+Q|Bắt đầu từ đâu anh?|Where does it start?|Bắt đầu từ đâu|trang
+A|Năm 1950, nhà toán học người Anh Alan Turing viết một bài báo với câu hỏi: máy móc có thể suy nghĩ không?|In 1950, British mathematician Alan Turing wrote a paper asking: can machines think?|Turing năm 1950|nguoi
+A|Ông đề xuất một phép thử: một người trò chuyện qua chữ với máy và với người. Nếu không phân biệt được, thì coi như máy biết suy nghĩ.|He proposed a test: someone chats by text with a machine and a human. If they can't tell which is which, the machine thinks.|Phép thử Turing|dien-thoai
+Q|Hồi đó đã có máy tính chưa anh?|Were there computers then?|Có máy tính chưa|may
+A|Có, nhưng to bằng cả căn phòng, chạy bằng bóng đèn điện tử, yếu hơn chiếc máy tính bỏ túi bây giờ rất nhiều.|Yes, but room-sized, running on vacuum tubes, far weaker than today's pocket calculators.|To bằng căn phòng|toa-nha
+A|Vậy mà Turing đã nghĩ tới chuyện máy học như một đứa trẻ, thay vì được dạy sẵn mọi thứ.|Yet Turing already imagined machines learning like a child, instead of being pre-programmed with everything.|Máy học như trẻ con|bong-den
+@Năm 1956: AI có tên
+Q|Còn cái tên trí tuệ nhân tạo có từ khi nào anh?|When did the name artificial intelligence appear?|Cái tên ra đời|ghim
+A|Mùa hè năm 1956, ở trường Dartmouth bên Mỹ. Một nhóm nhà khoa học, trong đó có John McCarthy và Marvin Minsky, họp suốt mấy tuần.|Summer 1956, at Dartmouth in the US. A group including John McCarthy and Marvin Minsky met for weeks.|Dartmouth 1956|toa-nha
+A|Họ đặt tên ngành là trí tuệ nhân tạo, và rất lạc quan. Họ tin chỉ vài năm nữa máy sẽ làm được mọi việc của người.|They named the field artificial intelligence and were very optimistic, believing machines would do anything humans can within years.|Lạc quan quá sớm|mat-troi
+Q|Rồi có làm được không anh?|Did they?|Có làm được không|khien
+A|Làm được vài thứ ấn tượng: chương trình chứng minh định lý, chơi cờ đam, giải đố logic. Nhưng toàn trong thế giới nhỏ, luật rõ ràng.|Some impressive things: theorem provers, checkers, logic puzzles. But all in small worlds with clear rules.|Thế giới nhỏ|muc-tieu
+A|Ra đời thực, nơi mọi thứ lộn xộn và mơ hồ, các chương trình đó gần như bó tay.|In the messy, ambiguous real world, those programs were nearly helpless.|Đời thực thì bó tay|khien
+@Mùa đông thứ nhất
+Q|Vậy mùa đông đầu tiên tới khi nào anh?|When did the first winter come?|Mùa đông đầu|dong-ho
+A|Cú lạnh đầu tiên là dịch máy. Năm 1966, một báo cáo ở Mỹ kết luận máy dịch quá kém, đắt hơn thuê người. Tiền bị cắt.|The first chill was machine translation. In 1966 a US report concluded it was poor and costlier than humans. Funding was cut.|Dịch máy thất bại|trang
+A|Năm 1973, ở Anh có báo cáo Lighthill chê AI hứa nhiều làm ít. Chính phủ Anh, rồi Mỹ, cắt mạnh tiền nghiên cứu.|In 1973, Britain's Lighthill report said AI overpromised. The UK, then US, slashed research funding.|Báo cáo Lighthill|toa-nha
+Q|Người làm AI lúc đó chắc buồn lắm.|AI researchers must have been gutted.|Chắc buồn lắm|tim
+A|Nhiều người chuyển ngành, nhiều nơi tránh dùng chữ AI khi xin tiền. Mùa đông thứ nhất kéo dài tới khoảng cuối thập niên bảy mươi.|Many switched fields; many avoided saying AI when seeking funds. The first winter lasted until the late seventies.|Tránh chữ AI|khien
+@Hồi sinh lần một: hệ chuyên gia
+Q|Rồi AI sống lại bằng cách nào anh?|How did AI come back?|Sống lại thế nào|ten-lua
+A|Bằng hệ chuyên gia. Ý tưởng: phỏng vấn chuyên gia, ghi kinh nghiệm thành hàng ngàn luật nếu thế này thì thế kia, rồi cho máy làm theo.|Through expert systems: interview experts, encode their know-how as thousands of if-then rules, and let machines follow.|Hệ chuyên gia|trang
+A|Thập niên tám mươi, nhiều công ty lớn dùng hệ chuyên gia để cấu hình máy tính, chẩn đoán bệnh, duyệt hồ sơ vay. Có nơi tiết kiệm được rất nhiều tiền.|In the eighties, big firms used them to configure computers, diagnose disease, approve loans. Some saved a lot.|Doanh nghiệp đổ tiền|tien
+Q|Nghe thực tế đó chứ.|Sounds practical.|Nghe thực tế|muc-tieu
+A|Thực tế, nhưng giòn. Luật nhiều quá thì mâu thuẫn nhau. Gặp trường hợp chưa có luật thì sai ngớ ngẩn. Sửa thì phải có người viết luật.|Practical but brittle. Too many rules contradict. Unseen cases cause silly errors. Fixes need rule writers.|Thực tế nhưng giòn|khien
+@Mùa đông thứ hai
+Q|Rồi mùa đông thứ hai tới?|Then the second winter?|Mùa đông thứ hai|mat-troi
+A|Cuối thập niên tám mươi. Máy tính cá nhân rẻ lên, mạnh lên, đè bẹp thị trường máy chuyên chạy AI đắt tiền. Hệ chuyên gia tốn công giữ.|Late eighties. Cheap, powerful PCs crushed the market for expensive AI machines. Expert systems were costly to maintain.|Thị trường sụp|bieu-do
+A|Lại cắt tiền, lại chuyển ngành. Tới đầu thập niên chín mươi, chữ AI gần như là chữ xấu trong giới đầu tư.|Funding cut again, people left again. By the early nineties, AI was almost a dirty word among investors.|AI thành chữ xấu|khien
+Q|Hai lần hứa rồi hụt, chắc ai cũng nghi.|Twice overpromised, everyone must be skeptical.|Ai cũng nghi|nguoi
+A|Đúng. Nhưng trong bóng tối, một nhóm nhỏ vẫn kiên trì với một ý tưởng bị chê: mạng nơ-ron, cho máy tự học từ dữ liệu.|Right. But in the dark, a small group persisted with an unfashionable idea: neural networks, learning from data.|Nhóm nhỏ kiên trì|bong-den
+@Hồi sinh lần hai: máy học
+Q|Mạng nơ-ron có từ hồi nào anh?|When did neural networks start?|Mạng nơ-ron|chip-ai
+A|Ý tưởng có từ thập niên bốn mươi, năm mươi. Năm 1986, nhóm của Geoffrey Hinton phổ biến cách dạy mạng nhiều lớp, gọi là lan truyền ngược.|The idea dates to the forties and fifties. In 1986, Geoffrey Hinton's group popularized training multi-layer nets via backpropagation.|Lan truyền ngược 1986|cau-thang
+A|Thập niên chín mươi, máy học thống kê lặng lẽ đi vào đời sống: lọc thư rác, đọc chữ viết tay trên phong bì, gợi ý sản phẩm.|In the nineties, statistical machine learning quietly entered life: spam filters, reading handwritten envelopes, product recommendations.|Lặng lẽ vào đời|dien-thoai
+Q|Còn vụ máy thắng cờ vua thì sao anh?|What about the chess win?|Máy thắng cờ vua|sao
+A|Năm 1997, máy Deep Blue của IBM thắng nhà vô địch Garry Kasparov. Nhưng Deep Blue chủ yếu tính nước đi bằng sức mạnh, không học như mạng nơ-ron.|In 1997, IBM's Deep Blue beat champion Garry Kasparov. But it mainly brute-forced moves, not learning like neural nets.|Deep Blue 1997|muc-tieu
+A|Dù vậy, đó là lần đầu cả thế giới thấy máy vượt người ở một trò từng được coi là đỉnh cao trí tuệ.|Still, it was the first time the world saw a machine beat humans at a game once seen as the peak of intellect.|Máy vượt người|ten-lua
+@Năm 2012: học sâu bùng nổ
+Q|Vậy học sâu bùng nổ khi nào anh?|When did deep learning explode?|Học sâu bùng nổ|bieu-do
+A|Năm 2012. Một mạng nơ-ron tên AlexNet, của nhóm Hinton ở Toronto, thắng cuộc thi nhận dạng ảnh ImageNet, bỏ xa các đối thủ.|In 2012. AlexNet, from Hinton's Toronto group, won the ImageNet image recognition contest by a wide margin.|AlexNet 2012|may
+A|Bí quyết là ba thứ cùng hội tụ: dữ liệu lớn từ internet, card đồ họa chơi game tính rất nhanh, và cách huấn luyện đã chín.|The secret: three things converged: big internet data, fast gaming graphics cards, and mature training methods.|Ba thứ hội tụ|chip-ai
+Q|Card chơi game mà làm AI được hả anh?|Gaming cards for AI?|Card chơi game|chip-ai
+A|Được, vì vẽ hình game và tính mạng nơ-ron đều là làm hàng triệu phép nhân cùng lúc. Từ đó công ty làm card đồ họa thành người bán xẻng của cơn sốt AI.|Yes, both game graphics and neural nets do millions of multiplications at once. GPU makers became the shovel sellers of the AI gold rush.|Bán xẻng cơn sốt|tien
+@Năm 2016: AlphaGo
+Q|Còn cờ vây thì sao anh? Nghe nói khó hơn cờ vua nhiều.|And Go? Supposedly much harder than chess.|Cờ vây|sao
+A|Khó hơn rất nhiều. Số thế cờ vây nhiều tới mức không thể tính hết. Nhiều người tin phải vài chục năm nữa máy mới thắng người.|Far harder. Go positions are too many to compute. Many believed machines were decades away from beating humans.|Không thể tính hết|bieu-do
+A|Tháng ba năm 2016, AlphaGo của DeepMind thắng kỳ thủ Lee Sedol bốn ván một. Nó học bằng cách tự chơi với chính mình hàng triệu ván.|March 2016, DeepMind's AlphaGo beat Lee Sedol four games to one. It learned by playing itself millions of times.|AlphaGo 2016|ten-lua
+Q|Tự chơi với mình mà giỏi lên được?|Playing itself made it better?|Tự chơi mà giỏi|tay
+A|Được. Có một nước đi của AlphaGo mà các cao thủ lúc đầu tưởng là sai, sau mới thấy là nước hay chưa ai nghĩ ra.|Yes. One AlphaGo move experts first thought a mistake turned out brilliant, something no human had conceived.|Nước đi chưa ai nghĩ|bong-den
+@Năm 2017 tới 2022: ngôn ngữ
+Q|Rồi tới chatbot thì sao anh?|And then chatbots?|Tới chatbot|dien-thoai
+A|Năm 2017, nhóm ở Google công bố kiến trúc Transformer. Nó cho máy đọc cả đoạn văn cùng lúc, học được từ lượng chữ khổng lồ.|In 2017, a Google team published the Transformer. It let machines read whole passages at once and learn from vast text.|Transformer 2017|trang
+A|Các mô hình GPT ra đời từ đó, mỗi đời to hơn, giỏi hơn. Nhưng mới chỉ giới nghiên cứu để ý.|GPT models followed, each bigger and better. But only researchers noticed.|GPT lặng lẽ lớn|cau-thang
+Q|Rồi tới ngày ChatGPT.|Then came ChatGPT.|Ngày ChatGPT|ten-lua
+A|Ngày ba mươi tháng mười một năm 2022, OpenAI mở ChatGPT cho mọi người dùng thử. Chỉ trong vài tháng, nó thành ứng dụng tăng người dùng nhanh nhất lịch sử lúc đó.|November 30, 2022, OpenAI opened ChatGPT to the public. Within months, it was the fastest-growing app ever at the time.|ChatGPT 2022|dia-cau
+A|Lần này khác hẳn: không chỉ giới khoa học, mà bà bán hàng, học sinh, chủ tiệm đều dùng được AI bằng tiếng nói hằng ngày.|This time was different: not just scientists, but vendors, students, shop owners all used AI in everyday language.|Ai cũng dùng được|nguoi
+@Phần thưởng cho người kiên trì
+Q|Mấy người kiên trì với mạng nơ-ron lúc bị chê, sau này có được ghi nhận không anh?|Were the neural network holdouts ever recognized?|Có được ghi nhận|sao
+A|Có. Giải Turing năm 2018, được ví như giải Nobel của ngành máy tính, trao cho ba người: Geoffrey Hinton, Yoshua Bengio và Yann LeCun.|Yes. The 2018 Turing Award, computing's Nobel, went to Geoffrey Hinton, Yoshua Bengio, and Yann LeCun.|Giải Turing 2018|ghim
+A|Năm 2024 còn bất ngờ hơn. Giải Nobel Vật lý trao cho John Hopfield và Geoffrey Hinton vì những nền móng của mạng nơ-ron.|2024 was more surprising. The Nobel Prize in Physics went to John Hopfield and Geoffrey Hinton for neural network foundations.|Nobel Vật lý 2024|sao
+Q|Nobel luôn hả anh! Còn gì nữa không?|A Nobel! Anything else?|Nobel luôn|ten-lua
+A|Cùng năm đó, Nobel Hóa học có phần cho Demis Hassabis và John Jumper của DeepMind, nhờ AlphaFold đoán hình dạng protein.|That same year, part of the Chemistry Nobel went to DeepMind's Demis Hassabis and John Jumper for AlphaFold's protein structure prediction.|Nobel Hóa học 2024|chip-ai
+A|Đó là lúc AI không còn chỉ là chuyện chơi cờ, nói chuyện. Nó bắt đầu giúp khoa học giải những bài toán khó hàng chục năm.|AI was no longer just games and chat. It began helping science crack decades-old problems.|AI giúp khoa học|bong-den
+Q|Từ chỗ bị chê thành Nobel, nghe như phim.|From ridiculed to Nobel, like a movie.|Như phim|may
+A|Và đó là bài học về kiên nhẫn. Hinton làm mạng nơ-ron từ thập niên bảy mươi, gần năm mươi năm sau mới nhận Nobel.|And a lesson in patience. Hinton worked on neural nets from the seventies, receiving the Nobel nearly fifty years later.|Năm mươi năm kiên nhẫn|dong-ho
+@Bài học từ 75 năm
+Q|Nhìn lại bảy mươi lăm năm, có bài học gì anh?|Looking back, any lessons?|Bài học 75 năm|ghim
+A|Một: lời hứa quá đà thì dẫn tới mùa đông. Mỗi lần hứa máy sắp làm được mọi thứ, sau đó là thất vọng và cắt tiền.|One: overpromising brings winters. Each "machines will do everything soon" led to disappointment and cuts.|Hứa quá đà|khien
+A|Hai: ý tưởng bị chê hôm nay có thể là lời giải ngày mai. Mạng nơ-ron bị bỏ rơi mấy chục năm rồi mới thắng lớn.|Two: today's dismissed idea may be tomorrow's answer. Neural nets were neglected for decades before winning.|Ý bị chê có thể đúng|bong-den
+A|Ba: AI bùng nổ khi dữ liệu, sức tính và phương pháp cùng chín. Thiếu một thứ là chưa tới lúc.|Three: AI booms when data, compute, and methods mature together. Missing one, it's not time yet.|Ba thứ cùng chín|muc-tieu
+Q|Vậy giờ có mùa đông nữa không anh?|Will there be another winter?|Còn mùa đông nữa?|mat-troi
+A|Không ai chắc. Lần này AI đã vào việc thật, kiếm tiền thật, nên khó đóng băng hẳn. Nhưng kỳ vọng quá cao thì một đợt lạnh nhẹ vẫn có thể tới.|Nobody knows. AI now does real work and earns real money, so a full freeze is unlikely. But sky-high expectations could bring a cold spell.|Có thể lạnh nhẹ|khien
+@Kết
+Q|Tóm lại: 1950 Turing hỏi máy có nghĩ không, 1956 ngành có tên, rồi ba lần lạnh, ba lần hồi sinh, tới 2022 thì ChatGPT.|Recap: 1950 Turing asked if machines think, 1956 the field was named, three chills, three revivals, then ChatGPT in 2022.|Tóm lại|ghim
+A|Mỗi lần hồi sinh đều đến từ việc giải được bài toán thật, không phải từ lời hứa. Đó cũng là cách dùng AI tỉnh táo hôm nay.|Each revival came from solving real problems, not promises. That's also how to use AI soberly today.|Giải bài toán thật|tay
+Q|Doanh nghiệp muốn dùng AI tỉnh táo, không chạy theo lời hứa, thì nhờ ai anh?|Who helps a business use AI soberly, not chase hype?|Dùng AI tỉnh táo|toa-nha
+A|CoreSol bắt đầu từ bài toán thật của doanh nghiệp, đo hiệu quả bằng số, rồi mới chọn công cụ AI. Tìm CoreSol nha.|CoreSol starts from your real problems, measures results in numbers, then picks AI tools. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình tiếp tục với một chương khác của AI. Hẹn gặp lại.|Next: another chapter of AI. See you.|Hẹn tập sau|tay

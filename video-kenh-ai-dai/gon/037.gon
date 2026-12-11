@@ -1,0 +1,101 @@
+!so_de=37
+!phong_cach=13-san-dau
+!phu=14-the-tu-duy,08-du-lieu-ban-do
+!tren=RỦI RO AI: HAI PHE TRANH LUẬN
+!duoi=AI ĐÚNG, AI SAI, LUẬT NÓI GÌ
+!kiem=Hinton (Nobel Vật lý 2024) nói khoảng 10 tới 20% khả năng AI giành quyền kiểm soát; ví AI như hổ con (CBS, 04/2025)|https://fortune.com/article/geoffrey-hinton-ai-godfather-tiger-cub/
+!kiem=Elon Musk ước 10 tới 20% khả năng AI đi sai hướng nghiêm trọng, nhưng vẫn ủng hộ phát triển|https://www.techradar.com/pro/top-ai-researcher-says-ai-will-end-humanity-and-we-should-stop-developing-it-now-but-dont-worry-elon-musk-disagrees
+!kiem=EU AI Omnibus: Quy định (EU) 2026/1744 đăng Công báo 24/07/2026, hiệu lực 27/07/2026; nghĩa vụ AI rủi ro cao Phụ lục III dời tới 02/12/2027, Phụ lục I tới 02/08/2028; gắn dấu nội dung AI cho hệ thống ra trước 02/08/2026 hạn 02/12/2026; cấm thêm công cụ tạo ảnh khỏa thân không đồng ý|https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act
+!kiem=Hogan Lovells: thỏa thuận tạm thời 07/05/2026, thêm điều cấm nudifier ở Điều 5|https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules
+!kiem=Luật Trí tuệ nhân tạo số 134/2025/QH15, hiệu lực 01/03/2026|https://nhandan.vn/ocop/luat-tri-tue-nhan-tao-cam-lam-dung-ai-de-gia-mao-thao-tung-truc-loi-post948174.html
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Video căn cứ: Ms. Ruby, Musk "triệu hồi quỷ dữ" (phát biểu MIT 2014). Kiểm lại phát biểu mới nhất của Hinton, LeCun, Musk trước khi dựng. Không bịa xác suất, chỉ dẫn con số chính họ nói. Luật AI Việt Nam đã kiểm số hiệu 134/2025/QH15.
+@Mở đầu
+Q|Anh ơi, em xem clip Elon Musk nói làm AI là đang triệu hồi quỷ dữ. Rồi lại thấy người khác bảo lo vậy là quá lố. Ai đúng anh?|Elon Musk said building AI is summoning the demon. Others say that's overblown. Who's right?|Ai đúng, ai sai|trang
+A|Câu hỏi này chưa ai trả lời chắc được. Nhưng mình có thể xem từng phe nói gì, dựa vào đâu, và luật đang đi tới đâu.|Nobody can answer this for sure. But we can see what each side says, what they rely on, and where the law stands.|Xem hai phe|bieu-do
+Q|Vậy hôm nay mình làm như một trận tranh luận hả anh?|So today is like a debate?|Một trận tranh luận|muc-tieu
+A|Đúng. Một bên là phe lo ngại, một bên là phe cho rằng nỗi lo bị thổi phồng. Cuối cùng mình xem người bình thường nên nghĩ gì.|Right. One side worries, the other thinks the fear is overblown. Then we see what ordinary people should take from it.|Phe lo, phe không lo|nguoi
+@Câu nói của Musk
+Q|Câu triệu hồi quỷ dữ Musk nói khi nào vậy anh?|When did Musk say the demon line?|Câu nói năm 2014|dong-ho
+A|Musk nói câu đó ở một buổi nói chuyện tại MIT năm 2014. Ý ông là làm AI mà thiếu kiểm soát thì giống người tưởng mình điều khiển được thứ mình gọi ra.|Musk said it at an MIT talk in 2014. He meant building AI without control is like thinking you can command what you summon.|Buổi nói ở MIT|toa-nha
+Q|Nhưng Musk cũng lập công ty AI mà anh?|But Musk also founded an AI company.|Musk cũng làm AI|chip-ai
+A|Đúng, và đây là chỗ thú vị. Ông từng góp phần lập OpenAI, rồi sau này lập xAI làm ra Grok. Ông vừa cảnh báo, vừa chạy đua.|Yes, and that's the interesting part. He co-founded OpenAI, then founded xAI, which makes Grok. He warns and races at once.|Vừa cảnh báo vừa đua|ten-lua
+A|Musk từng ước khoảng 10 tới 20 phần trăm khả năng AI đi sai hướng nghiêm trọng. Nhưng ông cho rằng mặt lợi vẫn lớn hơn, nên vẫn làm.|Musk has estimated a 10 to 20 percent chance AI goes badly wrong. But he thinks the upside is bigger, so he keeps building.|Từ 10 tới 20 phần trăm|bieu-do
+@Phe lo ngại: Hinton
+Q|Còn Hinton là ai mà ai cũng nhắc vậy anh?|Who is Hinton, and why does everyone cite him?|Hinton là ai|nguoi
+A|Geoffrey Hinton là một trong những người đặt nền cho học sâu, thứ làm nên AI ngày nay. Ông nhận giải Nobel Vật lý năm 2024 cho công trình mạng thần kinh.|Geoffrey Hinton helped lay the foundation of deep learning, which powers today's AI. He won the 2024 Nobel Prize in Physics for neural network work.|Nobel Vật lý 2024|sao
+A|Năm 2023, ông rời Google để nói thoải mái hơn về rủi ro. Ông nói đã phần nào hối tiếc vì công việc của mình có thể bị dùng sai.|In 2023 he left Google to speak more freely about risks. He said he partly regrets that his work could be misused.|Rời Google để cảnh báo|cua
+Q|Ông lo cụ thể chuyện gì anh?|What exactly does he worry about?|Ông lo điều gì|bong-den
+A|Ông chia làm hai loại. Một là con người dùng AI làm điều xấu, như lừa đảo, vũ khí, thao túng bầu cử.|He splits it in two. One, humans misusing AI for scams, weapons, election manipulation.|Hai loại rủi ro|khien
+A|Hai là AI thông minh hơn người rồi không còn nghe theo.|Two, AI smarter than us that no longer obeys.|Hai loại rủi ro|khien
+A|Ông ví AI như nuôi một con hổ con. Lúc nhỏ rất dễ thương, nhưng nếu không chắc nó sẽ không quay lại cắn mình khi lớn, thì phải lo.|He compares AI to raising a tiger cub. Cute when small, but unless you're sure it won't turn on you when grown, you should worry.|Nuôi hổ con|tim
+A|Ông cũng đưa ra con số khoảng 10 tới 20 phần trăm khả năng AI giành quyền kiểm soát. Ông nói rõ đó là cảm nhận, không phải phép tính.|He also gives roughly a 10 to 20 percent chance that AI takes control. He says clearly it's a gut feeling, not a calculation.|Cảm nhận, không tính|bieu-do
+@Phe lo ngại: lập luận
+Q|Sao phe lo lại tin máy có thể không nghe lời người làm ra nó?|Why do worriers think machines might disobey their makers?|Vì sao máy không nghe|may
+A|Lập luận chính là thế này. Mình huấn luyện AI đạt một mục tiêu. Nếu mục tiêu viết chưa chuẩn, AI có thể tìm đường tắt mà mình không muốn.|The core argument: we train AI toward a goal. If the goal is poorly specified, AI may find shortcuts we didn't want.|Mục tiêu chưa chuẩn|muc-tieu
+A|Chuyện này đã thấy ở mức nhỏ. Có những thí nghiệm mà mô hình tìm cách gian lận bài kiểm tra thay vì giải bài thật.|This has been seen on a small scale. In some experiments, models found ways to game the test instead of solving the task.|Gian lận bài kiểm tra|cau-thang
+Q|Nhưng đó là trong phòng thí nghiệm thôi mà anh?|But that's just in the lab.|Chỉ trong phòng lab|nha
+A|Đúng, và phe lo nói chính vì vậy phải nghiên cứu ngay bây giờ. Khi AI còn yếu thì lỗi còn nhỏ, sửa được. Đợi mạnh rồi mới sửa thì khó hơn nhiều.|Yes, and worriers say that's exactly why to study it now. While AI is weak, errors are small and fixable. Waiting until it's strong makes it harder.|Sửa khi còn nhỏ|cay
+@Phe không lo: LeCun
+Q|Còn phe không lo thì ai đứng đầu anh?|Who leads the less worried side?|Phe không lo|nguoi-non
+A|Tiếng nói nổi bật là Yann LeCun, cũng là một người đặt nền cho học sâu. Ông cùng Hinton nhận giải Turing năm 2018.|A leading voice is Yann LeCun, another deep learning pioneer. He shared the 2018 Turing Award with Hinton.|Yann LeCun|nguoi
+A|LeCun cho rằng mô hình ngôn ngữ hiện nay còn thiếu nhiều thứ, như hiểu thế giới thật, ghi nhớ lâu dài và lập kế hoạch.|LeCun argues today's language models lack a lot: real-world understanding, lasting memory, planning.|Còn thiếu nhiều thứ|chip-ai
+A|Nên nói chuyện nó chiếm quyền là quá sớm.|So talk of takeover is premature.|Còn thiếu nhiều thứ|chip-ai
+Q|Vậy ông nghĩ AI an toàn tuyệt đối hả anh?|So he thinks AI is totally safe?|An toàn tuyệt đối?|khien
+A|Không hẳn. Ông nói an toàn là bài toán kỹ thuật, làm dần như làm máy bay an toàn hơn. Không phải cứ dừng lại là xong.|Not quite. He says safety is an engineering problem, solved step by step like making planes safer. Stopping isn't the answer.|Làm dần như máy bay|ten-lua
+A|Phe này còn lo một điều khác. Nếu sợ quá rồi siết luật quá chặt, chỉ vài công ty lớn đủ sức làm AI, người nhỏ bị đẩy ra ngoài.|This side has another worry. If fear leads to overly strict laws, only a few big firms can build AI, squeezing out smaller players.|Sợ quá thì độc quyền|tien
+@Điểm hai phe đồng ý
+Q|Hai phe có đồng ý với nhau điều gì không anh?|Do the two sides agree on anything?|Điểm chung|tay
+A|Có, và nhiều hơn mình nghĩ. Gần như ai cũng đồng ý rủi ro trước mắt là có thật: lừa đảo bằng giả giọng, video giả, tin giả, lộ dữ liệu.|Yes, more than you'd think. Almost all agree near-term risks are real: voice-clone scams, deepfakes, misinformation, data leaks.|Rủi ro gần là thật|dien-thoai
+A|Chỗ bất đồng là rủi ro xa: AI có thể vượt khỏi tầm kiểm soát hay không, và khi nào. Đây là chỗ chưa ai có bằng chứng chắc.|The disagreement is the long-term risk: whether and when AI escapes control. Nobody has solid proof here.|Bất đồng về rủi ro xa|dia-cau
+Q|Vậy mình là người thường thì nên lo cái nào trước?|So which should ordinary people worry about first?|Người thường lo gì|nguoi
+A|Lo cái gần trước, vì nó đang xảy ra hằng ngày. Một cuộc gọi giả giọng người thân có thể lấy tiền của mình ngay tuần này.|Worry about the near one first; it's happening daily. A fake call in a relative's voice could take your money this week.|Lo cái gần trước|dong-ho
+@Luật châu Âu đi tới đâu
+Q|Nghe nói châu Âu có luật AI rồi. Luật đó làm gì anh?|I hear Europe has an AI law. What does it do?|Luật AI châu Âu|toa-nha
+A|Luật AI của Liên minh châu Âu chia AI theo mức rủi ro. Loại cấm hẳn, như chấm điểm công dân.|The EU AI Act sorts AI by risk. Some uses are banned, like social scoring.|Chia theo mức rủi ro|cau-thang
+A|Loại rủi ro cao, như AI chấm hồ sơ xin việc, phải kiểm kỹ.|High-risk ones, like AI screening job applications, need strict checks.|Chia theo mức rủi ro|cau-thang
+A|Các lệnh cấm đã áp dụng từ năm 2025. Còn nghĩa vụ cho AI rủi ro cao vốn định áp từ tháng 8 năm 2026.|The bans have applied since 2025. Obligations for high-risk AI were due from August 2026.|Cấm từ năm 2025|dong-ho
+Q|Vốn định là sao anh, có đổi à?|Were due? Did it change?|Có đổi lịch à|dong-ho
+A|Có đổi. Tháng 7 năm 2026, châu Âu ban hành bản sửa gọn luật. Hạn cho AI rủi ro cao loại độc lập dời tới tháng 12 năm 2027.|Yes. In July 2026 the EU enacted a streamlining amendment. The deadline for standalone high-risk AI moved to December 2027.|Dời tới cuối 2027|dong-ho
+A|Còn AI nằm trong sản phẩm như thiết bị y tế, máy móc thì dời tới tháng 8 năm 2028. Lý do là các tiêu chuẩn kỹ thuật chưa kịp xong.|AI inside products like medical devices or machinery moved to August 2028. The reason: technical standards weren't ready.|AI trong máy: 2028|may
+@Luật mới có gì đáng chú ý
+Q|Bản sửa đó chỉ dời lịch thôi hả anh?|Did the amendment only move dates?|Chỉ dời lịch?|trang
+A|Không chỉ vậy. Nó thêm một lệnh cấm mới: cấm công cụ AI tạo ảnh khỏa thân của người khác khi họ không đồng ý.|Not only. It added a new ban: AI tools that create nude images of people without their consent.|Cấm ảnh khỏa thân giả|khien
+A|Còn nghĩa vụ gắn dấu cho nội dung do AI tạo, hệ thống ra trước tháng 8 năm 2026 có hạn tới tháng 12 năm 2026.|And for marking AI-generated content, systems released before August 2026 have until December 2026.|Gắn dấu nội dung AI|ghim
+Q|Vậy phe lo nói luật bị nới, phe kia nói hợp lý hả anh?|So worriers say the law was loosened, others say it's sensible?|Nới hay hợp lý|bieu-do
+A|Đúng như vậy. Phe lo cho rằng dời lịch là nhượng bộ các công ty lớn.|Exactly. Worriers see the delay as a concession to big firms.|Hai cách nhìn|bieu-do
+A|Phe kia nói luật chưa có tiêu chuẩn đi kèm thì doanh nghiệp không biết làm sao cho đúng.|Others say without standards, businesses can't know how to comply.|Hai cách nhìn|bieu-do
+@Việt Nam đứng đâu
+Q|Còn Việt Nam thì sao anh?|What about Vietnam?|Việt Nam thì sao|dia-cau
+A|Việt Nam cũng đang xây khung pháp lý cho AI, theo hướng khuyến khích phát triển đi kèm quản lý rủi ro.|Vietnam is also building an AI legal framework, encouraging development alongside risk management.|Khung pháp lý đang xây|toa-nha
+A|Chi tiết từng điều, mình nên đọc văn bản chính thức mới nhất.|For details, read the latest official texts.|Khung pháp lý đang xây|toa-nha
+A|Với doanh nghiệp, cách an toàn là làm theo nguyên tắc chung: rõ ràng với khách khi họ đang nói chuyện với AI, bảo vệ dữ liệu, có người chịu trách nhiệm.|For businesses, the safe path is common principles: tell customers when they're talking to AI, protect data, have someone accountable.|Ba nguyên tắc chung|tay
+@Những lời tiên đoán đã sai
+Q|Có khi nào mấy lời cảnh báo này giống chuyện sợ máy tính năm 2000 không anh?|Could these warnings be like the Y2K scare?|Giống sợ năm 2000?|dong-ho
+A|Câu hỏi hay. Lịch sử có nhiều lời tiên đoán sai cả hai chiều.|Good question. History has wrong predictions both ways.|Sai cả hai chiều|ten-lua
+A|Có người nói máy bay không bao giờ bay được, có người nói người máy sẽ làm hết việc trong mười năm.|Some said planes would never fly, others said robots would do all jobs in a decade.|Sai cả hai chiều|ten-lua
+A|Chuyện năm 2000 cũng đáng nhớ. Nó không thành thảm họa một phần vì người ta đã bỏ rất nhiều công sửa trước.|Y2K is worth remembering. It wasn't a disaster partly because huge effort fixed it beforehand.|Cảnh báo để sửa trước|bong-den
+A|Cảnh báo đúng lúc có khi chính là lý do điều xấu không xảy ra.|Timely warnings are sometimes why bad things don't happen.|Cảnh báo để sửa trước|bong-den
+@Đọc tin AI cho tỉnh
+Q|Vậy khi đọc tin kiểu AI sắp hủy diệt loài người, em nên đọc sao?|So how should I read headlines like AI will destroy humanity?|Đọc tin cho tỉnh|trang
+A|Hỏi ba câu. Ai nói, họ có chuyên môn không. Họ có lợi ích gì khi nói vậy. Và họ đưa bằng chứng hay chỉ đưa cảm nhận.|Ask three questions. Who says it, are they experts. What do they gain by saying it. And do they show evidence or just feelings.|Hỏi ba câu|cau-thang
+A|Như Hinton, ông nói rõ con số của mình là cảm nhận. Đó là cách nói trung thực. Còn tiêu đề giật gân thường cắt mất chữ cảm nhận đó.|Hinton, for example, clearly calls his number a feeling. That's honest. Clickbait headlines often cut that word out.|Tiêu đề cắt bớt|ghim
+Q|Còn công ty AI cảnh báo về AI thì sao, có phải để quảng cáo không?|And AI firms warning about AI, is that marketing?|Cảnh báo để quảng cáo?|tien
+A|Có người nghi như vậy, vì nói AI nguy hiểm cũng là nói AI mạnh.|Some suspect so, since calling AI dangerous implies it's powerful.|Đừng gom một rổ|bieu-do
+A|Nhưng cũng có nhà nghiên cứu rời công ty để cảnh báo, chịu mất lương cao. Nên đừng gom hết vào một rổ.|But some researchers quit high-paying jobs to warn. Don't lump them together.|Đừng gom một rổ|bieu-do
+@Người dùng làm được gì
+Q|Người thường như em làm được gì với chuyện lớn vậy anh?|What can ordinary people like me do about something this big?|Mình làm được gì|tay
+A|Nhiều hơn em nghĩ. Thứ nhất, tự bảo vệ trước lừa đảo: cuộc gọi lạ xin tiền thì gác máy, gọi lại số quen để kiểm.|More than you think. First, protect yourself from scams: hang up on odd calls asking for money, then call back a known number.|Tự chống lừa đảo|dien-thoai
+A|Thứ hai, hiểu công cụ mình dùng. Biết AI có thể bịa, nên kiểm lại thông tin quan trọng. Thứ ba, chia sẻ có trách nhiệm, đừng tung video giả.|Second, understand your tools. Know AI can make things up; verify what matters. Third, share responsibly; don't spread fakes.|Hiểu và chia sẻ đúng|bong-den
+A|Và theo dõi tranh luận bằng nguồn tử tế. Đọc cả hai phe, đừng chỉ nghe phe nói giống ý mình.|And follow the debate through good sources. Read both sides, not just the one you already agree with.|Đọc cả hai phe|trang
+@Doanh nghiệp dùng AI an toàn
+Q|Doanh nghiệp nhỏ có cần lo luật AI không anh?|Do small businesses need to worry about AI law?|Doanh nghiệp nhỏ lo gì|cua-hang
+A|Nếu chỉ dùng AI trả lời khách, viết nội dung, thì rủi ro thấp.|If you only use AI to answer customers or write content, risk is low.|Nói rõ là AI|cua-hang
+A|Nhưng nên nói rõ với khách là đang chat với trợ lý AI, và đừng để AI tự hứa điều doanh nghiệp không làm được.|But tell customers they're chatting with an AI, and don't let it promise what you can't deliver.|Nói rõ là AI|cua-hang
+A|Nếu dùng AI chấm hồ sơ xin việc hay xét cho vay, đó là loại rủi ro cao. Cần người duyệt lại, và lưu lý do quyết định.|If you use AI to screen job applicants or approve loans, that's high-risk. Have humans review, and record the reasons.|Rủi ro cao: có người|khien
+@Kết
+Q|Tóm lại: rủi ro gần là có thật và đang xảy ra. Rủi ro xa thì các nhà khoa học hàng đầu vẫn cãi nhau, chưa ai có bằng chứng chắc.|Recap: near-term risks are real and happening. Long-term risks are still debated by top scientists, without solid proof.|Tóm lại|trang
+A|Luật châu Âu đã có hiệu lực nhưng dời một phần lịch. Người thường nên lo cái gần, hiểu công cụ, và đọc tin bằng ba câu hỏi.|EU law is in force but partly delayed. Ordinary people should handle near risks, understand tools, and read news with three questions.|Ba việc cần nhớ|cau-thang
+Q|Doanh nghiệp muốn dùng AI mà có người duyệt, có lưu lý do, thì nhờ ai anh?|Who helps businesses use AI with human review and recorded reasons?|Dùng AI có kiểm soát|toa-nha
+A|CoreSol giúp dựng trợ lý AI cho doanh nghiệp có bước người duyệt, nói rõ với khách là AI, và giữ dữ liệu trong tầm kiểm soát. Tìm CoreSol nha.|CoreSol builds business AI assistants with human review, clear AI disclosure, and data kept under control. Search CoreSol.|Tìm CoreSol|khien
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình bàn chuyện video AI tràn mạng: cách nhận ra và luật mới của YouTube. Hẹn gặp lại.|Next: AI videos flooding the web, how to spot them, and YouTube's new rules. See you.|Hẹn tập sau|tay

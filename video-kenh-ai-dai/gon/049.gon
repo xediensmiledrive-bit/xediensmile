@@ -1,0 +1,94 @@
+!so_de=49
+!phong_cach=12-so-ke
+!phu=14-the-tu-duy,09-giao-dien-ung-dung
+!tren=NHÂN BẢN GIỌNG NÓI
+!duoi=VÀI GIÂY GHI ÂM VÀ RỦI RO LỪA ĐẢO
+!kiem=Microsoft VALL-E (01/2023): bắt chước giọng từ mẫu ghi âm 3 giây (bản nghiên cứu, không phát hành)|https://arxiv.org/abs/2301.02111
+!kiem=Bộ Công an họp báo 03/06/2026: tội phạm dùng AI giả hình, giả giọng, đánh vào sợ hãi, cảm xúc, lòng tham; khuyến cáo kiểm chứng, báo công an|https://tuoitre.vn/bo-cong-an-canh-bao-tinh-trang-dung-ai-deepfake-de-lua-dao-tren-khong-gian-mang-2026060317353666.htm
+!kiem=Công an cảnh báo (Thanh Niên, đăng lại 08/06/2026): giả số hiển thị kể cả số người thân, giả giọng từ vài đoạn ghi âm trên mạng xã hội; khuyên đặt mật khẩu gia đình, gọi lại số đã lưu, không đưa OTP; một phụ nữ ở Nghệ An mất gần 700 triệu đồng vì tin số hiển thị|https://hatinh.gov.vn/vi/bai-viet/cong-an-canh-bao-dien-thoai-hien-dung-ten-nguoi-than-van-co-the-la-cuoc-goi-lua-dao
+!kiem=Luật Trí tuệ nhân tạo số 134/2025/QH15, hiệu lực 01/03/2026: cấm dùng yếu tố giả mạo, mô phỏng người thật để lừa dối, thao túng gây tổn hại nghiêm trọng; cấm lợi dụng trẻ em, người cao tuổi|https://nhandan.vn/ocop/luat-tri-tue-nhan-tao-cam-lam-dung-ai-de-gia-mao-thao-tung-truc-loi-post948174.html
+!ghi_chu=Không số điện thoại (kể cả ví dụ số giả), không logo Balamat/hoanhi. Phần "kênh mình dùng giọng nhân bản" chỉ giữ nếu giọng A thật sự là giọng nhân bản có đồng ý của chủ giọng (giọng anh Tuấn v2: đúng). Không hướng dẫn chi tiết công cụ nhân bản giọng người khác. Không nêu số vụ toàn quốc khi chưa có số chính thức.
+@Mở đầu
+Q|Anh ơi, hôm qua mẹ em nhận cuộc gọi, giọng y hệt em, nói em bị tai nạn cần chuyển tiền gấp.|Yesterday my mom got a call in my exact voice, saying I had an accident and needed money urgently.|Giọng em bị giả|dien-thoai
+Q|May mẹ gọi lại cho em. Giọng em bị làm giả kiểu gì vậy anh?|Luckily she called me back. How was my voice faked?|Giọng em bị giả|dien-thoai
+A|Đó là lừa đảo bằng nhân bản giọng nói.|That's voice-clone fraud.|Gọi lại là đúng|tim
+A|Kẻ gian chỉ cần vài đoạn ghi âm giọng em trên mạng xã hội là bắt chước được. Mẹ em gọi lại là đúng bài nhất.|Scammers need only a few recordings of your voice from social media. Your mom calling back was exactly right.|Gọi lại là đúng|tim
+Q|Vài đoạn là bao lâu anh?|How long is a few recordings?|Vài đoạn là bao lâu|dong-ho
+A|Ít hơn em nghĩ. Hôm nay mình đi qua từng con số: cần bao nhiêu giây, giống tới đâu, kẻ gian làm thế nào, và gia đình em tự bảo vệ ra sao.|Less than you think. Today we go number by number: how many seconds, how close it gets, how scammers operate, and how your family can protect itself.|Đi qua từng con số|bieu-do
+@Con số 1: ba giây
+Q|Con số đầu tiên là gì anh?|What's the first number?|Con số đầu tiên|bieu-do
+A|Ba giây. Năm 2023, Microsoft công bố nghiên cứu VALL-E, bắt chước được giọng một người từ mẫu ghi âm chỉ ba giây. Họ không phát hành rộng vì lo bị lạm dụng.|Three seconds. In 2023 Microsoft published VALL-E research, imitating a voice from a three-second sample. They didn't release it widely due to misuse concerns.|Ba giây ghi âm|dong-ho
+A|Ba giây cho ra giọng na ná. Có vài chục giây tới vài phút, giọng giống hơn nhiều, có cả cách ngắt nghỉ, cách nhấn chữ quen thuộc.|Three seconds gives a rough likeness. With tens of seconds to a few minutes, it's much closer, with familiar pauses and emphasis.|Càng dài càng giống|bieu-do
+Q|Vài phút giọng em thì trên mạng có thừa anh ơi.|There are way more than a few minutes of my voice online.|Trên mạng có thừa|dien-thoai
+A|Đúng vậy. Video quay đi chơi, livestream, tin nhắn thoại, thậm chí một cuộc gọi lạ hỏi vài câu rồi cúp máy cũng có thể là để thu giọng.|Exactly. Travel videos, livestreams, voice messages, even a strange call asking a few questions then hanging up could be voice harvesting.|Cuộc gọi lạ thu giọng|dien-thoai
+@Con số 2: một giọng thật làm mẫu
+Q|Anh nói giọng nhân bản giống lắm. Có ví dụ để em nghe thử không?|You say clones are very close. Any example to hear?|Có ví dụ không|dien-thoai
+A|Có, và ví dụ ở ngay đây. Một trong hai giọng em đang nghe trong kênh mình là giọng nhân bản. Chủ giọng đã đồng ý cho dùng.|Yes, right here. One of the two voices on our channel is a cloned voice, used with the owner's consent.|Giọng nhân bản ở đây|nguoi
+Q|Thật hả anh? Em nghe không ra.|Really? I can't tell.|Em nghe không ra|tim
+A|Đó chính là điểm cần nói. Nếu em nghe cả tập mà không nhận ra, thì mẹ em nghe vài câu qua điện thoại, lại đang hoảng, càng khó nhận ra.|That's exactly the point. If you can't tell over a whole episode, your mom hearing a few panicked sentences over the phone has an even harder time.|Hoảng thì càng khó|khien
+A|Khác biệt là kênh mình dùng có đồng ý, có mục đích rõ. Còn kẻ gian dùng giọng người khác không xin phép, để lừa. Công cụ giống nhau, mục đích khác nhau.|The difference: we use it with consent and a clear purpose. Scammers use voices without permission, to deceive. Same tools, different intent.|Đồng ý và lừa đảo|khien
+@Con số 3: kịch bản lừa
+Q|Kẻ gian thường dựng chuyện gì anh?|What stories do scammers typically use?|Kịch bản lừa|trang
+A|Công an đã cảnh báo nhiều lần. Kịch bản hay gặp là con cái gặp tai nạn, bị bắt, cần tiền viện phí.|Police have warned repeatedly. Common scripts: a child in an accident, arrested, needing hospital fees.|Tai nạn, sếp gọi|toa-nha
+A|Hoặc sếp gọi nhân viên kế toán chuyển tiền gấp cho đối tác.|Or a boss telling accounting to wire money to a partner urgently.|Tai nạn, sếp gọi|toa-nha
+A|Điểm chung là gấp, kín, và đánh vào cảm xúc. Kẻ gian không cho mình thời gian suy nghĩ, hay dặn đừng nói với ai.|Common traits: urgency, secrecy, and emotion. Scammers deny thinking time and often say don't tell anyone.|Gấp, kín, cảm xúc|dong-ho
+Q|Nhưng số gọi tới là số của em mà anh?|But the call came from my number?|Hiện đúng số em|dien-thoai
+A|Đây là chỗ nguy hiểm. Công an cảnh báo kẻ gian có thể làm giả số hiển thị, kể cả số người thân đã lưu trong danh bạ.|This is the dangerous part. Police warn scammers can spoof caller ID, even showing a relative's saved number.|Số hiện đúng chưa chắc|khien
+A|Nên số hiện đúng chưa chắc là người thật.|A correct number doesn't mean the real person.|Số hiện đúng chưa chắc|khien
+@Con số 4: gần 700 triệu
+Q|Đã có ai mất tiền thật chưa anh?|Has anyone actually lost money?|Có ai mất tiền chưa|tien
+A|Có nhiều vụ.|Many cases.|Gần 700 triệu đồng|tien
+A|Báo chí tháng 6 năm 2026 dẫn trường hợp một phụ nữ ở Nghệ An mất gần 700 triệu đồng chỉ vì tin số hiển thị là của công ty điện lực.|In June 2026, news reports cited a woman in Nghe An who lost nearly 700 million dong just by trusting a caller ID showing the power company.|Gần 700 triệu đồng|tien
+A|Vụ đó là giả số chứ không phải giả giọng. Nhưng khi kẻ gian ghép cả hai, số đúng cộng giọng đúng, người nghe gần như không còn lý do nghi ngờ.|That was number spoofing, not voice cloning. But when scammers combine both, right number plus right voice, listeners have almost no reason to doubt.|Ghép số và giọng|khien
+Q|Người lớn tuổi chắc dễ bị nhất hả anh?|Older people must be most vulnerable?|Người lớn tuổi dễ bị|nguoi
+A|Người lớn tuổi hay được nhắm tới, nhưng người trẻ cũng mất tiền, nhất là kế toán, nhân viên văn phòng nhận lệnh từ giọng sếp. Không ai miễn nhiễm cả.|Older people are often targeted, but young people lose money too, especially accountants following a boss's voice. Nobody's immune.|Không ai miễn nhiễm|nguoi
+@Con số 5: một mật khẩu gia đình
+Q|Vậy gia đình em làm gì để tự bảo vệ anh?|So how can my family protect itself?|Gia đình tự bảo vệ|nha
+A|Việc đầu tiên, công an cũng khuyên: đặt một mật khẩu gia đình. Một câu hay một từ chỉ người trong nhà biết, không đăng lên mạng bao giờ.|First, as police also advise: set a family password. A word or phrase only family knows, never posted online.|Mật khẩu gia đình|khien
+A|Khi có cuộc gọi khẩn cấp xin tiền, hỏi mật khẩu đó. Kẻ gian giả được giọng, nhưng không biết câu bí mật của nhà mình.|When an urgent money call comes, ask for it. Scammers can fake the voice, but not your family's secret.|Hỏi câu bí mật|tim
+Q|Nếu người gọi nói đang hoảng quá, không nhớ thì sao?|What if the caller says they're too panicked to remember?|Hoảng quá không nhớ|bong-den
+A|Thì đó càng là dấu hiệu đáng ngờ. Bảo họ chờ, cúp máy, rồi gọi lại vào số đã lưu từ trước.|That's even more suspicious. Tell them to wait, hang up, then call the saved number.|Cúp máy gọi lại|dien-thoai
+A|Giả số gọi đến được, nhưng mình gọi đi thì tới đúng người.|Incoming numbers can be faked, but outgoing calls reach the real person.|Cúp máy gọi lại|dien-thoai
+@Con số 6: quy tắc mười phút
+Q|Còn ở công ty thì sao anh?|What about at work?|Ở công ty thì sao|toa-nha
+A|Đặt quy tắc: mọi yêu cầu chuyển tiền qua điện thoại hay tin nhắn thoại đều phải xác nhận bằng một kênh thứ hai, như gặp mặt hay nhắn qua ứng dụng nội bộ.|Set a rule: every money transfer request by phone or voice message must be confirmed via a second channel, like in person or the internal messaging app.|Xác nhận kênh thứ hai|cau-thang
+A|Thêm quy tắc chờ mười phút. Sếp thật không bao giờ trách nhân viên vì dành mười phút kiểm lại một khoản tiền lớn. Kẻ gian thì luôn giục.|Add a ten-minute wait rule. A real boss never blames staff for spending ten minutes verifying a large transfer. Scammers always rush.|Chờ mười phút|dong-ho
+Q|Cái này nên ghi thành văn bản không anh?|Should this be written policy?|Ghi thành văn bản|trang
+A|Nên. Có văn bản thì nhân viên dám từ chối giọng sếp mà không sợ bị trách. Không có thì họ dễ chiều theo áp lực.|Yes. Written policy lets staff refuse a boss's voice without fear. Without it, they cave to pressure.|Có văn bản dám từ chối|khien
+@Bớt để lộ giọng
+Q|Em có nên xoá hết video có giọng mình trên mạng không anh?|Should I delete all my voice videos online?|Xoá hết video?|cua
+A|Không cần cực đoan vậy, vì giọng em đã có ở nhiều nơi. Nhưng có thể để chế độ riêng tư cho video gia đình, hạn chế đăng tin nhắn thoại công khai.|No need to go that far; your voice is already in many places. But set family videos to private and limit public voice messages.|Để chế độ riêng tư|khien
+A|Và cẩn thận với cuộc gọi lạ cứ hỏi đi hỏi lại, bắt em nói nhiều câu dài. Không biết người gọi là ai thì nói ít, cúp sớm.|And be wary of strange calls that keep asking questions, getting you to speak at length. If you don't know the caller, say little and hang up early.|Nói ít, cúp sớm|dien-thoai
+@Luật nói gì
+Q|Việt Nam có luật xử lý chuyện giả giọng không anh?|Does Vietnam have laws on voice faking?|Luật nói gì|toa-nha
+A|Có. Luật Trí tuệ nhân tạo có hiệu lực từ tháng 3 năm 2026 cấm dùng yếu tố giả mạo, mô phỏng người thật để lừa dối, thao túng gây tổn hại nghiêm trọng.|Yes. The AI Law, effective March 2026, bans using fakes or simulations of real people to deceive or manipulate causing serious harm.|Luật AI từ tháng 3|toa-nha
+A|Luật cũng cấm lợi dụng điểm yếu của trẻ em và người cao tuổi. Còn hành vi lừa đảo chiếm đoạt tài sản thì đã bị xử lý theo luật hình sự từ trước.|It also bans exploiting children and the elderly. Fraud to appropriate property was already punishable under criminal law.|Cấm lợi dụng người yếu|khien
+Q|Nếu gia đình em bị lừa rồi thì làm gì anh?|If my family gets scammed, what then?|Bị lừa rồi thì sao|bong-den
+A|Báo ngay ngân hàng để thử phong tỏa giao dịch, rồi trình báo công an nơi gần nhất, mang theo bằng chứng như lịch sử cuộc gọi, tin nhắn, biên lai chuyển tiền.|Tell the bank immediately to try freezing the transfer, then report to the nearest police with evidence: call logs, messages, transfer receipts.|Báo ngân hàng, công an|toa-nha
+A|Báo càng sớm càng có cơ hội.|The sooner, the better the chances.|Báo ngân hàng, công an|toa-nha
+@Công nghệ chống lại công nghệ
+Q|Có công cụ nào phát hiện giọng giả không anh?|Are there tools to detect fake voices?|Công cụ phát hiện|chip-ai
+A|Có một số công cụ dò giọng tổng hợp, và một số hãng gắn dấu ẩn vào giọng do họ tạo.|Some tools detect synthetic voices, and some companies watermark their generated voices.|Dò giọng chưa chắc|khien
+A|Nhưng chúng chưa chính xác tuyệt đối, và kẻ gian không dùng công cụ có dấu ẩn.|But they're not fully accurate, and scammers avoid watermarked tools.|Dò giọng chưa chắc|khien
+A|Nên lớp bảo vệ mạnh nhất vẫn là thói quen: mật khẩu gia đình, gọi lại số đã lưu, chờ trước khi chuyển tiền. Không cần công nghệ, chỉ cần bình tĩnh.|So the strongest protection is still habit: family password, call back saved numbers, wait before transferring. No tech needed, just calm.|Thói quen là khiên|tim
+@Dạy ông bà cho dễ nhớ
+Q|Ông bà em lớn tuổi, nói nhiều quá sợ không nhớ. Dặn sao cho dễ anh?|My grandparents are old; too much advice won't stick. How do I keep it simple?|Dặn ông bà|nha
+A|Rút về một câu: ai gọi xin tiền gấp, dù giọng ai, cũng cúp máy rồi gọi lại cho con cháu.|Boil it down to one line: whoever calls asking for money urgently, whatever the voice, hang up and call the grandchildren back.|Một câu dán cạnh máy|trang
+A|Viết câu đó lên tờ giấy dán cạnh điện thoại bàn hay chỗ hay ngồi.|Write it on a note by the phone.|Một câu dán cạnh máy|trang
+A|Rồi tập thử một lần. Con cháu gọi giả vờ xin tiền, xem ông bà có hỏi mật khẩu gia đình không. Tập một lần nhớ lâu hơn dặn mười lần.|Then practice once. A grandchild calls pretending to need money; see if they ask for the family password. One drill sticks better than ten reminders.|Tập thử một lần|tim
+Q|Còn nếu ông bà ngại gọi lại, sợ làm phiền?|What if they hesitate to call back, fearing they'll bother us?|Ngại làm phiền|nguoi
+A|Nói rõ với ông bà: con cháu luôn muốn được gọi lại, không bao giờ phiền. Mất vài phút gọi lại còn hơn mất cả tiền dưỡng già.|Tell them clearly: we always want a call back; it's never a bother. A few minutes calling back beats losing retirement savings.|Gọi lại không phiền|tim
+@Giọng AI không phải lúc nào cũng xấu
+Q|Nghe tới đây em thấy giọng AI đáng sợ quá anh.|At this point AI voices sound scary.|Giọng AI đáng sợ?|khien
+A|Công cụ thì không tốt không xấu. Nhân bản giọng giúp người mất giọng vì bệnh có lại giọng của chính mình. Giúp làm sách nói, lồng tiếng phim nhanh hơn.|Tools aren't good or bad. Voice cloning helps people who lost their voice to illness speak in their own voice again. It speeds up audiobooks and dubbing.|Giúp người mất giọng|tim
+A|Nó cũng giúp người làm nội dung như kênh mình làm video đều đặn hơn. Điều kiện là luôn có sự đồng ý của chủ giọng, và nói rõ với người nghe khi cần.|It also helps creators like us publish more consistently. The condition: always the voice owner's consent, and disclosure to listeners when needed.|Có đồng ý thì được|khien
+Q|Vậy em có nên cho ai nhân bản giọng mình không anh?|Should I let anyone clone my voice?|Cho nhân bản giọng?|bong-den
+A|Chỉ khi em biết rõ ai làm, dùng vào việc gì, lưu ở đâu, và có ký thỏa thuận. Giọng nói giờ cũng là một loại dữ liệu cá nhân, quý như mật khẩu.|Only if you know who, for what, where it's stored, with a signed agreement. Your voice is now personal data, as valuable as a password.|Giọng quý như mật khẩu|khien
+@Kết
+Q|Tóm lại: vài giây ghi âm đã bắt chước được giọng, vài phút thì rất giống. Số hiển thị cũng có thể bị giả.|Recap: a few seconds of audio can imitate a voice; a few minutes makes it very close. Caller ID can be faked too.|Tóm lại|trang
+A|Bảo vệ bằng ba thói quen: mật khẩu gia đình, cúp máy gọi lại số đã lưu, và chờ trước khi chuyển tiền. Ở công ty thì xác nhận qua kênh thứ hai.|Protect with three habits: a family password, hang up and call back saved numbers, wait before transferring. At work, confirm via a second channel.|Ba thói quen|cau-thang
+Q|Doanh nghiệp muốn dùng giọng AI cho tổng đài mà minh bạch, an toàn thì nhờ ai anh?|Who helps businesses use AI voices for call centers transparently and safely?|Giọng AI minh bạch|toa-nha
+A|CoreSol giúp doanh nghiệp dựng trợ lý giọng nói AI có xin đồng ý của chủ giọng, báo rõ với khách là AI, và có quy trình xác nhận chống giả mạo.|CoreSol builds AI voice assistants with voice-owner consent, clear AI disclosure to customers, and anti-impersonation verification.|Tìm CoreSol|sao
+A|Tìm CoreSol nha.|Search CoreSol.|Tìm CoreSol|sao
+Q|Thấy hay thì chia sẻ cho ba mẹ, ông bà nha mọi người. Và theo dõi Khám Phá AI.|If useful, share with your parents and grandparents. And follow Khám Phá AI.|Chia sẻ cho ba mẹ|nha
+A|Tập sau mình tiếp tục khám phá AI cùng mọi người. Hẹn gặp lại.|Next time, we keep exploring AI together. See you.|Hẹn tập sau|tay

@@ -1,0 +1,743 @@
+{
+ "ten": "Bảy cấp độ AI: từ máy lọc thư rác tới siêu trí tuệ",
+ "so_de": 25,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "06-tro-choi-dien-tu",
+ "phong_cach_phu": [
+  "14-the-tu-duy",
+  "10-chu-dong-ap-phich"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "BẢY CẤP ĐỘ AI",
+ "dong_duoi": "MÌNH ĐANG Ở BẬC NÀO",
+ "can_cu": [
+  {
+   "tieu_de": "7 Levels of AI | The Future of Artificial Intelligence",
+   "kenh": "Cú Thông Thái",
+   "link": "https://www.youtube.com/watch?v=DU0BqyZUlUM",
+   "luot_xem": 378629,
+   "phut": 20,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Google DeepMind, Levels of AGI (11/2023): xếp AI theo mức năng lực (từ không AI tới siêu phàm) và độ rộng (hẹp, tổng quát)",
+   "nguon": "https://arxiv.org/abs/2311.02462"
+  },
+  {
+   "y": "Bloomberg (07/2024) đưa tin OpenAI dùng thang 5 bậc nội bộ: chatbot, người suy luận, tác tử, nhà sáng tạo, tổ chức",
+   "nguon": "https://www.bloomberg.com/news/articles/2024-07-11/openai-sets-levels-to-track-progress-toward-superintelligent-ai"
+  },
+  {
+   "y": "METR (03/2025): độ dài công việc (tính theo thời gian người giỏi làm) mà AI hoàn thành được với tỷ lệ 50% tăng gấp đôi khoảng mỗi 7 tháng",
+   "nguon": "https://arxiv.org/abs/2503.14499"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Thang 7 bậc trong clip là khung giải thích của kênh, ghép từ nhiều cách chia, không phải chuẩn chính thức; nói rõ trong lời. AGI, ASI còn tranh cãi định nghĩa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, máy lọc thư rác cũng gọi là AI, ChatGPT cũng gọi là AI, siêu trí tuệ trong phim cũng gọi là AI. Sao một chữ mà rộng vậy anh?",
+   "loi_en": "A spam filter is AI, ChatGPT is AI, movie superintelligence is AI. Why is one word so broad?",
+   "tieu_de": "Một chữ quá rộng",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì AI không phải một thứ, mà là cả một cái thang. Mỗi bậc làm được những việc rất khác nhau.",
+   "loi_en": "Because AI isn't one thing but a whole ladder. Each rung does very different things.",
+   "tieu_de": "Cả một cái thang",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thang có mấy bậc anh?",
+   "loi_en": "How many rungs?",
+   "tieu_de": "Mấy bậc",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi nơi chia một kiểu. Hôm nay mình dùng thang bảy bậc, ghép từ nhiều cách chia của các phòng thí nghiệm. Đây là khung giải thích, không phải chuẩn chính thức.",
+   "loi_en": "Every source differs. Today we use a seven-rung ladder combining several labs' schemes. An explanatory frame, not an official standard.",
+   "tieu_de": "Thang bảy bậc",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi bậc mình xem: làm được gì, ví dụ quen thuộc, và còn thiếu gì để lên bậc trên. Cuối clip mình xem năm 2026 đang đứng đâu.",
+   "loi_en": "For each: what it does, a familiar example, and what it lacks to climb. At the end, where 2026 stands.",
+   "tieu_de": "Năm 2026 ở đâu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc thấp nhất là gì anh?",
+   "loi_en": "What's the lowest rung?",
+   "tieu_de": "Bậc thấp nhất",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bậc một: máy làm theo luật người viết sẵn. Nếu thư có chữ trúng thưởng thì cho vào thư rác. Nếu nhiệt độ quá ba mươi thì bật quạt.",
+   "loi_en": "Rung one: rule-following machines. If an email says \"you've won\", mark spam. If it's over thirty degrees, turn on the fan.",
+   "tieu_de": "Làm theo luật",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không học gì cả. Người viết luật nào thì làm luật đó. Hệ chuyên gia thập niên tám mươi thuộc bậc này.",
+   "loi_en": "No learning. It does exactly the rules written. Eighties expert systems belong here.",
+   "tieu_de": "Không học gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cái đó cũng gọi là AI hả anh?",
+   "loi_en": "That counts as AI?",
+   "tieu_de": "Cũng là AI?",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngày xưa thì có. Có câu đùa trong ngành: cái gì máy làm được rồi thì người ta thôi gọi là AI.",
+   "loi_en": "Back then, yes. An industry joke: once machines can do it, people stop calling it AI.",
+   "tieu_de": "Câu đùa trong ngành",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điểm yếu: gặp chuyện chưa có luật thì bó tay. Kẻ gửi thư rác chỉ cần viết trúng thưởng sai chính tả là lọt.",
+   "loi_en": "Weakness: helpless with unforeseen cases. Spammers just misspell the trigger word to slip through.",
+   "tieu_de": "Gặp chuyện lạ bó tay",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Bậc một: làm theo luật"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc hai là gì anh?",
+   "loi_en": "Rung two?",
+   "tieu_de": "Bậc hai",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Bậc hai: học từ dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy tự học quy luật từ dữ liệu. Cho xem cả triệu thư đã đánh dấu rác hay không, nó tự tìm dấu hiệu, kể cả dấu hiệu người không nghĩ ra.",
+   "loi_en": "Machines learn patterns from data. Show a million labeled emails, and it finds signals, even ones humans wouldn't think of.",
+   "tieu_de": "Tự học từ dữ liệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Bậc hai: học từ dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gợi ý phim, chấm điểm tín dụng, dự báo hàng bán chạy đều thuộc bậc này. Nó đã âm thầm có mặt từ những năm chín mươi.",
+   "loi_en": "Movie recommendations, credit scoring, sales forecasts all sit here. Quietly around since the nineties.",
+   "tieu_de": "Âm thầm từ lâu",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 03 Bậc hai: học từ dữ liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giỏi hơn bậc một nhiều chứ anh.",
+   "loi_en": "Much better than rung one.",
+   "tieu_de": "Giỏi hơn nhiều",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Bậc hai: học từ dữ liệu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giỏi hơn, nhưng mỗi mô hình chỉ làm đúng một việc. Mô hình lọc thư rác không biết gợi ý phim. Đó là AI hẹp.",
+   "loi_en": "Better, but each model does one job. A spam model can't recommend movies. That's narrow AI.",
+   "tieu_de": "AI hẹp",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Bậc hai: học từ dữ liệu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc ba thì sao anh?",
+   "loi_en": "Rung three?",
+   "tieu_de": "Bậc ba",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bậc ba: nhìn và nghe"
+  },
+  {
+   "giong": "nam",
+   "loi": "Học sâu giúp máy nhìn và nghe. Nhận ra khuôn mặt, đọc biển số, nghe giọng nói thành chữ, dịch máy khá hơn hẳn.",
+   "loi_en": "Deep learning lets machines see and hear: face recognition, plate reading, speech-to-text, much better translation.",
+   "tieu_de": "Nhìn và nghe",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Bậc ba: nhìn và nghe"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bậc này bùng nổ từ năm 2012. Điện thoại mở khóa bằng mặt, trợ lý giọng nói, camera nhận diện đều thuộc đây.",
+   "loi_en": "This rung exploded from 2012. Face unlock, voice assistants, smart cameras all belong here.",
+   "tieu_de": "Bùng nổ từ 2012",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bậc ba: nhìn và nghe"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vẫn là AI hẹp hả anh?",
+   "loi_en": "Still narrow AI?",
+   "tieu_de": "Vẫn hẹp",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bậc ba: nhìn và nghe"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vẫn hẹp, nhưng hẹp mà siêu giỏi. Có việc như nhận dạng ảnh trong một số bài kiểm tra, máy đã vượt người.",
+   "loi_en": "Still narrow, but superbly so. On some image recognition tests, machines surpassed humans.",
+   "tieu_de": "Hẹp mà siêu giỏi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Bậc ba: nhìn và nghe"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc bốn chắc là ChatGPT?",
+   "loi_en": "Rung four must be ChatGPT?",
+   "tieu_de": "Bậc bốn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 05 Bậc bốn: trò chuyện và tạo ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Mô hình ngôn ngữ lớn: trò chuyện, viết bài, tóm tắt, dịch, làm thơ, vẽ ảnh, làm nhạc. Một mô hình làm được rất nhiều việc.",
+   "loi_en": "Yes. Large language models: chat, write, summarize, translate, poems, images, music. One model, many jobs.",
+   "tieu_de": "Một mô hình nhiều việc",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Bậc bốn: trò chuyện và tạo ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là bước nhảy lớn: lần đầu AI không còn hẹp hẳn. Nó hiểu yêu cầu bằng tiếng nói thường, không cần lập trình.",
+   "loi_en": "A big leap: for the first time AI isn't strictly narrow. It understands plain-language requests, no programming needed.",
+   "tieu_de": "Không còn hẹp hẳn",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Bậc bốn: trò chuyện và tạo ra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thiếu gì để lên bậc trên anh?",
+   "loi_en": "What does it lack to climb?",
+   "tieu_de": "Thiếu gì",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Bậc bốn: trò chuyện và tạo ra"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hay trả lời theo phản xạ, dễ sai bài nhiều bước, hay bịa. Và nó chỉ nói, không tự làm được gì ngoài khung chat.",
+   "loi_en": "It answers reflexively, slips on multi-step problems, makes things up. And it only talks; it can't act outside the chat.",
+   "tieu_de": "Chỉ nói, chưa làm",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Bậc bốn: trò chuyện và tạo ra"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc năm là gì anh?",
+   "loi_en": "Rung five?",
+   "tieu_de": "Bậc năm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Bậc năm: suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình biết suy luận: nháp trước, chia bài toán, tự kiểm, rồi mới trả lời. Bắt đầu từ cuối năm 2024.",
+   "loi_en": "Reasoning models: draft first, decompose, self-check, then answer. Started in late 2024.",
+   "tieu_de": "Biết suy luận",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bậc năm: suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở toán, lập trình, khoa học, bậc này đã đạt mức huy chương vàng thi toán quốc tế năm 2025. Một bước nhảy về chất lượng nghĩ.",
+   "loi_en": "In math, code, science, this rung reached gold-medal level at the 2025 International Math Olympiad. A leap in thinking quality.",
+   "tieu_de": "Vàng toán quốc tế",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Bậc năm: suy luận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là thông minh như người rồi?",
+   "loi_en": "So it's as smart as humans?",
+   "tieu_de": "Như người rồi?",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Bậc năm: suy luận"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở vài việc thì hơn nhiều người. Nhưng vẫn lệch: giải toán khó mà có khi đếm chữ sai, hiểu sai chuyện đời thường. Trí tuệ của nó lởm chởm, không đều.",
+   "loi_en": "At some tasks, better than most people. But uneven: solves hard math yet miscounts letters or misreads everyday situations. Its intelligence is jagged.",
+   "tieu_de": "Trí tuệ lởm chởm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Bậc năm: suy luận"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc sáu là gì anh?",
+   "loi_en": "Rung six?",
+   "tieu_de": "Bậc sáu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Bậc sáu: tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tác tử: AI tự làm việc nhiều bước trong thế giới thật. Dùng máy tính, gọi phần mềm, viết code, chạy thử, sửa lỗi, kéo dài hàng giờ.",
+   "loi_en": "Agents: AI doing multi-step work in the real world. Using computers, calling software, coding, testing, fixing, for hours.",
+   "tieu_de": "Tác tử tự làm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 07 Bậc sáu: tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2025 và 2026 là những năm tác tử bùng lên, nhất là trong lập trình. Có tác tử làm được việc kéo dài nhiều giờ liền.",
+   "loi_en": "2025 and 2026 saw agents surge, especially in coding. Some handle tasks lasting hours.",
+   "tieu_de": "Tác tử bùng lên",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 07 Bậc sáu: tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy giờ mình đứng bậc sáu rồi hả anh?",
+   "loi_en": "So are we on rung six now?",
+   "tieu_de": "Đang ở bậc sáu?",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Bậc sáu: tác tử"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đang ở đầu bậc sáu. Tác tử làm tốt việc có quy trình rõ, có cách kiểm. Gặp việc mơ hồ, kéo dài nhiều ngày thì vẫn hay lạc hướng, cần người giữ.",
+   "loi_en": "At the start of rung six. Agents handle clear, checkable workflows well. On vague, multi-day work they still drift and need supervision.",
+   "tieu_de": "Đầu bậc sáu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Bậc sáu: tác tử"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc bảy chắc là AGI?",
+   "loi_en": "Rung seven must be AGI?",
+   "tieu_de": "Bậc bảy",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Bậc bảy: AGI và hơn nữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. AI tổng quát: làm được hầu hết việc trí óc người làm được, học việc mới nhanh như người, tự thích nghi với tình huống lạ.",
+   "loi_en": "Yes. General AI: does most mental work humans can, learns new tasks as fast as people, adapts to novel situations.",
+   "tieu_de": "AI tổng quát",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Bậc bảy: AGI và hơn nữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phía trên còn ý tưởng siêu trí tuệ, vượt xa người ở hầu hết mọi lĩnh vực. Cái này hiện chỉ có trong lý thuyết và phim ảnh.",
+   "loi_en": "Above it lies superintelligence, far beyond humans in nearly everything. For now, only in theory and film.",
+   "tieu_de": "Siêu trí tuệ",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 08 Bậc bảy: AGI và hơn nữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khi nào tới bậc bảy anh?",
+   "loi_en": "When do we reach rung seven?",
+   "tieu_de": "Khi nào tới",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Bậc bảy: AGI và hơn nữa"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không ai biết. Có người nói vài năm, có người nói vài chục năm, có người nói định nghĩa hiện nay chưa đủ rõ để biết khi nào là tới.",
+   "loi_en": "Nobody knows. Some say years, some decades, some say definitions are too vague to know when we've arrived.",
+   "tieu_de": "Không ai biết",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Bậc bảy: AGI và hơn nữa"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm sao người ta đo được AI đang ở bậc nào anh?",
+   "loi_en": "How do people measure which rung AI is on?",
+   "tieu_de": "Đo bằng cách nào",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách cũ là cho làm bài kiểm tra. Nhưng AI giỏi quá nhanh, nhiều bài vừa ra một hai năm đã bị làm gần hết điểm, không còn phân biệt được.",
+   "loi_en": "The old way is tests. But AI improves so fast many tests are nearly maxed within a year or two, losing their usefulness.",
+   "tieu_de": "Bài kiểm tra mau cũ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một cách mới: đo độ dài công việc AI tự làm xong được. Nhóm nghiên cứu METR năm 2025 thấy độ dài đó tăng gấp đôi khoảng mỗi bảy tháng.",
+   "loi_en": "A newer way: measure how long a task AI can complete on its own. METR found in 2025 that this length doubled roughly every seven months.",
+   "tieu_de": "Gấp đôi mỗi bảy tháng",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Độ dài công việc là sao anh?",
+   "loi_en": "What does task length mean?",
+   "tieu_de": "Độ dài công việc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là việc mà một người giỏi mất bao lâu để làm. Việc năm phút, việc một giờ, việc một ngày. AI tự làm trọn được việc càng dài thì càng lên bậc.",
+   "loi_en": "How long a skilled person takes. Five minutes, an hour, a day. The longer the task AI completes alone, the higher the rung.",
+   "tieu_de": "Việc càng dài càng cao",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách đo này hợp với bậc tác tử, vì nó hỏi đúng câu: giao việc rồi bỏ đi được bao lâu.",
+   "loi_en": "This suits the agent rung, asking the right question: how long can you hand off and walk away?",
+   "tieu_de": "Giao rồi bỏ đi được",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Đo xem đang ở đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Các hãng lớn có thang riêng không anh?",
+   "loi_en": "Do big labs have their own ladders?",
+   "tieu_de": "Thang của các hãng",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Năm 2023, Google DeepMind đề xuất xếp AI theo hai chiều: mức giỏi, từ mới tập tới siêu phàm, và độ rộng, hẹp hay tổng quát.",
+   "loi_en": "Yes. In 2023 Google DeepMind proposed two axes: skill, from emerging to superhuman, and breadth, narrow or general.",
+   "tieu_de": "Thang của DeepMind",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2024, báo chí đưa tin OpenAI dùng thang năm bậc nội bộ: chatbot, người suy luận, tác tử, nhà sáng tạo, rồi cả một tổ chức.",
+   "loi_en": "In 2024, reports said OpenAI uses an internal five-level scale: chatbots, reasoners, agents, innovators, organizations.",
+   "tieu_de": "Thang của OpenAI",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mỗi hãng một kiểu, nghe rối quá.",
+   "loi_en": "Each its own way. Confusing.",
+   "tieu_de": "Mỗi hãng một kiểu",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rối thật, và có lý do: thang nào cũng có thể được dùng để quảng bá. Tuyên bố đã lên bậc mới giúp gọi vốn, bán hàng.",
+   "loi_en": "Confusing, with reason: ladders can serve marketing. Claiming a new level helps raise money and sell.",
+   "tieu_de": "Thang để quảng bá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên khi nghe ai nói đã đạt AGI hay sắp đạt, hãy hỏi lại: theo định nghĩa nào, đo bằng gì, ai kiểm chứng.",
+   "loi_en": "So when someone claims AGI is here or near, ask: by what definition, measured how, verified by whom?",
+   "tieu_de": "Hỏi lại định nghĩa",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Các phòng thí nghiệm chia thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh tả thử một tiệm bán hàng dùng AI ở từng bậc đi.",
+   "loi_en": "Describe a shop using AI at each rung.",
+   "tieu_de": "Một tiệm bảy bậc",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bậc một: phần mềm tự báo khi hàng tồn dưới mười cái. Bậc hai: nó đoán tuần sau bán bao nhiêu để đặt hàng. Bậc ba: camera đếm khách vào tiệm.",
+   "loi_en": "Rung one: software alerts when stock falls under ten. Two: it forecasts next week's sales for ordering. Three: a camera counts visitors.",
+   "tieu_de": "Bậc một tới ba",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bậc bốn: chatbot trả lời khách, viết bài đăng. Bậc năm: AI phân tích vì sao doanh thu giảm, đưa ba giả thuyết có số liệu.",
+   "loi_en": "Rung four: a chatbot answers customers and writes posts. Five: AI analyzes why revenue fell, with three data-backed hypotheses.",
+   "tieu_de": "Bậc bốn, bậc năm",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bậc sáu: tác tử mỗi sáng tự đọc đơn, đối chiếu kho, soạn đơn đặt hàng nháp, gửi chủ duyệt. Chủ chỉ việc bấm đồng ý.",
+   "loi_en": "Rung six: each morning an agent reads orders, checks stock, drafts purchase orders, and sends them for approval. The owner just clicks approve.",
+   "tieu_de": "Bậc sáu",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bậc sáu nghe như có thêm một nhân viên.",
+   "loi_en": "Rung six sounds like an extra employee.",
+   "tieu_de": "Như thêm nhân viên",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng cảm giác đó. Nhưng là nhân viên cần quy trình rõ, quyền hạn rõ, và người duyệt. Thiếu mấy thứ đó thì bậc sáu thành bậc rủi ro.",
+   "loi_en": "That's the feel. But one needing clear processes, permissions, and approval. Without them, rung six becomes a risk.",
+   "tieu_de": "Cần quy trình rõ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Một tiệm qua bảy bậc"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn doanh nghiệp nhỏ ở Việt Nam đang dùng AI ở bậc nào anh?",
+   "loi_en": "Where are small Vietnamese businesses on the ladder?",
+   "tieu_de": "Doanh nghiệp ở đâu",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 12 Doanh nghiệp đang ở bậc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn mới dùng bậc bốn: hỏi chatbot viết bài, trả lời tin nhắn. Rất ít nơi dùng bậc năm, bậc sáu một cách có hệ thống.",
+   "loi_en": "Most use rung four: chatbots for writing posts and replying. Few use rungs five and six systematically.",
+   "tieu_de": "Phần lớn ở bậc bốn",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 12 Doanh nghiệp đang ở bậc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khoảng cách giữa cái AI làm được và cái doanh nghiệp đang dùng lớn hơn nhiều so với khoảng cách tới AGI.",
+   "loi_en": "The gap between what AI can do and what businesses use is far bigger than the gap to AGI.",
+   "tieu_de": "Khoảng cách lớn hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Doanh nghiệp đang ở bậc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là chưa cần chờ AGI mới có lợi.",
+   "loi_en": "So no need to wait for AGI to benefit.",
+   "tieu_de": "Chưa cần chờ AGI",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 12 Doanh nghiệp đang ở bậc nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Lên được bậc năm, bậc sáu cho đúng việc là đủ tạo khác biệt lớn với đối thủ rồi.",
+   "loi_en": "Right. Using rungs five and six for the right tasks already sets you far apart from competitors.",
+   "tieu_de": "Đủ khác biệt lớn",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Doanh nghiệp đang ở bậc nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: bảy bậc là làm theo luật, học từ dữ liệu, nhìn và nghe, trò chuyện và tạo ra, suy luận, tác tử, rồi AGI.",
+   "loi_en": "Recap: seven rungs: rules, learning from data, seeing and hearing, chatting and creating, reasoning, agents, then AGI.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Năm 2026 mình đang ở đầu bậc sáu, trí tuệ còn lởm chởm. Thang này là khung giải thích, các hãng chia khác nhau, nên luôn hỏi lại định nghĩa.",
+   "loi_en": "In 2026 we're at the start of rung six, with jagged intelligence. This ladder is a frame; labs differ, so always ask for definitions.",
+   "tieu_de": "Đầu bậc sáu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn leo từ bậc bốn lên bậc năm, bậc sáu thì nhờ ai anh?",
+   "loi_en": "Who helps a business climb from rung four to five and six?",
+   "tieu_de": "Leo lên bậc trên",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn việc hợp với mô hình suy luận và tác tử, dựng quy trình có người kiểm, đo hiệu quả thật. Tìm CoreSol nha.",
+   "loi_en": "CoreSol finds tasks suited to reasoning models and agents, builds supervised workflows, and measures real results. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình đối chiếu kịch bản AI 2027 với tin thật: điều gì đã đúng. Hẹn gặp lại.",
+   "loi_en": "Next: checking the AI 2027 scenario against real news. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

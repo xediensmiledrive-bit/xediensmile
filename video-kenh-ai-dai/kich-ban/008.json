@@ -1,0 +1,781 @@
+{
+ "ten": "Một câu trả lời của AI tốn gì: suy luận, bộ nhớ đệm, và tiền điện",
+ "so_de": 8,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "08-du-lieu-ban-do"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MỘT CÂU TRẢ LỜI",
+ "dong_duoi": "TỐN NHỮNG GÌ",
+ "can_cu": [
+  {
+   "tieu_de": "What Is LLM Inference?",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=615-yWyS1n0",
+   "luot_xem": 152000,
+   "phut": 8,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "How KV Cache Speeds Up LLMs",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=o0gkdZBtwEg",
+   "luot_xem": 269000,
+   "phut": 11,
+   "nguon_so": "awesomepapers.io 12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Google 08/2025: một câu nhắc văn bản trung vị trong ứng dụng Gemini tốn khoảng 0,24 Wh điện và 0,26 ml nước",
+   "nguon": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+  },
+  {
+   "y": "OpenAI (Sam Altman, 06/2025): một câu hỏi ChatGPT trung bình khoảng 0,34 Wh",
+   "nguon": "https://blog.samaltman.com/the-gentle-singularity"
+  },
+  {
+   "y": "Bộ nhớ đệm khóa và giá trị (KV cache), gom lô (batching), và giảm giá đầu vào được lưu đệm (prompt caching) là kỹ thuật phục vụ phổ biến; giá đầu vào lưu đệm rẻ hơn đầu vào thường",
+   "nguon": "https://platform.openai.com/docs/guides/prompt-caching"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số điện là số hãng tự công bố, trung vị hoặc trung bình, không áp cho mọi loại câu hỏi. Đường đi của câu hỏi là mô tả đơn giản hóa. Không nêu giá cụ thể.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em gõ một câu hỏi trên điện thoại, vài giây là có câu trả lời. Trong mấy giây đó có chuyện gì xảy ra vậy anh?",
+   "loi_en": "I type a question on my phone and get an answer in seconds. What happens in those seconds?",
+   "tieu_de": "Mấy giây đó ra sao",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều chuyện lắm. Câu hỏi của em bay qua nửa vòng trái đất, vào một tòa nhà đầy chip, rồi được viết trả lời từng mẩu một.",
+   "loi_en": "A lot. Your question flies across the globe into a building full of chips, and an answer is written piece by piece.",
+   "tieu_de": "Bay vào tòa nhà chip",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như phim khoa học viễn tưởng.",
+   "loi_en": "Sounds like science fiction.",
+   "tieu_de": "Như phim viễn tưởng",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình đi theo đúng một câu hỏi, từ ngón tay em tới trung tâm dữ liệu rồi quay về. Xem nó tốn những gì: thời gian, bộ nhớ, và tiền điện.",
+   "loi_en": "Today we follow one question from your finger to a data center and back, and see what it costs: time, memory, power.",
+   "tieu_de": "Theo một câu hỏi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu từ lúc em bấm gửi nha anh.",
+   "loi_en": "Start from when I hit send.",
+   "tieu_de": "Bấm gửi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi được mã hóa, gửi qua mạng tới máy chủ của hãng. Chặng này thường chỉ tốn vài phần mười giây.",
+   "loi_en": "The question is encrypted and sent to the provider's servers. Usually a few tenths of a second.",
+   "tieu_de": "Mã hóa và gửi",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy chủ đầu tiên không trả lời. Nó kiểm em là ai, gói gì, còn lượt không, câu hỏi có vi phạm gì không.",
+   "loi_en": "The first server doesn't answer. It checks who you are, your plan, your quota, and safety.",
+   "tieu_de": "Kiểm trước khi vào",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như bảo vệ ở cổng.",
+   "loi_en": "Like a security guard at the gate.",
+   "tieu_de": "Bảo vệ cổng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Qua cổng rồi, câu hỏi được gắn thêm hướng dẫn hệ thống của hãng, lịch sử trò chuyện, tài liệu em đính kèm.",
+   "loi_en": "Right. Past the gate, it's bundled with the system instructions, chat history, and your attachments.",
+   "tieu_de": "Gắn thêm ngữ cảnh",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi tất cả được cắt thành token. Câu hỏi ba dòng của em có khi thành vài ngàn token, vì kèm cả lịch sử phía trước.",
+   "loi_en": "Then everything becomes tokens. Your three-line question may be thousands of tokens, with history included.",
+   "tieu_de": "Thành vài ngàn token",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Chặng một: rời điện thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cái tòa nhà đầy chip đó trông thế nào anh?",
+   "loi_en": "What does that chip building look like?",
+   "tieu_de": "Tòa nhà chip",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là những dãy tủ máy dài hun hút. Mỗi tủ chứa nhiều máy chủ, mỗi máy chủ gắn vài con chip AI nối chặt với nhau.",
+   "loi_en": "Long rows of racks. Each holds servers, each server has several tightly linked AI chips.",
+   "tieu_de": "Dãy tủ máy",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một mô hình lớn thường không vừa một chip. Nó được chia ra chạy trên nhiều chip cùng lúc, chip này chuyền kết quả cho chip kia.",
+   "loi_en": "A big model rarely fits one chip. It's split across many, passing results to each other.",
+   "tieu_de": "Chia trên nhiều chip",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy vậy chắc nóng lắm.",
+   "loi_en": "That must get hot.",
+   "tieu_de": "Chắc nóng lắm",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nóng. Nên tòa nhà tốn thêm điện và nước để làm mát. Nhiều nơi giờ dùng nước chảy sát chip thay vì quạt gió.",
+   "loi_en": "Very. So buildings use extra power and water for cooling. Many now run liquid right against the chips.",
+   "tieu_de": "Làm mát bằng nước",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng hay đặt tòa nhà gần nguồn điện rẻ và ổn định. Vì điện là khoản chi lớn nhất sau tiền mua chip.",
+   "loi_en": "Firms site them near cheap, stable power. Power is the biggest cost after the chips.",
+   "tieu_de": "Gần nguồn điện rẻ",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Tòa nhà chip trông ra sao"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao có hôm chatbot trả lời nhanh, có hôm chậm rì vậy anh?",
+   "loi_en": "Why is it fast some days and crawling others?",
+   "tieu_de": "Lúc nhanh lúc chậm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba lý do hay gặp. Một: giờ cao điểm, lô đông người, mỗi người được chia ít sức chip hơn.",
+   "loi_en": "Three common reasons. One: rush hour, crowded batches, less chip per person.",
+   "tieu_de": "Giờ cao điểm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: em đang ở cuộc trò chuyện rất dài, đầu vào nặng. Ba: em đang dùng mô hình lớn hoặc chế độ suy nghĩ lâu.",
+   "loi_en": "Two: a very long chat, heavy input. Three: a big model or long-thinking mode.",
+   "tieu_de": "Chat dài, mô hình lớn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em có cách nào cho nhanh hơn không?",
+   "loi_en": "Any way to speed it up?",
+   "tieu_de": "Cho nhanh hơn",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mở cuộc mới, chọn mô hình nhanh cho việc dễ, và tránh giờ mọi người cùng dùng nếu việc không gấp.",
+   "loi_en": "Start fresh, pick a fast model for easy tasks, and avoid peak hours if it's not urgent.",
+   "tieu_de": "Ba cách cho nhanh",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với doanh nghiệp, việc không gấp như tóm tắt cả ngàn tài liệu, có thể gửi theo kiểu xử lý lô qua đêm. Nhiều hãng giảm giá cho kiểu này.",
+   "loi_en": "For businesses, non-urgent jobs like summarizing thousands of docs can go as overnight batches. Many providers discount this.",
+   "tieu_de": "Xử lý lô qua đêm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 04 Vì sao lúc nhanh lúc chậm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi nó vào chip luôn hả anh?",
+   "loi_en": "Then straight into the chip?",
+   "tieu_de": "Vào chip luôn?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phải xếp hàng chút. Một bộ chip phục vụ cùng lúc rất nhiều người. Bộ điều phối gom nhiều câu hỏi vào chung một lô.",
+   "loi_en": "It queues a bit. One chip group serves many people at once. A scheduler batches many questions together.",
+   "tieu_de": "Gom thành lô",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không làm từng người cho nhanh anh?",
+   "loi_en": "Why not one at a time, faster?",
+   "tieu_de": "Sao không làm lẻ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì chip AI tính rất nhanh, nhưng lấy dữ liệu từ bộ nhớ thì chậm hơn. Làm một người thì chip ngồi chờ nhiều.",
+   "loi_en": "AI chips compute fast but fetch memory slower. With one person, the chip mostly waits.",
+   "tieu_de": "Chip ngồi chờ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gom lô giống xe buýt: chạy một chuyến chở bốn mươi người thay vì bốn mươi chuyến taxi. Rẻ hơn rất nhiều.",
+   "loi_en": "Batching is like a bus: one trip for forty instead of forty taxis. Far cheaper.",
+   "tieu_de": "Như xe buýt",
+   "hinh": [
+    "xe-dien"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy giờ cao điểm thì phải chờ lâu hơn?",
+   "loi_en": "So rush hour means longer waits?",
+   "tieu_de": "Giờ cao điểm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Đó là lúc em thấy chatbot chậm, hoặc báo quá tải. Hãng phải cân giữa chi phí và tốc độ.",
+   "loi_en": "Yes. That's when it's slow or says overloaded. Providers balance cost and speed.",
+   "tieu_de": "Cân tiền và tốc độ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Chặng hai: xếp hàng vào chip"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vào chip rồi thì làm gì trước anh?",
+   "loi_en": "What happens first in the chip?",
+   "tieu_de": "Vào chip làm gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 06 Chặng ba: đọc câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đọc toàn bộ đầu vào một lượt. Mọi token của em đi qua hàng chục lớp chú ý cùng lúc. Bước này gọi là nạp trước.",
+   "loi_en": "It reads all input at once. Every token goes through dozens of attention layers in parallel. This is called prefill.",
+   "tieu_de": "Nạp trước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Chặng ba: đọc câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nạp trước tốn sức tính nhiều, nhưng chạy song song nên khá nhanh. Đầu vào càng dài, bước này càng lâu.",
+   "loi_en": "Prefill is compute-heavy but parallel, so fairly fast. Longer input takes longer.",
+   "tieu_de": "Đầu vào dài thì lâu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Chặng ba: đọc câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đó là lý do dán tài liệu dài thì phải chờ chữ đầu tiên lâu?",
+   "loi_en": "That's why long documents delay the first word?",
+   "tieu_de": "Chờ chữ đầu tiên",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Chặng ba: đọc câu hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Thời gian tới chữ đầu tiên phụ thuộc phần lớn vào độ dài đầu vào.",
+   "loi_en": "Exactly. Time to the first word depends mostly on input length.",
+   "tieu_de": "Thời gian chữ đầu",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Chặng ba: đọc câu hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đọc xong thì nó nhớ cái đã đọc ở đâu anh?",
+   "loi_en": "Where does it keep what it read?",
+   "tieu_de": "Nhớ ở đâu",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở một vùng gọi là bộ nhớ đệm khóa và giá trị. Mỗi token đã đọc để lại một dấu vết tính sẵn trong đó.",
+   "loi_en": "In the key-value cache. Each token read leaves a precomputed trace there.",
+   "tieu_de": "Bộ nhớ đệm",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khi viết chữ mới, máy không phải đọc lại từ đầu. Nó chỉ tra dấu vết cũ trong bộ nhớ đệm. Tiết kiệm cực nhiều.",
+   "loi_en": "When writing a new word, it doesn't reread everything. It checks the cached traces. A huge saving.",
+   "tieu_de": "Không đọc lại từ đầu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như ghi chú bên lề sách, khỏi đọc lại cả chương.",
+   "loi_en": "Like margin notes, no need to reread the chapter.",
+   "tieu_de": "Ghi chú bên lề",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng ý. Nhưng ghi chú chiếm chỗ. Cuộc trò chuyện dài thì bộ nhớ đệm phình to, chiếm bộ nhớ quý của chip.",
+   "loi_en": "Right. But notes take space. Long chats bloat the cache, eating precious chip memory.",
+   "tieu_de": "Ghi chú chiếm chỗ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bộ nhớ trên chip AI rất đắt. Nhiều khi giới hạn số người phục vụ cùng lúc không phải do sức tính, mà do chỗ chứa bộ nhớ đệm.",
+   "loi_en": "Chip memory is expensive. Often the limit on concurrent users isn't compute, but cache space.",
+   "tieu_de": "Bộ nhớ là nút thắt",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Bộ nhớ đệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em hỏi tiếp câu thứ hai thì nó có nhớ bộ nhớ đệm cũ không anh?",
+   "loi_en": "When I ask a second question, does it reuse the old cache?",
+   "tieu_de": "Câu thứ hai thì sao",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Lưu đệm giữa các lần hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều hãng có giữ lại một lúc. Phần đầu giống y lần trước, như hướng dẫn hệ thống, tài liệu dài, thì khỏi tính lại.",
+   "loi_en": "Many keep it briefly. Identical leading parts, like system instructions or long docs, don't need recomputing.",
+   "tieu_de": "Giữ lại một lúc",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Lưu đệm giữa các lần hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Doanh nghiệp gọi qua API được giảm giá cho phần đầu vào đã lưu đệm. Phần này rẻ hơn đầu vào thường khá nhiều.",
+   "loi_en": "API customers get discounts on cached input. It's considerably cheaper than regular input.",
+   "tieu_de": "Giảm giá phần lưu đệm",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 08 Lưu đệm giữa các lần hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy làm sao tận dụng được anh?",
+   "loi_en": "How do you take advantage?",
+   "tieu_de": "Tận dụng sao",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 08 Lưu đệm giữa các lần hỏi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đặt phần cố định lên đầu: hướng dẫn, bảng giá, quy trình. Phần thay đổi như câu hỏi của khách để cuối. Đầu giống nhau thì được lưu đệm.",
+   "loi_en": "Put fixed parts first: instructions, price list, procedures. Put changing parts, like the question, last.",
+   "tieu_de": "Cố định để đầu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Lưu đệm giữa các lần hỏi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi tới lúc viết câu trả lời.",
+   "loi_en": "Then it writes the answer.",
+   "tieu_de": "Viết câu trả lời",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bước này gọi là giải mã. Máy viết từng token một: đoán, chọn, gắn vào cuối, rồi đoán tiếp. Không làm song song được.",
+   "loi_en": "This is decoding. One token at a time: predict, pick, append, repeat. It can't run in parallel.",
+   "tieu_de": "Viết từng token",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi token mới phải lấy toàn bộ trọng số mô hình ra khỏi bộ nhớ một lượt. Nên tốc độ viết bị giới hạn bởi tốc độ bộ nhớ.",
+   "loi_en": "Each new token pulls the model's weights through memory once. So writing speed is capped by memory speed.",
+   "tieu_de": "Bị giới hạn bởi bộ nhớ",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hèn chi chữ hiện ra từng chút một.",
+   "loi_en": "That's why text appears bit by bit.",
+   "tieu_de": "Chữ hiện từng chút",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Hãng gửi từng mẩu về ngay khi viết xong để em đọc trước, đỡ cảm giác chờ.",
+   "loi_en": "Yes. Pieces are sent as soon as they're written, so you can start reading.",
+   "tieu_de": "Gửi từng mẩu về",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có kỹ thuật cho mô hình nhỏ đoán trước vài chữ, mô hình lớn chỉ việc duyệt. Đúng thì nhận luôn, nhanh hơn hẳn.",
+   "loi_en": "One trick: a small model drafts a few words ahead, the big one just verifies. Correct guesses are accepted, much faster.",
+   "tieu_de": "Mô hình nhỏ đoán trước",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 09 Chặng bốn: viết từng mẩu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cả chuyến đi đó tốn bao nhiêu điện anh?",
+   "loi_en": "How much power does the whole trip use?",
+   "tieu_de": "Tốn bao nhiêu điện",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Tiền điện của một câu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo số hãng tự công bố năm 2025: Google nói một câu nhắc trung vị của Gemini khoảng 0,24 Wh. OpenAI nói câu ChatGPT trung bình khoảng 0,34 Wh.",
+   "loi_en": "Per company figures from 2025: Google says a median Gemini prompt is about 0.24 Wh. OpenAI says an average ChatGPT query is about 0.34 Wh.",
+   "tieu_de": "0,24 tới 0,34 Wh",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Tiền điện của một câu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cỡ một bóng đèn LED nhỏ sáng vài phút. Mình đã phân tích kỹ điện và nước ở một tập riêng.",
+   "loi_en": "About a small LED bulb for a few minutes. We covered power and water in detail in another episode.",
+   "tieu_de": "Cỡ bóng LED vài phút",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 10 Tiền điện của một câu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu nào cũng tốn vậy hả anh?",
+   "loi_en": "Does every question cost that?",
+   "tieu_de": "Câu nào cũng vậy?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Tiền điện của một câu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Đó là câu chữ ngắn điển hình. Câu có ảnh, có tài liệu dài, hay bật chế độ suy nghĩ lâu thì tốn gấp nhiều lần.",
+   "loi_en": "No. That's a typical short text prompt. Images, long docs, or long-thinking mode cost many times more.",
+   "tieu_de": "Câu dài tốn gấp nhiều",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Tiền điện của một câu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Viết xong thì sao anh?",
+   "loi_en": "After writing, what next?",
+   "tieu_de": "Viết xong rồi sao",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Chặng cuối: quay về"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu trả lời đi qua một lớp lọc an toàn nữa, rồi về điện thoại của em. Bộ nhớ đệm được giữ một lúc hoặc xóa đi.",
+   "loi_en": "The answer passes another safety filter, then returns to your phone. The cache is kept briefly or cleared.",
+   "tieu_de": "Lọc rồi quay về",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chặng cuối: quay về"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hãng cũng ghi lại số token vào, token ra để tính lượt dùng của em, hoặc tính tiền nếu em dùng qua API.",
+   "loi_en": "The provider logs input and output tokens to track your quota, or bill you on the API.",
+   "tieu_de": "Ghi số token",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Chặng cuối: quay về"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiều bước vậy mà chỉ vài giây.",
+   "loi_en": "So many steps in a few seconds.",
+   "tieu_de": "Chỉ vài giây",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Chặng cuối: quay về"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là kết quả của hàng ngàn kỹ sư tối ưu từng phần nghìn giây. Cộng dồn cả năm, chi phí phục vụ có thể vượt cả chi phí huấn luyện.",
+   "loi_en": "That's thousands of engineers optimizing every millisecond. Over a year, serving can cost more than training.",
+   "tieu_de": "Phục vụ cũng rất tốn",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Chặng cuối: quay về"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết vậy rồi thì em dùng chatbot sao cho đỡ tốn anh?",
+   "loi_en": "Knowing this, how can I use chatbots more efficiently?",
+   "tieu_de": "Dùng đỡ tốn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: cuộc trò chuyện dài quá thì mở mới. Lịch sử dài làm đầu vào phình to mỗi lượt.",
+   "loi_en": "One: start a new chat when it gets long. Long history bloats input every turn.",
+   "tieu_de": "Mở cuộc mới",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: việc đơn giản thì tắt chế độ suy nghĩ lâu. Nhanh hơn và tốn ít hơn.",
+   "loi_en": "Two: turn off long-thinking for simple tasks. Faster and cheaper.",
+   "tieu_de": "Tắt suy nghĩ khi dễ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: với doanh nghiệp, đặt phần cố định lên đầu để được lưu đệm, và đo token mỗi cuộc chat để biết giá vốn.",
+   "loi_en": "Three: businesses should put fixed parts first for caching, and measure tokens per chat for unit cost.",
+   "tieu_de": "Đo giá vốn mỗi chat",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cần tự dựng máy chủ không anh?",
+   "loi_en": "Should we run our own servers?",
+   "tieu_de": "Tự dựng máy chủ?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phần lớn doanh nghiệp nhỏ thì chưa cần. Thuê qua API rẻ và ít rủi ro hơn. Chỉ khi dữ liệu thật nhạy cảm hoặc dùng rất nhiều mới tính chuyện tự chạy.",
+   "loi_en": "Most small businesses don't need to. APIs are cheaper and less risky. Self-hosting fits only very sensitive data or huge volume.",
+   "tieu_de": "API là đủ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 12 Bài học khi dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: một câu hỏi qua cổng kiểm, xếp hàng vào lô, được đọc một lượt, rồi viết từng token với bộ nhớ đệm.",
+   "loi_en": "Recap: a question passes the gate, joins a batch, is read in one pass, then written token by token with a cache.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu chữ ngắn tốn cỡ vài phần mười Wh. Câu dài, có ảnh, nghĩ lâu thì tốn hơn nhiều. Biết đường đi là biết chỗ tiết kiệm.",
+   "loi_en": "A short text prompt costs a few tenths of a Wh. Longer ones far more. Knowing the path shows where to save.",
+   "tieu_de": "Biết đường đi",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng AI mà kiểm soát được chi phí thì nhờ ai anh?",
+   "loi_en": "Who helps a business use AI with costs under control?",
+   "tieu_de": "Kiểm soát chi phí",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp sắp câu lệnh để được lưu đệm, chọn mô hình hợp việc, và đo chi phí mỗi cuộc chat. Tìm CoreSol nha.",
+   "loi_en": "CoreSol structures prompts for caching, picks the right models, and tracks cost per chat. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn chuyện chạy AI ngay trên máy nhà, và lượng tử hóa là gì. Hẹn gặp lại.",
+   "loi_en": "Next: running AI on your home computer, and what quantization is. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

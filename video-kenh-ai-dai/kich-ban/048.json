@@ -1,0 +1,795 @@
+{
+ "ten": "Máy tạo video AI hoạt động thế nào: khuếch tán từ nhiễu tới phim",
+ "so_de": 48,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "15-ky-thuat-3d",
+ "phong_cach_phu": [
+  "05-ban-ve-ky-thuat",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "MÁY TẠO VIDEO AI",
+ "dong_duoi": "TỪ NHIỄU TỚI PHIM",
+ "can_cu": [
+  {
+   "tieu_de": "Cách sử dụng VEO3 - Tạo video AI có giọng nói",
+   "kenh": "Sơn Zim",
+   "link": "https://www.youtube.com/watch?v=1UXf_frViLU",
+   "luot_xem": 483503,
+   "phut": 11,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Trọn Bộ Kỹ Năng Tạo Video Với AI",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=M4qpxZ7Mqtg",
+   "luot_xem": 157705,
+   "phut": 37,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Ho, Jain, Abbeel (2020) Denoising Diffusion Probabilistic Models: mô hình khuếch tán học khử nhiễu từng bước",
+   "nguon": "https://arxiv.org/abs/2006.11239"
+  },
+  {
+   "y": "Rombach và cộng sự (2022) Latent Diffusion: khuếch tán trong không gian nén, nền của Stable Diffusion",
+   "nguon": "https://arxiv.org/abs/2112.10752"
+  },
+  {
+   "y": "Peebles và Xie (2023) Diffusion Transformers (DiT): thay U-Net bằng transformer, hướng nhiều mô hình video dùng",
+   "nguon": "https://arxiv.org/abs/2212.09748"
+  },
+  {
+   "y": "Theo dõi phiên bản 2026: Kling 3.0 (02/2026, tới 15 giây, có tiếng), Seedance 2.5 (07/2026, tới 30 giây, có tiếng), Kling 4.0 (10/2026), Veo 3.1 (10/2025); ứng dụng Sora ngừng 04/2026 (nguồn thứ ba, kiểm lại trang hãng)",
+   "nguon": "https://magichour.ai/blog/ai-video-model-release-tracker-2026"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. RỦI RO LỖI THỜI CAO: không đọc số phiên bản trong lời, chỉ nói tên hãng. Phần cơ chế (khuếch tán, không gian nén, transformer) là kiến thức nền, ít lỗi thời. Giá tín dụng không nêu số, chỉ khuyên xem trong app.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em gõ một câu là ra đoạn phim có người đi trên phố, có cả tiếng xe. Máy làm sao mà ra được phim từ chữ vậy anh?",
+   "loi_en": "I type one sentence and get a clip of people on a street, even traffic sounds. How does a machine make film from words?",
+   "tieu_de": "Chữ thành phim",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghe như phép màu, nhưng bên trong là một ý tưởng khá đẹp: bắt đầu từ một màn hình toàn nhiễu, rồi gỡ nhiễu từng chút cho tới khi ra hình.",
+   "loi_en": "Sounds like magic, but inside is an elegant idea: start from a screen of pure noise, then remove noise bit by bit until an image appears.",
+   "tieu_de": "Bắt đầu từ nhiễu",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiễu giống màn hình tivi mất sóng hả anh?",
+   "loi_en": "Noise like a TV with no signal?",
+   "tieu_de": "Như tivi mất sóng",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hình ảnh đó. Hôm nay mình đi từ màn hình tuyết tivi tới một cảnh quay, qua từng bước, để hiểu vì sao máy làm được, và vì sao nó hay lỗi.",
+   "loi_en": "Exactly that picture. Today we go from TV snow to a film shot, step by step, to see why it works and why it errs.",
+   "tieu_de": "Từ tuyết tới cảnh quay",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Bắt đầu từ đâu anh?",
+   "loi_en": "Where do we start?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Bước 1: học cách làm hỏng ảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bắt đầu bằng một việc ngược đời: dạy máy làm hỏng ảnh. Lấy một tấm ảnh thật, rắc thêm một chút nhiễu. Rồi rắc thêm, rắc thêm, cho tới khi chỉ còn nhiễu.",
+   "loi_en": "With something backwards: teach the machine to ruin images. Take a real photo, sprinkle in a little noise. Then more and more, until it's all noise.",
+   "tieu_de": "Rắc nhiễu từng bước",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 02 Bước 1: học cách làm hỏng ảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Làm hỏng thì dễ, ai cũng làm được. Cái quý là mình biết chính xác ở mỗi bước đã thêm nhiễu nào vào.",
+   "loi_en": "Ruining is easy. What's valuable is knowing exactly which noise was added at each step.",
+   "tieu_de": "Biết từng bước nhiễu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 02 Bước 1: học cách làm hỏng ảnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Biết vậy để làm gì anh?",
+   "loi_en": "Why does that matter?",
+   "tieu_de": "Biết để làm gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Bước 1: học cách làm hỏng ảnh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Để dạy máy làm ngược lại. Đưa nó tấm ảnh hơi nhiễu, hỏi: nhiễu vừa thêm vào trông như thế nào. Nó đoán, mình so với đáp án, nó sửa dần.",
+   "loi_en": "To teach the reverse. Show it a slightly noisy image, ask: what does the added noise look like. It guesses, we compare to the answer, it improves.",
+   "tieu_de": "Dạy làm ngược lại",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Bước 1: học cách làm hỏng ảnh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học xong thì nó làm gì anh?",
+   "loi_en": "After training, what does it do?",
+   "tieu_de": "Học xong thì sao",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước 2: gỡ nhiễu từng chút"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giờ mình đưa nó một màn hình toàn nhiễu ngẫu nhiên. Nó đoán nhiễu, trừ bớt một chút. Hình hơi rõ hơn. Lặp lại vài chục lần, từ nhiễu hiện ra một bức ảnh.",
+   "loi_en": "Now give it pure random noise. It predicts the noise, removes a little. The image gets slightly clearer. Repeat dozens of times, and an image emerges.",
+   "tieu_de": "Lặp vài chục lần",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước 2: gỡ nhiễu từng chút"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách này gọi là mô hình khuếch tán. Bài báo năm 2020 của nhóm Ho, Jain và Abbeel làm cách này chạy tốt, mở đường cho làn sóng máy tạo ảnh.",
+   "loi_en": "This is called a diffusion model. A 2020 paper by Ho, Jain and Abbeel made it work well, opening the way for image generators.",
+   "tieu_de": "Mô hình khuếch tán",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước 2: gỡ nhiễu từng chút"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao không gỡ một lần cho nhanh anh?",
+   "loi_en": "Why not remove it all at once?",
+   "tieu_de": "Gỡ một lần cho nhanh",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước 2: gỡ nhiễu từng chút"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì gỡ một lần thì máy phải đoán cả bức ảnh từ con số không, quá khó, ra hình mờ nhoè. Chia nhỏ thì mỗi bước chỉ cần đoán một chút, dễ hơn nhiều.",
+   "loi_en": "All at once means guessing the whole image from nothing; too hard, giving blurry results. In small steps, each guess is small and much easier.",
+   "tieu_de": "Chia nhỏ cho dễ",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 03 Bước 2: gỡ nhiễu từng chút"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng sao nó biết vẽ con mèo chứ không phải con chó?",
+   "loi_en": "But how does it know to draw a cat, not a dog?",
+   "tieu_de": "Mèo hay chó",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây là chỗ câu chữ của em vào cuộc. Câu mô tả được đổi thành một dãy số thể hiện ý nghĩa.",
+   "loi_en": "This is where your words come in. The prompt becomes a sequence of numbers representing meaning.",
+   "tieu_de": "Chữ thành dãy số",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ở mỗi bước gỡ nhiễu, máy nhìn dãy số đó để quyết định gỡ theo hướng nào.",
+   "loi_en": "At each denoising step, the machine uses it to decide which direction to go.",
+   "tieu_de": "Chữ thành dãy số",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống như đứng trước tảng đá, người thợ điêu khắc nghe khách tả con mèo. Mỗi nhát đục bớt đá theo hướng giống con mèo hơn.",
+   "loi_en": "Like a sculptor facing a block of stone, hearing a client describe a cat. Each chisel stroke removes stone toward a more cat-like shape.",
+   "tieu_de": "Như thợ điêu khắc",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy mô tả càng rõ thì hình càng đúng ý?",
+   "loi_en": "So clearer descriptions give better results?",
+   "tieu_de": "Tả rõ thì đúng ý",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Tả rõ góc máy, ánh sáng, chuyển động, phong cách thì máy có nhiều hướng dẫn hơn. Tả chung chung thì nó chọn kiểu phổ biến nhất nó từng thấy.",
+   "loi_en": "Yes. Describe camera angle, lighting, motion, style, and it has more guidance. Vague prompts get the most common look it has seen.",
+   "tieu_de": "Tả góc máy, ánh sáng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Bước 3: chữ dẫn đường"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một bức ảnh có hàng triệu điểm màu, gỡ nhiễu từng điểm chắc chậm lắm anh?",
+   "loi_en": "An image has millions of pixels. Denoising each must be slow?",
+   "tieu_de": "Triệu điểm màu",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước 4: làm việc trong không gian nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất chậm, nên người ta nghĩ ra mẹo: nén ảnh lại trước. Một bộ nén học cách tóm ảnh thành bản nhỏ hơn nhiều mà vẫn giữ ý chính.",
+   "loi_en": "Very slow, so there's a trick: compress first. An encoder learns to summarize images into a much smaller form that keeps the essentials.",
+   "tieu_de": "Nén ảnh trước",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước 4: làm việc trong không gian nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy gỡ nhiễu trên bản nén nhỏ đó, xong mới giải nén ra ảnh đầy đủ.",
+   "loi_en": "It denoises the small compressed version, then decodes to a full image.",
+   "tieu_de": "Gỡ nhiễu trên bản nén",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước 4: làm việc trong không gian nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách này có trong bài báo năm 2022 về khuếch tán trong không gian nén, nền của nhiều công cụ tạo ảnh.",
+   "loi_en": "This comes from a 2022 latent diffusion paper, the basis of many image tools.",
+   "tieu_de": "Gỡ nhiễu trên bản nén",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 05 Bước 4: làm việc trong không gian nén"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ảnh thì hiểu rồi. Video thì khác gì anh?",
+   "loi_en": "I get images. What's different for video?",
+   "tieu_de": "Ảnh khác video",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Video là nhiều ảnh nối nhau, thường hai mươi bốn tới ba mươi hình mỗi giây. Cái khó không phải làm từng hình đẹp, mà làm các hình khớp nhau.",
+   "loi_en": "Video is many images in sequence, typically twenty-four to thirty per second. The hard part isn't each frame, but making them consistent.",
+   "tieu_de": "Các hình phải khớp",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nếu làm từng hình riêng, chiếc áo đỏ ở hình này có thể thành áo xanh ở hình sau. Người đi bộ đổi mặt. Video sẽ nhấp nháy, không xem được.",
+   "loi_en": "Generated separately, a red shirt could turn blue in the next frame. A walker changes faces. The video flickers and is unwatchable.",
+   "tieu_de": "Áo đỏ thành xanh",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy họ giải quyết sao anh?",
+   "loi_en": "So how do they solve it?",
+   "tieu_de": "Giải quyết sao",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ gỡ nhiễu cả khối video một lúc, coi thời gian như một chiều nữa bên cạnh chiều ngang và chiều dọc.",
+   "loi_en": "They denoise the whole video block at once, treating time as another dimension beside width and height.",
+   "tieu_de": "Thời gian là một chiều",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy nhìn thấy cả hình trước, hình sau khi quyết định mỗi điểm.",
+   "loi_en": "Each decision sees frames before and after.",
+   "tieu_de": "Thời gian là một chiều",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 06 Bước 5: từ ảnh tới video"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe vậy chắc tốn máy lắm anh?",
+   "loi_en": "That must need huge computing power?",
+   "tieu_de": "Tốn máy lắm",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 07 Bước 6: những mảnh không gian thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất tốn. Nên họ cắt video nén thành những mảnh nhỏ, mỗi mảnh là một ô không gian trong một khoảng thời gian ngắn, giống những viên gạch.",
+   "loi_en": "Very. So they cut the compressed video into small patches, each a spatial tile over a short time span, like bricks.",
+   "tieu_de": "Cắt thành viên gạch",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Bước 6: những mảnh không gian thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rồi dùng kiến trúc transformer, loại dùng trong chatbot, để các mảnh nhìn nhau. Bài báo năm 2023 về transformer cho khuếch tán là một mốc của hướng này.",
+   "loi_en": "Then a transformer, the architecture behind chatbots, lets patches attend to each other. A 2023 paper on diffusion transformers is a milestone here.",
+   "tieu_de": "Transformer nối mảnh",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Bước 6: những mảnh không gian thời gian"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy video AI và chatbot là anh em hả anh?",
+   "loi_en": "So AI video and chatbots are siblings?",
+   "tieu_de": "Anh em với chatbot",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Bước 6: những mảnh không gian thời gian"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có họ hàng. Cùng dùng transformer, cùng học từ dữ liệu khổng lồ. Khác ở chỗ chatbot đoán chữ tiếp theo, còn máy video đoán nhiễu cần gỡ.",
+   "loi_en": "Related. Both use transformers and learn from huge data. The difference: chatbots predict the next word, video models predict noise to remove.",
+   "tieu_de": "Đoán chữ và đoán nhiễu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Bước 6: những mảnh không gian thời gian"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giờ video AI còn có tiếng nói, tiếng xe. Tiếng từ đâu ra anh?",
+   "loi_en": "AI video now has speech and traffic sounds. Where does sound come from?",
+   "tieu_de": "Tiếng từ đâu",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Bước 7: thêm âm thanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các mô hình mới tạo âm thanh cùng lúc với hình, cũng bằng cách gỡ nhiễu nhưng trên dạng sóng âm.",
+   "loi_en": "Newer models generate audio alongside video, also by denoising, but on sound waves.",
+   "tieu_de": "Tiếng khớp với hình",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Bước 7: thêm âm thanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai phần được dạy khớp nhau, tiếng bước chân rơi đúng lúc bàn chân chạm đất.",
+   "loi_en": "Both are trained to sync, footsteps landing when feet touch ground.",
+   "tieu_de": "Tiếng khớp với hình",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 08 Bước 7: thêm âm thanh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Từ năm 2025 tới 2026, nhiều hãng như Google, Kling, ByteDance đều ra bản tạo được cả tiếng. Đây là bước nhảy lớn, vì trước đó phải ghép tiếng riêng.",
+   "loi_en": "From 2025 to 2026, Google, Kling, ByteDance and others released versions with built-in audio. A big leap, since sound used to be added separately.",
+   "tieu_de": "Nhiều hãng có tiếng",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 08 Bước 7: thêm âm thanh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hiểu cách làm rồi, vậy vì sao nó hay lỗi tay, lỗi chữ anh?",
+   "loi_en": "Now that I get it, why does it mess up hands and text?",
+   "tieu_de": "Vì sao hay lỗi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì máy không hiểu bàn tay có năm ngón theo kiểu luật lệ. Nó chỉ học trông bàn tay thường ra sao. Tay có nhiều tư thế, ngón che nhau, nên dễ đoán sai.",
+   "loi_en": "The machine doesn't know hands have five fingers as a rule. It only learns how hands usually look. Hands have many poses with overlapping fingers, so guesses go wrong.",
+   "tieu_de": "Không hiểu luật",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chữ cũng vậy. Máy thấy chữ như hình vẽ, không như ký tự có nghĩa. Nên biển hiệu hay ra chữ na ná mà không đọc được.",
+   "loi_en": "Text too. It sees letters as shapes, not meaningful characters. So signs come out looking like text but unreadable.",
+   "tieu_de": "Chữ như hình vẽ",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn vật thể biến mất giữa chừng?",
+   "loi_en": "And objects vanishing midway?",
+   "tieu_de": "Vật biến mất",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là giới hạn trí nhớ. Khi vật bị che rồi hiện lại, máy phải nhớ nó trông thế nào.",
+   "loi_en": "That's a memory limit. When an object is hidden and reappears, the machine must remember it.",
+   "tieu_de": "Đoạn dài dễ quên",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đoạn càng dài, càng dễ quên. Đó là lý do phần lớn đoạn tạo ra chỉ dài vài giây tới vài chục giây.",
+   "loi_en": "Longer clips forget more. That's why most clips last seconds to tens of seconds.",
+   "tieu_de": "Đoạn dài dễ quên",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Vì sao video AI hay lỗi"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy học gỡ nhiễu từ bao nhiêu video vậy anh?",
+   "loi_en": "How many videos does it learn from?",
+   "tieu_de": "Học từ bao nhiêu video",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các hãng thường không công bố con số chính xác, nhưng là rất nhiều, có thể tới hàng triệu giờ video kèm lời mô tả.",
+   "loi_en": "Companies rarely disclose exact numbers, but it's a lot, possibly millions of hours of video with descriptions.",
+   "tieu_de": "Hàng triệu giờ video",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lời mô tả đó giúp máy nối chữ với hình.",
+   "loi_en": "Those descriptions link words to images.",
+   "tieu_de": "Hàng triệu giờ video",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đây cũng là chỗ tranh cãi lớn: video lấy từ đâu, có xin phép người làm ra không.",
+   "loi_en": "This is also a big controversy: where the videos came from, whether creators consented.",
+   "tieu_de": "Tranh cãi bản quyền",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đã có các vụ kiện về bản quyền dữ liệu huấn luyện, và câu chuyện còn chưa ngã ngũ.",
+   "loi_en": "There are copyright lawsuits over training data, still unresolved.",
+   "tieu_de": "Tranh cãi bản quyền",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy video em tạo ra có bị dính bản quyền không anh?",
+   "loi_en": "So could my generated videos have copyright issues?",
+   "tieu_de": "Video em có dính không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rủi ro cao nhất là khi em cố ý bắt chước nhân vật, thương hiệu, hay phong cách đặc trưng của người khác.",
+   "loi_en": "The biggest risk is deliberately imitating others' characters, brands or signature styles.",
+   "tieu_de": "Đừng nhái nhân vật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tạo cảnh chung chung theo ý mình thì rủi ro thấp hơn nhiều.",
+   "loi_en": "Generic scenes of your own idea carry far less risk.",
+   "tieu_de": "Đừng nhái nhân vật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi hãng có điều khoản riêng về quyền dùng video tạo ra cho mục đích thương mại. Làm quảng cáo thì đọc kỹ điều khoản gói em đang dùng.",
+   "loi_en": "Each company has its own terms on commercial use of outputs. For ads, read your plan's terms carefully.",
+   "tieu_de": "Đọc điều khoản",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Máy học từ đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có người nói máy tạo video là bước đầu để AI hiểu thế giới thật. Đúng không anh?",
+   "loi_en": "Some say video generators are a first step toward AI understanding the real world. True?",
+   "tieu_de": "AI hiểu thế giới?",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 11 Từ video tới mô hình thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là một hướng nghiên cứu, gọi là mô hình thế giới.",
+   "loi_en": "That's a research direction called world models.",
+   "tieu_de": "Mô hình thế giới",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 11 Từ video tới mô hình thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ý tưởng là muốn đoán đúng khung hình tiếp theo, máy phải ngầm học vật rơi xuống, nước chảy, người không đi xuyên tường.",
+   "loi_en": "The idea: to predict the next frame, the machine must implicitly learn that things fall, water flows, people don't walk through walls.",
+   "tieu_de": "Mô hình thế giới",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 11 Từ video tới mô hình thế giới"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng video AI vẫn hay sai vật lý, như ly nước đổ ngược. Nên nó mới học được bề ngoài của thế giới, chưa chắc hiểu luật bên dưới.",
+   "loi_en": "But AI video still breaks physics, like water pouring upward. So it has learned the world's appearance, not necessarily its laws.",
+   "tieu_de": "Học bề ngoài",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Từ video tới mô hình thế giới"
+  },
+  {
+   "giong": "nu",
+   "loi": "Sao tạo video tốn tín dụng nhiều hơn tạo ảnh vậy anh?",
+   "loi_en": "Why do videos cost more credits than images?",
+   "tieu_de": "Vì sao tốn tín dụng",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Vì sao tốn tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì một giây video là vài chục hình, mỗi hình lại qua vài chục bước gỡ nhiễu, cộng thêm âm thanh. Khối tính toán lớn gấp nhiều lần một tấm ảnh.",
+   "loi_en": "One second is dozens of frames, each through dozens of denoising steps, plus audio. The computation is many times an image's.",
+   "tieu_de": "Khối tính toán lớn",
+   "hinh": [
+    "pin"
+   ],
+   "chuong": "Khám Phá AI · 12 Vì sao tốn tiền"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên mẹo tiết kiệm là thử ý tưởng bằng bản ngắn, độ phân giải thấp trước. Ưng rồi mới tạo bản đẹp. Giá tín dụng mỗi hãng mỗi khác, xem ngay trong ứng dụng.",
+   "loi_en": "So test ideas with short, low-resolution drafts first. When satisfied, generate the final. Credit prices vary; check in the app.",
+   "tieu_de": "Thử bản nháp trước",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 12 Vì sao tốn tiền"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy viết lời nhắc cho video sao cho hay anh?",
+   "loi_en": "So how do I write good video prompts?",
+   "tieu_de": "Viết lời nhắc video",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 13 Viết lời nhắc cho video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghĩ như đạo diễn. Nói rõ năm thứ: chủ thể là ai, làm gì, ở đâu, máy quay di chuyển thế nào, ánh sáng và không khí ra sao.",
+   "loi_en": "Think like a director. State five things: subject, action, location, camera movement, lighting and mood.",
+   "tieu_de": "Nghĩ như đạo diễn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 13 Viết lời nhắc cho video"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một cảnh một hành động. Đòi quá nhiều việc trong vài giây thì máy rối, nhân vật hay biến dạng. Muốn phim dài thì làm nhiều cảnh ngắn rồi ghép.",
+   "loi_en": "One shot, one action. Too much in a few seconds confuses it and characters deform. For longer films, make short shots and edit them together.",
+   "tieu_de": "Một cảnh một hành động",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 13 Viết lời nhắc cho video"
+  },
+  {
+   "giong": "nu",
+   "loi": "Video AI giống thật quá thì có nguy hiểm không anh?",
+   "loi_en": "Is AI video being so realistic dangerous?",
+   "tieu_de": "Giống thật có sao?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 14 Dấu hiệu và trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có rủi ro bị dùng để làm tin giả, giả mạo người thật. Một số hãng gắn dấu ẩn vô hình vào video do họ tạo.",
+   "loi_en": "Yes, risks of misinformation and impersonation. Some companies embed invisible watermarks.",
+   "tieu_de": "Dấu ẩn và nhãn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 14 Dấu hiệu và trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các nền tảng như YouTube cũng bắt khai nhãn nội dung trông như thật.",
+   "loi_en": "Platforms like YouTube require labels on realistic content.",
+   "tieu_de": "Dấu ẩn và nhãn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 14 Dấu hiệu và trách nhiệm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Người làm nội dung có trách nhiệm: không giả mạo người thật, khai nhãn khi cần, và không dùng video AI làm bằng chứng cho sự kiện có thật.",
+   "loi_en": "Creators are responsible: no impersonation, label when required, and never use AI video as evidence of real events.",
+   "tieu_de": "Trách nhiệm người làm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 14 Dấu hiệu và trách nhiệm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: máy tạo video học gỡ nhiễu từng bước, chữ của mình dẫn hướng, làm trên bản nén, xử lý cả khối thời gian bằng transformer, và giờ tạo cả tiếng.",
+   "loi_en": "Recap: video generators learn to denoise step by step, guided by your words, on compressed data, processing time blocks with transformers, now with sound.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nó lỗi tay, chữ, vật biến mất vì không hiểu luật lệ và trí nhớ có hạn. Viết lời nhắc như đạo diễn, thử bản nháp trước, và dùng có trách nhiệm.",
+   "loi_en": "It errs on hands, text and vanishing objects due to no rule understanding and limited memory. Prompt like a director, draft first, use responsibly.",
+   "tieu_de": "Dùng có trách nhiệm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn dùng video AI làm quảng cáo mà đúng luật, đúng thương hiệu thì nhờ ai anh?",
+   "loi_en": "Who helps businesses use AI video for ads, compliant and on-brand?",
+   "tieu_de": "Video AI cho công ty",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp doanh nghiệp dựng quy trình làm video có AI hỗ trợ, giữ đúng nhận diện thương hiệu, khai nhãn đúng quy định và có người duyệt trước khi đăng. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds AI-assisted video workflows that keep brand identity, label properly and include human review before posting. Search CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình thử nhân bản giọng nói, và xem rủi ro lừa đảo đi kèm. Hẹn gặp lại.",
+   "loi_en": "Next: voice cloning, and the scam risks that come with it. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 15 Kết"
+  }
+ ]
+}

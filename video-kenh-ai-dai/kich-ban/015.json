@@ -1,0 +1,1093 @@
+{
+ "ten": "Từ viết câu lệnh tới thiết kế ngữ cảnh: kỹ năng mới khi làm với AI",
+ "so_de": 15,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "14-the-tu-duy",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "05-ban-ve-ky-thuat"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CÂU LỆNH HAY CHƯA ĐỦ",
+ "dong_duoi": "PHẢI ĐƯA ĐÚNG HỒ SƠ",
+ "can_cu": [
+  {
+   "tieu_de": "Context Engineering vs. Prompt Engineering",
+   "kenh": "IBM Technology",
+   "link": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+   "luot_xem": 281000,
+   "phut": 8,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Prompt Engineering Tutorial",
+   "kenh": "freeCodeCamp.org",
+   "link": "https://www.youtube.com/watch?v=_ZvnD73m40o",
+   "luot_xem": 2900000,
+   "phut": 42,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Tư Duy Viết Prompt Cho Người Mới Bắt Đầu",
+   "kenh": "Thái Vân Linh Skills",
+   "link": "https://www.youtube.com/watch?v=bxzlOB9k-F4",
+   "luot_xem": 283225,
+   "phut": 17,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Chữ context engineering được Tobi Lütke (Shopify) và Andrej Karpathy dùng rộng rãi từ giữa năm 2025",
+   "nguon": "https://x.com/karpathy/status/1937902205765607626"
+  },
+  {
+   "y": "Anthropic: Effective context engineering for AI agents (09/2025), ngữ cảnh là tài nguyên có hạn",
+   "nguon": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Ví dụ công ty là minh họa.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em học mấy khóa viết câu lệnh cho AI, mà nhiều lúc nó vẫn trả lời trật lất.",
+   "loi_en": "I took prompt courses, but AI still often misses the point.",
+   "tieu_de": "Câu lệnh vẫn trật",
+   "hinh": [
+    "bong-den",
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có thể câu lệnh của em không sai. Cái thiếu là hồ sơ em đưa cho nó.",
+   "loi_en": "Your prompt may be fine. What's missing is the file you hand it.",
+   "tieu_de": "Thiếu hồ sơ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hồ sơ là sao anh?",
+   "loi_en": "What file?",
+   "tieu_de": "Hồ sơ là gì?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thử hình dung em thuê một trợ lý giỏi nhất thế giới, nhưng hôm nay là ngày đầu đi làm.",
+   "loi_en": "Imagine hiring the world's best assistant, and today is their first day.",
+   "tieu_de": "Trợ lý ngày đầu",
+   "hinh": [
+    "nguoi-non"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giỏi mà chưa biết gì về công ty em.",
+   "loi_en": "Talented but knows nothing about my company.",
+   "tieu_de": "Giỏi mà chưa biết",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Em dặn khéo cỡ nào mà không đưa giấy tờ, họ vẫn phải đoán. AI cũng vậy.",
+   "loi_en": "Right. However well you instruct, without papers they guess. So does AI.",
+   "tieu_de": "AI cũng phải đoán",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy hôm nay mình học cách đưa hồ sơ?",
+   "loi_en": "So today we learn to hand over the file?",
+   "tieu_de": "Học đưa hồ sơ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Người ta gọi đó là thiết kế ngữ cảnh. Một kỹ năng mới, quan trọng hơn viết câu lệnh đẹp.",
+   "loi_en": "Yes. It's called context engineering. A new skill, more important than pretty prompts.",
+   "tieu_de": "Thiết kế ngữ cảnh",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngữ cảnh cụ thể gồm những gì anh?",
+   "loi_en": "What exactly is context?",
+   "tieu_de": "Ngữ cảnh gồm gì?",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Là mọi thứ AI nhìn thấy lúc trả lời. Không chỉ câu em hỏi, mà cả những gì đi kèm.",
+   "loi_en": "Everything the AI sees when answering. Not just your question, but all that comes with it.",
+   "tieu_de": "Mọi thứ AI thấy",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ những gì đi kèm?",
+   "loi_en": "Like what?",
+   "tieu_de": "Đi kèm gì?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lời dặn về vai trò, tài liệu công ty, lịch sử trò chuyện, kết quả tra cứu, danh sách công cụ được dùng.",
+   "loi_en": "Role instructions, company docs, chat history, search results, the list of allowed tools.",
+   "tieu_de": "Năm thứ đi kèm",
+   "hinh": [
+    "ghim"
+   ],
+   "so": "5 thứ",
+   "nhan_manh": [
+    "5 thứ"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhiều vậy, mà em chỉ gõ mỗi câu hỏi.",
+   "loi_en": "That much, and I only type a question.",
+   "tieu_de": "Em chỉ gõ câu hỏi",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lý do nó trả lời chung chung. Nó chỉ có câu hỏi của em và kiến thức chung trên mạng.",
+   "loi_en": "That's why it's generic. It only has your question and general web knowledge.",
+   "tieu_de": "Trả lời chung chung",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Từ này mới có hả anh?",
+   "loi_en": "Is this term new?",
+   "tieu_de": "Từ mới?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khá mới. Giữa năm 2025, nhiều người làm AI nổi tiếng như Andrej Karpathy bắt đầu nói nhiều về nó.",
+   "loi_en": "Fairly. In mid 2025, well-known AI people like Andrej Karpathy started talking about it.",
+   "tieu_de": "Nổi lên năm 2025",
+   "hinh": [
+    "sao"
+   ],
+   "so": "2025",
+   "nhan_manh": [
+    "2025"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vì sao lúc đó mới nổi?",
+   "loi_en": "Why then?",
+   "tieu_de": "Sao lúc đó?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì AI bắt đầu làm việc dài, nhiều bước. Việc càng dài, đưa đúng thông tin càng quyết định thành bại.",
+   "loi_en": "AI began doing long, multi-step work. The longer the job, the more the right info decides success.",
+   "tieu_de": "Việc dài cần ngữ cảnh",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 02 Ngữ cảnh là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh làm thử cho em thấy khác biệt đi.",
+   "loi_en": "Show me the difference.",
+   "tieu_de": "Làm thử đi",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu lệnh trơn: viết bài giới thiệu sản phẩm mới cho khách hàng.",
+   "loi_en": "Plain prompt: write a new product intro for customers.",
+   "tieu_de": "Câu lệnh trơn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nó viết ra một bài nghe rất quảng cáo, kiểu dùng cho công ty nào cũng được.",
+   "loi_en": "It writes something salesy that fits any company.",
+   "tieu_de": "Bài kiểu chung",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giờ thêm hồ sơ: đây là ba bài cũ công ty từng đăng, khách hay hỏi gì, giọng văn mình thích, điều cấm nói.",
+   "loi_en": "Now add a file: three past posts, common customer questions, the tone we like, banned claims.",
+   "tieu_de": "Thêm hồ sơ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu hỏi vẫn y vậy?",
+   "loi_en": "Same question?",
+   "tieu_de": "Câu hỏi y vậy",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Y vậy. Nhưng bài lần này nói đúng giọng, trả lời đúng điều khách thắc mắc, không hứa bừa.",
+   "loi_en": "Same. But this time the tone fits, it answers real questions, no wild promises.",
+   "tieu_de": "Đúng giọng, đúng ý",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cái đổi là hồ sơ, không phải câu lệnh.",
+   "loi_en": "So what changed was the file, not the prompt.",
+   "tieu_de": "Đổi hồ sơ",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính xác. Câu lệnh là lời dặn, hồ sơ là giấy tờ. Thiếu giấy tờ thì dặn khéo mấy cũng phải đoán.",
+   "loi_en": "Exactly. The prompt is instructions; the file is paperwork. Without it, they still guess.",
+   "tieu_de": "Lời dặn và giấy tờ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 03 Câu lệnh và hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một bộ hồ sơ tốt nên có những ngăn nào anh?",
+   "loi_en": "What sections should a good file have?",
+   "tieu_de": "Hồ sơ có mấy ngăn?",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Anh chia bốn ngăn. Ngăn một: vai trò và mục tiêu. Em là ai, việc này để làm gì, cho ai đọc.",
+   "loi_en": "Four. One: role and goal. Who you are, what it's for, who reads it.",
+   "tieu_de": "Ngăn 1: vai trò",
+   "hinh": [
+    "nguoi"
+   ],
+   "so": "4 ngăn",
+   "nhan_manh": [
+    "4 ngăn"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Ngăn 2",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngăn hai: tư liệu thật. Bảng giá, quy định, bài mẫu, số liệu. Đây là ngăn quan trọng nhất.",
+   "loi_en": "Two: real materials. Prices, policies, samples, data. The most important one.",
+   "tieu_de": "Ngăn 2: tư liệu",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ngăn 3",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngăn ba: luật lệ. Điều được làm, điều cấm. Ví dụ không hứa giảm giá, không nêu số điện thoại cá nhân.",
+   "loi_en": "Three: rules. Do's and don'ts. Like no discount promises, no personal phone numbers.",
+   "tieu_de": "Ngăn 3: luật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn bốn?",
+   "loi_en": "Four?",
+   "tieu_de": "Ngăn 4",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngăn bốn: kết quả mong muốn. Dài bao nhiêu, định dạng gì, kèm một ví dụ đạt chuẩn.",
+   "loi_en": "Four: desired output. Length, format, plus one good example.",
+   "tieu_de": "Ngăn 4: kết quả mẫu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ đạt chuẩn có quan trọng vậy không?",
+   "loi_en": "Does the example matter that much?",
+   "tieu_de": "Ví dụ có quan trọng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất quan trọng. Một ví dụ tốt nói được nhiều hơn mười dòng mô tả.",
+   "loi_en": "Very. One good example says more than ten lines of description.",
+   "tieu_de": "Ví dụ hơn mô tả",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 04 Bốn ngăn hồ sơ"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh làm thử một trợ lý trả lời khách cho cửa hàng điện thoại đi.",
+   "loi_en": "Try building a customer reply assistant for a phone shop.",
+   "tieu_de": "Trợ lý cửa hàng",
+   "hinh": [
+    "cua-hang",
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ngăn vai trò: em là nhân viên tư vấn của cửa hàng, trả lời ngắn, lịch sự, xưng em gọi anh chị.",
+   "loi_en": "Role: you're the shop's advisor, short, polite, using Vietnamese courtesy forms.",
+   "tieu_de": "Ngăn vai trò",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn tư liệu đưa gì anh?",
+   "loi_en": "What goes in materials?",
+   "tieu_de": "Ngăn tư liệu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bảng giá hôm nay, chính sách bảo hành, giờ mở cửa, hai mươi câu khách hay hỏi kèm câu trả lời chuẩn.",
+   "loi_en": "Today's prices, warranty policy, hours, twenty common questions with standard answers.",
+   "tieu_de": "20 câu chuẩn",
+   "hinh": [
+    "ghim"
+   ],
+   "so": "20 câu",
+   "nhan_manh": [
+    "20 câu"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn luật thì sao?",
+   "loi_en": "And rules?",
+   "tieu_de": "Ngăn luật",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không tự giảm giá, không hứa hàng về khi chưa chắc, câu nào không có trong tư liệu thì chuyển nhân viên.",
+   "loi_en": "No self-made discounts, no stock promises, anything not in the materials goes to staff.",
+   "tieu_de": "Không biết thì chuyển",
+   "hinh": [
+    "cua"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ngăn kết quả mẫu?",
+   "loi_en": "Sample output?",
+   "tieu_de": "Kết quả mẫu",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai câu trả lời đạt chuẩn: một câu hỏi giá, một câu hỏi bảo hành. Dài tối đa ba câu.",
+   "loi_en": "Two good replies: one on price, one on warranty. Three sentences max.",
+   "tieu_de": "Hai câu mẫu",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Rồi khách hỏi máy này có trả góp không, mà tư liệu không có?",
+   "loi_en": "What if someone asks about installments, not in the materials?",
+   "tieu_de": "Hỏi ngoài tư liệu",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ ngăn luật, nó trả lời: dạ em chuyển anh chị qua nhân viên tư vấn trả góp ngay. Không bịa.",
+   "loi_en": "Thanks to the rules it says: I'll connect you with our installment advisor. No inventing.",
+   "tieu_de": "Không bịa",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không có ngăn luật thì nó có bịa không anh?",
+   "loi_en": "Without rules, would it invent?",
+   "tieu_de": "Không luật thì sao?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất có thể. Nó muốn giúp, nên đoán ra một chính sách nghe hợp lý. Khách tin, cửa hàng mệt.",
+   "loi_en": "Quite likely. Eager to help, it guesses a plausible policy. Customers believe it, the shop pays.",
+   "tieu_de": "Đoán là mệt",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Ví dụ: trợ lý trả lời khách"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy cứ đưa thật nhiều tài liệu vào cho chắc?",
+   "loi_en": "So pile in lots of documents to be safe?",
+   "tieu_de": "Đưa thật nhiều?",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Ngữ cảnh là tài nguyên có hạn. Đưa quá nhiều, AI dễ bỏ sót chỗ quan trọng.",
+   "loi_en": "No. Context is a limited resource. Too much and AI misses what matters.",
+   "tieu_de": "Ngữ cảnh có hạn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống người đọc báo cáo trăm trang, đọc xong quên chỗ chính?",
+   "loi_en": "Like someone reading a hundred-page report and forgetting the point?",
+   "tieu_de": "Đọc trăm trang",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Các hãng làm AI cũng khuyên: đưa ít mà trúng, hơn đưa nhiều mà loãng.",
+   "loi_en": "Exactly. AI makers also advise: little and relevant beats much and diluted.",
+   "tieu_de": "Ít mà trúng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm sao biết cái gì trúng?",
+   "loi_en": "How do I know what's relevant?",
+   "tieu_de": "Biết sao là trúng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tự hỏi: nếu là nhân viên mới, họ cần đúng tờ giấy nào để làm việc này? Chỉ đưa tờ đó.",
+   "loi_en": "Ask: if this were a new hire, which exact paper would they need? Give only that.",
+   "tieu_de": "Đúng tờ giấy",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn cuộc trò chuyện dài, nói qua nói lại cả buổi?",
+   "loi_en": "And a long chat going back and forth all day?",
+   "tieu_de": "Trò chuyện cả buổi",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lâu quá thì nên mở cuộc mới, kèm bản tóm tắt điều đã chốt. Đỡ rối, đỡ tốn.",
+   "loi_en": "After a while, start fresh with a summary of what's settled. Less mess, less cost.",
+   "tieu_de": "Mở cuộc mới",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 06 Nhiều quá cũng hỏng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đưa nhiều ngữ cảnh có tốn tiền hơn không anh?",
+   "loi_en": "Does more context cost more?",
+   "tieu_de": "Có tốn tiền hơn?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Các hãng tính tiền theo lượng chữ đưa vào và chữ trả ra. Hồ sơ dài, mỗi câu hỏi đều tốn thêm.",
+   "loi_en": "Yes. Providers charge by text in and out. A long file adds cost to every question.",
+   "tieu_de": "Tính theo lượng chữ",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy hồ sơ gọn còn đỡ tiền nữa.",
+   "loi_en": "So a lean file saves money too.",
+   "tieu_de": "Gọn còn đỡ tiền",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Gọn thì nhanh, rẻ, lại trúng. Ba cái lợi một lúc.",
+   "loi_en": "Right. Lean is fast, cheap, and accurate. Three wins at once.",
+   "tieu_de": "Ba cái lợi",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có mẹo gì giữ hồ sơ gọn không anh?",
+   "loi_en": "Tips to keep it lean?",
+   "tieu_de": "Mẹo giữ gọn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tách thành nhiều tệp nhỏ theo chủ đề. Câu hỏi về bảo hành thì chỉ kéo tệp bảo hành vào.",
+   "loi_en": "Split into small topic files. A warranty question pulls in only the warranty file.",
+   "tieu_de": "Tách tệp nhỏ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như tủ hồ sơ có nhãn từng ngăn.",
+   "loi_en": "Like a labeled filing cabinet.",
+   "tieu_de": "Tủ hồ sơ có nhãn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hình ảnh đó. Và có công cụ tự tìm đúng ngăn, gọi là tra cứu, mình sẽ nói ở tập về RAG.",
+   "loi_en": "That's the picture. Tools that find the right drawer are called retrieval; more in the RAG episode.",
+   "tieu_de": "Tự tìm đúng ngăn",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 07 Ngữ cảnh và chi phí"
+  },
+  {
+   "giong": "nu",
+   "loi": "Với tác tử làm việc nhiều bước thì sao anh?",
+   "loi_en": "What about agents doing many steps?",
+   "tieu_de": "Tác tử nhiều bước",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Càng quan trọng. Mỗi bước nó cần đúng thông tin cho bước đó, không phải cả núi tài liệu.",
+   "loi_en": "Even more. Each step needs the right info for that step, not a mountain of documents.",
+   "tieu_de": "Đúng tin cho từng bước",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như đầu bếp, bước nào lấy nguyên liệu bước đó.",
+   "loi_en": "Like a chef, grabbing ingredients per step.",
+   "tieu_de": "Như đầu bếp",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hay lắm. Người dựng tác tử giỏi là người sắp nguyên liệu đúng lúc, đúng chỗ.",
+   "loi_en": "Nice. A good agent builder lays out ingredients at the right time and place.",
+   "tieu_de": "Sắp nguyên liệu",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có cách nào để tác tử nhớ lâu không?",
+   "loi_en": "Can an agent remember long-term?",
+   "tieu_de": "Nhớ lâu?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có. Cho nó ghi sổ tay: điều đã làm, điều đã học. Lần sau chỉ đọc lại phần cần.",
+   "loi_en": "Yes. Let it keep notes: what it did, what it learned. Next time it rereads what's needed.",
+   "tieu_de": "Ghi sổ tay",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Giống nhân viên ghi nhật ký bàn giao ca.",
+   "loi_en": "Like a shift handover log.",
+   "tieu_de": "Nhật ký giao ca",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Đó cũng là một phần thiết kế ngữ cảnh: quyết định cái gì được nhớ, cái gì quên đi.",
+   "loi_en": "Right. That's also context engineering: what to remember, what to forget.",
+   "tieu_de": "Nhớ gì, quên gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Cho tác tử làm việc dài"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy giờ viết câu lệnh hết quan trọng rồi hả anh?",
+   "loi_en": "So prompts don't matter anymore?",
+   "tieu_de": "Câu lệnh hết thời?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vẫn cần, nhưng ít phép màu hơn mình tưởng. Câu lệnh tốt là câu nói rõ việc, như dặn người thật.",
+   "loi_en": "Still needed, but less magic than we thought. A good prompt states the job clearly, like to a person.",
+   "tieu_de": "Nói rõ như dặn người",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nói rõ là sao anh?",
+   "loi_en": "Clear how?",
+   "tieu_de": "Rõ là sao?",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói mục đích, người đọc, độ dài, và điều không được làm. Bỏ mấy câu kiểu hãy là chuyên gia hàng đầu thế giới.",
+   "loi_en": "State purpose, reader, length, and what not to do. Skip lines like be the world's top expert.",
+   "tieu_de": "Bỏ câu sáo",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mấy câu đó vô dụng hả anh?",
+   "loi_en": "Are those useless?",
+   "tieu_de": "Vô dụng?",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường tác dụng rất nhỏ. Đưa một bài mẫu do chuyên gia thật viết còn hiệu quả hơn nhiều.",
+   "loi_en": "Usually tiny effect. A sample written by a real expert works far better.",
+   "tieu_de": "Bài mẫu hiệu quả hơn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Câu lệnh và hồ sơ giống hai chân, thiếu chân nào cũng khập khiễng.",
+   "loi_en": "Prompt and file are two legs; missing either, you limp.",
+   "tieu_de": "Hai chân",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Câu lệnh nói làm gì, hồ sơ nói làm với cái gì. Đủ hai thì AI đi vững.",
+   "loi_en": "Right. The prompt says what to do, the file says with what. Both, and AI walks steady.",
+   "tieu_de": "Đủ hai thì vững",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nếu chỉ được chọn một để đầu tư thời gian thì sao?",
+   "loi_en": "If I could invest time in only one?",
+   "tieu_de": "Chỉ chọn một?",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chọn hồ sơ. Câu lệnh viết lại năm phút là xong, hồ sơ tốt thì dùng được cả năm.",
+   "loi_en": "The file. A prompt takes five minutes to rewrite; a good file lasts all year.",
+   "tieu_de": "Chọn hồ sơ",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 09 Câu lệnh vẫn còn cần"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em muốn thử ngay với việc của em thì làm sao?",
+   "loi_en": "How do I try it on my work today?",
+   "tieu_de": "Thử ngay",
+   "hinh": [
+    "mat-troi"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lấy một việc em hay nhờ AI. Viết ra bốn ngăn: vai trò, tư liệu, luật, kết quả mẫu.",
+   "loi_en": "Take a task you often give AI. Write four sections: role, materials, rules, sample output.",
+   "tieu_de": "Viết bốn ngăn",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Lưu thành một tệp mẫu luôn?",
+   "loi_en": "Save as a template?",
+   "tieu_de": "Lưu thành mẫu",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Lần sau chỉ thay câu hỏi, giữ nguyên hồ sơ. Kết quả đều đặn hơn hẳn.",
+   "loi_en": "Yes. Next time swap the question, keep the file. Results get much more consistent.",
+   "tieu_de": "Giữ hồ sơ, đổi câu hỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Cả nhóm dùng chung một tệp được không anh?",
+   "loi_en": "Can the whole team share one file?",
+   "tieu_de": "Cả nhóm dùng chung",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên dùng chung. Vậy ai hỏi AI cũng ra cùng một giọng công ty, không mỗi người một kiểu.",
+   "loi_en": "They should. Then everyone gets the same company voice, not their own style.",
+   "tieu_de": "Một giọng công ty",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hồ sơ cũ rồi thì sao?",
+   "loi_en": "What if the file gets outdated?",
+   "tieu_de": "Hồ sơ cũ",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giao một người giữ, sửa khi đổi giá, đổi chính sách. Hồ sơ sai thì AI sai theo, rất tự tin.",
+   "loi_en": "Assign a keeper; update when prices or policies change. Wrong file, confidently wrong AI.",
+   "tieu_de": "Có người giữ hồ sơ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Thử ngay hôm nay"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có hiểu lầm nào hay gặp về chuyện này không anh?",
+   "loi_en": "Common misconceptions?",
+   "tieu_de": "Hiểu lầm",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: nghĩ có câu thần chú làm AI giỏi lên. Không có. Có hồ sơ tốt thôi.",
+   "loi_en": "One: thinking a magic phrase makes AI smarter. There's none. Just a good file.",
+   "tieu_de": "Không có thần chú",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Hai?",
+   "loi_en": "Two?",
+   "tieu_de": "Hai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: nghĩ AI tự biết chuyện công ty mình. Nó không biết, trừ khi em đưa cho nó.",
+   "loi_en": "Two: thinking AI knows your company. It doesn't, unless you tell it.",
+   "tieu_de": "AI không tự biết",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ba?",
+   "loi_en": "Three?",
+   "tieu_de": "Ba",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: nghĩ đưa dữ liệu gì cũng được. Thông tin nhạy cảm của khách phải cân nhắc, dùng công cụ tin cậy.",
+   "loi_en": "Three: thinking any data is fine. Customer data needs care and trusted tools.",
+   "tieu_de": "Dữ liệu cần cẩn thận",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 11 Ba hiểu lầm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: câu lệnh là lời dặn, ngữ cảnh là hồ sơ, và hồ sơ mới là thứ quyết định.",
+   "loi_en": "So: the prompt instructs, context is the file, and the file decides.",
+   "tieu_de": "Hồ sơ quyết định",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Ít mà trúng, có người giữ, cả nhóm dùng chung.",
+   "loi_en": "Right. Little but relevant, kept by someone, shared by the team.",
+   "tieu_de": "Ít, trúng, dùng chung",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn soạn bộ hồ sơ cho AI dùng thì bắt đầu sao anh?",
+   "loi_en": "How should a business start building that file for AI?",
+   "tieu_de": "Bắt đầu từ đâu",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol cùng chủ doanh nghiệp gom quy trình, bảng giá, câu trả lời chuẩn thành bộ hồ sơ để AI làm việc đúng giọng công ty.",
+   "loi_en": "CoreSol helps owners turn processes, prices, standard answers into a file so AI works in the company's voice.",
+   "tieu_de": "CoreSol soạn cùng bạn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.",
+   "loi_en": "If you liked this, follow Khám Phá AI for the next episode.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình xem MCP, API và dòng lệnh: ba nấc để AI chạm vào phần mềm của em. Hẹn gặp lại.",
+   "loi_en": "Next time: MCP, APIs and the command line, three ways AI touches your software. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

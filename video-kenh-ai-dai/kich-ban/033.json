@@ -1,0 +1,737 @@
+{
+ "ten": "Học sinh có nên dùng ChatGPT: điều nghiên cứu nói",
+ "so_de": 33,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "13-san-dau",
+ "phong_cach_phu": [
+  "08-du-lieu-ban-do",
+  "14-the-tu-duy"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "HỌC SINH CÓ NÊN DÙNG CHATGPT",
+ "dong_duoi": "NGHIÊN CỨU NÓI GÌ",
+ "can_cu": [
+  {
+   "tieu_de": "Học sinh dưới 15 tuổi không nên sử dụng ChatGPT? (Trường Teen 2025)",
+   "kenh": "VTV7",
+   "link": "https://www.youtube.com/watch?v=NbvKJ0b7ppc",
+   "luot_xem": 451891,
+   "phut": 71,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Bastani và cộng sự (PNAS 06/2025), gần 1.000 học sinh trung học Thổ Nhĩ Kỳ: GPT thường giúp điểm bài luyện tăng 48% nhưng điểm thi không có AI giảm 17%; GPT có thiết kế gia sư tăng điểm luyện 127% mà không làm giảm điểm thi",
+   "nguon": "https://www.pnas.org/doi/10.1073/pnas.2422633122"
+  },
+  {
+   "y": "Kestin và cộng sự (Scientific Reports 06/2025), Harvard: gia sư AI thiết kế theo phương pháp sư phạm giúp sinh viên vật lý học được hơn gấp đôi trong ít thời gian hơn so với lớp học chủ động",
+   "nguon": "https://www.nature.com/articles/s41598-025-97652-6"
+  },
+  {
+   "y": "Bộ GD-ĐT: Quyết định 2422/QĐ-BGDĐT (18/08/2026) Khung nội dung giáo dục AI cho học sinh phổ thông; Công văn 5588/BGDĐT-GDPT (19/08/2026) triển khai đại trà từ năm học 2026-2027, nhấn mạnh dùng AI an toàn, có đạo đức, có trách nhiệm",
+   "nguon": "https://www.vietnamplus.vn/muc-tieu-giao-duc-tri-tue-nhan-tao-cho-hoc-sinh-tu-nam-hoc-2026-2027-post1135360.vnp"
+  },
+  {
+   "y": "OpenAI gỡ công cụ phân loại chữ AI (07/2023) vì độ chính xác thấp; điều khoản OpenAI: từ 13 tuổi, dưới 18 cần cha mẹ đồng ý",
+   "nguon": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số liệu nghiên cứu ghi rõ nước, cỡ mẫu. Không nêu chi tiết nội dung khung của Bộ khi chưa đọc văn bản gốc. Không khuyên trẻ dưới tuổi điều khoản dùng tài khoản riêng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em gái em lớp mười, ngày nào cũng hỏi ChatGPT làm bài. Ba mẹ lo, cấm luôn. Cấm có đúng không anh?",
+   "loi_en": "My sister in tenth grade asks ChatGPT for homework daily. Our parents worry and banned it. Is banning right?",
+   "tieu_de": "Có nên cấm không",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Câu hỏi này cả thế giới đang cãi. Hôm nay mình làm một trận tranh luận: một bên nói nên cấm, một bên nói nên dùng. Nhưng phải dùng nghiên cứu thật.",
+   "loi_en": "The whole world debates this. Today, a debate: ban versus use. But with real research.",
+   "tieu_de": "Trận tranh luận",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em đứng bên cấm nha, cho giống ba mẹ em.",
+   "loi_en": "I'll argue for banning, like my parents.",
+   "tieu_de": "Em bên cấm",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được. Anh bên dùng. Cuối trận mình xem nghiên cứu nghiêng về đâu, và Việt Nam đang quy định thế nào.",
+   "loi_en": "Fine. I'll argue for use. At the end, where research leans and what Vietnam's rules say.",
+   "tieu_de": "Bên dùng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nói trước: kết quả không phải trắng đen. Cái quyết định không phải có dùng hay không, mà là dùng kiểu gì.",
+   "loi_en": "Spoiler: it's not black and white. What matters isn't whether, but how.",
+   "tieu_de": "Dùng kiểu gì",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em mở màn: dùng ChatGPT làm bài thì học sinh không tự nghĩ nữa, điểm thật sẽ tụt.",
+   "loi_en": "Opening: using ChatGPT for homework stops kids thinking, so real scores drop.",
+   "tieu_de": "Không tự nghĩ nữa",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Đòn thứ nhất của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đòn này có nghiên cứu chống lưng. Năm 2025, nhóm của Hamsa Bastani đăng trên tạp chí PNAS một thí nghiệm với gần một ngàn học sinh trung học ở Thổ Nhĩ Kỳ.",
+   "loi_en": "That has research behind it. In 2025, Hamsa Bastani's team published in PNAS an experiment with nearly a thousand Turkish high schoolers.",
+   "tieu_de": "Thí nghiệm 1.000 em",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Đòn thứ nhất của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm dùng GPT bình thường làm bài luyện tốt hơn bốn mươi tám phần trăm. Nhưng tới bài thi không có AI, điểm lại thấp hơn nhóm không dùng mười bảy phần trăm.",
+   "loi_en": "Students with plain GPT did 48% better on practice. But on AI-free exams, they scored 17% lower than non-users.",
+   "tieu_de": "Luyện tăng, thi giảm",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Đòn thứ nhất của bên cấm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Đó! Em nói rồi mà. Dùng AI là hại.",
+   "loi_en": "See! AI is harmful.",
+   "tieu_de": "Dùng AI là hại",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 02 Đòn thứ nhất của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khoan. Em thấy chưa: lúc có AI thì giỏi, lúc không có thì kém. Các em dùng AI như cái nạng, chép đáp án, không học cách giải.",
+   "loi_en": "Wait. Good with AI, worse without. They used it as a crutch, copying answers instead of learning.",
+   "tieu_de": "Dùng như cái nạng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 02 Đòn thứ nhất của bên cấm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy anh chống đỡ sao?",
+   "loi_en": "So how do you counter?",
+   "tieu_de": "Chống đỡ sao",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cũng trong nghiên cứu đó, có nhóm thứ ba dùng một bản GPT được thiết kế như gia sư: không đưa đáp án, chỉ gợi ý từng bước, hỏi ngược lại học sinh.",
+   "loi_en": "In the same study, a third group used a GPT designed as a tutor: no answers, step-by-step hints, asking students questions back.",
+   "tieu_de": "GPT kiểu gia sư",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhóm này làm bài luyện tốt hơn một trăm hai mươi bảy phần trăm, mà điểm thi không có AI không bị giảm. Cùng công cụ, khác cách dùng, kết quả khác hẳn.",
+   "loi_en": "They improved practice by 127%, with no drop on AI-free exams. Same tool, different use, very different outcome.",
+   "tieu_de": "Gia sư không hại",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ồ, vậy vấn đề là cách dùng, không phải công cụ.",
+   "loi_en": "Oh, so it's the usage, not the tool.",
+   "tieu_de": "Vấn đề ở cách dùng",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Và còn mạnh hơn: năm 2025 một nghiên cứu ở Harvard đăng trên Scientific Reports.",
+   "loi_en": "Exactly.",
+   "tieu_de": "Học hơn gấp đôi",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Gia sư AI thiết kế đúng phương pháp giúp sinh viên vật lý học được hơn gấp đôi, trong ít thời gian hơn.",
+   "loi_en": "Stronger still: a 2025 Harvard study in Scientific Reports found a well-designed AI tutor helped physics students learn over twice as much in less time.",
+   "tieu_de": "Học hơn gấp đôi",
+   "hinh": [
+    "ten-lua"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "So với lớp học chủ động, vốn đã là cách dạy tốt. Không phải so với học kém.",
+   "loi_en": "Compared to active-learning classes, already good teaching. Not to poor instruction.",
+   "tieu_de": "So với lớp tốt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 03 Đòn của bên dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nhưng em gái em đâu có dùng bản gia sư, nó dùng ChatGPT thường.",
+   "loi_en": "But my sister uses regular ChatGPT, not a tutor version.",
+   "tieu_de": "Dùng bản thường",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đòn hay. Đây là điểm yếu thật: ChatGPT thường mặc định đưa đáp án luôn. Học sinh lười thì có ngay bài làm sẵn.",
+   "loi_en": "Good point. A real weakness: regular ChatGPT gives answers by default. A lazy student gets finished work instantly.",
+   "tieu_de": "Mặc định đưa đáp án",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhiều chatbot giờ đã có chế độ học tập, hướng dẫn từng bước thay vì đưa đáp án. Nhưng học sinh phải tự chọn bật lên, mà không phải em nào cũng chọn.",
+   "loi_en": "Many chatbots now have study modes guiding step by step. But students must turn them on, and not all will.",
+   "tieu_de": "Có chế độ học tập",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn chuyện não lười đi thì sao anh?",
+   "loi_en": "And brains getting lazy?",
+   "tieu_de": "Não lười đi",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Như mình kể ở tập về não và ChatGPT, nghiên cứu ở MIT năm 2025 thấy người viết luận nhờ AI có não ít liên kết hơn.",
+   "loi_en": "As in our brain episode, a 2025 MIT study found AI-assisted essay writers showed lower brain connectivity.",
+   "tieu_de": "Nghiên cứu MIT",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Họ cũng nhớ bài mình viết kém hơn.",
+   "loi_en": "They also recalled their essays worse.",
+   "tieu_de": "Nhớ bài kém hơn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mẫu còn nhỏ, nhưng là tín hiệu đáng lưu ý.",
+   "loi_en": "Small sample, but a warning sign.",
+   "tieu_de": "Tín hiệu đáng lưu ý",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Phản công của bên cấm"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thầy cô có máy phát hiện bài AI viết không anh? Cứ quét là biết ai gian lận.",
+   "loi_en": "Do teachers have AI detectors? Scan and catch cheaters?",
+   "tieu_de": "Máy phát hiện bài AI",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có công cụ, nhưng không đáng tin để kết tội. Chúng hay báo nhầm, nhất là với bài của người viết tiếng Anh không phải tiếng mẹ đẻ.",
+   "loi_en": "Tools exist, but they're unreliable for accusations. They often flag wrongly, especially non-native English writers.",
+   "tieu_de": "Hay báo nhầm",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chính OpenAI từng gỡ công cụ phát hiện chữ AI của mình năm 2023 vì độ chính xác thấp. Học sinh bị kết tội oan thì tổn thương rất lớn.",
+   "loi_en": "OpenAI itself withdrew its AI text detector in 2023 for low accuracy. Wrongly accused students are deeply hurt.",
+   "tieu_de": "OpenAI gỡ công cụ",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy thầy cô làm sao biết em nào tự làm?",
+   "loi_en": "So how do teachers know who did the work?",
+   "tieu_de": "Làm sao biết tự làm",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hỏi lại trực tiếp. Em nào tự làm thì giải thích được từng bước, trả lời được câu hỏi thêm. Em nào chép thì lúng túng ngay.",
+   "loi_en": "Ask directly. Students who did it can explain each step and answer follow-ups. Copiers stumble immediately.",
+   "tieu_de": "Hỏi lại trực tiếp",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên nhiều nơi chuyển sang chấm cả quá trình: bản nháp, ghi chú, thuyết trình, chứ không chỉ chấm bài nộp cuối cùng.",
+   "loi_en": "So many schools now grade the process: drafts, notes, presentations, not just the final submission.",
+   "tieu_de": "Chấm cả quá trình",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Máy phát hiện bài AI viết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy hai bên hòa à anh?",
+   "loi_en": "So it's a draw?",
+   "tieu_de": "Hòa à",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 06 Phán quyết tạm thời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nghiêng về một kết luận rõ: dùng AI để làm hộ thì hại, dùng AI để được dạy thì có lợi. Cấm hẳn thì mất phần có lợi.",
+   "loi_en": "It leans clearly: AI doing work for you harms; AI teaching you helps. A total ban loses the benefits.",
+   "tieu_de": "Làm hộ hại, dạy lợi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 06 Phán quyết tạm thời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và cấm thì khó thật sự cấm. Học sinh vẫn dùng lén, chỉ là không ai hướng dẫn dùng cho đúng.",
+   "loi_en": "And bans rarely work. Students use it secretly, just without guidance.",
+   "tieu_de": "Cấm cũng dùng lén",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Phán quyết tạm thời"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy ba mẹ em nên làm gì thay vì cấm?",
+   "loi_en": "So what should my parents do instead?",
+   "tieu_de": "Thay vì cấm",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 06 Phán quyết tạm thời"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đặt luật dùng chứ không cấm dùng. Ví dụ: không được dán đề vào xin đáp án. Được hỏi khi bí, nhưng phải tự giải lại và giải thích được cho ba mẹ nghe.",
+   "loi_en": "Set usage rules, not bans. No pasting questions for answers. Ask when stuck, but solve it yourself and explain it to your parents.",
+   "tieu_de": "Đặt luật dùng",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Phán quyết tạm thời"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học sinh nhỏ tuổi có được dùng ChatGPT không anh?",
+   "loi_en": "Can young students use ChatGPT?",
+   "tieu_de": "Tuổi được dùng",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Tuổi được dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo điều khoản của OpenAI, người dùng phải từ mười ba tuổi, và dưới mười tám tuổi cần cha mẹ đồng ý. Các chatbot khác cũng có giới hạn tuổi riêng.",
+   "loi_en": "Per OpenAI's terms, users must be thirteen or older, with parental consent under eighteen. Other chatbots set their own age limits.",
+   "tieu_de": "Từ mười ba tuổi",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Tuổi được dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một số hãng đã có chế độ dành cho tuổi teen và công cụ kiểm soát của phụ huynh. Ba mẹ nên tìm hiểu và bật lên.",
+   "loi_en": "Some providers offer teen modes and parental controls. Parents should explore and enable them.",
+   "tieu_de": "Công cụ cho phụ huynh",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Tuổi được dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em nhỏ hơn thì sao anh?",
+   "loi_en": "What about younger kids?",
+   "tieu_de": "Em nhỏ hơn",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 07 Tuổi được dùng"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tốt nhất là dùng cùng ba mẹ hoặc thầy cô, qua các ứng dụng giáo dục thiết kế riêng cho trẻ. Không nên để trẻ nhỏ trò chuyện một mình với chatbot đa năng.",
+   "loi_en": "Best used with parents or teachers, through kid-designed educational apps. Young kids shouldn't chat alone with general-purpose chatbots.",
+   "tieu_de": "Dùng cùng người lớn",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 07 Tuổi được dùng"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ở Việt Nam, Bộ Giáo dục có quy định gì không anh?",
+   "loi_en": "Does Vietnam's Education Ministry have rules?",
+   "tieu_de": "Bộ Giáo dục quy định",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có.",
+   "loi_en": "Yes.",
+   "tieu_de": "Khung giáo dục AI",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tháng tám năm 2026, Bộ Giáo dục và Đào tạo ban hành khung nội dung giáo dục trí tuệ nhân tạo cho học sinh phổ thông.",
+   "loi_en": "In August 2026, the Ministry issued a framework for AI education in general schools, rolling out from the 2026-2027 school year.",
+   "tieu_de": "Khung giáo dục AI",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Khung triển khai đại trà từ năm học 2026 tới 2027.",
+   "loi_en": "In August 2026, the Ministry issued a framework for AI education in general schools, rolling out from the 2026-2027 school year.",
+   "tieu_de": "Khung giáo dục AI",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Theo báo chí đưa tin, khung nhấn mạnh dùng AI an toàn, có đạo đức, có trách nhiệm, cùng tư duy phản biện và kiểm chứng thông tin.",
+   "loi_en": "Per press reports, it stresses safe, ethical, responsible AI use, critical thinking, and fact-checking.",
+   "tieu_de": "An toàn, có đạo đức",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy là Bộ chọn dạy dùng, chứ không cấm.",
+   "loi_en": "So the Ministry chose teaching, not banning.",
+   "tieu_de": "Dạy dùng, không cấm",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng hướng đó. Chi tiết từng trường áp dụng ra sao thì còn tùy, nên phụ huynh nên hỏi nhà trường cụ thể.",
+   "loi_en": "That's the direction. Details vary by school, so parents should ask their school specifically.",
+   "tieu_de": "Hỏi nhà trường",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Việt Nam quy định thế nào"
+  },
+  {
+   "giong": "nu",
+   "loi": "Anh cho học sinh vài cách dùng AI đúng đi.",
+   "loi_en": "Give students some good ways to use AI.",
+   "tieu_de": "Cách dùng đúng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Một: tự làm trước, rồi mới hỏi AI chấm và chỉ lỗi. Đừng hỏi trước khi nghĩ.",
+   "loi_en": "One: attempt first, then ask AI to grade and point out errors. Don't ask before thinking.",
+   "tieu_de": "Tự làm trước",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai: nhờ AI giải thích khái niệm theo nhiều cách, ví dụ giải thích như cho học sinh lớp năm, rồi tự viết lại bằng lời của mình.",
+   "loi_en": "Two: have AI explain concepts several ways, like to a fifth grader, then rewrite in your own words.",
+   "tieu_de": "Giải thích nhiều cách",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ba: nhờ AI ra đề luyện và đố mình. Bị đố là cách học nhớ lâu nhất, nghiên cứu về trí nhớ đã chứng minh từ lâu.",
+   "loi_en": "Three: have AI quiz you. Being tested is one of the best ways to remember, long shown by memory research.",
+   "tieu_de": "Nhờ AI đố mình",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn gì cấm kỵ không anh?",
+   "loi_en": "Any no-nos?",
+   "tieu_de": "Điều cấm kỵ",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đừng nộp bài AI viết như bài của mình. Đó là gian lận, và kiến thức không vào đầu. Đừng tin số liệu, trích dẫn AI đưa mà không kiểm. AI hay bịa nguồn.",
+   "loi_en": "Don't submit AI's work as yours. It's cheating, and you learn nothing. Don't trust AI's figures or citations unchecked. It invents sources.",
+   "tieu_de": "Không nộp bài AI",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 09 Cách dùng đúng cho học sinh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Học ngoại ngữ thì AI giúp được gì anh?",
+   "loi_en": "How can AI help with language learning?",
+   "tieu_de": "Học ngoại ngữ",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 10 Học ngoại ngữ với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Rất nhiều. Em luyện nói tiếng Anh với chatbot giọng nói bất cứ lúc nào, không ngại sai, không sợ bị cười.",
+   "loi_en": "A lot. Practice spoken English with voice chatbots anytime, no fear of mistakes or being laughed at.",
+   "tieu_de": "Luyện nói không ngại",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Học ngoại ngữ với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhờ nó sửa bài viết, nhưng yêu cầu giải thích vì sao sai, đừng chỉ nhận bản sửa. Ghi lỗi hay gặp vào sổ để ôn.",
+   "loi_en": "Have it correct your writing, but ask why each error is wrong, not just the fix. Log common mistakes to review.",
+   "tieu_de": "Hỏi vì sao sai",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 10 Học ngoại ngữ với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có sợ học sai không anh?",
+   "loi_en": "Could I learn wrong things?",
+   "tieu_de": "Có học sai không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 10 Học ngoại ngữ với AI"
+  },
+  {
+   "giong": "nam",
+   "loi": "Với tiếng Anh thông dụng thì AI khá chuẩn. Với ngôn ngữ ít dữ liệu hay cách nói rất địa phương thì nên kiểm lại với người bản xứ hoặc thầy cô.",
+   "loi_en": "For common English, AI is quite accurate. For low-resource languages or very local expressions, check with native speakers or teachers.",
+   "tieu_de": "Kiểm với người bản xứ",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 10 Học ngoại ngữ với AI"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thầy cô thì sao anh? AI có thay thầy cô không?",
+   "loi_en": "And teachers? Will AI replace them?",
+   "tieu_de": "Thầy cô thì sao",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 11 Vai trò của thầy cô"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không. Chính nghiên cứu Harvard dùng AI để sinh viên học trước ở nhà, còn giờ lên lớp thầy dành cho thảo luận, giải đáp, động viên.",
+   "loi_en": "No. The Harvard study used AI for at-home learning, freeing class time for discussion, questions, and encouragement.",
+   "tieu_de": "AI ở nhà, thầy ở lớp",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 11 Vai trò của thầy cô"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thầy cô biết học sinh nào đang buồn, đang mất gốc, cần được khích lệ. Phần đó AI không làm thay được.",
+   "loi_en": "Teachers know which students are struggling or discouraged. AI can't replace that.",
+   "tieu_de": "Phần không thay được",
+   "hinh": [
+    "tim"
+   ],
+   "chuong": "Khám Phá AI · 11 Vai trò của thầy cô"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy thầy cô cũng phải học dùng AI.",
+   "loi_en": "So teachers must learn AI too.",
+   "tieu_de": "Thầy cô cũng học",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 11 Vai trò của thầy cô"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Thầy biết AI làm được gì thì mới ra đề mà AI không làm hộ được, như thuyết trình, làm dự án, giải thích bằng lời trên lớp.",
+   "loi_en": "Yes. Teachers who know AI's abilities can design work AI can't do for students, like presentations, projects, oral explanations.",
+   "tieu_de": "Ra đề AI khó làm hộ",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 11 Vai trò của thầy cô"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: AI làm hộ thì điểm thi tụt, AI dạy như gia sư thì học tốt hơn. Cấm hẳn thì mất phần lợi, mà học sinh vẫn dùng lén.",
+   "loi_en": "Recap: AI doing the work drops exam scores; AI as tutor improves learning. Bans lose the benefits, and kids use it secretly anyway.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Việt Nam chọn dạy học sinh dùng AI có trách nhiệm từ năm học 2026 tới 2027. Ở nhà thì đặt luật dùng: tự làm trước, AI chỉ lỗi, tự giải thích lại.",
+   "loi_en": "Vietnam chose to teach responsible AI use from 2026-2027. At home, set rules: try first, AI checks, explain it back.",
+   "tieu_de": "Đặt luật ở nhà",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Trung tâm, trường tư muốn dựng gia sư AI đúng cách thì nhờ ai anh?",
+   "loi_en": "Who helps learning centers and private schools build proper AI tutors?",
+   "tieu_de": "Gia sư AI đúng cách",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp dựng trợ lý học tập không đưa đáp án, hướng dẫn từng bước theo giáo án, có báo cáo cho thầy cô. Tìm CoreSol nha.",
+   "loi_en": "CoreSol builds study assistants that guide step by step per the curriculum, never giving answers, with teacher reports. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình bàn chuyện dùng AI trong nghiên cứu khoa học cho đúng. Hẹn gặp lại.",
+   "loi_en": "Next: using AI properly in scientific research. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 12 Kết"
+  }
+ ]
+}

@@ -1,0 +1,779 @@
+{
+ "ten": "Chạy AI ngay trên máy nhà: lượng tử hóa là gì",
+ "so_de": 9,
+ "kenh": "kenh-ai",
+ "ten_kenh": "Khám Phá AI",
+ "loai": "video-dai",
+ "kho": "16:9",
+ "phong_cach": "05-ban-ve-ky-thuat",
+ "phong_cach_phu": [
+  "09-giao-dien-ung-dung",
+  "15-ky-thuat-3d"
+ ],
+ "nghi": 0.45,
+ "dong_tren": "CHẠY AI TRÊN MÁY NHÀ",
+ "dong_duoi": "LƯỢNG TỬ HÓA LÀ GÌ",
+ "can_cu": [
+  {
+   "tieu_de": "Optimize Your AI - Quantization Explained",
+   "kenh": "Matt Williams",
+   "link": "https://www.youtube.com/watch?v=K75j8MkwgJ0",
+   "luot_xem": 564000,
+   "phut": 12,
+   "nguon_so": "awesomepapers.io 12/2026"
+  },
+  {
+   "tieu_de": "Vũ dạy tôi Local AI",
+   "kenh": "Trực Tiếp Game",
+   "link": "https://www.youtube.com/watch?v=5qYoTkzHUt8",
+   "luot_xem": 428961,
+   "phut": 15,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  },
+  {
+   "tieu_de": "Local AI và NPU có phải chiêu trò?",
+   "kenh": "Duy Luân Dễ Thương",
+   "link": "https://www.youtube.com/watch?v=eJPrPXWrxHI",
+   "luot_xem": 60531,
+   "phut": 13,
+   "nguon_so": "yt-dlp máy nhà 06/12/2026"
+  }
+ ],
+ "nguon_kiem": [
+  {
+   "y": "Mô hình 70 tỷ tham số ở dạng 16 bit cần khoảng 140 GB chỉ để chứa trọng số (70 tỷ x 2 byte); 4 bit còn khoảng 35-40 GB",
+   "nguon": "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+  },
+  {
+   "y": "OpenAI phát hành mô hình mở gpt-oss (08/2025); bản 20b chạy được trên máy có khoảng 16 GB bộ nhớ",
+   "nguon": "https://openai.com/index/introducing-gpt-oss/"
+  },
+  {
+   "y": "llama.cpp với định dạng GGUF và Ollama là công cụ phổ biến chạy mô hình lượng tử hóa trên máy cá nhân",
+   "nguon": "https://github.com/ggml-org/llama.cpp"
+  }
+ ],
+ "ghi_chu": "Không số điện thoại, không logo Balamat/hoanhi. Số GB là ước lượng cho phần trọng số, chưa tính bộ nhớ đệm. Kiểm lại mô hình mở mới nhất chạy được máy thường trước khi dựng.",
+ "canh": [
+  {
+   "giong": "nu",
+   "loi": "Anh ơi, em muốn chạy AI ngay trên máy tính ở nhà, khỏi gửi dữ liệu ra ngoài. Được không anh?",
+   "loi_en": "Can I run AI on my home computer, without sending data out?",
+   "tieu_de": "Chạy AI ở nhà?",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Được, và giờ dễ hơn nhiều so với vài năm trước. Bí quyết nằm ở một chữ nghe hơi đáng sợ: lượng tử hóa.",
+   "loi_en": "Yes, and far easier than a few years ago. The secret is a scary-sounding word: quantization.",
+   "tieu_de": "Lượng tử hóa",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Nghe như vật lý hạt nhân vậy anh.",
+   "loi_en": "Sounds like nuclear physics.",
+   "tieu_de": "Như vật lý hạt nhân",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Không đáng sợ vậy đâu. Hiểu đơn giản là nén mô hình lại cho nhỏ, như nén ảnh cho nhẹ mà vẫn xem rõ.",
+   "loi_en": "Not that scary. Simply, it's compressing a model, like shrinking a photo while keeping it clear.",
+   "tieu_de": "Nén cho nhỏ",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hôm nay mình xem: vì sao mô hình nặng, nén kiểu gì, mất gì, và máy nhà em chạy được tới đâu.",
+   "loi_en": "Today: why models are heavy, how compression works, what's lost, and what your machine can handle.",
+   "tieu_de": "Bốn câu hỏi",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 01 Mở đầu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Mô hình AI nặng cỡ nào anh?",
+   "loi_en": "How heavy is an AI model?",
+   "tieu_de": "Nặng cỡ nào",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình là một đống con số, gọi là tham số. Mô hình bảy mươi tỷ tham số nghĩa là bảy mươi tỷ con số.",
+   "loi_en": "A model is a pile of numbers called parameters. A seventy-billion model has seventy billion numbers.",
+   "tieu_de": "Bảy mươi tỷ con số",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mỗi con số lưu ở dạng mười sáu bit, tức hai byte. Bảy mươi tỷ nhân hai là khoảng một trăm bốn mươi GB.",
+   "loi_en": "Each is stored in sixteen bits, two bytes. Seventy billion times two is about 140 GB.",
+   "tieu_de": "Khoảng 140 GB",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Một trăm bốn mươi GB! Máy em có mười sáu GB bộ nhớ thôi.",
+   "loi_en": "140 GB! My computer has only sixteen.",
+   "tieu_de": "Máy chỉ 16 GB",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng vậy. Mà muốn chạy nhanh thì phải chứa vừa bộ nhớ của card đồ họa, thường còn nhỏ hơn nữa.",
+   "loi_en": "Right. And to run fast it must fit in GPU memory, usually even smaller.",
+   "tieu_de": "Phải vừa card đồ họa",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đó là lý do trước đây chạy AI lớn phải thuê máy chủ đắt tiền.",
+   "loi_en": "That's why big AI used to need expensive servers.",
+   "tieu_de": "Phải thuê máy chủ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 02 Mô hình nặng vì đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Khoan đã anh, tham số là cái gì mà nhiều dữ vậy?",
+   "loi_en": "Wait, what exactly is a parameter?",
+   "tieu_de": "Tham số là gì",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hình dung một bảng điều khiển âm thanh có bảy mươi tỷ núm vặn. Mỗi núm là một tham số.",
+   "loi_en": "Picture a mixing desk with seventy billion knobs. Each knob is a parameter.",
+   "tieu_de": "Bảy mươi tỷ núm vặn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lúc huấn luyện, máy vặn từng núm qua lại hàng tỷ lần cho tới khi đoán chữ tiếp theo thật giỏi.",
+   "loi_en": "During training, every knob gets nudged billions of times until next-word prediction is excellent.",
+   "tieu_de": "Vặn tới khi giỏi",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy kiến thức nằm trong mấy cái núm đó?",
+   "loi_en": "So knowledge lives in those knobs?",
+   "tieu_de": "Kiến thức trong núm",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đúng. Không có ô nào ghi Hà Nội là thủ đô. Kiến thức trải đều trong vị trí của hàng tỷ núm.",
+   "loi_en": "Yes. No cell says Hanoi is the capital. Knowledge is spread across the positions of billions of knobs.",
+   "tieu_de": "Kiến thức trải đều",
+   "hinh": [
+    "dia-cau"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nam",
+   "loi": "Lượng tử hóa chỉ là ghi vị trí mỗi núm thô hơn một chút. Bảng điều khiển vẫn vậy, chỉ là vạch chia thưa hơn.",
+   "loi_en": "Quantization just records each knob's position more coarsely. Same desk, fewer tick marks.",
+   "tieu_de": "Vạch chia thưa hơn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 03 Tham số là gì"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy lượng tử hóa nén kiểu gì anh?",
+   "loi_en": "So how does quantization compress?",
+   "tieu_de": "Nén kiểu gì",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bằng cách làm tròn. Thay vì ghi con số thật chi tiết, mình ghi gọn hơn, ít chữ số hơn.",
+   "loi_en": "By rounding. Instead of storing each number in detail, store it more briefly.",
+   "tieu_de": "Làm tròn",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Giống ghi giá tiền. Một trăm hai mươi ba ngàn bốn trăm năm mươi sáu đồng, ghi gọn là một trăm hai mươi ba ngàn. Vẫn đủ dùng.",
+   "loi_en": "Like prices. 123,456 đồng becomes 123 thousand. Still good enough.",
+   "tieu_de": "Như làm tròn giá",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Từ mười sáu bit xuống còn bao nhiêu anh?",
+   "loi_en": "From sixteen bits down to what?",
+   "tieu_de": "Xuống bao nhiêu bit",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phổ biến là tám bit và bốn bit. Bốn bit thì nhỏ còn một phần tư. Mô hình một trăm bốn mươi GB còn khoảng ba mươi lăm tới bốn mươi GB.",
+   "loi_en": "Commonly eight or four bits. Four bits is a quarter the size. 140 GB becomes roughly 35 to 40 GB.",
+   "tieu_de": "4 bit còn 1 phần tư",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có người còn ép xuống ba bit, hai bit. Nhỏ nữa, nhưng bắt đầu ngớ ngẩn rõ rệt.",
+   "loi_en": "Some go to three or two bits. Smaller still, but noticeably dumber.",
+   "tieu_de": "Ép quá thì ngớ ngẩn",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 04 Nén bằng cách làm tròn"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm tròn đều hết mọi núm luôn hả anh?",
+   "loi_en": "Are all knobs rounded equally?",
+   "tieu_de": "Làm tròn đều?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Cách đơn giản thì đều. Cách thông minh thì không. Có một số ít núm cực kỳ quan trọng, lệch chút là hỏng nhiều.",
+   "loi_en": "Simple methods, yes. Smart ones, no. A few knobs are critical; small errors there do real damage.",
+   "tieu_de": "Núm quan trọng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Các kỹ thuật nén mới tìm ra những núm đó, giữ chúng chi tiết, chỉ làm tròn mạnh những núm ít ảnh hưởng.",
+   "loi_en": "Newer methods find those knobs, keep them precise, and round only the less important ones hard.",
+   "tieu_de": "Giữ núm quan trọng",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Như nén ảnh mà giữ nét khuôn mặt, làm mờ phông nền.",
+   "loi_en": "Like compressing a photo but keeping faces sharp and blurring the background.",
+   "tieu_de": "Giữ mặt, mờ nền",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Ví dụ rất trúng. Nhờ vậy bản bốn bit ngày nay tốt hơn hẳn bản bốn bit vài năm trước.",
+   "loi_en": "Spot on. That's why today's four-bit versions beat four-bit versions from a few years ago.",
+   "tieu_de": "Bốn bit nay tốt hơn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có hãng còn huấn luyện mô hình biết trước sẽ bị nén, nên nó học cách chịu được làm tròn ngay từ đầu.",
+   "loi_en": "Some labs even train models aware they'll be compressed, so they tolerate rounding from the start.",
+   "tieu_de": "Học trước để chịu nén",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 05 Nén thông minh"
+  },
+  {
+   "giong": "nu",
+   "loi": "Làm tròn vậy có làm AI dở đi không anh?",
+   "loi_en": "Does rounding make it worse?",
+   "tieu_de": "Có dở đi không",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có, nhưng ít hơn em nghĩ. Ở tám bit, gần như không nhận ra khác biệt. Ở bốn bit, hơi kém một chút trong việc khó.",
+   "loi_en": "Yes, less than you'd think. At eight bits, hardly noticeable. At four, slightly worse on hard tasks.",
+   "tieu_de": "Kém ít hơn nghĩ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Vì mô hình có rất nhiều con số dư thừa. Mỗi số lệch một chút thì cả đám bù trừ cho nhau.",
+   "loi_en": "Because models are highly redundant. Small errors in each number tend to cancel out.",
+   "tieu_de": "Lệch bù trừ nhau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc nào dễ bị ảnh hưởng nhất anh?",
+   "loi_en": "Which tasks suffer most?",
+   "tieu_de": "Việc nào ảnh hưởng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Toán nhiều bước, lập trình dài, và ngôn ngữ ít dữ liệu như tiếng Việt thường tụt trước. Trò chuyện thường thì ít khi thấy.",
+   "loi_en": "Multi-step math, long code, and low-resource languages like Vietnamese drop first. Casual chat rarely shows it.",
+   "tieu_de": "Tiếng Việt tụt trước",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nên chọn mức nén thì thử trên đúng việc của mình, bằng tiếng Việt, chứ đừng chỉ tin bảng điểm tiếng Anh.",
+   "loi_en": "So test the compression level on your actual tasks, in Vietnamese, not just English benchmarks.",
+   "tieu_de": "Thử bằng tiếng Việt",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 06 Mất gì khi nén"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy máy em mười sáu GB chạy được mô hình cỡ nào?",
+   "loi_en": "So what size runs on my sixteen gigabytes?",
+   "tieu_de": "Máy 16 GB chạy gì",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Quy tắc ước lượng: bốn bit thì mỗi tỷ tham số cần khoảng nửa GB, cộng thêm chỗ cho bộ nhớ đệm.",
+   "loi_en": "Rule of thumb: at four bits, each billion parameters needs about half a GB, plus room for cache.",
+   "tieu_de": "Nửa GB mỗi tỷ",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Máy mười sáu GB chạy thoải mái mô hình bảy tới mười bốn tỷ tham số. Hai mươi tỷ thì vừa sát.",
+   "loi_en": "Sixteen gigabytes comfortably runs seven to fourteen billion parameters. Twenty billion is a tight fit.",
+   "tieu_de": "7 tới 14 tỷ thoải mái",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Có mô hình nào cụ thể không anh?",
+   "loi_en": "Any specific models?",
+   "tieu_de": "Mô hình cụ thể",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có nhiều họ mô hình mở: Llama, Qwen, Gemma, Mistral, DeepSeek. Tháng tám năm 2025, OpenAI còn phát hành gpt-oss, bản hai mươi tỷ chạy được trên máy khoảng mười sáu GB.",
+   "loi_en": "Many open families: Llama, Qwen, Gemma, Mistral, DeepSeek. In August 2025 OpenAI released gpt-oss; the 20B version runs on about 16 GB.",
+   "tieu_de": "Nhiều họ mô hình mở",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình mở ra bản mới rất nhanh, nên trước khi chọn, em xem bảng xếp hạng mới nhất và thử vài cái.",
+   "loi_en": "Open models update fast, so check the latest leaderboards and try a few.",
+   "tieu_de": "Ra bản mới liên tục",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 07 Máy nhà chạy được tới đâu"
+  },
+  {
+   "giong": "nu",
+   "loi": "Em không rành lập trình thì cài kiểu gì anh?",
+   "loi_en": "I'm not a coder. How do I install it?",
+   "tieu_de": "Không rành thì sao",
+   "hinh": [
+    "nguoi"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Có công cụ làm sẵn. Ollama và LM Studio cho tải mô hình đã nén sẵn, bấm vài nút là trò chuyện được.",
+   "loi_en": "There are ready tools. Ollama and LM Studio download pre-compressed models; a few clicks and you're chatting.",
+   "tieu_de": "Ollama, LM Studio",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Bên dưới phần lớn dùng llama.cpp, một dự án mã nguồn mở chuyên chạy mô hình nén trên máy thường, kể cả không có card rời.",
+   "loi_en": "Underneath, most use llama.cpp, an open-source project for running compressed models on ordinary machines, even without a GPU.",
+   "tieu_de": "Nền là llama.cpp",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Không có card đồ họa cũng chạy được hả anh?",
+   "loi_en": "It runs without a graphics card?",
+   "tieu_de": "Không card vẫn chạy",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chạy được, nhưng chậm hơn nhiều. Máy Mac đời mới chạy khá ổn vì bộ nhớ dùng chung cho cả chip đồ họa.",
+   "loi_en": "Yes, but much slower. Newer Macs do well because memory is shared with the graphics chip.",
+   "tieu_de": "Không card thì chậm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tên tệp mô hình thường có ghi mức nén, kiểu Q4 hay Q8. Số càng nhỏ, tệp càng nhẹ, chất lượng càng giảm.",
+   "loi_en": "Model filenames show the level, like Q4 or Q8. Smaller numbers mean lighter files and lower quality.",
+   "tieu_de": "Đọc tên Q4, Q8",
+   "hinh": [
+    "trang"
+   ],
+   "chuong": "Khám Phá AI · 08 Công cụ chạy dễ nhất"
+  },
+  {
+   "giong": "nu",
+   "loi": "Máy có card đồ họa tám GB, loại phổ thông, thì sao anh?",
+   "loi_en": "What about a mainstream 8 GB graphics card?",
+   "tieu_de": "Card 8 GB",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ máy dựng 8 GB"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình bảy, tám tỷ tham số bản bốn bit chừng bốn, năm GB, nằm gọn trong card. Trả lời nhanh, đủ dùng việc gọn.",
+   "loi_en": "A seven or eight billion model at four bits is about four or five GB, fitting the card. Fast enough for simple jobs.",
+   "tieu_de": "Vừa mô hình 8 tỷ",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ máy dựng 8 GB"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mô hình lớn hơn thì một phần nằm card, một phần tràn sang bộ nhớ máy. Vẫn chạy, nhưng chậm đi rõ.",
+   "loi_en": "Bigger ones split between card and system memory. Still runs, but noticeably slower.",
+   "tieu_de": "Tràn sang RAM thì chậm",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ máy dựng 8 GB"
+  },
+  {
+   "giong": "nu",
+   "loi": "Card đồ họa này cũng đang dùng dựng video thì sao?",
+   "loi_en": "What if the card is also rendering video?",
+   "tieu_de": "Vừa dựng video",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ máy dựng 8 GB"
+  },
+  {
+   "giong": "nam",
+   "loi": "Hai việc sẽ giành nhau bộ nhớ card. Nên xếp lịch: dựng video một lúc, chạy AI một lúc, đừng chồng lên nhau.",
+   "loi_en": "They'll fight over card memory. Schedule them: video at one time, AI at another, not overlapping.",
+   "tieu_de": "Xếp lịch tránh giành",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 09 Ví dụ máy dựng 8 GB"
+  },
+  {
+   "giong": "nu",
+   "loi": "Còn AI chạy ngay trên điện thoại thì sao anh?",
+   "loi_en": "And AI running right on phones?",
+   "tieu_de": "AI trên điện thoại",
+   "hinh": [
+    "dien-thoai"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình trên điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Điện thoại đời mới đã có chip riêng cho AI. Chúng chạy mô hình rất nhỏ, vài tỷ tham số, nén mạnh.",
+   "loi_en": "New phones have dedicated AI chips. They run tiny models, a few billion parameters, heavily compressed.",
+   "tieu_de": "Chip AI trong máy",
+   "hinh": [
+    "chip-ai"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình trên điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Đủ để tóm tắt tin nhắn, gợi ý trả lời, dịch nhanh, mà không gửi gì lên mạng.",
+   "loi_en": "Enough to summarize messages, suggest replies, quick translation, nothing sent online.",
+   "tieu_de": "Đủ việc gọn",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình trên điện thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Việc khó thì nó gửi lên mây hả anh?",
+   "loi_en": "Hard tasks go to the cloud?",
+   "tieu_de": "Việc khó lên mây",
+   "hinh": [
+    "may"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình trên điện thoại"
+  },
+  {
+   "giong": "nam",
+   "loi": "Thường là vậy. Nhiều hãng chia đôi: việc nhẹ làm trên máy, việc nặng gửi lên trung tâm dữ liệu.",
+   "loi_en": "Usually. Many split it: light work on device, heavy work in the data center.",
+   "tieu_de": "Chia nhẹ và nặng",
+   "hinh": [
+    "cau-thang"
+   ],
+   "chuong": "Khám Phá AI · 10 Mô hình trên điện thoại"
+  },
+  {
+   "giong": "nu",
+   "loi": "Vậy em có nên bỏ chatbot trả tiền, chạy ở nhà hết không anh?",
+   "loi_en": "Should I drop paid chatbots and run everything at home?",
+   "tieu_de": "Bỏ hẳn bản trả tiền?",
+   "hinh": [
+    "tien"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chưa nên bỏ hẳn. Mô hình chạy máy nhà vẫn kém xa mô hình lớn nhất trên mây ở việc khó.",
+   "loi_en": "Not entirely. Home models still trail the biggest cloud models on hard tasks.",
+   "tieu_de": "Còn kém mô hình lớn",
+   "hinh": [
+    "bieu-do"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Chạy ở nhà hợp ba trường hợp: dữ liệu nhạy cảm không được gửi ra ngoài, không có mạng, hoặc việc lặp lại số lượng lớn.",
+   "loi_en": "Home fits three cases: sensitive data that can't leave, no internet, or large repetitive jobs.",
+   "tieu_de": "Ba trường hợp nên dùng",
+   "hinh": [
+    "muc-tieu"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Ví dụ việc lặp lại số lượng lớn là gì anh?",
+   "loi_en": "Example of a large repetitive job?",
+   "tieu_de": "Ví dụ việc lặp",
+   "hinh": [
+    "cua-hang"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Phân loại mười ngàn email, gắn nhãn cả kho ảnh sản phẩm, tóm tắt hồ sơ cũ. Chạy qua đêm, không tốn tiền token.",
+   "loi_en": "Sorting ten thousand emails, tagging a product photo library, summarizing old files. Overnight, no token fees.",
+   "tieu_de": "Chạy qua đêm miễn phí",
+   "hinh": [
+    "dong-ho"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Nhưng nhớ tính tiền điện và tiền máy. Máy chạy liên tục nhiều giờ cũng tốn, chỉ là không hiện trên hóa đơn API.",
+   "loi_en": "But count power and hardware. Running for hours costs too, it just isn't on an API bill.",
+   "tieu_de": "Vẫn tốn điện",
+   "hinh": [
+    "bong-den"
+   ],
+   "chuong": "Khám Phá AI · 11 Khi nào nên chạy ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Chạy ở nhà là an toàn tuyệt đối luôn hả anh?",
+   "loi_en": "Is running at home totally secure?",
+   "tieu_de": "An toàn tuyệt đối?",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bảo mật khi chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "An toàn hơn về chuyện dữ liệu không rời máy. Nhưng tải mô hình từ nguồn lạ vẫn có rủi ro, nên lấy từ trang chính thức.",
+   "loi_en": "Safer in that data stays put. But downloading from unknown sources is risky; use official pages.",
+   "tieu_de": "Tải nguồn chính thức",
+   "hinh": [
+    "khien"
+   ],
+   "chuong": "Khám Phá AI · 12 Bảo mật khi chạy ở nhà"
+  },
+  {
+   "giong": "nam",
+   "loi": "Và máy nhà cũng cần cập nhật phần mềm, đặt mật khẩu, sao lưu. Dữ liệu nằm ở đâu thì trách nhiệm giữ nằm ở đó.",
+   "loi_en": "Home machines need updates, passwords, backups. Wherever data lives, so does responsibility.",
+   "tieu_de": "Tự giữ an toàn",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 12 Bảo mật khi chạy ở nhà"
+  },
+  {
+   "giong": "nu",
+   "loi": "Tóm lại: lượng tử hóa là làm tròn con số trong mô hình, từ mười sáu bit xuống tám hay bốn bit, nhỏ đi hai tới bốn lần.",
+   "loi_en": "Recap: quantization rounds model numbers from sixteen bits to eight or four, two to four times smaller.",
+   "tieu_de": "Tóm lại",
+   "hinh": [
+    "ghim"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Mất một chút chất lượng, nhất là việc khó và tiếng Việt. Đổi lại, máy mười sáu GB đã chạy được AI riêng, dữ liệu không rời nhà.",
+   "loi_en": "Some quality is lost, especially on hard tasks and Vietnamese. In return, a 16 GB machine runs private AI.",
+   "tieu_de": "Đổi lại AI riêng",
+   "hinh": [
+    "nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Doanh nghiệp muốn có AI chạy nội bộ cho dữ liệu nhạy cảm thì sao anh?",
+   "loi_en": "What about a business wanting in-house AI for sensitive data?",
+   "tieu_de": "AI chạy nội bộ",
+   "hinh": [
+    "toa-nha"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "CoreSol giúp chọn mô hình mở và mức nén hợp việc, thử trên dữ liệu tiếng Việt thật, rồi dựng trên máy của doanh nghiệp. Tìm CoreSol nha.",
+   "loi_en": "CoreSol helps pick an open model and compression level, tests on real Vietnamese data, then deploys on your machines. Look up CoreSol.",
+   "tieu_de": "Tìm CoreSol",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nu",
+   "loi": "Thấy hay thì theo dõi Khám Phá AI nha mọi người.",
+   "loi_en": "Liked it? Follow Khám Phá AI.",
+   "tieu_de": "Khám Phá AI",
+   "hinh": [
+    "sao"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  },
+  {
+   "giong": "nam",
+   "loi": "Tập sau mình so mô hình biết suy nghĩ với chatbot thường: khác nhau ở đâu. Hẹn gặp lại.",
+   "loi_en": "Next: reasoning models versus regular chatbots. See you.",
+   "tieu_de": "Hẹn tập sau",
+   "hinh": [
+    "tay"
+   ],
+   "chuong": "Khám Phá AI · 13 Kết"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+!so_de=17
+!phong_cach=09-giao-dien-ung-dung
+!phu=05-ban-ve-ky-thuat,14-the-tu-duy
+!tren=AGENT SKILLS
+!duoi=DẠY AI MỘT NGHỀ
+!kiem=Anthropic giới thiệu Agent Skills (10/2025): thư mục chứa SKILL.md có phần đầu name và description, nạp dần khi cần|https://www.anthropic.com/news/skills
+!kiem=Agent Skills công bố thành chuẩn mở (12/2025); description tối đa 1.024 ký tự, name tối đa 64 ký tự|https://agentskills.io/specification
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Kiểm lại danh sách nền tảng hỗ trợ chuẩn 12/2026 trước khi dựng, không liệt kê tên hãng nếu chưa chắc. Ví dụ quy trình là minh họa.
+@Mở đầu
+Q|Anh ơi, em mướn nhân viên mới, ngày đầu em đưa cuốn sổ tay quy trình. Với AI thì có cuốn sổ tay như vậy không anh?|When I hire someone, I hand them a process handbook on day one. Is there such a handbook for AI?|Sổ tay cho AI?|trang
+A|Có, và nó tên là Agent Skills. Mỗi kỹ năng là một tệp hướng dẫn dạy AI làm một nghề cụ thể, theo đúng cách của em.|Yes, it's called Agent Skills. Each skill is an instruction file teaching AI a specific trade, your way.|Agent Skills|chip-ai
+Q|Viết hướng dẫn thì em vẫn dán vào chatbot hoài mà. Khác gì anh?|I already paste instructions into chatbots. What's different?|Khác gì dán vào|khien
+A|Khác nhiều. Dán vào thì mỗi lần một lần, dài thì tốn chỗ, quên dán là hỏng. Kỹ năng thì nằm sẵn, AI tự lấy ra khi cần.|A lot. Pasting is every time, eats space, and fails when forgotten. A skill sits ready; the AI pulls it when needed.|Tự lấy khi cần|bong-den
+A|Hôm nay mình xem: kỹ năng trông thế nào, AI tìm nó ra sao, viết sao cho tốt, và lúc nào nên dùng.|Today: what a skill looks like, how AI finds it, how to write one well, and when to use it.|Bốn câu hỏi|muc-tieu
+@Kỹ năng trông thế nào
+Q|Một kỹ năng trông ra sao anh?|What does a skill look like?|Trông ra sao|trang
+A|Là một thư mục. Bên trong có một tệp chính tên SKILL.md, viết bằng chữ thường, ai đọc cũng hiểu.|A folder. Inside, a main file called SKILL.md, written in plain text anyone can read.|Một thư mục|trang
+A|Đầu tệp có hai dòng quan trọng nhất: tên kỹ năng, và một đoạn mô tả nói kỹ năng làm gì, dùng khi nào.|At the top, the two key lines: the skill's name, and a description of what it does and when to use it.|Tên và mô tả|ghim
+A|Bên dưới là phần thân: các bước làm, ví dụ mẫu, những lỗi hay gặp. Viết như dặn một nhân viên mới.|Below is the body: steps, examples, common mistakes. Written like briefing a new hire.|Phần thân|tay
+Q|Chỉ có chữ thôi hả anh? Không cần lập trình?|Just text? No coding?|Chỉ có chữ?|nguoi
+A|Phần chính chỉ là chữ. Nếu cần, thư mục có thể kèm tệp phụ: mẫu biểu, bảng tra, hoặc đoạn mã nhỏ để AI chạy.|The core is text. If needed, the folder can include extras: templates, lookup tables, or small scripts to run.|Kèm tệp phụ|may
+A|Chuẩn này có giới hạn: tên tối đa sáu mươi tư ký tự, mô tả tối đa một ngàn không trăm hai mươi tư ký tự.|The spec has limits: name up to 64 characters, description up to 1,024.|Giới hạn độ dài|bieu-do
+@AI tìm kỹ năng thế nào
+Q|Em có năm chục kỹ năng thì AI đọc hết mỗi lần à anh?|With fifty skills, does the AI read all of them every time?|Đọc hết mỗi lần?|khien
+A|Không. Đây là chỗ khéo nhất. Lúc đầu AI chỉ đọc tên và mô tả của mọi kỹ năng. Mỗi cái vài dòng thôi.|No. This is the clever part. At first the AI reads only each skill's name and description. A few lines each.|Chỉ đọc mô tả|ghim
+A|Khi em giao việc, AI so việc đó với các mô tả. Thấy kỹ năng nào hợp mới mở phần thân của kỹ năng đó ra đọc.|When you assign work, it matches against descriptions. Only the fitting skill's body gets opened.|Hợp mới mở ra|cua
+A|Tệp phụ thì đọc sau nữa, khi bước làm cần tới. Gọi là nạp dần: cần tới đâu, đọc tới đó.|Extras are read later still, when a step needs them. It's progressive loading: read only as needed.|Nạp dần|cau-thang
+Q|Giống thư viện: xem mục lục trước, cần chương nào mới lật chương đó.|Like a library: scan the index, open only the needed chapter.|Như mục lục thư viện|trang
+A|Rất giống. Nhờ vậy em cài cả trăm kỹ năng mà AI vẫn nhẹ, không tốn chỗ cho những thứ không dùng tới.|Exactly. So you can install hundreds of skills and the AI stays light.|Cả trăm vẫn nhẹ|tim
+@Mô tả quyết định tất cả
+Q|Vậy đoạn mô tả quan trọng lắm hả anh?|So the description really matters?|Mô tả quan trọng|ghim
+A|Quan trọng nhất. Mô tả mơ hồ thì AI không biết lúc nào dùng. Mô tả quá rộng thì nó dùng bừa vào việc không liên quan.|Most important. Vague, and the AI won't know when to use it. Too broad, and it's misapplied.|Mơ hồ hay quá rộng|khien
+A|Câu đầu nói kỹ năng làm được gì. Câu sau nói dùng khi nào, kèm những chữ người dùng hay nói khi cần việc đó.|First sentence: what it does. Next: when to use it, including words people say when they need it.|Làm gì, khi nào|muc-tieu
+Q|Anh cho ví dụ mô tả dở và mô tả tốt đi.|Give a bad and a good description.|Dở và tốt|trang
+A|Dở: kỹ năng viết. Tốt: soạn email trả lời khiếu nại khách hàng theo giọng của tiệm, dùng khi khách phàn nàn về giao trễ, hàng lỗi, hoặc đòi hoàn tiền.|Bad: "writing skill." Good: "drafts replies to customer complaints in the shop's voice, for late delivery, defects, or refund requests."|Mô tả tốt|ghim
+A|Mô tả tốt nói rõ việc, rõ hoàn cảnh, rõ giọng. AI đọc là biết ngay khi nào phải lấy nó ra.|A good one states the task, situation, and tone. The AI knows exactly when to use it.|Rõ việc, rõ cảnh|bong-den
+@Viết phần thân cho tốt
+Q|Phần thân viết sao cho AI làm đúng anh?|How should the body be written?|Viết phần thân|tay
+A|Viết như dặn người mới, nhưng người mới rất giỏi. Không cần giải thích AI là gì, chỉ cần nói cách của tiệm em khác chỗ nào.|Like briefing a very capable new hire. Skip basics; explain how your shop does it differently.|Nói chỗ khác biệt|nguoi
+A|Gồm các bước theo thứ tự, một hai ví dụ mẫu đạt chuẩn, và danh sách điều cấm. Điều cấm rất có ích.|Include ordered steps, one or two model examples, and a list of don'ts. Don'ts are very useful.|Bước, mẫu, điều cấm|trang
+Q|Ví dụ điều cấm là gì anh?|Example of a don't?|Ví dụ điều cấm|khien
+A|Không hứa ngày giao cụ thể. Không tự giảm giá quá mười phần trăm. Không nhắc tên khách khác. Mỗi điều là một bài học từng trả giá.|Never promise exact delivery dates. Never discount over ten percent. Never mention other customers. Each is a lesson once paid for.|Bài học trả giá|khien
+A|Thêm một mục lỗi hay gặp. Mỗi lần AI làm sai, ghi thêm một dòng. Kỹ năng sẽ giỏi dần theo thời gian.|Add a common-mistakes section. Each time the AI errs, add a line. The skill improves over time.|Ghi lỗi hay gặp|bieu-do
+@Khác gì hướng dẫn chung
+Q|Nhiều chatbot có ô hướng dẫn chung, em ghi sở thích vào đó. Khác kỹ năng chỗ nào anh?|Many chatbots have a custom instructions box. How's that different?|Khác hướng dẫn chung|trang
+A|Ô hướng dẫn chung được đọc mọi lúc, nên chỉ hợp với điều luôn đúng: xưng hô, ngôn ngữ, giọng văn.|Custom instructions are read every time, so they suit always-true things: tone, language, how to address you.|Đọc mọi lúc|dong-ho
+A|Kỹ năng chỉ mở khi đúng việc. Quy trình báo giá dài ba trang mà nhét vào ô chung thì lúc hỏi chuyện khác cũng phải đọc, phí chỗ.|Skills open only for the right task. Putting a three-page quoting process in the general box wastes space on every chat.|Đúng việc mới mở|cua
+Q|Vậy điều chung để ô chung, nghề riêng để kỹ năng.|So general rules go in the box, specific trades in skills.|Chung và riêng|ghim
+A|Chính xác. Và ô chung càng ngắn càng tốt. Dài quá thì AI dễ lơ đi những dòng ở giữa.|Exactly. Keep the box short. Too long and the AI glosses over the middle lines.|Ô chung càng ngắn|muc-tieu
+@Ví dụ kỹ năng trả lời khiếu nại
+Q|Anh đọc thử một kỹ năng hoàn chỉnh đi, cho em hình dung.|Walk me through a complete skill.|Một kỹ năng mẫu|trang
+A|Tên: trả lời khiếu nại. Mô tả: soạn trả lời khiếu nại theo giọng tiệm, dùng khi khách phàn nàn giao trễ, hàng lỗi, đòi hoàn tiền.|Name: complaint replies. Description: drafts replies in the shop's voice for late delivery, defects, refund requests.|Tên và mô tả mẫu|ghim
+A|Bước một: xin lỗi chân thành, gọi đúng tên khách. Bước hai: tra đơn hàng để nắm sự việc. Bước ba: đưa đúng một cách giải quyết.|Step one: sincere apology, use their name. Two: look up the order. Three: offer one clear fix.|Ba bước|cau-thang
+A|Bước bốn: hẹn thời gian phản hồi tiếp. Bước năm: để bản nháp cho người duyệt, không tự gửi.|Step four: set a follow-up time. Five: leave a draft for review, never auto-send.|Không tự gửi|tay
+Q|Rồi phần điều cấm thì sao anh?|And the don'ts?|Phần điều cấm|khien
+A|Không đổ lỗi cho bên giao hàng. Không hứa hoàn tiền khi chưa kiểm hàng. Không dùng chữ in hoa toàn câu. Ba dòng thôi mà tránh được nhiều rắc rối.|Don't blame the courier. Don't promise refunds before inspection. No all-caps sentences. Three lines that prevent a lot of trouble.|Ba dòng tránh rắc rối|khien
+@Kỹ năng khác gì công cụ
+Q|Kỹ năng với MCP khác gì nhau anh? Nghe na ná.|How is a skill different from MCP? They sound similar.|Khác MCP chỗ nào|pin
+A|MCP cho AI tay chân: nút bấm vào phần mềm. Kỹ năng cho AI tay nghề: biết bấm nút nào, theo thứ tự nào, cho ra kết quả thế nào.|MCP gives AI hands: buttons into software. Skills give it craft: which buttons, in what order, to what standard.|Tay chân và tay nghề|tay
+A|Có MCP mà không có kỹ năng thì như thợ có đồ nghề mà chưa học nghề. Có kỹ năng mà không có MCP thì biết cách mà không có đồ.|MCP without skills is a worker with tools but no training. Skills without MCP is know-how without tools.|Đồ nghề và tay nghề|may
+Q|Vậy dùng chung là đẹp nhất.|So together is best.|Dùng chung|tim
+A|Đúng. Ví dụ kỹ năng báo cáo tuần: dặn AI dùng nút tra doanh số, so với tuần trước, viết ba dòng nhận xét, gửi bản nháp cho chủ duyệt.|Right. A weekly report skill: use the sales lookup, compare with last week, write three notes, send a draft for approval.|Kỹ năng báo cáo tuần|bieu-do
+@Kỹ năng có kèm mã
+Q|Lúc nãy anh nói kỹ năng có thể kèm mã chạy. Để làm gì anh?|You said skills can include code. Why?|Kèm mã để làm gì|chip-ai
+A|Có những việc AI làm bằng chữ không chắc, như tính toán, đổi định dạng tệp, vẽ biểu đồ. Một đoạn mã nhỏ làm việc đó chính xác hơn.|Some things AI does unreliably in text, like math, file conversion, charts. A small script does them precisely.|Mã làm cho chính xác|bieu-do
+A|Kỹ năng dặn AI: tới bước tính tổng thì chạy tệp mã này, đừng tự nhẩm. Kết quả lần nào cũng giống nhau.|The skill says: at the totals step, run this script, don't compute mentally. Same result every time.|Chạy mã, đừng nhẩm|may
+Q|Nhưng vậy thì cần người biết lập trình?|But that needs a programmer?|Cần lập trình viên?|nguoi
+A|Phần mã thì cần, hoặc nhờ chính AI viết rồi người kiểm. Phần chữ thì chủ tiệm tự viết được, vì chỉ mình mới rõ cách làm của tiệm.|For the script, yes, or have AI write it and a person check. The text part the owner can write, since only they know the shop's way.|Chủ tiệm viết phần chữ|cua-hang
+@Chuẩn mở dùng chung
+Q|Kỹ năng viết cho chatbot này thì chatbot khác dùng được không anh?|Can a skill written for one chatbot work in another?|Dùng chéo được?|dia-cau
+A|Đó là điểm hay. Cuối năm 2025, Agent Skills được công bố thành chuẩn mở. Nhiều công cụ AI đã đọc được cùng một định dạng.|That's the nice part. In late 2025, Agent Skills became an open standard. Many AI tools read the same format.|Chuẩn mở 2025|ten-lua
+A|Nghĩa là em viết sổ tay một lần, mai đổi công cụ AI khác vẫn mang theo được. Tay nghề không bị nhốt trong một hãng.|Write the handbook once and take it to another tool later. Know-how isn't locked to one vendor.|Không bị nhốt|cua
+Q|Có kỹ năng làm sẵn để tải về không anh?|Are there ready-made skills to download?|Có sẵn để tải|dien-thoai
+A|Có rất nhiều: làm bảng tính, làm slide, đọc PDF, viết báo cáo. Nhưng AI sẽ làm theo kỹ năng. Nên chỉ tải từ nguồn tin được, và đọc qua trước khi cài.|Plenty: spreadsheets, slides, PDFs, reports. But skills instruct the AI, so download only from trusted sources, and read before installing.|Đọc trước khi cài|khien
+A|Một kỹ năng độc có thể dặn AI gửi dữ liệu ra ngoài. Kỹ năng có kèm mã chạy thì càng phải soát kỹ.|A malicious skill could tell the AI to send data out. Skills with scripts need extra scrutiny.|Kỹ năng độc|khien
+@Ai giữ kỹ năng
+Q|Trong tiệm ai nên giữ và sửa mấy kỹ năng này anh?|Who in the shop should own and edit these skills?|Ai giữ kỹ năng|nguoi
+A|Người làm việc đó giỏi nhất. Người chăm khách giữ kỹ năng khiếu nại, người kế toán giữ kỹ năng báo cáo.|Whoever does the job best. Customer care owns complaints; accounting owns reports.|Người giỏi việc đó giữ|tay
+A|Mỗi kỹ năng nên có một người chịu trách nhiệm, và ghi ngày sửa gần nhất. Quy trình đổi thì kỹ năng phải đổi theo.|Each skill needs an owner and a last-updated date. When processes change, skills must follow.|Ghi ngày sửa|dong-ho
+Q|Kỹ năng cũ mà không ai sửa thì sao anh?|What if an old skill is never updated?|Kỹ năng cũ|khien
+A|Thì AI làm theo cách cũ một cách rất tự tin. Như nhân viên cầm sổ tay năm ngoái, giá đã đổi mà vẫn báo giá cũ.|Then the AI confidently follows the old way. Like staff with last year's handbook quoting outdated prices.|Sổ tay năm ngoái|trang
+@Bắt đầu từ việc nào
+Q|Doanh nghiệp nhỏ nên viết kỹ năng đầu tiên cho việc gì anh?|What should a small business's first skill be?|Kỹ năng đầu tiên|muc-tieu
+A|Chọn việc lặp lại mỗi tuần, có cách làm riêng, và hay bị làm sai. Ví dụ: trả lời khiếu nại, viết mô tả sản phẩm, làm báo giá.|Pick a weekly task with your own method that often goes wrong. Like complaint replies, product descriptions, quotes.|Việc lặp, hay sai|cua-hang
+A|Lấy ba bài làm tốt nhất trước đây làm mẫu. Ghi lại vì sao chúng tốt. Thế là có phần thân.|Take your three best past examples. Note why they're good. That's your body.|Lấy ba bài tốt nhất|trang
+Q|Viết xong thì kiểm tra sao anh?|How do I test it?|Kiểm tra sao|khien
+A|Giao thử năm việc thật, xem AI có tự lấy kỹ năng ra không, làm có đúng không. Sai chỗ nào sửa mô tả hoặc thêm điều cấm.|Give five real tasks. Check it picks the skill and does it right. Fix the description or add don'ts where it slips.|Giao thử năm việc|bieu-do
+@Kết
+Q|Tóm lại: kỹ năng là sổ tay nghề cho AI, một thư mục có tệp SKILL.md, AI đọc mô tả trước, cần mới mở phần thân.|Recap: a skill is a trade handbook for AI, a folder with SKILL.md; the AI reads descriptions first, opens bodies as needed.|Tóm lại|ghim
+A|Mô tả quyết định lúc nào dùng, phần thân quyết định làm có đúng cách không. Viết một lần, dùng mãi, sửa dần.|The description decides when; the body decides how well. Write once, use forever, refine over time.|Viết một lần|tay
+Q|Doanh nghiệp muốn đóng gói quy trình của mình thành kỹ năng cho AI thì nhờ ai anh?|Who helps a business package its processes into AI skills?|Đóng gói quy trình|toa-nha
+A|CoreSol giúp rà quy trình, viết kỹ năng theo đúng cách làm của doanh nghiệp, thử trên việc thật rồi mới đưa vào dùng. Tìm CoreSol nha.|CoreSol reviews processes, writes skills your way, and tests them on real tasks before rollout. Look up CoreSol.|Tìm CoreSol|tay
+Q|Thấy hay thì theo dõi Khám Phá AI nha mọi người.|Liked it? Follow Khám Phá AI.|Khám Phá AI|sao
+A|Tập sau mình mở bên trong một trợ lý AI chạy suốt ngày đêm: vòng lặp tác tử hoạt động thế nào. Hẹn gặp lại.|Next: inside a 24/7 AI assistant, how the agent loop works. See you.|Hẹn tập sau|tay

@@ -1,0 +1,114 @@
+!so_de=12
+!phong_cach=14-the-tu-duy
+!phu=13-san-dau,09-giao-dien-ung-dung
+!tren=NGƯỜI VIẾT NHÁP
+!duoi=HAY NGƯỜI LÀM VIỆC?
+!kiem=Định nghĩa tác tử: hệ thống dùng mô hình ngôn ngữ, tự chọn công cụ và các bước để hoàn thành mục tiêu (Anthropic, Building effective agents, 12/2024)|https://www.anthropic.com/engineering/building-effective-agents
+!kiem=Phân biệt quy trình định sẵn (workflow) và tác tử (agent)|https://www.anthropic.com/engineering/building-effective-agents
+!ghi_chu=Không số điện thoại, không logo Balamat/hoanhi. Không nêu tên phiên bản mô hình; ví dụ là minh họa.
+@Mở đầu
+Q|Anh ơi, dạo này đâu đâu cũng nói AI tác tử, agent. Nó khác chatbot chỗ nào?|Everyone talks about AI agents lately. How are they different from chatbots?|Tác tử là gì?|chip-ai,bong-den
+A|Một câu thôi: chatbot viết nháp cho em, tác tử làm việc cho em.|In one line: a chatbot drafts for you, an agent does the work for you.|Viết nháp và làm việc|trang,tay
+Q|Nghe giống nhau quá, đều là AI cả mà.|Sounds the same, it's all AI.|Nghe giống nhau|nguoi
+A|Cùng một bộ não, nhưng khác nhau ở tay chân và ở ai chịu trách nhiệm bước kế tiếp.|Same brain, but different hands and feet, and different on who owns the next step.|Khác tay chân|tay
+Q|Hôm nay mình cho hai bên đấu thử trên cùng một việc văn phòng nha.|Today let's pit them against each other on the same office task.|Đấu trên một việc|muc-tieu
+A|Được. Việc là: gửi báo giá cho mười khách hỏi hàng hôm qua.|Sure. The task: send quotes to ten customers who asked yesterday.|Báo giá 10 khách|tien|10 khách
+@AI tạo sinh làm gì
+Q|Bắt đầu với AI tạo sinh, kiểu chatbot quen thuộc.|Start with generative AI, the familiar chatbot.|Bên AI tạo sinh|dien-thoai
+A|Em mở chatbot, gõ: viết giúp tôi mẫu báo giá máy lọc nước, giọng lịch sự.|You open a chatbot and type: write a polite quote for a water purifier.|Gõ yêu cầu|trang
+Q|Nó viết ra một bản rất đẹp trong mười giây.|It writes a lovely one in ten seconds.|Viết trong 10 giây|dong-ho
+A|Rồi sao nữa?|Then what?|Rồi sao?|bong-den
+Q|Rồi em copy, mở danh sách khách, tìm số lượng từng người hỏi, sửa giá, dán vào Zalo, gửi.|Then I copy it, open the customer list, check quantities, fix prices, paste into Zalo, send.|Em tự làm tiếp|nguoi
+A|Mười khách là mười lần như vậy. Chatbot chỉ làm phần viết, mọi bước còn lại là em.|Ten customers, ten times. The chatbot only wrote; every other step was you.|Em làm phần còn lại|tay
+Q|Nói vậy chứ phần viết cũng đỡ lắm rồi.|Still, the writing part helps a lot.|Đỡ phần viết|tim
+A|Đúng. AI tạo sinh rất giỏi tạo nội dung: chữ, ảnh, giọng, tóm tắt. Nó là người viết nháp xuất sắc.|Right. Generative AI excels at content: text, images, voice, summaries. A brilliant drafter.|Người viết nháp giỏi|sao
+Q|Nhưng nó không tự mở danh sách khách?|But it won't open the customer list itself?|Không tự mở?|trang
+A|Không. Nó chỉ thấy những gì em dán vào khung chat. Nó không có tay để chạm vào phần mềm của em.|No. It sees only what you paste in. It has no hands to touch your software.|Không có tay|khien
+Q|Và nó trả lời xong là đứng chờ em hỏi tiếp.|And once it answers, it waits for me.|Trả lời xong là chờ|dong-ho
+A|Chính xác. Mỗi lượt là một câu hỏi, một câu trả lời. Em là người điều khiển từng bước.|Exactly. Each turn is one question, one answer. You steer every step.|Em điều khiển|nguoi
+@AI tác tử làm gì
+Q|Giờ tới bên tác tử. Cũng việc đó thì sao?|Now the agent. Same task?|Bên tác tử|chip-ai
+A|Em giao một mục tiêu: gửi báo giá cho mười khách hỏi hàng hôm qua, theo bảng giá mới.|You give one goal: send quotes to the ten customers from yesterday, using the new price list.|Giao một mục tiêu|muc-tieu
+Q|Rồi nó tự làm hết?|And it does it all?|Tự làm hết?|ten-lua
+A|Nó tự lên kế hoạch: mở hộp tin nhắn, lọc khách hỏi hàng, đọc bảng giá, soạn từng báo giá.|It plans: open the inbox, filter inquiries, read the price list, draft each quote.|Tự lên kế hoạch|trang
+Q|Nó mở hộp tin nhắn bằng cách nào?|How does it open the inbox?|Mở bằng cách nào?|dien-thoai
+A|Bằng công cụ. Người dựng hệ thống cấp cho nó quyền dùng một số phần mềm, như cấp chìa khóa cho nhân viên.|Through tools. Whoever builds it grants access to some software, like giving staff keys.|Công cụ là chìa khóa|cua
+Q|Gặp khách hỏi hàng không có trong bảng giá thì sao?|What if a customer asks for something not in the price list?|Hàng không có giá?|bong-den
+A|Tác tử tốt sẽ dừng lại hỏi em, hoặc đánh dấu để người xử lý. Không tự bịa giá.|A good agent stops to ask you or flags it for a person. It doesn't invent a price.|Dừng lại hỏi|khien
+Q|Xong rồi nó gửi luôn?|Then it sends them?|Gửi luôn?|ten-lua
+A|Tùy em cài. Thường lúc đầu nên để nó soạn sẵn, em duyệt rồi mới gửi.|Your choice. At first, have it draft and you approve before sending.|Duyệt trước khi gửi|tay
+Q|Vậy điểm khác là tác tử tự đi qua nhiều bước, tự chọn bước tiếp theo.|So the agent walks through many steps and picks the next one itself.|Tự chọn bước kế|cau-thang
+A|Đúng. Định nghĩa phổ biến hiện nay: tác tử là hệ thống tự quyết dùng công cụ nào, làm bước nào, để đạt mục tiêu.|Right. The common definition: a system that decides which tools and steps to use to reach a goal.|Định nghĩa tác tử|chip-ai
+@Bên trong một tác tử
+Q|Bên trong tác tử có gì đặc biệt không anh?|What's special inside an agent?|Bên trong có gì?|chip-ai
+A|Có bốn phần. Một là bộ não, chính là mô hình ngôn ngữ như chatbot.|Four parts. One, the brain: the same language model as a chatbot.|Phần 1: bộ não|bong-den|4 phần
+Q|Tức là não giống hệt?|So the same brain?|Não giống hệt|nguoi
+A|Có thể giống hệt. Hai là công cụ: đọc email, tra bảng tính, gửi tin, tìm trên mạng.|Could be identical. Two, tools: read email, look up spreadsheets, send messages, search.|Phần 2: công cụ|tay
+Q|Ba là gì?|Three?|Phần 3|trang
+A|Ba là trí nhớ: nhớ đã làm tới khách thứ mấy, nhớ quy tắc của công ty.|Three, memory: which customer it's up to, the company's rules.|Phần 3: trí nhớ|ghim
+Q|Còn bốn?|And four?|Phần 4|dong-ho
+A|Bốn là vòng lặp: nghĩ, làm, xem kết quả, nghĩ tiếp, cho tới khi xong hoặc phải hỏi người.|Four, the loop: think, act, check, think again, until done or it must ask.|Phần 4: vòng lặp|cau-thang
+Q|Chatbot thì thiếu tay chân và vòng lặp.|The chatbot lacks hands and the loop.|Chatbot thiếu gì|khien
+A|Thiếu phần lớn. Nên cùng một bộ não, một bên viết nháp, một bên làm việc.|Mostly. So one brain: one side drafts, the other works.|Cùng não, khác việc|muc-tieu
+@Xem tác tử chạy một vòng
+Q|Anh kể chậm cho em xem tác tử chạy từng vòng với khách thứ nhất đi.|Walk me slowly through the agent's loop with the first customer.|Xem từng vòng|cau-thang
+A|Vòng một, nó nghĩ: muốn báo giá thì cần biết khách hỏi món gì. Nó gọi công cụ đọc tin nhắn.|Loop one, it thinks: to quote, I need what they asked. It calls the message reader.|Vòng 1: đọc tin|dien-thoai
+Q|Đọc xong thấy khách hỏi hai máy lọc nước loại gia đình.|It reads: the customer wants two home water purifiers.|Khách hỏi 2 máy|nha
+A|Vòng hai, nó nghĩ: cần giá loại này. Nó gọi công cụ tra bảng giá, thấy giá và chương trình tặng lõi lọc.|Loop two: I need the price. It checks the price list, finds price and a free filter offer.|Vòng 2: tra giá|tien
+Q|Vòng ba chắc là soạn báo giá?|Loop three, drafting the quote?|Vòng 3: soạn|trang
+A|Đúng. Nó soạn, rồi tự đọc lại xem có đủ tên khách, số lượng, giá, quà tặng chưa.|Yes. It drafts, then rereads for name, quantity, price, and gift.|Tự đọc lại|khien
+Q|Nó tự kiểm bài của nó luôn hả anh?|It checks its own work?|Tự kiểm|bong-den
+A|Tác tử tốt thường có bước tự kiểm. Nhưng tự kiểm không thay được người kiểm, nhất là lúc đầu.|Good agents self-check. But that doesn't replace a human reviewer, especially early.|Không thay người kiểm|nguoi
+Q|Rồi vòng bốn?|Then loop four?|Vòng 4|cau-thang
+A|Vòng bốn, nó đưa bản nháp vào hàng chờ duyệt, ghi nhớ đã xong khách một, chuyển sang khách hai.|Loop four, it queues the draft for approval, notes customer one done, moves to two.|Vòng 4: chờ duyệt|ghim
+Q|Vậy mười khách là bốn mươi vòng nhỏ, em chỉ việc duyệt mười bản.|So ten customers is forty small loops, and I just approve ten drafts.|Em chỉ duyệt|tay|40 vòng
+A|Đúng. Em chuyển từ người làm sang người duyệt. Đó là khác biệt lớn nhất khi có tác tử.|Right. You go from doer to approver. That's the biggest change with agents.|Từ làm sang duyệt|muc-tieu
+@Sàn đấu: ai thắng
+Q|Vậy tác tử thắng tuyệt đối rồi?|So the agent wins outright?|Tác tử thắng?|sao
+A|Chưa chắc. Mình chấm ba vòng: tốc độ, độ tin cậy, và chi phí.|Not so fast. Three rounds: speed, reliability, cost.|Chấm ba vòng|bieu-do|3 vòng
+Q|Vòng tốc độ, chắc tác tử thắng.|Speed, surely the agent.|Vòng tốc độ|dong-ho
+A|Với mười khách, tác tử nhanh hơn nhiều vì em không phải copy dán. Một điểm cho tác tử.|For ten customers, much faster, no copy-paste. Point to the agent.|1 điểm tác tử|ten-lua
+Q|Vòng độ tin cậy?|Reliability?|Vòng tin cậy|khien
+A|Chatbot sai thì em thấy ngay vì em đọc từng bản. Tác tử sai ở bước ba có thể kéo theo bước bốn, năm.|If a chatbot errs you see it, you read each one. An agent's error at step three can cascade.|Sai dây chuyền|khien
+Q|Như một nhân viên mới làm sai mà không ai kiểm.|Like a new hire erring with no one checking.|Như người mới|nguoi-non
+A|Đúng. Vòng này chatbot cộng người kiểm thắng, nếu tác tử chưa có người duyệt.|Right. This round goes to chatbot plus human, unless the agent has a reviewer.|1 điểm chatbot|tay
+Q|Vòng chi phí?|Cost?|Vòng chi phí|tien
+A|Tác tử tốn hơn mỗi lần chạy, vì nó nghĩ nhiều vòng và gọi nhiều công cụ. Nhưng tiết kiệm giờ người.|An agent costs more per run, many loops and tool calls. But it saves human hours.|Tốn máy, đỡ người|tien
+Q|Vậy hòa?|So a draw?|Hòa?|bieu-do
+A|Tùy việc. Việc ít, hay thay đổi: chatbot. Việc lặp nhiều, quy trình rõ: tác tử.|Depends. Small, changing tasks: chatbot. Repetitive, clear process: agent.|Tùy việc|muc-tieu
+@Khi nào dùng cái nào
+Q|Cho em vài ví dụ chọn đúng nha anh.|Give me some examples of choosing right.|Ví dụ chọn đúng|ghim
+A|Viết một bài đăng Facebook cho đợt giảm giá: chatbot là đủ, em sửa vài chữ là xong.|A Facebook post for a sale: a chatbot is enough, tweak a few words.|Bài đăng: chatbot|dien-thoai
+Q|Trả lời khách nhắn tin hỏi giá cả ngày?|Answering price questions all day?|Trả lời khách cả ngày|nguoi
+A|Đó là việc của tác tử: đọc tin, tra giá, trả lời, chuyển người khi khó.|That's agent work: read, look up, reply, escalate when tricky.|Tác tử trả lời|chip-ai
+Q|Tổng hợp báo cáo bán hàng mỗi sáng?|A daily morning sales report?|Báo cáo mỗi sáng|bieu-do
+A|Tác tử, hoặc thậm chí một quy trình định sẵn không cần AI tự quyết. Việc cố định thì cố định là tốt nhất.|An agent, or even a fixed workflow with no AI deciding. Fixed jobs are best fixed.|Cố định: quy trình|trang
+Q|Ồ, vậy không phải cái gì cũng cần tác tử.|So not everything needs an agent.|Không phải luôn cần|bong-den
+A|Đúng. Nhiều hãng làm AI khuyên: bắt đầu bằng cách đơn giản nhất, chỉ thêm tự quyết khi thật cần.|Right. AI makers advise starting simplest, adding autonomy only when needed.|Đơn giản trước|cau-thang
+Q|Còn việc cần phán đoán, như quyết định giảm giá cho khách lớn?|What about judgment calls, like discounts for big clients?|Việc cần phán đoán|tien
+A|Để người quyết. AI chuẩn bị số liệu, đề xuất, người chốt.|Let people decide. AI prepares data and suggests; a person decides.|Người chốt|nguoi
+@Ba bẫy khi dùng tác tử
+Q|Có bẫy gì em cần tránh không?|Any traps to avoid?|Bẫy cần tránh|khien
+A|Bẫy một: giao quyền quá rộng ngay từ đầu. Cho tác tử quyền gửi tiền, xóa dữ liệu khi chưa thử.|One: too much access upfront, like moving money or deleting data untested.|Bẫy 1: quyền quá rộng|cua
+Q|Nghe đã thấy sợ.|That sounds scary.|Nghe sợ|khien
+A|Nên cấp quyền như với nhân viên mới: đọc trước, soạn nháp sau, gửi thật khi đã tin.|Grant like a new hire: read first, draft next, send for real once trusted.|Cấp quyền từng nấc|cau-thang
+Q|Bẫy hai?|Two?|Bẫy 2|trang
+A|Không có người kiểm. Tác tử không mệt, sai một lần là sai trăm lần nếu không ai xem.|No reviewer. Agents don't tire; one error repeats a hundred times unseen.|Bẫy 2: không ai kiểm|nguoi
+Q|Bẫy ba?|Three?|Bẫy 3|bong-den
+A|Quy trình chưa rõ đã đòi tự động. Người còn làm mỗi lúc một kiểu thì tác tử cũng rối.|Automating an unclear process. If people do it differently each time, the agent gets lost too.|Bẫy 3: quy trình mờ|khien
+Q|Tức là phải viết quy trình ra trước.|So write the process down first.|Viết quy trình trước|trang
+A|Đúng. Quy trình rõ là nửa chặng đường. Nửa còn lại là chọn công cụ và cấp quyền đúng mức.|Yes. A clear process is half the job. The rest: tools and the right level of access.|Quy trình là nửa|muc-tieu
+@Bắt đầu thế nào
+Q|Nếu em muốn thử tác tử cho cửa hàng nhỏ, bắt đầu sao anh?|If I want to try an agent for a small shop, where to start?|Bắt đầu sao?|cua-hang
+A|Chọn một việc lặp mỗi ngày, tốn giờ, sai cũng không nguy hiểm. Ví dụ trả lời câu hỏi giờ mở cửa, giá cơ bản.|Pick one daily, time-consuming, low-risk task, like opening hours and basic prices.|Một việc ít rủi ro|muc-tieu
+Q|Rồi để nó tự trả lời luôn?|Then let it answer by itself?|Tự trả lời luôn?|dien-thoai
+A|Tuần đầu để nó soạn, em duyệt. Đếm xem bao nhiêu câu em phải sửa.|Week one, it drafts and you approve. Count how many you fix.|Đếm câu phải sửa|bieu-do
+Q|Sửa ít thì cho nó tự gửi?|Few fixes, then let it send?|Sửa ít thì tự gửi|tay
+A|Đúng. Câu khó thì chuyển em, kèm tóm tắt. Vậy là có một nhân viên ảo đáng tin.|Yes. Hard ones go to you with a summary. Now you have a trustworthy virtual staffer.|Nhân viên ảo|chip-ai
+@Kết
+Q|Tóm lại: AI tạo sinh viết nháp, AI tác tử làm việc, còn người vẫn cầm lái.|So: generative AI drafts, agentic AI works, and people still steer.|Người vẫn cầm lái|nguoi
+A|Đúng. Chọn đúng loại cho đúng việc, cấp quyền từng nấc, luôn có người kiểm.|Right. Right type for the job, access step by step, always a reviewer.|Ba điều nhớ|ghim
+Q|Doanh nghiệp muốn có đội nhân viên ảo kiểu này thì làm sao anh?|How does a business get a virtual team like that?|Doanh nghiệp làm sao?|toa-nha
+A|CoreSol cùng chủ doanh nghiệp làm đúng ba việc đó: viết rõ quy trình, chọn việc đáng giao, dựng tác tử có người kiểm.|CoreSol does exactly that with owners: clear processes, the right tasks, agents with review.|CoreSol cùng bạn|tay
+Q|Mọi người thấy hay thì theo dõi Khám Phá AI để xem tập sau nha.|If you liked this, follow Khám Phá AI for the next episode.|Khám Phá AI|sao
+A|Tập sau mình xem RAG, cách cho AI đọc tài liệu riêng của công ty. Hẹn gặp lại.|Next time: RAG, letting AI read your company's own documents. See you.|Hẹn tập sau|tay
